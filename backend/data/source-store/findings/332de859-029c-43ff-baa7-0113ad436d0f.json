@@ -99,7 +99,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T18:41:43.539Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d86f00c373900efee4860ec8f67abb6ed7a2d6c0a2e21eeb47aab249747b253c",
+          "sha256": "d86f00c373900efee4860ec8f67abb6ed7a2d6c0a2e21eeb47aab249747b253c"
+        }
       }
     },
     {
@@ -966,6 +970,2712 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "26d7e4b5b4bc36db0906897f2e21a65aeaa17fdce6c03c901f4b7cca16b7142d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2662",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2662-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-02-03",
+      "note": "co sponsor of US-HR-2662-2019 (cosponsor 2020-02-03): HR 2662 (116th Congress): Asylum Seeker Protection Act.",
+      "subjects": [
+        "Bars funding for the Remain in Mexico program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2662ih.txt",
+          "sha256": "e61e1101b75021d5461042df9ca3160dc6fb4abb5079fec0eace65a68c75e137"
+        }
+      }
+    },
+    {
+      "id": "cb25657c93df896a1219b98cee98265ce90a0c927d24053e229f2e0766ac862a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-215-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-14): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
+        }
+      }
+    },
+    {
+      "id": "b8b88f72071378cf922d0537a9f25cbaefc862dcd684b069dc09bd553f1ac763",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5210",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5210-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-11-21",
+      "note": "co sponsor of US-HR-5210-2019 (cosponsor 2019-11-21): HR 5210 (116th Congress): Refugee Protection Act of 2019.",
+      "subjects": [
+        "Forbids discretionary denial of asylum because someone stayed in another country on the way, short of firm resettlement",
+        "Makes the asylum statute the only source of eligibility rules, removing the power to add limits by regulation",
+        "Ends the filing deadline for asylum applications",
+        "Lets people reopen claims denied solely under listed policies, including the 2018 entry bar and the Migrant Protection Protocols"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr5210ih.txt",
+          "sha256": "02bc4e5fb8874a6e2bbb425915dc9d7b9d1a5fa239368df34a583b71806535b7"
+        }
+      }
+    },
+    {
+      "id": "8471341ac620074a0d0895b308521ecf0e0e3d101211dffcac752c0278b212ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6577",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6577-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-10",
+      "note": "co sponsor of US-HR-6577-2022 (cosponsor 2022-05-10): HR 6577 (117th Congress): Real Courts, Rule of Law Act of 2022.",
+      "subjects": [
+        "Creation of an independent immigration court system",
+        "including its judges",
+        "budget and procedures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6577ih.xml",
+          "sha256": "0714101acce658234ded854398a74e68467c29dd3db4fdb32fbc2ef535a0e656"
+        }
+      }
+    },
+    {
+      "id": "91f299c0d6088acacac0469030598a186b154ba4f4731b77334c1ff47e69a6a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1325",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1325-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-11-20",
+      "note": "co sponsor of US-HR-1325-2023 (cosponsor 2024-11-20): HR 1325 (118th Congress): Asylum Seeker Work Authorization Act of 2023.",
+      "subjects": [
+        "Lets asylum applicants get work permits 30 days after filing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1325ih.txt",
+          "sha256": "f16adf6974f6824158b22bdaa1bf3cdea9654fdb0bb7b9ccac7f096c8d2219f0"
+        }
+      }
+    },
+    {
+      "id": "d79b22b9bf1458899ca5294a27d6b6243a0411a904a712b138d094d522ff0b1b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2760-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-04-20): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "8a4c32c1017402ca1e2eb0822bc031ffe20cc8363974cd124d350c7945eacd58",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3923-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-26",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2018-06-26): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
+      "subjects": [
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
+        }
+      }
+    },
+    {
+      "id": "07d788f386d73ed97773d77af245d9bb270e63bb7a017268b3054b1e04c20c5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-18): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "a05e624b3acaf8b902b3b7803e6e789dbd0539c3e7849726e7dd9e53e4d12bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: yea (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6e1127684d2dee755a0fed6cbb14db328fd43783827caca17e23ec389cf2782c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: nay (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "0ad43626e3d520678404a247281d4c26d1ac43793cbaf8996c25d7546232e93a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "nay",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: nay (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "85565bf32ee54132c6f2cde910f3daf4ccb84379d614c2e861a0d51c14ac53c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-17",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-05-17): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "5423861a24bcf75dd49a684bd7ff655928b5d6efa59c22389d85af9294337964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/815",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-815-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-16",
+      "note": "co sponsor of US-HR-815-2021 (cosponsor 2021-03-16): HR 815 (117th Congress): Arctic Refuge Protection Act.",
+      "subjects": [
+        "Repeals the Arctic Refuge oil and gas program",
+        "Makes the refuge's coastal plain protected wilderness"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-815-2021.introduced.txt",
+          "sha256": "cd5cdf93e06c6ee0444a4719b5c75fd86119ffe1fdb2e717885447b6f0a4ca23"
+        }
+      }
+    },
+    {
+      "id": "009070202f45ee21a4896bacab577ee1a599735a963ffc267256b1c0d45127d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1373",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1373-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-16",
+      "note": "co sponsor of US-HR-1373-2019 (cosponsor 2019-05-16): HR 1373 (116th Congress): Grand Canyon Centennial Protection Act.",
+      "subjects": [
+        "Withdraws about 1 million acres of federal land from mineral leasing, subject to existing rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1373-2019.introduced.txt",
+          "sha256": "a93b9671ebb589a4717081742f7d9ddc512d8995ef9d8b1f66e4c5a3c5c5488c"
+        }
+      }
+    },
+    {
+      "id": "b7bd6936acc60bea017e49c5e08b6787c7ca041bf280af6861906d96558dc00c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2881",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2881-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-04-10",
+      "note": "prime sponsor of US-HR-2881-2025 (introduced 2025-04-10): HR 2881 (119th Congress): COAST Anti-Drilling Act of 2025.",
+      "subjects": [
+        "Permanently bans oil and gas leases and other drilling authorizations in four offshore planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2881-2025.introduced.txt",
+          "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
+        }
+      }
+    },
+    {
+      "id": "9975cc53e3876acf2fa60d979394fbe16011096e6043be818a2a02ca806d56fd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1784",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1784-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-03-29",
+      "note": "co sponsor of US-HR-1784-2017 (cosponsor 2017-03-29): HR 1784 (115th Congress): Stop Arctic Ocean Drilling Act of 2017.",
+      "subjects": [
+        "Bans new or renewed oil and gas leases and authorizations in the Arctic Ocean"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1784-2017.introduced.txt",
+          "sha256": "e28739c57dacf6e7245190c37ff707b8292b369fde037973742064c26ac3edb1"
+        }
+      }
+    },
+    {
+      "id": "a6564d444c712f6f4c76d37c75cb149b1e23318eff7d248b4d48e0f68ca606d0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7876",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7876-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-10-01",
+      "note": "co sponsor of US-HR-7876-2020 (cosponsor 2020-10-01): HR 7876 (116th Congress): Polar Bear Cub Survival Act of 2020.",
+      "subjects": [
+        "Bans oil and gas activity within one mile of polar bear den habitat"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7876-2020.introduced.txt",
+          "sha256": "5aee3c97859779b85142c0a9f4010ecd441737e9c2628662d41cfdb7ea056485"
+        }
+      }
+    },
+    {
+      "id": "938a39a1ba907b503382cd518e1210cbf4150cd0cd61eceb54e13bc8e6fffc28",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2012",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2012-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-06",
+      "note": "co sponsor of US-HR-2012-2017 (cosponsor 2017-04-06): HR 2012 (115th Congress): Fracturing Responsibility and Awareness of Chemicals Act of 2017.",
+      "subjects": [
+        "Ends the fracking exemption by bringing it under federal drinking water rules",
+        "Requires fracking operators to disclose their chemicals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2012-2017.introduced.txt",
+          "sha256": "7d60643b021c44ffe466ea3f1f427111316119582137fd8a2a30e9f31aaea267"
+        }
+      }
+    },
+    {
+      "id": "ace376c5a7349bbfae48d277c6a55141075228fa738cdc17ce062d4cd6986a4b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/341",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-341-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-01-08",
+      "note": "prime sponsor of US-HR-341-2019 (introduced 2019-01-08): HR 341 (116th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "Bans new leases and other drilling authorizations in the Atlantic, Straits of Florida and Eastern Gulf planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-341-2019.introduced.txt",
+          "sha256": "daafbeefe69c376461de483e59b761c16ab1184c12770358c47e9fc80ba81d6d"
+        }
+      }
+    },
+    {
+      "id": "abfecf179734a6f5390380e6be94577963f3948bdb2290de3418e1dbc7ad8965",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-14",
+      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-05-14): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "3103c4aa9b34dd371276be6dccad922dec18c1be474e1d6edd1c1b6e97d0e5a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2135",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2135-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-26",
+      "note": "co sponsor of US-HR-2135-2017 (cosponsor 2017-05-26): HR 2135 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
+        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2135-2017.introduced.txt",
+          "sha256": "24f6fa82f6f0a496e1633537fc949c193bb0c544529eac1be0d83d43cf197a8d"
+        }
+      }
+    },
+    {
+      "id": "a83e3266b52eaafb1329a42b351988929fe48d63b6340c7e6db25d3219e8d029",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2272",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2272-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-05-01",
+      "note": "prime sponsor of US-HR-2272-2017 (introduced 2017-05-01): HR 2272 (115th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2272-2017.introduced.txt",
+          "sha256": "d474863e2ec3d154af145a20fa2755648afa157ba49c42628394bb072053cc63"
+        }
+      }
+    },
+    {
+      "id": "5ab62c0c5dd1fa50221c5b48797709cb3370acdb40d244fbb3a7d3b9483e3e1e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1320",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1320-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-03-01",
+      "note": "prime sponsor of US-HR-1320-2023 (introduced 2023-03-01): HR 1320 (118th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1320-2023.introduced.txt",
+          "sha256": "8a521e3ddafbb6f5edc3f9152d1e7ba8e4e3de040378bd74a937c503abd8c471"
+        }
+      }
+    },
+    {
+      "id": "b44840201c5ebc673363fe8d0e7e980016572af29c10be85c86735b14089d192",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1149",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1149-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-06",
+      "note": "co sponsor of US-HR-1149-2019 (cosponsor 2019-03-06): HR 1149 (116th Congress): Atlantic Coastal Economies Protection Act.",
+      "subjects": [
+        "Blocks and voids five named companies' offshore geophysical exploration permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1149-2019.introduced.txt",
+          "sha256": "044d7e4c0d48cda94411a1f7c7283e1dd49dd4cfb8af137f6a1cf4a29143513e"
+        }
+      }
+    },
+    {
+      "id": "6f337a72639e1309383444b7859d36559675a101f641b9bfce6818b518372a17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2158",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2158-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-26",
+      "note": "co sponsor of US-HR-2158-2017 (cosponsor 2017-04-26): HR 2158 (115th Congress): Atlantic Seismic Airgun Protection Act.",
+      "subjects": [
+        "Bans oil, gas and methane hydrate seismic and other geological or geophysical exploration activities off the Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2158-2017.introduced.txt",
+          "sha256": "6b31cafc4cacdb1ee17472e9cbee299e9bf006c4dc41bc97d7be5a908ff42a4e"
+        }
+      }
+    },
+    {
+      "id": "261db7f0e868f6b747da5ef7c4a848ab524dd97c4ce701190c833af3d7126f2c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2248",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2248-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-04-28",
+      "note": "prime sponsor of US-HR-2248-2017 (introduced 2017-04-28): HR 2248 (115th Congress): To prohibit the Secretary of the Interior from revising the approved oil and gas leasing program for fiscal years 2017 through 2022.",
+      "subjects": [
+        "locks in the 2017-2022 offshore leasing program, keeping areas it left out closed to new leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2248-2017.introduced.txt",
+          "sha256": "1edd92d82b8676f92e296e20a860b4f2432597fe5334ebf47a95e7606774d9e0"
+        }
+      }
+    },
+    {
+      "id": "4c92ee641fb37fce0ad5983c9e51bc25fe9566bc97dee25b8a01f344b210300b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9034",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9034-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-03",
+      "note": "co sponsor of US-HR-9034-2026 (cosponsor 2026-09-03): HR 9034 (119th Congress): Offshore Leasing Standards and Accountability Act of 2026.",
+      "subjects": [
+        "Bars offshore oil and gas leases, extensions and transfers for operators not certified as fit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9034-2026.introduced.txt",
+          "sha256": "e4bdcac3935909b4c0ffe5828a6ca7c09eba75ba928ae61409f2322f8badc31c"
+        }
+      }
+    },
+    {
+      "id": "00e58b909637a4a053915ace34b15d5ef55a2694fa5eba8d201606c0a38cb118",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3116",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3116-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-05-11",
+      "note": "prime sponsor of US-HR-3116-2021 (introduced 2021-05-11): HR 3116 (117th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3116-2021.introduced.txt",
+          "sha256": "f251b6ac1aa7aed4166d19ae87b0b254c5c7bae17b840e7145f29705a6b765db"
+        }
+      }
+    },
+    {
+      "id": "6df751e7abe3ff7cca4d06809c9bfac660e3d4a0c9550926cf9a2600051360ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8438",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8438-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-03",
+      "note": "co sponsor of US-HR-8438-2026 (cosponsor 2026-09-03): HR 8438 (119th Congress): Wildlife Corridors and Habitat Connectivity Conservation Act of 2026.",
+      "subjects": [
+        "Withdraws federal land in designated wildlife corridors from mineral leasing, subject to existing rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8438-2026.introduced.txt",
+          "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
+        }
+      }
+    },
+    {
+      "id": "2491ba46f72bacaabb255d804c972555a4030a3cb5cb22546d4b7817b16eec2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1068",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1068-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-02-15",
+      "note": "prime sponsor of US-HR-1068-2017 (introduced 2017-02-15): HR 1068 (115th Congress): Safe Drinking Water Act Amendments of 2017.",
+      "subjects": [
+        "Brings fracking under federal underground injection regulation",
+        "Requires disclosure of fracking chemicals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:40:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1068-2017.introduced.txt",
+          "sha256": "b2c97a1e0034f588b73625c4e94887096377a4ca3678da720367018505b7a10f"
+        }
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
+      "id": "e8fea7465df80dbe8521fb0270454eb495d436730ffe86f84e4bb0030d74c810",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/14/text",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Trump for his call to the Georgia Secretary of State on January 2, 2021, during which he asked Secretary Raffensperger to overturn the results of a freely and fairly administered election in the State of Georgia, thereby compromising the very foundation of our Constitution;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 14, 117th Congress: Censuring and condemning President Donald J. Trump for attempting to overturn the results of the November 2020 presidential election in the State of Georgia.",
+      "note": "The measure they sponsored, dated 2021-01-04; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34241eb0018c3e471ae6b86cd90c1f65e323292eb952569e7cea7a2af092b5ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/21/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Biden won the 2020 Presidential election with more than 81 million votes and defeated President Trump 306–232 in the Electoral College, a margin pronounced to be a “landslide” by President Trump when he won by the same Electoral College numbers in 2016, but President Trump never accepted these election results as legitimate and waged a protracted campaign of propaganda and coercive pressure in the Federal and State courts, in the state legislatures, with Secretaries of State, and in Congress to nullify and overturn these results and replace them with fraudulent and fabricated numbers;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 21, 117th Congress: Calling on Vice President Michael R. Pence to convene and mobilize the principal officers of the executive departments of the Cabinet to activate section 4 of the 25th Amendment to declare President Donald J. Trump incapable of executing the duties of his office and to immediately exercise powers as acting President.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4103366e7770e1dcd52dbb95e3869721dbb7682cbbc4809c911e5933f189fb3d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/51/text",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "Whereas President Trump then falsely claimed that the 2020 Presidential election was “stolen by the fake news media”;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 51, 117th Congress: Expressing deep gratitude on behalf of the people of the United States to the journalists and news staff who risked threats of injury and death to chronicle the horrendous details of the insurrection on January 6, 2021.",
+      "note": "The measure they sponsored, dated 2021-01-19; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "72eb261b3db5d2df6c95abde2c00230707baf69eece31b337da7847dd7778de7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2025-03-26): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "e0e9fed42b6c0c9f288246d0074ce98729bda7941b0c8c3774bff88f93f628ef",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2403",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2403-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-30",
+      "note": "co sponsor of US-HR-2403-2023 (cosponsor 2023-03-30): HR 2403 (118th Congress): Enhanced Background Checks Act of 2023.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2403-2023.introduced.txt",
+          "sha256": "672a73345d30c18677a0c5080355f04d763fefc30fb7e7bc5934ac136cbffecc"
+        }
+      }
+    },
+    {
+      "id": "7733f5723971d99c649d8cbbfc55902bba2c0a3e824386613a39675f048ecd06",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2790",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2790-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-11",
+      "note": "co sponsor of US-HR-2790-2025 (cosponsor 2026-06-11): HR 2790 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2790-2025.introduced.txt",
+          "sha256": "7b9a9d8074d6539ac08d94649083a6cf478e5a803779512513b14e4adb4c2635"
+        }
+      }
+    },
+    {
+      "id": "44d05eab8897226684145c228344c68007cf38c21b340cf41492e52357cdbe36",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2870",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2870-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-HR-2870-2023 (cosponsor 2023-04-26): HR 2870 (118th Congress): Raise the Age Act of 2023.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2870-2023.introduced.txt",
+          "sha256": "a0aee4013315b854be3e0e6ff62c2499e13de08154e097f441067731e20dd601"
+        }
+      }
+    },
+    {
+      "id": "b1f3292dcb920cde1552541985eabd44df140db3e147defcef78f124d03fa452",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3018",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3018-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-27",
+      "note": "co sponsor of US-HR-3018-2023 (cosponsor 2024-09-27): HR 3018 (118th Congress): Federal Extreme Risk Protection Order Act of 2023.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-3018-2023.introduced.txt",
+          "sha256": "81db52c6cabd75ee38f446c5cd74d29ace59b075a2745a019836f99d5cbae51b"
+        }
+      }
+    },
+    {
+      "id": "b104960fed2c21f66e31192e1b618ab18a51b25b7481805887ae2503ac596b6e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-30",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-04-30): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "9c68b406a9bb213114aa531f58b653d79146f2e4291bea943a496cf04ba41829",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2025-06-10): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
+    },
+    {
+      "id": "f05f20ab1dbcf240d25daa4bc36a39ef614fd104862b5c2c897464331eaa3b08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4637",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4637-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-17",
+      "note": "co sponsor of US-HR-4637-2023 (cosponsor 2023-10-17): HR 4637 (118th Congress): Jaime’s Law.",
+      "subjects": [
+        "background check to buy ammunition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4637-2023.introduced.txt",
+          "sha256": "569ec7f6776760d3909beeb2786e0f9218d8185dfdb912f3f1183d68284ee42c"
+        }
+      }
+    },
+    {
+      "id": "8d6fa13e2be654179fb64a1e7f18554623023022247ca8cea9a6d6675d5f9c18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/36/all-info",
+      "date": "2017-10-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-36-2017",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2017-10-03: nay (tally 237–189); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e1119543963a60360736538e171a8e5b56ca375354b7bbaa3062c2b1699d2d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: yea (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8225ab6c5378d979098917c4b82c9781034522fd99c80c73b31752f60e3e3aa3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: yea (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2efe7ce9483be108408bdb2ce74c127c343310dc624283ce055f04cb290bb13",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/7/all-info",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2014",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2014-01-28: nay (tally 227–188); census gate: none.",
+      "subjects": [
+        "public funding and insurance coverage ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b714be66b40f75969b858b6a784a5f9f919e517785c1894542af7111e1dd152",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: yea (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "5c620604077e795e8a212b8d7c9c8f7e7ee53dc24984b3b20586dd0e901e79a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1322/all-info",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1322-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1322-2017 (LegiScan sponsor list): Women's Health Protection Act of 2017.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1322-2017/US-HR-1322-2017.introduced.txt",
+          "sha256": "8569ae08fdac2a79e7b99c3fd573db4449c841817f1da2009c3c38aa156d7f37"
+        }
+      }
+    },
+    {
+      "id": "63b4499216d2075f0b994ef07eff66a2b39653e4762e2f0777cea83f715670ee",
+      "kind": "own-words",
+      "url": "https://pallone.house.gov/media/press-releases/pallone-applauds-biden-administration-s-moratorium-offshore-oil-and-gas",
+      "date": "2022-07-01",
+      "date_precision": "day",
+      "passage": "I'm glad to see that the Biden Administration continues to protect the Atlantic Coast from unnecessary and dangerous offshore oil and gas drilling.",
+      "note": "Quoted in their House press release on the offshore leasing plan, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f74c9bc3fc66d96f67744dd87255cf9efc89d73a3f84480ba888778a3e43fc8e",
+          "sha256": "f74c9bc3fc66d96f67744dd87255cf9efc89d73a3f84480ba888778a3e43fc8e"
+        }
+      }
+    },
+    {
+      "id": "5e747de3e7d2e559e38501e0c220ad054ad0be23cb2216cff730d6681b8bba76",
+      "kind": "own-words",
+      "url": "https://pallone.house.gov/media/press-releases/pallone-applauds-biden-administration-s-moratorium-offshore-oil-and-gas",
+      "date": "2022-07-01",
+      "date_precision": "day",
+      "passage": "There's simply no reason to put them at risk. I'm looking forward to working with the Biden Administration to ensure we enact a permanent ban on this dangerous practice.",
+      "note": "Quoted in their House press release on offshore drilling off the Atlantic, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "permanent ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f74c9bc3fc66d96f67744dd87255cf9efc89d73a3f84480ba888778a3e43fc8e",
+          "sha256": "f74c9bc3fc66d96f67744dd87255cf9efc89d73a3f84480ba888778a3e43fc8e"
+        }
+      }
+    },
+    {
+      "id": "0768a28fcb511673d8959c612f388848de8deecf899d89f8d90508d246059951",
+      "kind": "own-words",
+      "url": "https://pallone.house.gov/media/press-releases/pallone-leads-new-jersey-delegation-demand-permanently-end-offshore-drilling",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "passage": "Opening areas in the Mid and South-Atlantic to oil and gas development will put local economies at risk.",
+      "note": "Letter to the Interior Secretary from the New Jersey delegation, which their office says they led, on offshore oil and gas. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/181001b79244f8659f1848b918b1b359c20a6645eab5df35eba35328b93e1f88",
+          "sha256": "181001b79244f8659f1848b918b1b359c20a6645eab5df35eba35328b93e1f88"
+        }
+      }
+    },
+    {
+      "id": "2e0b166ea27c458b273733b83c75b65ff049dd39a53480b276627b11000e6f62",
+      "kind": "own-words",
+      "url": "https://pallone.house.gov/media/press-releases/pallone-condemns-trumps-illegal-plan-open-atlantic-coast-offshore-drilling",
+      "date": "2025-10-23",
+      "date_precision": "day",
+      "passage": "Trump’s scheme to sell off our coasts to Big Oil is illegal,",
+      "note": "Quoted in their House press release on the offshore leasing plan, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/12615d990ab092d12a79475e6c0f41db6568b9ed4728691162596670b317c11d",
+          "sha256": "12615d990ab092d12a79475e6c0f41db6568b9ed4728691162596670b317c11d"
+        }
+      }
+    },
+    {
+      "id": "df02886d89cfa339b4f328ebe78775862a7fb364a4b5e7944fa51966e51fdf34",
+      "kind": "own-words",
+      "url": "https://pallone.house.gov/media/press-releases/pallone-champions-bipartisan-amendment-stop-reckless-offshore-drilling-north",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "There is simply no reason to put our oceans and coastline at risk for an industry that isn't using what it already has, and which has done nothing but gouge Americans at the pump.",
+      "note": "Quoted in their House press release on an amendment on North Atlantic oil and gas leasing, as U.S. Representative.",
+      "subjects": [
+        "offshore drilling",
+        "leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a6332015630f9d8d9aae85cb3cba235c523f79e54ec10d5bfc8ddfa8386f8dd",
+          "sha256": "9a6332015630f9d8d9aae85cb3cba235c523f79e54ec10d5bfc8ddfa8386f8dd"
+        }
+      }
+    },
+    {
+      "id": "0d73576b41d1b75ad6d2ec1d0fa8dceb055e2043cdc60fdafcc69fb4ff83954e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB2854/2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2854-2017",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of U.S. House Bill 2854 (2017). In any state that asks for ID, voters could give a sworn written statement of who they are instead, and then vote a regular ballot. So photo ID would not be required. The bill says: \"the State shall permit the individual to meet the requirement ... with a sworn written statement, signed by the individual under penalty of perjury\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2df7738df029923cc2ff271a08ab43c55ad38e4a2ce1ee2727f49c3b503315a5",
+      "kind": "record",
+      "url": "https://www.booker.senate.gov/imo/media/doc/2025-06-16_moc_letter_to_doi_re_ocs_oil_and_gas_leasing_program1_1arf9z2vbg31z.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We, the undersigned Members of Congress, strongly oppose new leasing in the OCS, and remind you that leasing in the Atlantic, Pacific, Eastern Gulf of Mexico, or the Beaufort or Chukchi Seas would not be in accordance with the law.",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the Secretary of the Interior on the offshore oil and gas leasing program",
+      "note": "Signed as a member of Congress. It opposes new oil and gas leasing on the outer continental shelf and says leasing in the Atlantic, the Pacific, the Eastern Gulf and the Beaufort and Chukchi Seas would break the law.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd",
+          "sha256": "1e0ef21695d2f8331684f344355b464b9d65bf60b9ade02158fe94d9d1089cdd"
+        }
+      }
+    },
+    {
+      "id": "81819b41dfa1bf169f2a314c858a898c69f2898ced195e76ac76ccde8bda8185",
+      "kind": "record",
+      "url": "https://democrats-naturalresources.house.gov/download/2026-03-03-moc-letter-to-doi-re-opposition-to-arctic-refuge-lease-sale?download=1",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "The repeated failure of prior lease sales makes clear that Arctic Refuge drilling is not a sound or reliable fiscal strategy and should not be pursued.",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the Secretary of the Interior on an oil and gas lease sale in the Arctic National Wildlife Refuge",
+      "note": "Signed as a member of Congress, on the signature pages of the letter. It opposes a lease sale in the Arctic National Wildlife Refuge and says drilling there should not be pursued.",
+      "subjects": [
+        "no drilling in the Arctic refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e",
+          "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
+        }
+      }
+    },
+    {
+      "id": "926355dc7d6dfb6b0eaa02311eb97e00bd7f093bb4eadec700c215b8ceee1254",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/1200",
+      "date": "2005-03-09",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1200-2005",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1200 (2005): American Health Security Act of 2005",
+      "subjects": [
+        "create a national program, run by the states, that gives everyone health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25ca3a8ec882f14252c87a810e6fc266e3e7f366d692d6b4b8d56f357b44bbda",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3962",
+      "date": "2009-10-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3962-2009",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3962 (2009): Preservation of Access to Care for Medicare Beneficiaries and Pension Relief Act of 2010",
+      "subjects": [
+        "set up a public health insurance option beside private plans, with credits to help people pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "44e1bf5e2955eba0e293446e3fd3dc509814181ad338c0cff9f2c672219b9131",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-resolution/1031",
+      "date": "2018-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1031-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Res. 1031 (2018): Authorizing certain Committees of the House of Representatives to intervene in the case of Texas v. United States, No. 4:18-cv-00167-O (N.D. Tex.) and authorizi",
+      "subjects": [
+        "have the House defend the Affordable Care Act in court"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "361152fae63a263e2cda499b5707a922099b3513a937ebd21591689c1b992bfe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0aba9b3741a7873fc9d5095eae35711d836df7a8b19a17bbac711d979c59682",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3069-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3069 (2025): Medicare for All Act",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "73714762c3f861bff0a4edec423036e88984e5d087d67bb4fdef4de4f5e64a20",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/271",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-271-2019",
+      "act": "yea",
+      "motion": "On agreeing to the resolution RC# 146",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On agreeing to the resolution RC# 146, 2019-04-03: yea (tally 240-186).",
+      "subjects": [
+        "urge the Justice Department to stop its court effort against the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a155b34936d71bcce6bde0535a890028374e6d4969c2762bd5badb3a305d5ed6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590",
+      "date": "2010-03-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3590-2009",
+      "act": "yea",
+      "motion": "On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act, 2010-03-21: yea (tally 219-212).",
+      "subjects": [
+        "pass the Affordable Care Act, with help paying premiums and rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d386d2b8ef4553026b1ed5ef542a4d64edc9a622eace9c18c03ca79a0210cba1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3962",
+      "date": "2009-11-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3962-2009",
+      "act": "yea",
+      "motion": "On Passage: Affordable Health Care for America Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Affordable Health Care for America Act, 2009-11-07: yea (tally 220-215).",
+      "subjects": [
+        "set up a public health insurance option beside private plans, with credits to help people pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5433537e2b8a3da9ce50e22dbdf273b8fa7d9883c32c9b82085931f1c1e0d5c7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/3762",
+      "date": "2016-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3762-2015",
+      "act": "nay",
+      "motion": "Passage, Objections of the President To The Contrary Notwithstanding: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, Passage, Objections of the President To The Contrary Notwithstanding: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016, 2016-02-02: nay (tally 241-186).",
+      "subjects": [
+        "end the premium tax credits of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d9cb05ce2ef334ddfd846d172b5141197ac3be2393e04ff05a5bad79d0d0e364",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/3762",
+      "date": "2016-01-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3762-2015",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Motion to Concur in the Senate Amendment: An Act to provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016, 2016-01-06: nay (tally 240-181).",
+      "subjects": [
+        "end the premium tax credits of the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7b0a0b5397e98c6946f989766068a3df40712be7b99a724d41ef55b07410f96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "nay",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: nay (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42685cca1bc60f223a48d2f64ea0fe2b2c2fe07c8ddb79d2d09072f89432b6f9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1628",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1628-2017",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage, 2017-05-04: nay (tally 217-213).",
+      "subjects": [
+        "end the payments that lower out-of-pocket costs under the Affordable Care Act, loosen some of its insurance rules, and give states money to "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f45bafe21cb9f459247325e6b1556573e489edc9b227bafa1ace0fb9d9b290f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6311",
+      "date": "2018-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6311-2018",
+      "act": "nay",
+      "motion": "On passage RC# 376",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On passage RC# 376, 2018-07-25: nay (tally 242-176).",
+      "subjects": [
+        "let anyone who buys their own insurance choose a cheaper \"copper\" plan that covers less"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70c334cc2195670111515d8138d0f8adc9d8ec3a99a7bde88bad5535c6ff5baf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1101",
+      "date": "2017-03-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1101-2017",
+      "act": "nay",
+      "motion": "On passage RC# 186",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On passage RC# 186, 2017-03-22: nay (tally 236-175).",
+      "subjects": [
+        "set separate federal rules for association health plans, which small businesses join to buy insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "154f796e0a4e49a7914d102202b84fbf7c3146390920bd7675fc2b70db7dc0cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/660",
+      "date": "2003-06-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-660-2003",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2003",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2003, 2003-06-19: nay (tally 262-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29c1041bd242f9fecdc95ce002f137a9e0763e8e9f16e8ad5dca790ecb0c8976",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/3350",
+      "date": "2013-11-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3350-2013",
+      "act": "nay",
+      "motion": "On Passage: Keep Your Health Plan Act of 2013",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Keep Your Health Plan Act of 2013, 2013-11-15: nay (tally 261-157).",
+      "subjects": [
+        "let insurers keep selling 2013 health plans that did not meet the standards of the Affordable Care Act for another year"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17c2bf5e8b9059362d45d7c6a0a89ce42561d4d1e1ec9416e73ef0629f2947f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/525",
+      "date": "2005-07-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-525-2005",
+      "act": "nay",
+      "motion": "On Passage: To amend title I of the Employee Retirement Income Security Act of 1974 to improve access and choice for entrepreneurs with small businesses with respect to medical care for their emplopyees",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: To amend title I of the Employee Retirement Income Security Act of 1974 to improve access and choice for entrepreneurs with small businesses with respect to medical care for their emplopyees, 2005-07-26: nay (tally 263-165).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a3a6addeef18ad4ea6893f26087ffcaa55527d15af4728c5a9792ab88c937d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2581",
+      "date": "2017-06-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2581-2017",
+      "act": "nay",
+      "motion": "On passage RC# 306",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On passage RC# 306, 2017-06-13: nay (tally 238-184).",
+      "subjects": [
+        "stop advance payments of the premium tax credit until a person's citizenship or immigration status is verified"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1b10013d3692f063df7ed77edaf0414a6f1014efc81bd94c81a4fdc4dc0f7b3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/4281",
+      "date": "2004-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4281-2004",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2004",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2004, 2004-05-13: nay (tally 252-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8e3d582b600405c9238196747f2cc649bb9570552f8614891051ca52940d0e0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/596",
+      "date": "2015-02-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-596-2015",
+      "act": "nay",
+      "motion": "On Passage: To repeal the Patient Protection and Affordable Care Act and health care-related provisions in the Health Care and Education Reconciliation Act of 2010, and for other purposes",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: To repeal the Patient Protection and Affordable Care Act and health care-related provisions in the Health Care and Education Reconciliation Act of 2010, and for other purposes, 2015-02-03: nay (tally 239-186).",
+      "subjects": [
+        "repeal the whole Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "655b0e694c9a4bf523e3c87eaffda51da96f88ceb28a967d53c2904fbd3931da",
+      "kind": "record",
+      "url": "https://democrats-waysandmeans.house.gov/sites/evo-subsites/democrats-waysandmeans.house.gov/files/documents/King%20Amicus%20Brief%20%28FINAL%29.pdf",
+      "date": "2015-01-28",
+      "date_precision": "day",
+      "passage": "the ACA’s interdependent statutory scheme, which critically depends on the availability of these tax credits for low and middle-income individuals who purchase insurance on the new American Health Benefit Exchanges",
+      "act": "signed",
+      "motion": "Supreme Court brief of members of Congress and state legislatures in King v. Burwell, No. 14-114",
+      "note": "Named as a legislator for whom this court brief was filed. It asks the Supreme Court to keep the Affordable Care Act's premium tax credits, which help people pay for health insurance, open to people in every state. \"ACA\" is that act.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bc7f022d401713ee5b68690cbc64e918d73233d8a2ab7e8f388067f6b69a691d",
+          "sha256": "bc7f022d401713ee5b68690cbc64e918d73233d8a2ab7e8f388067f6b69a691d"
+        }
+      }
+    },
+    {
+      "id": "9a65860463f3da148f91b2fe2f9c095d84366dae7a82d8a528c8a6f2a594f857",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6757",
+      "date": "2018-09-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6757-2018",
+      "act": "nay",
+      "motion": "On Passage, roll call 411",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 411, 2018-09-27: nay (tally 240-177).",
+      "subjects": [
+        "change many tax and savings rules, one of which would let college savings accounts pay for more school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e22c94237dd605de940ec4497f10124a6dfcb9ad2d933a63d1232e720b7bcc90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/88",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-88-2017",
+      "act": "nay",
+      "motion": "On the motion to concur in the Senate amendment with an amendment, roll call 470",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On the motion to concur in the Senate amendment with an amendment, roll call 470, 2018-12-20: nay (tally 220-183).",
+      "subjects": [
+        "change many tax and savings rules, one of which would let college savings accounts pay for more school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "54af8fe42194a6c007f74f367b71ab99fff8afb36c94e966e6fa8f1de589a886",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/10",
+      "date": "2015-10-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-10-2015",
+      "act": "nay",
+      "motion": "On Passage, roll call 559",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 559, 2015-10-21: nay (tally 240-191).",
+      "subjects": [
+        "continue the federal program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ca4bde5c9c36ac59d2f1109239d2dd4f5634a995c0794e1aadf8e6434d42cd3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/471",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-471-2011",
+      "act": "nay",
+      "motion": "On Passage, roll call 204",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 204, 2011-03-30: nay (tally 225-195).",
+      "subjects": [
+        "restart the federal program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d426d960df1572b366cae940e63b39d8480709c158ae996e9485a2a078e9b2b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/2765",
+      "date": "2003-09-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2765-2003",
+      "act": "yea",
+      "motion": "On Agreeing to the Norton of the District of Columbia Amendment (H.Amdt. 367), roll call 479",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Agreeing to the Norton of the District of Columbia Amendment (H.Amdt. 367), roll call 479, 2003-09-05: yea (tally 203-203).",
+      "subjects": [
+        "take out the money for a new Washington, D.C., school voucher program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "545d418e2a7cd973870f6e90c86e908358da0081ee081f82426c8cbe37aac396",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/2765",
+      "date": "2003-09-09",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2765-2003",
+      "act": "nay",
+      "motion": "On Agreeing to the Tom Davis of Virginia Amendment (H.Amdt. 368), roll call 490",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Agreeing to the Tom Davis of Virginia Amendment (H.Amdt. 368), roll call 490, 2003-09-09: nay (tally 209-208).",
+      "subjects": [
+        "create a program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e8d97f29fcefe989bf80dc4cb6c92c11b51177372a4c5e50a66e7db798fd026b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1209",
+      "date": "2020-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1209-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Res. 1209 (2020): Expressing support for Supreme Court decisions affirming the constitutionally protected right of same-sex couples to marry.",
+      "subjects": [
+        "a resolution to support the Supreme Court rulings that same-sex couples have a constitutional right to marry"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59b271033733b02b51f745a137441ff5d649811d3779612e90c27fa17d1b76c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-15-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 15 (2025): US-HR-15-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1014,6 +3724,84 @@
       "found": 1,
       "at": "2026-10-27T18:41:43.539Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Frank Pallone \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Frank Pallone January 6 2021 electoral votes statement objection",
+        "search: Frank Pallone \"2020 election\" interview OR debate",
+        "opened: https://pallone.house.gov/media/press-releases/pallone-statement-anniversary-january-6-insurrection (nothing on the result)",
+        "opened: https://pallone.house.gov/media/press-releases/pallone-statement-impeachment-donald-trump-0 (nothing on the result)",
+        "opened: https://pallone.house.gov/media/press-releases/pallone-commemorates-anniversary-january-6-insurrection-demands-end (only a clipped phrase about certifying the 2020 results, not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 4,
+      "at": "2026-12-23T08:23:22.264Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Frank Pallone\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Frank Pallone\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Frank Pallone\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://pallone.house.gov/media/press-releases/pallone-convenes-nj-voting-rights-leaders-trump-escalates-attack-free",
+        "https://twitchy.com/print/2429621"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Frank Pallone\" New Jersey Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Frank Pallone\" New Jersey Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

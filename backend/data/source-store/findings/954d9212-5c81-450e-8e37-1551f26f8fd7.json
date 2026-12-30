@@ -257,6 +257,508 @@
         "fetched_at": "2026-11-14T17:54:14.755Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f0937e0f60ce31a729b632dd17e585fab5c42ac804e81fe6b8d7399b0be85b96",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0870&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-S-870-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-870-2019 (LegiScan sponsor list): Oil and gas exploration.",
+      "subjects": [
+        "bans state approval of oil and gas exploration, development or production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:47:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-870-2019.introduced.txt",
+          "sha256": "e0bd804e8d6437439fec74a6ebcc65bbaf9772c55c50c3674d6b78e54ead830d"
+        }
+      }
+    },
+    {
+      "id": "80715a2564df9875adf6912b1da65db4a83963e09ee797c447843cc311cc79d2",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",
+      "date": "2023-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3774-2023",
+      "act": "nay",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2023-04-25: nay (tally 22–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3774-2023/SC-H-3774-2023.introduced.txt",
+          "sha256": "8d21c79e578a902709070da8bad8c8a21dd233c85b27c3d7b8b3d05f2a3ab002"
+        }
+      }
+    },
+    {
+      "id": "10a26ee4b3cac32d7f90a492e22121cc3c2d5b96a2db8b7a6ffcfac5d096e183",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1-2021",
+      "act": "yea",
+      "motion": "3rd Reading (Senate Roll Call Vote Number 9)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, 3rd Reading (Senate Roll Call Vote Number 9), 2021-01-28: yea (tally 30–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7d52c558c4f4b00d51c8a9f44d6f9ffd2b0dfac49a6186cad695337437015c7",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "to concur (House amendment) (Senate Roll Call Vote 419)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC Senate, to concur (House amendment) (Senate Roll Call Vote 419), 2023-05-23: yea (tally 27–19); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8faede99e46e63c9d0d849a8dfb59c2ad7ba5f148bd3a983e3e0a4961ddcaa74",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "Senate: 3rd Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: 3rd Reading, 2023-02-09: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71ed1eb990cf840922e7cab276a75fb217bd923f93b5ca416e4eb7f030361268",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3114&session=121&summary=B",
+      "date": "2016-03-08",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3114-2016",
+      "act": "yea",
+      "motion": "Senate: To Adopt The Conference Report",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: To Adopt The Conference Report, 2016-03-08: yea (tally 36–9); census gate: none.",
+      "subjects": [
+        "gestational limit at 20 weeks post-fertilization"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f45ceef3e77947c3065581589f5d6358f90140471f3b8123f7537eab4fd75f3e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-03-08",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2012",
+      "act": "yea",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2012-03-08: yea (tally 38–1); census gate: near-unanimous.",
+      "subjects": [
+        "insurance coverage ban for abortion in exchange plans"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea56b2194fd1c858bbf46e19f909249155e3a3c42ec802bda76debd9a9fdc98c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0618&session=120&summary=B",
+      "date": "2013-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-S-618-2014",
+      "act": "yea",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2013-04-25: yea (tally 41–0); census gate: near-unanimous.",
+      "subjects": [
+        "public funding ban: state employee health plan"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e07d5e5bb8fd6763f2b3803c8f355103388a0fcb4662c546be384ea38e3f87a",
+      "kind": "record",
+      "url": "https://scsbc.org/boatload-lawmakers-oppose-offshore-drilling/",
+      "date": "2017-08",
+      "date_precision": "month",
+      "passage": "We cannot afford to risk our natural beauty, distinctive sense of place, fragile ecology, and the multitude of outdoor recreation and tourism opportunities for the purported benefits of offshore oil and gas drilling.",
+      "act": "signed",
+      "motion": "Letter of 32 South Carolina legislators to the Bureau of Ocean Energy Management, August 2017",
+      "note": "Signed, as state legislator, a letter of 32 state legislators to the federal Bureau of Ocean Energy Management in August 2017. The page is a copy of a Statehouse Report story: it quotes these words of the letter and prints the signers. In the story's own words, the letter opposed putting the coast of South Carolina in the federal oil and gas leasing program for 2019-24. The letter itself was not found.",
+      "subjects": [
+        "no drilling off South Carolina's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 47",
+        "fetched_at": "2026-12-27T20:52:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/53-scsbc.txt",
+          "sha256": "c70335c1bcfe40360c4ab7e3fe57fa28754b574d7a561b67f057f7ff52e335da"
+        }
+      }
+    },
+    {
+      "id": "acdfb9eb9becb27e2ec044e5292812c4eef06436c5e9b0ee035a2515b2d8ac54",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "yea",
+      "motion": "Senate to adopt",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to adopt, 2023-05-10: yea (tally 28–11); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c0d3b0660272f7653cf0eeea196d634b7cd037c1bda5c671e2d0fbf26d8434b4",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "nay",
+      "motion": "Senate to adopt",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to adopt, 2023-05-10: nay (tally 10–27); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "578fbd35ea65330b6544cdcbd41ccf823b2688c08eb1f6066cf74c1ca4bd066e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2024-06-26",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "yea",
+      "motion": "Senate to grant free conference powers",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "SC Senate, Senate to grant free conference powers, 2024-06-26: yea (tally 25–13); census gate: none.",
+      "subjects": [
+        "H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be7e6d9a29b4f18f3d731e0b4dcda3e2c6cffcaef219528c7385524cd56db177",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4123&session=126&summary=B",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "SC-H-4123-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "H 4123 (2025-2026 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6fee62295dfb0d91396c3144ad02b163af881cd7731a0d05144b5bccbb07aefc",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=935&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-S-935-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 935 (2021): Education Scholarships Account, created",
+      "subjects": [
+        "create education accounts that low-income families could use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f6379ac317caf4f88b402f38647a97200d5a88a96af53686ea9a1ab2f007f201",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=935&session=124&summary=B",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "SC-S-935-2021",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2022-03-30: yea (tally 25–15).",
+      "subjects": [
+        "create education accounts that students on Medicaid or with disabilities could use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7f6b5f9c4207fb3c3e191929002e4d118f2d138d092e70c564cc12a51c6edb68",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=39&session=125&summary=B",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "instrument_id": "SC-S-39-2023",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2023-01-31: yea (tally 28–15).",
+      "subjects": [
+        "create state scholarships that can pay for private school, for families earning up to four times the poverty level once the program is fully"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "624cdbeb9b2b657e603ba46d89e61a8ad9a122b8509ca25d6572fa7eae303324",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=285&session=125&summary=B",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "SC-S-285-2023",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2023-03-15: yea (tally 28–9).",
+      "subjects": [
+        "give a tax credit for donations that pay for private school scholarships, for families earning up to four times the poverty level and some o"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1541268ba6239f4890d5dcaa0acd858f04c53b9dcf1353a2d09169361bcc9139",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2025-01-30: yea (tally 32–12).",
+      "subjects": [
+        "keep state scholarships that can pay for private school open to families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "af2184bfe3b81be82c0dcfb1b8931c13385d1e334625cef742a0c1a54915127a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "yea",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 3rd Reading, 2025-02-04: yea (tally 31–9).",
+      "subjects": [
+        "keep state scholarships that can pay for private school open to families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "40f8fcc6771728ef5dc294a17e9515014d7c5f62f2dc1a2e20a4e1cb064d95ce",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-03-08",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2011",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SC Senate, 2nd Reading, 2012-03-08: yea (tally 38–1).",
+      "subjects": [
+        "bar health plans sold on the Affordable Care Act marketplace from covering most abortions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -324,6 +826,81 @@
       "found": 2,
       "at": "2026-11-14T17:54:14.755Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Luke Rankin\" South Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Luke A. Rankin Senator South Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:53:20.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Luke Rankin\" South Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Luke Rankin\" South Carolina state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/26878/race/21254/election/1229 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/26878/race/21254/election/1175 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/85506/race/27697/election/1421 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Luke A. Rankin of South Carolina state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Luke A. Rankin South Carolina state senate official website issues health care\": finished",
+        "15 pages listed, 12 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:13:50Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

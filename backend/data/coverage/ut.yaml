@@ -310,8 +310,8 @@ locations:
     status: active
     # 10 -> 9 (verified 2026-07-29): same double consolidation as Washington
     # (Clerk/Auditor + Recorder/Surveyor) → 3 + 6 = 9, a COMPLETE roster.
-    # OPEN (name accuracy, not seat count): external rosters name Assessor John E. Ulibarri II
-    # and Recorder/Surveyor Leann Kilts; we hold Jared Preisler and Bahy Rahimzadegan.
+    # Names settled 2026-12-29 (CA_0853): Assessor Jared Preisler (Ulibarri won in 2024 but resigned
+    # 2025-01-03; Preisler appointed 2025-01-28) and Recorder/Surveyor Bahy Rahimzadegan.
     expected_seats: 9
     geofenced: true
     donors: none
@@ -516,7 +516,7 @@ locations:
     name: Canyons School District
     level: school
     status: active
-    expected_seats: 5
+    expected_seats: 7
     geofenced: true
     donors: none
     candidates: none
@@ -530,7 +530,7 @@ locations:
     name: Davis School District
     level: school
     status: active
-    expected_seats: 5
+    expected_seats: 7
     geofenced: true
     donors: none
     candidates: none
@@ -572,7 +572,7 @@ locations:
     name: Jordan School District
     level: school
     status: active
-    expected_seats: 6
+    expected_seats: 7
     geofenced: true
     donors: none
     candidates: none
@@ -600,7 +600,7 @@ locations:
     name: Murray School District
     level: school
     status: active
-    expected_seats: 4
+    expected_seats: 5
     geofenced: true
     donors: none
     candidates: none

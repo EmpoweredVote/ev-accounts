@@ -1,0 +1,55 @@
+{
+  "id": "NC-H-86-2019",
+  "scope": "state:nc",
+  "title": "H 86 (2019): Gun Violence Prevention Act",
+  "urls": [
+    "https://www.ncleg.gov/BillLookUp/2019/H86",
+    "https://www.ncleg.gov/Sessions/2019/Bills/House/PDF/H86v1.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "{+It is unlawful for a person to sell, transfer, or possess a large-capacity magazine.+}\n{+more than 15 rounds of ammunition+}\n{+A person may possess a large-capacity magazine if the person:+}\n{+Owns the large-capacity magazine on December 1, 2019; and+}\n{+Additionally, it is unlawful for any person in this State to receive a pistol, assault weapon, or long gun unless a period of 72 hours has passed from the date of purchase, or agreement to give away or transfer, the pistol, assault weapon, or long gun.+}\n{+It shall be unlawful for any person, firm, or corporation to manufacture, sell, give away, transfer, use, or possess bump stocks, trigger cranks, or any other similar device+}\n{+a person in possession or control of a firearm shall store or keep the firearm in a locked container.+}\n{+Any person in this State who intends to own a firearm shall, prior to the ownership of the firearm, obtain, and during ownership continuously maintain, a policy of liability insurance+}",
+  "sponsors": [
+    {
+      "name": "Clark",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Marcia Morey",
+      "politician_id": "79a8f85e-c217-48d5-9909-1e9248cadd39",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Pricey Harrison",
+      "politician_id": "e1c90a85-67db-4a9a-baf0-135cb2aa9d89",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    },
+    {
+      "name": "Shelly Willingham",
+      "politician_id": "8cad6813-2d2a-4c22-b5f5-70f7f5f63812",
+      "role": "prime",
+      "version": "as filed, printed on the bill"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 55",
+    "fetched_at": "2026-12-26T23:18:14.000Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/NC-HB-86-2019.amended.txt",
+      "sha256": "21c1da79a95b0c4873e9c3158d44a8137331b1847d37a280f482f684ec3ccd3b"
+    }
+  }
+}

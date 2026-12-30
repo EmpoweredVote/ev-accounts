@@ -1,0 +1,153 @@
+{
+  "politician_id": "077871b4-ee18-584a-96ec-a25ead63dcfc",
+  "findings": [
+    {
+      "id": "1b690f8cd803a691a98c5481ea282487306b80ab32d4b10ed54b7e0a2cd11bbb",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/house-committee-tightens-rules-for-vote-by-mail-applications-backs-off-greater-restrictions",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "passage": "It is time to require that all voters provide proof of identification, whether they vote in person or by absentee mail",
+      "note": "As a county clerk, backed Indiana House Bill 1334 in February 2023, which asks for an ID number or a copy of an ID to vote by mail. Their words: \"It is time to require that all voters provide proof of identification, whether they vote in person or by absentee mail\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/aadc8b0bdbf53c3138e2522b5d9baaa1eca0684fff335e0eb68547b413c5db71",
+          "sha256": "aadc8b0bdbf53c3138e2522b5d9baaa1eca0684fff335e0eb68547b413c5db71"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Indiana mayors council members county officials sheriffs Biden legitimately won 2020 election",
+        "search: Indiana county commissioners council resolution letter lawsuit 2020 election result canvass",
+        "search: Indiana local candidates voter guide questionnaire 2020 election Biden legitimate",
+        "search: Amy Rolfes St. Joseph County Indiana \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Amy Rolfes St. Joseph County Indiana \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election",
+        "search: Amy Rolfes clerk St. Joseph County election integrity 2020 election Trump Biden said",
+        "opened by script: https://abc57.com/news/local-clerk-discusses-election-security",
+        "opened by script: https://thefederalist.com/2024/02/16/former-teacher-amy-rolfes-shows-how-normies-can-help-make-their-local-elections-more-secure/",
+        "opened by script: https://news.yahoo.com/cleary-vs-rolfes-no-incumbent-091828477.html?fr=sycsrp_catchall",
+        "opened by script: https://www.wvpe.org/2023-10-23/early-voting-supervisors-replaced-after-clerk-takes-issue-with-longstanding-practices"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:47:37.018Z",
+      "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: St. Joseph County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commissioner sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Amy Rolfes\" St. Joseph County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Amy Rolfes\" St. Joseph County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amy Rolfes\" St. Joseph County Circuit Court Clerk Indiana campaign website issues abortion life reproductive rights; \"Amy Rolfes\" St. Joseph County Circuit Court Clerk Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Amy Rolfes\" St. Joseph County Circuit Court Clerk Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 6 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amy Rolfes\" St. Joseph County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Rolfes\" St. Joseph County Indiana candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Amy Rolfes St. Joseph County Indiana circuit court clerk candidate questionnaire health care insurance\": finished",
+        "17 pages listed, 6 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:31:38Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

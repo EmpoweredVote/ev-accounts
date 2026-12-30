@@ -29,6 +29,17 @@ describe('turns', () => {
   });
 });
 
+describe('turns: names the Record prints with a small letter', () => {
+  // Until 2026-12-26 these labels were not seen: the member had no turn at all, and the words were
+  // counted as the member who spoke before.
+  it.each(['McCONNELL', 'McCLELLAN', 'DelBENE', 'LaMALFA', 'DeLAURO', 'MacARTHUR'])('opens a turn at Mr. %s', (label) => {
+    const t = turns(`\n  Mr. PADILLA. Mr. President, first.\n  Mr. ${label}. Mr. President, second.\n`);
+    expect(t.map((x) => x.surname)).toEqual(['PADILLA', label.toUpperCase()]);
+    expect(t[0].body).not.toContain('second');
+    expect(turnsBy(`\n  Mr. ${label}. Mr. President, asylum.\n`, label)).toHaveLength(1);
+  });
+});
+
 describe('turnsBy', () => {
   it('returns only the named member and flags the axis', () => {
     const t = turnsBy(RECORD, 'PADILLA');

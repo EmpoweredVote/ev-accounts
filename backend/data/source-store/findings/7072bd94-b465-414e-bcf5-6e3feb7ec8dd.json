@@ -228,6 +228,832 @@
         "fetched_at": "2026-11-01T01:44:36.624Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "87abaddc8c394071f014c5a1b1a5aa6ace6c589b7253aafa6217c5c9ab522c36",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H636/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-636-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cd07b21f3c4b3df10c580dd4aeaac8a1ce7fc6ec76c9f7a01e424b3bccee878a",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H685/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-685-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H636 (2019). People could register and vote on election day by swearing an oath and showing proof of where they live. Photo ID is one choice, but a utility bill or bank statement is accepted instead, so photo ID is not required. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bil",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2422f0c06ae980fa60c4704f4ec86b6dbc00c015ed6ffeee0edb165cc2eefaee",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H2940",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2940-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-2940-2013 (LegiScan sponsor list): Involving hydraulic fracturing.",
+      "subjects": [
+        "Makes gas suppliers report the fluids used in extracting their gas",
+        "Makes gas suppliers certify that fracking met federal injection well rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-2940-2013.introduced.txt",
+          "sha256": "ecf2da38477a2f2b908fd0f5f6c5a5256fb31596c42202e83ab9e4ae2c1104bb"
+        }
+      }
+    },
+    {
+      "id": "fa57b42c1af2bb9005af53cf3f65bb19775ded7d9f9dc1b24692e0912e16f9f6",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H707",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-707-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-707-2013 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-707-2013.introduced.txt",
+          "sha256": "3694cac438d909ad45c58bc8f478fc835cc80c2650d0ea6254520e28db38a3cc"
+        }
+      }
+    },
+    {
+      "id": "f22d0d70f51c5263dd659918581c9b2aa4cfb878903f1b7af298279438b73914",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H659",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-659-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-659-2015 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, disposing of or treating fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-659-2015.introduced.txt",
+          "sha256": "a1f2e6dbb06547853b3bc1b83d5d16320b3e2915171384a394cdb58504368b88"
+        }
+      }
+    },
+    {
+      "id": "8ba82197581b943d781793a337502f4346d8ff0eb45e2b7dc9de8f2dcf688177",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H677",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-677-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-677-2015 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells connected with fracking",
+        "Bans using toxic chemicals to extract natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-677-2015.introduced.txt",
+          "sha256": "a1c6847c914139843b6a9943f365d8af8cfa7ddc3992e00a02cdfaf5784d7b19"
+        }
+      }
+    },
+    {
+      "id": "d5d1ded98776b72fe2eb931fb760adfcc447db07a229dfa999050e068ef0eac8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H740",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-740-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-740-2015 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Permanently bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-740-2015.introduced.txt",
+          "sha256": "29b472db34345f10e3a2e123f660a14d2507c9b83dd17468dcb605b72581f88e"
+        }
+      }
+    },
+    {
+      "id": "148210fdee664f46c8885f7e9cbbd6c2c79bbf68624e19fa40187f7759b15320",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/S1781",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1781-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-1781-2015 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-1781-2015.introduced.txt",
+          "sha256": "b10ce64919c8c803093a41654138b278406a823384a47a48118e4857e3bbf2b1"
+        }
+      }
+    },
+    {
+      "id": "9d70bc556cd92eb59d2d35cce0d726013dcf3390b7dd66cd5146fd78833c7362",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/S450",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-S-450-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-450-2015 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, treating or disposing of fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-450-2015.introduced.txt",
+          "sha256": "fa5de1a8d98bef85eba6c5dfa7863e5f7a2d1680d4db5ebe510bd86fb99f7c47"
+        }
+      }
+    },
+    {
+      "id": "43ff10cb0fde531202bd2c7c08f2599f4e9398709d9a3ecb5a47faebd2cb32e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H2125",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2125-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-2125-2017 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells connected with fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:10:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-2125-2017.introduced.txt",
+          "sha256": "eaa6b3e0e7b2cb3c59fef27bc61a4cae8fcff9baef42e0ebf1bc129fc2d024ac"
+        }
+      }
+    },
+    {
+      "id": "fcb1e57910073b5302c2676d79cfbdb54f2cf1c02027ca213e0f863319c5a8f8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H461",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-461-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-461-2017 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-461-2017.introduced.txt",
+          "sha256": "92c4ab01ab92ee9235df020016afcf03c647194b471b1360cb3250a58e62e0b3"
+        }
+      }
+    },
+    {
+      "id": "74f800fb1f7ead57be9afaaa64caa302f57c58f23e90ccb934ab182ea3960a4b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H785",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-785-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-785-2019 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-785-2019.introduced.txt",
+          "sha256": "32d3e9c7b8b92a907297631706b8657656cdd26a1b4c02e31c058c58f95f3dda"
+        }
+      }
+    },
+    {
+      "id": "360511bc53d012f1f5ef833e1ede755a87aed2abb304e537dfe656040d36bd86",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H851",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-851-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-851-2019 (LegiScan sponsor list): To protect our drinking water from hydraulic fracturing.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-851-2019.introduced.txt",
+          "sha256": "ece7139fe937179a96325129a2c07ccd739285400110882a4cfd823a99159350"
+        }
+      }
+    },
+    {
+      "id": "7b530329e853cfe2fbb5c6d68b05fc85d844874bb50744cb582b77f2908caeda",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S456",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-456-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-456-2019 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:15:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-456-2019.introduced.txt",
+          "sha256": "7cdcdec309c14c7fc11157f301fd925a930a643dbb538fcdf13da1b84d4e9499"
+        }
+      }
+    },
+    {
+      "id": "029dad8abd94f0de1a62f582e5cf26130d0b9f581c6ed8d3cf87d9a1c00f9d4c",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H921",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-H-921-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-921-2021 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-921-2021.introduced.txt",
+          "sha256": "ea76390675c01a9b60d58d2a7481f3723c128867710ae2a896b8507543379ef0"
+        }
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de802670abcb740200dfb99177d79df1f8a9f215b3ac729fdfc368b02faa5c07",
+      "kind": "record",
+      "url": "https://senatoreldridge.com/s/President-Biden-Letter-Climate-Action-pkcn.pdf",
+      "date": "2023-09-13",
+      "date_precision": "day",
+      "passage": "We urge you to stop approving fossil fuel projects, declare a climate emergency, and phase out fossil fuel production on all public lands and waters.",
+      "act": "signed",
+      "motion": "Letter of members of the Massachusetts Legislature to the President on climate action",
+      "note": "Signed as a member of the Massachusetts Legislature, one of 28 named at the end of the letter. It asks the President to stop approving fossil fuel projects and to phase out fossil fuel production on all public lands and waters; it also calls for an end to all new coal, oil and gas extraction.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9",
+          "sha256": "f2e0a4fdd3b14c6d71e1ba636abcff797a18c648e996600b8ba8556f00cc8bf9"
+        }
+      }
+    },
+    {
+      "id": "ea6dc8549151e5b9d2c1b046f775878db910099088c45067cb909370425835a9",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "Every person and student within the Commonwealth deserves access to a strong and diverse selection of books professionally curated and set by national standards, not dictated by ideology or politics,",
+      "note": "Quoted in Massachusetts Legislature press release on final passage of S.2696, as House Chair of the Joint Committee on Tourism, Arts and Cultural Development.",
+      "subjects": [
+        "school library books",
+        "public library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90d0852cd4dfe43d523939e56b872df2fde1f1d3e237238dc977f1bb4b3a82ce",
+      "kind": "own-words",
+      "url": "https://malegislature.gov/PressRoom/Detail?pressReleaseId=1471",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "By ensuring librarians are protected when performing their duties, the Legislature today does its job in protecting what we pioneered here — the ability to freely access books and information in an ever-expanding world.",
+      "note": "Quoted in Massachusetts Legislature press release on final passage of S.2696, about librarians and access to books.",
+      "subjects": [
+        "librarians",
+        "access to books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:17.405Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d97501a4de93905bd8a16aee097b378ffbac5f43d4643968f7e91b7dc232c395",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/H933.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-933-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 933 (2013): Relative to access to health insurance for human service providers and their employees",
+      "subjects": [
+        "let people who work for private human service providers join a public employee insurance program"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bc68b125bfc1e44cb815accb98fda6baa544c2c65f41758bf814f86d983ce935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H1033.pdf",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1033-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1033 (2015): Establishing a public health insurance option",
+      "subjects": [
+        "offer a public health insurance plan that people can choose, sold next to private plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fe59f853fd3420ab840fc3de1c639c916e650a11e4bcbe94cd7c4c5f9474022",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H964.pdf",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-964-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 964 (2015): To preserve affordable health coverage for Massachusetts residents",
+      "subjects": [
+        "limit what people with low incomes pay for insurance bought through the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbee145c55d1abc488d8021d9603093e8b8a93ea40aa656752c6c17fee3e0fc4",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H2987.pdf",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2987-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 2987 (2017): An Act establishing improved Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2d5fc69189d1c5ba2da5b611d41aef5b0c81e8520bb566ae243693c3d1d1e623",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H1194.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1194-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1194 (2019): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e2417d5c836504e46eec2c9fb2173ee0bf5cd8fdfb59d09a17ac77f5fc956997",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H1126.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1126-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1126 (2019): An Act to ensure affordable health connector coverage",
+      "subjects": [
+        "give people with lower incomes some plans with no premium and more help with costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7e1b77efd1e5362f94c20cd8bb18773423d6adab31565c5b6696fab66dde0ac",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S683.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-683-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 683 (2019): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddcd7d362b68b8c0807fb573cfcd15182fac46b77957b0fd97ee98f8d8c0af1b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H1267.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1267-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1267 (2021): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "743c737f9c8a341c2591b8cde71e2d41f8d9d6e96f2ae224090a7f61e1e3f93a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H1239.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1239-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1239 (2023): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8979f2f63a95d937ee7e0e8e92ad45c036000a7a052684c70784cc85a80d1ef",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H1405.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1405-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1405 (2025): An Act establishing Medicare for All in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -305,6 +1131,63 @@
       "found": 1,
       "at": "2026-11-01T01:44:36.624Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sean Garballey\" Massachusetts state representative OR senator asylum seekers border immigration: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sean Garballey Representative Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 1 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:31:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sean Garballey\" Massachusetts state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sean Garballey\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.mass.gov/news/governor-healey-signs-freedom-to-read-law-keeping-book-bans-out-of-massachusetts-schools-and-libraries (NOT OPENED not readable)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

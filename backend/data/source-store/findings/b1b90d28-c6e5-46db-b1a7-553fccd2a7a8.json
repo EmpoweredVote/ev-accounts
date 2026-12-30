@@ -1,0 +1,564 @@
+{
+  "politician_id": "b1b90d28-c6e5-46db-b1a7-553fccd2a7a8",
+  "findings": [
+    {
+      "id": "84423e8f07e7eec26ff1f88217785b1148959bdbaa3502a10098038b33ffd4a8",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6530/Overview",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-291-2019",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2019-04-23: yea (tally 28–13); census gate: none.",
+      "subjects": [
+        "court orders to remove guns from a person at high risk of harm",
+        "ban on devices that make semiautomatic guns fire like machine guns",
+        "misdemeanor for negligent firearm storage within a child's reach",
+        "0.08 alcohol limit for possessing a firearm"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB291_EN.pdf; sha256 3e9fbf1a398d8151453871be9b15b8d080bdde6b592b69a9831ee11e471b6474); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-291-2019.enrolled.pdf",
+          "sha256": "3e9fbf1a398d8151453871be9b15b8d080bdde6b592b69a9831ee11e471b6474"
+        }
+      }
+    },
+    {
+      "id": "858fe7118045d377988595ea6bfffc0d0cb17a354670e89493487dbe73c96019",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7778/Overview",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-286-2021",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2021-04-20: yea (tally 26–16); census gate: none.",
+      "subjects": [
+        "ban on unserialized firearms and ghost-gun parts",
+        "no possessing, buying or selling unfinished frames or receivers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/81st2021/Bills/AB/AB286_EN.pdf; sha256 34c6c37d215c10bdeccede592f7663b0e242ffb9b6879fc68e230eee1614a6a2); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-286-2021.enrolled.pdf",
+          "sha256": "34c6c37d215c10bdeccede592f7663b0e242ffb9b6879fc68e230eee1614a6a2"
+        }
+      }
+    },
+    {
+      "id": "d34d748abb369f536583c8da5437d03f9d92e63b19a02d98f7bacab3bad59feb",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4854/Overview",
+      "date": "2017-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-118-2017",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2017-04-17: yea (tally 34–4); census gate: none.",
+      "subjects": [
+        "concealed carry permit for ages 18 to 20 who serve or served honorably in the military",
+        "deny or revoke permit for under-21 with other-than-honorable discharge"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/79th2017/Bills/AB/AB118_EN.pdf; sha256 a8451094b9788516205e83a5672de4dc49e948bc5da12621ec3f8f5b156c52a7); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-118-2017.enrolled.pdf",
+          "sha256": "a8451094b9788516205e83a5672de4dc49e948bc5da12621ec3f8f5b156c52a7"
+        }
+      }
+    },
+    {
+      "id": "64a18a2ee098cd176c7d224a3ffc69ec121b5ae827718f8d25d26d203ad9b2cc",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4923/Overview",
+      "date": "2017-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-124-2017",
+      "act": "yea",
+      "motion": "House Assembly final passage (3rd Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (3rd Reprint) passed, 2017-06-03: yea (tally 28–9); census gate: none.",
+      "subjects": [
+        "surrender or sell guns under extended domestic-violence protection order",
+        "firearm ban after domestic-violence stalking conviction",
+        "category B felony for violating a gun-surrender order"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Enrolled, official copy, https://archive.leg.state.nv.us/Session/79th2017/Bills/SB/SB124_EN.pdf; sha256 c3c5b2c91814bdc14c6337f87964cf51ca0114eda4506492b2d1225f41be1a93); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-SB-124-2017.enrolled.pdf",
+          "sha256": "c3c5b2c91814bdc14c6337f87964cf51ca0114eda4506492b2d1225f41be1a93"
+        }
+      }
+    },
+    {
+      "id": "bcd9825f92f05efdf95a29c7052256b23a58ff2eb0b9b11956050963fe3c2bdb",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6229/Overview",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-153-2019",
+      "act": "yea",
+      "motion": "House Assembly final passage (1st Reprint) passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV House, House Assembly final passage (1st Reprint) passed, 2019-04-23: yea (tally 32–9); census gate: none.",
+      "subjects": [
+        "misdemeanor for negligent firearm storage within a child's reach"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Nevada) (gun-policy Stage 5, Nevada); operative text read by a Sonnet fill agent from the official Nevada text (Reprint 1, official copy, https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB153_R1.pdf; sha256 3273ff4ac16bf78243a4bcf828d79e88887a4547792f6fa38247878be4bad71f); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-21T02:22:49.999198Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NV-AB-153-2019.reprint1.pdf",
+          "sha256": "3273ff4ac16bf78243a4bcf828d79e88887a4547792f6fa38247878be4bad71f"
+        }
+      }
+    },
+    {
+      "id": "ca026fa0a2b9e204c229eb10e3a41fe30032d9ace5958158db823eb6877e93fa",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/where-do-the-candidates-in-northern-nevadas-2nd-congressional-district-stand-on-the-issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Every eligible American has the right to vote and nothing should come between that right and the opportunity to exercise that right",
+      "instrument_id": "US-HR-7296-2026",
+      "note": "Written answer. Answered \"No\" to whether Congress should pass the SAVE America Act.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8ef8c0436d247aa82afb53a0824792afe7705c7a1517aba926edecc539d1a95e",
+          "sha256": "8ef8c0436d247aa82afb53a0824792afe7705c7a1517aba926edecc539d1a95e"
+        }
+      }
+    },
+    {
+      "id": "78b2ee6d5d18126dd13bc1e659224fb668717688b881f3493912739d80b76214",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=314",
+      "date": "2017-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-159-2017",
+      "act": "yea",
+      "motion": "AssemblyAssembly Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NV House, AssemblyAssembly Final Passage, 2017-05-26: yea (tally 26–15); census gate: none.",
+      "subjects": [
+        "Bans fracking statewide, while permits already issued stay valid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NV-AB-159-2017.introduced.txt",
+          "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
+        }
+      }
+    },
+    {
+      "id": "d4dee5b28e6e9015b5ce21c0b515aca775c797a4ed0f019105fbebff0f64969c",
+      "kind": "own-words",
+      "url": "https://nevadasagebrush.com/2026/11/03/students-voice-affordability-and-employment-concerns-in-town-hall/",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People, especially my opponent, want to make you believe that you can’t have secure borders and humane immigration enforcement at the same time,",
+      "note": "Said at a campus town hall before the November 2026 election, as quoted in a student newspaper. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c8c63861733eb51194a4d0f38c1994ba9a82ea2695434385577bc77f99073ca",
+          "sha256": "9c8c63861733eb51194a4d0f38c1994ba9a82ea2695434385577bc77f99073ca"
+        }
+      }
+    },
+    {
+      "id": "d2e1cf67774a095277452ea8997028c2555e77820f140f22caa62e842ac527fd",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 374 (2017): Requires the Department of Health and Human Services, if authorized by federal law, to establish a health care plan within Medicaid for purchase by persons who ",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "236e6dc707d01be5160df4f559e097dafd01be916906a27317aa3fd7baa77590",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-05-30: yea (tally 27–13).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "58072a801214a7367763f64ad8e90541782dc2021da5f3392de41c98432a111c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AJR 9 (2017): Urges Congress not to repeal the Patient Protection and Affordable Care Act or its most important provisions. (BDR R-1084)",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "bf2cbdd2ba6207009b0325a684da990f4369b2140aac2aa71d463ee9efb9d62f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-04-25: yea (tally 27–15).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "8cf66baeb4c141dde98195f007e202cebbe5bac2f61e01b144d148fcc27e099e",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Overview",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 420 (2021): Revises provisions relating to health insurance. (BDR 57-251)",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "41ec852dc4ee110ea83777a4fc006d812049ab980636bdc000eb825149a508f2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "yea",
+      "motion": "Assembly: Final Passage, 3rd Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly: Final Passage, 3rd Reprint (Final Passage), 2021-05-30: yea (tally 26–15).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Teresa Benitez-Thompson\" Nevada Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 5,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Teresa Benitez-Thompson\" Nevada Congress campaign website issues abortion life reproductive rights; \"Teresa Benitez-Thompson\" Nevada Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Teresa Benitez-Thompson\" Nevada Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 7 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 13 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Teresa Benitez-Thompson\" Nevada Congress oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Teresa Benitez-Thompson\" Nevada Congress official campaign website issues priorities",
+        "search: \"Teresa Benitez-Thompson\" Nevada Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Teresa Benitez-Thompson\" Nevada Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://thenevadaindependent.com/article/where-do-the-candidates-in-northern-nevadas-2nd-congressional-district-stand-on-the-issues",
+        "https://thenevadaindependent.com/article/lawmaker-social-worker-pageant-queen-is-congress-next-for-teresa-benitez-thompson",
+        "https://www.fox5vegas.com/2026/11/05/benitez-thompson-makes-history-now-real-work-begins/",
+        "https://www.kunr.org/local-stories/2026-03-24/meet-teresa-benitez-thompson-democratic-candidate-for-nevadas-cd2",
+        "https://www.thefallonpost.org/article/9839,benitez-thompson-on-the-record",
+        "https://www.boldpac.com/candidates/teresa-benitez-thompson",
+        "https://www.givegreen.com/candidates/teresa-benitez-thompson",
+        "https://www.localcandidates.org/politicians/teresa-benitez-thompson",
+        "https://thenevadaindependent.com/es/article/cuales-son-las-posturas-de-los-candidatos-al-2-o-distrito-congresional-del-norte-de-nevada-en-temas-clave",
+        "https://bluevoterguide.org/district/NV/Nevada_District_2/36087/651",
+        "https://bluevoterguide.org/es/NV/candidate_Teresa_Benitez-Thompson/54089",
+        "https://ballotpedia.org/Teresa_Benitez-Thompson"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Teresa Benitez-Thompson Nevada U.S. representative campaign website issues abortion; Teresa Benitez-Thompson Nevada candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Teresa Benitez-Thompson of Nevada said about abortion?); 19 pages listed or crawled, 13 opened, 4 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.858Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Teresa Benitez-Thompson\" Nevada Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.131Z",
+      "by": "source-collector"
+    }
+  ]
+}

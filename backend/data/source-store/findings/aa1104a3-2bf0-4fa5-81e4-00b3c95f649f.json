@@ -1090,7 +1090,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:54:42.298Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
       }
     },
     {
@@ -1156,6 +1160,382 @@
         "fetched_at": "2026-12-03T23:54:42.298Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "16ceb1eb15211aeedbcae9270135f52765fce466d7d063972bc96c30f732fc65",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4495&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4495-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-4495-2021 (Open States sponsor list): Energy; a resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress..",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:49:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-HF-4495-2021.introduced.txt",
+          "sha256": "c59f0e01f1a663d12e51ba85d00959c308f43c946231030a25f8d19f49146ae8"
+        }
+      }
+    },
+    {
+      "id": "435a3c8b0591ac8f73ccdd843f19bc3607ff83ac9f8222f19fc0789c20d77e0a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-809-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 809",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 809, 2017-04-24: yea (tally 77–54); census gate: none.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "36d3bcb91b8936d371bd9ac909e7f3f76537e0df0771e7c84f46876f8bfeaef5",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-812-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 812",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 812, 2017-04-24: yea (tally 79–53); census gate: none.",
+      "subjects": [
+        "clinic licensing standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b28ce276ba49aa1ed11b7b87c222b2b66cfc7cdc795d60127deb99e612bf8f0c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0271&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-271-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-271-2019 (Open States sponsor list): Abortion prohibited when a fetal heartbeat is detected with certain exceptions, and penalties provided..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-271-2019/MN-HF-271-2019.introduced.txt",
+          "sha256": "0ea4c1bea86663fae5463a6b29249947982bc9ceee9a484ad8af1492305a5f14"
+        }
+      }
+    },
+    {
+      "id": "f0f3a84cfeb1d13371ab12706015f0244604f410158f33a3da1c442e7383604e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4524&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4524-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-4524-2017 (Open States sponsor list): Abortions prohibited when a fetal heartbeat is detected..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-4524-2017/MN-HF-4524-2017.introduced.txt",
+          "sha256": "b4c63b54b7351c9bda8f2eb7915a137883a44cdcba0b30991494aa707f50683e"
+        }
+      }
+    },
+    {
+      "id": "86ef15f1f9d0e82e9ec5c158d6847daf8caf3ef7306eb4486a3c1b7e916c9040",
+      "kind": "record",
+      "url": "http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Considering the totality of the circumstances, we believe that Minnesota Secretary of State Steve Simon knowingly and deliberately conducted an illegal election by virtue of his manipulation of the law.",
+      "act": "signed",
+      "motion": "Signed: letter of Minnesota legislators to the Attorney General of Texas, December 10, 2020",
+      "note": "Letter of 15 Minnesota legislators to the Attorney General of Texas, who had asked the Supreme Court to set aside four states' results. The live page is gone; this is a saved copy. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e5528cbf4a7a76cdeefb5b1eff10c20022db88b0a60079c4a3b3e5401513961e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Passage, 2018-05-10: yea (tally 79–48); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "da91a6fb300fe79d8663250e3a1515af80383eb3ac41eeab92d8e089d1b97be0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15455/47567",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This coupled with Biden’s refusal to allow domestic production of fossil fuels, we are seeing prices climb to levels never seen before.",
+      "note": "Their legislative update on the Minnesota House site about gas prices, as state representative.",
+      "subjects": [
+        "domestic fossil fuel production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9aa73f4325e308d51acab3a2a54c0f3705243ce06b11fc6631adffd7ebf3a85f",
+          "sha256": "9aa73f4325e308d51acab3a2a54c0f3705243ce06b11fc6631adffd7ebf3a85f"
+        }
+      }
+    },
+    {
+      "id": "873969bb887e926f9c5af609d07009e05d2d70c38435336116e929bdc3e357b0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15455/47567",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The issue requires bold action, and even the billionaire who made his fortune on renewable energy, Musk, has called for Biden to turn on the taps.",
+      "note": "Their legislative update on the Minnesota House site about gas prices, as state representative.",
+      "subjects": [
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9aa73f4325e308d51acab3a2a54c0f3705243ce06b11fc6631adffd7ebf3a85f",
+          "sha256": "9aa73f4325e308d51acab3a2a54c0f3705243ce06b11fc6631adffd7ebf3a85f"
+        }
+      }
+    },
+    {
+      "id": "70fde3e0f5443bcf28d73b3de51e92476dab1e5bb2d6d6b9062ebc6871e37432",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "nay",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: nay (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62fb9f57abc36a54f390145782a7261fb9b03650053468c285457b68717615c0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-13",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-13: nay (tally 78–53).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8920fc6aa5bdabdd76120b34448599e3bf51fdecd24fd9240e355868172eefcd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-30: nay (tally 74–57).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "929e89bdbf3ac10b9b5b0e02a9b11304dbbfc51d2b52a88af0ad13f9b3b75a84",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1528&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1528-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1528 (2021): Education savings account created as student learning option, and money appropriated.",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc361ec52232583e98ca95a5d3e0f76f5474fd1de2ffc63aca8c0b8debd4a045",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4692&ssn=0&y=2022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4692-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 4692 (2022): K-12 scholarship funding donation tax credit provided.",
+      "subjects": [
+        "give a tax credit to donors who pay for private school scholarships, for families earning up to twice the income limit for reduced-price sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1183,6 +1563,65 @@
       "found": 4,
       "at": "2026-12-03T23:54:42.298Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Calvin Bahr\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://web.archive.org/web/20201214162240id_/https://www.house.leg.state.mn.us/goppdf//74f1f8d2-100a-441e-94ec-aaae0f55f403.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Calvin Bahr\" Minnesota state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/46045/race/12109/election/981"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Calvin Bahr\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46045/race/34338/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46045/race/12109/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46045/race/12284/election/801 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

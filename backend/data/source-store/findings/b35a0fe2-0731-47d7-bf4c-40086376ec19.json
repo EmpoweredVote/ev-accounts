@@ -96,7 +96,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T15:01:28.365Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39",
+          "sha256": "cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39"
+        }
       }
     },
     {
@@ -380,6 +384,828 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "4771eb38403ec2a2fbefb8810e82ba70f7926b810dcaf9b03cad3859da2ba12d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-116-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-12",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2026-05-12): HR 116 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "deacd40c54a0fd01328384c03981bb13e73a00415df7121a2c7eee10d4e0dab2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-07-10",
+      "note": "prime sponsor of US-HJRES-104-2025 (introduced 2025-07-10): HJRES 104 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "4a5375cd65567c57740533d79cd713e164f7a5237e936ce7c9d15a728e7c6645",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10529",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-10529-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-05",
+      "note": "co sponsor of US-HR-10529-2026 (cosponsor 2026-10-05): HR 10529 (119th Congress): A River Runs Through It Act.",
+      "subjects": [
+        "Withdraws backcountry areas from mineral leasing",
+        "Withdraws conservation management areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-10529-2026.introduced.txt",
+          "sha256": "adbbdb384dc456426a4c81d686b919a81f60276df075407a8cb691157ce52fe9"
+        }
+      }
+    },
+    {
+      "id": "6fa19388e059e901bad30bdc6391c8d7d9baea0f815389c854faa97da3af563b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/931",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-931-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-04",
+      "note": "prime sponsor of US-HR-931-2025 (introduced 2025-02-04): HR 931 (119th Congress): To allow certain Federal minerals to be mined consistent with the Bull Mountains Mining Plan Modification, and for other purposes.",
+      "subjects": [
+        "Orders approval of one coal mine's plan to mine leased federal coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-931-2025.introduced.txt",
+          "sha256": "0d673b75450d3d840a59159de8f32f3af203f3808863d61807d48d42e214d65a"
+        }
+      }
+    },
+    {
+      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22880a60c2830778ae36d731d88bc23253650f749a0401e3528cdd3410c897ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-13",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-05-13): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "f0f5f16dfc4cf67573bbc81451f3822b9358dee5d233a030be516bd50fe7fce6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3034",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3034-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3034-2025 (cosponsor 2025-05-07): HR 3034 (119th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3034-2025.introduced.txt",
+          "sha256": "4032e3218716ea351f6824175aa9a52b5dfc89601ab34a31ab94e366357d9b81"
+        }
+      }
+    },
+    {
+      "id": "9e5e9132e916ad25e7810d87865a1cf8f6781e0140ccf2c85c9cf736799c673a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-14",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2025-01-14): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "b836e884d06b5658344a2107a4aee88cbe9135b701e460113fe8eb381eecb964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-21",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-01-21): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
+    },
+    {
+      "id": "f04e7cbfbfc514a447d7e38ff98937a4ba57fc320cdd7030de9491956bf0e8d5",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support an all-of-the-above energy approach, but fossil fuels are an abundant and cost-efficient energy source.",
+      "note": "Issues page on Representative Downing's House site, about fossil fuels and coal, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39",
+          "sha256": "cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39"
+        }
+      }
+    },
+    {
+      "id": "a63fd0ec0b8636acfa17c7614053ff42b75df2a27101c6004629dea1b538220e",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As a former Montana Land Board Commissioner, I supported access for oil and gas exploration. Last Congress, House Republicans passed the Lower Energy Costs Act to prevent a ban on fracking, streamline the permitting process, and lift LNG export restrictions, which Senate Democrats blocked. I am working to bring similar legislation forward to reduce energy costs in the 119th Congress.",
+      "note": "Issues page on Representative Downing's House site, about oil and gas access, fracking and permitting, as U.S. Representative.",
+      "subjects": [
+        "oil and gas exploration",
+        "fracking",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39",
+          "sha256": "cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39"
+        }
+      }
+    },
+    {
+      "id": "0988218847fb2f692b021ad1778ec22e45188464001677bf476b7c59a8414d95",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I have also joined Montana’s Congressional delegation in signing letters to the Trump Administration to urge reversals of disastrous Biden-era policies like the EPA’s MATS rule which would provide regulatory relief for Colstrip.",
+      "note": "Issues page on Representative Downing's House site, about a federal rule affecting a coal plant, as U.S. Representative.",
+      "subjects": [
+        "coal",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39",
+          "sha256": "cb6544c1603f43fbaaed6ec1f8480e18b9f71eb90dba21dbee89120ea6743d39"
+        }
+      }
+    },
+    {
+      "id": "56813b90be20d215a25e16fd0aeb191e19eb633b936141c197eb78e281aaf45e",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/media/in-the-news/interview-rep-troy-downings-journey-businessman-veteran-and-son-single-mom",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We all want clean air, clean water, green horizons, but we have to be reasonable about whether that is making it either economically infeasible or impossible to run traditional fossil fuel energy.",
+      "note": "Interview quoted in The Reporter on EPA rules, permitting and fossil fuel energy, as U.S. Representative.",
+      "subjects": [
+        "fossil fuels",
+        "EPA regulations",
+        "permitting"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b194ccc25562863d8780822ce275298f50c7d725122d678230080391c53e5b65",
+          "sha256": "b194ccc25562863d8780822ce275298f50c7d725122d678230080391c53e5b65"
+        }
+      }
+    },
+    {
+      "id": "4f7c4b0f55e60a1b5a003941f1848c5ce0e814f64c24ccf77db6e7a05be6fba0",
+      "kind": "own-words",
+      "url": "https://www.ktvh.com/replacing-rosendale/troy-downing-republican-candidate-for-montanas-eastern-u-s-house-seat",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Those traditional things are still big issues that are not just integral to the Montana economy, not just integral to the 2nd Congressional District, but integral to these United States of America, because that is a national security issue",
+      "note": "KTVH interview on continued oil, gas and coal production, as candidate for U.S. House.",
+      "subjects": [
+        "oil, gas and coal production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/efc57508f159609d11a7dd1a193c56c8030c7a1dd555f7ac8fbb3d0b2c591475",
+          "sha256": "efc57508f159609d11a7dd1a193c56c8030c7a1dd555f7ac8fbb3d0b2c591475"
+        }
+      }
+    },
+    {
+      "id": "c17016058e5e754829d8d7e8d68b8b23b6ab93e78226f55c3e129eb702cde9a3",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/media/in-the-news/exclusive-inside-rep-troy-downings-plan-unleash-american-coal",
+      "date": "2025-07-22",
+      "date_precision": "day",
+      "passage": "H.J. Res. 104 ensures we have access to the Beautiful, Clean Coal we need to grow for years to come.",
+      "note": "Quoted in Washington Reporter, posted on Downing's House site, about their resolution on Powder River Basin coal leasing, as a representative.",
+      "subjects": [
+        "coal leasing",
+        "Powder River Basin"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c3b0f5405c35dfce57acbe1b320adec8aacc80edd4f2bcb6ada88ee4db1cbf19",
+          "sha256": "c3b0f5405c35dfce57acbe1b320adec8aacc80edd4f2bcb6ada88ee4db1cbf19"
+        }
+      }
+    },
+    {
+      "id": "747de08c0a04c6502ba296fa56e8a484420d1415858020816889757f02659a33",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/media/press-releases/downing-daines-bill-unlock-montana-mining-signed-law-president-trump",
+      "date": "2025-12",
+      "date_precision": "month",
+      "passage": "With the signing of my bill to permanently roll back burdensome restrictions on coal leasing for the nation’s largest deposit, we aren’t just meeting the demands of today, we’re ensuring that we can power our country’s future.",
+      "note": "Downing's House office press release on the signed Miles City coal leasing bill, as a representative.",
+      "subjects": [
+        "coal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/684b2b7b69bcf71dae2411107e25a95887629c2bf0b0090a04354be126192670",
+          "sha256": "684b2b7b69bcf71dae2411107e25a95887629c2bf0b0090a04354be126192670"
+        }
+      }
+    },
+    {
+      "id": "dacf496bbf75b21003df7ef2e2eac723a5f234b79b50d3a57afe73bb9126fa76",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/media/press-releases/downing-bill-reverse-biden-era-miles-city-rmpa-passes-house",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "passage": "The Biden Administration’s outright ban on coal leasing in the Powder River Basin is an intolerable threat to domestic energy production, U.S. national security, and the prosperity of the communities I represent, ”",
+      "note": "Downing's House office press release on House passage of their coal leasing resolution, as a representative.",
+      "subjects": [
+        "coal leasing",
+        "Powder River Basin"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/95b47e0b55b51c69e64f097b04a098c1250c2ade490f50f537ed8afc0cfb0668",
+          "sha256": "95b47e0b55b51c69e64f097b04a098c1250c2ade490f50f537ed8afc0cfb0668"
+        }
+      }
+    },
+    {
+      "id": "4e35da9c8fdc546f934d0e74dde25c63ffb5745e4a6c69a7efe737f53d8a15d0",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I support an all-of-the-above energy approach, but fossil fuels are an abundant and cost-efficient energy source.",
+      "note": "Downing's House office site, Energy issues page, as a representative.",
+      "subjects": [
+        "fossil fuels",
+        "all of the above"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5a8b138a744e988f67a5d1edec7b04711ab1173fef26655b3360d8600831831c",
+          "sha256": "5a8b138a744e988f67a5d1edec7b04711ab1173fef26655b3360d8600831831c"
+        }
+      }
+    },
+    {
+      "id": "0684aa1aa0d2cc9b22d6b85d35e3f60f119ce38185089118b91f1090f635b062",
+      "kind": "own-words",
+      "url": "https://downing.house.gov/issues/energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "As a former Montana Land Board Commissioner, I supported access for oil and gas exploration.",
+      "note": "Downing's House office site, Energy issues page, as a representative.",
+      "subjects": [
+        "oil and gas exploration"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5a8b138a744e988f67a5d1edec7b04711ab1173fef26655b3360d8600831831c",
+          "sha256": "5a8b138a744e988f67a5d1edec7b04711ab1173fef26655b3360d8600831831c"
+        }
+      }
+    },
+    {
+      "id": "50535faf6725149509440d7dec9364ec884fb0a4c0c154da45c86de2d52852c7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ad7cc2f673b9f221b69fb143fd7750d4a09b35e192b8ed7fa3a7207977419dc8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -407,6 +1233,67 @@
       "found": 2,
       "at": "2026-10-30T15:01:28.365Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Troy Downing 2020 election Biden won OR stolen OR fraud",
+        "search: Troy Downing January 6 2021 electoral votes statement objection",
+        "search: Troy Downing auditor 2020 election integrity",
+        "opened: https://www.mtpr.org/post/troy-downing-2020-general-election-qa (nothing on presidential result)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book",
+        "web search: Troy Downing Montana congressman school library books explicit children statement \"Downing said\"",
+        "official site: https://downing.house.gov/, nothing on library books",
+        "official site: https://downing.house.gov/issues/education, nothing on library books",
+        "official site: https://downing.house.gov/media/press-releases, nothing on library books"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:37:20.267Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Troy Downing\" Montana Congress campaign website issues abortion life reproductive rights; \"Troy Downing\" Montana Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Troy Downing\" Montana Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 12 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Troy Downing\" Montana Congress oil gas coal drilling energy production: finished",
+        "9 pages listed, 9 opened, 0 would not open"
+      ],
+      "found": 10,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
     }
   ]
 }

@@ -101,6 +101,160 @@
           "sha256": "44aa84fd2022c4fe857f2ee2443a4cec6a4dd720f0590e9cdde0e487b9a44723"
         }
       }
+    },
+    {
+      "id": "5d10a0067c417cff233aaa515de49070c60b1c7884b9f534b186b1b8320d1477",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "yea",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: yea (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "0b0c2eae830a11a465438edb510d1d268b4a12004dc8288ef02602d3eae8db6e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "yea",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: yea (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "72b2d9a2b600e4cd78503996d788799751dbf870a283911065e53528fcfaed3e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1800",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1800-2025",
+      "act": "yea",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, FINAL PASSAGE, 2026-03-25: yea (tally 127–72).",
+      "subjects": [
+        "a bill to change the marriage law of Pennsylvania from one man and one woman to two individuals, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76d6abffce4f25eb7b91e103798b60bc0220ba783fda2cc7ac7b943d718c2c91",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2103",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2103-2025",
+      "act": "yea",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, FINAL PASSAGE, 2026-04-28: yea (tally 101–100).",
+      "subjects": [
+        "a bill to ban discrimination in Pennsylvania based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "23de75065010c8e42dc5ed2bdb2f99abce37fea81459f4343eac8a83c74ca32c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2103",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2103-2025",
+      "act": "yea",
+      "motion": "A2740",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, A2740, 2026-04-27: yea (tally 101–99).",
+      "subjects": [
+        "a bill to ban discrimination in Pennsylvania based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6924bc3cb7c3298e64e9cb3f8d70ce97e1abee38a220df98728da032d51051a1",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "yea",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: yea (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -182,6 +336,76 @@
       "found": 0,
       "at": "2026-10-30T23:58:31.193Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Inglis\" Pennsylvania state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Inglis\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"John Inglis\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"John Inglis\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John C. Inglis III Representative Pennsylvania 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:53:46.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Inglis\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Inglis\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/85853/race/12496/election/1228 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

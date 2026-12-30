@@ -1043,6 +1043,447 @@
           "sha256": "12668ccfa2e87dc92b09badc73c265547d5e8fab118ca86ab78f528d4f31c4ca"
         }
       }
+    },
+    {
+      "id": "d0f7e4b331f942cd41c0aaf373879e05579cedca5c8e5e6a2afab3a99712f39c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1300-1399/HB1350SG.pdf",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1350-2018",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage as Amended, 2018-03-06: yea (tally 50–1); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled oil and gas wells from 2018 to 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:55:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1350-2018.comm-sub.txt",
+          "sha256": "9e146acf7d18fdef74e4fbb6beb5800556d03034e74147967e08fdbeb8e1e64f"
+        }
+      }
+    },
+    {
+      "id": "23a171fb15dc3cebf4c8d88ff67f470f8f22cb97da1d8cc36336a9b63c3b0f5f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2800-2899/SB2858PS.pdf",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2858-2018",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2018-02-06: yea (tally 51–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the reduced severance tax on oil and gas from horizontally drilled wells to 2023"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-SB-2858-2018.introduced.txt",
+          "sha256": "e17adc6a03c4cc751b602b23b9ca3c4d9a8120a750ab2fd3a6adf4544949e7fb"
+        }
+      }
+    },
+    {
+      "id": "2630f294872f6a0b43c31b67d6fdd443d1a60d922690442ed2eebf7793f82171",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0300-0399/HB0383SG.pdf",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-383-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2023-03-02: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled wells to 2028"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-383-2023.introduced.txt",
+          "sha256": "84457d583b86dc992e70830a16cdc0493cb366ba3bf2f80b0a03ec18a4f2490a"
+        }
+      }
+    },
+    {
+      "id": "fe175973cde25d376d2bd94b4e218ab283fb59debc76a185d266ac953736a88d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage as Amended, 2024-04-16: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "c02328d842a37e124f8f99613af19f68ef911eb1053e2180717b6a4edaad5dfa",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-04-29: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "db100564353c81dc7eba60f665b6348e0149eaa913aefee502a0b2a8ed528ea2",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2800-2899/SB2858PS.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2858-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-SB-2858-2018 (Open States sponsor list): Oil and gas severance tax; extend repealer on reduced tax on production from horizontally drilled wells..",
+      "subjects": [
+        "extends the reduced severance tax on oil and gas from horizontally drilled wells to 2023"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-SB-2858-2018.introduced.txt",
+          "sha256": "e17adc6a03c4cc751b602b23b9ca3c4d9a8120a750ab2fd3a6adf4544949e7fb"
+        }
+      }
+    },
+    {
+      "id": "4361b0b52e7ef947f56ed3fc2b14dd11d9c5ad1ededd80b7eab0d6fa92c73eb5",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2400-2499/SB2427IN.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2427-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-SB-2427-2025 (Open States sponsor list): Onshore oil wells; require compliance with anchoring requirements to be determined by the State Oil and Gas Board..",
+      "subjects": [
+        "requires onshore wells to meet rig anchoring safety standards"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:58:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-SB-2427-2025.introduced.txt",
+          "sha256": "976d83eaad4c198f4e576849ba0d98758c21e20e1855b96ca7284eaae9dac88d"
+        }
+      }
+    },
+    {
+      "id": "28cfad22f049d790832608f5fe6a8e25079611c0580c313a4d29cdc319b1bf71",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1500-1599/HB1510SG.pdf",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1510-2018",
+      "act": "yea",
+      "motion": "H.B. 1510 passed as amended (third reading), YEAS AND NAYS",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, H.B. 1510 passed as amended (third reading), YEAS AND NAYS, 2018-03-06: yea (tally 35–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8def612f0a8401640d70152f5b063436b8b19f8cac26b91de618f66e95159b32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2100-2199/SB2116SG.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, Passage, 2019-02-13: yea (tally 34–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2116-2019/MS-SB-2116-2019.amended.txt",
+          "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
+        }
+      }
+    },
+    {
+      "id": "96f1700b1af45bbe36b97a293a8d6f178c4f38c1c6fbdfac4d964b7e92cb1b8d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-06-17",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, Passage as Amended, 2020-06-17: yea (tally 33–11); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "19938cbba9ef6fde995d71be3e7ca11eb8b48e1873bc271d0e63350f2b1a99b7",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0850036.pdf",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Mississippi Senate Bill 2114 (2026), a bill to make it a felony to enter Mississippi \"directly from a foreign nation at any location other than a lawful port of entry\"",
+      "note": "ACT: voted Yes in the Senate on Mississippi Senate Bill 2114 (2026), adopted 34 to 16. The text (https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2100-2199/SB2114SG.pdf): \"directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant […] Asylum under 8 USC § 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3f203dec066c5cba3b40142930e0230dc46a2661a7581f68a11ff2e0fdff06f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MS Senate, Passage as Amended, 2024-04-10: yea (tally 38–14).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e98ec0b7d1ed4423c5cadaabfca04713f29fccf1a9e88951f0bcf118c013461",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-05-02: yea (tally 42–9).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "123d220bf2a554b134913771bd2dca5d6321cdceb4a69008520728150f5ef935",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2500-2599/SB2579IN.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2579-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2579 (2019): Tax Credit Scholarship; enact to provide qualifying students eligibility to use to cover eligible education expenses.",
+      "subjects": [
+        "give a tax credit for donations that pay for private school scholarships, for families earning up to twice the limit for reduced-price schoo"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f72da686bc36a09a3cdddd50afbc136fea84fa1a8ac3708da60e296df9680e1a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1200-1299/HB1229SG.pdf",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1229-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-05-01: yea (tally 35–13).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a5aeb249ee0ef334ba92f8837071c6dac5e22bef5c86190c9a5ea836f6a754a6",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/SB/2500-2599/SB2594SG.pdf",
+      "date": "2020-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2594-2020",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Passage, 2020-03-06: yea (tally 40–9).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c1550453945f22e75696acc0ac96fb7ebe9f533bf07ee26304fb6c23ca11537",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2004/html/history/HC/HC0056.htm",
+      "date": "2004-02-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HCR-56-2004",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 56 (2004): Proposed amendment to the Mississippi constitution to allow only marriage between a man and a woman and to refuse same-sex marriages from other states",
+      "subjects": [
+        "a proposed amendment to the Mississippi constitution to allow only marriage between a man and a woman and to refuse same-sex marriages from "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1088,6 +1529,76 @@
       "found": 10,
       "at": "2026-11-05T23:52:51.755Z",
       "by": "identity-ms-2026-11-05"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joey Fillingane\" Mississippi state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Joey Fillingane Senator Mississippi 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:33:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joey Fillingane\" Mississippi state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joey Fillingane\" Mississippi state senator candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

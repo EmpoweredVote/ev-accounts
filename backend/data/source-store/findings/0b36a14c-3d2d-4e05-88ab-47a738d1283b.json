@@ -1,0 +1,429 @@
+{
+  "politician_id": "0b36a14c-3d2d-4e05-88ab-47a738d1283b",
+  "findings": [
+    {
+      "id": "43c9c76aa7e9606f93673df60c467a0a91fe11de8819f94a2a5d1b30e8a73372",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "yea",
+      "motion": "passed 3rd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT House, passed 3rd reading, 2022-03-01: yea (tally 59–16); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-HB374-2022",
+          "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
+        }
+      }
+    },
+    {
+      "id": "3e09e37ebbcfaac1c462af9928accc4f323351e9c3cf62ea60407346d0cbbe2c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0138.html",
+      "date": "2023-02-13",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-138-2023",
+      "act": "nay",
+      "motion": "passed 3rd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT House, passed 3rd reading, 2023-02-13: nay (tally 50–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version S05); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:47.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/UT-HB138-S05.pdf",
+          "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
+        }
+      }
+    },
+    {
+      "id": "2c2f00fe26a76f64ab567600a80d2f0eb9f78211a70aa1fb4728d6d10cf845e4",
+      "kind": "record",
+      "url": "https://legiscan.com/UT/rollcall/HB0209/id/1654849",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Utah House Bill 209 on March 5, 2026. A voter must give proof of citizenship, such as a passport, a birth certificate or a license number that verifies it, to vote a full ballot. Without that proof, the voter may vote only in federal races. The bill says: \"only a voter who has, at the time of voter registration or before voting, provided documentary proof of United States citizenship may vote a standard ballot\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T18:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc68f60d76dd7ed5f128fa534ccc2b8f46778ed72104c644cd0446aee88bb717",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0136.html",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-136-2019",
+      "act": "yea",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, Third reading passed, 2019-02-26: yea (tally 57–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "20f73ac76ce9944273e58c9a091b7c339ccb41bfaa01bfef3e66187fa3303949",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/SB0174.html",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-174-2020",
+      "act": "yea",
+      "motion": "Third reading: final passage (as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, Third reading: final passage (as amended), 2020-03-12: yea (tally 51–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9179423dfe274820099e8c293062f61d964b7b15b49a9b14648f397627e2a6b6",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/HB0141.html",
+      "date": "2017-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-141-2017",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-02-24: yea (tally 56–13); census gate: none.",
+      "subjects": [
+        "informed consent: medication abortion reversal information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c026756ca3ea5d2da8a5ded7f9fbe0cbf619dcf45a02dc406d702606d21523a4",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0166.html",
+      "date": "2019-02-15",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-166-2019",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2019-02-15: yea (tally 54–15); census gate: none.",
+      "subjects": [
+        "reason-based ban (Down syndrome)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "630320b696ed4b1c7d14dce84fddf8d432d224593a029351428b210a4a45ba33",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0364.html",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-364-2020",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2020-03-05: yea (tally 47–20); census gate: none.",
+      "subjects": [
+        "mandatory ultrasound viewing and heartbeat before consent"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4900b7d005839f700b8ce07ce2c41cf06cd6e9584b70776bf8e6600090597c7b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2018/bills/static/SB0118.html",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-118-2018",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2018-03-06: yea (tally 59–10); census gate: none.",
+      "subjects": [
+        "informed consent information module and enforcement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99902d623b70044b6132c229226cecfddc1963b341ba794d70e9a911c3745362",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/hbillint/HB0349S02.pdf",
+      "date": "2017-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-HB349-2017",
+      "act": "sponsor",
+      "motion": "Name on the bill as cosponsor",
+      "note": "Name on the bill as cosponsor. The page says: 1 RANKED CHOICE VOTING 2 2017 GENERAL SESSION 3 STATE OF UTAH 4 Chief Sponsor: Rebecca Chavez-Houck 5 Senate Sponsor: Lyle W. Hillyard 6 Cosponsors: Sandra Hollins Marc K. Roberts 7 Patrice M. Arent Brian S. King Angela Romero 8 Joel K. Briscoe Karen Kwan Norman K Thurston",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T01:50:36Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4a7d669510f01f2188bc9662f48d5c097f96f3ba174996925bc3cfc8deaa585",
+      "kind": "own-words",
+      "url": "https://kcpw.org/local-news/2021-02-16/vote-by-mail-substitute/",
+      "date": "2021-02-16",
+      "date_precision": "day",
+      "passage": "There’s a significant difference of opinion in my district about whether mail-in balloting is correct,” Thurston told fellow lawmakers on Tuesday.",
+      "note": "Said on the floor of the Utah House while offering a new text of HCR 11, a resolution on the success of the 2020 election in Utah. The new text left out the lines on voting by mail and election safety (public radio KCPW).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "last look at unread pages (2020-election step 59)",
+        "fetched_at": "2026-12-27T02:11:53.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6289e0750ae4e696d8806c085830512596164ff3986ea20c2bdedfa48a5f7dc2",
+          "sha256": "6289e0750ae4e696d8806c085830512596164ff3986ea20c2bdedfa48a5f7dc2"
+        }
+      }
+    },
+    {
+      "id": "db7404cd4309c26d903a50ee7786061424039504766e09e512b3608babfe0215",
+      "kind": "own-words",
+      "url": "https://kcpw.org/local-news/2021-02-16/vote-by-mail-substitute/",
+      "date": "2021-02-16",
+      "date_precision": "day",
+      "passage": "There’s a significant difference of opinion about how fraud was handled across the country,” he said.",
+      "note": "Said on the floor of the Utah House while offering a new text of HCR 11, a resolution on the success of the 2020 election in Utah. The new text left out the lines on voting by mail and election safety (public radio KCPW).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "last look at unread pages (2020-election step 59)",
+        "fetched_at": "2026-12-27T02:11:53.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6289e0750ae4e696d8806c085830512596164ff3986ea20c2bdedfa48a5f7dc2",
+          "sha256": "6289e0750ae4e696d8806c085830512596164ff3986ea20c2bdedfa48a5f7dc2"
+        }
+      }
+    },
+    {
+      "id": "c587b589e6d4673c1626ce1f61115d8e42058ef44fa931da46557bab4c311228",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/SCR008.html",
+      "date": "2017-03-07",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2017",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-03-07: yea (tally 59–12).",
+      "subjects": [
+        "urge the federal government to give states more freedom to shape their own Medicaid programs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Utah legislature candidates voter ID questionnaire Vote411 League of Women Voters Utah",
+        "search: Utah lawmaker voter ID mail ballots driver license number bill HB 300 quoted",
+        "search: Utah Rep. Rob Bishop SAVE Act proof of citizenship statement",
+        "search: Utah Senator Kirk Cullimore voter ID photo ID mail ballot bill",
+        "search: Utah Rep. Ken Ivory election bill proof of citizenship voter ID",
+        "search: Utah Democrats legislators oppose voter ID requirement mail ballot Romero Hollins Dailey-Provost",
+        "search: Utah debate candidates voter ID mail-in voting Deseret News voter guide",
+        "search: Utah Rep. Jordan Teuscher OR Casey Snider OR Norm Thurston election bill voter identification",
+        "search: Utah Senate Stuart Adams Daniel McCay election integrity voter ID statement",
+        "search: Utah legislature 2025 2026 proof of citizenship voter registration bill sponsor Utah Public Radio KUER",
+        "search: Utah state senator Nate Blouin OR Stephanie Pitcher OR Luz Escamilla SAVE Act voter ID statement",
+        "search: Utah Rep. Doug Fiefia OR Jen Plumb OR Karen Kwan OR Ashlee Matthews vote by mail ID signature verification",
+        "search: Utah House Democratic Caucus statement H.B. 300 Amendments to Election Law",
+        "search: Utah SB194 election bill McKell Burton floor debate quotes Democrats voter ID",
+        "search: Fox 13 why some Utah GOP leaders disagree with Mike Lee over SAVE Act Riebe",
+        "search: Utah candidate Q&A voter ID Utah House candidate 2024 Salt Lake Tribune questionnaire election integrity",
+        "search: Utah legislator newsletter election bill voter ID mail ballot op-ed representative",
+        "search: Utah Senate Democrats caucus voter ID HB479 statement Kwan Pitcher Blouin Plumb",
+        "search: Utah Rep. Burton HB479 House debate Hollins Dailey-Provost Moss Romero ID mail ballot quotes",
+        "search: Utah state lawmakers react SAVE America Act Trump nationalize elections Utah legislators quoted",
+        "search: Utah legislators voter ID mail ballot bill HB 300 signature verification ID number lawmakers said",
+        "search: Utah Legislature SAVE Act proof of citizenship Utah lawmakers Rep. Senator quoted",
+        "search: Utah HB 300 2025 elections amendments mail ballot ID last four digits Rep. Ken Ivory Sen. Kirk Cullimore",
+        "search: Utah voter ID photo ID polls bill committee hearing Utah House Government Operations",
+        "search: Utah vote by mail phase out HB 300 2025 Sen. Stuart Adams Rep. Dunnigan ID driver license number ballot",
+        "search: Utah citizenship verification voter rolls bill Teuscher McKell McCay",
+        "search: Utah Democrats legislators oppose voter ID mail ballot requirement Blouin Hayes Romero",
+        "search: Utah legislature 2026 election bill ID requirement ballot SAVE America Act Utah delegation Rob Bishop",
+        "search: Utah State Senate floor debate elections bill voter identification utahnewsdispatch",
+        "search: Utah Senate Bill voter ID provisional ballot Escamilla Kwan Pitcher election bill",
+        "search: Utah Rep. Casey Snider Teuscher Eliason election integrity bill ID mail ballot",
+        "search: Utah lawmakers voter ID history McCay Ivory photo ID House floor",
+        "search: Utah HB209 proof of citizenship Maloy Senate vote debate 2026",
+        "search: Utah HB479 Burton in-person ID by-mail ballots House floor vote Democrats",
+        "search: Utah SB194 2026 McKell signature and ID number verify ballot Senate committee",
+        "search: Utah legislators react Trump nationalize elections mail-in ballots Adams Schultz Romero Escamilla",
+        "search: Utah legislators voter ID mail ballot ID number bill HB 300 statement",
+        "search: Utah SAVE Act proof of citizenship Utah legislator op-ed",
+        "search: Utah Rep. Rob Bishop SAVE Act voter ID",
+        "search: Utah Senate Majority Whip Kirk Cullimore voter ID mail ballots signature verification",
+        "search: Utah Rep. Ken Ivory election bill voter ID citizenship",
+        "search: Utah Democrats legislators oppose SAVE America Act voter ID letter",
+        "search: Utah mail ballot last four digits driver license ID number law legislature 2025 2026 lawmakers quoted",
+        "search: Utah lawmakers proof of citizenship voter registration bill 2026 Senator",
+        "search: Utah Rep. Karen Kwan OR Nate Blouin OR Stephanie Pitcher voter ID mail voting SAVE Act",
+        "search: Utah Rep. Jordan Teuscher OR Casey Snider OR Steve Eliason election bill ID voting",
+        "search: Utah Senator J. Stuart Adams OR Daniel McCay OR Michael McKell voter ID elections mail ballot",
+        "search: Utah legislature eliminate universal vote by mail HB 300 voter ID lawmakers debate",
+        "search: Utah state Sen. Kathleen Riebe SAVE Act disenfranchised",
+        "search: Utah House Democrats Angela Romero OR Sandra Hollins OR Jennifer Dailey-Provost voter ID mail ballot HB300 floor debate",
+        "search: Utah HB209 proof of citizenship House vote Democrats Rep. quoted Doug Owens OR Carol Moss OR Ashlee Matthews OR Hoang Nguyen",
+        "search: Utah Rep. Matt MacPherson OR Bridger Bolinder OR Calvin Roberts OR Jon Hawkins election integrity voter ID citizenship",
+        "search: Utah Senate Emily Buss OR Evan Vickers OR Luz Escamilla OR Jen Plumb vote HB300 SB194 ID mail ballot",
+        "search: Utah legislators letter Congress SAVE Act Utah Senate Democrats caucus press release voter ID",
+        "https://house.utleg.gov/?p=15436"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Norman Thurston\" Utah state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Norman K Thurston State Representative Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 1 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:28:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    }
+  ]
+}

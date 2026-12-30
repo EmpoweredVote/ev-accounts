@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { spawnSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -8,6 +9,8 @@ import {
   bucketCounts,
   compareToBaseline,
   assertPopulationRead,
+  CHAMBER_SQL,
+  RETIRED_SEAT_SQL,
 } from './check-body-completeness.mjs';
 
 /**
@@ -138,5 +141,28 @@ describe('running it with no database', () => {
     });
     expect(run.status).toBe(0);
     expect(run.stdout).toMatch(/DATABASE_URL/);
+  });
+});
+
+describe('retired seats: kept for history, not counted in the size', () => {
+  // The SQL is pinned as text because nothing here has a database. Dropping any one condition hides real seats.
+  it('requires all four conditions, so a sitting member with no district stays counted', () => {
+    expect(RETIRED_SEAT_SQL).toContain('o.district_id IS NULL');
+    expect(RETIRED_SEAT_SQL).toContain('o.is_vacant IS NOT TRUE');
+    expect(RETIRED_SEAT_SQL).toMatch(/AND EXISTS \(SELECT 1 FROM essentials\.office_terms rt WHERE rt\.office_id = o\.id\)/);
+    expect(RETIRED_SEAT_SQL).toMatch(/NOT EXISTS[\s\S]*rt\.term_end IS NULL OR rt\.term_end >= CURRENT_DATE/);
+  });
+
+  it('is applied to both the seat count and the people count', () => {
+    expect(CHAMBER_SQL.split(`AND NOT ${RETIRED_SEAT_SQL}`)).toHaveLength(3);
+  });
+
+  it('is the same rule in the migration template, so a migration and the nightly check agree', () => {
+    const template = readFileSync(
+      fileURLToPath(new URL('../migrations/_templates/body_completeness_delta.sql', import.meta.url)),
+      'utf8',
+    );
+    const squash = (sql: string) => sql.replace(/\s+/g, ' ');
+    expect(squash(template)).toContain(squash(`AND NOT ${RETIRED_SEAT_SQL}`));
   });
 });

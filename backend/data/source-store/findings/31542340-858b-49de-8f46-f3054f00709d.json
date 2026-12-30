@@ -641,6 +641,376 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "4dd6a075196f07d23f7ba59b0fd54c82c551c602e01dd2c46239b52c9c931113",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20201217211909id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1256/letter-to-gov-evers-regarding-2020-election.pdf",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "There is one thing that is crystal clear from the 2020 election: that exploitation of our election laws in Wisconsin have fomented distrust and concern among the electorate. As you know, on December 11th, 2020 the Senate Committee on Elections, Ethics and Rural Issues and Assembly Committee on Campaigns and Elections held a joint public hearing on the 2020 general election. It was critical that the legislature take an opportunity to illuminate the significant flaws that occurred.",
+      "act": "signed",
+      "motion": "Signed: letter of 15 Wisconsin state senators and senators-elect to the Governor on the 2020 election, December 17, 2020",
+      "note": "Letter to the Governor, signed by 15 state senators and senators-elect, each named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.504Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5c89488878f9ca4be1f0b36eff5f23b89112834e09a1749cce2b7dd56a9742c1",
+          "sha256": "5c89488878f9ca4be1f0b36eff5f23b89112834e09a1749cce2b7dd56a9742c1"
+        }
+      }
+    },
+    {
+      "id": "943300d27da47dc85b06fcd719bf7837ec76d0649b44af19a8187b15a463c0e2",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab180",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-180-2019",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2019-05-15: yea (tally 62–35); census gate: none.",
+      "subjects": [
+        "medication abortion reversal disclosure and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "711f0c849cac178679961d67a05018d736b98d219711dab3206dbc6010daa3ca",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb343",
+      "date": "2023-10-17",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-343-2023",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2023-10-17: yea (tally 22–10); census gate: none.",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "787dcd1b874ce3a77982005371442bfcfd8bce1a8892b6ee019a43f567e7b625",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2026-02-11: yea (tally 17–16); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "337f76cb28497053c4a12d56571233bb6b180a93e9ecad45c5e36f870b2d7c9a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2025-11-18: yea (tally 18–15); census gate: none.",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "059c716b862760ec4c1448d9563f6f780d35744c9f5ce19bf2b77cbc74e7c06a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2021-10-20: yea (tally 20–11); census gate: none.",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a6c31184aa44c892157865b9a68f05e03b6ef100f307fcb9d4273448aad784fd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "yea",
+      "motion": "Senate: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Senate, Senate: Read a third time and passed, 2021-10-20: yea (tally 20–11); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9bc9ef6c4ad5aecdb95f92de39853c13f0fbc773d2193545e4a7e8e989d567f9",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/related/proposals/sjr117.pdf",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "Resolved, That the Wisconsin State Legislature requests Governor Tony Evers to send aid and resources to the U.S.-Mexico border to assist the U.S. Customs and Border Protection with the influx of individuals crossing the border illegally.",
+      "act": "sponsor",
+      "motion": "Senate Joint Resolution 117 (2023-2024), asking the governor to send aid and resources to the U.S.-Mexico border",
+      "note": "ACT: sponsor of Senate Joint Resolution 117 (2023-2024); text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f6df3890484c5d37816ae4701f73c98221e2bd6e074142ab142f7273166c0d60",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb770",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-770-2017",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2018-02-20: yea (tally 79–16).",
+      "subjects": [
+        "create a state program that pays part of insurers' large health claims to steady or lower premiums, if the federal government approves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b45b3482ce6c52e00f66547dfaa66741761893ee47f5367cae5a74ca65a0f15",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 1 (2019): Coverage of individuals with preexisting conditions.",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and limit what can change premiums, if the federal health law's protections st"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46821cb0538b4c92395734647ae3b0ec4a7e9acca0e5efff01be6bba4024b58d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-1-2019",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2019-01-22: yea (tally 76–19).",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and limit what can change premiums, if the federal health law's protections st"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3fd44e1035674d218e445d30df98164e549deb1ad04ee107b06616451c97358",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: yea (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d848123e0ab5c7cf65c78ec8d14dd2ce273fed68c13c1846e903ad7790327781",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab970",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-970-2021",
+      "act": "yea",
+      "motion": "Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Read a third time and concurred in, 2022-03-08: yea (tally 20–11).",
+      "subjects": [
+        "end the income limits for the state's private school voucher programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61b64954f0e3e5d002fd74a9e7010eb7f8df7196f75248be9d99769f708dcffd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb330",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-330-2023",
+      "act": "yea",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2023-06-14: yea (tally 24–9).",
+      "subjects": [
+        "raise the amount the state pays per student in its private school voucher programs, which have income limits, and in independent charter sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42f60246a792e1f0e4a277ae3a8c3350df12fb3ed45208881c052fd75aa8dff0",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "yea",
+      "motion": "CONCURRENCE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, CONCURRENCE, 2026-01-21: yea (tally 18–15).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -708,6 +1078,91 @@
       "found": 5,
       "at": "2026-11-10T22:15:40.344Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20201217211909id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1256/letter-to-gov-evers-regarding-2020-election.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.504Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rob Stafsholt\" Wisconsin state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rob Stafsholt\" Wisconsin state senator campaign website issues abortion life reproductive rights; \"Rob Stafsholt\" Wisconsin state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Rob Stafsholt\" Wisconsin state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 1 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rob Stafsholt\" Wisconsin state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rob Stafsholt\" Wisconsin state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/31930/race/12186/election/708 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31930/race/5117/election/516 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31930/race/5117/election/423 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -12,8 +12,8 @@ roles:
   - coder
 names_instruments: true
 names_people: false
-coder_line: 'Gun-policy revision 5 only. S4: a carry widening that keeps the permit sits at rung 3 and does not conflict with a rung 3 act or a rung 3 ban on carrying in named places; it still conflicts with a type ban, and a permit repeal conflicts with rungs 1 to 3. S5: a part that creates or changes a gun crime, or only changes a cross-reference, does not make a firearms bill multi-subject.'
-coder_line_hash: 139c2d7fa0e3d149872dd37d3aa82843db8aae7b640083c827953eb42fd69576
+coder_line: 'Gun-policy revision 5 only. S4: a carry widening that keeps the permit sits at rung 3 and does not conflict with a rung 3 act or a rung 3 ban on carrying in named places; it still conflicts with a type ban, and a permit repeal conflicts with rungs 1 and 2; beside rung 3 the record sits at rung 5 (2026-12-24, gun-policy.s5-rung5-beside-rung3). S5: a part that creates or changes a gun crime, or only changes a cross-reference, does not make a firearms bill multi-subject.'
+coder_line_hash: e1acf259e758b67aba157ccd264dabe3858ae78623b6ee1d4956fb1b338577be
 status: active
 ruled:
   date: 2026-11-03
@@ -23,7 +23,8 @@ ruled:
 - **Reading:** S4 — a carry widening that keeps the permit does not conflict with a rung 3 act on who may have a gun or
   how guns are bought or made, or with a rung 3 ban on carrying in named places (polling places, ballot-counting
   places, the Capitol); the record sits at rung 3. It still conflicts with a type ban (rungs 1-2), and a permit repeal
-  conflicts with every rung 1-3 act. S5 — a part that creates or changes a gun crime, or only changes a word or
+  conflicts with every rung 1-2 act (narrowed 2026-12-24: beside a rung 3 act the record sits at rung 5,
+  `gun-policy.s5-rung5-beside-rung3`). S5 — a part that creates or changes a gun crime, or only changes a word or
   cross-reference in another law, does not make a firearms bill multi-subject (narrows census Q1 kind 2).
 - **Date and source:** 2026-11-03, Chris Andrews, Stage 5 Session C (Season 3 annex S1-S8; CA_0356). **Narrowed
   2026-11-05**, Chris Andrews, Michigan Stage 5 ("Seat them at rung 3"): the 2026-11-03 text said a place ban still

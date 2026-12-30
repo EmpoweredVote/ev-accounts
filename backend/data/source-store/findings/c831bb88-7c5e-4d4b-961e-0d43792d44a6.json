@@ -1,0 +1,261 @@
+{
+  "politician_id": "c831bb88-7c5e-4d4b-961e-0d43792d44a6",
+  "findings": [
+    {
+      "id": "68088b43105f908fdc4b98ee3f9e023e601c7fec494f170c86f43d6a7bba7433",
+      "kind": "own-words",
+      "url": "https://www.jessicasteinmann.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will fight to finish President Trump’s wall, end catch-and-release, and restore law and order at our southern border.",
+      "note": "Issues page of the own campaign site. Catch and release means letting people into the country while they wait for a court date.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/adb886ba2e1347dd866439398050ecd6d4c48d0d527a95b0c8609bac07b9acc6",
+          "sha256": "adb886ba2e1347dd866439398050ecd6d4c48d0d527a95b0c8609bac07b9acc6"
+        }
+      }
+    },
+    {
+      "id": "e9973893c986837a86610641b7a84de662c62e0cd09b51d6a21daa67fbb9a6a2",
+      "kind": "own-words",
+      "url": "https://www.jessicasteinmann.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Reliable, abundant, and affordable energy is the lifeblood of our economy. Growing up in Houston, where my father worked in the oil and gas industry, I know how critical energy independence is for our state and nation. Under President Trump, the U.S. became the world’s leading producer of oil and natural gas. Now, we must end crippling restrictions and unleash American energy to make America the dominant energy producer in the world and protect our national security.",
+      "note": "Campaign site, Unleash American Energy section, as candidate for the U.S. House. Read on the site itself on 2026-12-27.",
+      "subjects": [
+        "oil and gas production",
+        "energy independence",
+        "regulations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/adb886ba2e1347dd866439398050ecd6d4c48d0d527a95b0c8609bac07b9acc6",
+          "sha256": "adb886ba2e1347dd866439398050ecd6d4c48d0d527a95b0c8609bac07b9acc6"
+        }
+      }
+    },
+    {
+      "id": "7d9422623ac780846a33d12cc2b5eaede59105d81ea6c8dd6439e401e330e144",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/89513/race/32290/election/1471",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jessica Steinmann\" Texas Congress guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 11 pages listed, 7 opened and read, 4 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jessica Steinmann\" Texas Congress campaign website issues abortion life reproductive rights; \"Jessica Steinmann\" Texas Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jessica Steinmann\" Texas Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 3 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 7 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jessica Steinmann\" Texas Congress oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jessica Steinmann\" Texas Congress official campaign website issues priorities",
+        "search: \"Jessica Steinmann\" Texas Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Jessica Steinmann\" Texas Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Jessica_Steinmann",
+        "https://www.gilmermirror.com/2025/09/15/jessica-hart-steinmann-america-first-conservative-donald-j-trump-and-ted-cruz-alum-launches-campaign-for-congress-in-texass-8th-congressional-district",
+        "https://editions.communityimpact.com/view/912079206/19",
+        "https://branch.vote/races/2026-texas-general-election-tx-state-us-representative-tx-congressional-8/candidates/jessica-hart-steinmann",
+        "https://www.ballotready.org/people/jessica-steinmann",
+        "https://www.texaspolicy.com/wp-content/uploads/2026/07/Steinmann-Bio.pdf",
+        "https://www.tfrw.org/woman-of-distinction-may-2026/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jessica Steinmann Texas U.S. representative campaign website issues abortion; Jessica Steinmann Texas candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Jessica Steinmann of Texas said about abortion?); 24 pages listed or crawled, 13 opened, 6 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.852Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jessica Steinmann\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.210Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.130Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jessica Steinmann of Texas Congress said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jessica Steinmann Texas Congress official website issues health care\": finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:18:47Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

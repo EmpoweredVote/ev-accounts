@@ -300,6 +300,387 @@
           "sha256": "b8f771e36906d74c17b43c374e789b4fc50b5e10422fdd280358ad6bb18e78d7"
         }
       }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "f5567d4d993fc3f546344f78bafe644461801130c365614664795a8f2ab9e2bc",
+      "kind": "own-words",
+      "url": "https://www.wdsu.com/article/louisiana-steve-scalise-politicians-tour-oil-rig-energy-challenges/71003975",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "passage": "This rig must operate in a prudent and economically, environmentally responsible way, and no one should back up on that. I'm certainly not. But we also have to be realistic; the production of oil and natural gas is a necessity for our communities,",
+      "note": "Quoted by WDSU during a congressional tour of an offshore Gulf of Mexico oil platform. He says offshore production should be run responsibly and that oil and gas production is needed for communities.",
+      "subjects": [
+        "offshore drilling kept going",
+        "oil and gas production a necessity",
+        "environmental safeguards on drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.714Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "87d36e8abf708147a5a33fedecb6daf4a0ba73a5c93288ac4b02c646d51b446e",
+      "kind": "own-words",
+      "url": "https://www.wdsu.com/article/louisiana-steve-scalise-politicians-tour-oil-rig-energy-challenges/71003975",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "passage": "I'm a pro-environmentalist, as you know, but I am impressed with the safety nets and safeguards they have on this platform,",
+      "note": "Quoted by WDSU on the same tour, remarking on the safety measures at the offshore platform.",
+      "subjects": [
+        "environmental safeguards on drilling",
+        "offshore drilling kept going"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.714Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "9c68b406a9bb213114aa531f58b653d79146f2e4291bea943a496cf04ba41829",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2025-06-10): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "d87cfd8b1329013c0f191f7f3cea55e43841eefeea8dd814661f482a36616d64",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/1996/roll089.xml",
+      "date": "1996-03-21",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "H.R. 2202 (1996), a bill on border control, removal, legal immigration and asylum",
+      "note": "ACT: voted No in the House on final passage of H.R. 2202, passed 333 to 87. The bill (H.R. 2202, \"Immigration in the National Interest Act of 1995\", 104th Congress) is a long bill on border control, crimes, removal, employers, legal immigration and benefits. Its asylum part lets a person apply \"whether or not at a designated port of arrival\", but not when the application was not \"filed within 180 days after the alien's arrival in the United States\", and not when the person may be sent to a third country with a full and fair asylum procedure.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9e7700a5e8f85aa51f886dc957b4680171f10d754440407caef14af2bd0a4e8f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6242",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6242-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6242 (2025): Healthy MOM Act",
+      "subjects": [
+        "require insurers to let people sign up when they become pregnant"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59b271033733b02b51f745a137441ff5d649811d3779612e90c27fa17d1b76c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-15-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 15 (2025): US-HR-15-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -327,6 +708,126 @@
       "found": 1,
       "at": "2026-10-30T15:14:28.772Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Cleo Fields\" asylum: returned only pages about psychiatric asylums; nothing on the subject",
+        "search 2 \"Cleo Fields\" Remain in Mexico / Migrant Protection Protocols: general policy pages only; nothing naming him",
+        "search 3 \"Cleo Fields\" Title 42 border: general Title 42 pages only; nothing naming him",
+        "search 4 \"Cleo Fields\" border bill asylum 2024: general 2024 border bill pages only; nothing naming him (he took office in January 2025)",
+        "search 5 \"Cleo Fields\" immigration issues border: one news clip of a 2025 TV interview on interior enforcement and due process (no asylum or border-crossing content, so not saved); other results were other members' pages",
+        "search 6 site search of his official site for asylum border: no pages from his site returned; nothing on the subject",
+        "his official site https://fields.house.gov/ : read the home page, the issues list (economy, education, energy, health, veterans, congress; no immigration or border page), press releases and in-the-news pages; only interior-enforcement items (ICE shooting statements), nothing on asylum; the site's own search page returned 403 (blocked: https://fields.house.gov/search?q=asylum)",
+        "https://www.breitbart.com/clips/2025/09/03/dem-rep-fields-new-orleans-has-a-crime-problem-wont-end-sanctuary-because-im-more-concerned-about-migrant-due-process : fetched; about interior immigration enforcement and due process, no asylum content",
+        "congress.gov records via a search of his cosponsorships: only an immigration-detention conditions bill and a detention-facility visit resolution surfaced, neither on asylum; congress.gov itself not opened",
+        "Ballotpedia: page returned no readable content to the fetch tool, not reviewed: https://ballotpedia.org/Cleo_Fields"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.108Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept going",
+        "oil and gas production a necessity",
+        "environmental safeguards on drilling",
+        "lower gas prices through domestic production"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + oil gas drilling): returned only unrelated well-database pages, nothing on this person",
+        "search 2 (offshore drilling or public lands leasing): returned general leasing-program pages, nothing naming this person",
+        "search 3 (fracking or coal mining): returned unrelated pages, nothing on this person",
+        "search 4 (energy issues): returned unrelated pages, nothing on this person",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned other lawmakers' statements, nothing from this person",
+        "search 6 (official site only): the site: filter returned no pages from his own site; read https://fields.house.gov/, /media/press-releases and /about/committees-and-caucuses instead, with nothing on drilling (committee: Financial Services)",
+        "extra search (name + Louisiana, oil gas energy Gulf Coast): found the April 2026 offshore rig tour story and a December 2026 story saying he left Congress and returned to the Louisiana state Senate after choosing not to seek re-election to the House",
+        "Ballotpedia: page came back empty, not reviewed: https://ballotpedia.org/Cleo_Fields",
+        "blocked: https://www.abc4.com/news/washington-dc/capitol-conversations-democratic-rep-cleo-fields-on-gas-prices-ai-safeguards-and-paying-college-athletes/ (403; interview on gas prices)",
+        "congress.gov sponsorship pages: not reviewed, not fetched within this run"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:43:15.714Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Cleo Fields \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Cleo Fields January 6 2021 electoral votes statement objection",
+        "search: Cleo Fields \"2020 election\" interview OR debate"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.225Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Cleo Fields \"voter ID\" OR \"photo ID\"",
+        "search: Cleo Fields \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Cleo Fields voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.legiscan.com/LA/sponsors/SB384/2024",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cleo Fields\" Louisiana Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

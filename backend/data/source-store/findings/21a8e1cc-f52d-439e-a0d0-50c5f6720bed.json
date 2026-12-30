@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:49:20.973Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40",
+          "sha256": "c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40"
+        }
       }
     },
     {
@@ -40,7 +44,83 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:49:20.973Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2bc2d83227a7027558b361486eadacc89660d380f5e8aebb62860a69e84b0f4e",
+          "sha256": "2bc2d83227a7027558b361486eadacc89660d380f5e8aebb62860a69e84b0f4e"
+        }
+      }
+    },
+    {
+      "id": "4b7360954cb638c140a84e973473b722323790add34d737e9533b0523bdba1d5",
+      "kind": "own-words",
+      "url": "https://www.electvanessakritzer.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Establish the Energy Smart Eastside and Solarize Eastside programs that bring cities across the 45th LD and greater Eastside together to help assist residents in transitioning to cleaner home energy and heating",
+      "note": "Campaign priorities page lists her city council work on programs helping residents move to cleaner home energy and heating. It says nothing about drilling or mining itself; saved because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:11.354Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40",
+          "sha256": "c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40"
+        }
+      }
+    },
+    {
+      "id": "db8ce003865a14efbd57b043c11aa2b26a658071217594b0b26d3692331eb8b7",
+      "kind": "own-words",
+      "url": "https://www.electvanessakritzer.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In the Legislature, Vanessa will take every action necessary to protect our residents from federal threats to our democracy, reproductive rights and access to healthcare, and civil liberties, while safeguarding voting rights and democratic institutions.",
+      "note": "Campaign site, priorities page, about reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40",
+          "sha256": "c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40"
+        }
+      }
+    },
+    {
+      "id": "f35d1d88908318cc02ce314c1d5cacce10d9febf868667fa7a7c67dfeef1f885",
+      "kind": "own-words",
+      "url": "https://www.electvanessakritzer.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Standing up for reproductive rights after Roe v. Wade was overturned",
+      "note": "Campaign site lists this as local action already taken.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40",
+          "sha256": "c180c2873fe324897f3bdd4ac0ca0abd1ebcd31ec72c05b5dc4d179691ae5d40"
+        }
       }
     }
   ],
@@ -75,6 +155,120 @@
       "found": 2,
       "at": "2026-11-13T20:49:20.973Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "climate action",
+        "no direct statement on drilling or mining for oil, gas or coal found"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "Candidacy confirmed: a voter-guide page lists her for the 45th District, Position 2 on the 2026 general-election ballot (https://www.ballotready.org/people/vanessa-kritzer-77198c08-4071-4e77-8551-eafcd8736f31)",
+        "search 1 (oil gas drilling): nothing on the subject, results were general drilling material",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing on the subject, results were about other officials",
+        "search 3 (fracking or coal mining): nothing on the subject, results were about other people",
+        "search 4 (energy issues): returned only voter-guide and candidacy pages, no energy statement",
+        "search 5 (fossil fuels, natural gas, coal mine statement): nothing on the subject",
+        "search 6 (site search of the campaign site): nothing returned from the site; fetched the campaign site home and priorities pages directly instead",
+        "campaign site https://www.electvanessakritzer.com/priorities: read; only a clean-energy and climate section, nothing on drilling or mining",
+        "campaign site home page: read; nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://ivoterguide.com/candidate/93140/race/35020/election/1502 (fetched, no energy answer text found; snippet showed an energy question marked did not answer)",
+        "Ballotpedia: not searched separately beyond voter-guide pages"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:58:11.354Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Redmond Washington \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vanessa Kritzer\" Redmond Washington asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Vanessa Kritzer\" Washington state representative campaign website issues abortion life reproductive rights; \"Vanessa Kritzer\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Vanessa Kritzer\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Vanessa Kritzer Councilmember City of Redmond Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:57:31.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vanessa Kritzer\" Washington state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93140/race/35020/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93140/race/28862/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Vanessa Kritzer Redmond Washington city council candidate questionnaire health care insurance\": finished",
+        "16 pages listed, 10 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:22:18Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

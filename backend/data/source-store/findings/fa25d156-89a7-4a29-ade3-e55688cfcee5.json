@@ -552,6 +552,414 @@
           "sha256": "e7626966e4cf1b8cb1ab34dfdfb2b7b2a43443808df4408ec5e1314bfd60b6f3"
         }
       }
+    },
+    {
+      "id": "633163f3574a38cbe722badd49844a9a9cd73a243dc7d8c8d93df2629452222d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "yea",
+      "motion": "Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary), 2024-01-25: yea (tally 53–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "943300d27da47dc85b06fcd719bf7837ec76d0649b44af19a8187b15a463c0e2",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab180",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-180-2019",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2019-05-15: yea (tally 62–35); census gate: none.",
+      "subjects": [
+        "medication abortion reversal disclosure and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7b1fffb0b9bdb053bb8b003666ec50383273998aa828f890acf3a97a6f0dad5e",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: yea (tally 55–39); census gate: none.",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e7e88f717adc66afe38beb35489721763ca7ee16f287521a4edeed96e553be5",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: yea (tally 55–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77123c5cad75be77fd66efca2c09a491f110c35bcbffdf333acdd3e11c132907",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-975-2024 (LegiScan sponsor list): AB 975 (2023-24 Legislature) — Bans abortion at 14 or more weeks postfertilization age except in a medical emergency; takes effect only if voters approve at the April 2024 election.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a580468799416576a50b5f8b0984f035c89cd501ad8fed1544c7e85a169f66c6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb1011",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-1011-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-1011-2023 (LegiScan sponsor list): Abortion if the probable postfertilization age of an unborn child is 14 or more weeks and requiring a referendum. (FE).",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-1011-2023/WI-SB-1011-2023.introduced.txt",
+          "sha256": "202ee4efd837773c583b17fc396c32ba6ab23222f404041e1626626cdde73866"
+        }
+      }
+    },
+    {
+      "id": "faa3330819b3178e3e45ceda4ac50ab95e6e48310e2ff5297635d5f74aafa62a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-591-2021 (LegiScan sponsor list): Informed consent regarding a certain abortion-inducing drug regimen and reporting requirements for induced abortions..",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "10d64df3f01c0e64530258af1c26db505cd358ebf5fb25730e2fbea623db9929",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-593-2021 (LegiScan sponsor list): Sex-selective, disability-selective, and other selective abortions and providing a penalty..",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99aed66d61682614e372f6adf30af8b0890014f04a3b64b6a3da195214bef8d7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/AJR128.pdf",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "supporting Texas Governor Greg Abbott in his effort to stand up for his state and protect the U.S. border with Mexico",
+      "act": "sponsor",
+      "motion": "Wisconsin Assembly Joint Resolution 128 (2023-2024), which supported the governor of Texas \"in his effort to stand up for his state and protect the U.S. border with Mexico\"",
+      "note": "ACT: sponsor of Wisconsin Assembly Joint Resolution 128 (2023-2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f6df3890484c5d37816ae4701f73c98221e2bd6e074142ab142f7273166c0d60",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb770",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-770-2017",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2018-02-20: yea (tally 79–16).",
+      "subjects": [
+        "create a state program that pays part of insurers' large health claims to steady or lower premiums, if the federal government approves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b45b3482ce6c52e00f66547dfaa66741761893ee47f5367cae5a74ca65a0f15",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 1 (2019): Coverage of individuals with preexisting conditions.",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and limit what can change premiums, if the federal health law's protections st"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46821cb0538b4c92395734647ae3b0ec4a7e9acca0e5efff01be6bba4024b58d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-1-2019",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2019-01-22: yea (tally 76–19).",
+      "subjects": [
+        "require insurers to accept people with preexisting conditions and limit what can change premiums, if the federal health law's protections st"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f8a75865ba5f948c0b334623cbaf5be9546076db11b75d039524e258437e337",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-860-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 860 (2023): Nonprofit agricultural organization health benefit coverage.",
+      "subjects": [
+        "let certain nonprofit farm organizations offer health coverage to members and their families that is exempt from state insurance law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3fd44e1035674d218e445d30df98164e549deb1ad04ee107b06616451c97358",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: yea (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aaf82b1906ee518f59e53edc174148f91ecc2dd609e48e12acaeb7858b937855",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab970",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-970-2021",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and passed, 2022-02-22: yea (tally 59–34).",
+      "subjects": [
+        "end the income limits for the state's private school voucher programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35ddb6ba97512ac4a5e20254206fe8262e2b6700c264fc584a2a53c3fe45e57f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb330",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-330-2023",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2023-06-14: yea (tally 62–31).",
+      "subjects": [
+        "raise the amount the state pays per student in its private school voucher programs, which have income limits, and in independent charter sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eca4fbff0142d785469e22c9eaa37f32f68dfe76784beb8ea0159edc5fe5d24c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "yea",
+      "motion": "Assembly PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly PASSAGE, 2025-11-19: yea (tally 54–44).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -620,6 +1028,83 @@
       "found": 0,
       "at": "2026-11-10T22:15:40.345Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rob Summerfield\" Wisconsin assembly member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Rob Summerfield Representative to the Assembly Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:41:58.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rob Summerfield\" Wisconsin state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rob Summerfield\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3438/election/1169 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3437/election/516 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3437/election/423 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3437/election/640 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3437/election/985 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3437/election/803 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31945/race/3437/election/708 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

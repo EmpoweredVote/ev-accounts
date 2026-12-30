@@ -2765,7 +2765,725 @@
           "sha256": "b1b41d2ae3ac1a1781a758e322da9e4ffbea1ba99c41d9013aff18dfdad6903c"
         }
       }
+    },
+    {
+      "id": "28460deb61c5ad375d23bd245624e007cb8cc330dc7835d68ad39c2ca80d7807",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2883&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2883-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-19, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-SB-2883-2024 (introduced 2024-01-19, sponsor list on file, which does not name a lead sponsor): SB 2883 (2024 Hawaii Regular Session): RELATING TO EDUCATION.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-SB2883-2024",
+          "sha256": "ca72db0451af29c40878d0bccc2291a3d4567fc0ecd320d5f596b7e76b727078"
+        }
+      }
+    },
+    {
+      "id": "24f80f2971c904e086506fad634d3881c4fd7833a01c055e8332f32c9532a81e",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=799&year=2026",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-799-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-17, sponsor list on file",
+      "note": "co sponsor of HI-SB-799-2025 (introduced 2025-01-17, sponsor list on file): SB 799 (2025 Hawaii Regular Session): Relating To The Freedom To Read.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-SB799-2025",
+          "sha256": "3f59fda23799f07acc11527740b460fbfaac4a137788be7cc2d5fad2b5c7d337"
+        }
+      }
+    },
+    {
+      "id": "8ba777ec27ed40901175b90787a74bba5dc9429922f27112117d12dfd3bed071",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=799&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-799-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-17, sponsor list on file",
+      "note": "co sponsor of HI-SB-799-2026 (introduced 2025-01-17, sponsor list on file): SB 799 (2026 Hawaii Regular Session): Relating To The Freedom To Read.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-SB799-2026",
+          "sha256": "434570aa94f7fb4d7e02fb7fccf3c30d50b56ca728f903d59e9c2d7b0fcb4555"
+        }
+      }
+    },
+    {
+      "id": "15763cc4984d5bf8445ede7fc3b994c932e3d9f431b6022cfea3bd2515e15ae9",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1528&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1528-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1528-2023 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1528-2023.txt",
+          "sha256": "7eb5ca7d1d9d00176e8497b3c7d39ff8562aa4cad3da0b072488310f5b5bacaa"
+        }
+      }
+    },
+    {
+      "id": "9b734bf6b6010b36e0de70216e657e65953d4cacead59ec046432e6db3cef4bc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1528&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1528-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1528-2024 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1528-2023.txt",
+          "sha256": "7eb5ca7d1d9d00176e8497b3c7d39ff8562aa4cad3da0b072488310f5b5bacaa"
+        }
+      }
+    },
+    {
+      "id": "1a7575ded75d4c616e33935b93853ec5d024f1f7641d1e436a9de26c2bc1b92b",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=297&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-297-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-297-2025 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-297-2025.txt",
+          "sha256": "d49e7b91fad2b784a55bd898c20d107e1d2ace763694b51a399ec3f95a92e451"
+        }
+      }
+    },
+    {
+      "id": "1b1d5f1062dbf3d9cb402fa3cd1e46ee82800d0cc323ba403b84e84fc8a70dc4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=297&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-297-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-297-2026 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/HI-SB-297-2026/HI-SB-297-2026.introduced.txt",
+          "sha256": "9ccd707baa2a8c217e50a4e04ea88b12928c4a527e7943f6c5a9f0dde5ef98f8"
+        }
+      }
+    },
+    {
+      "id": "199b8dd490095d6e305e46cd036c76c40dc288159c979091409a1d9c3ce885be",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=890&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-890-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-890-2023 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-890-2023.txt",
+          "sha256": "efba8404b507f4b8b59d0cd350a98cd8e606edba4344705119aa16d2bdd01493"
+        }
+      }
+    },
+    {
+      "id": "aebde4f76f0e324651f972a64d0d127bbe8c65db05badf438ec34604423c1b8e",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=890&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-890-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-890-2024 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-890-2023.txt",
+          "sha256": "efba8404b507f4b8b59d0cd350a98cd8e606edba4344705119aa16d2bdd01493"
+        }
+      }
+    },
+    {
+      "id": "5793cd61fbd6bd892d0aacfa59c023c14e4c66a06d59a89b395fc3ee0b784ae2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1167-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1167-2023 (Open States sponsor list): PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1167-2023.txt",
+          "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+        }
+      }
+    },
+    {
+      "id": "add73b8234afcba97c91aecb7da82e32bb52946091a6e2177ba676f63c3fcc68",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1167-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1167-2024 (Open States sponsor list): PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/dec/HI-SB-1167-2024.txt",
+          "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+        }
+      }
+    },
+    {
+      "id": "f7c308b56ccca06b2d7e80e02784368aab07e21b8191e47994f678d5d019b670",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=7&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-7-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-7-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c7a2c71640c951ed3329cd7cfdc42ed43737439675748c7f63412e806a089c3",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=7&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SR-7-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SR-7-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c0f04cdc806431323b4c19cc8e7f92ffccda6cbfebc6f383d335eb6fc887c3d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=259&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-259-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-259-2019 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-259-2019.introduced.txt",
+          "sha256": "0f47e542615631cc863019da6309cf2240d35698a5d4765f309973f108ab8ac0"
+        }
+      }
+    },
+    {
+      "id": "989656f87b91ba157964e4c836a7d5f7a954cbaa63a83c30c8e4f5a5dc44cf7f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=370&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-370-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-370-2021 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state waters",
+        "Bars permits for facilities tied to offshore drilling in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-370-2021.introduced.txt",
+          "sha256": "4f2bd530020b334f7c67577f142372597d4cfdebc7bd28c2eb125b54fce43593"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.611Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "c616806959f29edcc134e09d5fb4b4e4086fcf457bf5c0aaae5ebe53b8b675dd",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2020/09/candidate-qa-state-senate-district-9-stanley-chang/",
+      "date": "2020-09",
+      "date_precision": "month",
+      "passage": "I also have consistently supported taxes on carbon emissions, real estate disclosures of inundation risk due to sea level rise, and other bills designed to address climate change’s impacts on our communities.",
+      "note": "Their answer in Honolulu Civil Beat candidate Q&A, as candidate for state Senate, on climate and carbon taxes.",
+      "subjects": [
+        "carbon tax",
+        "climate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9cf2c3861a27f49af2fc7fe0bd6f9805b3923e927166bc8dae43b3142c04ec7c",
+          "sha256": "9cf2c3861a27f49af2fc7fe0bd6f9805b3923e927166bc8dae43b3142c04ec7c"
+        }
+      }
+    },
+    {
+      "id": "cdc48632032d176fb921ff586ad807173025dcb947bc549004c9550089789bb8",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2020/09/candidate-qa-state-senate-district-9-stanley-chang/",
+      "date": "2020-09",
+      "date_precision": "month",
+      "passage": "Hawaii’s first in the nation 100 percent renewable energy goal has a target date of 2045, and I support accelerating that timeline to reduce carbon emissions even more quickly.",
+      "note": "Their answer in Honolulu Civil Beat candidate Q&A, as candidate for state Senate, on the renewable energy timeline.",
+      "subjects": [
+        "renewable energy",
+        "carbon emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9cf2c3861a27f49af2fc7fe0bd6f9805b3923e927166bc8dae43b3142c04ec7c",
+          "sha256": "9cf2c3861a27f49af2fc7fe0bd6f9805b3923e927166bc8dae43b3142c04ec7c"
+        }
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "5616865f0a628f06e7e08f7da3f82e1fdfd18d23f12793293ce9ebab8e28ddad",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2207&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2207-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2207 (2018): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e75fe60f0e14fd9106626dbae93478dd3c56f35dedde42f718e2516e88bb55dd",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2199&year=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2199 (2018): RELATING TO INSURANCE.",
+      "subjects": [
+        "let the state seek and use federal approval to waive some Affordable Care Act rules, with the aim of a program that helps cover high-cost pa"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d99f91006932259c5118e3486192ece85c40de1e542435faf3daee6ef3bc5b5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1199&year=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1199-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1199 (2017): RELATING TO HEALTH CARE INSURANCE.",
+      "subjects": [
+        "create a publicly run single-payer health system for the whole state, and bar private insurers from duplicating its coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17b97b5267191a064ffea62e2cdc1a71e7546636288a30801b12e0198625144d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2884&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2884-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2884 (2024): PROPOSING AN AMENDMENT TO ARTICLE 1, SECTION 23, OF THE HAWAII CONSTITUTION RELATING TO MARRIAGE.",
+      "subjects": [
+        "a proposed amendment to replace the power to limit marriage to opposite-sex couples in the Hawaii constitution with a right to marry regardl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f41acb08359a6f3e6236961a22b0d3c9b6c8be0673da08db3e7fc1d91f79686",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=897&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-897-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 897 (2023): PROPOSING AN AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROVIDE INDIVIDUALS WITH THE RIGHT TO MARRY ANY HUMAN BEING AND FOR THAT RIGHT NOT TO BE AB",
+      "subjects": [
+        "a proposed amendment to add to the Hawaii constitution a right to marry any human being"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Hawaii voter ID legislators testimony SAVE Act",
+        "search: Vote411 Hawaii candidate questionnaire voter ID",
+        "search: Hawaii Civil Beat candidate survey photo ID polls legislature",
+        "search: Bob McDermott voter ID Hawaii bill",
+        "search: Hawaii Republican legislators SAVE America Act proof of citizenship statement",
+        "search: Hawaii vote by mail signature verification ID number Chris Lee Michael Lee Elefante statement",
+        "search: Brenton Awa voter ID election integrity Hawaii",
+        "search: Hawaii Tribune-Herald candidate questionnaire voter ID 2024",
+        "search: Hawaii Public Radio legislature election bill voter registration proof citizenship Trump executive order",
+        "search: Samantha DeCorte Diamond Garcia Elefante election integrity voter ID Hawaii",
+        "search: Hawaii lawmakers react Trump mail ballots voter ID order Hawaii all-mail elections",
+        "search: Hawaii Office of Elections voter ID legislature hearing measure testimony capitol.hawaii.gov",
+        "search: Jarrett Keohokalole SAVE America Act Ed Case primary voter ID attestation",
+        "search: HB2132 2026 Hawaii proof of citizenship voter registration introducers",
+        "search: Hawaii state senator OR representative voter ID Republican caucus statement mail-in voting 2026 Civil Beat",
+        "search: Civil Beat candidate Q&A state house Republican voter ID Hawaii 2026",
+        "search: Hawaii legislators letter Trump executive order elections citizenship mail ballots lawmakers sign",
+        "search: Hawaii legislature voter ID bill testimony senator representative",
+        "search: Hawaii SAVE Act proof of citizenship Hawaii lawmakers react",
+        "search: Hawaii mail ballot ID bill Bob McDermott voter ID",
+        "search: Hawaii Civil Beat voter ID legislators SAVE America Act mail voting",
+        "search: Brenton Awa voter ID bill Hawaii Senate",
+        "search: Diamond Garcia OR Elijah Pierick OR Kanani Souza voter ID Hawaii House bill",
+        "search: Hawaii Office of Elections Scott Nago voter ID legislature hearing Chris Lee Jarrett Keohokalole",
+        "search: capitol.hawaii.gov measure voter identification polling place photo ID HB SB",
+        "search: Hawaii Tribune-Herald OR Star-Advertiser voter ID Hawaii vote by mail lawmaker says",
+        "search: Hawaii Republican caucus voter ID citizenship proof legislation DeCorte Awa McDermott",
+        "search: Hawaii Public Radio Executive order Trump elections voter ID Hawaii legislators Tarnas Lee",
+        "search: Hawaii legislature proof of citizenship voter registration bill Hawaii noncitizen voting",
+        "search: Hawaii lawmakers say voting by mail is here to stay Elections Commission in-person voting legislators",
+        "search: Keohokalole Case spar over voting security SAVE America Act Garcia",
+        "search: Hawaii Capitol briefing election process Tarnas Nago Star-Advertiser lawmakers USPS ballots",
+        "search: Hawaii SB2239 automatic voter registration citizenship House floor debate Shimizu Hashem Garcia testimony",
+        "search: Hawaii legislators SAVE Act proof of citizenship voting statement",
+        "search: Hawaii voter ID bill legislature testimony photo ID polls",
+        "search: Hawaii Republican caucus voter ID press release",
+        "search: Hawaii Senator Brenton Awa voter ID",
+        "search: Bob McDermott voter ID citizenship elections Hawaii",
+        "search: Hawaii Democrats SAVE America Act vote by mail ID op-ed",
+        "search: Hawaii Civil Beat voter ID mail ballot legislators say",
+        "search: Hawaii Trump executive order elections citizenship proof Hawaii lawmakers react",
+        "search: capitol.hawaii.gov voter identification bill photo ID polling place",
+        "search: Hawaii Senator Chris Lee OR Mike Gabbard OR Samantha DeCorte election integrity ID",
+        "search: Hawaii state legislators letter Congress SAVE Act oppose voters disenfranchise",
+        "search: Hawaii Rep Diamond Garcia OR Elefante OR Kim Coco Iwamoto voter ID election",
+        "search: HB1761 Hawaii House Minority Caucus election reform voter ID 2026",
+        "search: Jarrett Keohokalole SAVE America Act Congress campaign statement",
+        "search: Hawaii lawmakers voting by mail here to stay Elections Commission legislators quoted",
+        "search: Hawaii HB322 SB2239 documentary proof of citizenship voter registration bill sponsor",
+        "search: Hawaii House Republicans Garcia Iwamoto election integrity bills press conference",
+        "search: Hawaii officials defend local election security legislators mail voting July 2026",
+        "search: Hawaii Senate Republican Awa DeCorte resolution voter ID mail-in ballots election",
+        "search: Hawaii state senator candidate questionnaire voter ID photo ID 2026 voter guide"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:15:31Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 11"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Stanley Chang\" Hawaii state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.611Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stanley Chang\" Hawaii state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stanley Chang\" Hawaii state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 6 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

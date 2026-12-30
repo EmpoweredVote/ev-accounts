@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T13:56:08.936Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/17d17a8b97b21edd05874aebcd4e3bdb2a085afa49ec7b6681681c8c83cabad6",
+          "sha256": "17d17a8b97b21edd05874aebcd4e3bdb2a085afa49ec7b6681681c8c83cabad6"
+        }
       }
     },
     {
@@ -39,7 +43,55 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T13:56:08.936Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/47cdca0cbe937d08d711ab33e3966fb50345466210016ae0e494e28dc8cc7e98",
+          "sha256": "47cdca0cbe937d08d711ab33e3966fb50345466210016ae0e494e28dc8cc7e98"
+        }
+      }
+    },
+    {
+      "id": "51a56cbbe1b3e9985af69d03bfa8e9e53d72002abe6f88c3a6af6d80643291fb",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Patty_Garcia",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Patty also supports reproductive healthcare rights",
+      "note": "Own campaign website as a candidate for Congress in Illinois, as reprinted by Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1097367b704379e7c66310ff2d17a7c64f74ab10d9659632ee9ffd6afc16768a",
+          "sha256": "1097367b704379e7c66310ff2d17a7c64f74ab10d9659632ee9ffd6afc16768a"
+        }
+      }
+    },
+    {
+      "id": "d0d71acf31f3da2bfa76740bf1500e66b1f1196342607563d0ea944bec4cc73d",
+      "kind": "own-words",
+      "url": "https://pattyforillinois.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Patty backs Medicare for All to ensure healthcare as a human right, provide access to more healthcare coverage, reduce prescription drug prices, and end medical bills that have become a burden on middle-class families.",
+      "note": "Campaign site issues page, third-person text of the site she runs, on Medicare for All",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 17",
+        "fetched_at": "2026-12-29T22:30:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -96,6 +148,151 @@
       "found": 2,
       "at": "2026-10-27T13:56:08.936Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Patty Garcia\" Illinois Congress guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 11 pages listed, 4 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Patty Garcia\" Illinois Congress campaign website issues abortion life reproductive rights; \"Patty Garcia\" Illinois Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Patty Garcia\" Illinois Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 1 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 6 opened and read, 10 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Patty Garcia\" Illinois Congress oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics"
+      ],
+      "found": 0,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.856Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Patty Garcia\" Illinois Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.127Z",
+      "by": "source-collector"
     }
   ]
 }

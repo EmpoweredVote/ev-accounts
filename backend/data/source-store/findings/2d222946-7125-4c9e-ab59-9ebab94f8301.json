@@ -449,6 +449,599 @@
           "sha256": "c82aca6905adcd127cdd348aeb836f78df29b15bd4beb177a62784466d0c8670"
         }
       }
+    },
+    {
+      "id": "569e788468818097fb3099e2aa2657d39c68341429a992d2f8a6e6d597ed3806",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6068",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6068-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-6068-2025 (cosponsor 2025-11-17): HR 6068 (119th Congress): PROTECT Florida Act.",
+      "subjects": [
+        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
+        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6068-2025.introduced.txt",
+          "sha256": "361bd168726374e77dfcfcbfdc424253b432b0011fb9c342642fd291c73f8b52"
+        }
+      }
+    },
+    {
+      "id": "f9916e4abbdc52f92326ae038f7df1a114e105b9683617074bce967faf687b6d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10789",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-10789-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-10-09",
+      "note": "prime sponsor of US-HR-10789-2026 (introduced 2026-10-09): HR 10789 (119th Congress): Protecting Florida's Offshore Military Readiness Act.",
+      "subjects": [
+        "bars new oil and gas leasing in a military test range in the Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-10789-2026.introduced.txt",
+          "sha256": "2ba2212acd3c5d3ef087e1a1d306bf14620256250193fe2e8861450b6e030d9b"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "862408540f2cab0ed73b015fd110a309d53f8457b68aebbf755a6f4176fce4d6",
+      "kind": "own-words",
+      "url": "https://myfloridacfo.com/news/pressreleases/press-release-details/2025/02/18/photo---broll-release-cfo-jimmy-patronis--florida-leads-on-border-security---illegal-immigration-crackdown",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "passage": "This crisis is man-made; the Biden Administration’s indifference has bankrolled drug cartels, poisoned our children with fentanyl, and facilitated increased human trafficking.",
+      "note": "Statement in his name as Florida CFO, before he joined Congress. Speaks about border security, cartels and trafficking; says nothing about who may ask for asylum or on what terms. Saved only because nothing closer was found.",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f863c24cea40d0cb5b9bfa95b60a06c75d2d8e8646b967fb58b443016c946fc2",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "While we wholeheartedly support your push for American energy independence and expanded domestic oil and gas production, the EGTTR is critical to advanced weapons development, flight testing, and joint exercises essential to maintaining America’s military superiority.",
+      "note": "Joint letter to the President, signed by him and seven other House members, issued on his site. It backs more domestic oil and gas production overall but asks that lease blocks in the Eastern Gulf Test and Training Range be withdrawn from the December 2025 Gulf lease sale.",
+      "subjects": [
+        "withdraw lease blocks near military range",
+        "keep eastern Gulf closed to drilling",
+        "more domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:42.752Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/798e92bb8a4f6486e2aa8e64f00fc76a21f26e475fd51ab747dd3d563c68be1f",
+          "sha256": "798e92bb8a4f6486e2aa8e64f00fc76a21f26e475fd51ab747dd3d563c68be1f"
+        }
+      }
+    },
+    {
+      "id": "5033d99560c1d5df6cff53da760c8159deb8b8a75d938ff235b8e646d2659ca9",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "Therefore, potential oil exploration activities in these limited areas are incompatible with military operations and recreational uses.",
+      "note": "Same letter: says oil exploration in the military test range blocks conflicts with military use and recreation, and warns of lost tourism and military-linked jobs on the Gulf Coast.",
+      "subjects": [
+        "keep eastern Gulf closed to drilling",
+        "withdraw lease blocks near military range"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:42.752Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/798e92bb8a4f6486e2aa8e64f00fc76a21f26e475fd51ab747dd3d563c68be1f",
+          "sha256": "798e92bb8a4f6486e2aa8e64f00fc76a21f26e475fd51ab747dd3d563c68be1f"
+        }
+      }
+    },
+    {
+      "id": "44a0ce1cce08c8fd543644169107905b816b8e0bf8d110c51ad4f7a874095c11",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-encourages-floridians-to-let-their-voices-be-heard",
+      "date": "2025-12-18",
+      "date_precision": "day",
+      "passage": "“It is our right to share our concerns and perspectives, and the Bureau of Ocean Energy Management’s responsibility to listen to what we have to say,” said Congressman Patronis. “I encourage all my constituents to let their voices be heard during the comment period.”",
+      "note": "Release in his name urging constituents to comment on the draft 2026-2031 offshore leasing plan. The release notes the plan would offer new areas off Florida's Gulf coast near Eglin Air Force Base that have been closed for decades. It does not itself state a position on the plan.",
+      "subjects": [
+        "offshore leasing plan comment",
+        "keep eastern Gulf closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:42.752Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f44ac1d58c6270389d2794cb8aafee2cd491edf9ecdf461da803ea92d630381c",
+          "sha256": "f44ac1d58c6270389d2794cb8aafee2cd491edf9ecdf461da803ea92d630381c"
+        }
+      }
+    },
+    {
+      "id": "a7e1cb1324fb84b90114363921056da0babce9fc5b8a625d7b34389517701ce6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-19",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2026-05-19): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "4b7885576618778c6e2b25b78b77d5180d9219971dd06867095d6aa2457e7afa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced",
+      "note": "prime sponsor of US-HR-9009-2026 (introduced): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
+    },
+    {
+      "id": "f38ede27119a87be962cf6cc92d952d95e55a0cf51cf27a2046dc8f485756768",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-11-18",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-11-18): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
+    },
+    {
+      "id": "ecec193392c1f9a24ba233539be26808a19c9813459dee27f07eef5de9c053da",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 629, a ban on chemical abortions.",
+      "note": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 629, a ban on chemical abortions. The page says: prohibit chemical abortions (see H.R. 629), H6520 [2DE]",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d72506fe80de68e082da47463f1a30e659b38d0bf5446a59f545c268ebd2104",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 722, protecting lives of born and unborn persons.",
+      "note": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 722, protecting lives of born and unborn persons. The page says: protect lives of born and unborn persons (see H.R. 722), H6374 [30NO]",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3d3c386bde3486082ba0d6da745c432311dbd46530063d972895ecccd137b0ea",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 7, banning taxpayer-funded abortions.",
+      "note": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 7, banning taxpayer-funded abortions. The page says: prohibit taxpayer funded abortions (see H.R. 7), H3551 [15MY]",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "883c6c37b8133385e074fd1f0a83b1f20b8afca7161f49e160f9b263bda60927",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 6466, penalties for giving abortion-inducing drugs without consent.",
+      "note": "listed in Congressional Record index (CRI-2026) as cosponsor of H.R. 6466, penalties for giving abortion-inducing drugs without consent. The page says: establish Federal penalties for knowing and intentional administration of any abortion-inducing drug to woman without her informed consent if drug has been shipped or transported in interstate commerce (see H.R. 6466), H3533 [14MY]",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "107933c000ba6f33717a675e6eb56d97b0602c2600b9140607c864a6eb8729f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/682/all-info",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "US-HR-682-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of US-HR-682-2025. What the bill does: It bans abortion once a heartbeat is detectable, with life, rape and incest exceptions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6761d2ff13834e6553c4ad73925554b86b81d589d47fa7ed1f615fc2f5fc3130",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-682-2025",
+      "act": "sponsor",
+      "note": "Cosponsored H.R. 682 (2025), listed in the Congressional Record Index under bills Patronis cosponsored. What the bill does: it bans abortion once a heartbeat is detectable, with exceptions for the mother's life, rape and incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "50c04a4da615fdc7cb2e6365f2076cc91fd965eafbb492b830188674624f91f4",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2014/545",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "FL-H-545-2014",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of FL-H-545-2014. What the bill does: It bans abortion at any point, except to prevent the death of the patient or to treat a disease that already threatens life.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "981a8ea7cbea506b209cf153bec33cfab64cbb3466c7a2a5482d698937d8ee90",
+      "kind": "record",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "we urge you to uphold your existing moratorium and keep Florida’s coasts off the table for oil and gas leasing",
+      "act": "signed",
+      "motion": "Letter of the Florida members of Congress to the President on offshore drilling",
+      "note": "Signed as a member of Congress from Florida; the whole Florida delegation signed. It asks the President to keep the waters off Florida closed to oil and gas leasing.",
+      "subjects": [
+        "keep the Florida coast closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469",
+          "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
+        }
+      }
+    },
+    {
+      "id": "19928a636b2e58edd1311cc77e1347ba606423fb3fc2ff7c589bb0ac853d1af0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -481,6 +1074,114 @@
       "found": 5,
       "at": "2026-10-22T21:38:38.666Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security and agents",
+        "related border cosponsorships"
+      ],
+      "places": [
+        "web search 1 (name + asylum): returned only general asylum coverage, nothing naming him",
+        "web search 2 (name + Remain in Mexico / Migrant Protection Protocols): only general policy pages, nothing naming him",
+        "web search 3 (name + Title 42 border): only general Title 42 pages, nothing naming him",
+        "web search 4 (name + border bill asylum 2024): only general 2024 border bill coverage, nothing naming him; he was a state official then, not in Congress",
+        "web search 5 (name + immigration issues border): found his former state-office border statements, a 2026 DHS funding statement, and news coverage",
+        "web search 6 (site:patronis.house.gov asylum border): returned no pages from his own site, nothing on the subject",
+        "On the Record (1 meeting, 2026-12-03 House floor): nothing on the subject in the transcript",
+        "his House site https://patronis.house.gov/ and /issues: read, no asylum content; the DHS shutdown statement page was read and is about agency funding, not asylum",
+        "his former state office press release of 2025-02-18 on Florida border security: read, saved as closest available words (no asylum terms)",
+        "congress.gov-style record via https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm (2026 Congressional Record index): cosponsorships include eliminating the Diversity Immigrant Visa, mandatory E-verify, birthright citizenship clarification, family-immigrant reduction; no asylum bill",
+        "Ballotpedia: not reviewed, not opened within allowance",
+        "blocked: https://floridianpress.com/2026/04/house-rejects-senate-dhs-funding-bill-that-excludes-ice-cbp/ (403)",
+        "blocked: https://www.publicnow.com/view/1EB3CFB02CAC51F516A28A2BD8066DE560C53D15?1712342890 (403)",
+        "blocked: https://myfloridacfo.com/news/pressreleases/press-release-details/2024/04/05/cfo-jimmy-patronis-statement-on-visit-to-eagle-pass-texas (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.224Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "keep eastern Gulf closed to drilling",
+        "withdraw lease blocks near military range",
+        "offshore leasing plan comment",
+        "more domestic oil and gas production",
+        "opening coast closed to drilling"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-12-03): nothing on the subject",
+        "Search 1 oil gas drilling: returned two pages on his official site about Gulf drilling (both read), plus unrelated pages",
+        "Search 2 offshore drilling or public lands leasing: returned the same two official pages and news stories on the Interior offshore plan; nothing on onshore public-land leasing",
+        "Search 3 fracking or coal mining: nothing on the subject, no result named him",
+        "Search 4 energy issues: official press releases, a conservation-group scorecard page and a bill vote tracker; no dedicated energy issue page found",
+        "Search 5 drilling permits, lease sale or Arctic refuge: nothing on the subject, no result named him",
+        "Search 6 official site only (patronis.house.gov) drilling oil gas energy: the December 2025 offshore plan release; also a floor-speech listing for the PERMIT Act (H.R. 3898), not a drilling measure, not saved",
+        "official site (patronis.house.gov): read two press releases on Gulf drilling",
+        "not reviewed: https://ballotpedia.org/Jimmy_Patronis (page returned no usable text); congress.gov not opened, votes and sponsorships already on file"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:00:42.752Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jimmy Patronis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jimmy Patronis January 6 2021 electoral votes statement objection",
+        "search: Jimmy Patronis \"2020 election\" interview OR debate",
+        "search: Patronis Biden 2020 election result stolen OR legitimate OR rigged",
+        "blocked: https://floridianpress.com/2021/02/patronis-ready-for-reelection-says-he-wont-shy-away-from-his-loyalty-to-trump/amp (403)",
+        "blocked: https://floridianpress.com/?p=18649 (403)",
+        "blocked: https://floridaphoenix.com/?p=199087 (403)",
+        "blocked: https://floridapolitics.com/archives/714111-ahead-of-anniversary-of-riot-jimmy-patronis-calls-for-investigation-of-jan-6-committee (402)",
+        "not found: https://www.myfloridacfo.com/news/patronis-archives/patronis-press-releases/details/2023/09/20/photo-release-cfo-jimmy-patronis-statement-on-the-certification-of-2020-florida-election-results (404)",
+        "search: Jimmy Patronis Biden legitimately won 2020 election asked Congress candidate OR CFO",
+        "blocked: https://www.myfloridacfo.com/news/patronis-archives/patronis-press-releases/details/2023/09/20/photo-release-cfo-jimmy-patronis-statement-on-the-certification-of-2020-florida-election-results (404)",
+        "blocked: https://myfloridacfo.com/news/pressreleases/prior-press-releases/2020/2023/09/20/photo-release-cfo-jimmy-patronis-statement-on-the-certification-of-2020-florida-election-results (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jimmy Patronis\" Florida Congress campaign website issues abortion life reproductive rights; \"Jimmy Patronis\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jimmy Patronis\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 12 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jimmy Patronis\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

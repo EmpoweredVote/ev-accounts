@@ -1,0 +1,145 @@
+{
+  "politician_id": "d75ce0d5-3213-427b-a7ce-dea04115d7a6",
+  "findings": [
+    {
+      "id": "1db2334d485d58319bdd80e7770c7d80683decbce426351812915e34f7ba791b",
+      "kind": "record",
+      "url": "https://bendbulletin.com/?p=532444",
+      "date": "2022-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "voted against excluding abortion from the county employee health plan (October 2022).",
+      "note": "voted against excluding abortion from the county employee health plan (October 2022). The page says: On Wednesday, in a 2-1 vote, the commission voted to exclude abortions in the county health care plan, except for those caused by rape or incest or that threaten the life of the mother. Adair and DeBone voted in favor of the exclusion, while Commissioner Phil Chang voted against it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Deschutes County Oregon \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners clerk sheriff",
+        "search: Deschutes County clerk Steve Dennison SAVE America Act vote by mail Chang DeBone",
+        "https://www.klcc.org/politics-government/2026-04-02/with-a-national-vote-by-mail-fight-ahead-central-oregon-leaders-say-some-damage-is-already-done",
+        "https://www.bendsource.com/news/localnews/oregon-elections-chief-weighs-in-on-deschutes-county-races-campaign-finance-and-voter-reform/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phil Chang\" Deschutes County Oregon asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Phil Chang\" Deschutes County Oregon guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Phil Chang\" Deschutes County Commissioner Oregon campaign website issues abortion life reproductive rights; \"Phil Chang\" Deschutes County Commissioner Oregon candidate questionnaire voter guide answers abortion exceptions weeks; \"Phil Chang\" Deschutes County Commissioner Oregon abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Phil Chang Commissioner Deschutes County Oregon 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:56:46.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil Chang\" Deschutes County Oregon oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Phil Chang\" Deschutes County Oregon candidate questionnaire library book bans: finished",
+        "11 pages listed, 10 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Phil Chang Deschutes County Oregon commissioner candidate questionnaire health care insurance\": finished",
+        "20 pages listed, 17 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:11:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

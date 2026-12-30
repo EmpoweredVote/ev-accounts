@@ -39,7 +39,7 @@ export function againstTheBill(motion: string): boolean {
   return meMajorityReport(motion.trim().replace(/^(?:House|Senate) /, '')) === 'against';
 }
 
-export type GateRow = { instrument_id: string; vote_date: string; body: string; motion: string; gate: string };
+export type GateRow = { instrument_id: string; vote_date: string; body: string; motion: string; gate: string; yes?: string; no?: string };
 export type UnmatchedVote = { instrument_id: string; date: string; body: string; motion: string; name: string; vote: string };
 export type SkippedVote = { instrument_id: string; vote_date: string; body: string; motion: string; reason: string };
 /** How the hand lists compare with the table, for every federal roll call the table was asked about. */
@@ -63,19 +63,27 @@ export function parseGatesTsv(text: string): GateRow[] {
     return i;
   };
   const c = { id: col('instrument_id'), date: col('vote_date'), body: col('body'), motion: col('motion'), gate: col('gate') };
+  const [yes, no] = [head.indexOf('yes'), head.indexOf('no')];
   return lines.slice(1).map((l) => {
     const f = l.split('\t');
-    return { instrument_id: f[c.id], vote_date: f[c.date] ?? '', body: f[c.body] ?? '', motion: f[c.motion] ?? '', gate: f[c.gate] ?? '' };
+    const totals = yes >= 0 && no >= 0 ? { yes: f[yes] ?? '', no: f[no] ?? '' } : {};
+    return { ...totals, instrument_id: f[c.id], vote_date: f[c.date] ?? '', body: f[c.body] ?? '', motion: f[c.motion] ?? '', gate: f[c.gate] ?? '' };
   });
 }
 
-/** The store vote a gates row describes: same body, then the same motion, else the one vote that body took that day. */
+/**
+ * The store vote a gates row describes: same body, then the same motion, else the one vote that body took that day. When
+ * a body took the same motion twice in one day (Colorado SB17-116, 18-17 and then 19-16), the row's own totals say which.
+ */
 function findVote(inst: Instrument, g: GateRow): Vote | undefined {
   const sameBody = inst.votes.filter((v) => v.body === g.body);
   const byMotion = sameBody.filter((v) => v.motion === g.motion);
   if (byMotion.length === 1) return byMotion[0];
   const byDate = sameBody.filter((v) => v.date === g.vote_date);
-  return byDate.length === 1 ? byDate[0] : undefined;
+  if (byDate.length === 1) return byDate[0];
+  if (!g.yes || !g.no) return undefined;
+  const byTotals = byDate.filter((v) => v.motion === g.motion && String(v.yes) === g.yes && String(v.no) === g.no);
+  return byTotals.length === 1 ? byTotals[0] : undefined;
 }
 
 export function prefillFindings(

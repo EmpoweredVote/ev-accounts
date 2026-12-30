@@ -1,6 +1,31 @@
 {
   "politician_id": "1de0327f-2f4a-4e79-99be-e71344592204",
-  "findings": [],
+  "findings": [
+    {
+      "id": "90e89d6246f02fa9a5a5594a70afc1aad8138763b06d608b340dffb87beffc9a",
+      "kind": "own-words",
+      "url": "https://ustr.gov/about/policy-offices/press-office/speeches-and-remarks/2025/september/ambassador-jamieson-greers-remarks-2025-national-conservatism-conference",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "passage": "We signed away our sovereignty by opening our borders to unprecedented, and nearly unlimited, flows of foreign labor, capital, goods, and services.",
+      "note": "Speech as U.S. Trade Representative at a conference, on the site of the office. \"We\" means past leaders of the country.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a6913e665043e176910ee4e206e5ba865cbc5cbc3784072afd880189179900bb",
+          "sha256": "a6913e665043e176910ee4e206e5ba865cbc5cbc3784072afd880189179900bb"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +49,186 @@
       "found": 0,
       "at": "2026-12-02T21:51:23.925Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Jamieson Greer\" asylum: no result names him; only an unrelated immigration judge with a similar surname and general asylum coverage",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only general program coverage, nothing naming him",
+        "search 3 Title 42 border: only general coverage and congressional statements by others, nothing naming him",
+        "search 4 border bill asylum 2024: only coverage of the 2024 Senate border bill, nothing naming him",
+        "search 5 immigration issues border: only hearings and general coverage, nothing naming him",
+        "search 6 site:ustr.gov asylum border: operator returned no pages from his office site; nothing on the subject",
+        "his office's page (https://ustr.gov): read his Senate Finance and House Ways and Means 2026 opening statements; they are about trade, with no asylum language (the word 'border' appears only in a trade sense)",
+        "https://ustr.gov/about-us/leadership/ambassador-jamieson-greer: blocked: returned 404",
+        "Ballotpedia: blocked: page came back empty, https://ballotpedia.org/Jamieson_Greer",
+        "congress.gov: not applicable, he is not a legislator and holds an office (trade negotiator) that does not touch the subject",
+        "one news search on name plus office plus asylum/border: nothing on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:23:55.071Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "drilling permits and lease sales",
+        "Arctic refuge",
+        "energy exports and pipelines (lead only)"
+      ],
+      "places": [
+        "On the Record (0 meetings; no appearances found)",
+        "Search 1 (name + oil gas drilling): nothing on the subject; no result mentioned him",
+        "Search 2 (name + offshore drilling OR public lands leasing): nothing on the subject; only Interior leasing pages that do not name him",
+        "Search 3 (name + fracking OR coal mining): nothing on the subject",
+        "Search 4 (name + energy issues): nothing on drilling; only a Senate record of his 2025 confirmation as Trade Representative",
+        "Search 5 (name + drilling permits OR lease sale OR Arctic refuge): nothing on the subject; only coverage of Arctic refuge lease sales that does not name him",
+        "Search 6 (ustr.gov drilling oil gas energy): letters from members of Congress addressed to him about energy exports and tariffs (their words, not his); no USTR page on drilling or mining",
+        "https://ustr.gov/about-us/biographies-key-officials (his official biography, read: confirmed Trade Representative Feb 27 2025; trade office, no drilling or mining role)",
+        "blocked: https://mexicobusiness.news/energy/news/ustr-nominee-concerned-over-mexicos-energy-policy (502 error; hearing remark on Mexico's state-owned energy firms, about trade, not drilling)",
+        "https://www.cortezmasto.senate.gov/wp-content/uploads/2026/04/Letter-to-Greer-re-Oil-and-Gas.pdf (a senator's letter to him, not his words; not saved)",
+        "Congress bill pages: he is not a legislator, so no sponsorships or votes",
+        "Ballotpedia and campaign site: not applicable, he is an appointed official not on a ballot"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:38:42.619Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Jamieson Greer\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Jamieson Greer\" January 6 2021 electoral votes statement objection",
+        "search: \"Jamieson Greer\" \"2020 election\" interview OR hearing Biden",
+        "search: Jamieson Greer confirmation hearing Senate Finance 2025 asked Biden won 2020 election",
+        "search: Jamieson Greer Lighthizer chief of staff 2020 election (extended)",
+        "no page opened: no result named Greer in connection with the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Jamieson Greer \"voter ID\" OR \"photo ID\"",
+        "search: Jamieson Greer \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Jamieson Greer voter ID would support sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 1 pages listed, 0 opened and read, 1 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jamieson Greer\" Congress campaign website issues abortion life reproductive rights; \"Jamieson Greer\" Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jamieson Greer\" Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 0 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Jamieson Greer U.S. representative campaign website issues abortion; Jamieson Greer candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Jamieson Greer said about abortion?); 18 pages listed or crawled, 9 opened, 4 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jamieson Greer\" Trade Representative school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jamieson Greer of U.S. Trade Representative said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jamieson Greer U.S. Trade Representative official website issues health care\": finished",
+        "19 pages listed, 16 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:16:11Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

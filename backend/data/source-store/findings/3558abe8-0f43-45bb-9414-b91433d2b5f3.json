@@ -310,7 +310,719 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "a0b42dc700f5b15143765e78ce9702c4900849e2e2dc2377ffa27fa4ddfa630e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-13",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-13): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "c3ada1109f48b754b5ba62d16c81b9222f77ca37600bf55f42f0772ecf5b618b",
+      "kind": "own-words",
+      "url": "https://krdo.com/2024-voter-guide/2024-congressional-races/2024/09/13/jeff-crank/",
+      "date": "2024-09-13",
+      "date_precision": "day",
+      "passage": "I will work to ensure that we help build Trump’s wall on the southern border, increase technology, hire more border patrol agents, and hold the Biden/Harris administration accountable for their disastrous border policy.",
+      "note": "Candidate questionnaire answer on immigration. He names a wall, technology and more border agents as his approach. He does not mention asylum terms. Nearby text says the prior policy told people that if they came they would be allowed in.",
+      "subjects": [
+        "border wall",
+        "more border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "235d96a6871ca1c8e5d8f99b598093bceb840b55639c45376673a618ba8a5c36",
+      "kind": "own-words",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-harsher-penalties-criminals-entering-and-reentering-us",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "A country without border security cannot have national security,” said Rep. Crank. “Through the Stop Illegal Entry Act, Congress is strengthening President Trump’s hand to protect our communities and reverse the open-border policies of the previous Administration.",
+      "note": "Statement in his name on a House vote for H.R. 3486, which sets harsher penalties for illegal entry and reentry. Nothing on asylum terms.",
+      "subjects": [
+        "penalties for illegal entry",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a2333d786bea326c66e7940d5405b0eda80501bdc1235d2c6158c8f0bdf60d0b",
+          "sha256": "a2333d786bea326c66e7940d5405b0eda80501bdc1235d2c6158c8f0bdf60d0b"
+        }
+      }
+    },
+    {
+      "id": "14b3cd91a64955ad6b332fd71f761979569b5b6267c547a4bb95361aec66463b",
+      "kind": "own-words",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-fully-fund-ice-and-border-patrol",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "After four years of chaos at the southern border under the Biden-Harris administration, President Trump and Republicans have delivered the most secure border in modern history, with illegal crossings plummeting to record lows,",
+      "note": "Statement in his name on a vote to fund ICE and CBP through 2029. He praises the drop in illegal crossings. Nothing on asylum terms.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1203c6526d830091f875c230609e3ad533507ff70ab5eb96eab7e0b27b0f6b8f",
+          "sha256": "1203c6526d830091f875c230609e3ad533507ff70ab5eb96eab7e0b27b0f6b8f"
+        }
+      }
+    },
+    {
+      "id": "5ea7001109dbb9c065e6bc932826f13046a1c8d6fd11303cb1faef9dca63e918",
+      "kind": "record",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-harsher-penalties-criminals-entering-and-reentering-us",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "yea",
+      "motion": "passage of H.R. 3486, Stop Illegal Entry Act of 2025",
+      "note": "His office says he voted in favor. The bill strengthens law against illegal entry and reentry and gives officials more tools to prosecute people who entered illegally.",
+      "subjects": [
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0fc008c7274ae9ac89dcaa55bd11ba8e7d2a82fdfcd345df1a0b660a1928ceca",
+      "kind": "record",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-fully-fund-ice-and-border-patrol",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "S. 2, Secure America Act, funding ICE and CBP through September 30, 2029",
+      "note": "His office says he voted in favor of $69.5 billion to fund ICE and CBP through 2029.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d21e05216ce3d3e24d65a46ba538373932903751cc22f31041c3c5c082b7c836",
+      "kind": "record",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-bolster-national-security-and-border-protection",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Homeland Security Appropriations Act, 2026",
+      "note": "His office says he voted in favor. The release's summary says the bill eliminates funding for border management activities that encouraged more aliens to cross illegally, and partners with local police on immigration enforcement.",
+      "subjects": [
+        "border management funding",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "567dafec5ad1291baf4ab66c887c3ec6fc261bb808ebc1520b9576c3463ef969",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB22/2025",
+      "date": "2025-01-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-22-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e86ec8ba0f1d989b7514bc053ff42b956e09d2d1900fc18d5fb680fb7a058a23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-10",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-07-10): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "aa2805e055288d8805a6aa6e185e5494ffffa1f50a222cd553a228b1445c8012",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/373",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-373-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-21",
+      "note": "co sponsor of US-HR-373-2025 (cosponsor 2025-03-21): HR 373 (119th Congress): SAGA Act.",
+      "subjects": [
+        "end of state registration, licence and type-ban laws for rifles and shotguns beyond federal law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-373-2025.introduced.txt",
+          "sha256": "eac703c96f01ed9fce8a612b17f392c6f9dc164917943833b2a08e936e0fe8f2"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
+    },
+    {
+      "id": "2fc2a695c6d262bf583a55445a7cb79acf1d3fbaeb11e4002c75bc88cc4dd142",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/04/calling-abortion-mostly-a-convenience-colorado-congressional-candidate-wants-a-natl-abortion-ban/61524/",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "we should have an exception for rape and incest, even though, look, I believe that abortion is murder no matter what.",
+      "note": "Said on a radio show in 2024 as a congressional candidate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/08131478b92cb97320cf57f13169d2d0ec9e26dd045e90c5e2d60e9cded44bb0",
+          "sha256": "08131478b92cb97320cf57f13169d2d0ec9e26dd045e90c5e2d60e9cded44bb0"
+        }
+      }
+    },
+    {
+      "id": "6c0da0b7d4942d94baabc758b881d0b61a2946e38d604df68bc7df9965d134dd",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/06/colorado-congressional-candidates-crank-and-williams-court-voters-at-walk-for-life/62239/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "I have always said that I support exceptions for the life of the mother, rape and incest,",
+      "note": "Said in June 2024 as a congressional candidate.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/deeec07d38f041727c3e0a2b9caf1f77d1fc289943b0c978993a6426bdd45c52",
+          "sha256": "deeec07d38f041727c3e0a2b9caf1f77d1fc289943b0c978993a6426bdd45c52"
+        }
+      }
+    },
+    {
+      "id": "24e2e030d14ac954346c89f773f20b08f28afeada5da7e0ed7b413bfc4a70b47",
+      "kind": "own-words",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-earns-susan-b-anthony-america-national-pro-life-scorecard-during",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "From day one, I have been vocal in my support for life from the moment of conception, and I will never stop fighting for the greatest human rights issue of our day.",
+      "note": "Statement in a House office press release, January 2026.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/720ef7626bb7dce85399b1fd00704c90b024880f5ed7f030661141b19fe916c2",
+          "sha256": "720ef7626bb7dce85399b1fd00704c90b024880f5ed7f030661141b19fe916c2"
+        }
+      }
+    },
+    {
+      "id": "9a1fcd4346683b62aad06d5bbef5ffd35c43e6401fc89d5f55894c352241dcd4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7817",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7817-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7817 (2026): No Federal Tax Dollars for Illegal Aliens Health Insurance Act of 2026",
+      "subjects": [
+        "bar states from using certain federal insurance money for people who are not lawfully in the country"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c0a1d3c51158d4ebdc5008cac312b13d1bade90662b271897984890266e52c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17187aee905ca10ef7796572756f28a86dabb6648294445b860f6667c166db2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-04-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall",
+        "border agents",
+        "funding for immigration enforcement"
+      ],
+      "places": [
+        "On the Record (1 House floor day, 2026-11-17): only a speech on a minerals mapping bill, nothing on the subject",
+        "search 1 \"Jeff Crank\" asylum: returned only pages about psychiatric asylums, nothing about him",
+        "search 2 \"Jeff Crank\" Remain in Mexico / Migrant Protection Protocols: returned general policy pages, none naming him",
+        "search 3 \"Jeff Crank\" Title 42 border: returned other members' pages and news, none naming him",
+        "search 4 \"Jeff Crank\" border bill asylum 2024: returned Congressional Record and Senate bill analyses, none naming him",
+        "search 5 \"Jeff Crank\" immigration issues border: returned his own press releases (read four) and a podcast page",
+        "search 6 site:crank.house.gov asylum border: returned no pages from his site; his issues page lists no immigration or border topic (immigration issue URLs return 404) and the press-release list shows no asylum release",
+        "official site https://crank.house.gov press releases and issues page: read; nothing on who may ask for asylum",
+        "congress.gov sponsorship: only US-HR-273-2025 cosponsorship, already on file; saved bill text for it was not re-collected",
+        "Ballotpedia https://ballotpedia.org/Jeff_Crank: fetch returned no usable content; not reviewed",
+        "not reviewed: https://justthenews.com/podcasts/john-solomon-reports/congressman-jeff-crank-discusses-john-solomon-importance-enforcing (audio; page has only a short summary)",
+        "blocked: https://www.cpr.org/2024/10/14/vg-2024-5th-congressional-district-jeff-crank/ (403)",
+        "blocked: https://www.cpr.org/2024/06/03/vg-2024-colorado-primary-elections-congressional-district-5-candidate-jeff-crank/ (no text returned)",
+        "https://krdo.com 2024 voter guide: read his own questionnaire answer on immigration",
+        "Colorado Politics Q&A and Colorado Newsline profile: read, nothing on border or asylum in the page text"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:32:23.924Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Crank \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Crank January 6 2021 electoral votes statement objection",
+        "search: Jeff Crank \"2020 election\" interview OR debate Biden legitimately elected",
+        "search: Jeff Crank Colorado 5th district candidate asked whether Trump won 2020 election",
+        "search: Crank Colorado Springs congressional candidate 2024 2020 election forum",
+        "opened: https://www.coloradopolitics.com/2024/12/31/qa-with-us-rep-elect-jeff-crank-colorado-republican-optimistic-about-enacting-trumps-agenda (no mention of 2020 result)",
+        "blocked: https://www.cpr.org/2024/06/03/vg-2024-colorado-primary-elections-congressional-district-5-candidate-jeff-crank (403)",
+        "Not in Congress in Jan 2021; no objection record applies"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeff Crank\" Colorado Congress campaign website issues abortion life reproductive rights; \"Jeff Crank\" Colorado Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeff Crank\" Colorado Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 5 opened, 6 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    }
+  ]
 }

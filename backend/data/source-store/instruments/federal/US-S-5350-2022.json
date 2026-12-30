@@ -1,0 +1,38 @@
+{
+  "id": "US-S-5350-2022",
+  "scope": "federal",
+  "title": "S 5350 (117th Congress): Transit Ban Act of 2022",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/5350",
+    "https://www.govinfo.gov/content/pkg/BILLS-117s5350is/xml/BILLS-117s5350is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Transit Ban Act of 2022 .\n2.\nEligibility for asylum\n(a)\nIn general\nNotwithstanding sections 208, 235, and 240 of the Immigration and Nationality Act ( 8 U.S.C. 1158 , 1225, and 1229a), any alien who enters, attempts to enter, or arrives in the United States across the southern land border on or after December 21, 2022, after transiting through at least 1 country outside the alien’s country of citizenship, nationality, or last lawful habitual residence en route to the United States, shall be ineligible for asylum unless—\n(1)\nthe alien demonstrates that he or she—\n(A)\napplied for protection from persecution or torture in at least 1 country outside of the alien’s country of citizenship, nationality, or last lawful habitual residence through which the alien transited en route to the United States; and\n(B)\nreceived a final judgment denying the alien protection in such country;\n(2)\nthe alien demonstrates that he or she is a victim of a severe form of trafficking in persons (as defined in section 214.11 of title 8, Code of Federal Regulations); or\n(3)\nthe only countries through which the alien transited en route to the United States were, at the time of such transit, not parties to—\n(A)\nthe Convention Relating to the Status of Refugees, done at Geneva July 28, 1951 (as made applicable by the Protocol Relating to the Status of Refugees, done at New York January 31, 1967 (19 UST 6223)); or\n(B)\nthe Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment, done at New York December 10, 1984.\n(b)\nNon-Refoulement obligations\nIf an asylum officer determines that an alien has entered, attempted to enter, or arrived in the United States along its southern land border on or after December 21, 2022, and does not meet the conditions set forth in paragraph (1), (2), or (3) of subsection (a), the asylum officer shall—\n(1)\nscreen the alien to determine whether the alien has a reasonable fear of persecution under the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment; and\n(2)\nif the asylum officer determines that such alien does not have a reasonable fear of persecution, enter a negative credible fear determination with respect to the alien’s application for asylum.",
+  "sponsors": [
+    {
+      "name": "James Lankford",
+      "politician_id": "2b8d4b89-2d7c-4b67-a5a1-72bd7c766e1e",
+      "role": "prime",
+      "version": "introduced 2022-12-21"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:26:33.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s5350is.xml",
+      "sha256": "40fc6e51c360ac59375ef70f6a7f6c8e5d0327c5eb5b59c3b1d12175d6b163f5"
+    }
+  }
+}

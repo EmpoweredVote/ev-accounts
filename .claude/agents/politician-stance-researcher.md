@@ -38,6 +38,10 @@ migration under the program's guards, never a query run directly against this se
 
 ### TOOL RULE — search to find, fetch to cite
 
+Look in what we hold first. Pages saved for any topic: `npm run page --prefix backend -- find --words "<regex>" --person <id>`.
+Bill texts: `npm run bill-text --prefix backend -- get <bill>`, never the state's site. Open and save a page with
+`npm run page --prefix backend -- save --url "<address>" --topic <key> --people <id>`: `ON FILE` means that we had it and nothing was opened.
+
 Use WebSearch to find where a source lives (a campaign site, a vote page, a questionnaire) when the
 URL patterns below do not reach it; a "no web presence" result usually means the URL was not found.
 Cite only pages you fetched with WebFetch and backed with a verbatim snippet in evidence.csv — a
@@ -191,7 +195,7 @@ cut (`…`) and every substitution (`[brackets]`) instead.
   name it in the reasoning. `statement` = the person's own words (questionnaire, debate, forum,
   interview, platform) — the only evidence most challengers have, and valid when it describes a chair.
   When both exist and conflict, the record wins and the reasoning says so.
-- **Recency matters** — actions from roughly the last three years outweigh older ones, unless the older action is more definitive.
+- **Whole life, newest first (codebook V5, 2026-12-24)** — collect acts and own words from every office, campaign and job, at any level. The newest on the question comes first; when two conflict (same thing, other direction), the newer governs; a newer, milder act does not cancel a stronger one. An older act still seats when nothing newer names a position. Name the year, and the office held then.
 - **Do not infer from party affiliation.** Base assessment on actual evidence.
 - **Use the full 1-5 range.** Two people on the same side of a topic often sit in different chairs; place each one by their own evidence.
 - **If position has shifted, use MOST RECENT position** but note the shift in reasoning.

@@ -628,6 +628,284 @@
           "sha256": "b10c78dcbb443bfe5ea9c07ded3ffc52df3fb5d56741c23ae0c588cc3f0b1d4c"
         }
       }
+    },
+    {
+      "id": "e371e595c4df5bec10ed5a005c72e2aa30ae839c21cbfaf7593077fc6d0125d4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: yea (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ec4d1a3faf026159ede03d042920e4f453392c8a6612f762b53847c29c7729",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "yea",
+      "motion": "Repassage, as amended by the Senate",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Repassage, as amended by the Senate, 2023-04-26: yea (tally 70–58); census gate: none.",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f266882c3a882b37f214a8df0943c769ddf2224f1971af767868cab017c2e47",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/62A-Aisha-Gomez.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? Access to a diverse array of age-appropriate books is crucial for fostering literacy and nurturing empathy among students. It's essential that our school libraries reflect the rich diversity of Minnesota families, including books that feature relatable characters and address real-life situations, including those concerning LGBTQ+ individuals and issues of racism. Unfortunately, there are efforts by some politicians and influential groups to restrict access to books that explore these important topics. As a community, we must vigorously defend students' freedom to read and ensure that all voices and experiences are represented in our educational resources. I firmly believe that every student should have the opportunity to see themselves reflected in literature. For LGBTQ+ students and those from marginalized communities, seeing characters who share their identities and experiences can be profoundly affirming and empowering. It not only enriches their reading experience but also contributes to a more inclusive and tolerant school environment. To safeguard our students' freedom to read, I support legislation that protects access to diverse literature in our schools. Such measures should promote inclusivity and respect for all communities, ensuring that our educational institutions remain bastions of learning and understanding. In summary, Minnesota should prioritize policies that uphold students' rights to access books that reflect their identities and experiences. By embracing diversity in literature, we not only promote literacy but also nurture a culture of acceptance and respect within our schools.",
+      "note": "Written answer to a teachers' union questionnaire for legislative candidates.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-25T02:18:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a0d31e1ef45ce89035bfc2869801754541d43b4552a004cb17760f73211aff62",
+          "sha256": "a0d31e1ef45ce89035bfc2869801754541d43b4552a004cb17760f73211aff62"
+        }
+      }
+    },
+    {
+      "id": "a5e3d67ccdde2764e9a14f074d3112ebf82b89a9b80ba2386334c2823878ae36",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62A-Aisha-Gomez.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to protect students and teachers’ rights to inclusive learning materials and resist censorship.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 62A.",
+      "subjects": [
+        "censorship",
+        "learning materials"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:11:05.257Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70f529142b4cd103a0c0c77de29f97d753f1a15531b121a872f6cb4d7bd365ba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Repassage, as amended by Conference,",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN House, Repassage, as amended by Conference,, 2024-05-15: yea (tally 68–59); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d000edc2104b79643fb31aec3a555a3f4521eb4111b7445c0052a2d17274643e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2265&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2265-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 2265 (2023): Commissioner of human services public health emergency transition procedures establishment; continuous medical assistance eligibility for children establishment",
+      "subjects": [
+        "create a state program that lowers out-of-pocket costs for some people who buy silver-level plans on MNsure, the state marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c9d08aadf0fcfa0a4526fc24ee70f1c54cc25da5acfa7d645802eb8f17153748",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2265&ssn=0&y=2023",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2265-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, Passage, 2023-03-30: yea (tally 82–44).",
+      "subjects": [
+        "waive premiums for MinnesotaCare, a public health program, through mid-2024, and set rules for the end of the federal COVID-19 emergency"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "65cef182b528add243e5a9e66e689c84c713ab5bd60dce8a8f1ba88d9101690c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0096&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-96-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 96 (2023): Transitional cost-sharing reduction, premium subsidy, small employer public option, and transitional health care credit established; MinnesotaCare eligibility e",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into it, and add temporary help with insurance costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "54dcac65fcaf4d37401ed0e7df552a1a11cd706799547ac909289952fcf0b966",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3057?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3057-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 3057 (2025): MinnesotaCare public option established, premium scale for public option enrollees established, commissioner of commerce required to seek a section 1332 waiver,",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into that public health program, up to an enrollment limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f88f0f9407c11fd57a8ce9ad2f60cb3fd798f9e941968904b29f2e278d29803",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1812?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1812-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1812 (2025): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "14826d4152d2cec289c7a870d9bdf7cd086f9c875c48468a11fc9498c5cd7e95",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1774&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1774-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1774 (2021): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7e82f89277f0d43ec7b7d5b30f91b33e85380a794ebfd63caaea9a57421ab84",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0915&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-915-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 915 (2023): Individual income tax provisions modified, Minnesota education credit expanded, and related technical changes made.",
+      "subjects": [
+        "expand a tax credit for school costs such as tutoring and books, which does not cover private school tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -656,6 +934,176 @@
       "found": 0,
       "at": "2026-12-03T23:39:58.731Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily",
+        "https://www.revisor.mn.gov/bills/94/2025/0/HF/2474/versions/1"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Aisha Gomez\" Minnesota state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aisha Gomez\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Aisha Gomez\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Aisha Gomez\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 11 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Aisha Gomez Representative Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:24:16.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aisha Gomez\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Aisha Gomez\" Minnesota house of representatives official campaign website issues priorities",
+        "search: \"Aisha Gomez\" Minnesota house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Aisha Gomez\" Minnesota house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.house.mn.gov/62A",
+        "https://www.house.mn.gov/members/membersR.asp?id=Rep_Aisha_Gomez",
+        "https://www.house.mn.gov/members/profile/news/15531/41714",
+        "https://www.house.mn.gov/members/profile/news/15531/41302",
+        "https://www.house.mn.gov/members/Profile/News/15531/41251",
+        "https://www.house.mn.gov/members/profile/news/15531/40315",
+        "https://www.house.mn.gov/members/profile/news/15531/39208",
+        "https://www.house.leg.state.mn.us/members/profile/news/15531/35718",
+        "https://mn.electionarchives.lib.umn.edu/candidate/aisha-gomez",
+        "https://ballotpedia.org/Aisha_Gomez",
+        "https://justfacts.votesmart.org/candidate/biography/183855",
+        "https://goodparty.org/candidate/aisha-gomez/minnesota-house-of-representatives-district-62a",
+        "https://bluevoterguide.org/district/MN/Minnesota_House_of_Representatives_District_62A/54027/846",
+        "https://www.mprnews.org/2024-voter-guides/2024-voter-guides-english/6",
+        "https://www.house.mn.gov/members/Profile/News/15552/40456",
+        "https://www.house.mn.gov/members/profile/news/15548/41379",
+        "https://www.house.mn.gov/members/profile/news/15548/40457",
+        "https://www.lrl.mn.gov/legdb/media?legid=15531",
+        "https://www.lrl.mn.gov/legdb/fulldetail?id=15531"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aisha Gomez\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

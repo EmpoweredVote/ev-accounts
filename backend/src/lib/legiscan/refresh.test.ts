@@ -7,7 +7,7 @@ vi.mock('./importer.js', () => ({
   statesWithLegislators: async () => ['CA', 'IN', 'TX'],
   emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, carryRepeatsSkipped: 0, specialsNotInCrosswalk: [], addOnly: { sessions: 0, rollCallsWritten: 0, votes: 0, refused: {}, refusedList: [], writtenList: [] }, guard: { wrongBill: 0, listedCopy: 0, membersCorrected: 0, membersLeftOut: 0, talliesApplied: 0, datesApplied: 0, notABill: 0, stale: [] }, errors: []}),
 }));
-vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
+vi.mock('./client.js', () => ({ DatasetRefused: class extends Error {}, MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
 const loadCrosswalk = vi.fn();
 vi.mock('../openstates/crosswalk.js', async (orig) => ({

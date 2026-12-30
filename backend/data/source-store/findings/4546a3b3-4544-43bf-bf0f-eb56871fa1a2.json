@@ -1455,47 +1455,329 @@
       }
     },
     {
-      "id": "f058c99008425888deea020e1ef3150edc30cab3cbe0d7978bd50682d97c8289",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/41750/race/3954/election/707",
-      "date": "2020-08",
-      "date_precision": "month",
-      "passage": "Criminals should not have access to guns. Law abiding citizens have their Right to gun ownership protected in the 2nd Amendment.",
-      "note": "His written answer to a voter guide question on what limits on gun ownership are needed for public safety (2020 race, 14th District). The same page records his answer of Yes to whether teachers should be allowed to carry guns at school. The page is undated, so the month is taken from the 2020 primary.",
+      "id": "f66d47154beb626a312ab82d3cbfcb25ac5b92b82649e9bf24619575c7b6bc08",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: nay (tally 61–37); census gate: none.",
       "subjects": [
-        "who may own a gun",
-        "Second Amendment rights",
-        "teachers carrying guns at school"
+        "Bans fracking for oil and natural gas statewide"
       ],
       "topic_keys": [
-        "gun-policy"
+        "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:37:47.356Z",
-        "method": "webfetch"
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
       }
     },
     {
-      "id": "8c45227dc7f885eaf1de7feb040c9fefcaa710f8f03be1af399d5570963c1119",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/41750/race/3957/election/1118",
-      "date": "2024-08",
-      "date_precision": "month",
-      "passage": "We need to enforce laws on those who misuse guns (criminals) and not punish law-abiding gun owners. When a gun bill was presented in 2023 in the State House, we offered an amendment to increase penalties on criminals who used guns in the commission of a crime.",
-      "note": "His written answer to a voter guide question on what limits on gun ownership are needed (2024 race, 15th District). The same page records his answer of Yes to whether teachers should be allowed to carry guns at school. The page is undated, so the month is taken from the 2024 primary.",
+      "id": "57676dfa29d39766b840251e2b4ee28e7a9da4f1493aae2b26b1ce0fcb024f8c",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/HB1585/2025",
+      "date": "2025-01-24",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1585-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Washington House Bill 1585 (2025). Every new applicant must have proof of citizenship, through an enhanced licence on record or papers such as a passport or birth certificate, before the registration is complete. Voters already registered must prove citizenship too or be cancelled. The bill says: \"If the applicant has not proven citizenship, the county auditor shall send a notice to the voter stating that the voter registration is incomplete\".",
       "subjects": [
-        "penalties for criminals who use guns",
-        "limits on lawful gun owners",
-        "teachers carrying guns at school"
+        "voter identification"
       ],
       "topic_keys": [
-        "gun-policy"
+        "voting-rights"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:37:47.356Z",
-        "method": "webfetch"
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5778b224bb87e1abb5f8b403f2cbe15fdd88fbdf4fb5a28827acdef469f82e95",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-02-28: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0335c38cfe1dcb951ffa12382f9d2e2208a2291acfdfa55668ca4593c7319310",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-03-11: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab033df197139fd8878df7609c511120a47ffe7b4141e6835000abbacb71c4a1",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage (#7)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage (#7), 2024-02-10: nay (tally 58–39); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6e2d53adf8cd7cbee60e5e9736a623c9b5e65edff952dd82b44a96f52aa2235",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the Senate (#24)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#24), 2024-03-05: nay (tally 57–38); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "989f02bafadfb2fe93b1fe4a5c446519dd6982fdc17c4e69138129d795310f0f",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2025-04-15: nay (tally 56–39).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eab52d84edda82b3368333243c0d667d8ea2ed7a303b0e0dc5112d9ac68ded45",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#25)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#25), 2019-04-10: nay (tally 54–38).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3703c25397966e4300590e49d46068a793e86d6c49949cd15d8210373a893c3",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-04-27",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "nay",
+      "motion": "House Final Passage as recommended by the Conference Committee (#1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as recommended by the Conference Committee (#1), 2019-04-27: nay (tally 56–41).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42096cc9c985b88c2a834fc9cc15457188109cf7dbb2d8c707385b71bf24f60f",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2338&Year=2019&Initiative=false",
+      "date": "2020-02-17",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2338-2019",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage (#8)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage (#8), 2020-02-17: yea (tally 93–5).",
+      "subjects": [
+        "apply rules against discrimination and on mental health coverage to additional kinds of health plans, including short-term and student plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5cc473bcd6c90985445e3738e6cad6f534714912f82672504b9dd52059b576a5",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1870&Year=2019&Initiative=false",
+      "date": "2019-03-01",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1870-2019",
+      "act": "nay",
+      "motion": "House Final Passage (#38)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage (#38), 2019-03-01: nay (tally 56–38).",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "233e9a0bd3613c29cc5980f3b8f7bd824a2a700461f3ead07bb29cc1f01b239a",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1870&Year=2019&Initiative=false",
+      "date": "2019-04-01",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1870-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the Senate (#2)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the Senate (#2), 2019-04-01: nay (tally 56–37).",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a2a705cda7b3175837fa256e63002cf71a863e1e905e34a8015bcf376723b7b0",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-04-08",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#12)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#12), 2021-04-08: nay (tally 55–43).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1530,6 +1812,136 @@
       "found": 2,
       "at": "2026-11-13T20:37:47.356Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris Corry\" Washington state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris Corry\" Washington state representative campaign website issues abortion life reproductive rights; \"Chris Corry\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris Corry\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 3 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Chris Corry State Representative (Position 1) Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:51:24.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Corry\" Washington state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/984",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/899"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Corry\" Washington state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 2 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/707 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/802 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/644 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/984 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/41750/race/3954/election/587 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f058c99008425888deea020e1ef3150edc30cab3cbe0d7978bd50682d97c8289",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/41750/race/3954/election/707",
+        "date": "2020-08",
+        "date_precision": "month",
+        "passage": "Criminals should not have access to guns. Law abiding citizens have their Right to gun ownership protected in the 2nd Amendment.",
+        "note": "His written answer to a voter guide question on what limits on gun ownership are needed for public safety (2020 race, 14th District). The same page records his answer of Yes to whether teachers should be allowed to carry guns at school. The page is undated, so the month is taken from the 2020 primary.",
+        "subjects": [
+          "who may own a gun",
+          "Second Amendment rights",
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:37:47.356Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "8c45227dc7f885eaf1de7feb040c9fefcaa710f8f03be1af399d5570963c1119",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/41750/race/3957/election/1118",
+        "date": "2024-08",
+        "date_precision": "month",
+        "passage": "We need to enforce laws on those who misuse guns (criminals) and not punish law-abiding gun owners. When a gun bill was presented in 2023 in the State House, we offered an amendment to increase penalties on criminals who used guns in the commission of a crime.",
+        "note": "His written answer to a voter guide question on what limits on gun ownership are needed (2024 race, 15th District). The same page records his answer of Yes to whether teachers should be allowed to carry guns at school. The page is undated, so the month is taken from the 2024 primary.",
+        "subjects": [
+          "penalties for criminals who use guns",
+          "limits on lawful gun owners",
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:37:47.356Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

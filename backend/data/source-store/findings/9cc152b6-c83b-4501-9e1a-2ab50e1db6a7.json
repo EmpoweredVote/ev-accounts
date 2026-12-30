@@ -1107,7 +1107,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:12:49.301Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7f65aa4c9c8c93bc1443c42793ba40b671ae57b84fb76ddbedda8828a5a781d4",
+          "sha256": "7f65aa4c9c8c93bc1443c42793ba40b671ae57b84fb76ddbedda8828a5a781d4"
+        }
       }
     },
     {
@@ -1129,6 +1133,453 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:12:49.301Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "503cea938a2e075e070417e42607964363561215788b6c935bb4de089ae051a3",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/2r/bills/hcr2033p.pdf",
+      "date": "2022-06-23",
+      "date_precision": "day",
+      "passage": "That the Members of the Legislature hereby notify the President of the United States Senate, the Speaker of the United States House of Representatives and the Members of Congress from the State of Arizona that it is the justifiable position of the Arizona State Legislature that we set aside the results of the Maricopa, Pima and Yuma County elections as irredeemably compromised and reclaim the 2020 Presidential Electors due to the irredeemably flawed nature of these elections that prevent the declaration of a clear winner of said presidential electors.",
+      "act": "sponsor",
+      "motion": "Sponsor of AZ HCR2033 (2022): decertifying Arizona's 2020 electors",
+      "note": "The measure they sponsored, dated 2022-06-23; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da8423a5c9187d543477e888a14850a5174d2ef95a8d526dd5dafc8317e12c08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2024-02-28: yea (tally 31–28); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "50b425c4539991e6d64384f53e2fadc2e225eb93617876b6f8e33f62f126fd25",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ House, House - Third Reading, 2026-06-12: yea (tally 51–3); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c47dd97a3a80c0049fbb9f77d17d3fd3aedec198fd86cd5263d21dbbab511014",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–23); census gate: none.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "383a50b32190499b612e31dcaf7d5aa4f26a6a845139a8ec6c911c128ecf409b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ac667914aabfa8b0f02480f562cdb7de14d49afb9591e5641b4ba671ac8ea7e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82377",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2547-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-03: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "public funding ban: family planning contracts with abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51fc09bed2c7b1eb88338cb8fc6cae6e22b16a7fee23d87c5cf0cf6c660587a8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed, 2024-04-24: nay (tally 32–28); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3168c384ca8b51eed5ebab2b244f422dd56d83c91ede0c568b32ed7b276ae82",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-04: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53709a34e12b30c351696c6f6537d376d19a75036a26cfa85bd7bcdf526ba128",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1164-2022 (LegiScan sponsor list): SB 1164 (Laws 2022, Chapter 105) (2022 Second Regular (55th Legislature)) — 15-week gestational limit; medical emergency exception only; class 6 felony; keeps 13-3603 in force.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e033d38ca73f29cedd954f17fd7088807a38753fb6c9f0d666bbfaf1787afe4c",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20200712000130/https://www.azvoterguide.com/candidate/arizona-house-of-representatives/quang-nguyen/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S* I am a prolife and I firmly believe life begins at conception and ends at natural death.",
+      "note": "Own answer as a candidate for state representative in 2020 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b21b41f1c4c3fa71284e1d9363e10b3f4ad42b2240501d1f61f386ab23b2d869",
+          "sha256": "b21b41f1c4c3fa71284e1d9363e10b3f4ad42b2240501d1f61f386ab23b2d869"
+        }
+      }
+    },
+    {
+      "id": "4f271609b10365697eb965dfb1997013c663b1a1452943056cba9f64bd19c303",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220813025132/https://www.azvoterguide.com/candidate/state-house/nguyen-quang/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S* I oppose all forms of abortion, no exception!!!",
+      "note": "Own answer as a candidate for state representative in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fd5ffc3c607642116ceb041d3fc210808df9e058d4114dfb7a53df2223de8643",
+          "sha256": "fd5ffc3c607642116ceb041d3fc210808df9e058d4114dfb7a53df2223de8643"
+        }
+      }
+    },
+    {
+      "id": "32458eafd34c1e8c557978f8afc8700aa8342392e589f5a2ea394220569b158f",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2r/bills/hb2748p.htm",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant lawful presence in the United States or asylum",
+      "act": "sponsor",
+      "motion": "Arizona House Bill 2748 (2024), a bill to make it a state crime to enter Arizona \"directly from a foreign nation at any location other than a lawful port of entry\"",
+      "note": "ACT: sponsor of Arizona House Bill 2748 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9df92d52e6bb0f80f3d4c1ac06b117668339d36ab2a435ae79502e421efef3ce",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79820?SessionId=128",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1007-2024",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2024-04-03: yea (tally 31–21); census gate: none.",
+      "subjects": [
+        "SB 1007 (2024 Arizona Regular Session): schools; sexually explicit materials; classification"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b30e790697a15017edf49c61dd31e47324fed8165391247c17963a3ec8e0831f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78974?SessionId=127",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1323-2023",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-05-15: yea (tally 30–28); census gate: none.",
+      "subjects": [
+        "SB 1323 (2023 Arizona Regular Session): schools; sexually explicit materials; classification"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ad94ad6cff0182e95cf11220517232d96865db6448dcd5ba90ccd64f8d7702f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79375?SessionId=127",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1696-2023",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-05-15: yea (tally 31–27); census gate: none.",
+      "subjects": [
+        "SB 1696 (2023 Arizona Regular Session): sexually explicit materials; government; prohibition"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0458dc1cee053f819aed9ecc02f423676dcef6b9049ac86f6822c02d6054243c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-04-26: yea (tally 31–28).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1217,6 +1668,95 @@
       "found": 3,
       "at": "2026-11-11T04:12:49.301Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.216Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Quang Nguyen\" Arizona state representative asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 10 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Quang Nguyen\" Arizona state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Quang Nguyen\" Arizona state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 1 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/51961/race/9788/election/904 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51961/race/9788/election/980 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51961/race/9788/election/1243 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51961/race/9788/election/677 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51961/race/28195/election/1426 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51961/race/9788/election/794 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

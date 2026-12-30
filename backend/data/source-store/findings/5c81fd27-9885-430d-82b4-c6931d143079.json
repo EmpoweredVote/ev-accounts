@@ -1,6 +1,55 @@
 {
   "politician_id": "5c81fd27-9885-430d-82b4-c6931d143079",
-  "findings": [],
+  "findings": [
+    {
+      "id": "feba77a7b4487f3f8adec3c92294bb15c6b2de739b18a6ed8230f78949e10c1f",
+      "kind": "own-words",
+      "url": "https://www.reneeforhouse.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will always fight to ensure Washington State is a 100 percent pro-choice state that keeps women’s health care decisions between a women and her doctor.",
+      "note": "Campaign site, section headed 100 percent pro-choice.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/75bce783c87e3903d07e59a00a673070ad175c24d5fb23425cb3e76b90a3a7ec",
+          "sha256": "75bce783c87e3903d07e59a00a673070ad175c24d5fb23425cb3e76b90a3a7ec"
+        }
+      }
+    },
+    {
+      "id": "ca6bca74f858e020ac69256ddcdf06bd52dcd12f5a703198ddfdc481b7903e34",
+      "kind": "own-words",
+      "url": "https://www.reneeforhouse.com/#:~:text=I%20will%20always%20fight%20to%20ensure%20Washington",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will always fight to ensure Washington State is a 100 percent pro-choice state that keeps women’s health care decisions between a women and her doctor.",
+      "note": "Campaign site, section headed 100 percent pro-choice.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/75bce783c87e3903d07e59a00a673070ad175c24d5fb23425cb3e76b90a3a7ec",
+          "sha256": "75bce783c87e3903d07e59a00a673070ad175c24d5fb23425cb3e76b90a3a7ec"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -30,6 +79,185 @@
       "found": 0,
       "at": "2026-11-13T20:47:21.975Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on drilling or mining",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only unrelated drilling coverage; nothing on her",
+        "search 2 (name + offshore drilling / leasing, Washington): returned general offshore leasing coverage; nothing naming her",
+        "search 3 (name + fracking or coal mining): returned unrelated fracking and coal coverage; nothing naming her",
+        "search 4 (name + energy issues): returned voter-guide profiles of her and unrelated officials' energy pages; no energy statement by her",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement): returned general Washington fossil fuel coverage; nothing naming her",
+        "search 6 (site search of her campaign site for drilling, oil, gas, energy): returned nothing from her site",
+        "campaign site https://www.reneeforhouse.com: read home page text; about, endorsements and child care; nothing on drilling, mining or energy",
+        "https://ivoterguide.com/candidate/93075/race/34982/election/1502: profile for the Nov 3, 2026 general election for State Rep., Dist. 26 Pos. 2; energy questions marked did not answer",
+        "blocked: https://ballotpedia.org/Renee_Hernandez_Greenfield (empty response)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-26-2-2026-primary/ (403)",
+        "not reviewed: https://arcwa.org/wp-content/uploads/2026/07/Renee_Hernandez_Greenfield.pdf (disability-advocacy survey PDF, could not extract text)",
+        "gig harbor letter to the editor supporting her: fetched, nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "scope: a candidate for state House, district 26, position 2; a voter-guide page lists her in the Nov 3, 2026 general; no certified primary result found. Holds no office touching the subject."
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:37.909Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 3 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Renee Hernandez Greenfield\" Washington state representative campaign website issues abortion life reproductive rights; \"Renee Hernandez Greenfield\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Renee Hernandez Greenfield\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 8 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Renee Hernandez Greenfield\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Renee Hernandez Greenfield\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Renee Hernandez Greenfield\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://reneeforhouse.com",
+        "https://reneeforsenate.com",
+        "https://arcwa.org/wp-content/uploads/2026/07/Renee_Hernandez_Greenfield.pdf",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-26-2-2026-primary/",
+        "https://www.gigharbornow.org/opinion/letters-to-the-editor/letter-to-the-editor-renee-hernandez-greenfield-represents-our-community/",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_26/32711/571",
+        "https://bluevoterguide.org/es/district/WA/Washington_House_of_Representatives_District_26/32711/571",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_26/55622/721"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.847Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.212Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Renee Hernandez Greenfield\" Washington state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93075/race/34982/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93075/race/28824/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.131Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Renee Hernandez Greenfield of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Renee Hernandez Greenfield Washington house of representatives official website issues health care\": finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:05:40Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

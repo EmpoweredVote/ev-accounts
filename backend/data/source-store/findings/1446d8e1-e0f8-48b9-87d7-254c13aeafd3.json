@@ -1,0 +1,288 @@
+{
+  "politician_id": "1446d8e1-e0f8-48b9-87d7-254c13aeafd3",
+  "findings": [
+    {
+      "id": "cd4489c7a55f834f0ae49a8fd1647d5263fe8770e262d555ec68b54406b26096",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/1172025-democratic-candidate-for-governor-rob-sand-ljldhd",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I'm, in general a supporter of reproductive freedom. I think that the six-week abortion ban goes too far. [...] I can't unilaterally repeal a six-week ban, but I can stop us from making it worse.",
+      "note": "Said on a public television program as a candidate for governor of Iowa.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/aa7498a9e02c8ceb6e4a5004d67b0857e18903d7fa29e67eaf386c14b20e4ef8",
+          "sha256": "aa7498a9e02c8ceb6e4a5004d67b0857e18903d7fa29e67eaf386c14b20e4ef8"
+        }
+      }
+    },
+    {
+      "id": "72f8939f0e9d3c1556937aaa64ba26f73cc4a685a47ba6e8b2798df67db7aeb0",
+      "kind": "own-words",
+      "url": "https://www.radioiowa.com/?p=164301",
+      "date": "2022-12-12",
+      "date_precision": "day",
+      "passage": "A Democrat endorsed a Republican and a Republican endorsed a Democrat…That’s the sort of focus that we need,",
+      "note": "Interview as state auditor. The station says the auditor supports open primaries and ranked choice voting, and prints these words about Alaska, which uses both.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.214Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7d192708d5a72f2088c79c6e51bb7439fded46b9adf247c1211cab4b5d0258df",
+          "sha256": "7d192708d5a72f2088c79c6e51bb7439fded46b9adf247c1211cab4b5d0258df"
+        }
+      }
+    },
+    {
+      "id": "c88767ace001b549375dd7a09a02e16e3a3c505353400ba62ee847625ab2091f",
+      "kind": "own-words",
+      "url": "https://robsand.com/issues/accountability-for-all/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In the general elections, Iowans can use approval voting: vote for as many of the candidates have earned your support and whoever has the most support, wins.",
+      "note": "Campaign website as a candidate for governor, on elections in Iowa. Approval voting is another method: voters mark every candidate they approve of and do not rank them. The page does not name ranked-choice voting and has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "ranked-choice-voting winners step 3, npm run page -- save",
+        "fetched_at": "2026-12-28T07:38:49.681Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "41a259d48082207da7d031979cb2565ecd2e7bff0fa59ffe8bb0451f78b48054",
+      "kind": "own-words",
+      "url": "https://iowastartingline.com/?p=48838",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "For us, being out there, talking to the public, talking to people who are receiving public grants and doing good work with it like this, caring for the homeless, for example, we can hear things that are going on in the grant receiving or grant writing process that maybe can help us remove friction points or help things move more smoothly",
+      "note": "Said as state auditor after a visit to a group that serves homeless people in Des Moines, on public grants.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rob Sand\" Iowa Governor guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Rob Sand\" Iowa candidate for governor abortion position ban weeks exceptions Roe viability: finished; 6 pages listed, 2 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 25 pages listed, 13 opened and read, 12 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 34 pages listed, 17 opened and read, 17 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rob Sand\" Iowa Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Rob Sand\" Iowa Governor official campaign website issues priorities",
+        "search: \"Rob Sand\" Iowa Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Rob Sand\" Iowa Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://RobSand.com",
+        "https://www.iowapublicradio.org/political-news/2026-04-30/rob-sand-announces-water-quality-and-health-plan-with-emphasis-on-farmer-support",
+        "https://www.dakotanewsnow.com/2026/10/24/candidates-iowa-governor-discuss-their-top-priorities-cancer-cost-living/",
+        "https://www.iowapublicradio.org/political-news/2026-06-11/rob-sand-dave-muhlbauer-iowa-democratic-governor-campaign-manning",
+        "https://www.axios.com/local/des-moines/2025/05/12/rob-sand-iowa-governor-campaign",
+        "https://www.iowapbs.org/shows/iowapress/episode/14231/democratic-nominee-governor",
+        "https://goodparty.org/candidate/rob-sand/iowa-governor",
+        "https://www.newsfromthestates.com/node/434488",
+        "https://guides.vote/wp-content/uploads/2026/08/Iowa-Governor-Guide-2026.pdf",
+        "https://guides.vote/wp-content/uploads/2026/08/Iowa-Governor-Guide-2026_Spanish.pdf",
+        "https://guides.vote/guide/2026-iowa-governor-voters-guide/",
+        "https://news.ballotpedia.org/2026/07/24/sand-and-lahn-on-their-visions-for-iowa-better-and-truer-not-redder-or-bluer-and-the-safest-freest-most-family-centered-state-in-america/",
+        "https://www.iowapublicradio.org/political-news/2026-04-02/rob-sand-accountability-plan-governor-midterm-elections",
+        "https://www.kttc.com/2026/04/11/inside-iowa-politics-rob-sands-plan-change-elections/?outputType=amp",
+        "https://ballotpedia.org/Rob_Sand",
+        "https://goodparty.org/people/rob-sand-93225d6c",
+        "https://iowastartingline.com/2026/04/03/rob-sand-accountability-for-all-election-2026-iowa-governor/",
+        "https://robsand.com/",
+        "https://robsand.com/vote",
+        "https://robsand.com/about",
+        "https://robsand.com/news/rob-sand-full-election-night-remarks",
+        "https://robsand.com/priorities",
+        "https://robsand.com/news",
+        "https://robsand.com/news/tripartisan-coalition-for-rob-sand-grows",
+        "https://robsand.com/news/rob-sand-continues-iowa-for-all-tour-in-southeast-iowa-visiting-rural-hospital-meeting-with-voters-union-workers",
+        "https://robsand.com/news/information-on-2026-general-election-debates",
+        "https://robsand.com/news/inside-elections-becomes-third-major-race-rater-to-move-iowa-governors-race-in-rob-sands-favor-to-toss-up",
+        "https://robsand.com/news/rob-sand-hits-the-ground-running-in-week-one-of-the-general-election",
+        "https://robsand.com/news/statement-on-iowa-primary-election-results"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.849Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rob Sand\" Iowa Governor candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.133Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Rob Sand of Iowa Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Rob Sand Iowa Governor official website issues health care\": finished",
+        "31 pages listed, 25 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:06:20Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

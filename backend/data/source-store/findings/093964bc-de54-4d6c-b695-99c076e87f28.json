@@ -1,0 +1,150 @@
+{
+  "politician_id": "093964bc-de54-4d6c-b695-99c076e87f28",
+  "findings": [
+    {
+      "id": "73b85234067842d6401ad5dbbc66ac24f04d8e4add0c40606b4778ef0721dddc",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/marion-county-clerk-race",
+      "date": "2022-10-21",
+      "date_precision": "day",
+      "passage": "On Jan. 6, 2020, we saw the worst that our country can produce when the U.S. Capitol was invaded. It was terrifying, and humbling – because for all the progress we’ve made, it’s clear that there’s so much work to be done.",
+      "note": "Answer of Kate Sweeney Bell, then a candidate for Marion County clerk, to a WFYI question on the most pressing issue for the next clerk. The page prints the year of the attack on the Capitol as 2020; it was 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T15:08:27.285Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d6d30de51b2d02e901575543e765bfa6525757444be16c2a6117a32dbecd1b97",
+          "sha256": "d6d30de51b2d02e901575543e765bfa6525757444be16c2a6117a32dbecd1b97"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Marion County Indianapolis \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" mayor Hogsett council clerk",
+        "search: Kate Sweeney Bell Marion County clerk proof of citizenship voters removed BMV",
+        "https://indianacapitalchronicle.com/2026/06/09/indiana-rejects-cancels-voter-registration-for-more-than-half-of-flagged-immigrant-hoosiers/",
+        "https://www.newsfromthestates.com/node/411532",
+        "https://www.wfyi.org/news/articles/officials-advocates-flag-privacy-voter-suppression-concerns-for-election-security-bill",
+        "https://www.ipm.org/news/2026-04-16/civil-rights-advocates-fear-citizenship-verification-law-could-block-many-naturalized-voters",
+        "https://www.yahoo.com/news/articles/secretary-state-diego-morales-sued-194924224.html"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kate Bell\" Marion County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kate Bell\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a WFYI voter guide of 2022"
+      ],
+      "places": [
+        "opened by script: https://www.wfyi.org/news/articles/marion-county-clerk-race"
+      ],
+      "found": 1,
+      "at": "2026-12-24T15:08:27.285Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kate Bell\" Marion County Circuit Court Clerk Indiana campaign website issues abortion life reproductive rights; \"Kate Bell\" Marion County Circuit Court Clerk Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Kate Bell\" Marion County Circuit Court Clerk Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 5 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kate Bell\" Marion County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kate Bell\" Marion County Indiana candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Kate S Bell Marion County Indiana circuit court clerk candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 13 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:48:58Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

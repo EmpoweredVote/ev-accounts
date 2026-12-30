@@ -263,6 +263,361 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "9f98d254e48c1a277c8ff6235a7311955d6e9451b603dc5ffe1bd0ffa06f83c2",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1500",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1500-2021",
+      "act": "yea",
+      "motion": "House Floor: HB 1500 PN 1563, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 1500 PN 1563, FP, 2021-06-08: yea (tally 120–83); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "92bc64dde28ae50f7fed56840f0f41ca6867472d1597bdf642bc0325c6a87b1e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "nay",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: nay (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "4118d2a9130d32fb891852eee7606e38d8a487676f692155689dd5f773b8012a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=320",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-320-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-320-2023 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination and further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-320-2023/PA-HB-320-2023.introduced.txt",
+          "sha256": "777285581e8b7207bd801725fa7aa83ddfd1259ae65439374297df0c86a4de17"
+        }
+      }
+    },
+    {
+      "id": "adfc0dc95b32aa9db5b11060142519a7cf09506af1b51cd16025a31300172574",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=904",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-904-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-904-2021 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/dec/PA-HB-904-2021.txt",
+          "sha256": "3a75ef3b5c9511fd96ebb9e337a4ab3a264f40fa1c32104cded81d3cf3b19188"
+        }
+      }
+    },
+    {
+      "id": "157e9dad8ecb573e64eaf7c624abbacac1c7a5ba169e48e6e2822c86e1b97145",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2461",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2461-2021",
+      "act": "yea",
+      "motion": "House Floor: HB 2461 PN 2907, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HB 2461 PN 2907, FP, 2022-04-11: yea (tally 116–84); census gate: none.",
+      "subjects": [
+        "Cancels Executive Order 2015-03 and any other order or policy that conflicts with leasing under state forests and parks",
+        "Sets up a program to lease oil and gas rights under state forests and parks, drilled from outside their borders"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:10:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-2461-2021.amended.txt",
+          "sha256": "9bcdb8f3d0737be00a1eaab9f47e18684d9cb30de610a7624cfd48d86b2c5b37"
+        }
+      }
+    },
+    {
+      "id": "ea74cecb29b914f2ce733297d004d15e2ffe94657680fe130c03909fe6e7ce2e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=R&bn=189",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "PA-HR-189-2021",
+      "act": "yea",
+      "motion": "House Floor: HR 189 PN 2879",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HR 189 PN 2879, 2022-03-30: yea (tally 126–72); census gate: none.",
+      "subjects": [
+        "urges the President and Congress to resume regular federal lease sales",
+        "urges an immediate program to allow offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:57:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-189-2021.introduced.txt",
+          "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
+        }
+      }
+    },
+    {
+      "id": "4a10cbe8bf531c2188454ba5f93f24d654c06e87cc60cc92ae09b84aee1fe19e",
+      "kind": "own-words",
+      "url": "https://archive.triblive.com/local/westmoreland/trump-house-creator-leslie-baum-rossi-seeks-nod-to-run-for-open-state-house-seat/",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "I feel, and will always feel, that he won and by a lot in our state. When we went to bed, he was winning by such a wide margin that I didn’t have a slightest concern, and then I woke up in the morning like everyone else to see that had flipped in every swing state after they stopped counting,",
+      "note": "Said to the newspaper when starting a campaign for the state House, as Leslie Baum Rossi. \"He\" is Donald Trump, \"our state\" is Pennsylvania.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aba074fe0c06691bc854a703a476e453670d1ce21f91ac2789546b4c9f3509be",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2234",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2234-2023",
+      "act": "nay",
+      "motion": "House Floor: HB 2234 PN 3056, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2234 PN 3056, FINAL PASSAGE, 2024-06-05: nay (tally 106–96).",
+      "subjects": [
+        "create financial help for people who buy plans on the state insurance marketplace, which marketplace fees on insurers may fund"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2cd67095325e2257e90fee27c1bd7cdfad8ad3c1a548e12a3d075cbb5b17f672",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2564",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2564-2023",
+      "act": "nay",
+      "motion": "House Floor: HB 2564 PN 3600, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2564 PN 3600, FINAL PASSAGE, 2024-10-09: nay (tally 174–28).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e4d1eee5612336d31fde46058d074c07a78d9fbbb6fff0fee8d191062ddf13c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "nay",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: nay (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3175f0871a0986fe44cb7595a73c20c3134faba580814c9b1a15ac4fb6b4bf2a",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=H&type=B&BN=1",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1 (2021): An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949,  in preliminary provisions, providing for learning pod prote",
+      "subjects": [
+        "let any parent in the state ask for a state-funded account for their child's school costs, including private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb47c65cb9fa7080acae2c4eafc114a8d45beda782eaf2836d9a48ff0cc02737",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2169",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2169-2021",
+      "act": "yea",
+      "motion": "Floor: HB 2169 PN 3059, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 2169 PN 3059, FP, 2022-04-27: yea (tally 104–98).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0274fd2fd5015094253d09fae595efa603484b3dc96b1a28933798fb59d233",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1432",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1432-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1432 (2023): Establishing the Lifeline Scholarship Program and the Lifeline Scholarship Fund.",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2356ad5387e3e8b05bcbc00895b3c83dc98fa961ad9878b6d21a0a86050162e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "nay",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: nay (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -358,6 +713,88 @@
       "found": 0,
       "at": "2026-10-30T20:41:57.070Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pennsylvania lawmakers candidates whether Joe Biden legitimately won 2020 election",
+        "search: Pennsylvania state lawmakers letter lawsuit resolution 2020 election result",
+        "search: Pennsylvania voter guide questionnaire legislative candidates 2020 election",
+        "search: Leslie Rossi PA \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Leslie Rossi PA \"January 6\" OR \"electoral votes\" OR certified statement",
+        "search: Leslie Rossi Pennsylvania legislature candidate questionnaire OR interview OR debate \"2020 election\"",
+        "search: Leslie Rossi Trump House says election stolen state representative",
+        "opened by script: https://www.cityandstatepa.com/personality/2021/05/qa-trump-house-creator-and-freshman-state-rep-leslie-rossi/364598/",
+        "opened by script: https://www.aol.com/news/pennsylvania-gop-candidate-built-shrine-153148555.html",
+        "opened by script: https://www.cbsnews.com/amp/pittsburgh/news/leslie-rossi-trump-house-nomination-pa-legislature",
+        "opened by script: https://www.cbsnews.com/amp/pittsburgh/news/special-state-house-race-features-founder-of-trump-house-and-a-republican-turned-democrat",
+        "opened by script: https://issuu.com/citystatepa/docs/cspa-06202021-web-issue/s/12530025",
+        "opened by script: https://ivoterguide.com/candidate/57916/race/1823/election/875"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:16:35.624Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Leslie Rossi\" Pennsylvania state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened by script: https://archive.triblive.com/local/westmoreland/trump-house-creator-leslie-baum-rossi-seeks-nod-to-run-for-open-state-house-seat/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Leslie Rossi\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Leslie Rossi\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57916/race/1823/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57916/race/33117/election/1477 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

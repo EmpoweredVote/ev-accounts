@@ -2608,6 +2608,447 @@
           "sha256": "4b8ae39809f336c0d40af428dc8fd6b21923a3be0d49c8e9535a80f48ae53f48"
         }
       }
+    },
+    {
+      "id": "09f961f2b1af196d28c2c9473b55fda1aa9c00f38653e8b31ac2d5b44ce92fb5",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2022-02-24: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "209b6935118c95141debebea09945abc8aed8aee3219aa308169a383b2569527",
+      "kind": "record",
+      "url": "https://wpln.org/tn-senate-gop-letter-supporting-pres-trump",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "We believe that, due to unprecedented mail-in voting and razor-thin margins in multiple states, the ultimate result remains uncertain. There have been reports of irregularities in many critical states such as Michigan, Georgia, Nevada and Pennsylvania. Until these irregularities have been thoroughly investigated and court appeals have been exhausted, no winner should be declared.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state senators to Tennessee voters on the presidential election, November 10, 2020",
+      "note": "Signed letter, a week after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.918Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30",
+          "sha256": "af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30"
+        }
+      }
+    },
+    {
+      "id": "31f8e18db6d32f8f661dfcea29eaa571ca112c76cabef93fb0646452695f791d",
+      "kind": "record",
+      "url": "https://bw-wgnsce-site.s3.amazonaws.com/media_library/TN_Senate_GOP_letter_supporting_Pres._Trump.pdf",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "We believe that, due to unprecedented mail-in voting and razor-thin margins in multiple states, the ultimate result remains uncertain. There have been reports of irregularities in many critical states such as Michigan, Georgia, Nevada and Pennsylvania. Until these irregularities have been thoroughly investigated and court appeals have been exhausted, no winner should be declared.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state senators to Tennessee voters on the presidential election, November 10, 2020",
+      "note": "Signed letter, a week after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:37:04.612Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30",
+          "sha256": "af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30"
+        }
+      }
+    },
+    {
+      "id": "c9bc72e119e8bee9ced3276db7f69ae667b37af1228c37e6b47bb451a6a6c25d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1180&ga=110",
+      "date": "2017-05-01",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1180-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: THIRD CONSIDERATION AMENDED",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: THIRD CONSIDERATION AMENDED, 2017-05-01: yea (tally 27–3); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1180-2017.txt",
+          "sha256": "bb7bba6caf699faaff229d56c4a86cd9cf740588077948d1e1445d88a7935b45"
+        }
+      }
+    },
+    {
+      "id": "e2702a0d2cc6d40569792996717a058544a179f7a5daeb1d3c14c6b4489967b4",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2019-04-22: yea (tally 25–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d8cc3915eef56dddb1a6f945b5ce2464a3d864fe2f2b7fb0a51715bb2d436",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2024-04-10: yea (tally 26–3); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6802075b6a47fd3506fe580a40fc060f4df363d37155147750e9efce01b892f8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2026-04-13: yea (tally 26–6); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7a331dc8c6808748c78ba583f28f333424653b717ddfba349299d7e2c72749b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2023-03-13: yea (tally 27–6); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fa9d24826480012490b10480c837d1b7bf65e2c798417536e2c00f841bffdb8c",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1180&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1180-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-1180-2017 (LegiScan sponsor list): As enacted, enacts the \"Tennessee Infants Protection Act,\" which prohibits abortion of a viable fetus except in a medical emergency and requires testing to determine viability if a woman is at least 20 weeks pregnant. - Amends TCA Title 39, Chapter 15, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1180-2017.txt",
+          "sha256": "bb7bba6caf699faaff229d56c4a86cd9cf740588077948d1e1445d88a7935b45"
+        }
+      }
+    },
+    {
+      "id": "16f9d4734a3ae260de42d8a27554a5dca002d21474f20aa255a08e621b0e54ac",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1236&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1236-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-1236-2019 (LegiScan sponsor list): As introduced, prohibits abortions from the point a fetal heartbeat is detected; creates exceptions. - Amends TCA Title 39, Chapter 15, Part 2 and Title 68, Chapter 11, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1236-2019.txt",
+          "sha256": "acdafae38e79011f0bba213f7199a6430d5880bd2bd3e2dfa6e8b53e26c412f4"
+        }
+      }
+    },
+    {
+      "id": "8b07b36eff218628dbb355d8bd3879c1099320f3996b32070396c4db5e69c33f",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-1257-2019 (LegiScan sponsor list): SB 1257 / HB 1029 (Human Life Protection Act), Public Chapter 351 (111th GA 2019) — Trigger ban: abortion is a Class C felony; affirmative defense for a licensed physician acting to prevent death or serious risk of substantial and irreversible impairment of a major bodily function..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b1a5e8e0f054572272935e541b0a6080cff29f93acfbe7dbd0291daf9d440099",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0244&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-244-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-244-2017 (LegiScan sponsor list): As enacted, requires, in cases where an ultrasound is performed as part of an examination prior to an abortion, the person who performs the ultrasound to offer the woman the opportunity to learn the results of the ultrasound; requires, if ultrasound is performed, that report of abortion indicate whether or not a heartbeat was detected. - Amends TCA Title 39, Chapter 15, Part 2 and Title 68, Chapte.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-244-2017.txt",
+          "sha256": "1c325744f530f927c82c7af1209b378c41774dc60f4444a3c1785e62232322d8"
+        }
+      }
+    },
+    {
+      "id": "eefefd05b863c7180989d96ca55b32a2b1592e3b2e27fac649e6eb7157ac567a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-600-2023 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 5; Title 6; Title 7 and Title 8, relative to use of funds by local governments..",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ebfc109de7b5eaac27c82da77ea5702b8b6378a4ceb712ea9f898d1dacbccf56",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HJR1009&ga=112",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "TN-HJR-1009-2021",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Motion to Adopt",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TN Senate, FLOOR VOTE: Motion to Adopt, 2022-04-04: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "Commends policies that increase domestic oil and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HJR-1009-2021.openstates.txt",
+          "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
+        }
+      }
+    },
+    {
+      "id": "c45d95cae0be10c45e2e8e052c2f6507d8e984ed0d1e1d6bd6ccf700cf1c866a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2026-03-23: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
+    },
+    {
+      "id": "39df7e2921c56996a952c2647a46e6b60d0dc015d113f31e56b7034122840368",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113#senate-2024-02-15",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1), 2024-02-15: yea (tally 27–6).",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "6ebd7a5fba5a471eb2fc22fe7e10afe28ef53306e9d00fca689b2b2aec5b05ef",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#senate-2026-04-21",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed, 2026-04-21: yea (tally 24–9).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -2678,6 +3119,150 @@
       "found": 0,
       "at": "2026-11-14T02:37:41.529Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://wpln.org/tn-senate-gop-letter-supporting-pres-trump"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.918Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://bw-wgnsce-site.s3.amazonaws.com/media_library/TN_Senate_GOP_letter_supporting_Pres._Trump.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:37:04.612Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Tennessee candidate questionnaire voter ID photo ID",
+        "search: Tennessee legislator SAVE Act proof of citizenship statement",
+        "search: Tennessee Lookout voter ID bill lawmakers said photo ID",
+        "search: Tennessee proof of citizenship to vote bill 2025 Senate House sponsor",
+        "search: Tennessee absentee ballot ID number voter ID mail ballot legislator",
+        "search: Tennessee candidate voter guide election integrity photo ID Tennessean 2024 questionnaire",
+        "search: Tennessee college student ID voting bill Justin Pearson Justin Jones voter ID",
+        "search: Tennessee Democrats Gloria Johnson SAVE America Act voter ID statement",
+        "search: Tennessee Republican caucus voter ID citizenship verification legislation press release",
+        "search: Tennessee free voter photo ID Secretary of State legislators hearing testimony",
+        "search: Tennessee Aftyn Behn voter ID",
+        "search: Tennessee Senate Judiciary voter registration citizenship noncitizen voting bill Brent Taylor Bo Watson",
+        "search: Tennessee House passes citizenship verification voters 68-22 Lamberth Democrats said",
+        "search: Tennessee temporary driver's licenses election laws bill Republican leadership Lamberth voter ID",
+        "search: Tennessee digital driver's license voter ID bill prohibited HB 1316 SB 1297 sponsor",
+        "search: Tennessee State House candidate website election security voter ID photo ID campaign issues Representative",
+        "search: Tennessee Senate Democrats Akbari Yarbro Oliver Lamar voting rights photo ID citizenship statement",
+        "search: Tennessee lawmakers noncitizen voting constitutional amendment citizens only vote Tennessee legislators",
+        "search: Tennessee legislators voter ID bill proof of citizenship vote House Senate quoted",
+        "search: Tennessee proof of citizenship voter registration bill 2025 Lamberth Johnson Bulso debate",
+        "search: Tennessee photo ID voting law 2011 Senate debate Beavers Bowling Yarbro",
+        "search: Tennessee absentee ballot ID number bill Democrats Akbari Oliver Pearson Jones testimony",
+        "search: Tennessee student ID voting photo ID bill Justin Jones Pearson Behn Lamar",
+        "search: Tennessee SAVE Act Congress Tennessee lawmakers state resolution proof of citizenship",
+        "search: Tennessee Lookout voter ID citizenship bill lawmakers",
+        "search: Tennessee Senate State and Local Government Committee voter ID citizenship verification bill Hensley Taylor Bailey",
+        "search: Tennessee expired ID voting bill free voter ID Gloria Johnson Camper Love",
+        "search: Tennessee Journal House Floor voter ID noncitizen voting bill passes vote",
+        "search: Tennessee noncitizen voting constitutional amendment citizenship ballot measure lawmakers",
+        "search: Tennessee Tennessean voter ID bill lawmakers say Republican Democrat 2026",
+        "search: Tennessee Republicans belittle Congress voter rights resolution 2021 legislators",
+        "search: Tennessee Senate approves constitutional amendment US citizenship voter qualification floor debate senators",
+        "search: Tennessee Republican leadership file bill election laws temporary drivers licenses voter ID noncitizen",
+        "search: Tennessee House passes citizenship voter registration SAVE database bill HB 2185 debate Representatives",
+        "search: Tennessee voter ID law 2011 House debate Democrats Republicans photo ID quoted",
+        "search: Tennessee House subcommittee student ID voter ID bill rejected representatives said 2026",
+        "search: Tennessee Senate approves constitutional amendment citizenship voter Yarbrough Johnson Lamar Oliver Akbari",
+        "search: Tennessee legislators SAVE Act op-ed state representative senator voter ID proof of citizenship",
+        "search: Tennessee legislator statement SAVE Act proof of citizenship voter registration",
+        "search: Tennessee photo ID voting bill lawmaker said press release",
+        "search: Tennessee proof of citizenship voting bill Brent Taylor OR Lamberth OR Bulso",
+        "search: Tennessee Democratic caucus voter ID proof of citizenship statement Justin Pearson Jones Johnson",
+        "search: Tennessee absentee ballot ID number mail ballot bill legislator",
+        "search: Tennessee voter ID op-ed state representative OR senator",
+        "search: Tennessee college student ID voting bill legislators quoted",
+        "search: Tennessee noncitizen voting proof of citizenship Secretary of State Hargett legislators 2025",
+        "search: Tennessee Lookout voter ID legislation Republicans Democrats",
+        "search: Tennessee Senate Judiciary voter ID citizenship verification bill Akbari Yarbro Oliver",
+        "search: Tennessee House Republican Caucus election integrity voter ID newsletter",
+        "search: Tennessee legislators letter SAVE America Act Congress state lawmakers sign",
+        "search: Tennessee House passes SB 2204 HB 2185 citizenship verification voter rolls Rep. sponsor said",
+        "search: Jason Powell John Ray Clemmons voter citizenship letters Tennessee statement",
+        "search: Tennessee temporary driver's license voter ID bill Republican leadership Lamberth Johnson McNally",
+        "search: Tennessee Freedom Caucus state legislators proof of citizenship SAVE Act letter chair",
+        "search: Tennessee Republicans push for ballot security voter ID bill sponsor quoted",
+        "search: Tennessee bill voter ID expired license OR student ID OR tribal ID 2025 2026 House committee",
+        "search: Tennessee Senate Democratic Caucus press release SAVE Act voter suppression Akbari Lamar Campbell",
+        "search: Tennessee proof of citizenship bill 2026 House Elections subcommittee sponsor Rep.",
+        "https://www.yahoo.com/now/tennessee-republicans-push-ballot-security-210100925.html"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ed Jackson\" Tennessee state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ed Jackson\" Tennessee state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ed Jackson\" Tennessee state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/59067/race/16184/election/979 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/59067/race/16184/election/896 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/59067/race/25035/election/1381 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:57:13.857Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ee58d64c804de6a3f4adb57685c01388d5602a7d47e6f21eff4e15a70f0ab26d",
+          "sha256": "ee58d64c804de6a3f4adb57685c01388d5602a7d47e6f21eff4e15a70f0ab26d"
+        }
       }
     },
     {
@@ -41,7 +45,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:57:13.857Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ee58d64c804de6a3f4adb57685c01388d5602a7d47e6f21eff4e15a70f0ab26d",
+          "sha256": "ee58d64c804de6a3f4adb57685c01388d5602a7d47e6f21eff4e15a70f0ab26d"
+        }
       }
     },
     {
@@ -354,7 +362,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.290Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8d12eee5491c446f1e1a85ae0fade8bcf77982e4f089e6f2ba41080cc9ab16f3",
+          "sha256": "8d12eee5491c446f1e1a85ae0fade8bcf77982e4f089e6f2ba41080cc9ab16f3"
+        }
       }
     },
     {
@@ -440,6 +452,331 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "baab31dc4c8f627c08ff4063ebea4ac0043def73e2b1e4cc251d422450eacecb",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-975-2024",
+      "act": "nay",
+      "motion": "Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI Assembly, Passage (third reading) of AB 975 (as amended; Assembly Amendment 3 adopted earlier that day per reader summary), 2024-01-25: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5abdfc981f91c0c55fbf5a13cb4be32bc9dc0c4040aac62a95d34ba0c8f4fe03",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb343",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-343-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-343-2023 (LegiScan sponsor list): The definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "51c42b2cda65888a1c4b120e30354202d976d25dfa33dd9274f6e99e40384cbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-384-2025 (LegiScan sponsor list): Requirements for children born alive following abortion or attempted abortion and providing a penalty..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "488daf436e345dd5c8cc64499352ecee7e3cb78f369e10dd6892a08929ada036",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-553-2025 (LegiScan sponsor list): Limitations on the definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7f6883d1b3e773b2fb8ae43656330fe23821569a38e186d9c640ebf56bb5ae30",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/?p=916745",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "[The bill], unfortunately, isn’t changing the 20 weeks, which I hope at some point we can go back to conception, which is where life begins,",
+      "note": "At a September 2025 town hall panel, on her bill and Wisconsin's 20-week limit.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/255c1671253fe9df5a9f2d13995356ac4df3c2cb5ee8d1c2e94da2da7fa22de6",
+          "sha256": "255c1671253fe9df5a9f2d13995356ac4df3c2cb5ee8d1c2e94da2da7fa22de6"
+        }
+      }
+    },
+    {
+      "id": "9bc9ef6c4ad5aecdb95f92de39853c13f0fbc773d2193545e4a7e8e989d567f9",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/related/proposals/sjr117.pdf",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "Resolved, That the Wisconsin State Legislature requests Governor Tony Evers to send aid and resources to the U.S.-Mexico border to assist the U.S. Customs and Border Protection with the influx of individuals crossing the border illegally.",
+      "act": "sponsor",
+      "motion": "Senate Joint Resolution 117 (2023-2024), asking the governor to send aid and resources to the U.S.-Mexico border",
+      "note": "ACT: sponsor of Senate Joint Resolution 117 (2023-2024); text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d1c9261faf01399e7b3c22c391a8000e3a2ca0a2272539a4892100d875c4fc5a",
+      "kind": "own-words",
+      "url": "https://wisconsinexaminer.com/2025/11/04/gop-lawmaker-says-bill-redefining-abortion-is-good-politics-but-also-wants-a-total-ban/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "You need to get online and educate and you need to vote in primaries for people who are 100% pro-life.",
+      "note": "From the same remarks. The words do not mention rape or incest. Read on the page with Chris Andrews present, 2026-12-27.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 35 (the last pages opened together)",
+        "fetched_at": "2026-12-27T14:33:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d2539c766483ae361f52b9af8a63c55f68546dd3efda6a8900b0a6263a20dbec",
+          "sha256": "d2539c766483ae361f52b9af8a63c55f68546dd3efda6a8900b0a6263a20dbec"
+        }
+      }
+    },
+    {
+      "id": "c692c688ff9a41c0ca828d109d8ee65c0b0220b79d35df33b01307d5ff4ae0bb",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/AB642.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "WI-AB-642-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Named as a sponsor on the introduced text of WI-AB-642-2023.",
+      "subjects": [
+        "Notice to parents of the school library materials a pupil under 16 borrows"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "names printed on the bill (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c2b1d018198f674851029cdda6aa07a0ba244bfff58b5341638cea844cb7a1e4",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2023/REG/SB597.pdf",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "WI-SB-597-2023",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Named as a sponsor on the introduced text of WI-SB-597-2023.",
+      "subjects": [
+        "Notice to parents of the school library materials a pupil under 16 borrows"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "names printed on the bill (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f8a75865ba5f948c0b334623cbaf5be9546076db11b75d039524e258437e337",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab860",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-860-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 860 (2023): Nonprofit agricultural organization health benefit coverage.",
+      "subjects": [
+        "let certain nonprofit farm organizations offer health coverage to members and their families that is exempt from state insurance law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "135d2441eb078ccadb286547580e095968a1c4abfe0de78cc4790618d2ebb22f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb450",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-450-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 450 (2025): Nonprofit agricultural organization health benefit coverage.",
+      "subjects": [
+        "let certain nonprofit farm organizations offer health coverage to members and their families that is exempt from state insurance law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35ddb6ba97512ac4a5e20254206fe8262e2b6700c264fc584a2a53c3fe45e57f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb330",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-330-2023",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2023-06-14: yea (tally 62–31).",
+      "subjects": [
+        "raise the amount the state pays per student in its private school voucher programs, which have income limits, and in independent charter sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "20d87f3e1887a17b5ae567f69e106df391401c41418b969539462f05f24a9417",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 602 (2025): Relating to: participating in the federal tax credit program for contributions to scholarship granting organizations.",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eca4fbff0142d785469e22c9eaa37f32f68dfe76784beb8ea0159edc5fe5d24c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "yea",
+      "motion": "Assembly PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly PASSAGE, 2025-11-19: yea (tally 54–44).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -508,6 +845,92 @@
       "found": 1,
       "at": "2026-11-10T22:15:40.290Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joy Goeben\" Wisconsin assembly member asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joy Goeben\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Joy Goeben\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Joy Goeben\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Joy Goeben Representative to the Assembly Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:42:00.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joy Goeben\" Wisconsin state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/70567/race/1433/election/985"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joy Goeben\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/70567/race/1433/election/985 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70567/race/1433/election/905 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

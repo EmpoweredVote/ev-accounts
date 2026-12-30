@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:59:15.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074",
+          "sha256": "c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074"
+        }
       }
     },
     {
@@ -39,7 +43,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:59:15.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074",
+          "sha256": "c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074"
+        }
       }
     },
     {
@@ -60,7 +68,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:59:15.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074",
+          "sha256": "c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074"
+        }
       }
     },
     {
@@ -80,7 +92,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:59:15.428Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074",
+          "sha256": "c312c0201caf45564b99ff60b276ca515b7f88fbe7c335ebfadc1db2e790d074"
+        }
       }
     },
     {
@@ -261,6 +277,97 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "51c42b2cda65888a1c4b120e30354202d976d25dfa33dd9274f6e99e40384cbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb384",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-384-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-384-2025 (LegiScan sponsor list): Requirements for children born alive following abortion or attempted abortion and providing a penalty..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "488daf436e345dd5c8cc64499352ecee7e3cb78f369e10dd6892a08929ada036",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb553",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-553-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-553-2025 (LegiScan sponsor list): Limitations on the definition of abortion..",
+      "subjects": [
+        "definition narrowing: life-saving care and miscarriage"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "135d2441eb078ccadb286547580e095968a1c4abfe0de78cc4790618d2ebb22f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb450",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-450-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 450 (2025): Nonprofit agricultural organization health benefit coverage.",
+      "subjects": [
+        "let certain nonprofit farm organizations offer health coverage to members and their families that is exempt from state insurance law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eca4fbff0142d785469e22c9eaa37f32f68dfe76784beb8ea0159edc5fe5d24c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "yea",
+      "motion": "Assembly PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly PASSAGE, 2025-11-19: yea (tally 54–44).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -328,6 +435,77 @@
       "found": 0,
       "at": "2026-11-10T22:15:40.272Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jim Piwowarczyk\" Wisconsin assembly member asylum seekers border immigration: finished; 4 pages listed, 1 opened, 3 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jim Piwowarczyk\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Jim Piwowarczyk\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jim Piwowarczyk\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jim Piwowarczyk Representative to the Assembly Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:42:00.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jim Piwowarczyk\" Wisconsin state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jim Piwowarczyk\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80982/race/3460/election/1251 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80982/race/3460/election/1169 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

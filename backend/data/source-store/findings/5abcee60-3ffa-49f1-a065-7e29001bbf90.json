@@ -83,6 +83,51 @@
         "fetched_at": "2026-11-23T21:47:50.744Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "23e37bbbb337005f752030732b0c50d27f6eb13a879ef8d50d17b37d69d61826",
+      "kind": "own-words",
+      "url": "https://www.votefinch.com/on-the-issues",
+      "date": "2026-10-01",
+      "date_precision": "month",
+      "passage": "As your representative, I will fight for common-sense solutions to protect the Great Salt Lake, demand clean air standards that actually safeguard our families' health, and support smart, responsible growth that creates jobs without sacrificing our environment.",
+      "note": "Campaign issues page, air quality and Great Salt Lake section. Says nothing about drilling or mining itself; only general air and environment goals. Date is approximate (page undated; race page from fall 2026).",
+      "subjects": [
+        "air quality and pollution",
+        "environment protection (nothing closer on drilling or mining)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:49:27.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cd99cc12bb918a85c763ba477133480209801d765bb692d025c7c5ff4ba258ae",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/michael-e-finch/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I support a women's right to make decisions with her own body. [...] As to abortions, late term abortions should not be performed [...] Women need to have access to facilities that can provide safe abortions.",
+      "note": "Own comment as a candidate for the state house, printed in the questionnaire of a voter guide (undated, read in December 2026) under \"Candidate's Comments\". On the same page the candidate marked \"oppose\" next to the statement \"Protecting the right to life of an unborn baby with a beating heart.\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c81ff93c5e4253d84fbd054e8e3123c091961ffcdd142b3fcb08b70395728ac",
+          "sha256": "0c81ff93c5e4253d84fbd054e8e3123c091961ffcdd142b3fcb08b70395728ac"
+        }
+      }
     }
   ],
   "searches": [
@@ -136,6 +181,188 @@
       "found": 4,
       "at": "2026-11-23T21:47:50.744Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "clean energy",
+        "air quality and pollution"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name, oil gas drilling): returned only Utah drilling agency documents; nothing naming this person",
+        "search 2 (name, offshore drilling or oil and gas leasing Utah): returned only federal lease sale notices; nothing naming this person",
+        "search 3/5 (name, fracking, coal mining, fossil fuels, natural gas): returned nothing naming this person on the subject; confirmed the race via a news story",
+        "search 4 (name, energy issues): returned voter guides and a news Q&A; he left the energy-source question blank on https://ivoterguide.com/candidate/95017/race/33758/election/1486",
+        "search 6 (campaign site): read https://www.votefinch.com/ and https://www.votefinch.com/on-the-issues directly; no drilling, oil, gas, coal or mining text, only an air quality and Great Salt Lake section",
+        "https://www.sltrib.com/news/politics/2026/10/12/matt-macpherson-faces-michael/ : news Q&A confirming he is on the Nov 3 2026 ballot for Utah House District 26; nothing on drilling or mining",
+        "https://www.ballotready.org/people/michael-e-finch : candidate profile, nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: appears only in listings of the race; no issue statements"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:49:27.440Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 4 pages listed, 2 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Finch\" Utah state representative campaign website issues abortion life reproductive rights; \"Michael Finch\" Utah state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Finch\" Utah state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 0 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 8 pages listed, 2 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Michael Finch\" Utah house of representatives official campaign website issues priorities",
+        "search: \"Michael Finch\" Utah house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Michael Finch\" Utah house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sltrib.com/news/politics/2026/10/12/matt-macpherson-faces-michael/",
+        "https://www.ballotready.org/people/michael-e-finch",
+        "https://bluevoterguide.org/UT/candidate_Michael_Finch/722642",
+        "https://secure.actblue.com/donate/michael-finch-1",
+        "https://www.sltrib.com/news/politics/2026/10/22/matt-macpherson-se-enfrentar/",
+        "https://bluevoterguide.org/district/UT/Utah_House_of_Representatives_District_26/48930/806"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Michael Finch Utah state representative campaign website issues abortion; Michael Finch Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative Michael Finch of Utah said about abortion?); 14 pages listed or crawled, 5 opened, 6 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.842Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.209Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Finch\" Utah state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95017/race/33758/election/1486 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.129Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Michael E. Finch of Utah house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Michael E. Finch Utah house of representatives official website issues health care\": finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:08:58Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -60,6 +60,191 @@
         "fetched_at": "2026-11-13T01:27:26.644Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b97d86bbcd3bfc16f703f92abff4bbe4e5978468cc65eb187f3d716d361b0328",
+      "kind": "own-words",
+      "url": "https://vigarchive.sos.ca.gov/2026/primary/candidates/lt-governor-candidate-statements.htm",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As California State Treasurer, I funded reproductive health, birth control, and cancer screenings when Trump cut Title X funding.",
+      "note": "Own candidate statement in the official voter guide of California, 2026 primary, as a candidate for lieutenant governor.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a419991541cb051d9706368c08e02c7601a1337ff229f03981521e4ec379b729",
+          "sha256": "a419991541cb051d9706368c08e02c7601a1337ff229f03981521e4ec379b729"
+        }
+      }
+    },
+    {
+      "id": "6977917c8c697c3527b967cf187ab43c84b634511c162af290643a534af0aaef",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720080AJR51",
+      "date": "2008-08-12",
+      "date_precision": "day",
+      "passage": "respectfully requests that the Congress of the United States continue the federal offshore oil and gas leasing moratorium for the 2009 fiscal year and beyond",
+      "instrument_id": "CA-AJR-51-2008",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-AJR-51-2008, floor vote, 2008-08-12: yea (tally 44-30), as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2009 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2009 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200720080AJR51.95.txt",
+          "sha256": "73f7d58aa6cc9904dc8bb65800f0c4291615d514d5afb2dbed40d7adcad9d62c"
+        }
+      }
+    },
+    {
+      "id": "d64a859ca15f9e3af09d531d7918c40a8405036628160b3070ace64134c1ab75",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720083AB9",
+      "date": "2008-03-12",
+      "date_precision": "day",
+      "passage": "there is hereby imposed an oil severance tax upon any producer for the privilege of severing oil from the earth or water in this state",
+      "instrument_id": "CA-ABX3-9-2008",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "Joint author of CA-ABX3-9-2008 in the Legislature's own file, as Assembly member. The measure would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies.",
+      "subjects": [
+        "would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200720083AB9.95.txt",
+          "sha256": "0d6526f8e2cca6affc5c4154b33df675f20daf33f5f2bfa50fe9224a1b203eed"
+        }
+      }
+    },
+    {
+      "id": "8cc24fa9bc6adcfb5eee2071f341ffcbffff8030567486b610578420064d70cd",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720083AB9",
+      "date": "2008-03-12",
+      "date_precision": "day",
+      "passage": "there is hereby imposed an oil severance tax upon any producer for the privilege of severing oil from the earth or water in this state",
+      "instrument_id": "CA-ABX3-9-2008",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-ABX3-9-2008, floor vote, 2008-03-12: yea (tally 45-30, failed: two thirds were needed), as Assembly member. The measure would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies.",
+      "subjects": [
+        "would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200720083AB9.95.txt",
+          "sha256": "0d6526f8e2cca6affc5c4154b33df675f20daf33f5f2bfa50fe9224a1b203eed"
+        }
+      }
+    },
+    {
+      "id": "4f85ce101bfb529f5844425df07d8f817b103d1133f6ebc47da6fe783699fdfa",
+      "kind": "own-words",
+      "url": "https://vigarchive.sos.ca.gov/2026/primary/candidates/lt-governor-candidate-statements.htm",
+      "date": "2026-06-02",
+      "date_precision": "day",
+      "passage": "I will fight Trump's plan to reopen offshore drilling, while defending universities and protecting academic freedom.",
+      "note": "Candidate statement for Lieutenant Governor in the official state voter guide for the 2026 primary election, dated by that election. The sentence before it: \"The Lieutenant Governor serves on the Coastal Commission and Boards of UC and CSU.\"",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32; filed for fossil fuels in step 49",
+        "fetched_at": "2026-12-27T23:59:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step32/src/ca-vig.txt",
+          "sha256": "36881f2b36cb037ef0da08e628e682f7fb7cde7e8112cf300f5ebfa1613b5b4e"
+        }
+      }
+    },
+    {
+      "id": "b73102d7e9f89d29e2a270beae6f44d441387481d1aa2488807c4a9bd07e0dd6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201120120SB810",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-810-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 810 (2011): Singleâ€'payer health care coverage.",
+      "subjects": [
+        "create a state health system, paid on a single-payer basis, that covers all California residents for specified benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "772c019ab68800b75072f7eb3af99bdc84c2b3e3667cacb0d221c474309f6479",
+      "kind": "record",
+      "url": "https://theusconstitution.org/wp-content/uploads/2017/12/HHS_v_Florida_Merits_Amicus_Final-1.pdf",
+      "date": "2012-01-12",
+      "date_precision": "day",
+      "passage": "Amici State Legislators support the steps toward effective health care reform undertaken in the Affordable Care Act and believe that the Act is fully constitutional.",
+      "act": "signed",
+      "motion": "Supreme Court brief of 518 state legislators in Department of Health and Human Services v. Florida, No. 11-398",
+      "note": "Named as a state legislator among the 518 for whom this court brief was filed. It asks the Supreme Court to uphold the duty to buy insurance in the Affordable Care Act as within the powers of Congress. \"Amici\" are the people who join such a brief.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49",
+          "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
+        }
+      }
     }
   ],
   "searches": [
@@ -117,6 +302,166 @@
       "found": 3,
       "at": "2026-11-13T01:27:26.644Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Fiona Ma\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Fiona Ma\" California 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Fiona Ma\" \"2020 election\" interview OR debate",
+        "search: Fiona Ma January 6 Capitol statement tweet 2021 Trump election",
+        "search: Fiona Ma Treasurer statement insurrection Capitol democracy Biden inauguration",
+        "search: Fiona Ma lieutenant governor campaign Trump election denial OR election integrity",
+        "no page opened: no result held her words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Fiona Ma California Treasurer voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Fiona Ma\" California Treasurer asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Fiona Ma\" California Treasurer oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Fiona Ma\" California Lieutenant Governor campaign website issues abortion life reproductive rights; \"Fiona Ma\" California Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Fiona Ma\" California Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 22 pages listed, 21 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 28 pages listed, 19 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Fiona Ma\" California Treasurer official campaign website issues priorities",
+        "search: \"Fiona Ma\" California Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Fiona Ma\" California Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://treasurer.ca.gov/bio",
+        "https://treasurer.ca.gov/the-treasurer",
+        "https://www.treasurer.ca.gov/pdfs/Goals.pdf",
+        "https://www.treasurer.ca.gov/",
+        "https://FionaMa.com",
+        "https://vigarchive.sos.ca.gov/2022/general/candidates/treasurer-candidate-statements.htm",
+        "https://calmatters.org/politics/election-2022/2022/10/fiona-ma-treasurer-election/",
+        "https://calmatters.org/california-voter-guide-2022/treasurer/fiona-ma/",
+        "https://www.10news.com/news/local-news/fiona-ma-urges-voters-not-to-return-ballots-via-us-mail",
+        "https://www.ballotready.org/people/fiona-ma",
+        "https://ballotpedia.org/Fiona_Ma",
+        "https://calmatters.digitaldemocracy.org/officials/fiona-ma-38348",
+        "https://calmatters.digitaldemocracy.org/people/p-22132",
+        "https://calmatters.digitaldemocracy.org/officials/fiona-ma-p-22132",
+        "https://www.joincalifornia.com:443/candidate/6469",
+        "https://fionama.com/",
+        "https://fionama.com/about/",
+        "https://fionama.com/california-certifies-fiona-ma-historic-lieutenant-governor-election/",
+        "https://fionama.com/associated-press-calls-fiona-ma-lieutenant-governor-election-winner-2026/",
+        "https://fionama.com/calmatters-reports-fiona-ma-victory-statewide-elections-2026/",
+        "https://fionama.com/los-angeles-times-fiona-ma-elected-lieutenant-governor-2026/",
+        "https://fionama.com/my-story/",
+        "https://fionama.com/news/",
+        "https://fionama.com/newsletter/",
+        "https://fionama.com/independent-voter-news-highlights-fiona-mas-position-on-nonpartisan-primaries/",
+        "https://fionama.com/south-bay-black-journal-publishes-fiona-ma-your-ballot-is-your-voice-make-sure-it-is-counted/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Fiona Ma\" California Lieutenant Governor candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

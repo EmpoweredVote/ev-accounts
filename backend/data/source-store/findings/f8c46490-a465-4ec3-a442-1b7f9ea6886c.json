@@ -1,0 +1,182 @@
+{
+  "politician_id": "f8c46490-a465-4ec3-a442-1b7f9ea6886c",
+  "findings": [
+    {
+      "id": "2e3643f04a92c7a547dd24587e3890fde139df53d05cca30c2156d4538302fae",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2013-03-18/content-3340-us-supreme-court-hear-prop-200-case",
+      "date": "2013-03-18",
+      "date_precision": "day",
+      "passage": "It’s really no protection to have an honor system where you have to rely on someone’s signature",
+      "note": "Said at a rally, days before arguing for Arizona at the U.S. Supreme Court (the page: \"Horne will argue Arizona's case in front of the Supreme Court\") for the rule that asks for proof of citizenship with the federal registration form. The words go on: \"If someone's willing to vote fraudulently, he's going to be willing to sign falsely.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 24",
+        "fetched_at": "2026-12-27T07:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3a0cb1d66997aef68337274e53ed92e8b9829a7054a4ee09d73e6c0d677094b0",
+          "sha256": "3a0cb1d66997aef68337274e53ed92e8b9829a7054a4ee09d73e6c0d677094b0"
+        }
+      }
+    },
+    {
+      "id": "0a50b0890d406b9b4440741c9dd578798bfd33d75d6a75826dfdb3d860db823f",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2014/06/12/arizona-ag-threatens-to-sue-obama-administration-over-illegal-immigrant-dumping/",
+      "date": "2014-06-12",
+      "date_precision": "day",
+      "passage": "Not only were these inadvisable and irresponsible actions done without notifying Arizona officials, but DHS has yet to explain why it is apprehending aliens in Texas, moving them some 1200 miles and simply releasing them in our state,",
+      "note": "From a letter as attorney general of Arizona to the U.S. Department of Homeland Security (DHS), as quoted in a news story. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a4a31be116b9e2f1cd741199e8618c98112db580ef08577506a1360c2ea442cb",
+          "sha256": "a4a31be116b9e2f1cd741199e8618c98112db580ef08577506a1360c2ea442cb"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Tom Horne\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Tom Horne\" Arizona 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Tom Horne\" \"2020 election\" interview OR debate",
+        "search: Tom Horne superintendent candidate asked whether Biden legitimately won 2020 election Arizona",
+        "search: Horne Arizona superintendent 2020 election Trump stolen OR legitimate OR irregularities",
+        "search: Horne Arizona schools chief Biden didn't win OR won legitimately OR election was stolen",
+        "no page opened: no result held his words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Tom Horne Arizona Superintendent of Public Instruction voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://en.Wikipedia.com/wiki/Tom_Horne"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tom Horne\" Arizona Superintendent of Public Instruction asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 11 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tom Horne\" Arizona Superintendent of Public Instruction official campaign website issues priorities",
+        "search: \"Tom Horne\" Arizona Superintendent of Public Instruction candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Tom Horne\" Arizona Superintendent of Public Instruction \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://electtomhorne.com",
+        "https://www.azed.gov/office-communications",
+        "https://azed.gov/sites/default/files/HORNE%202025%20STATE%20OF%20EDUCATION%20SPEECH.pdf",
+        "https://www.azed.gov/communications/azed-news-horne-state-education-speech-calls-expanded-school-safety-program-after",
+        "https://azed.gov/node/27963",
+        "https://www.abc15.com/news/political/elections/tom-horne-lays-out-priorities-if-elected-state-superintendent-of-public-instruction",
+        "https://www.azfamily.com/2026/01/21/arizona-schools-chief-eyes-more-campus-police-eliminating-dei-annual-address/?outputType=amp",
+        "https://news.yahoo.com/tom-horne-heres-plan-raise-130059122.html",
+        "https://www.ballotready.org/people/tom-horne",
+        "https://azpbs.org/horizon/2013/10/voter-registration-2/",
+        "https://www.azcleanelections.gov/arizona-elections/voter-education-guide/general-text-intro",
+        "https://guides.vote/wp-content/uploads/2026/08/Arizona-Secretary-of-State-Guide_2026.pdf",
+        "https://ballotpedia.org/Arizona_Attorney_General_election,_2018_(August_28_Republican_primary)",
+        "https://kjzz.org/content/4515/ag-asks-federal-commission-let-arizona-check-voter-citizenship",
+        "https://electtomhorne.com/",
+        "https://electtomhorne.com/blog",
+        "https://electtomhorne.com/media-tool-box"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Tom Horne of Arizona Superintendent of Public Instruction said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Tom Horne Arizona Superintendent of Public Instruction official website issues health care\": finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:31:59Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

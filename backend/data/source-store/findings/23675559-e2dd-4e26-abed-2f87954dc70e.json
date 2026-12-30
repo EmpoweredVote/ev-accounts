@@ -84,7 +84,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:09:25.419Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ea5de98e8909b26a2ff5b21aee52cac43277f85ea25b8afda5ce8d009230d417",
+          "sha256": "ea5de98e8909b26a2ff5b21aee52cac43277f85ea25b8afda5ce8d009230d417"
+        }
       }
     },
     {
@@ -105,7 +109,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:09:25.419Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7787b469651d1d10c2da92cb95ae6b1c4d2ddfa59a0cd1c32a35de9cc53ef695",
+          "sha256": "7787b469651d1d10c2da92cb95ae6b1c4d2ddfa59a0cd1c32a35de9cc53ef695"
+        }
       }
     },
     {
@@ -470,7 +478,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:13:12.266Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0bf13ccbf2ff83f3baec9628249edec1b3273fca5a435b7ee5c2a48a4c6daa52",
+          "sha256": "0bf13ccbf2ff83f3baec9628249edec1b3273fca5a435b7ee5c2a48a4c6daa52"
+        }
       }
     },
     {
@@ -491,7 +503,270 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:13:12.266Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f56771441d1ce9d138b78069405abb8b839b885982c3b8e8b507abc53edefe4",
+          "sha256": "9f56771441d1ce9d138b78069405abb8b839b885982c3b8e8b507abc53edefe4"
+        }
+      }
+    },
+    {
+      "id": "487f7b7ccf8332217f6aacf01c31bf9de460916b5fdb8cd9e721734a62860762",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCR2001/id/1709412",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCR-2001-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (31-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f82c69bff9f6b4b588b369d5862f49da3bd70482f3ccf8484074ba12772434a",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCM2015/id/1506638",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2015-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (32-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c47dd97a3a80c0049fbb9f77d17d3fd3aedec198fd86cd5263d21dbbab511014",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–23); census gate: none.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "383a50b32190499b612e31dcaf7d5aa4f26a6a845139a8ec6c911c128ecf409b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ac667914aabfa8b0f02480f562cdb7de14d49afb9591e5641b4ba671ac8ea7e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82377",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2547-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-03: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "public funding ban: family planning contracts with abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3168c384ca8b51eed5ebab2b244f422dd56d83c91ede0c568b32ed7b276ae82",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-04: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "594f070cb3c9758fc5102a26c2aa784d9f8170f3cfb78b7aa2ec325a43fd5304",
+      "kind": "own-words",
+      "url": "https://pamelacarter.com/news/turning-point-action-endorsement",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A former Scottsdale small-business owner, she ran on a platform of secure borders, support for law enforcement, low taxes, and parental rights.",
+      "note": "Campaign site news item describing her platform of secure borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ce405791f03da84286890f494fcf58a23c24cf76b77e35a30f5ce6199e586437",
+          "sha256": "ce405791f03da84286890f494fcf58a23c24cf76b77e35a30f5ce6199e586437"
+        }
+      }
+    },
+    {
+      "id": "9e50389b3611678ed4e79706c01b1bc32f27847f5104826f07c6c279c4de6177",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79803/race/30479/election/1455",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for AZ State Representative, District 4 candidate - Pamela Carter. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/53-carter.txt",
+          "sha256": "0bf13ccbf2ff83f3baec9628249edec1b3273fca5a435b7ee5c2a48a4c6daa52"
+        }
+      }
+    },
+    {
+      "id": "c34dd6c8d8939ac3f30c9892a2d0e36f34221eefb636c37025d2682fe9eceffb",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79803/race/30479/election/1455",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Under what circumstances should an elective abortion be allowed? Life of the Mother.. [...] Human life deserves legal protection from conception until natural death. Strongly Agree",
+      "note": "Own answers as a candidate for the Arizona House in 2026 to the printed questionnaire of a voter guide. The candidate's own answer stands after each printed question or statement. Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 42 (own answers in pages already saved)",
+        "fetched_at": "2026-12-27T21:30:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/53-carter.txt",
+          "sha256": "0bf13ccbf2ff83f3baec9628249edec1b3273fca5a435b7ee5c2a48a4c6daa52"
+        }
+      }
+    },
+    {
+      "id": "6732121f711dfd58548433a32cf9a389aec4c59a8de91a460bf68f82cc0f83fd",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79803/race/30479/election/1455",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "What most closely matches your view on healthcare: A) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.) B) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options. C) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary. D) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded. C",
+      "note": "The person's own answer to a voter guide questionnaire: the printed question, its four options, then the answer. Page opened and saved with Chris Andrews present, 2026-12-26 or 2026-12-27",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "3ec14bf7b8119b9d376c69d1fa887772d9eeb8d298c9d46ccd6bd544b040120e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79803/race/30479/election/1455",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -573,6 +848,131 @@
       "found": 2,
       "at": "2026-11-11T04:13:12.266Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Arizona legislative candidates voter guide Vote411 voter ID questionnaire 2024",
+        "search: Arizona legislature candidates questionnaire voter ID proof of citizenship azcentral voter guide",
+        "search: Alexander Kolodin voter ID proof of citizenship statement",
+        "search: Arizona Democratic legislators SAVE Act statement proof of citizenship oppose",
+        "search: Arizona state senator candidate debate election integrity voter ID early ballot",
+        "search: Arizona legislative district candidates forum voter ID answers KJZZ/Mirror/Capitol Times",
+        "search: Arizona Republican legislators SAVE America Act support letter state lawmakers",
+        "search: Janae Shamp/Justin Olson/Selina Bliss/Matt Gress voter ID early ballot ID bill",
+        "search: Arizona Votebeat legislators proof of citizenship federal-only voters bill quote",
+        "search: Arizona Senate Democrats Sundareshan Ortiz Diaz voter ID bill statement",
+        "search: Arizona candidate campaign website issues election integrity voter ID state representative",
+        "search: Arizona legislators early ballot affidavit ID requirement ballot measure legislators say",
+        "search: Arizona Prop 144 voter ID legislators Gillette/Kolodin/Bliss/Heap/Keshel quoted",
+        "search: Arizona House Democrats De Los Santos Stahl Hamilton voter ID mail ballot SCR 1001 statement",
+        "search: Prop 309 2022 Arizona legislators voter ID Capitol Times Allen Farnsworth Gillette",
+        "search: Arizona Freedom Caucus legislators SAVE America Act Hoffman letter signed",
+        "search: Arizona Capitol Times Republicans bring back Florida-style election measure voter ID Shamp Gillette",
+        "search: Arizona legislator op-ed voter ID mail ballots proof of citizenship 2026",
+        "search: Arizona legislators voter ID mail ballot bill floor debate Kolodin",
+        "search: Arizona proof of citizenship voting bill Senate Democrats said Hobbs veto",
+        "search: Arizona Early Ballot ID SB 1485 HB 2243 legislators quoted voter ID",
+        "search: Arizona legislature SAVE Act resolution Republicans Democrats statement Hildy Angius Janae Shamp",
+        "search: Arizona ballot measure 2026 voter ID Prop referral legislature Republicans mail ballot ID",
+        "search: Arizona House committee hearing voter ID Democrats Analise Ortiz Flavio Bravo Priya Sundareshan",
+        "search: Arizona federal-only voters proof of citizenship legislature bill Gress Olson Heap Carbone",
+        "search: azleg.gov voter identification bill 2025 Senate Elections Committee minutes",
+        "search: Arizona Mirror voter ID bill lawmakers Sylvia Allen Selina Bliss Lisa Fink",
+        "search: Arizona Capitol Times ID early ballot drop off bill Epstein Alston Gabaldon Sundareshan",
+        "search: Arizona Native American voters ID bill tribal ID Peshlakai Tsosie Hatathlie testimony",
+        "search: Arizona SB1011 SB1012 HB2492 proof of citizenship Kolodin Hobbs veto statement",
+        "search: Prop 144 Arizona voter ID legislative council arguments for against legislators",
+        "search: Prop 309 2022 Arizona voter ID legislators Senate vote arguments",
+        "search: Arizona House passes HCR 2001 voter ID amendment floor vote quoted",
+        "search: Arizona married women proof of citizenship birth certificate bill legislators",
+        "search: Arizona Senate SAVE Act committee SAVE checks agencies bill ACLU legislators",
+        "search: Arizona 2026 voter guide candidates legislature voter ID photo ID questionnaire answer",
+        "search: Arizona legislators SAVE Act proof of citizenship statement Kolodin",
+        "search: Arizona Senate Democrats press release voter ID early ballot SB1011 senator quoted",
+        "search: Arizona House Democrats caucus statement SAVE America Act proof of citizenship voters",
+        "search: Arizona Republican legislators letter Congress pass SAVE Act signed",
+        "search: Arizona lawmaker op-ed voter ID early ballot drop-off ID requirement",
+        "search: Arizona legislature federal-only voters proof of citizenship bill Hobbs veto legislator said",
+        "search: Arizona Mirror voter ID bill Senate committee lawmakers testimony 2026",
+        "search: Arizona Capitol Times proof of citizenship ballot measure legislature referral voter ID 2026",
+        "search: Alexander Kolodin voter ID newsletter OR op-ed OR post",
+        "search: Arizona legislators amicus brief lawsuit proof of citizenship Mi Familia Vota RNC",
+        "search: Arizona Democratic legislators Native American voters ID tribal ID polling SAVE Act Peshlakai Hatathlie Tsosie",
+        "search: azleg.gov Arizona voter ID bill 2026 sponsors Shamp Werner Farnsworth Gress Olson",
+        "search: Arizona Navajo Nation voter ID bill legislators Hatathlie Peshlakai Tsosie chaos rural Navajo",
+        "search: Arizona Senate Republicans press release election bill voter ID Shamp OR Werner OR Farnsworth OR Hoffman OR Bolick",
+        "search: Prop 144 HCR 2001 voter ID Arizona legislators arguments for sign names",
+        "search: Arizona House Democrats press release voter suppression ID early ballot Rep. quoted Sandoval OR Contreras OR Gutierrez OR Villegas",
+        "search: Votebeat Arizona voter ID ballot measure Kolodin Democrats lawmakers say",
+        "search: Arizona Republican state lawmakers sign letter Senate SAVE America Act Arizona state legislators",
+        "search: Arizona legislator Facebook OR X post voter ID proof of citizenship Rep. Sen. Arizona 2026 campaign",
+        "search: Arizona legislature HB2806 SAVE program voter registration Hobbs veto House Democrats Senate Democrats statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Pamela Carter\" Arizona state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pamela Carter\" Arizona state representative campaign website issues abortion life reproductive rights; \"Pamela Carter\" Arizona state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Pamela Carter\" Arizona state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 2 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Pamela Carter State Representative Arizona 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:47:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 16 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

@@ -1,6 +1,47 @@
 {
   "politician_id": "2b7018ff-cbb0-4090-9261-daee8c29abae",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8891f5dffaebc7d8029441e11489e804546f84d400f7011656a76f0e52d7a8c2",
+      "kind": "own-words",
+      "url": "https://trevorjung.com/issues/high-costs",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Because Congress allowed Affordable Care Act tax credits to expire, more than 270,000 Wisconsinites are at risk of losing their health insurance, and healthcare costs statewide are projected to increase by over $280,000,000.",
+      "note": "Campaign site, issues page on high costs, about the expired ACA tax credits.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57d7611c117472c68286582d4e3d7e7000670218d31cde41c3558367edbc6f8a",
+      "kind": "own-words",
+      "url": "https://trevorjung.com/issues/high-costs",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will fight to protect affordable coverage and make sure Wisconsin does not compound federal inaction with state-level neglect.",
+      "note": "Campaign site, issues page on high costs, about health coverage.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +69,161 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.380Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 7 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Trevor Jung\" Wisconsin state senator campaign website issues abortion life reproductive rights; \"Trevor Jung\" Wisconsin state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Trevor Jung\" Wisconsin state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 6 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Trevor Jung\" Wisconsin state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Trevor Jung\" Wisconsin state senate official campaign website issues priorities",
+        "search: \"Trevor Jung\" Wisconsin state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Trevor Jung\" Wisconsin state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Trevor_Jung",
+        "https://www.wuwm.com/Wisconsin-State-Senate-District-21-candidates",
+        "https://civicmedia.us/shows/don-rosen-show/2025/09/24/trevor-jungs-plans-for-wisconsin/transcript",
+        "https://leaderswedeserve.com/candidate/trevor-jung/",
+        "https://directory.runforsomething.net/candidate/4453eb90af35e592dcdb74ff348a3cf4/jung-trevor/",
+        "https://www.ballotready.org/people/trevor-jung-0cd5810b-dd96-4e38-a61e-49192c07f6c6",
+        "https://www.wispolitics.com/2025/state-senate-democratic-committee-trevor-jung-is-running-to-bring-a-new-generation-of-leadership-to-wisconsins-21st-senate-district/",
+        "https://www.wispolitics.com/2026/committee-to-elect-a-republican-senate-icymi-senate-candidate-jung-spent-year-campaigning-on-county-time-in-likely-violation-of-criminal-law/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Trevor Jung Wisconsin state senator campaign website issues abortion; Trevor Jung Wisconsin candidate questionnaire forum abortion Roe v. Wade; What has state senator Trevor Jung of Wisconsin said about abortion?); 20 pages listed or crawled, 7 opened, 8 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Trevor Jung\" Wisconsin state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/96944/race/34190/election/1497 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.127Z",
       "by": "source-collector"
     }
   ]

@@ -1,6 +1,215 @@
 {
   "politician_id": "2e19b56e-a4cd-4fb1-8e21-e92f526e1844",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ecec44af7c59d1013ed6a92af82ae7cd6a100a1a51be4dada9304fd19f7704c2",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2019/05/01/white-house-requests-45-billion-emergency-spending-border",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "passage": "The migration flow and the resulting humanitarian crisis is rapidly overwhelming the ability of the Federal Government to respond,",
+      "note": "Quoted by the Texas Tribune from his written emergency funding request to Congress as acting budget director. Says the flow of migrants is overwhelming federal capacity. Does not state terms for asylum claims.",
+      "subjects": [
+        "border migration flow",
+        "asylum processing funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c3a994b06bccaa2db8e778c623fca6ac806779f9e7186add8c35ac08123e6df",
+      "kind": "record",
+      "url": "https://www.aila.org/library/acting-director-omb-sends-congress-fy2019",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "FY2019 emergency supplemental request for southern border humanitarian needs",
+      "note": "As acting budget director he sent Congress a request for added funds, described by an immigration lawyers' group as for processing asylum seekers at the southern border. The page is a summary of the request, not its text.",
+      "subjects": [
+        "asylum processing funding",
+        "border funding and enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19d831b596ffae72a52b7d4cef5b17262efa83dfc3226fcf47dc6c3af7081ee5",
+      "kind": "own-words",
+      "url": "https://www.propublica.org/article/video-donald-trump-russ-vought-center-renewing-america-maga",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "We want the bureaucrats to be traumatically affected. When they wake up in the morning, we want them to not want to go to work because they are increasingly viewed as the villains. We want their funding to be shut down so that the EPA can't do all of the rules against our energy industry because they have no bandwidth financially to do so.",
+      "note": "From a private speech to a think tank event, shown in video published by ProPublica and Documented. He says he wants EPA funding cut so it cannot write rules against the energy industry. It is about EPA rules on the energy industry, not drilling or mining directly.",
+      "subjects": [
+        "fewer federal rules on the energy industry",
+        "cutting EPA funding"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:56.857Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7c979fffdf32920a5cc9bad7561a1d72708de85b83abd5495adc9f0d19c56267",
+      "kind": "own-words",
+      "url": "https://justthenews.com/government/congress/vought-maintains-2020-election-was-rigged-senate-confirmation-questionnaire",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "passage": "Holiday Gift Guide Donate Marketplace Subscribe Log in Breadcrumb Home Government Congress Vought maintains that 2020 election was 'rigged' in Senate confirmation questionnaire Vought, who was believed to be a major player in the controversial \"Project 2025\" blueprint, wrote \"I believe that the 2020 election was rigged.”",
+      "note": "His written answer to Sen. Whitehouse's question in the Senate Budget Committee confirmation questionnaire, as quoted by Just The News. No reason given in the quoted text. Official questionnaire itself not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e3d6a898f8ea38a3b47a213ce0784d562a9c1123ee175b40abeebe4e66773cd5",
+          "sha256": "e3d6a898f8ea38a3b47a213ce0784d562a9c1123ee175b40abeebe4e66773cd5"
+        }
+      }
+    },
+    {
+      "id": "1f67642b8c1184bfa7c219faa1b2d0cfcff78a3cbd4f86aba2a5f5ad05d2848c",
+      "kind": "own-words",
+      "url": "https://reproductiverights.org/agency-watch/russell-vought/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Congress should not rely on the courts to outlaw [abortion] at the federal level. It’s not birth control, its [sic] abortion, and it’s clearly in the wheel house of Congress to protect innocent lives & keep the FDA from doubling down on twenty years of bad policy",
+      "note": "Post on X, quoted on a reproductive rights group's page, about federal action on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/286835d8f918ed41b53c191b40c8b594c0c3fbc709b81df0e5c6a7e130766f50",
+          "sha256": "286835d8f918ed41b53c191b40c8b594c0c3fbc709b81df0e5c6a7e130766f50"
+        }
+      }
+    },
+    {
+      "id": "b29e01c5d83816ef6b4c05e9f63261b4ca22b360dc1725f6936a3d2abfe05879",
+      "kind": "own-words",
+      "url": "https://reproductiverights.org/agency-watch/russell-vought/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defending life is the most important issue to me",
+      "note": "Post on X, quoted on a reproductive rights group's page.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/286835d8f918ed41b53c191b40c8b594c0c3fbc709b81df0e5c6a7e130766f50",
+          "sha256": "286835d8f918ed41b53c191b40c8b594c0c3fbc709b81df0e5c6a7e130766f50"
+        }
+      }
+    },
+    {
+      "id": "47b2a472165f4296ddcb9821e71ba15ac825f3d574f280c9b456f165364616e3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58373/html/CHRG-119shrg58373.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "That is his view, and I will strictly abide by the President's view.",
+      "note": "Senate confirmation hearing for OMB Director, answering a question on exceptions for rape, incest or life of the mother; he said it was the President's view.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b2297df2c51c3cfc3bc885190d0aded09941e4618d4550f4a09e90eb68fe7a7e",
+          "sha256": "b2297df2c51c3cfc3bc885190d0aded09941e4618d4550f4a09e90eb68fe7a7e"
+        }
+      }
+    },
+    {
+      "id": "9413de60a39599de76e4ff42d7821d60098d7db77efb885047cde89974273bf5",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58382/html/CHRG-119shrg58382.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Absolutely. We will implement anything the President's asked me to direct.",
+      "note": "Senate confirmation hearing, asked if he would implement the Mexico City Policy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d83e92cf27db8c95882d8ecc9925783f7a0fdccc904340ad9d56c86393f347bf",
+          "sha256": "d83e92cf27db8c95882d8ecc9925783f7a0fdccc904340ad9d56c86393f347bf"
+        }
+      }
+    },
+    {
+      "id": "301a3b911e9a963d0883ea183915ae5e0588987a0a6490be490d78bc00943469",
+      "kind": "own-words",
+      "url": "https://reproductiverights.org/agency-watch/russell-vought/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "empowered to push pro-life policies,",
+      "note": "Quoted on a reproductive rights group's page, from an EWTN interview, about barring Planned Parenthood co-location and fetal tissue research funding.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/286835d8f918ed41b53c191b40c8b594c0c3fbc709b81df0e5c6a7e130766f50",
+          "sha256": "286835d8f918ed41b53c191b40c8b594c0c3fbc709b81df0e5c6a7e130766f50"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +233,159 @@
       "found": 0,
       "at": "2026-10-30T20:06:35.206Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum processing funding",
+        "border migration flow",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "border funding and enforcement"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 asylum: returned profile and news pages on his budget role; no asylum-policy statement by him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming him",
+        "search 3 Title 42 border: nothing naming him on Title 42; returned Feb 2025 border-funding coverage",
+        "search 4 border bill asylum 2024: nothing naming him; returned coverage of the 2024 Senate border bill",
+        "search 5 immigration issues border: returned Feb 2025 coverage of his $175B border funding request to senators; no asylum terms",
+        "search 6 official site (OMB pages on the White House site): no OMB page on asylum; returned FY2026 budget release and border funding fact sheets",
+        "his official OMB page: no asylum page found",
+        "the 2025 Senate confirmation hearing record (https://www.govinfo.gov/content/pkg/CHRG-119shrg58382/html/CHRG-119shrg58382.htm): border wall funds discussed by senators; nothing from him on asylum terms",
+        "Just the News interview page on border wall funds: only a summary, no quotable words from him; nothing on asylum",
+        "blocked: https://ballotpedia.org/Russ_Vought (empty response)",
+        "congress.gov: not applicable, he holds no legislative seat so no sponsorships or votes",
+        "no 2026 ballot status check needed: appointed official, not a candidate"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.235Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "drilling permits and lease sales",
+        "offshore and public-land leasing",
+        "fracking and coal mining",
+        "rules on the energy industry",
+        "energy budget"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: only general news on the administration's drilling policy and a profile naming him as budget director; no words of his on drilling",
+        "search 2 offshore drilling or public lands leasing: results about Interior leasing programs; none quote or name him",
+        "search 3 fracking or coal mining: general coal and fracking news; one news story on his private speeches led to the ProPublica original",
+        "search 4 energy issues: coverage of his budget role and an April 2026 House budget hearing; the story only paraphrases him",
+        "search 5 drilling permits, lease sale, Arctic refuge: Arctic refuge lease sale coverage; none names him",
+        "search 6 official site (OMB at whitehouse.gov): the search returned no OMB page on the subject; White House energy page is not in his name",
+        "Ballotpedia: page returned no usable text",
+        "blocked: https://www.axios.com/2024/11/25/trump-vought-bessent-energy-policy",
+        "blocked: https://www.oilandgas360.com/trump-budget-spares-oil-sector-from-deep-cuts/",
+        "House and Senate energy hearings on govinfo (Feb 2025, June 2025): he did not appear; nothing from him",
+        "ProPublica original of the 2023 speech: read; DeSmog profile repeats the same quote"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:39:56.857Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Russell Vought \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://justthenews.com/government/congress/vought-maintains-2020-election-was-rigged-senate-confirmation-questionnaire",
+        "not run: other searches; own answer found; official questionnaire PDF not opened"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Russell Vought\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Russell Vought\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Russell Vought\" voter ID support sworn statement OR utility bill interview OR questionnaire",
+        "https://www.foxnews.com/politics/top-trump-official-makes-new-save-act-case-republicans-behind-closed-doors.amp",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/03/SAP-House-Amendment-to-S.-1383.pdf",
+        "https://www.whitehouse.gov/wp-content/uploads/2025/03/SAP-HR22.pdf",
+        "https://www.yahoo.com/news/articles/trump-threatens-impose-photo-id-234116177.html"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 11 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Russell Vought\" Director of the Office of Management and Budget campaign website issues abortion life reproductive rights; \"Russell Vought\" Director of the Office of Management and Budget candidate questionnaire voter guide answers abortion exceptions weeks; \"Russell Vought\" Director of the Office of Management and Budget abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Russell Vought\" Director of the Office of Management and Budget school library books book ban: finished",
+        "11 pages listed, 6 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Russell Vought of U.S. Director of the Office of Management and Budget said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Russell Vought U.S. Director of the Office of Management and Budget official website issues health care\": finished",
+        "19 pages listed, 12 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:27:20Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

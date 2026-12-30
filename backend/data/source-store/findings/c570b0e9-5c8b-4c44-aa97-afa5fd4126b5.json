@@ -293,6 +293,325 @@
           "sha256": "b023de0a3b6de6260d1ce8081ba019c39f597d346d007f2329bb44fe0a3a0d16"
         }
       }
+    },
+    {
+      "id": "cf06b668072f5a0486b4683eff6f4a586ebfb5af2e8038cc7c813b58fd4dcda3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-18, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of SC-H-3728-2023 (introduced 2023-01-18, sponsor list on file, which does not name a lead sponsor): H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/SC-H3728-2023",
+          "sha256": "bc0808604eb667acd63bcfb4f27eba2dcf8d482f3e1629da27577d1e8b250ca6"
+        }
+      }
+    },
+    {
+      "id": "0288c7fb89d858cf9d4bf504d40bddfe867c6009c956b3ec06720d8fafe63279",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3304&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3304-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-12-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of SC-H-3304-2023 (introduced 2022-12-08, sponsor list on file, which does not name a lead sponsor): H 3304 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-3304-2023.txt",
+          "sha256": "48fbac93c849532bf9fdc71687238d9857d6f6a263250af5cf2687dbb3667c2e"
+        }
+      }
+    },
+    {
+      "id": "e12f21695d46eaa049fbb7fe3848c589ce32983617e474963f01afc4667e278a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4760&session=126&summary=B",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4760-2025",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2026-02-05: nay (tally 76–28); census gate: none.",
+      "subjects": [
+        "medication abortion drug crimes and liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "15bd0e6a86284c830872136cd790b9b2eb3bd6740f8a38c83831c4b97267203f",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3537&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3537-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of SC-H-3537-2025 (LegiScan sponsor list): South Carolina Prenatal Equal Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3537-2025/SC-H-3537-2025.introduced.txt",
+          "sha256": "0d84db1fe60bb0e70ce6ebf8358b99f13208c42521c032c34d82929801d6255c"
+        }
+      }
+    },
+    {
+      "id": "ef7b6680fbc367c94b42fea99553ba9cb8a35cb7383aeb9a1a2e45610d3ade21",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3549&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3549-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of SC-H-3549-2023 (LegiScan sponsor list): South Carolina Prenatal Equal Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3549-2023/SC-H-3549-2023.introduced.txt",
+          "sha256": "13ee98510a4d60ca78a91351b31baa16678a20694c51516695e98a2e1d7b01fb"
+        }
+      }
+    },
+    {
+      "id": "067e1b0370871f1ec0a9fd716a01eec652d8c8d5210ce8de5843bc0f9590f4bf",
+      "kind": "own-words",
+      "url": "https://www.harrisforsc.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Over the years, I’ve been moderately active in politics, but after what happened in the 2020 election, I realized that the time to act is now!",
+      "note": "Own campaign website, page \"About\", footer 2026; the words may be older.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku search by name, step 28",
+        "fetched_at": "2026-12-24T08:06:28.425Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0729c81871ac8e33c7b011979e2c1a23457164c56be40c9aef8389db1ea3526d",
+          "sha256": "0729c81871ac8e33c7b011979e2c1a23457164c56be40c9aef8389db1ea3526d"
+        }
+      }
+    },
+    {
+      "id": "299f98e01dbe918e5dc96c3c399931f2615ccdb8593eee09edcf721e9275a530",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4024&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4024-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4024 (2023): Healthcare sharing ministry",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have public colleges accept membership as health covera"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46f95dd4a15d2008ee4b49028d2064c709e0bea2fc6c2bd72e9e10807608d955",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=39&session=125&summary=B",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "SC-S-39-2023",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2023-04-26: nay (tally 79–35).",
+      "subjects": [
+        "create state scholarships that can pay for private school, for families earning up to four times the poverty level once the program is fully"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c929efb3e4e9f04d743e1fe00d0fce32588c373f02d36459a0f48184dd9a0fae",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=39&session=125&summary=B",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "SC-S-39-2023",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2023-04-27: nay (tally 74–36).",
+      "subjects": [
+        "create state scholarships that can pay for private school, for families earning up to four times the poverty level once the program is fully"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6c753f3cd6498173bc1dc4ff7a7ae3f2c9a9e661c8923c2c52a31381d4db9d69",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3811&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3811-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3811 (2025): Education tax credit",
+      "subjects": [
+        "give families a tax credit for the cost of private or home school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "958de47a6175a43ee503eb58f70ca53151611cd2f5621d252d2945ec40267052",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2025-02-26: nay (tally 79–38).",
+      "subjects": [
+        "end the income limit, from the 2027-28 school year, for state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2dd0b9f68300e018be0988676bf1339e55f13635fd5e780c4db8d29e3e8db4c5",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "nay",
+      "motion": "Passage of Bill",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC House, Passage of Bill, 2025-02-27: nay (tally 80–32).",
+      "subjects": [
+        "end the income limit, from the 2027-28 school year, for state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fddd4a3f22c030a086150611c6a37ad7293b9337d6def029c2dd84af270388b8",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5501&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-HB-5501-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 5501 (2026): Obergefell",
+      "subjects": [
+        "a request to the U.S. Supreme Court to reverse its 2015 marriage ruling and to restore marriage as a union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -337,6 +656,142 @@
       "found": 3,
       "at": "2026-11-10T23:17:03.824Z",
       "by": "identity-sc-2026-11-10"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: South Carolina Vote411 League of Women Voters candidate questionnaire voter ID House",
+        "search: South Carolina legislator SAVE Act proof of citizenship statement state senator",
+        "search: South Carolina voter guide 2024 candidates photo ID voting question answers",
+        "search: South Carolina bill proof of citizenship register to vote sponsor Rep. 2025 H.",
+        "search: South Carolina absentee ballot ID number bill senator says",
+        "search: SC Daily Gazette voter ID proof of citizenship lawmakers Kimbrell Hembree Rutherford",
+        "search: South Carolina lieutenant governor governor candidates 2026 voter ID proof of citizenship Guffey Kimbrell",
+        "search: South Carolina House Freedom Caucus election integrity citizenship voting bill",
+        "search: South Carolina Democrats legislators oppose SAVE Act voter suppression statement Bamberg Matthews Hutto",
+        "search: scstatehouse.gov voter identification photo ID bill 2025-2026 session",
+        "search: SC Republican candidate campaign website election integrity voter ID state house",
+        "search: South Carolina candidate forum debate voter ID interview state senate 2024 Post and Courier",
+        "search: ACLU of South Carolina Statehouse Dispatch questions for every SC House candidate 2026 voter",
+        "search: SC Senate S.128 proof of citizenship registration Senate subcommittee hearing senators said",
+        "search: Brandon Guffey voter ID citizenship voting South Carolina",
+        "search: Mike Reichenbach lieutenant governor candidate voter ID election integrity",
+        "search: Adam Morgan South Carolina Freedom Caucus voter registration noncitizens citizens only amendment quoted",
+        "search: South Carolina reasonable impediment affidavit repeal bill House lawmakers voter ID",
+        "search: Wendell Gilliard OR Justin Bamberg OR Todd Rutherford voter ID South Carolina",
+        "search: Josh Kimbrell proof of citizenship voter registration bill senator statement",
+        "search: South Carolina voter ID photo ID bill legislators said Senate debate",
+        "search: South Carolina proof of citizenship to vote bill House vote lawmakers quoted",
+        "search: South Carolina absentee ballot ID number bill Senator Massey Hembree Kimbrell Bright Matthews",
+        "search: SC House Republicans SAVE Act resolution South Carolina legislators citizenship voter registration",
+        "search: South Carolina 2011 voter ID law H.3003 debate Senate Democrats Republicans quotes",
+        "search: scstatehouse.gov voter ID bill 2025 2026 citizenship verification election bill subcommittee",
+        "search: South Carolina Daily Gazette voter citizenship proof bill Rep. testimony hearing",
+        "search: South Carolina constitutional amendment citizens only vote ballot measure 2024 legislators",
+        "search: South Carolina Black Caucus voter ID bill opposition Rutherford Govan Gilliard",
+        "search: South Carolina Election Commission Howard Knapp legislators voter ID mail ballot proof citizenship hearing",
+        "search: SC Senate Judiciary subcommittee elections bill ID mail ballots Sen. Hutto Sutton Kimbrell",
+        "search: South Carolina lawmakers voter ID 2026 election bill Post and Courier The State",
+        "search: South Carolina House Journal voter ID H.3003 2011 Rep. Rutherford Govan debate",
+        "search: SC senators 2011 voter ID filibuster Sen. Hutto Sen. Ford Sen. Malloy photo ID quoted",
+        "search: South Carolina Senate S.128 citizenship register to vote Sen. Johnson subcommittee vote Democrats said",
+        "search: SC lawmaker absentee ballot photo ID mail ballots bill Rep. quoted South Carolina Daily Gazette elections bills",
+        "search: Not rocket science SC Black lawmaker activists election protections",
+        "search: SC Republicans give expanding voting a brief hearing",
+        "search: South Carolina S.582 voter qualifications citizens amendment ratification Senate House vote 2026",
+        "search: South Carolina state senator statement SAVE America Act voter ID state lawmakers react",
+        "search: South Carolina legislators voter ID mail ballots bill statement senator representative",
+        "search: South Carolina SAVE Act proof of citizenship letter state legislators signed",
+        "search: SC Freedom Caucus voter ID proof of citizenship press release",
+        "search: South Carolina House Democratic Caucus voter ID SAVE Act statement",
+        "search: South Carolina Senate bill proof of citizenship register to vote Kimbrell Climer Massey",
+        "search: Brandon Guffey voter ID citizenship voting bill",
+        "search: South Carolina absentee ballot ID number sworn statement lawmakers 2026",
+        "search: scstatehouse.gov voter registration citizenship verification bill 2025 2026 sponsors",
+        "search: South Carolina Democrats legislators oppose SAVE America Act voter suppression Rutherford Hutto Matthews",
+        "search: South Carolina Election Commission voter ID legislators op-ed",
+        "search: SC lawmaker newsletter election integrity citizenship voter rolls noncitizen voting bill",
+        "search: South Carolina state senators letter Congress pass SAVE Act",
+        "search: Jordan Pace Freedom Caucus SAVE Act letter Congress South Carolina",
+        "search: South Carolina Freedom Caucus substack election integrity voter ID",
+        "search: SC Daily Gazette Freedom Caucus posts noncitizens voter registration forms lawmakers quoted",
+        "search: H.4295 Gold Standard Elections Act South Carolina sponsors",
+        "search: SC election law 2022 easier to vote harder to cheat lawmakers voter ID absentee",
+        "search: South Carolina lawmakers constitutional amendment only citizens vote 2024 Kimbrell Hembree statement",
+        "search: Washington Stand state lawmakers urge passage SAVE America Act signers South Carolina",
+        "search: South Carolina Black Caucus legislators photo ID SAVE America Act oppose Gilliard Garvin Bamberg",
+        "https://www.scstatehouse.gov/sess126_2025-2026/bills/3628.htm",
+        "https://www.scstatehouse.gov/sess126_2025-2026/bills/4295.htm",
+        "https://legiscan.com/SC/sponsors/H4295/2023"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Robert Harris\" South Carolina state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name or the same questionnaire"
+      ],
+      "places": [
+        "opened by script: https://www.harrisforsc.com/about"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:06:28.425Z",
+      "by": "haiku search by name, step 28"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Harris\" South Carolina state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/66803/race/27719/election/1421"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Robert Harris\" South Carolina state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66803/race/16320/election/1175 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66803/race/31924/election/1469 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66803/race/27719/election/1421 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

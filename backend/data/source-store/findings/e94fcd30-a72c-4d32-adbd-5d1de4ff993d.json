@@ -459,6 +459,391 @@
           "sha256": "c32ac96b0ac6b4fe70a4a9285ba10ec243712535ef060b279b75e396e66ca86b"
         }
       }
+    },
+    {
+      "id": "2a87be96a987b03e0b867419c459457f21c6f700831e2f272f303867d61f11af",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Joined as a sponsor of Michigan House Resolution 244 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9568729d4f2bd2c2d4dad3311830e83a883bace607455133abbb720fb64a5cfa",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/bill/HR0244/2025",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-244-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Joined as a sponsor of Michigan House Resolution 244 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6f768b8290fb506ba62ed644622f93813c6404a730a6c8149729439b20097a6",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-02-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 42",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 42, 2014-02-13: yea (tally 85–25); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "6ae5aa0a0665db26fc1ca7054cf697022300ed72abaf5a2f24343a7bd678c400",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-03-20",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 133",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 133, 2014-03-20: yea (tally 82–28); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "e3bd1c7ca01f20119ba4df961d6f10949f40087265aa2a3650779b301a39e25b",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-SCR-0006",
+      "date": "2013-03-05",
+      "date_precision": "day",
+      "instrument_id": "MI-SCR-6-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 18",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 18, 2013-03-05: yea (tally 88–20); census gate: none.",
+      "subjects": [
+        "supports more North American oil development in general terms"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:06:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SCR-6-2013.engrossed.txt",
+          "sha256": "77623d7f71123082e967ddf4d0858c8a3089dc13e9c8d752abb84e152ffcb953"
+        }
+      }
+    },
+    {
+      "id": "1d1e09b7be5499891b2b9f40b4fb437bdb56b1d230e4e3768a11eb9d57a137fe",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-06",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 723",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 723, 2018-12-06: yea (tally 58–51); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "f10bec03443ccd42d8339bf1b30cf924ba62d53e7325c7bf5b5bf3d7185c7e60",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-21",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 1034",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 1034, 2018-12-21: yea (tally 56–49); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "e40a7c13e07fcea49335b05479678df52813d5d0c59bbd7ea75c72c7052661ca",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-4885-2013 (LegiScan sponsor list): Taxation; severance; tax on production of oil and gas produced by enhanced recovery projects; reduce. Amends sec. 3 of 1929 PA 48 (MCL 205.303) & adds sec. 11a. TIE BAR WITH: HB 5254'14, HB 5255'14.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "7a4c2bb923a733eb6a13b75a453b0d341e0c25977915c81ee52e65bb9aa8f790",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-HR-0193",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HR-193-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HR-193-2015 (LegiScan sponsor list): A resolution to urge the Governor, the Michigan Public Service Commission, the Michigan Department of Environmental Quality, and the Michigan Department of Natural Resources to explore policies relating to carbon dioxide capture from industrial sources and the use and sequestration of captured carbon dioxide in enhanced oil recovery..",
+      "subjects": [
+        "Urges state officials to explore policies for using captured carbon dioxide to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:13:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HR-193-2015.introduced.txt",
+          "sha256": "333797eb8f0f91ed1c99ded38e0949ec4a8922b6dffeb9079a65f20d54d287f7"
+        }
+      }
+    },
+    {
+      "id": "347db68ec6991edef3e6cfecf658ad86133b818dce8b1e45146d97acf5e50187",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-SB-1198",
+      "date": "2018-12-13",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1198-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 841",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 841, 2018-12-13: yea (tally 62–47); census gate: none.",
+      "subjects": [
+        "medication abortion in-person examination"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fbe4f5a41603a2a13ececa8f29a01da970d4730ab9875f4322d427a54aa378d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0564",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-564-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 688",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 688, 2016-12-14: yea (tally 69–37); census gate: none.",
+      "subjects": [
+        "ban on sale of fetal tissue from abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd4410579703fb84598bc0ab1d7dbfe15eaa64b663734eaedd48bea312ea78cb",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0565",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-565-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 689",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 689, 2016-12-14: yea (tally 68–39); census gate: none.",
+      "subjects": [
+        "sentencing guidelines for fetal tissue sale crime"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c70b2f555e162d2c46dc2f507fe2fb134757d3d7a9cc5fd2a61bb9a21909ff1",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-HB-4834",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4834-2016",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-4834-2016 (LegiScan sponsor list): Criminal procedure; sentencing guidelines; sentencing guidelines for crime of performing dismemberment abortion; enact. Amends sec. 16d, ch. XVII of 1927 PA 175 (MCL 777.16d). TIE BAR WITH: HB 4833'15.",
+      "subjects": [
+        "method ban: dismemberment abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "371611b861c03f74194005c8147031785b0c146f019ce98049acb6d22fc1ad09",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-HB-4816",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4816-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4816 (2013): Insurance; health; insurance premium statement; require to itemize costs attributable to affordable care act. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by add",
+      "subjects": [
+        "require health insurers to tell customers how the federal Affordable Care Act affects their premiums and that state officials did not cause "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c8ab486494a9cb3f29e1249ae76c19dd34b25c0014be83092c504c711a1ed89",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-HB-4816",
+      "date": "2013-12-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4816-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 507",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 507, 2013-12-12: yea (tally 67–42).",
+      "subjects": [
+        "require health insurers to tell customers how the federal Affordable Care Act affects their premiums and that state officials did not cause "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -524,6 +909,76 @@
       "found": 0,
       "at": "2026-11-05T22:15:05.421Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tim Kelly\" Michigan state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tim Kelly\" Michigan state representative campaign website issues abortion life reproductive rights; \"Tim Kelly\" Michigan state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Tim Kelly\" Michigan state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Tim Kelly Representative Michigan 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 2 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T00:35:53.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Kelly\" Michigan state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tim Kelly\" Michigan state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/7188/race/8545/election/1244 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

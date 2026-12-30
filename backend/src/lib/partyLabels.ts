@@ -11,7 +11,7 @@
  */
 
 /** Party names in English text, any case. */
-const PARTY_RE = /\b(republicans?|democrats?|democratic party|libertarians?|GOP\w*|DNC|RNC|DFL|green party|independent party|independence party|working families( party)?|constitution party|reform party|conservative party|tea party)\b/i;
+const PARTY_RE = /\b(republicans?|democrats?|democratic party|libertarians?|GOP\w*|DNC|RNC|DFL(?:ers?)?|green party|independent party|independence party|working families( party)?|constitution party|reform party|conservative party|tea party)\b/i;
 // Case-sensitive forms: "Democratic" as a name ("Democratic lawmakers") and "Dem"/"Dems", but not "a democratic process".
 const PARTY_NAME_CASED = /\b(Democratic|Dems?)\b/;
 // Party colours used as labels for people or places ("red states", "a blue district").

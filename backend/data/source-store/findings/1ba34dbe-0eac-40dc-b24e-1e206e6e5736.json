@@ -663,6 +663,473 @@
         "fetched_at": "2026-11-15T02:19:37.673Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8f0db28c57abf6e1098dbd66ea2a1512d38e1b422036cf10363bcdc088e37bbd",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "nay",
+      "motion": "Third Reading RCS#201",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#201, 2025-04-24: nay (tally 81–29); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
+    },
+    {
+      "id": "f7bfefa5ffdedc856f2d9e15171054162739bbc3322fbfd12c0c30c293820558",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1119/ByCategory",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1119-2026",
+      "act": "nay",
+      "motion": "Third Reading RCS#473",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#473, 2026-02-11: nay (tally 84–28); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1119-2026",
+          "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
+        }
+      }
+    },
+    {
+      "id": "75904c663a3a6d77f23d8752e8c4da637765603b58bcb53304eaa99276b052c4",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "nay",
+      "motion": "Third Reading RCS#506",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#506, 2022-02-10: nay (tally 78–40); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "688435191d25f441782212e2ef45f6f8632d417520ffbc7deb102731555fe41b",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "nay",
+      "motion": "Third Reading RCS#868",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#868, 2022-03-10: nay (tally 79–41); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "2cbf24ca33ad1e6c8c319dbafb7d6d89ccf80513de6c3e68b282a8efaa2fe550",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/991/Vote/HouseVote_h00991e1847.PDF",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "FL-H-991-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (77-28).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e94844a4d5832f1de2d1cf17acd4ddb55141e849a0bbca87c1a00453784b3d1f",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/florida-may-require-proof-citizenship-093056395.html",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "The requirement for citizenship verification is nothing more than a new literacy test to suppress voter turnout",
+      "note": "Against proof of citizenship; names no right proof.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a02f0d40bb27101a3a9e952da8c006fe02cc5ee21959222ce61ec3dd14759987",
+          "sha256": "a02f0d40bb27101a3a9e952da8c006fe02cc5ee21959222ce61ec3dd14759987"
+        }
+      }
+    },
+    {
+      "id": "b0baf878211b06d15f418348116f2311fccb2e861dbb22918923943d5f18fc98",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#101",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL House, House: Third Reading RCS#101, 2025-04-16: yea (tally 116–0); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "d81de85f84e6280ab373ca89cba6c5988a38a0f2176ceb8fc328accbcd61ebc1",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-30",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#365",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL House, House: Third Reading RCS#365, 2025-04-30: yea (tally 109–0); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "a6ca9d0975832fd97b61a3adeb26d523712cd27b9d98fec204ae573fb1d4c5a2",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "nay",
+      "motion": "CS/HB 5 Passage, Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, CS/HB 5 Passage, Third Reading, 2022-02-17: nay (tally 78–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e81aa11090b61a244523bbae3f633159c5d2d25300ff30767a8f41d32bb3008b",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "nay",
+      "motion": "SB 300, 1st Eng., Passage, Third Reading (final; Senate then ordered enrolled)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, SB 300, 1st Eng., Passage, Third Reading (final; Senate then ordered enrolled), 2023-04-13: nay (tally 70–40); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "57eb8ea541b25a0d7d65908c9d2068c614b8fdd8ee2471d0af93eccf3c9a747c",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/681",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-681-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-681-2026 (LegiScan sponsor list): Health Care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-681-2026/FL-HB-681-2026.introduced.txt",
+          "sha256": "394ede5ec592cd0ac5d8a6ec4a975e33fb2a66e71b0b1e1f29a2460917d1717b"
+        }
+      }
+    },
+    {
+      "id": "936e42da7fbf495478c635ec93ba0460387f97e890654de73faf125ad36abae5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/1151",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1151-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-1151-2026 (LegiScan sponsor list): Health Care Autonomy.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-1151-2026/FL-HB-1151-2026.introduced.txt",
+          "sha256": "6069efd7e90fd594d5e9e8842804f6d4458602621abef2783b423ed03e5358be"
+        }
+      }
+    },
+    {
+      "id": "f8090877066805bcab8f410d1bb045702c83defa1ab94dde27f30ed074c296e7",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025C/4C/Vote/HouseVote_s00004C__012.PDF",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Florida Senate Bill 4-C (2025 special session), a bill to make it a state crime for adults without legal status to enter Florida after coming into the country by \"eluding or avoiding examination or inspection by immigration officers\"",
+      "note": "ACT: voted No in the House on Florida Senate Bill 4-C (2025 special session), passed 85 to 29. The text (https://www.flsenate.gov/Session/Bill/2025C/4C/BillText/er/HTML): \"providing criminal penalties for adult unauthorized aliens who knowingly enter or attempt to enter this state after entering the United States by eluding or avoiding examination or inspection by immigration officers\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c78c0e7a457b671da5b1383a430d4c7856f16edf097593a65f6f455586e42970",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#287",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL House, Third Reading RCS#287, 2025-04-29: yea (tally 114–0).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0ccaf798e0547ec9c603ecd3302fc517bc13fbc7f024ccee49c9587503f847ac",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",
+      "date": "2023-03-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2023",
+      "act": "nay",
+      "motion": "Third Reading RCS#34",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#34, 2023-03-17: nay (tally 83–27).",
+      "subjects": [
+        "let every student in Florida who can attend public school get a state scholarship that can pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a581d970025d7190e28e39d846aa5058d7ba9c04818ac2d04aad800b033d07be",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/7030/ByCategory",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7030-2025",
+      "act": "nay",
+      "motion": "Third Reading RCS#67",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#67, 2025-04-09: nay (tally 80–27).",
+      "subjects": [
+        "change how the state pays for and runs its private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b154211f1829e380417bc01e00fbf48431248ebd71be0d4fb04dbff45bd9b88",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/579/ByCategory",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-579-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 579 (2026): Family Empowerment Scholarship Program",
+      "subjects": [
+        "require private schools that take state scholarships to give parents written information before a child enrolls"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3d6612b741cc119d47916c2e1df686af11d847acffb32449120f45e5d28be7b",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/6019",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-6019-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 6019 (2026): Marriage Between Persons of the Same Sex",
+      "subjects": [
+        "a bill to repeal the Florida law that bans same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -691,6 +1158,177 @@
       "found": 1,
       "at": "2026-11-15T02:19:37.673Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Florida Vote411 voter guide candidate voter ID photo identification answer legislature",
+        "search: Florida legislators SAVE Act proof of citizenship statement Florida Representative Senator",
+        "search: Florida proof of citizenship voter registration bill 2026 House Senate sponsor said",
+        "search: Florida vote-by-mail ID number requirement legislators quoted Carlos Guillermo Smith Jason Pizzo",
+        "search: Florida candidate questionnaire voter ID state house candidate 2024 Tampa Bay Times voter guide",
+        "search: Florida Democratic legislators SAVE America Act statement voters married women name change Florida",
+        "search: Florida Senate Ethics and Elections committee citizenship verification voter rolls Ileana Garcia Danny Burgess",
+        "search: Florida House elections bill noncitizen voting proof citizenship Rep. Alex Rizo OR Dean Black OR Jennifer Canady OR Linda Chaney",
+        "search: Florida Amendment noncitizen voting constitution Amendment 1 legislators quoted voter ID",
+        "search: Florida candidate forum debate voter ID mail ballots Florida House District candidates interview",
+        "search: Florida driver license number last four social security mail ballot request law legislators Gayle Harrell Tom Leek Debbie Mayfield",
+        "search: Florida lawmakers petition initiative signature citizenship verification HB 1205 OR HB 1381 OR SB 7050 voter",
+        "search: Florida House debate HB 991 poll tax by paperwork Democrats Rep. quoted student ID",
+        "search: Florida Senate floor vote SB 1334 Grall Driskell Osgood Book Davis debate citizenship voters",
+        "search: clickorlando 2026 voters guide Florida House district voter registration citizen-only voting candidate answer",
+        "search: news4jax voters guide 2026 Florida Senate OR House district candidates election integrity voter ID answer",
+        "search: Florida lawmaker op-ed SAVE America Act proof of citizenship state Rep. Senator Florida",
+        "search: Florida Democratic caucus press release HB 991 signed DeSantis Driskell Daley Tendrich Skidmore voter suppression",
+        "search: Florida Politics Persons-Mulicka Trabulsy Rizo Gossett-Seidman citizenship verification bill committee debate",
+        "search: Florida 2024 election bill HB 1381 election integrity voter ID mail ballots House debate Rep. quoted",
+        "search: Florida HB 1205 2025 elections bill proof of citizenship voter registration legislators said",
+        "search: Florida SB 7050 2023 voter ID mail ballot Senate debate Sen. Ileana Garcia Jason Pizzo",
+        "search: Florida HB 1205 2025 elections bill House floor debate Rep. Dems Republicans citizenship ID",
+        "search: Florida SB 7050 2023 election law voter ID mail ballot request driver's license number lawmakers",
+        "search: Florida legislature proof of citizenship constitutional amendment ballot measure voting citizens only 2026 lawmakers",
+        "search: Florida House bill proof of citizenship register to vote 2026 session Rep. Dean Black Rep. Jennifer Canady Sam Garrison",
+        "search: Florida SAVE Act Florida Democrats Carlos Guillermo Smith Fentrice Driskell proof of citizenship voter registration",
+        "search: Florida Senate Ethics and Elections committee voter citizenship verification bill Sen. Jennifer Bradley Danny Burgess testimony",
+        "search: Florida SB 7050 2023 Rep. Jackie Toledo OR Sen. Danny Burgess vote-by-mail ID bill",
+        "search: Florida voter ID law 2022 SB 524 election bill lawmakers debate photo ID polls",
+        "search: Florida student ID voting bill photo identification polling place Florida House 2025 2026 Rep. quoted",
+        "search: Florida Phoenix elections bill citizenship verification voter rolls House passes Democrats Republicans say",
+        "search: Florida Senate floor HB 991 Grall citizenship Sen. Tracie Davis Rosalind Osgood Lauren Book Shevrin Jones said",
+        "search: poll tax by paperwork Florida House HB 991 Rep. Driskell Dana Trabulsy debate",
+        "search: Florida HB 1381 2025 proof of citizenship Rep. Dean Black Jenna Persons-Mulicka committee Democrats Daryl Campbell Allison Tant",
+        "search: Florida Phoenix 2026 Senate passes citizenship election bill Sen. Grall Carlos Guillermo Smith Gaetz debate",
+        "search: Florida House Select Committee OR State Affairs committee HB 991 citizenship verification hearing representatives asked sponsor married women names",
+        "search: Florida lawmakers bills voter ID mail ballots driver license number last four digits 2021 SB 90 debate senators Ileana Garcia Ana Maria Rodriguez",
+        "search: Florida DeSantis signs HB 991 proof of citizenship statement legislators Persons-Mulicka Grall press release",
+        "search: Florida Democratic Caucus statement HB 991 voter suppression citizenship student ID Rep. Fentrice Driskell Senate Democratic Leader Lauren Book",
+        "search: Florida Senate Republican statement SAVE America Act proof of citizenship voter ID",
+        "search: Florida legislators op-ed voter ID photo ID polls Florida lawmaker column",
+        "search: Florida proof of citizenship voter registration bill 2026 sponsor quoted",
+        "search: Florida Democrats letter SAVE Act Smith Driskell Book voter ID",
+        "search: Florida mail ballot ID number driver license last four digits legislator press release",
+        "search: Florida HB 1205 citizenship verification voter registration House press release",
+        "search: Florida Senate Hooper Brodeur Grall Burgess elections bill citizenship statement",
+        "search: flsenate.gov newsroom elections voter citizenship ID senator",
+        "search: Florida Democratic Caucus statement voter suppression SAVE America Act",
+        "search: Florida lawmakers Daniels Chaney Black Trumbull voter ID citizenship post",
+        "search: Florida legislator newsletter constituents elections integrity citizenship 2026",
+        "search: Florida House elections bill 2026 passed noncitizen voting lawmakers said",
+        "search: Trabulsy voter citizenship bill statement House",
+        "search: Carlos Guillermo Smith HB 991 poll tax Senate floor debate",
+        "search: Florida Senate debate SB 1334 Osgood Davis Book Jones citizenship",
+        "search: Florida House debate HB 991 Driskell Tendrich Tant Campbell student ID",
+        "search: lawsuit Florida HB 991 NVRA plaintiffs legislators declaration amicus",
+        "search: Florida Senate Democrats statement DeSantis signs HB 991 Book",
+        "search: Florida lawmaker voter ID mail ballots 2025 bill Florida Phoenix",
+        "search: David Borrero SAVE Act Florida save our democratic elections"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Daryl Campbell\" Florida state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Daryl Campbell\" Florida state representative campaign website issues abortion life reproductive rights; \"Daryl Campbell\" Florida state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Daryl Campbell\" Florida state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 13 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Daryl Campbell Representative Florida 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:21:49.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 11 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Daryl Campbell\" Florida state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Daryl Campbell\" Florida state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

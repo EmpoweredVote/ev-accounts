@@ -1,0 +1,5407 @@
+{
+ "read": "2026-12-28",
+ "sources": {
+  "CA lower": "https://secretary.senate.ca.gov/system/files/2026-02/assembly_service_and_officers_1849_2026.pdf",
+  "CA upper": "https://secretary.senate.ca.gov/system/files/2024-09/senators-and-officers-1849_2024.pdf (through 2024)",
+  "CA special elections": "https://www.sos.ca.gov/elections/prior-elections/special-elections",
+  "AZ": "https://apps.azlibrary.gov/officials (2026 session members; refuses curl, opened in a browser)",
+  "IN": "https://legdb.iga.in.gov (its getLegislators and getLegislatorDetails API, years 2026-2027)"
+ },
+ "note": "official_name null = not on the list: a newcomer, or a nickname read by hand (IN Heaton, Pressel, Prescott, Lucas, Moseley, Aylesworth, B. Johnson, Qaddoura, Bohacek, Charbonneau). official_years cover this chamber only.",
+ "people": [
+  {
+   "politician_id": "92b03e09-8251-4eb8-a50e-966d52a592e1",
+   "full_name": "Ralph Heap",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Heap, Ralph",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1773 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "2af8f7d8-79ac-4668-9771-fdfff27ecc6c",
+   "full_name": "Justin Olson",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Olson, Justin",
+   "official_years": [
+    [
+     2011,
+     2015
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1555 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "2b044f08-b5ce-4b15-993e-b90c16603c25",
+   "full_name": "Junelle Cavero",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Cavero, Junelle",
+   "official_years": [
+    [
+     2024,
+     2026
+    ]
+   ],
+   "official_text": "person/1764 ",
+   "since_before": "2024-01-01",
+   "since_after": "2024-01-01"
+  },
+  {
+   "politician_id": "fb949bda-e2f5-49ab-9069-a70da1fb13bd",
+   "full_name": "Oscar De Los Santos",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "De Los Santos, Oscar",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1730 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "8dcf58fe-fea2-4dd4-81ac-542432b154cf",
+   "full_name": "Patty Contreras",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Contreras, Patricia",
+   "official_years": [
+    [
+     2023,
+     2023
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1729 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "c2c49ac4-8d5e-46e3-b663-ac1677021a1b",
+   "full_name": "Stacey Travers",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Travers, Stacey",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1751 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "b813cb2d-f80e-4f53-83e0-fc0477ff3f3d",
+   "full_name": "Jeff Weninger",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Weninger, Jeff",
+   "official_years": [
+    [
+     2015,
+     2022
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1637 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "8edebfca-2e35-4424-85f8-f3ad498a2890",
+   "full_name": "Julie Willoughby",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Willoughby, Julie",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1761 ",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "1f7399ee-2434-49dc-9a18-857bfa0e41f1",
+   "full_name": "Laurin Hendrix",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Hendrix, Michael Laurin",
+   "official_years": [
+    [
+     2009,
+     2010
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/628 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "3769c4ad-3844-4ab6-9416-96b93c049b33",
+   "full_name": "Khyl Powell",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Powell, Khyl",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1777 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "9a81dfd3-b70b-45bf-8851-3907d6e12508",
+   "full_name": "Neal Carter",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Carter, Neal",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "person/1717 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-11-05"
+  },
+  {
+   "politician_id": "29b130a2-1531-4b35-b79e-dc0e8e3c0b93",
+   "full_name": "Michael Way",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Way, Michael",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1781 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "cacb84a8-4343-4919-a37c-dfcb6e050243",
+   "full_name": "Teresa Martinez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Martinez, Teresa",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "person/1720 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-11-01"
+  },
+  {
+   "politician_id": "5dd72969-087b-4db0-b2b1-ee87a1ef11b9",
+   "full_name": "Chris Lopez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Lopez, Chris",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1774 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "6a1417b8-cdcd-43f2-a63d-533beaefc563",
+   "full_name": "Rachel Keshel",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Keshel, Rachel",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1737 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "c72622ac-61d7-4e8b-83a8-565cfca045c0",
+   "full_name": "Kevin Volk",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Volk, Kevin",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1780 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "ce872623-f6bd-4e90-9eba-239ed00c7491",
+   "full_name": "Nancy Gutierrez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Gutierrez, Nancy",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1733 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "a7675f41-2e50-413c-9864-8a64969f47f9",
+   "full_name": "Christopher Mathis",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Mathis, Chris",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1740 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-12-09"
+  },
+  {
+   "politician_id": "0ac7beee-f298-4d41-8981-30c3c307fe3d",
+   "full_name": "Lupe Diaz",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Diaz, Lupe",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "person/1718 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-11-23"
+  },
+  {
+   "politician_id": "188c386e-087b-4587-9510-da7fc5805575",
+   "full_name": "Gail Griffin",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Griffin, Gail",
+   "official_years": [
+    [
+     1997,
+     2000
+    ],
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/561 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "e4460c64-fa27-4e05-96e8-cc005a478444",
+   "full_name": "Alma Hernandez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Hernandez, Alma",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/1687 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "6dcc0e46-c944-480b-a432-7b36989d56e9",
+   "full_name": "Betty J Villegas",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Villegas, Betty J",
+   "official_years": [
+    [
+     2024,
+     2026
+    ]
+   ],
+   "official_text": "person/1762 ",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "5e9c9ca6-5267-4d01-b19d-a7da775d89d9",
+   "full_name": "Consuelo Hernandez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Hernandez, Consuelo",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1736 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "2405145c-f082-47f2-861d-d4efd19e8162",
+   "full_name": "Stephanie Stahl Hamilton",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Stahl Hamilton, Stephanie",
+   "official_years": [
+    [
+     2021,
+     2021
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1711 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "d5466317-d90a-41ce-ba20-30c12429dcb3",
+   "full_name": "Lupe Contreras",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Contreras, Lupe Chavira",
+   "official_years": [
+    [
+     2013,
+     2014
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1608 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "8d470040-0f53-4881-8b58-5e9563a85f94",
+   "full_name": "Elda Luna-Nájera",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Luna-Nájera, Elda",
+   "official_years": [
+    [
+     2024,
+     2026
+    ]
+   ],
+   "official_text": "person/1775 ",
+   "since_before": "2024-01-01",
+   "since_after": "2024-01-01"
+  },
+  {
+   "politician_id": "81b3d4cc-c502-4fbc-bd75-97773c39b2f5",
+   "full_name": "Michele Peña",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Pena, Michele",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1744 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "329dc518-7749-4671-b448-3ddaa396da9c",
+   "full_name": "Seth Blattman",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Blattman, Seth",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1725 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "86b6bbf3-cb81-4f8e-a44b-5c4ffe46df7a",
+   "full_name": "Michael Carbone",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Carbone, Michael",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1728 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "e2bd3486-1fcf-4726-8df8-564ad8ef2b62",
+   "full_name": "Lorena Austin",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Austin, Lorena",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1724 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "ea0e5f51-f963-45ef-a104-429af91e5f90",
+   "full_name": "Brian Garcia",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Garcia, Brian",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1772 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "d6f22ab7-5f0a-4d58-b53a-fd69bf4ad556",
+   "full_name": "Janeen Connolly",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Connolly, Janeen",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1770 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "8deb34b4-a40d-4d26-8d3a-1b5a9e9f07f9",
+   "full_name": "Lydia Hernandez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Hernandez, Lydia",
+   "official_years": [
+    [
+     2013,
+     2014
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1601 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "a88f4ecd-5c4f-4caf-a88c-1d06c92bfdc7",
+   "full_name": "Walt Blackman",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Blackman, Walter",
+   "official_years": [
+    [
+     2019,
+     2022
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1682 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "9f5a84e0-0195-4459-ab6e-b3ae09404d2e",
+   "full_name": "Sylvia Allen",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-01-01",
+   "since_after": "2026-01-01"
+  },
+  {
+   "politician_id": "47a75797-e525-4dd9-ab04-66dd4d667760",
+   "full_name": "Myron Tsosie",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Tsosie, Myron",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/1699 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "fe4cbf96-b145-48d7-9fcf-120e6b75c290",
+   "full_name": "Mae Peshlakai",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Peshlakai, Mae",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1745 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "0df9cd85-3923-48bd-86c2-b7d4b31d510d",
+   "full_name": "Aaron Márquez",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Márquez, Aaron",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1776 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "1d2e925a-299f-4504-a4de-815d7a2ee7a6",
+   "full_name": "Anna Abeytia",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Abeytia, Anna",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1768 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "eb8215ef-5e68-431a-a5cf-c226e8c0abf1",
+   "full_name": "Sarah Liguori",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Liguori, Sarah",
+   "official_years": [
+    [
+     2022,
+     2022
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1719 ",
+   "since_before": "2024-01-01",
+   "since_after": "2024-01-01"
+  },
+  {
+   "politician_id": "50d00238-5334-4616-ac43-72375f53df71",
+   "full_name": "John Gillette",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Gillette, John",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1731 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "b1b97401-d1a9-4442-9f78-2749f1853f6e",
+   "full_name": "Leo Biasiucci",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Biasiucci, Leo",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/1681 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "ee80504a-fe2d-45e1-8bbe-ce0a5042d2b8",
+   "full_name": "James Taylor",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Taylor, James",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1779 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "47071c20-df9d-4f9d-9329-25faf64cd163",
+   "full_name": "Steve Montenegro",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Montenegro, Steve B.",
+   "official_years": [
+    [
+     2009,
+     2015
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/996 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "c37db938-9db2-47d5-b30e-7ac6a5f5c5ee",
+   "full_name": "Mariana Sandoval",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Sandoval, Mariana",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1746 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "184bd445-9f61-4bd3-859f-22522c9ccabd",
+   "full_name": "Beverly Pingerelli",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Pingerelli, Beverly",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1709 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "43e734b4-4417-4dcd-91c9-f420f3a1b702",
+   "full_name": "David Livingston",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Livingston, David",
+   "official_years": [
+    [
+     2013,
+     2015
+    ],
+    [
+     2017,
+     2018
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1603 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "9c481b8d-e373-4409-bccb-bde6534882da",
+   "full_name": "Tony Rivero",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Rivero, Tony",
+   "official_years": [
+    [
+     2015,
+     2020
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1635 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "558dc1d6-0365-4707-8373-4ef188aff71c",
+   "full_name": "Lisa Fink",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Fink, Lisa",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1771 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "1482a2bc-75d8-4aee-865c-53378c415210",
+   "full_name": "Quantá Crews",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Crews, Quantá",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1760 ",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "49b2db49-6438-437c-90ce-36b97670e30a",
+   "full_name": "Cesar Aguilar",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Aguilar, Cesar",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1723 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "5293ff0f-0365-4943-89a5-f4017566c8dd",
+   "full_name": "Matt Gress",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Gress, Matt",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1732 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "23675559-e2dd-4e26-abed-2f87954dc70e",
+   "full_name": "Pamela Carter",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Carter, Pamela",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1769 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "85937da6-85eb-4d10-946f-2ed3c391a9c9",
+   "full_name": "Cody Reim",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-01-01",
+   "since_after": "2026-01-01"
+  },
+  {
+   "politician_id": "178470c3-94ea-442a-a558-7b3c841ce858",
+   "full_name": "Alexander Kolodin",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Kolodin, Alexander",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1738 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "729d1a1e-b58f-4a33-bf18-a0f11e3c5e04",
+   "full_name": "Justin Wilmeth",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Wilmeth, Justin",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1712 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "84bb6849-a68d-42e0-999d-dd0456b9d0b4",
+   "full_name": "Stephanie Simacek",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Simacek, Stephanie",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1778 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "4176f760-3c74-4a55-8edc-b7897ee80e21",
+   "full_name": "Nick Kupper",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Kupper, Nick",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1782 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "9cc152b6-c83b-4501-9e1a-2ab50e1db6a7",
+   "full_name": "Quang H Nguyen",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Nguyen, Quang H.",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1707 ",
+   "since_before": "2021-01-04",
+   "since_after": "2021-01-04"
+  },
+  {
+   "politician_id": "b8c33072-6368-4465-8352-14e9fabddfbe",
+   "full_name": "Selina Bliss",
+   "state": "AZ",
+   "chamber": "lower",
+   "official_name": "Bliss, Selina",
+   "official_years": [
+    [
+     2024,
+     2026
+    ]
+   ],
+   "official_text": "person/1726 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "4046a3d6-87ba-41bb-afd8-422f017c851b",
+   "full_name": "Flavio Bravo",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Bravo, Flavio",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1727 ",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "489e2fc3-b47a-4304-b959-07e35f010da4",
+   "full_name": "Mark Finchem",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Finchem, Mark",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1629 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "2785d691-2404-400e-8dde-bcc5a58e419b",
+   "full_name": "Shawnna Bolick",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Bolick, Shawnna",
+   "official_years": [
+    [
+     2024,
+     2026
+    ]
+   ],
+   "official_text": "person/1683 ",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "4f7db8ce-def5-4225-b183-654f8f64cb9a",
+   "full_name": "John Kavanagh",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Kavanagh, John",
+   "official_years": [
+    [
+     2015,
+     2018
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/763 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "b769f53e-c9e5-4259-9e00-c20bfa945d15",
+   "full_name": "Carine Werner",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Werner, Carine",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1767 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "64520134-c1e3-44b1-aeb5-ed3e8762972d",
+   "full_name": "Lela Alston",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Alston, Lela Ruth",
+   "official_years": [
+    [
+     1977,
+     1994
+    ],
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/32 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-14"
+  },
+  {
+   "politician_id": "5443de2a-bad1-4271-a8ac-30e7443ff605",
+   "full_name": "Theresa Hatathlie",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Hatathlie, Theresa",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "person/1716 ",
+   "since_before": "2023-01-02",
+   "since_after": "2022-01-01"
+  },
+  {
+   "politician_id": "23b7d096-37ad-4b00-8291-c7f0640a22d2",
+   "full_name": "Wendy Rogers",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Rogers, Wendy",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1701 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "68308cfb-52ff-4a9c-8363-9a582ea9a989",
+   "full_name": "Lauren Kuby",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Kuby, Lauren",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1766 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "fef8eb85-8360-418d-8239-ccf3a823608b",
+   "full_name": "Kiana Sears",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Sears, Kiana",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1784 ",
+   "since_before": "2025-01-01",
+   "since_after": "2025-01-01"
+  },
+  {
+   "politician_id": "7ab7c163-bfac-4a95-8b94-22d1a4395522",
+   "full_name": "David C. Farnsworth",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Farnsworth, David C.",
+   "official_years": [
+    [
+     2013,
+     2020
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/431 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "f1b19116-3c6f-4c44-9faf-bc32db5fc5d2",
+   "full_name": "Catherine Miranda",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Miranda, Catherine Hernandez",
+   "official_years": [
+    [
+     2015,
+     2018
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1554 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "feecd8fc-b007-450a-8779-8e6f68e80dd6",
+   "full_name": "Denise \"Mitzi\" Epstein",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Epstein, Denise",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1656 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "09ae25a4-9244-455a-960a-b95223bb52d8",
+   "full_name": "J.D. Mesnard",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Mesnard, Javan \"J.D.\"",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/1553 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-14"
+  },
+  {
+   "politician_id": "49b806b1-f15d-4998-a94e-de542d9e323e",
+   "full_name": "Warren Petersen",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Petersen, Warren",
+   "official_years": [
+    [
+     2017,
+     2018
+    ],
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1613 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-01-11"
+  },
+  {
+   "politician_id": "66ca210e-deab-4d07-8a18-48f7079f6f9b",
+   "full_name": "Jake Hoffman",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Hoffman, Jake",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1704 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "8bbf9f70-adee-4801-ab19-7b78f9e70aa1",
+   "full_name": "Thomas \"T.J.\" Shope",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Shope, Jr., Thomas",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1599 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "c2ee942d-72dc-4e50-8b78-dfe0a6ce8f93",
+   "full_name": "Venden \"Vince\" Leach",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Leach, Vince",
+   "official_years": [
+    [
+     2019,
+     2022
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1633 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "179e2cdb-395e-4f7f-a5e1-775ff176ce64",
+   "full_name": "Priya Sundareshan",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Sundareshan, Priya",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1756 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "e71471f4-bef5-46ef-a1f2-f19f275b558d",
+   "full_name": "David Gowan",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Gowan, Sr., David M.",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/543 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "82f31f9c-754b-4417-bc21-af295b2b4d2b",
+   "full_name": "Sally Ann Gonzales",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Gonzales, Sally Ann",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "person/530 ",
+   "since_before": "2023-01-02",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "8cbc6c91-4147-4831-ae0e-f4658ce282e8",
+   "full_name": "Rosanna Gabaldón",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Gabaldon, Rosanna",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "person/1591 ",
+   "since_before": "2023-01-02",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "901398ea-3180-4b6d-8ba4-9f0dd85d7bb1",
+   "full_name": "Eva Diaz",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Diaz, Eva",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1753 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "2aa0cf37-6c3a-405d-9cd2-0fafc7cf8636",
+   "full_name": "Brian Fernandez",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Fernandez, Brian",
+   "official_years": [
+    [
+     2024,
+     2026
+    ]
+   ],
+   "official_text": "person/1714 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "bb540c4b-e5d2-40b9-bdaf-e41a721572f8",
+   "full_name": "Analise Ortiz",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Ortiz, Analise",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1742 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "ebef00e8-7722-4e9b-b5dc-ef95a41a9a40",
+   "full_name": "Timothy \"Tim\" Dunn",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Dunn, Timothy M.",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1679 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "0b0dc6ea-ed45-45e6-9a59-41d1c8aeb53c",
+   "full_name": "Kevin Payne",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Payne, Kevin",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1664 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "376698b5-a276-4977-b2c3-3d15a822f7d8",
+   "full_name": "Frank Carroll",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Carroll, Frank",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1685 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "687e6f07-f71a-41b4-8525-b509b2cebb42",
+   "full_name": "Janae Shamp",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Shamp, Janae",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "person/1755 ",
+   "since_before": "2023-01-02",
+   "since_after": "2023-01-02"
+  },
+  {
+   "politician_id": "4fe779de-6a47-4321-82f1-ced096543a68",
+   "full_name": "Hildy Angius",
+   "state": "AZ",
+   "chamber": "upper",
+   "official_name": "Angius, Hildy",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "person/1765 ",
+   "since_before": "2025-01-06",
+   "since_after": "2025-01-06"
+  },
+  {
+   "politician_id": "98b2d8bf-08fa-54f4-a70a-405505259804",
+   "full_name": "Charles Hughes",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "b959d608-5674-467e-a1c8-3572c76a729b",
+   "full_name": "Juan Carrillo",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Carrillo Ventura, Juan",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Carrillo Ventura, Juan D Los Angeles, San Bernardino 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "d64c969e-f458-4387-98b5-1e7af8cb42f0",
+   "full_name": "Pilar Schiavo",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Schiavo, Pilar",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Schiavo, Pilar D Los Angeles 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "0acbacdd-a873-4e5e-aad9-fa5eca6d7b1e",
+   "full_name": "John Harabedian",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Harabedian, John",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Harabedian, John D Los Angeles, San Bernardino 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "f1f9d53e-2972-406d-9979-90119d893508",
+   "full_name": "Deborah Klein Lopez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "f9cbe210-a840-4924-b4aa-a5de0dc143ba",
+   "full_name": "Celeste Rodriguez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Rodriguez, Celeste",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Rodriguez, Celeste D Los Angeles 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "e31e6ebf-91ea-478f-b4dc-6974888bdffa",
+   "full_name": "Nick Schultz",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Schultz, Nick",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Schultz, Nick D Los Angeles 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "f173ce9a-6941-4570-bd3f-97bc1157beaf",
+   "full_name": "Jesse Gabriel",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Gabriel, Jesse",
+   "official_years": [
+    [
+     2018,
+     2026
+    ]
+   ],
+   "official_text": "Gabriel, Jesse D Los Angeles, Ventura 2018–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2018-01-01"
+  },
+  {
+   "politician_id": "51d15b77-71bb-475e-b86e-c6e1b37b869d",
+   "full_name": "Blanca E. Rubio",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Rubio, Blanca E.",
+   "official_years": [
+    [
+     2017,
+     2026
+    ]
+   ],
+   "official_text": "Rubio, Blanca E. D Los Angeles 2017–2026",
+   "since_before": "2016-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "cacdb3e3-f716-4914-9e32-a95cc632af42",
+   "full_name": "Mike Fong",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Fong, Mike",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "Fong, Mike D Los Angeles 2022–2026",
+   "since_before": "2022-01-01",
+   "since_after": "2022-01-01"
+  },
+  {
+   "politician_id": "ff77225c-51f9-4628-acc3-020d40382d05",
+   "full_name": "Rick Chavez Zbur",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Zbur, Rick Chavez",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Zbur, Rick Chavez D Los Angeles 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "685f2150-7b2a-4f94-992c-bf0cf23ffa69",
+   "full_name": "Jessica M. Caloza",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Caloza, Jessica M.",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Caloza, Jessica M. D Los Angeles 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "108dfd2c-571a-4fef-aaf2-621c3238eea6",
+   "full_name": "Michelle Rodriguez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Rodriguez, Michelle",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Rodriguez, Michelle D Los Angeles, San Bernardino 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "005d7df1-227e-4110-b254-ec835d5b5e95",
+   "full_name": "Mark Gonzalez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "González, Mark",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "González, Mark D Los Angeles 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "5cdd28b7-f8be-4968-bc1a-0e7928786980",
+   "full_name": "Isaac G. Bryan",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Bryan, Isaac G.",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "Bryan, Isaac G. D Los Angeles 2021–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2021-05-24"
+  },
+  {
+   "politician_id": "0afa998d-94e9-4af4-ba00-256c38869398",
+   "full_name": "Lisa Calderon",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Calderon, Lisa",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "Calderon, Lisa D Los Angeles 2021–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "3c2bfe51-9a53-4992-801b-138a1a8ce9ed",
+   "full_name": "Sade Elhawary",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Elhawary, Sade",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Elhawary, Sade D Los Angeles 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "522efd15-f5e2-4e1a-8708-aad87410637d",
+   "full_name": "Tina S. McKinnor",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "McKinnor, Tina S.",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "McKinnor, Tina S. D Los Angeles 2022–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "1caa9043-2397-4f75-b430-acc0623d64d7",
+   "full_name": "Jose Luis Solache Jr.",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Solache, Jose Luis",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Solache, Jose Luis D Los Angeles 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "c9205ba1-d0c8-4f17-a165-fb2a8fdae742",
+   "full_name": "Blanca Pacheco",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Pacheco, Blanca",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Pacheco, Blanca D Los Angeles, Orange 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "22854534-cb46-4a66-9d62-3df99c7a4b43",
+   "full_name": "Ayanna Davis",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "cb39159d-d293-41c7-a1ac-a379c39de3c4",
+   "full_name": "Paul Seo",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "8d5cb94a-4110-4e86-9f06-2c4f89bb7c71",
+   "full_name": "Mark E. Pulido",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "39d99fc2-b8ab-4846-8ff3-bcb65e16bee4",
+   "full_name": "Josh Lowenthal",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Lowenthal, Josh",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Lowenthal, Josh D Los Angeles 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "6730d01a-e87e-4177-9a2b-876b9c494774",
+   "full_name": "Liz Ortega",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Ortega, Liz",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Ortega, Liz D Alameda 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "1af14e38-da38-44ea-854d-3d8f1c615460",
+   "full_name": "Heather Hadwick",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Hadwick, Heather",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Hadwick, Heather R Alpine, Amador, El Dorado, Lassen, Modoc, 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "a7e904b1-ec37-4c43-8594-99d778e7351a",
+   "full_name": "Maggy Krell",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Krell, Maggy",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Krell, Maggy D Sacramento 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "0d70edc9-535c-4191-a222-fe57ebde4467",
+   "full_name": "Mia Bonta",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Bonta, Mia",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "Bonta, Mia D Alameda 2021–2022 / D Alameda, San Francisco 2023–2026",
+   "since_before": "2021-01-01",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "7c23df4c-d105-4f48-8490-cb667a5e3382",
+   "full_name": "Stephanie Nguyen",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Nguyen, Stephanie",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Nguyen, Stephanie D Sacramento 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "5821d0a9-672e-44c0-bac7-1a802a2e8368",
+   "full_name": "Buffy Wicks",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Wicks, Buffy",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "Wicks, Buffy D Alameda, Contra Costa 2019–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "525a5d79-d7a9-498a-b972-57fa517be375",
+   "full_name": "Alex Lee",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Lee, Alex",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "Lee, Alex D Alameda, Santa Clara 2021–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "038b7624-492e-496c-8b97-0926ef4a4a1e",
+   "full_name": "Joe Patterson",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Patterson, Joe",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Patterson, Joe R El Dorado, Placer 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "190c3584-0826-4a5f-a2ad-104ff70ff259",
+   "full_name": "Gail Pellerin",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Pellerin, Gail",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Pellerin, Gail D Santa Clara, Santa Cruz 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "d8c6901d-ad98-484e-b932-9ea77cfb677d",
+   "full_name": "Chris Rogers",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Rogers, Chris",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Rogers, Chris D Del Norte, Humboldt, Mendocino, Sonoma, Trinity 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "e376db76-4301-416f-85f0-1f9a2a2a1d43",
+   "full_name": "Hipolito Angel Cerros",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "00a441bc-358d-41f7-802e-58442ccfcfe1",
+   "full_name": "Annalisa Perea",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "3f200d93-74aa-4191-a275-77b64ff5b219",
+   "full_name": "Natasha Johnson",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Johnson, Natasha",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Johnson, Natasha R Riverside 2025–2026",
+   "since_before": "2025-01-01",
+   "since_after": "2025-01-01"
+  },
+  {
+   "politician_id": "5a1bf5d7-6f7f-4407-83cb-546e2c84024d",
+   "full_name": "Jessie Lopez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "cb2ae7a3-3b6a-462b-8fe8-47f3ce4cb7a2",
+   "full_name": "Dr. LaShae Sharp-Collins",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Sharp-Collins, LaShae",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Sharp-Collins, LaShae D San Diego 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "62dfefeb-9979-445a-aee6-06cf7c03a8c0",
+   "full_name": "Kate Sanchez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Sanchez, Kate A.",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Sanchez, Kate A. R Orange, Riverside 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "065c6e87-8778-43ee-ab44-b9982a677aa7",
+   "full_name": "Cottie Petrie-Norris",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Petrie-Norris, Cottie",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "Petrie-Norris, Cottie D Orange 2019–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "ad4809b3-48bc-42c3-9ebc-ea898543b188",
+   "full_name": "Clarissa Cervantes",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "8bfb459b-9823-4b0d-81f4-49cb97831a80",
+   "full_name": "Robert Garcia",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Garcia, Robert",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Garcia, Robert D San Bernardino 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "0a9171c6-0676-4704-b825-a7e16c66f1c2",
+   "full_name": "Tasha Boerner",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Boerner (Horvath), Tasha",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "Boerner (Horvath), Tasha D San Diego 2019–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "38ea7bfa-2b1c-4248-a293-a400644de878",
+   "full_name": "Dom Belza",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "804ca377-f124-4ece-84ee-ca2616372216",
+   "full_name": "Andrae Gonzales",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "01dd07dc-ded1-4ba5-aff3-2dc2b386af12",
+   "full_name": "James C. Ramos",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Ramos, James C.",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "Ramos, James C. D San Bernardino 2019–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "2bdba609-e28d-43c2-9d18-f9c9292f7cc6",
+   "full_name": "Leila Namvar",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "16e44d2d-83b5-424d-bcbd-d1544899a33e",
+   "full_name": "Paula Swift",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "033215a0-ab3e-4811-9dff-1ff8d2b36d44",
+   "full_name": "Chris Kluwe",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "a6d96375-a61c-4a13-9afa-99914456e8c2",
+   "full_name": "Carl DeMaio",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "DeMaio, Carl",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "DeMaio, Carl R San Diego 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "1ee95c1d-6127-494b-9f68-e8b3c975adee",
+   "full_name": "Christopher M. Ward",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Ward, Christopher M.",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "Ward, Christopher M. D San Diego 2021–2026",
+   "since_before": "2020-12-07",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "e0451383-4594-4247-8297-acc388a7e0c3",
+   "full_name": "David A. Alvarez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Alvarez, David A.",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "Alvarez, David A. D San Diego 2022–2026",
+   "since_before": "2022-01-01",
+   "since_after": "2022-01-01"
+  },
+  {
+   "politician_id": "2ba6e476-1d62-4ac5-a70d-f4bcbe704f39",
+   "full_name": "Dawn Addis",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Addis, Dawn",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Addis, Dawn D Monterey, San Luis Obispo, Santa Cruz 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "eb1a285e-fd86-4da1-a198-a66ad6a81be4",
+   "full_name": "Ash Kalra",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Kalra, Ash",
+   "official_years": [
+    [
+     2017,
+     2026
+    ]
+   ],
+   "official_text": "Kalra, Ash D Santa Clara 2017–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "84ff1de0-3b92-45dc-a49b-e6c17af01495",
+   "full_name": "Jackie Elward",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "8c61cd23-68fb-4f1c-8a3c-60da74c86a64",
+   "full_name": "Steve Bennett",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Bennett, Steve",
+   "official_years": [
+    [
+     2021,
+     2026
+    ]
+   ],
+   "official_text": "Bennett, Steve D San Luis Obispo, Santa Barbara, Ventura 2021–2022 / D Ventura 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "dcb96be4-6f05-4d2c-9d6e-a23c97c6175f",
+   "full_name": "Amy L. Slavensky",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "7520a629-a0ec-44b3-9460-c7e4574a897d",
+   "full_name": "Juan Alanis",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Alanis, Juan",
+   "official_years": [
+    [
+     2007,
+     2007
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Alanis, Juan R Merced, Stanislaus 2023–2026 / 3 D Los Angeles 2007",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "ed32efa5-b455-4323-a12f-5fe79bc4ffd6",
+   "full_name": "Phillip Chen",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Chen, Phillip",
+   "official_years": [
+    [
+     2017,
+     2026
+    ]
+   ],
+   "official_text": "Chen, Phillip R Los Angeles, Orange, San Bernardino 2017–2022 / R Orange, San Bernardino 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "52d3e817-03bf-4dd5-8a16-67b44acf23ac",
+   "full_name": "Anamarie Avila Farias",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Ávila Farías, Anamarie",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Ávila Farías, Anamarie D Contra Costa 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "24d28aaa-5420-482b-9a6f-58b5a99f207c",
+   "full_name": "Brian Pacheco",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "a0c59a09-fa45-4765-b6c5-17843699991d",
+   "full_name": "Heath Flora",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Flora, Heath",
+   "official_years": [
+    [
+     2017,
+     2026
+    ]
+   ],
+   "official_text": "Flora, Heath R San Joaquin, Stanislaus 2017–2022 / R Amador, Calaveras, Sacramento, San Joaquin, 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "8ba12ba5-ba07-48be-ae0e-88e1d1ef5257",
+   "full_name": "Cecilia M. Aguiar-Curry",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Aguiar-Curry, Cecilia M.",
+   "official_years": [
+    [
+     2017,
+     2026
+    ]
+   ],
+   "official_text": "Aguiar-Curry, Cecilia M. D Colusa, Lake, Napa, Solano, Sonoma, Yolo 2017–2022 / D Colusa, Lake, Napa, Sonoma, Yolo 2023–2026",
+   "since_before": "2016-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "9a927fae-60bf-41f9-8ec0-433cc98997fa",
+   "full_name": "Dr. Darshana R. Patel",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Patel, Darshana R.",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Patel, Darshana R. D San Diego 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "21940b7c-2424-47e9-a649-077b0f827c2c",
+   "full_name": "Gregg Hart",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Hart, Gregg",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Hart, Gregg D San Luis Obispo, Santa Barbara 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "bbd7825a-6778-4cca-81c8-8ef3ded55965",
+   "full_name": "Dr. Corey A. Jackson",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Jackson, Corey A.",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Jackson, Corey A. D Riverside 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "4c7d1cea-a6ce-4185-a977-c754800f491a",
+   "full_name": "Matt Haney",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Haney, Matt",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "Haney, Matt D San Francisco 2022–2026",
+   "since_before": "2022-01-01",
+   "since_after": "2022-01-01"
+  },
+  {
+   "politician_id": "ae2983e8-ed2e-41f1-bfb6-8bfcf5dec69a",
+   "full_name": "Sergio Farias",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "4db536d2-d624-4225-b5ff-d22b44c1e9a7",
+   "full_name": "David J. Tangipa",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Tangipa, David J.",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Tangipa, David J. R Calaveras, Fresno, Inyo, Madera, Mariposa, 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "fc8374d8-7186-4be8-9c36-f37df2e9c0d8",
+   "full_name": "Lori D. Wilson",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Wilson, Lori D.",
+   "official_years": [
+    [
+     2022,
+     2026
+    ]
+   ],
+   "official_text": "Wilson, Lori D. D Contra Costa, Sacramento, Solano 2022–2026",
+   "since_before": "2022-01-01",
+   "since_after": "2022-01-01"
+  },
+  {
+   "politician_id": "6a36e92b-d953-4309-8423-1e0ba4e68b6f",
+   "full_name": "Rhodesia Ransom",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Ransom, Rhodesia",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Ransom, Rhodesia D San Joaquin 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "2cca193f-574d-4ec7-b0c8-e0fcd27d5eab",
+   "full_name": "Rebecca Bauer-Kahan",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Bauer-Kahan, Rebecca",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "Bauer-Kahan, Rebecca D Alameda, Contra Costa 2019–2026",
+   "since_before": "2018-12-03",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "0649630c-bd6d-40fe-8f66-e026e6f6c83e",
+   "full_name": "Catherine Stefani",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Stefani, Catherine",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Stefani, Catherine D San Francisco, San Mateo 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "fb44c938-26fd-40ca-9333-e842693a1ad4",
+   "full_name": "Diane Papan",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Papan, Diane",
+   "official_years": [
+    [
+     2023,
+     2026
+    ]
+   ],
+   "official_text": "Papan, Diane D San Mateo 2023–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "4cfacf31-d285-40ac-8373-e350912fddda",
+   "full_name": "Marc Berman",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Berman, Marc",
+   "official_years": [
+    [
+     2017,
+     2026
+    ]
+   ],
+   "official_text": "Berman, Marc D San Mateo, Santa Clara 2017–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "bd4dc076-4bdd-4e10-be2c-80d998b17c50",
+   "full_name": "Patrick J. Ahrens",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Ahrens, Patrick",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "Ahrens, Patrick D Santa Clara 2025–2026",
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "5a75d4fb-e4fe-441a-8658-e6eb57574fd4",
+   "full_name": "Robert Rivas",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": "Rivas, Robert",
+   "official_years": [
+    [
+     2019,
+     2026
+    ]
+   ],
+   "official_text": "Rivas, Robert D Monterey, San Benito, Santa Clara, Santa Cruz 2019–2026",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "fbf60a79-0f60-43c3-93d3-83b5e01e900c",
+   "full_name": "Ida S. Obeso-Martinez",
+   "state": "CA",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "4baa73c2-d38b-4d07-894f-1577d5ba43a3",
+   "full_name": "Caroline Menjivar",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Menjivar, Caroline",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Menjivar, Caroline D Los Angeles 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "b3937fff-ebcf-48d9-b20d-bdf98196e119",
+   "full_name": "Susan Rubio",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Rubio, Susan",
+   "official_years": [
+    [
+     2019,
+     2024
+    ]
+   ],
+   "official_text": "Rubio, Susan D Los Angeles 2019–2022 / D Los Angeles, San Bernardino 2023–2024",
+   "since_before": "2018-12-03",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "7f3b03b0-b481-4ccf-a33e-1261daabc6e8",
+   "full_name": "Suzette Martinez Valladares",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "47b7df86-b8f1-406a-babd-003abd7d8787",
+   "full_name": "Brian Goldsmith",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "611c17c5-3c5f-4685-8c22-3b3fe75482ba",
+   "full_name": "Sasha Renée Pérez",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "3ce8b7fa-a703-45be-9e07-71b1a8ebfa8d",
+   "full_name": "Sara Hernandez",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "f3671de4-514f-441c-8ad4-4a9ab7c65ae6",
+   "full_name": "Henry Stern",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Stern, Henry I.",
+   "official_years": [
+    [
+     2017,
+     2024
+    ]
+   ],
+   "official_text": "Stern, Henry I. D Los Angeles, Ventura 2017–2024",
+   "since_before": "2016-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "cb9b6b95-ace4-4ae3-a7e6-ae2349abd741",
+   "full_name": "Lola Smallwood-Cuevas",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Smallwood-Cuevas, Lola D",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Smallwood-Cuevas, Lola D Los Angeles 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "29e15a5d-d98f-4536-ad62-05b2612f30ca",
+   "full_name": "Bob Archuleta",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Archuleta, Bob J.",
+   "official_years": [
+    [
+     2019,
+     2024
+    ]
+   ],
+   "official_text": "Archuleta, Bob J. D Los Angeles, Orange 2019–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "1cede4d2-3075-4860-b133-1ab34cdacff5",
+   "full_name": "Lena Gonzalez",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Gonzalez, Lena A.",
+   "official_years": [
+    [
+     2019,
+     2024
+    ]
+   ],
+   "official_text": "Gonzalez, Lena A. D Los Angeles 2019–2024",
+   "since_before": "2019-01-01",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "a1467b58-9cc8-4611-a03e-07defc1679bf",
+   "full_name": "Avelino Valencia",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "9edc0c37-f213-4aae-9212-c9cb4780d854",
+   "full_name": "Laura Richardson",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "afef17f9-221d-4f3d-98e9-084e233a6a13",
+   "full_name": "Chris Duncan",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "87e1fa15-179e-44bf-9fbe-e0aef80945e1",
+   "full_name": "Alexandra Duarte",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "afb73624-a48b-4224-922a-1de864dfc653",
+   "full_name": "Scott Sakakihara",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "c1215ce9-430e-411d-869c-353c93fe1cac",
+   "full_name": "Megan Dahle",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "ab26d178-4f69-4ffc-9485-ac03f87643e2",
+   "full_name": "Damon Connolly",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "5c4d4194-a7a1-4efa-80cb-af848e338b8d",
+   "full_name": "Christopher Cabaldon",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "0267f457-cd3f-4790-b0c8-76ec616de3f0",
+   "full_name": "Jerry McNerney",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "22152e41-31b9-4700-9226-4e274c616f37",
+   "full_name": "Roger Niello",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Niello, Roger W.",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Niello, Roger W. R Placer, Sacramento 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "eeeaf1be-3372-4cf9-b3b6-d5d1dff42615",
+   "full_name": "Jesse Arreguín",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "060aa5ab-1d4a-4fd1-89cb-afc96cbc09cb",
+   "full_name": "Angelique Ashby",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Ashby, Angelique V.",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Ashby, Angelique V. D Sacramento 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "29389f8b-de23-4312-af73-264289dc7774",
+   "full_name": "Tim Grayson",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "eb8b6aa3-a9d2-4792-8175-a105304da87f",
+   "full_name": "Scott Wiener",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Wiener, Scott D.",
+   "official_years": [
+    [
+     2017,
+     2024
+    ]
+   ],
+   "official_text": "Wiener, Scott D. D San Francisco, San Mateo 2017–2024",
+   "since_before": "2016-12-05",
+   "since_after": "2016-12-05"
+  },
+  {
+   "politician_id": "cd54f7db-c118-40e5-ab80-afac68b16c94",
+   "full_name": "Nathan Magsig",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "64eda290-d172-48de-8827-6ebca668cf5a",
+   "full_name": "Josh Becker",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Becker, Josh",
+   "official_years": [
+    [
+     2021,
+     2024
+    ]
+   ],
+   "official_text": "Becker, Josh D San Mateo, Santa Clara 2021–2024",
+   "since_before": "2020-12-07",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "2326fe1b-923d-4e2f-9598-0c8a23528df8",
+   "full_name": "Esmeralda Z. Soria",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "e0dc83f8-f72d-4869-8d79-532002408028",
+   "full_name": "Dave Cortese",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Cortese, Dave",
+   "official_years": [
+    [
+     2021,
+     2024
+    ]
+   ],
+   "official_text": "Cortese, Dave D Santa Clara 2021–2024",
+   "since_before": "2020-12-07",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "d3b4ee4d-4cf5-4a3d-8e86-2320fc4a7c26",
+   "full_name": "Melissa Hurtado",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Hurtado, Melissa",
+   "official_years": [
+    [
+     2019,
+     2024
+    ]
+   ],
+   "official_text": "Hurtado, Melissa D Fresno, Kern, Kings, Tulare 2019–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2018-12-03"
+  },
+  {
+   "politician_id": "178a41d4-42b5-4ffd-be06-d1059d54eacb",
+   "full_name": "John Laird",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Laird, John",
+   "official_years": [
+    [
+     2021,
+     2024
+    ]
+   ],
+   "official_text": "Laird, John D Monterey, San Luis Obispo, Santa Clara, 2021–2024",
+   "since_before": "2020-12-07",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "3a462896-e249-4c79-94b7-175bd2efcf73",
+   "full_name": "Steve Padilla",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Padilla, Stephen C.",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Padilla, Stephen C. D Imperial, Riverside, San Bernardino, San Diego 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "562cf9a1-ad60-41d9-b9a1-4a19240c39b3",
+   "full_name": "Rosilicie Ochoa Bogh",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Ochoa Bogh, Rosilicie",
+   "official_years": [
+    [
+     2021,
+     2024
+    ]
+   ],
+   "official_text": "Ochoa Bogh, Rosilicie R Los Angeles, Riverside, San Bernardino 2021–2024",
+   "since_before": "2024-12-02",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "c7a56941-597a-456b-8fd8-e4bd840014c1",
+   "full_name": "Monique Limón",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Limón, Monique",
+   "official_years": [
+    [
+     2021,
+     2024
+    ]
+   ],
+   "official_text": "Limón, Monique D Santa Barbara, Ventura 2021–2024",
+   "since_before": "2024-12-02",
+   "since_after": "2020-12-07"
+  },
+  {
+   "politician_id": "1571da4a-b832-4792-917c-184c155b1700",
+   "full_name": "Eloise Gómez Reyes",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "7e588ebb-d17c-43c6-9eef-558871b55330",
+   "full_name": "Sabrina Cervantes",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "4fccbf85-d794-4cdc-a8b8-674ff1b48784",
+   "full_name": "Kelly Seyarto",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Seyarto, Kelly",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Seyarto, Kelly R Orange, Riverside, San Bernardino, San Diego 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "8dfb3b1f-622d-434d-9106-9eeb75bc9a66",
+   "full_name": "Steven \"Steve\" Choi",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "fad61dc3-a3ad-4056-b2f2-1f5d32fb886d",
+   "full_name": "Catherine S. Blakespear",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": "Blakespear, Catherine",
+   "official_years": [
+    [
+     2023,
+     2024
+    ]
+   ],
+   "official_text": "Blakespear, Catherine D Orange, San Diego 2023–2024",
+   "since_before": "2022-12-05",
+   "since_after": "2022-12-05"
+  },
+  {
+   "politician_id": "e5470008-3c0d-4970-a485-053621d8f0a6",
+   "full_name": "Akilah Weber Pierson",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2024-12-02",
+   "since_after": "2024-12-02"
+  },
+  {
+   "politician_id": "6cc169ff-f305-4742-9aa2-94ed7935de02",
+   "full_name": "Mara Elliott",
+   "state": "CA",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-12-07",
+   "since_after": "2026-12-07"
+  },
+  {
+   "politician_id": "8c12dbdc-8afa-409a-8681-928c2e23e93e",
+   "full_name": "Robert B Johnson",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2020-01-01",
+   "since_after": "2020-01-01"
+  },
+  {
+   "politician_id": "65aadaef-c855-4fb7-907a-b7adae5d9559",
+   "full_name": "Kellie Streeter",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "77261f08-6172-4a58-a5d6-446c2b84a50e",
+   "full_name": "Bob Heaton",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2010-01-01",
+   "since_after": "2010-01-01"
+  },
+  {
+   "politician_id": "f84421ea-eb49-44c3-a6a7-a3cfaf5dc745",
+   "full_name": "Peggy Mayfield",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Mayfield, Peggy ",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] HOUSE, 2013-25 (Monroe, MORGAN). Republican. IUPUI; Purdue School of Engineering and Technology. Married, Dean (4 children). Roman Catholic, St. Martin of Tours Catholic Church. Business owner: Mayfield Insurance. Morgan County Ci",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "72dd5219-490f-48bb-986e-183a6098d602",
+   "full_name": "Matt Pierce",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Pierce, Matt ",
+   "official_years": [
+    [
+     2003,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2003, 2027]] HOUSE, 2003-25 (MONROE). Democrat. Indiana University, B.A., J.D. Lecturer, Indiana University. Intern, U.S. House of Representatives Subcommittee on Telecommunications, Consumer Protection and Finance, summer 1983 and 1984; legal",
+   "since_before": "2002-01-01",
+   "since_after": "2002-01-01"
+  },
+  {
+   "politician_id": "a6926086-aa11-4f42-bcd7-bf74c1e1a540",
+   "full_name": "Amy Oliver",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "d098cb69-71ae-4710-872d-8d43e3f55158",
+   "full_name": "Amy Kippenbrock",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "8e050c00-d5d8-447a-8a50-3af1688c7aea",
+   "full_name": "Chris D May",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "May, Christopher ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] HOUSE, 2017-25 (Brown, Jackson, Johnson, LAWRENCE, Monroe). Republican. Vincennes University. Married, Amanda (2 children). Christian. Owner, Hoosier Tech Properties; sales engineer, Whitney Tools. Lawrence County Commissioner. Me",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "4357b09a-6018-4e61-9147-23a0a184fa67",
+   "full_name": "Gregory W Porter",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Porter, Gregory W.",
+   "official_years": [
+    [
+     1993,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1993, 2027]] HOUSE, 1993-2025 (MARION). Democrat. Shortridge High School; Earlham College, B.A. Married, Yvette (3 children). Christian Methodist Episcopalian, Phillips Temple CME Church. Vice president of external affairs, Health and Hospital",
+   "since_before": "1992-11-04",
+   "since_after": "1992-11-04"
+  },
+  {
+   "politician_id": "3b8cd30f-9602-4669-b93a-f8bc582aa4cd",
+   "full_name": "Justin Moed",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Moed, Justin ",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] HOUSE, 2013-25 (MARION). Democrat. Butler University, B.A. Non-Denominational Christian. Home Detention Officer, Emerge Monitoring-Marion County. Garfield Park South Neighborhood Association; Southside Democrat Club, vice presiden",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "be502033-c0b7-42b7-be14-5e41bdd4532f",
+   "full_name": "Robin Shackleford",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Shackleford, Robin C.",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] HOUSE, 2013-25 (MARION). Democrat. Indiana University, B.S; Indiana University-Purdue University Indianapolis, M.P.A. Eastern Star Church. Government Consulting Manager, Crowe Horwath. Indiana University Neal Marshall Alumni Assoc",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "7427f323-978d-4f43-9c00-6cd976647f9b",
+   "full_name": "Vanessa J Summers",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Summers, Vanessa ",
+   "official_years": [
+    [
+     1991,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1991, 2027]] HOUSE, 1991-2025 (elected by caucus to complete the term of Joseph Summers, who died in office, 1991) (MARION). (Daughter of Joseph Summers.) Democrat. Mid-America College of Funeral Services. Consultant, Indiana Minority Healthca",
+   "since_before": "1991-01-01",
+   "since_after": "1991-01-01"
+  },
+  {
+   "politician_id": "7c19c055-65b3-4ab0-b93e-f10e06036974",
+   "full_name": "Earl Harris",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Harris, Earl ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] HOUSE, 2017-25 (LAKE). (Son of Earl Harris, Sr., and Donna Harris.) Democrat. Indiana University-Purdue University Indianapolis, B.A.; Ball State University, M.A. Owner, Motivation Media. Former: operations manager and president o",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "1e3c9273-2989-4511-9763-a431394792de",
+   "full_name": "Lori Goss-reaves",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Goss-Reaves, Lori ",
+   "official_years": [
+    [
+     2024,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE (2024-25) (elected by caucus to replace Ann Vermilion, after her resignation). (Grant, Madison). Republican.",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "15a1a3f8-10e5-4c08-93be-af38f7a71e00",
+   "full_name": "William Colteryahn",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "c93d27ca-26e9-46a1-a261-ed127313d43b",
+   "full_name": "Jennifer Meltzer",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Meltzer, Jennifer ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Bartholomew, Decatur, Jennings, Shelby). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "9e2a7aa6-bc33-4c2d-91bb-71f766d49a2e",
+   "full_name": "Jim Pressel",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "a2bb7489-51a4-4498-be87-ef040eae4ccf",
+   "full_name": "J.D. Prescott",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "c496c1ad-5e14-4228-8c95-b097ec0cdda5",
+   "full_name": "Eva Rosberg",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "c777bab7-48a7-4960-8a2e-bd840e62acc7",
+   "full_name": "Tony Isa",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Isa, Tony ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Rep. Tony Isa of Angola is a lifelong resident of northeast Indiana, and is proud to represent, live and work in House District 51.  Isa is a small-business owner and local real estate agent. He previously served four years ",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "60dec8ad-4ae4-4ff8-bf99-a4d5df5aeb7b",
+   "full_name": "Beau Baird",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Baird, Beau ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (Clay, Morgan, Owen, Parke, PUTNAM). (Son of James Baird.) Republican.  Greencastle High School; Purdue University, B.A., E.M.B.A.  Chief financial officer, Local Home Health Care Plus; owner/operator, Baird Ranch. ",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "b0862650-00c3-480e-9d92-745fdae38121",
+   "full_name": "Matt Hostettler",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Hostettler, Matt ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (GIBSON, Knox, Pike, Posey, Vanderburgh). Republican.  North Posey High School; Purdue University, B.S.  Married, Michelle (2 children).  Vertical Church.  Crude Oil Gauger/Pipeline Operator, Country Mark Refining a",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "05c0fc4a-bbfd-4a9f-a8ae-94032596908f",
+   "full_name": "Michele Henry",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "fcad2ac3-c7e5-49a7-8452-e7c951d3be87",
+   "full_name": "Doug Miller",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Miller, Douglas ",
+   "official_years": [
+    [
+     2015,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2015, 2027]] HOUSE, 2015-25 (ELKHART). Republican. Concord High School; Goshen College. Married, Linda (4 children). Builder; realtor; owner, D. L. Miller Construction, Creekside Realty, LLC, White Pines Properties, LLC. Chairman, Elkhart Coun",
+   "since_before": "2014-11-05",
+   "since_after": "2014-11-05"
+  },
+  {
+   "politician_id": "347c367c-ec8c-44c5-8b92-85ac13c8986a",
+   "full_name": "Nicholas Neal",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "ea05323c-8b6d-4b16-873c-083d9873889d",
+   "full_name": "Garrett Bascom",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Bascom, Garrett ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] ",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "5dd4fa3d-3348-4158-8d77-3b804c095a18",
+   "full_name": "Cherrish Pryor",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Pryor, Cherrish ",
+   "official_years": [
+    [
+     2009,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2009, 2027]] HOUSE, 2009-25 (MARION). Democrat. Indiana University, B.S.; Indiana University-Purdue University Indianapolis, M.A. Progressive Missionary Baptist Church. UNCF Gala committee; United Way of Central Indiana Governance Committee; I",
+   "since_before": "2008-01-01",
+   "since_after": "2008-01-01"
+  },
+  {
+   "politician_id": "32fbb733-d65c-457b-8ef0-f52e1701d284",
+   "full_name": "Kyle Miller",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Miller, Kyle ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Allen). Democrat.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "6a200c04-7360-455e-b43d-f0ab2591a3cc",
+   "full_name": "Mark Genda",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Genda, Mark ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Boone, Clinton, Montgomery, Tippecanoe). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "98255886-e292-47e7-bfd1-8bfe760bb460",
+   "full_name": "Harold Slager",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Slager, Harold ",
+   "official_years": [
+    [
+     2013,
+     2018
+    ],
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2018], [2021, 2027]] HOUSE, 2013-18, 2021-25 (LAKE). Republican. Butler University, B.S, C.P.A. Married, Carol (2 children). Roman Catholic, St. Michael's Church. Accountant; business owner, Trico Graphics, Inc. and Triangle Equities LLC. Schererville",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "25b37d28-3c79-44bc-b5ee-6ff777d43c5e",
+   "full_name": "Dave Heine",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Heine, Dave ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] HOUSE, 2017-25 (ALLEN). Republican. New Haven High School; Indiana University, B.S.; Ohio State University, executive management training. Married, Tammy (3 children). Lutheran. Farmer, owner/operator of family farm; retired vice ",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "a4fe4191-b012-433e-87f0-f910142e93be",
+   "full_name": "Randy Retter",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "bba53cbb-15de-432f-9d6e-d0ab431eac15",
+   "full_name": "Timothy O'brien",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "O'Brien, Tim ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2026]] HOUSE, 2021-25 (elected by caucus on March 29, 2021 to fill the vacancy created by Holli Sullivan's appointment as secretary of state) (Vanderburgh, Warrick). Republican.",
+   "since_before": "2021-01-01",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "6ab10a36-52d6-4d7a-b039-60416eb5fd3f",
+   "full_name": "Jake Teshka",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Teshka, Jake ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2026]] HOUSE, 2021-25 (ST. JOSEPH). Republican.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "d758604c-9dd9-4a00-ac09-90713a7bc4be",
+   "full_name": "Jim Lucas",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "3688a87d-4b4c-400c-ab5a-52c90896ef2f",
+   "full_name": "Jeffrey Thompson",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Thompson, Jeffrey ",
+   "official_years": [
+    [
+     1999,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1999, 2027]] HOUSE, 1999-2025 (Boone, HENDRICKS). Republican. North Salem High School; Purdue University, B.S. Married, Michelle (6 children). Northview Christian Church. Retired physics, chemistry and math teacher. Indiana State Fair Board 19",
+   "since_before": "1998-11-04",
+   "since_after": "1998-11-04"
+  },
+  {
+   "politician_id": "f3c7b671-a50a-4d3a-9e60-7a169a2aeb21",
+   "full_name": "Wesley Bennett",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "89648ec2-7768-41b2-8dfd-4e8297f3d3b2",
+   "full_name": "Heath VanNatter",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "VanNatter, Heath R.",
+   "official_years": [
+    [
+     2008,
+     2008
+    ],
+    [
+     2011,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2008, 2008], [2011, 2027]] HOUSE, 2008 (selected to replace James Buck, who resigned to fill a Senate vacancy, but was not put on the ballot for reelection), 2011-25 (Carroll, Cass, Clinton, HOWARD). Republican. Northwestern High School. Married, Felicia (3",
+   "since_before": "2010-11-03",
+   "since_after": "2010-11-03"
+  },
+  {
+   "politician_id": "3fcf8719-14ca-4160-9fb7-059f31d3b2bd",
+   "full_name": "John Reed",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "634d4e4c-57e4-454d-9e40-94e6a0e46f04",
+   "full_name": "Kendell Culp",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Culp, Kendell ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Jasper, Pulaski, Starke, White). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "48f99b45-486d-4d6d-8f48-ed21a793778f",
+   "full_name": "Timothy Wesco",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Wesco, Timothy ",
+   "official_years": [
+    [
+     2011,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2011, 2027]] HOUSE, 2011-25 (St. Joseph, ELKHART). Republican. Midwest School of Theology. Baptist. Firefighter, Penn Township Fire Department, 2010-present. Member: Indiana Volunteer Firefighters Association; Indiana Farm Bureau; Citizens for",
+   "since_before": "2010-11-03",
+   "since_after": "2010-11-03"
+  },
+  {
+   "politician_id": "40200c4e-48b7-41b2-9c58-c8f2ab890ca4",
+   "full_name": "Tonya Pfaff",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Pfaff, Tonya ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (Clay, VIGO).  Democrat.  Saint Mary-of-the-Woods College, B.S.; University of Oklahoma, M.S.  Married, Chris (4 children).  Catholic, St. Patrick's Catholic Church.  Teacher: West Vigo High School, Terre Haute Nort",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "d9ca3eac-f51d-4d1a-b7ae-df5249459d24",
+   "full_name": "Elizabeth Rowray",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Rowray, Elizabeth ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (Delaware, Madison). Republican.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "c4e35129-c551-40d6-909c-5d548b8d1f4a",
+   "full_name": "Ryan Kominakis",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "c430ec9f-d354-4807-9d5d-459a7b8a3134",
+   "full_name": "David Boyd",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "7dad2d17-6a9d-49ec-9b5b-621b60f929d0",
+   "full_name": "Ben Smaltz",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Smaltz, Benjamin ",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] HOUSE, 2013-25 (Allen, DEKALB, Steuben). Republican. Married, Shelley (2 children). Owner/President, Taylor Rental; Smaltz Real Estate Management; Lighting Liners. DeKalb County Council (2002-12); DeKalb County Council president (",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "6a849ebb-4642-409f-98fc-4a85598fdd8c",
+   "full_name": "Renee Pack",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Pack, Renee ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (MARION). Democrat.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "228786e5-8dd0-4be4-ae94-5ebdf286e198",
+   "full_name": "Racheal Bleicher",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "d64c6b22-8a5a-41d2-b53b-c75fb57d1425",
+   "full_name": "Tim Yocum",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Yocum, Tim ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Rep. Tim Yocum of Clinton serves Indiana House District 42, representing Parke and Vermillion counties, and parts of Clay, Fountain and Vigo counties. Yocum works in operations for Duke Energy. He previously served as a Verm",
+   "since_before": "2025-01-01",
+   "since_after": "2025-01-01"
+  },
+  {
+   "politician_id": "4a12bdcb-e722-426e-b2e7-338acac23f40",
+   "full_name": "Mike Andrade",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Andrade, Mike ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (LAKE). Democrat.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "1c1d4016-93b8-4a97-9166-077921868027",
+   "full_name": "Chris Campbell",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Campbell, Chris ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (TIPPECANOE). Democrat.  Purdue University, M.S.  Married, Rob (2 children).  Audiologist.  Member, West Lafayette Library Board;  West Lafayette Redevelopment Commission.",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "4f57bead-e464-4a26-bc14-49f9599f2086",
+   "full_name": "Matt Lehman",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Lehman, Matthew ",
+   "official_years": [
+    [
+     2009,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2009, 2027]] HOUSE, 2009-25 (Allen, ADAMS, Wells). Republican. Vincennes University, A.S.  Married, Joye (3 children). Evangelical Christian, Berne Evangelical Church. Insurance agent, Bixler Insurance Inc. Adams County Council 1994-2008, pres",
+   "since_before": "2008-11-05",
+   "since_after": "2008-11-05"
+  },
+  {
+   "politician_id": "9ec5d907-b5d8-4f16-8379-703f748b58e0",
+   "full_name": "Carolyn Jackson",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Jackson, Carolyn B. ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (LAKE).  Democrat.  Lincoln University, B.S., M.S.  Married, Eric (2 children).  Retired Sociologist and Counselor, Cook County Adult Probation Department.  Chaplain, Black Legislative Caucus.  Past president: Commu",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "93d73d6a-d22b-4fa2-9dd5-a39f023bfd17",
+   "full_name": "Misti Meehan",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "ebd339e5-0b0a-4b54-9f32-fd2954098566",
+   "full_name": "Tiffany Stoner",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "0408c7bf-e5f9-4754-b978-ad45e317afca",
+   "full_name": "Lindsay Patterson",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Patterson, Lindsay ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Decatur, Fayette, Franklin, Ripley, Rush, Union). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "45e48053-6db5-4e63-a5d7-2ad613340bd9",
+   "full_name": "Jack Jordan",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Jordan, Jack ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] HOUSE, 2017-25 (Fulton, MARSHALL). Republican. Liberty University, B.S.; Purdue University, M.B.A.; University of Notre Dame, executive certificate in management. Married, Hope (2 children). Nappanee Missionary Church. Business co",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "e469d4ca-dcc0-4e2a-8cd2-d8e7bed54a3b",
+   "full_name": "Matt Commons",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Commons, Matt ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Rep. Matt Commons of Williamsport took the oath of office today to serve as state representative for House District 13, which includes all of Benton and Warren counties, and portions of Fountain, Jasper, Montgomery, Newton, ",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "4810c896-5f26-41c4-837d-f1e8f5f6dc53",
+   "full_name": "Carey Hamilton",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Hamilton, Carey ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] HOUSE, 2017-25 (MARION). Democrat. Pike High School; Indiana University, B.A. Married, Derek (2 children). Executive Director, Indiana Recycling Coalition. Co-chair, Environmental Programs Committee, 2012 Indianapolis Super Bowl H",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "aacec14d-d38e-4a4e-9da9-0597e4771d0b",
+   "full_name": "Jarren Hurt",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "7c2a4bfe-f6e1-406f-ac8c-dfc849036a83",
+   "full_name": "Victoria Garcia Wilburn",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Garcia Wilburn, Victoria ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Hamilton, Marion). Democrat.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "2a4695f6-047a-46bb-82f4-c7360b97f203",
+   "full_name": "Zach Payne",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Payne, Zach ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (Clark, Jackson, Jefferson, Jennings, Scott). Republican.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "9613e582-652f-43d3-a986-0d941d3d2599",
+   "full_name": "John Bartlett",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Bartlett, John ",
+   "official_years": [
+    [
+     2007,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2007, 2027]] HOUSE, 2007-25 (filled the vacancy created by the resignation of Mae Dickinson) (MARION). Democrat. Arsenal Technical High School; Martin University; Ivy Tech Community College. Married, Lillie. Retired tool-and-die maker, Rolls R",
+   "since_before": "2007-01-01",
+   "since_after": "2007-01-01"
+  },
+  {
+   "politician_id": "217b8c85-424b-41df-aa1b-7818425623d7",
+   "full_name": "Ryan Lauer",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Lauer, Ryan ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2021-25 (BARTHOLOMEW).  Republican.  Indiana University, B.S.  Married, Blair (3 children).  Lutheran, Grace Lutheran Church.  Technical Specialist, Cummins, Inc.  President, Bartholomew County Council; Member: Bartholomew ",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "c94874d1-e92b-4b64-8c11-d0108d935583",
+   "full_name": "Steve Bartels",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Bartels, Steve ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] HOUSE, 2017-25 (elected by caucus to complete the term of Lloyd Arnold, who resigned) (CRAWFORD, Dubois, Orange, Perry, Spencer). Republican. Vincennes University; Indiana State University. Owner and operator: Patoka Lake Marina, ",
+   "since_before": "2017-01-01",
+   "since_after": "2017-01-01"
+  },
+  {
+   "politician_id": "96c44dcf-92c5-432f-bd5a-f8cf641ed432",
+   "full_name": "Wendy Dant Chesser",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Dant Chesser, Wendy ",
+   "official_years": [
+    [
+     2024,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2024, 2027]] State Representative Wendy Dant Chesser represents House District 71 in the Indiana House Representatives. She was sworn into office on June 4, 2024. Rep. Dant Chesser serves on the following House committees: Commerce, Small Busi",
+   "since_before": "2024-01-01",
+   "since_after": "2024-01-01"
+  },
+  {
+   "politician_id": "a9bf758c-e902-40cc-ace0-b306c63eb936",
+   "full_name": "Martin Carbaugh",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Carbaugh, Martin ",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] HOUSE, 2013-25 (ALLEN). Republican. Indiana University-Purdue University Fort Wayne. Married, Sally (2 children). Lutheran. Financial planner, TradeWell Tax and Financial, LLC. Concordia Lutheran School Board; National Association",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "1e239b16-89e0-4a93-9724-0df547e079f3",
+   "full_name": "David Abbott",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Abbott, David ",
+   "official_years": [
+    [
+     2018,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2018, 2027]] HOUSE, 2018-25 (elected by caucus to complete the term of David Ober, who resigned) (Allen, Elkhart, LaGrange, NOBLE, Whitley). Republican.  Elmhurst High School; Indiana University.  Married, Lori (5 children, 13 grandchildren). ",
+   "since_before": "2022-11-09",
+   "since_after": "2018-05-02"
+  },
+  {
+   "politician_id": "7de22de9-fedc-46c9-9072-676f5cad4e3b",
+   "full_name": "Kim Townsend",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "95e4f47c-a7e4-48c4-8b89-016c4cf3a44a",
+   "full_name": "Cory Criswell",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Criswell, Cory ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Henry, Rush, Hancock, Shelby). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "25b4eea9-089e-4a33-b39b-a6a7af676ac8",
+   "full_name": "Ryan Dvorak",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Dvorak, Ryan M.",
+   "official_years": [
+    [
+     2003,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2003, 2027]] HOUSE, 2003-25 (LaPorte, ST. JOSEPH). (Son of Michael Dvorak.) Democrat. University of Notre Dame, B.A.; Indiana University McKinney School of Law, J.D. Married, Angie (3 children). Roman Catholic. Attorney, May Oberfell Lober. Se",
+   "since_before": "2002-11-06",
+   "since_after": "2002-11-06"
+  },
+  {
+   "politician_id": "e869ec2a-2b8e-4b1f-a725-3f8cd4a2c48a",
+   "full_name": "Ethan Lawson",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Lawson, Ethan ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Rep. Ethan Lawson of Greenfield was first elected in 2024 to serve Indiana House District 53, representing parts of Hancock and Madison counties.  A lifelong Hoosier, Lawson learned the value of service to others, hard work,",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "ca38dc89-dd3d-4a95-9f0f-9b5292a323e6",
+   "full_name": "Robb Greene",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Greene, Robb ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Johnson, Shelby). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "3a09b188-5e74-4661-9be1-f58865808bd0",
+   "full_name": "Alex Wait",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "c2ea11d6-b6a8-45b4-8dcb-b9d80e955123",
+   "full_name": "Paula Davis",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "cd5fc12d-8d96-41e2-97ca-e00d28b1069a",
+   "full_name": "Cindy Ledbetter",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Ledbetter, Cindy ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (Pike, Spencer, Warrick). Republican.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "5335b14a-2eaf-4878-b41b-bc0a009df104",
+   "full_name": "Lauren Cole",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "4b0d1306-5004-482c-b5e4-44a6c1d542eb",
+   "full_name": "Sheila Klinker",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Klinker, Sheila Ann Johnston",
+   "official_years": [
+    [
+     1983,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1983, 2027]] HOUSE, 1983-2025 (TIPPECANOE). Moved to Lafayette, Tippecanoe County, in 1958. Attended Indianapolis parochial and public schools; Broad Ripple High School, graduated 1956; Butler University, 1956-58; Purdue University, B.S. 1960,",
+   "since_before": "1982-01-01",
+   "since_after": "1982-01-01"
+  },
+  {
+   "politician_id": "b79f38f2-02a9-4659-b4df-9e12535a2255",
+   "full_name": "Wendy Mcnamara",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "McNamara, Wendy ",
+   "official_years": [
+    [
+     2011,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2011, 2027]] HOUSE, 2011-25 (Posey, VANDERBURGH). Republican. University of Indianapolis, B.S.; Valparaiso University, teacher certification; University of Southern Indiana, M.A. Director of Early College High School, Vanderburgh School Corpor",
+   "since_before": "2010-11-03",
+   "since_after": "2010-11-03"
+  },
+  {
+   "politician_id": "890e2fa1-bd19-43ae-b445-c92b80496710",
+   "full_name": "Mitch Gore",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Gore, Mitch ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (MARION). Democrat.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "bda78cce-1711-433e-bdc3-83aa364c1fd2",
+   "full_name": "Chuck Moseley",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2008-11-05",
+   "since_after": "2008-11-05"
+  },
+  {
+   "politician_id": "e0244003-7c41-48ba-863c-12cff608642b",
+   "full_name": "Alaina Shonkwiler",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Shonkwiler, Alaina ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Rep. Alaina Shonkwiler of Noblesville was first elected in 2024 to serve House District 29, which includes portions of Fishers and Noblesville in Hamilton County.  Shonkwiler is a business development associate with Garmong ",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "3dc58f52-11b7-43f3-80ce-64e4f82a0e7a",
+   "full_name": "Philip Giaquinta",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "GiaQuinta, Philip K.",
+   "official_years": [
+    [
+     2007,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2007, 2027]] HOUSE, 2007-25 (House Minority Leader, 2019-20) (ALLEN). Democrat. Son of Benjamin GiaQuinta. Utilities Services Manager for the City of Fort Wayne. Trustee: Memorial Coliseum; Member: Blue Jacket, Inc., board; IU Medical School; ",
+   "since_before": "2006-11-08",
+   "since_after": "2006-11-08"
+  },
+  {
+   "politician_id": "4c3f4c61-882e-487b-a1dc-2fafce2539de",
+   "full_name": "Craig Snow",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Snow, Craig ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (Grant, Kosciusko, Miami, Wabash). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "3e91e841-173c-4b60-bff2-a53774334d6a",
+   "full_name": "Alex Burton",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Burton, Alex ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Representative Alex Burton was elected to the Indiana House of Representatives on November 5, 2024, representing House District 77 in Evansville. He serves on the House committees for Family, Children, and Human Affairs; Jud",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "cc05de9f-a03a-4049-8d7f-5e4c5b0677e2",
+   "full_name": "Alex Zimmerman",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Zimmerman, Alex ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] State Rep. Alex Zimmerman took the oath of office in July 2023 to represent House District 67, which includes portions of Decatur, Jefferson, Jennings and Ripley counties.  Zimmerman is an attorney and owns a private law practice ",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "b5a9a489-0784-428a-b1ed-81fd40e07ff5",
+   "full_name": "Joanna King",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "King, Joanna ",
+   "official_years": [
+    [
+     2020,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2020, 2027]] HOUSE, 2020-25 (elected by caucus December 15, 2020, to fill the vacancy created by the resignation of Christy Stutzman) (ELKHART). Republican.",
+   "since_before": "2020-01-01",
+   "since_after": "2020-01-01"
+  },
+  {
+   "politician_id": "6c52f78a-51c2-4b1f-b91d-a0c9451f5cc2",
+   "full_name": "Vernon Smith",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Smith, Vernon G.",
+   "official_years": [
+    [
+     1990,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1990, 2027]] HOUSE, 1990-2025 (elected by caucus February 11, 1990, to fill the vacancy created when Earline Rogers assumed a seat in the Senate) (LAKE). Democrat. Indiana University, B.S., M.S., Ed.D; Purdue University and Indiana University,",
+   "since_before": "1990-01-01",
+   "since_after": "1990-01-01"
+  },
+  {
+   "politician_id": "11a19d18-3b98-4b6a-b310-9ab4aba1f7c8",
+   "full_name": "Chris Judy",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Judy, Christopher ",
+   "official_years": [
+    [
+     2015,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2015, 2027]] HOUSE, 2015-25 (ALLEN, Whitley). Republican. Manchester High School. Married, Alena (2 children). Christian. Indiana National Guard, Iraq 2008, combat medic. Veterans Affairs Liaison, Lutheran Health Network. VFW; American Legion.",
+   "since_before": "2014-01-01",
+   "since_after": "2014-01-01"
+  },
+  {
+   "politician_id": "7d57b1de-6690-44fe-a995-e430a3f7748e",
+   "full_name": "Randy Novak",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Novak, Randy ",
+   "official_years": [
+    [
+     2025,
+     2026
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2026]] State Representative Randy Novak was sworn into office on Oct. 22, 2025, to serve Hoosiers in House District 9, representing Michigan City, Northern LaPorte County, and portions of Eastern Porter County.  A long-time LaPorte Count",
+   "since_before": "2025-01-01",
+   "since_after": "2025-01-01"
+  },
+  {
+   "politician_id": "bb0378b2-71eb-4c6a-ae19-d58164dd29ec",
+   "full_name": "Scott Fluhr",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "36b039a6-2224-4b73-90b4-2de142d16183",
+   "full_name": "Mike Aylesworth",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2014-11-05",
+   "since_after": "2014-11-05"
+  },
+  {
+   "politician_id": "7683de6a-e18c-42d2-9c90-6f5fe38f6932",
+   "full_name": "Lorissa Sweet",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Sweet, Lorissa ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] HOUSE, 2023-25 (Huntington, Miami, Wabash, Wells). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "2938f29e-8356-4280-baf6-e2b5e4f2540f",
+   "full_name": "Stephanie Yocum",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "9ad1db62-bd80-4aa1-a59c-63be14917321",
+   "full_name": "Lindsay Gramlich",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "b94e17e0-a60f-4b1b-b17b-c154bd464433",
+   "full_name": "Sara Gullion",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "cf1be32b-b0f4-47b7-9a46-1394f65987e6",
+   "full_name": "Ragen Hatcher",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Hatcher, Ragen H.",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (LAKE, Porter). Democrat.  Valparaiso University, B.A., J.D., M.B.A.; Indiana University, M.S.  Lake County Deputy Prosecutor, 2003-06; in-house counsel, Gary Community School Corporation, 2006-11; in-house counsel,",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "fd414331-30b2-4be3-93f1-54b51af4ac49",
+   "full_name": "Maureen Bauer",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Bauer, Maureen ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] HOUSE, 2021-25 (ST. JOSEPH). Democrat.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "65534e3a-7ea3-4e85-98f8-57c6c3082ad2",
+   "full_name": "Ethan Manning",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "Manning, Ethan ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] HOUSE, 2019-25 (Cass, Elkhart, Fulton, Kosciusko, Marshall, MIAMI).  Republican.  North Miami High School; Western Governors University, B.S.  Christian, Grace Pointe Community Church.  Associate broker and auctioneer, Carriger Ol",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "3de8d183-2323-45d5-a178-4d24b8f56702",
+   "full_name": "Edward Delaney",
+   "state": "IN",
+   "chamber": "lower",
+   "official_name": "DeLaney, Edward ",
+   "official_years": [
+    [
+     2009,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2009, 2027]] HOUSE, 2009-25 (Hamilton, MARION). Democrat. State University of New York-Binghamton, B.A., M.A.; Harvard University Law School, J.D. Married, Ann (3 children). Roman Catholic. U.S. Navy, retired officer. Attorney: Barnes, Hickman",
+   "since_before": "2008-11-05",
+   "since_after": "2008-11-05"
+  },
+  {
+   "politician_id": "6b6368a1-354d-4f28-9232-a6ec70198ab8",
+   "full_name": "Greg Taylor",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Taylor, Greg ",
+   "official_years": [
+    [
+     2009,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2009, 2027]] SENATE, 2009-25 (MARION). Democrat. Indiana University, B.A., J.D. Married, Danielle (3 children). Attorney, Gonzalez, Saggio, and Harlan, LLP; Department of Commerce, Business Development Division. Board member: City of Indianapo",
+   "since_before": "2008-11-05",
+   "since_after": "2008-11-05"
+  },
+  {
+   "politician_id": "97c61094-b962-48b2-b6ef-de96b5f9bb7a",
+   "full_name": "Rodric D Bray",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Bray, Rodric D.",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] SENATE, 2013-25 (President Pro Tempore, 2019-20) (Johnson, MORGAN, Owen, Putnam). (Son of Richard Bray.) Republican. Indiana University, B.A.; Valparaiso University, J.D. Married, Kelly (2 children). Methodist. Attorney and partne",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "6a7a36f8-2fa5-4e1b-bdc6-6df3b63a4ac4",
+   "full_name": "Jeffrey Ellington",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "5aa536e1-faaa-485c-b6d8-0e4d99d16361",
+   "full_name": "Shelli Yoder",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Yoder, Shelli ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] SENATE, 2021-25 (MONROE). Democrat.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "8f1088b4-48b5-40ed-95e6-16d8dabd2d33",
+   "full_name": "Eric A Koch",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Koch, Eric Allan",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2003, 2027]] HOUSE, 2003-16 (Brown, Jackson, Johnson, LAWRENCE, Monroe); SENATE, 2017-25 (Bartholomew, Brown, Jackson, LAWRENCE, Monroe). Republican. Georgetown University, B.S.; Indiana University, J.D.  Married, Connie (3 children). Protesta",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "7c709450-21ee-41dd-9f45-08c860af7f5d",
+   "full_name": "Allissa Impink",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "fe897f7d-9eb0-4825-98ce-814caadcb476",
+   "full_name": "Blake Fiechter",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "fb9b5604-3963-49de-bed7-3150903c146a",
+   "full_name": "Scott Houldieson",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "33e307e0-dc84-43c0-b842-de34268c206d",
+   "full_name": "Fady Qaddoura",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "a5a56f50-3d69-4aa2-9cd7-28dd92c1a50f",
+   "full_name": "Jay Starkey",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "8d0af843-f21e-4ce8-8f6f-415fc4838f22",
+   "full_name": "Blake Doriot",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Doriot, Blake ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] SENATE, 2017-25 (ELKHART, Kosciusko). Republican. Purdue University, B.S. Married, Jennifer (4 children). Surveyor, B Doriot and Associates Land Surveying. Elkhart County Surveyor. Casa Elkhart County Caps; coach, St. Joseph Valle",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "38aa44f1-2579-44fb-b520-f055f2edfd70",
+   "full_name": "Jean Leising",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Leising, Jean ",
+   "official_years": [
+    [
+     1989,
+     1996
+    ],
+    [
+     2009,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1989, 1996], [2009, 2027]] SENATE, 1989-96, 2009-25 (Decatur, Fayette, FRANKLIN, Henry, Ripley, Rush, Shelby). Republican. Born January 10, 1949, Batesville, Ripley County, Indiana. Resides near Oldenburg, Franklin County, Indiana. Attended Good Samaritan H",
+   "since_before": "2008-11-05",
+   "since_after": "2008-11-05"
+  },
+  {
+   "politician_id": "275cabb1-7a15-4bcf-88b5-10469a721244",
+   "full_name": "David Niezgodski",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Niezgodski, David L.",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2007, 2027]] HOUSE, 2007-16 (ST. JOSEPH); SENATE, 2017-25 (ST. JOSEPH). Democrat. LaSalle High School. Married, Sheila. St. John the Baptist Church. Licensed master plumber; owner, Niezgodski Plumbing Inc. St. Joe Valley Plumbing, Heating, Coo",
+   "since_before": "2006-11-08",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "82bb4a77-7067-474f-a442-0b6c65988323",
+   "full_name": "Daryl Schmitt",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Schmitt, Daryl ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] ",
+   "since_before": "2024-01-01",
+   "since_after": "2024-01-01"
+  },
+  {
+   "politician_id": "96f697c8-8614-4bc3-b796-bcf02a0380a1",
+   "full_name": "Scott Alexander",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Alexander, Scott  ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] SENATE, 2023-25 (Delaware, Randolph). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "34f7e7f3-84f9-484e-be41-e3300c18f7f1",
+   "full_name": "Vaneta Becker",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Becker, Vaneta G.",
+   "official_years": [
+    [
+     2005,
+     2019
+    ]
+   ],
+   "official_text": "BIO years=[[1981, 2027]] HOUSE, 1981-82 (elected by caucus September 22, 1981, to complete the term of Gregory Server, who resigned to fill a vacancy in the Senate) (VANDERBURGH), 1983-2025 (Spencer, VANDERBURGH, Warrick); SENATE, 2005-19 (elected by cauc",
+   "since_before": "1992-11-04",
+   "since_after": "2005-09-26"
+  },
+  {
+   "politician_id": "71ee4905-3eac-4b8b-8890-322edcad7517",
+   "full_name": "Kerry J Forestal",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "162def26-1875-44f6-8f46-1ac8128ead01",
+   "full_name": "Tyler Johnson",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Johnson, Tyler ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] SENATE, 2023-25 (Allen, Dekalb). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "868ca671-3b41-4a1e-96a0-a5e3ad1c945b",
+   "full_name": "Michael Crider",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Crider, Michael ",
+   "official_years": [
+    [
+     2013,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2013, 2027]] SENATE, 2013-25 (HANCOCK, Marion, Shelby). Republican. Indiana Law Enforcement Academy; Federal Bureau of Investigation National Academy. Married, Sherri (2 children). Christian. Security Manager/Disaster Preparedness Coordinator,",
+   "since_before": "2012-11-07",
+   "since_after": "2012-11-07"
+  },
+  {
+   "politician_id": "2f768304-a6f6-4b5a-b41d-000727f225a1",
+   "full_name": "Michelle Davis",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "5b09d9c2-ca04-4980-a6d6-6236ea0af802",
+   "full_name": "Mike Gaskill",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Gaskill, Mike ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2027]] SENATE, 2019-25 (Delaware, Henry, MADISON). Republican.  Pendleton Heights High School; Anderson University, BA in Accounting.  Married, Kelly (3 children).  Baptist, First Baptist Church of Anderson.  Insurance and financial serv",
+   "since_before": "2022-11-09",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "250a7ae0-f130-449e-9625-4c2d1512bbf6",
+   "full_name": "Stacey Donato",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Donato, Stacey ",
+   "official_years": [
+    [
+     2019,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2019, 2027]] HOUSE, 2019-25 (elected by caucus on September 10, 2019, to complete the term of Randy Head, who resigned) (Carroll, CASS, Fulton, Kosciusko, Marshall, Miami). Republican. Married, Jim (2 children). Catholic. Accountant. Cass Coun",
+   "since_before": "2019-01-01",
+   "since_after": "2019-01-01"
+  },
+  {
+   "politician_id": "debcc50e-5de4-4208-82da-9e1a2b704ebc",
+   "full_name": "Michael Young",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Young, R. Michael",
+   "official_years": [
+    [
+     2001,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1987, 2027]] HOUSE, 1987-2000; SENATE, 2001-25 (Hendricks, Johnson, MARION, Morgan). Republican. Indiana University-Indianapolis, J.D. Divorced (3 children). Attorney; political consultant. IUPUI board of Trustees, ex-officio. Board member: Ma",
+   "since_before": "2022-01-01",
+   "since_after": "2000-11-08"
+  },
+  {
+   "politician_id": "8a3eb0a4-fa2a-4918-bf67-8d9ff22253f3",
+   "full_name": "Spencer Deery",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Deery, Spencer ",
+   "official_years": [
+    [
+     2023,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] SENATE, 2023-25 (Fountain, Parke, Vermillion, Warren, Montgomery, Tippecanoe). Republican.",
+   "since_before": "2022-11-09",
+   "since_after": "2022-11-09"
+  },
+  {
+   "politician_id": "f0fbc9f4-7db6-4afe-8dd4-f0daf711b1e0",
+   "full_name": "Julie McGill",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "8af9732c-8050-4732-acdf-6e2c8ed6e30b",
+   "full_name": "Chris Garten",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Garten, Chris ",
+   "official_years": [
+    [
+     2019,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2019, 2026]] SENATE, 2019-25 (Clark, Jackson, Jefferson, SCOTT, Switzerland).  Republican.  Scottsburg High School; Indiana University Southeast.  Married, Beth (3 children).  Christian, Northside Christian Church.  United States Marine Corps,",
+   "since_before": "2018-11-07",
+   "since_after": "2018-11-07"
+  },
+  {
+   "politician_id": "4b938d2b-2e54-4fbc-b048-5406968644d2",
+   "full_name": "Rodney Pol",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Pol, Rodney ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] SENATE, 2021-25 (LaPorte, PORTER). (Elected by caucus to fill the vacancy created by the resignation of Karen Tallian, 2021.) Democrat. Indiana University, J.D. City attorney for the City of Gary, Indiana.",
+   "since_before": "2021-01-01",
+   "since_after": "2021-01-01"
+  },
+  {
+   "politician_id": "46652b6e-6439-4047-8616-0ec86460a2a3",
+   "full_name": "Brett Clark",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Clark, Brett ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]]  State Sen. Brett Clark represents Senate District 24, which includes portions of Hendricks and Putnam counties. He was elected in 2024.  Clark serves as a member on the Senate Committees on A Agriculture, Corrections and Criminal",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "b27f2dd8-fb3c-4797-aed5-ea904768e915",
+   "full_name": "Greg Goode",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Goode, Greg ",
+   "official_years": [
+    [
+     2024,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2023, 2027]] Senate (2024-25) (elected by caucus to replace Jon Ford, after his resignation). (Clay, Sullivan, Vigo). Republican.",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "5c6cb815-dfae-4883-91cf-c6428c7e2444",
+   "full_name": "Jeff Raatz",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Raatz, Jeff ",
+   "official_years": [
+    [
+     2015,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2015, 2027]] SENATE, 2015-25 (Dearborn, Fayette, Franklin, Randolph, Union, WAYNE). Republican. Baker College (Michigan), B.A. Married, Lisa (2 children). Christian, New Creations Chapel. U.S. Army. Business owner, Raatz, LLC. Kiwanis. Nationa",
+   "since_before": "2014-11-05",
+   "since_after": "2014-11-05"
+  },
+  {
+   "politician_id": "9deb156e-8038-4dff-bae4-d3e4ff371681",
+   "full_name": "Gabrianna Gratzol",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "254be2be-bda5-40c3-b4de-fc261c3327b6",
+   "full_name": "Mike Bohacek",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "326c5247-950b-407d-a10b-1116c49098f0",
+   "full_name": "Cyndi Carrasco",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Carrasco, Cyndi ",
+   "official_years": [
+    [
+     2024,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2024, 2027]] Senate (2024-25) (Elected by caucus to replace Jack Sandlin after his passing). (Johnson, Marion). Republican.",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "dfab8491-551f-4a3f-b76c-d220a9f4b23b",
+   "full_name": "James Tomes",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Tomes, James ",
+   "official_years": [
+    [
+     2011,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2011, 2026]] SENATE, 2011-25 (Gibson, Posey, VANDERBURGH). Republican. Ivy Tech Community College. Married, Margie. Roman Catholic, St. Wendel Catholic Church. U.S. Army: 101st Airborne Division, Vietnam, 3 years. Former Teamster, union stewar",
+   "since_before": "2010-11-03",
+   "since_after": "2010-11-03"
+  },
+  {
+   "politician_id": "25becdfe-46ec-4a8a-88ec-8c85eed418b5",
+   "full_name": "Ryan Mishler",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Mishler, Ryan D.",
+   "official_years": [
+    [
+     2005,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2005, 2027]] SENATE, 2005-25 (Elkhart, Kosciusko, MARSHALL, St. Joseph). (Son of Gregory E. Mishler.) Republican. University of Southern California, B.S.; Worsham College of Mortuary Science. One child. Methodist. President, Mishler Funeral Ho",
+   "since_before": "2004-11-03",
+   "since_after": "2004-11-03"
+  },
+  {
+   "politician_id": "46069704-81a5-4f36-b4e5-9cb2441f7c5a",
+   "full_name": "Chris Parker",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "07114859-90ed-4ce8-9a20-f5cbb81bd2e5",
+   "full_name": "Susan Glick",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Glick, C. Susan",
+   "official_years": [
+    [
+     2011,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2011, 2027]] SENATE, 2011-25 (Dekalb, LAGRANGE, Noble, Steuben). Republican. Indiana University, A.B., J.D. United Methodist. Attorney, C. Susan Glick, Attorney at Law. Member: American and Indiana State bar associations; Indiana University Al",
+   "since_before": "2010-01-01",
+   "since_after": "2010-01-01"
+  },
+  {
+   "politician_id": "4dcf4fa8-90f3-4717-9fa6-8e2fdbe9e602",
+   "full_name": "Scott Baldwin",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Baldwin, Scott ",
+   "official_years": [
+    [
+     2021,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2021, 2027]] SENATE, 2021-25 (HAMILTON). Republican.",
+   "since_before": "2020-11-04",
+   "since_after": "2020-11-04"
+  },
+  {
+   "politician_id": "1ea3c520-481e-4975-9fcb-ef1c508d680f",
+   "full_name": "Gary Byrne",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Byrne, Gary ",
+   "official_years": [
+    [
+     2022,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2022, 2027]] SENATE, 2022-25. (Crawford, Dubois, Harrison, Orange, Perry, WASHINGTON). Republican. Chosen by the Senate Republican Caucus to fill the vacancy after the retirement of Senator Erin Houchin. Served on the North Harrison Community ",
+   "since_before": "2022-01-01",
+   "since_after": "2022-01-01"
+  },
+  {
+   "politician_id": "c473defa-6492-4cf7-a7c1-5f9a836ab6ac",
+   "full_name": "Randy Maxwell",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Maxwell, Randy ",
+   "official_years": [
+    [
+     2024,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2024, 2027]] Senate (2024-25) (elected by caucus to replaced Chip Perfect, after his resignation). (Dearborn, Jefferson, Jennings, Ohio, Scott, and Switzerland). Republican.",
+   "since_before": "2023-01-01",
+   "since_after": "2023-01-01"
+  },
+  {
+   "politician_id": "cfa043c0-3be3-47b6-bc71-f61e77c678d2",
+   "full_name": "Tracey Powell",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "5d57215a-7a47-4650-9c7b-47ff41d6322b",
+   "full_name": "Brian Buchanan",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Buchanan, Brian ",
+   "official_years": [
+    [
+     2018,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2018, 2027]] SENATE, 2018-25 (elected by caucus January 25, 2018 to fill the seat vacated by Brandt Hershman, who resigned) (BOONE, Carroll, Clinton, Jasper, Tippecanoe, White). Republican. Purdue University, BS. Married, Elisha (two children)",
+   "since_before": "2018-01-01",
+   "since_after": "2018-01-01"
+  },
+  {
+   "politician_id": "1ebe7012-91e1-446f-be13-ced4e8c31e09",
+   "full_name": "Kristina Moorhead",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "e5a011bc-2107-4d33-a3d0-827cbacf9398",
+   "full_name": "Mark Spencer",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Spencer, Mark ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] Mark Spencer is an Indiana State Senator, educator, filmmaker, and arts administrator whose career has uniquely combined public service, arts education, filmmaking, and cultural leadership for more than thirty years. A lifelong re",
+   "since_before": "2024-11-06",
+   "since_after": "2024-11-06"
+  },
+  {
+   "politician_id": "e8054d02-34c2-485b-b54a-47658cc269b7",
+   "full_name": "Lonnie Randolph",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Randolph, Lonnie Marcus",
+   "official_years": [
+    [
+     1993,
+     1998
+    ],
+    [
+     2008,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[1993, 1998], [2008, 2027]] SENATE, 1993-98 (resigned August 3 1998; Samuel Smith elected by caucus to complete his term) (LAKE), 2008-25 (elected by caucus to complete the term of Samuel Smith, who resigned) (LAKE). Democrat. Born August 7, 1949, Auburn, Le",
+   "since_before": "2008-11-05",
+   "since_after": "2008-11-05"
+  },
+  {
+   "politician_id": "7ac75846-3990-45d0-b74a-b85d6d672f61",
+   "full_name": "Aaron Freeman",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Freeman, Aaron ",
+   "official_years": [
+    [
+     2017,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2017, 2027]] SENATE, 2017-25 (MARION). Republican. Bradley University, B.S.; University of Dayton, J.D. Married, Heather (2 children). Indian Creek Christian Church. Attorney, Freeman Law Office, LLC; former Deputy Prosecuting Attorney, Marion",
+   "since_before": "2016-11-09",
+   "since_after": "2016-11-09"
+  },
+  {
+   "politician_id": "d28881ad-377f-41dd-8da2-a1660d238119",
+   "full_name": "Natasha Baker",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2026-11-04",
+   "since_after": "2026-11-04"
+  },
+  {
+   "politician_id": "cf6383ed-241b-4cbd-a51d-8bfe2eefdd3c",
+   "full_name": "Ed Charbonneau",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": null,
+   "official_years": null,
+   "official_text": null,
+   "since_before": "2007-01-01",
+   "since_after": "2007-01-01"
+  },
+  {
+   "politician_id": "3b65fd20-b548-4b7a-89b6-49ea5757218c",
+   "full_name": "Justin Busch",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Busch, Justin ",
+   "official_years": [
+    [
+     2018,
+     2025
+    ]
+   ],
+   "official_text": "BIO years=[[2018, 2027]] SENATE, 2018-2025 (elected by caucus October, 2018 to complete the term of David Long, who resigned) (ALLEN, Whitley). Republican. Carroll High School; Indiana University-Purdue University Fort Wayne, B.A. Christian. Northwest Ind",
+   "since_before": "2018-01-01",
+   "since_after": "2018-01-01"
+  },
+  {
+   "politician_id": "3032d172-6b07-4c16-82d3-7e4f31f88375",
+   "full_name": "La Keisha Jackson",
+   "state": "IN",
+   "chamber": "upper",
+   "official_name": "Jackson, La Keisha ",
+   "official_years": [
+    [
+     2025,
+     2027
+    ]
+   ],
+   "official_text": "YEARS years=[[2025, 2027]] The Honorable La Keisha Jackson has proudly served as a Democratic member of the Indiana General Assembly. State Senator Jackson is the Senate Democrat Assistant Caucus Chair, Ranking Minority Member over Local Government and Envi",
+   "since_before": "2024-01-01",
+   "since_after": "2024-01-01"
+  }
+ ]
+}

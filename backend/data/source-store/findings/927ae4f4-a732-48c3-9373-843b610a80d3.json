@@ -141,6 +141,78 @@
           "sha256": "1267ddbf1a17bf1ac7e955f88b3343875d1522d9fb8cfe802b769ceaeef61097"
         }
       }
+    },
+    {
+      "id": "e15052dd8e871027dfb7b7a374e9dae473dc2a09a40b25793883c11d299e0ad0",
+      "kind": "record",
+      "url": "http://billstatus.ls.state.ms.us/documents/2026/pdf/HB/1600-1699/HB1613SG.pdf",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "TO REVISE THE ELEMENTS FOR THE CRIME OF AGGRAVATED DRUG TRAFFICKING [...] sell, barter, transfer, manufacture, distribute, dispense or prescribe an \"abortion-inducing drug,\" which is defined as a medicine, drug or any other substance prescribed or dispensed with the intent of terminating the clinically diagnosable pregnancy of a woman to cause the death of the unborn child, except as otherwise provided by the laws of the State of Mississippi.",
+      "act": "nay",
+      "motion": "Voted no on the final passage of House Bill 1613 in the House, 76 to 38",
+      "note": "Voted no on House Bill 1613 in the House on 2026-03-31 (76 to 38), which makes it drug trafficking to sell or prescribe drugs meant to cause an abortion, unless state law allows it.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "12e7971cfb1e4644a502abac5af1dff60a343be6f15601f3cdeff8485701d6f0",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0001-0099/HB0002PS.pdf",
+      "date": "2026-01-15",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-2-2026",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS House, Passage as Amended, 2026-01-15: nay (tally 61–59).",
+      "subjects": [
+        "create state-funded accounts that students could use for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc7a99d568a2185c5dca692e82c1d0d3a769c671a5b1928a1bec16679b93bb15",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0600-0699/HB0605PS.pdf",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-605-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS House, Passage as Amended, 2026-02-12: yea (tally 116–0).",
+      "subjects": [
+        "require the insurance commissioner to set up a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -215,6 +287,159 @@
       "found": 0,
       "at": "2026-11-18T03:06:31.363Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Mississippi legislators voter ID mail ballot bill statement",
+        "search: Vote411 Mississippi candidate voter ID",
+        "search: Mississippi House member proof of citizenship voting bill SAVE Act statement",
+        "search: Mississippi Today candidate questionnaire voter ID legislature",
+        "search: Mississippi Free Press voter ID absentee ballot ID bill senator said",
+        "search: Mississippi Senate Elections Committee Chairman Hob Bryan Michael McLendon voter ID citizenship",
+        "search: Mississippi legislature 2025 2026 bill require ID absentee ballot driver's license number Rep.",
+        "search: Mississippi lawmakers react SAVE America Act proof of citizenship",
+        "search: Mississippi legislative candidate campaign website voter ID election integrity",
+        "search: Mississippi Legislative Black Caucus voter ID proof of citizenship statement Cheikh Taylor",
+        "search: Mississippi Clarion Ledger voter guide legislature candidates election ID",
+        "search: Mississippi Rep. Jansen Owen OR Dan Eubanks OR Jill Ford OR Brent Powell elections bill citizenship voter rolls",
+        "search: Mississippi SHIELD Act House debate Rep. Blackwell OR Bell OR Hobgood-Wilkes OR Tullos OR Mansell voter citizenship",
+        "search: Mississippi Senate SHIELD Act debate Senator Simmons Blount Chism voter citizenship poll tax",
+        "search: Mississippi legislators 2026 voter ID bill driver's license only HB 1251 sponsor",
+        "search: Mississippi Democrats lawmakers press conference election laws Experian inactive voters Legislative Black Caucus",
+        "search: Mississippi senators birth certificate access new voter law letter",
+        "search: Mississippi Free Press Mississippi governor signs SHIELD Act voter citizenship checks",
+        "search: Jackson Free Press candidate questionnaire legislature voter ID Mississippi House District",
+        "search: Mississippi voter ID Democrats legislator quoted House Mississippi Today 2025 2026 election bills roundup",
+        "search: Mississippi House Bill 1510 voter ID mail-in ballot legislators debate",
+        "search: Mississippi proof of citizenship voter registration bill Senate Hob Bryan Michael McLendon",
+        "search: Mississippi Initiative 27 voter ID 2011 legislators Bill Minor Haley Barbour photo ID",
+        "search: Mississippi Today voter ID absentee ballot bill House Elections Committee Jim Estrada",
+        "search: Mississippi Legislature 2025 absentee ballot ID number bill Senate Elections Committee Jeff Hulum Jeramey Anderson",
+        "search: Mississippi SAVE Act Michael Guest Trent Kelly Bennie Thompson statement proof of citizenship",
+        "search: Mississippi lawmakers citizenship verification voter rolls bill 2026 Senate passes",
+        "search: Mississippi Free Press voter ID ballot initiative restore legislators quoted",
+        "search: Mississippi Legislative Black Caucus voter ID bill Rep. Cheikh Taylor statement",
+        "search: Mississippi Senate Bill voter ID absentee Chism Simmons Blount election bill",
+        "search: Mississippi Legislature voter ID law 2026 session election bills died",
+        "search: Mississippi absentee ballot photo ID copy requirement bill Tullos Mansell Branning",
+        "search: Brent Powell HB 1510 citizenship voter rolls House debate Mississippi 2022 Democrats",
+        "search: Mississippi SB 2670 2024 Blount radical dangerous shameful election bill voter ID",
+        "search: Mississippi SHIELD Act House floor debate Sanford Summers Taylor poll tax",
+        "search: Mississippi election laws most restrictive lawmakers push for change Votebeat December 2026",
+        "search: Mississippi voter ID law legislators statement photo ID polls",
+        "search: Mississippi SAVE Act proof of citizenship legislators statement",
+        "search: Mississippi proof of citizenship to register bill House Elections Committee",
+        "search: Mississippi absentee ballot ID number requirement bill Senate Elections Committee McLendon England",
+        "search: Mississippi Legislative Black Caucus voter ID SAVE Act statement Cheikh Taylor",
+        "search: Mississippi Today voter ID proof of citizenship legislature 2026 quoted",
+        "search: Mississippi Free Press SAVE America Act voter registration citizenship lawmakers",
+        "search: Mississippi Hob Bryan / Derrick Simmons / David Blount voter ID absentee ballot ID",
+        "search: Mississippi secretary of state Watson proof of citizenship voter rolls legislators op-ed",
+        "search: Mississippi lawmaker newsletter press release voter ID election integrity citizenship verification",
+        "search: Mississippi Republican state senator op-ed noncitizen voting citizenship proof",
+        "search: Mississippi voter ID 2011 Initiative 27 legislators lawsuit",
+        "search: Mississippi senators seek easier birth certificate access under new voter law",
+        "search: Mississippi Democrats condemn passage of SHIELD Act poll tax quoted",
+        "search: Mississippi House SHIELD Act debate amendment voter citizenship floor",
+        "search: Don Hartness Mississippi voter ID or citizenship or elections",
+        "search: Mississippi lawmakers push for change election laws most restrictive Votebeat"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Otha Williams\" Mississippi state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Otha Williams\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Otha Williams\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Otha Williams\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 1 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Otha Williams Representative Mississippi 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:33:45.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Otha Williams\" Mississippi state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Otha Williams\" Mississippi state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75765/race/7036/election/1024 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Otha Williams of Mississippi house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Otha Williams Mississippi house of representatives official website issues health care\": finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:05:31Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

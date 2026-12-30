@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:47:27.849Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/67c427437de7430605c1d14dce1ff7fbc9520926227a54ea7ec6c40fe222e969",
+          "sha256": "67c427437de7430605c1d14dce1ff7fbc9520926227a54ea7ec6c40fe222e969"
+        }
       }
     },
     {
@@ -168,6 +172,225 @@
           "sha256": "1a91f6715481cf1d97f8b881f81006b21ecdf057a55ac4cc80fa3917abfeade8"
         }
       }
+    },
+    {
+      "id": "90a3ba9278cad1e327b1f66242cc5a34fb315f53f9b2d0038b101552051aba34",
+      "kind": "own-words",
+      "url": "https://www.berryforga.com/#:~:text=But%20the%20work%20is%20not%20done.%20Prices",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "But the work is not done. Prices continue to rise, Trump and State House Republicans are trampling on our voting rights, and as a state, we still rank near the bottom in areas ranging from workforce development to gun safety.",
+      "note": "Campaign home page, undated. A general statement about voting rights; it names no ID or citizenship rule.",
+      "subjects": [
+        "voting rights and election laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-wave2",
+        "fetched_at": "2026-10-28T15:47:27.849Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/67c427437de7430605c1d14dce1ff7fbc9520926227a54ea7ec6c40fe222e969",
+          "sha256": "67c427437de7430605c1d14dce1ff7fbc9520926227a54ea7ec6c40fe222e969"
+        }
+      }
+    },
+    {
+      "id": "16e2cbda3bcb862905c5a64997c4e30d0f0a76dc0f2e42fd228c9ed79b912d67",
+      "kind": "own-words",
+      "url": "https://atlanta.capitalbnews.org/bryce-berry-elected-georgia-general-assembly/",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "“When you have a teacher in office, you won’t see things like book bans and attempts to pass things like ‘Don’t Say Gay’ [laws].”",
+      "note": "Newspaper interview as a candidate for the state house.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-23T22:23:59Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1c70351d74ffd4ddf14fbd17dbb354cdf7620c4b7baac3cfbf0727b443353ab0",
+          "sha256": "1c70351d74ffd4ddf14fbd17dbb354cdf7620c4b7baac3cfbf0727b443353ab0"
+        }
+      }
+    },
+    {
+      "id": "33ff23dabaec186d86482c0eb30929ca7f82a62c70d2be81deda76ebe6b5d30e",
+      "kind": "own-words",
+      "url": "https://www.berryforga.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Repeal Georgia’s Heartbeat Bill and return reproductive healthcare decisions to women and their doctors. Promote access to comprehensive reproductive healthcare services, including family planning, contraception, and safe and legal abortion services.",
+      "note": "Campaign site platform on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c02c99dd455ea143cc5483948acdf482ee34513332db4b6b20e11e856cfe6d7d",
+          "sha256": "c02c99dd455ea143cc5483948acdf482ee34513332db4b6b20e11e856cfe6d7d"
+        }
+      }
+    },
+    {
+      "id": "54d56cfd880611b11b5a5e51126cec3a3df333a74cd040ed9257339a0695740a",
+      "kind": "own-words",
+      "url": "https://www.hercampus.com/culture/bryce-berry-georgia-state-house-gen-z-interview/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Georgia has that big abortion ban that’s so archaic and so wrong — we need to get rid of that too.",
+      "note": "Interview quote as a candidate on Georgia's abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/332fa879aae64540625d5cde5343d4642e05866243c2f5fbe0964a1119797bcb",
+          "sha256": "332fa879aae64540625d5cde5343d4642e05866243c2f5fbe0964a1119797bcb"
+        }
+      }
+    },
+    {
+      "id": "5368798ddbd44a1b92c502da3cdecba68984c3f765c3e5c5ea3629de58af2869",
+      "kind": "record",
+      "url": "https://defendamericaaction.org/wp-content/uploads/2025/10/State-Legislators-Health-Care-Letter.pdf",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "You must immediately pass a clean extension of the enhanced ACA tax credits before open enrollment begins on November 1",
+      "act": "signed",
+      "motion": "Letter of state legislators to the leaders of Congress on the enhanced premium tax credits",
+      "note": "Signed as a state legislator, one of 41 named in the letter. It asks Congress to extend the larger tax credits that help people pay for health insurance under the Affordable Care Act (ACA).",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba",
+          "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
+        }
+      }
+    },
+    {
+      "id": "c35f9f8c3a19312dddf0cc23274d5045d20f916d5a536f824eecee922c730ae6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72368",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1038-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1038 (2026): Georgia Promise Scholarship Act; repeal Article 2 of Chapter 2B; provide",
+      "subjects": [
+        "end the state's Promise Scholarship accounts, which pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b2968e58ab28efb5defc2d1483ced9c61fc3701e36d9e974077c213e2371b47",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72910",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-1220-2025",
+      "act": "nay",
+      "motion": "House Vote #616",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #616, 2026-03-04: nay (tally 106–63).",
+      "subjects": [
+        "let more military families and students with disabilities get private school scholarships that are paid by donors who receive a state tax cr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aca23691897687358bfe7859984ed0ad792096ff5564ecfbb807a7b1d53623eb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #267",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #267, 2025-03-06: nay (tally 98–75).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e38987028146b91b83242cd2ee7b779c26c2358e61589964b0158e9f39e7e00",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #831",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #831, 2026-03-31: nay (tally 99–67).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -219,6 +442,143 @@
       "found": 0,
       "at": "2026-11-12T01:42:01.940Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bryce Berry\" Georgia state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bryce Berry\" Georgia state representative campaign website issues abortion life reproductive rights; \"Bryce Berry\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Bryce Berry\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 9 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Bryce Berry Representative Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 4 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:17:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bryce Berry\" Georgia state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bryce Berry\" Georgia state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/83704/race/20027/election/1226 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

@@ -5,6 +5,8 @@ Per blank: the source URL goes on the row, plus a party-free snippet (25+ words)
 (fallback/pages, loaded by fallback-fetch.ts): first one the verifier will accept, near the person's name
 (window-check.ts; on a congress.gov cosponsor list, the action line beside the list), else one around the surname
 or from the page start, and one sentence on the reasoning: "Old Season 1 sources examined (<date>): <hosts> — nothing on <gloss>."
+For a --seen person the sentence says it page by page: already among the row's sources ("the same records weighed above"),
+new and on the topic ("read and weighed, but it settles no answer"), or nothing on the gloss.
 Reads fallback/fallback-required.json (s1-sources.ts), fallback/fallback-read.json (the reader agent:
 {name: {urls: [{url, verdict: on-topic | nothing-on-topic | not-loadable | excluded-source}]}}) and fallback/pages/index.json.
 Not-loadable and excluded (OnTheIssues, Wikipedia) URLs are skipped, and so is any Ballotpedia page but a
@@ -23,7 +25,7 @@ B = positional(1, USAGE)[0]; F = f'{B}/fallback'
 TOPIC, GLOSS = opt('--topic', required=True, usage=USAGE), opt('--gloss', required=True, usage=USAGE)
 HELD, SEEN = set(opts('--hold')), set(opts('--seen')); DATE = opt('--date', datetime.date.today().isoformat())
 from _party import names_party  # the one party test the sweep and the writer use (party-check.ts)
-from _window import verifiable_window  # a passage the verifier itself accepts (window-check.ts)
+from _window import menu_like, verifiable_window  # a passage the verifier itself accepts (window-check.ts)
 from _ballotpedia import ballotpedia_non_survey  # survey answers only (ruling 2026-11-02)
 req = json.load(open(f'{F}/fallback-required.json')); rd = json.load(open(f'{F}/fallback-read.json'))
 idx = json.load(open(f'{F}/pages/index.json'))
@@ -36,10 +38,13 @@ ev, ec = read_csv(f'{B}/evidence.csv')
 if not ec: ec = ['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index']
 def snip(t, sur, n=34):
     w = t.split(); ats = [len(t[:m.start()].split()) for m in re.finditer(re.escape(sur), t)]
+    menu = None
     for a in [max(0, x - k) for x in ats for k in (n // 2, 8, 1, -2)] + list(range(0, max(1, len(w) - n), 8)):
         s = ' '.join(w[a:a + n])
-        if len(s.split()) >= 25 and not names_party(s): return s
-    return None
+        if len(s.split()) >= 25 and not names_party(s):
+            if not menu_like(s): return s
+            menu = menu or s
+    return menu
 held, none, nowin, unver, unread, done, log = [], [], [], [], [], 0, []
 for name, q in req.items():
     # A blank the reader agent never read (no entry in fallback-read.json) is not touched: read it first.
@@ -49,9 +54,10 @@ for name, q in req.items():
         held.append(name); continue
     use = [v['url'] for v in vs if v['verdict'] in ('nothing-on-topic', 'on-topic') and not ballotpedia_non_survey(v['url'])]
     if not use: none.append(name); continue
+    on = {v['url']: v['verdict'] for v in vs}
     r = next(x for x in rows if x['full_name'] == name)
     surname = re.sub(r',.*$', '', name).replace('"', '').split()[-1]
-    us = [r[c] for c in uc if r[c]]; hosts = []; adds = []
+    us = [r[c] for c in uc if r.get(c)]; was = set(us); hosts = []; adds = []; said = {}   # .get: an earlier person may have added a column
     for u in use:
         s = verifiable_window(f'{F}/pages/{idx[u]}', name)
         if not s:
@@ -62,12 +68,15 @@ for name, q in req.items():
         k = 1 + max([int(e['snippet_index']) for e in ev if e['full_name'] == name and e['source_url'] == u] or [0])
         adds.append({'full_name': name, 'topic_key': TOPIC, 'source_url': u, 'snippet': s, 'snippet_index': str(k)})
         hosts.append(re.sub(r'^https?://(www\.)?', '', u).split('/')[0])
+        # What each page was, page by page: "weighed above" is true only of a page already among the row's sources.
+        why = (f'nothing on {GLOSS}' if name not in SEEN or on[u] != 'on-topic' and u not in was else
+               'the same records weighed above' if u in was else f'on {GLOSS}, read and weighed, but it settles no answer')
+        said.setdefault(why, []).append(hosts[-1])
     if not hosts: none.append(name); continue
     ev += adds
     while len(us) > len(uc): uc.append(f'source_url_{len(uc) + 1}'); cols.append(uc[-1])
     for k, c in enumerate(uc): r[c] = us[k] if k < len(us) else ''
-    tail = ' — the same records weighed above.' if name in SEEN else f' — nothing on {GLOSS}.'
-    r['reasoning'] = r['reasoning'].rstrip() + f' Old Season 1 sources examined ({DATE}): ' + '; '.join(dict.fromkeys(hosts)) + tail
+    r['reasoning'] = r['reasoning'].rstrip() + f' Old Season 1 sources examined ({DATE}): ' + '; '.join('; '.join(dict.fromkeys(h)) + f' — {why}' for why, h in said.items()) + '.'
     done += 1; log.append({'name': name, 'urls': use, 'skipped': [v['url'] for v in vs if v['url'] not in use]})
 for r in rows:
     for c in cols: r.setdefault(c, '')

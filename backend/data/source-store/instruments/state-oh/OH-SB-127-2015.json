@@ -1,0 +1,174 @@
+{
+  "id": "OH-SB-127-2015",
+  "scope": "state:oh",
+  "title": "SB 127 (2015): Prohibit abortion from 20 weeks after fertilization",
+  "urls": [
+    "https://www.legislature.ohio.gov/legislation/131/sb127",
+    "https://search-prod.lis.state.oh.us/api/v2/general_assembly_131/legislation/sb127/05_EN/pdf/"
+  ],
+  "version": "enrolled",
+  "operative_text": "No person shall purposely perform or induce or purposely attempt to perform or induce an abortion on a pregnant woman when the probable post-fertilization age of the unborn child is twenty weeks or greater.",
+  "sponsors": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2015-06-24",
+      "body": "OH Senate",
+      "motion": "final passage",
+      "kind": "roll-call",
+      "yes": 23,
+      "no": 9,
+      "absent": 0,
+      "url": "https://www.legislature.ohio.gov/legislation/131/sb127/votes",
+      "note": "Names as the official page prints them; politician_id is set only for people placed from this vote.",
+      "members": [
+        {
+          "name": "Kevin Bacon",
+          "vote": "yea"
+        },
+        {
+          "name": "Troy Balderson",
+          "vote": "yea"
+        },
+        {
+          "name": "Bill Beagle",
+          "vote": "yea"
+        },
+        {
+          "name": "Dave Burke",
+          "vote": "yea"
+        },
+        {
+          "name": "William P. Coley, II",
+          "vote": "yea"
+        },
+        {
+          "name": "John Eklund",
+          "vote": "yea"
+        },
+        {
+          "name": "Keith Faber",
+          "vote": "yea"
+        },
+        {
+          "name": "Randy Gardner",
+          "vote": "yea"
+        },
+        {
+          "name": "Cliff Hite",
+          "vote": "yea"
+        },
+        {
+          "name": "Jay Hottinger",
+          "vote": "yea"
+        },
+        {
+          "name": "Jim Hughes",
+          "vote": "yea"
+        },
+        {
+          "name": "Shannon Jones",
+          "vote": "yea"
+        },
+        {
+          "name": "Kris Jordan",
+          "vote": "yea"
+        },
+        {
+          "name": "Frank LaRose",
+          "vote": "yea"
+        },
+        {
+          "name": "Peggy Lehner",
+          "vote": "yea"
+        },
+        {
+          "name": "Gayle Manning",
+          "vote": "yea",
+          "politician_id": "6dbba394-a182-493f-bda9-bdaf9cbb439d"
+        },
+        {
+          "name": "Larry Obhof",
+          "vote": "yea"
+        },
+        {
+          "name": "Scott Oelslager",
+          "vote": "yea"
+        },
+        {
+          "name": "Tom Patton",
+          "vote": "yea"
+        },
+        {
+          "name": "Bob Peterson",
+          "vote": "yea"
+        },
+        {
+          "name": "Bill Seitz",
+          "vote": "yea"
+        },
+        {
+          "name": "Joe Uecker",
+          "vote": "yea"
+        },
+        {
+          "name": "Chris Widener",
+          "vote": "yea"
+        },
+        {
+          "name": "Edna Brown",
+          "vote": "nay"
+        },
+        {
+          "name": "Lou Gentile",
+          "vote": "nay"
+        },
+        {
+          "name": "Tom Sawyer",
+          "vote": "nay"
+        },
+        {
+          "name": "Joe Schiavoni",
+          "vote": "nay"
+        },
+        {
+          "name": "Michael Skindell",
+          "vote": "nay"
+        },
+        {
+          "name": "Charleta B. Tavares",
+          "vote": "nay"
+        },
+        {
+          "name": "Cecil Thomas",
+          "vote": "nay"
+        },
+        {
+          "name": "Sandra Williams",
+          "vote": "nay"
+        },
+        {
+          "name": "Kenny Yuko",
+          "vote": "nay"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+    "fetched_at": "2026-12-26T23:55:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "src/oh127.pdf",
+      "sha256": "155434eef6628c913541517c42cd9d110bf467bf46b526d807a9cda51dc72f8f"
+    }
+  }
+}

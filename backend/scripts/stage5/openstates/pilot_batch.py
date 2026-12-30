@@ -35,6 +35,7 @@ Yes/No, not Yea/Nay; a sponsor page whose snippet prints no bill number; and oth
 """
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # -I drops the script dir
 from _args import opt
+import _door
 from _against import against_the_bill
 import csv, glob, json, re, shutil
 from _legiscan_people import Matcher, read_idmap, read_people, read_roster
@@ -74,7 +75,7 @@ def main():
                           'note': f'{ST} sponsor list.', 'topic_keys': [TOPIC]}); stats['sponsor findings'] += 1
         for v in b['votes']:
             if re.match(r'\w+ Committee\b', v['desc']): continue  # a committee's vote; a conference report's final passage is a floor vote
-            rc = json.load(open(glob.glob(os.path.join(DS, f"{ST}-{b['sid']}", '*', '*', 'vote', f"{v['id']}.json"))[0]))['roll_call']
+            rc = json.load(open(glob.glob(os.path.join(_door.session(f"{ST}-{b['sid']}", DS), '*', '*', 'vote', f"{v['id']}.json"))[0]))['roll_call']
             stats['floor roll calls'] += 1
             for x in rc['votes']:
                 pid = M.match(x['people_id'])

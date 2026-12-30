@@ -946,8 +946,8 @@ export interface ContextEvidenceDate {
 export async function getPoliticianContext(politicianId: string, topicId: string) {
   // `evidence` (CA_0301) carries the date of each source, for ComparePanel. It is one
   // entry per URL in `sources` that has a date; an undated source has no entry.
-  //   - politician_context_evidence has no season column, so the newest-season rule is
-  //     applied through `c.sources`: only URLs the chosen season's context lists.
+  //   - A page's date holds in every season, so evidence rows of any published season count, and the newest-season
+  //     rule is applied through `c.sources`: only URLs the chosen season's context lists.
   //   - One URL can have several snippets with different dates. The earliest wins
   //     (ties by snippet_index), so the date never depends on row order.
   //   - source_date is cast to text: a pg `date` would become a JS Date and shift a
@@ -1267,6 +1267,7 @@ export async function compareWithPoliticians(
         topic_id: string;
         value: string;
         full_name: string | null;
+        rung_count: number | null;
       }>(
         // One row per topic — their newest season. This feeds the match score,
         // so a duplicated topic would weight it twice.
@@ -1278,7 +1279,12 @@ export async function compareWithPoliticians(
         // the topic would still count in the denominator. Filtered AFTER the
         // collapse: a blank in the newest season means they hold no position
         // now, not that an older season's answer should stand in for one.
-        `SELECT latest.topic_id, latest.value::text, ep.full_name
+        //
+        // rung_count: a topic may have four rungs (2020-election, Season 3), so the
+        // distance is divided by the topic's own count, not a fixed 5.
+        `SELECT latest.topic_id, latest.value::text, ep.full_name,
+                (SELECT count(*)::int FROM inform.compass_stances_current sc
+                  WHERE sc.topic_id = latest.topic_id) AS rung_count
          FROM (
            SELECT DISTINCT ON (a.topic_id) a.topic_id, a.value, a.politician_id
              FROM inform.politician_answers_effective a
@@ -1303,12 +1309,13 @@ export async function compareWithPoliticians(
       politician_value: parseFloat(r.value),
     }));
 
+    const rungCount = new Map(sharedTopics.map(r => [r.topic_id, r.rung_count || 5]));
     const alignmentScore =
       topics.length === 0
         ? 0
         : Math.round(
             (topics.reduce(
-              (sum, t) => sum + (1 - Math.abs(t.user_value - t.politician_value) / 5),
+              (sum, t) => sum + (1 - Math.abs(t.user_value - t.politician_value) / rungCount.get(t.topic_id)!),
               0
             ) /
               topics.length) *
@@ -1473,6 +1480,16 @@ export function groupCitationRows(rows: RawCitationRow[]): TopicCitationBlock[] 
       });
     }
     const block = blockMap.get(r.topic_key)!;
+    // DE-326: two published seasons can each store the same words from the same page. Show them once: the first row
+    // (newest check, by the query's order), with the repeat's date when it has none.
+    const shown = block.citations.find((c) => c.source_url === r.source_url && c.snippet === r.snippet);
+    if (shown) {
+      if (!shown.source_date && r.source_date) {
+        shown.source_date = r.source_date;
+        shown.source_date_precision = r.source_date_precision ?? null;
+      }
+      continue;
+    }
     if (r.verified_at > block.last_verified_at) block.last_verified_at = r.verified_at;
     let domain = r.source_url;
     try { domain = new URL(r.source_url).hostname; } catch { /* keep raw url as fallback */ }

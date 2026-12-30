@@ -52,7 +52,682 @@
           "sha256": "553385ff6538d8ab33b460cba8f4ce77a6b27ee7f2d5542d5f6810317128aeb4"
         }
       }
+    },
+    {
+      "id": "9dc5bb2f0d24559e277334475b399ee0891265e532c92a41b979be9d0a848e74",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/112",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-112-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-S-112-2025 (cosponsor 2025-01-16): S 112 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people arriving by land to the neighboring country while their cases are pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s112is.txt",
+          "sha256": "0fc9dadffd8336d701f7c4341482bb0249ddc176d16009205a215fdf2d874ea4"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "63b4c7be62378dc0a34f4ba426b4902376d906375288336304a3c05f01ea4205",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/460",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-460-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-06",
+      "note": "co sponsor of US-S-460-2025 (cosponsor 2025-02-06): S 460 (119th Congress): Supporting Made in America Energy Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Requires at least six Cook Inlet lease sales over ten years",
+        "Bars the President from unreasonably pausing or delaying leasing without Congress",
+        "Extends the Eastern Gulf leasing moratorium through 2035",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:39.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-460-2025.introduced.txt",
+          "sha256": "2d6be9323d22a059fd84b94ad49bd9b2bca108ba9f71760cfae0efed221a9f1e"
+        }
+      }
+    },
+    {
+      "id": "6823401efd06643c455d1f140a5704eb80f992a2fdeace7a9ccd3f546798063b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/362",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-362-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-03",
+      "note": "co sponsor of US-S-362-2025 (cosponsor 2025-02-03): S 362 (119th Congress): A bill to allow certain Federal minerals to be mined consistent with the Bull Mountains Mining Plan Modification, and for other purposes.",
+      "subjects": [
+        "Orders approval of one coal mine's plan change within 30 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-362-2025.introduced.txt",
+          "sha256": "0f81299feb893dfdf056145547862c419c1ebf69b83570243c4fde7d527f54e8"
+        }
+      }
+    },
+    {
+      "id": "893daa78f264464ee993e9e1e0014e8e201dbd58a5a7b3da8b50b8e905180c17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/61",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-61-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-10",
+      "note": "co sponsor of US-SJRES-61-2025 (cosponsor 2025-07-10): SJRES 61 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-61-2025.introduced.txt",
+          "sha256": "fa64b30276f079be603abe6dc55be4def2676e30b6b50b26758ec5e607347e46"
+        }
+      }
+    },
+    {
+      "id": "1af611177b6cd0b4fdc1e348ff87081cf4ea3756346847f835dcdf3148e8fc83",
+      "kind": "own-words",
+      "url": "https://alternet.org/sheehy-trump-gop/",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "you can't just pave over that because a lot of people come under asylum, claim asylum, which are not actually asylum seekers.",
+      "note": "In a CNN interview quoted by a news site, he said many people who claim asylum are not real asylum seekers. He was arguing about health funding for non-citizens during the shutdown.",
+      "subjects": [
+        "meritless asylum claims",
+        "general view of who qualifies for asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:44.134Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/499af9271b7c09e78e1e8f014238e58f23d2646ca36053cf09cd2361f8810221",
+          "sha256": "499af9271b7c09e78e1e8f014238e58f23d2646ca36053cf09cd2361f8810221"
+        }
+      }
+    },
+    {
+      "id": "56b8974827915f8f0f6fce71d2f57c7173be94ac56e66fa337eb4587c4a4b261",
+      "kind": "record",
+      "url": "https://www.wnd.com/2026/12/straightforward-senators-bill-would-lock-trump-immigration-rule/",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Safeguarding Asylum Act, cosponsor (no bill number found)",
+      "note": "A news story (syndicated from the Daily Signal) reports he is a cosponsor, with Sens. Budd and Cotton, of a bill requiring immigration judges to deny weak asylum claims without a full hearing, putting the administration's guidance into law. Passage text is not his own words.",
+      "subjects": [
+        "denying weak asylum claims without a hearing",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:44.134Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c26e530e06b187e8162a03b0358d23bcd72ac78be73091a9d3bb0e0e5b047a9b",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=3057731",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "What’s happening at the southern border is an absolute crisis, and it gets worse each day under the Biden administration and with career politicians like Jon Tester who talk a tough game about border security but aren’t getting the job done.",
+      "note": "A news story quotes his campaign issue statement on the border, which also calls for finishing the wall. It names no asylum terms. Saved only because no closer own words were reachable.",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:44.134Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0ae11f922d774c99a71c5079206f976c7548065518ca844ff9a886d9ec90082b",
+          "sha256": "0ae11f922d774c99a71c5079206f976c7548065518ca844ff9a886d9ec90082b"
+        }
+      }
+    },
+    {
+      "id": "c2f5af5e63fb03a32958c2ad769a7310030dc5cc1bde4b0a9d102f6eeb136e67",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB3752/2025",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-3752-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a3a619af7be6afa5becb2df1c0d2c7481c79c12a790d55c6fe2b41b065584a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB128/2025",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-128-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "11a44d9e4e5504dc91111de428d4bc328df588b56ba7e89fa022aab5425fc9d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1162",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1162-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-27",
+      "note": "co sponsor of US-S-1162-2025 (cosponsor 2025-03-27): S 1162 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-S-1162-2025.introduced.txt",
+          "sha256": "a9a03d26eedfcc7a7bb10d7eb0c457dd14544184df931186f7dd30f2669bc84a"
+        }
+      }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "467deabb8c9249a3d91b0e56aa3fbf9e23e0e9ac4dacd41ed88e084cc774e2f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/224",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-224-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-S-224-2025 (cosponsor 2025-01-23): S 224 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-224-2025.introduced.txt",
+          "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
+        }
+      }
+    },
+    {
+      "id": "e50b81ef929a961fafc38f05191604a3a0b1fd80bee9b1be10908d35d0e3cc0d",
+      "kind": "own-words",
+      "url": "https://www.sheehy.senate.gov/news/press-releases/sheehy-statement-on-president-trump-protecting-bull-mountains-mine-and-montana-jobs/",
+      "date": "2025-06-06",
+      "date_precision": "day",
+      "passage": "Thanks to the Trump Administration for protecting Montana jobs, unleashing our resource economy, and making energy affordable, accessible, and reliable again. Coal keeps the lights on, and this America First, commonsense move helps secure a stronger future for every Montana family,",
+      "note": "Senator Sheehy's press release on federal approval of the Bull Mountains coal mine plan modification.",
+      "subjects": [
+        "coal mining",
+        "Bull Mountains mine"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/31702e66789c36e23c16709b56142a629e4820cd250b8ca2c0f1d2b37d231717",
+          "sha256": "31702e66789c36e23c16709b56142a629e4820cd250b8ca2c0f1d2b37d231717"
+        }
+      }
+    },
+    {
+      "id": "9f027a47f31b18aae9d0fa5db02220fec9a8931af82a0892c6ead41be5d22450",
+      "kind": "own-words",
+      "url": "https://apps.montanafreepress.org/election-guide-2024/candidates/tim-sheehy/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I am proudly pro-life and support commonsense protections for when a baby can feel pain, as well as exceptions for rape, incest, and the life of the mother, and I believe any further limits must be left to each state. [...] I believe that allowing an elective abortion up until the moment of birth is an extreme position.",
+      "note": "Own written answer as a candidate for the U.S. Senate in Montana in 2024 to the question of a news organization, \"Would you support federal legislation that either restricts abortions or guarantees access on a national basis?\"",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 42 (own answers in pages already saved)",
+        "fetched_at": "2026-12-27T21:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/094a05f255fd95a8daf221a017a1453702ef332495667ab26bbe00e21c7eb824",
+          "sha256": "094a05f255fd95a8daf221a017a1453702ef332495667ab26bbe00e21c7eb824"
+        }
+      }
+    },
+    {
+      "id": "521948dce69cec9f684fe18ccf1062cacb887f2b027056682f51f92aea3aee80",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/186",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-186-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 186 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fa01e9b4340246a33f430bc474c5c56ae14abdf6ebddc361af522ee24fe47cc6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/292",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-292-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 292 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f722e9558d9f47dd3860f4e5454c0820a6a9c1780e8b4672cfba09fbdedc1dd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/152",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "instrument_id": "US-S-152-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 152 (2025): Student Empowerment Act",
+      "subjects": [
+        "let families use tax-free college savings accounts for more school costs, including private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or summary denial by judges",
+        "meritless asylum claims",
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "asylum bar for illegal crossing",
+        "border wall",
+        "2024 bipartisan border bill"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "search 1 '\"Tim Sheehy\" asylum': returned a CNN interview story, a joint release on the Safeguarding Asylum Act, and partisan 2024 border bill pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only a bill tracker listing him as cosponsor of the Senate MPP bill (already on file); no own words found",
+        "search 3 Title 42 border: nothing from him on Title 42; returned his April 2025 release on low border crossings (no asylum content) and secondary pages",
+        "search 4 border bill asylum 2024: returned 2024 pages on his opposition to the bipartisan border bill; the quote is only in opposing-campaign pages, which I could not open (jontester.com returned 526; the state party page returned 404)",
+        "search 5 immigration issues border: returned his Senate press releases, a 2024 news story quoting his border statements, and ontheissues.org (a lead only)",
+        "search 6 site:sheehy.senate.gov asylum border: no pages from his site surfaced; his site's own search for asylum returned no results",
+        "official Senate site: read the press release list and two releases (Laken Riley Act, March 2025 border crossings statement); nothing on asylum terms in them",
+        "blocked: https://www.forth.news/lists/ussen-budd/Chf7gGxBq6HX6iscz9RKT (security checkpoint) - the joint release with his reported rationale",
+        "blocked: https://www.dailysignal.com/?p=266784 (403/JS wall); read the same story via a syndicated copy at wnd.com",
+        "not reviewed: https://ballotpedia.org/Tim_Sheehy",
+        "not reviewed: congress.gov (Safeguarding Asylum Act has no bill number I could find, so no bill text pulled)",
+        "campaign site: not separately reviewed; the 2024 campaign issue statement was read through a news story"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:32:44.134Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Sheehy 2020 election Biden won OR stolen OR fraud",
+        "search: Tim Sheehy asked if Biden legitimately won debate Tester",
+        "search: Sheehy says Biden won 2020 election legitimate OR stolen Montana Free Press",
+        "opened: https://keyt.com/politics/cnn-us-politics/2024/10/05/these-2024-republican-candidates-disputed-the-2020-election-results/ (CNN says it found no statement; not evidence)",
+        "opened: https://apps.montanafreepress.org/election-guide-2024/candidates/tim-sheehy/ (nothing on 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tim Sheehy\" Montana U.S. Senate campaign website issues abortion life reproductive rights; \"Tim Sheehy\" Montana U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Tim Sheehy\" Montana U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 19 pages listed, 12 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tim Sheehy\" Montana U.S. Senate oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.washingtontimes.com/news/2026/sep/23/montana-energy-back-better-ever/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tim Sheehy\" Montana U.S. Senate school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

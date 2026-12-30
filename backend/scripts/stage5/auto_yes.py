@@ -34,6 +34,21 @@ batch-write
                       the files as they are, PREVIEW.md newer than gate-output-final.txt. A held person's unreadable
                       vote does not fail it (Mississippi 2026-11-18).
   desk-check          desk-check.json: >= 2 roll calls and > 0 member votes compared by eye, differences 0, odd [].
+                      Only the two minimums are lifted, and only for a batch that the active ruling
+                      process.library-books-uncompared-votes lists by name, whose desk-check.json names that ruling in
+                      `uncompared_ruling`, says in `not_compared` what was not compared, and gives the true counts.
+                      process.healthcare-signatures-only does the same for the healthcare batches it lists, and asks
+                      more: the batch rests on signatures alone, and each one was found on the official bill
+                      (signatures_problem). process.school-vouchers-signatures-only asks the same of every batch of that
+                      topic; no batch is listed. process.same-sex-marriage-sponsor-lists does it for the same-sex-marriage
+                      batches it lists; those may cite votes too, and each cited vote must have been compared. There a
+                      sponsorship missing from the printed list passes only when `found_in_both_collections` gives it as
+                      LegiScan and Open States both list it, with the reason it is not printed.
+                      process.same-sex-marriage-own-words lifts the minimums for every batch of that topic that rests only on
+                      own words or signed papers (kinds read from the source store); everybody placed must be named in
+                      approve-skip.txt, here and at the approval (own_words_problem).
+                      process.same-sex-marriage-one-roll-call lifts the second roll call for the batches it lists that
+                      rest on votes alone, each compared (one_call_problem).
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -44,6 +59,9 @@ batch-write
                       rule), an id in <batch>/held.txt or moved.txt, or a person of an OPEN `bill-split` item in
                       <research>/waiting.jsonl (last line per id wins; open = closed is null; no file = no items).
                       <research> is --research, else the parent of <stage5>.
+  plain-words         no placed person's reasoning in research.csv holds one of our working words ("rung", "ladder",
+                      "counted act") outside a quotation. Voters read that text. Blanks are not judged: their explanation
+                      (section 7b) replaces it.
 batch-approve
   write-and-readback  today's standing_yes.py approve conditions, unchanged. examined = rows of the newest read-back.
   draft-season        as above.
@@ -53,6 +71,9 @@ batch-approve
                       the active ruling .claude/skills/season-topic-prep/rulings/stage5.own-words-hold.md
                       (STAGE5_OWN_WORDS_FILE overrides the path, only with STAGE5_TEST=1). Otherwise every such person must be named
                       in <batch>/approve-skip.txt (one full name per line), which the desk passes as `--skip "<name>"`.
+                      Where the topic is no lever for a level, every seat at that level is an own-words seat, also one
+                      the write labels `record` because it cites a sponsored bill: topic-profile.json "own_words_levels"
+                      lists those levels (roster.tsv `level` values), and the level is read from roster.tsv by name.
 summary-write  (<stage5> is --stage5, else two folders up from the batch: <stage5>/summaries/<name>)
   check-db-after-assemble   the newest `check-db-<N>.txt` (summary-write.ts --check-db's printed output, saved by the
                       desk; the convention in s3-prep-gun-policy/stage5/summaries/*) ends with its rolled-back line and
@@ -101,6 +122,18 @@ USAGE = 'auto_yes.py check batch-write|batch-approve|summary-write|source-batch 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OWN_WORDS_RULING = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
                                 '.claude', 'skills', 'season-topic-prep', 'rulings', 'stage5.own-words-hold.md')
+UNCOMPARED = 'process.library-books-uncompared-votes'
+UNCOMPARED_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{UNCOMPARED}.md')
+SIGNATURES = 'process.healthcare-signatures-only'
+SIGNATURES_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES}.md')
+SIGNATURES_SV = 'process.school-vouchers-signatures-only'
+SIGNATURES_SV_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES_SV}.md')
+SPONSOR_LISTS = 'process.same-sex-marriage-sponsor-lists'
+SPONSOR_LISTS_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SPONSOR_LISTS}.md')
+OWN_WORDS_SSM = 'process.same-sex-marriage-own-words'
+OWN_WORDS_SSM_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{OWN_WORDS_SSM}.md')
+ONE_CALL = 'process.same-sex-marriage-one-roll-call'
+ONE_CALL_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{ONE_CALL}.md')
 SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
@@ -245,14 +278,134 @@ def recipe_ok(b):
     return bad
 
 
+def signatures_problem(b, d, rid):
+    """'' when every signature the batch cites was found on the official bill and nothing else is uncompared; else what
+    is wrong. Healthcare (2026-12-29), school vouchers (2026-12-30): signatures alone, one cited vote fails. Same-sex marriage (2026-12-30): cited
+    votes may stand beside them when each was compared. One signature not found, or one cited statement, fails both."""
+    c = json.loads(read(b, 'recipe.json')); topic = {SIGNATURES: 'healthcare', SIGNATURES_SV: 'school-vouchers', SPONSOR_LISTS: 'same-sex-marriage'}[rid]
+    if c.get('topic') != topic: return f'{rid} covers {topic} only, not {c.get("topic")}'
+    votes = d['member_votes_compared']
+    alone = rid in (SIGNATURES, SIGNATURES_SV)
+    if alone and (d.get('roll_calls_compared') != 0 or votes != 0): return f'{rid} covers a batch without votes only: this one has votes, so compare two roll calls'
+    miss = d.get('cosponsor_names_not_found')
+    if not isinstance(miss, list): return 'desk-check.json: `cosponsor_names_not_found` must be a list (empty when every signature was found)'
+    both = d.get('found_in_both_collections', [])
+    if both:
+        if rid != SPONSOR_LISTS: return f'found_in_both_collections is for {SPONSOR_LISTS} only'
+        if not isinstance(both, list) or not all(isinstance(e, dict) and all(isinstance(e.get(k), str) and e[k].strip() for k in ('name', 'instrument', 'legiscan', 'openstates', 'why_not_printed')) for e in both):
+            return 'desk-check.json: found_in_both_collections must give name, instrument, legiscan, openstates (the sponsor as each one lists it) and why_not_printed for each'
+        named = [f'{e["name"]} {e["instrument"]}' for e in both]
+        extra = [x for x in named if x not in miss]
+        if extra: return f'found_in_both_collections names a sponsorship that is not in cosponsor_names_not_found: {extra[0][:80]}'
+        miss = [x for x in miss if x not in named]
+    if miss: return f'{len(miss)} signature(s) not found on the official bill, hold those people: ' + '; '.join(str(x)[:80] for x in miss[:3])
+    n = d.get('cosponsorships_compared')
+    if type(n) is not int or n < 1: return 'desk-check.json: cosponsorships_compared must be the true count, 1 or more'
+    # Every act the written people's results cite must be one of the signatures compared: a vote, a statement or a
+    # person the comparison left out makes the counts differ.
+    cited = 0
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') == 'seated' and not ids: return f'{pid} has a position that cites no act'
+        cited += len(ids)
+    if alone and cited != n: return f'the results cite {cited} act(s), but {n} signature(s) were compared: the batch must rest on compared signatures alone'
+    if cited != n + votes: return f'the results cite {cited} act(s), but {n} signature(s) and {votes} vote(s) were compared: every cited act must be compared'
+    return ''
+
+
+def findings_dir():
+    """The source store's findings folder. STAGE5_FINDINGS_DIR is honoured only in test mode, like STAGE5_SWITCH_FILE."""
+    import run_recipe as rr
+    o = os.environ.get('STAGE5_FINDINGS_DIR')
+    return o if o and _switch.test_mode() else rr.FINDINGS
+
+
+def own_words_problem(b, d):
+    """'' when the batch rests only on people's own words or on a paper they signed, and everybody in it is named in
+    approve-skip.txt; else what is wrong. What each cited act is comes from the source store, not from the batch."""
+    c = json.loads(read(b, 'recipe.json'))
+    if c.get('topic') != 'same-sex-marriage': return f'{OWN_WORDS_SSM} covers same-sex-marriage only, not {c.get("topic")}'
+    if d['roll_calls_compared'] or d['member_votes_compared']: return f'{OWN_WORDS_SSM} covers a batch without votes only: this one has votes'
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') != 'seated': continue
+        if not ids: return f'{pid} has a position that cites no act'
+        p = watch(os.path.join(findings_dir(), f'{pid}.json'))
+        have = {f['id']: f for f in json.load(open(p, encoding='utf-8'))['findings']} if os.path.exists(p) else {}
+        for i in ids:
+            f = have.get(i)
+            if f is None: return f'{pid}: cited act {i[:12]} is not in the source store'
+            if f.get('kind') != 'own-words' and f.get('act') != 'signed': return f'{pid} cites {f.get("act") or f.get("kind")!r}: this ruling covers own words and signed papers only'
+    left = unskipped(b, [r['full_name'] for r in placed_rows(b)])
+    if left: return f'{len(left)} placed person(s) are not in approve-skip.txt: ' + '; '.join(left[:6])
+    return ''
+
+
+def one_call_problem(b, d):
+    """'' when the batch rests on votes alone, one roll call was compared, and every cited act is one of its votes."""
+    c = json.loads(read(b, 'recipe.json')); votes = d['member_votes_compared']; cited = 0
+    if d['roll_calls_compared'] != 1 or votes < 1: return f'{ONE_CALL} covers a batch whose one roll call was compared'
+    if d.get('cosponsorships_compared') or d.get('cosponsor_names_not_found'): return f'{ONE_CALL} covers a batch that rests on votes alone'
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') == 'seated' and not ids: return f'{pid} has a position that cites no act'
+        cited += len(ids)
+    return '' if cited == votes else f'the results cite {cited} act(s), but {votes} vote(s) were compared: every cited act must be compared'
+
+
+def placed_rows(b):
+    import csv, io
+    return [r for r in csv.DictReader(io.StringIO(read(b, 'research.csv'))) if (r.get('value') or '').strip() not in ('', '0')]
+
+
+def unskipped(b, names):
+    sk = watch(os.path.join(b, 'approve-skip.txt'))
+    skip = {l.strip() for l in open(sk)} if os.path.exists(sk) else set()
+    return sorted(n for n in names if n not in skip)
+
+
+def uncompared_allowed(b, d):
+    """(True, why) when a ruling lets this one batch be written with fewer than two roll calls compared. The ruling file
+    lists the batches as `<topic>/<batch folder>`, or covers its whole topic; no other batch passes, whatever its
+    desk-check.json says."""
+    rid = d.get('uncompared_ruling')
+    path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SIGNATURES_SV: SIGNATURES_SV_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING,
+            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING, ONE_CALL: ONE_CALL_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SIGNATURES_SV!r}, {SPONSOR_LISTS!r}, {OWN_WORDS_SSM!r} or {ONE_CALL!r}'
+    p = watch(path)
+    if not os.path.exists(p): return False, f'{rid} is missing'
+    t = open(p, encoding='utf-8').read()
+    fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
+    if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{rid} is not active'
+    name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
+    # these two cover every batch of their topic that meets own_words_problem or signatures_problem; the others name each batch
+    if rid not in (OWN_WORDS_SSM, SIGNATURES_SV) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
+    if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
+    for k in ('roll_calls_compared', 'member_votes_compared'):
+        if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
+    if rid in (SIGNATURES, SIGNATURES_SV, SPONSOR_LISTS):
+        bad = signatures_problem(b, d, rid)
+        if bad: return False, bad
+    if rid == OWN_WORDS_SSM:
+        bad = own_words_problem(b, d)
+        if bad: return False, bad
+    if rid == ONE_CALL:
+        bad = one_call_problem(b, d)
+        if bad: return False, bad
+    return True, f'{rid} covers {name}'
+
+
 def desk_check_ok(b):
     bad = []
     dc = watch(os.path.join(b, 'desk-check.json'))
     if not os.path.exists(dc): bad.append('desk-check.json is missing: compare the roll calls that carry the most seats with the legislature\'s own record by eye first')
     else:
         d = json.load(open(dc))
-        if not (isinstance(d.get('roll_calls_compared'), int) and d['roll_calls_compared'] >= 2): bad.append('desk-check.json: fewer than 2 roll calls compared')
-        if not (isinstance(d.get('member_votes_compared'), int) and d['member_votes_compared'] > 0): bad.append('desk-check.json: no member vote compared')
+        lifted, why = uncompared_allowed(b, d) if 'uncompared_ruling' in d else (False, '')
+        if why and not lifted: bad.append(why)
+        if not lifted:
+            if not (isinstance(d.get('roll_calls_compared'), int) and d['roll_calls_compared'] >= 2): bad.append('desk-check.json: fewer than 2 roll calls compared')
+            if not (isinstance(d.get('member_votes_compared'), int) and d['member_votes_compared'] > 0): bad.append('desk-check.json: no member vote compared')
         if d.get('differences') != 0: bad.append(f'desk-check.json: differences is {d.get("differences")!r}, not 0')
         if not isinstance(d.get('odd'), list): bad.append('desk-check.json: `odd` must be a list (empty when nothing is odd)')
         elif d['odd']: bad.append(f'the desk found {len(d["odd"])} thing(s) to raise: ' + '; '.join(str(x)[:120] for x in d['odd'][:3]))
@@ -297,6 +450,11 @@ def _approve(b):
     if set(states) - {'pending'}: bad.append(f'review rows are not all pending: {states}')
     # a row sent back for more research also sits at pending; approve-batch.ts leaves it there
     more = re.search(r'\bRE-RESEARCH: (\d+)', v); more = int(more.group(1)) if more else 0
+    # The verifier queues a below-threshold row only: one held for its rung page or a high gate finding gets no review row
+    # (fossil-fuels r47l, 2026-12-27: 3 to review, 2 back, 4 pending).
+    unqueued = [m.group(1).strip() for m in re.finditer(r'^  RE-RESEARCH ([^\t\n]+)\t[^\n]*?\[([^\]\n]*)\]', v, re.M) if 'below-threshold' not in m.group(2)]
+    more -= len(unqueued)
+    if unqueued: bad.append(f'written, but not sent to review: {"; ".join(unqueued)}. Read the page the rung rests on, run the verifier\'s --apply again with --rung-page-checked "<name>" (a gate finding goes back to the coder), then the read-back')
     if sent and states.get('pending', 0) != int(sent.group(1)) + more:
         bad.append(f'{states.get("pending", 0)} review row(s) pending, but the verifier sent {sent.group(1)} to review and {more} back for more research')
     if more: print(f'  ({more} row(s) need more research: they stay pending after the approval. Tell the runner who.)')
@@ -320,7 +478,14 @@ def c_recipe(x):
 
 def c_desk(x):
     bad = desk_check_ok(x.b)
-    return not bad, None, '; '.join(bad) or 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
+    if bad: return False, None, '; '.join(bad)
+    d = json.load(open(os.path.join(x.b, 'desk-check.json')))
+    if 'uncompared_ruling' in d:
+        return True, None, (f'{d["roll_calls_compared"]} roll call(s) and {d["member_votes_compared"]} member vote(s) compared, 0 differences, nothing odd; '
+                            f'the two-roll-call minimum is lifted for this batch by {d["uncompared_ruling"]}. Not compared: {d["not_compared"].strip()}'
+                            + (f'. {len(d["found_in_both_collections"])} sponsorship(s) not on the printed list, each in LegiScan and Open States: '
+                               + '; '.join(f'{e["name"]} {e["instrument"]}' for e in d['found_in_both_collections']) if d.get('found_in_both_collections') else ''))
+    return True, None, 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
 
 
 def c_draft(x):
@@ -391,6 +556,13 @@ def c_held(x):
         if pid in cases: bad.append(f'{pid} (one-person case: {",".join(cases[pid])})')
         if pid in splits: bad.append(f'{pid} (open bill-split: {",".join(splits[pid])})')
         if pid in out: bad.append(f'{pid} (in held.txt or moved.txt)')
+    q = watch(os.path.join(x.b, 'pids.txt'))
+    if os.path.exists(q):   # the write makes pids-write.txt afresh, so a list older than the batch hides people from this check
+        gone = [l.strip() for l in open(q) if l.strip() and l.strip() not in {*ids, *out, *cases}]
+        if gone: return False, len(ids), f'pids-write.txt is older than the batch: {len(gone)} person(s) of pids.txt are neither in it nor held. Run the dry run again (write-batch.sh … 2), then this check.'
+        want = [l.strip() for l in open(q) if l.strip() and l.strip() not in {*out, *cases}]
+        if not bad and want != ids:   # the write replaces the list after this check hashed it, and the approval then refuses a batch already in the database
+            return False, len(ids), 'pids-write.txt is not the list the write will make from pids.txt (other people, or another order). Run the dry run again (write-batch.sh … 2), then this check.'
     return not bad, len(ids), (f'{len(bad)} held person(s) in pids-write.txt: ' + '; '.join(bad[:6]) + (' …' if len(bad) > 6 else '')) if bad \
         else f'none of {len(ids)} id(s) in pids-write.txt is held'
 
@@ -419,13 +591,73 @@ def own_words_retired(topic):
     return ok, f'the own-words hold is {"retired" if ok else "not retired"} for {topic}'
 
 
+def own_words_levels(x):
+    """topic-profile.json "own_words_levels": the roster levels whose every seat on this topic is an own-words seat."""
+    p = watch(os.path.join(x.stage5, 'topic-profile.json')) if x.stage5 else None
+    if not p or not os.path.exists(p): return []
+    try: v = json.load(open(p, encoding='utf-8')).get('own_words_levels')
+    except (ValueError, AttributeError): blind('topic-profile.json does not read as a JSON object.')
+    if v is None: return []
+    if not isinstance(v, list) or not all(isinstance(l, str) and l for l in v): blind('topic-profile.json own_words_levels is not a list of level names.')
+    return v
+
+
+def roster_name(raw):
+    """A roster name as the other tools read it. The roster is read raw (a lone quote mark must not swallow lines), so a
+    name written the CSV way, "Henry C. ""Hank"" Johnson, Jr.", is unwrapped here."""
+    n = raw.strip()
+    return n[1:-1].replace('""', '"').strip() if len(n) > 1 and n[0] == n[-1] == '"' else n
+
+
+def names_at_levels(x, levels, names):
+    """The names among `names` that the roster has at one of `levels`. A name the roster lacks, or a level no roster row
+    has (a typo would hold nobody), gives no verdict. Two people can share a name, so when the batch's pids.txt lists one
+    of them, only that person's level counts (Senators Padilla and Young were read as local namesakes, 2026-12-24)."""
+    import csv
+    p = watch(os.path.join(x.stage5, 'roster.tsv'))
+    if not os.path.exists(p): blind('roster.tsv is missing, and topic-profile.json names own_words_levels.')
+    ids = watch(os.path.join(x.b, 'pids.txt'))
+    ids = {l.strip() for l in open(ids)} - {''} if os.path.exists(ids) else set()
+    at, mine, known = {}, {}, set()
+    for r in csv.DictReader(open(p, newline='', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        name, level = roster_name(r.get('full_name') or ''), (r.get('level') or '').strip()
+        at.setdefault(name, set()).add(level); known.add(level)
+        if (r.get('politician_id') or '').strip() in ids: mine.setdefault(name, set()).add(level)
+    if set(levels) - known: blind(f'own_words_levels names {sorted(set(levels) - known)}, which no roster.tsv row has (levels there: {sorted(known)}).')
+    lost = sorted(n for n in names if n.strip() not in at)
+    if lost: blind(f'{len(lost)} seated name(s) in research.csv are not in roster.tsv, so their level is unknown.')
+    return {n for n in names if mine.get(n.strip(), at[n.strip()]) & set(levels)}
+
+
+OFFICE_WORDS = re.compile(r'\brungs?\b|\bladder\b|\bbill table\b|\bcounted (?:yes |no )?(?:acts?|votes?|record)\b|\bnear-unanimous\b|\bmulti-subject\b', re.I)
+def c_plain(x):
+    """OFFICE_WORDS is the list of officeWords() in scripts/lib/stage5RecordRule.ts; check_tools.py compares the two."""
+    import csv
+    p = os.path.join(x.b, 'research.csv')
+    if not os.path.exists(p): blind('research.csv is missing.')
+    rows = list(csv.DictReader(open(p, newline='')))
+    seated = [r for r in rows if (r.get('value') or '').strip() not in ('', '0')]
+    bad = []
+    for r in seated:
+        m = OFFICE_WORDS.search(re.sub(r'"[^"]*"|\u201c[^\u201d]*\u201d', '""', r.get('reasoning') or ''))
+        if m: bad.append(f'{r.get("full_name", "")} ("{m.group(0)}")')
+    return not bad, len(rows), (f'{len(bad)} placed text(s) use our working words, which voters would read; reword them in research.csv and run the recipe again: '
+                                + '; '.join(bad[:6])) if bad else f'none of {len(seated)} placed text(s) uses our working words'
+
+
 def c_own_words(x):
     import csv
     p = os.path.join(x.b, 'research.csv')
     if not os.path.exists(p): blind('research.csv is missing.')
     rows = list(csv.DictReader(open(p, newline='')))
-    seats = sorted({r.get('full_name', '') for r in rows if (r.get('evidence_type') or '').strip() == 'statement'
-                    and (r.get('value') or '').strip() not in ('', '0')})
+    seated = [r for r in rows if (r.get('value') or '').strip() not in ('', '0')]
+    seats = {r.get('full_name', '') for r in seated if (r.get('evidence_type') or '').strip() == 'statement'}
+    levels = own_words_levels(x)
+    if levels: seats |= names_at_levels(x, levels, {r.get('full_name', '') for r in seated})
+    # A signed paper is typed `record`, but a batch written under the own-words ruling stays in review whole.
+    dc = watch(os.path.join(x.b, 'desk-check.json'))
+    if os.path.exists(dc) and json.load(open(dc)).get('uncompared_ruling') == OWN_WORDS_SSM: seats |= {r.get('full_name', '') for r in seated}
+    seats = sorted(seats)
     topic = x.recipe.get('topic') or ''
     retired, why = own_words_retired(topic)
     why += own_words_path()[1]
@@ -563,7 +795,8 @@ def c_audit(x):
 
 CONDITIONS = {
     'batch-write': [('switch', c_switch), ('recipe-checks', c_recipe), ('desk-check', c_desk), ('draft-season', c_draft),
-                    ('early-check-passed', c_early), ('no-held-person', c_held)],
+                    ('early-check-passed', c_early), ('no-held-person', c_held),
+                    ('plain-words', c_plain)],
     'batch-approve': [('switch', c_switch), ('write-and-readback', c_approve), ('draft-season', c_draft),
                       ('own-words-skipped-unless-blind-check-passed', c_own_words)],
     'summary-write': [('switch', c_switch), ('check-db-after-assemble', c_check_db_after), ('check-db-counts-match-preview', c_counts),

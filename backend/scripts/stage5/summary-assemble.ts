@@ -6,7 +6,9 @@
  *
  * Reads `<stage5>/summaries/<batch>/people.json` and every `drafts/*.json` (one SummaryDraft or an array of them).
  * A draft in a file named `drafts/rewrite-*.json` is a marked rewrite: it is read after every other draft and, when
- * clean, replaces that person's earlier draft (once per person; a second rewrite is refused). Every replacement is
+ * clean, replaces that person's earlier draft. A second or later rewrite for one person needs a written reason:
+ * a line in `drafts/rewrite-reasons.jsonl`, `{ "file": "rewrite-2.json", "politician_id": "...", "reason": "..." }`.
+ * Without one it is refused and the earlier rewrite is kept (Chris Andrews, 2026-12-22). Every replacement is
  * printed. Writes, beside them:
  *   summaries.jsonl     { politician_id, topic_key, text, sha256, sources, cites, sentences, code_outcome, code_value,
  *                       code_sha256 } per clean draft (cites: one id list per sentence; code_*: the code file the
@@ -16,15 +18,18 @@
  *                       check; they differ only in the output they name (claude-checks/<politician_id>.1.json and
  *                       .2.json), and summary-write needs both to pass. Files are named by person, never by position, so a rewrite changes
  *                       only that person's files. checker/ is rebuilt each run; claude-checks/ is never touched.
+ * It also names each summary whose every source is a bare site address: summary-write refuses a new row like that, and
+ * ten were found only after both checks had run (abortion step 14, 2026-12-24).
  * Exit 0 always; it prints the counts. A bad draft never stops the run.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isBareRoot, onlyPlainBallotpedia } from '../lib/bareSource.js';
 import type { Finding } from '../lib/sourceStore.js';
 import { Stage5CodeSchema } from '../lib/stage5Code.js';
-import { SummaryDraftSchema, buildSummary, lintSummary, type SummaryDraft } from '../lib/stage5Summary.js';
+import { SummaryDraftSchema, buildSummary, lintSummary, pronounProblems, type SummaryDraft } from '../lib/stage5Summary.js';
 import { STORE, instrumentIndex, instrumentTexts, parseArgs, readPersonFindings } from './coder-io.js';
 import { billTextWithReading, checkerPrompt, readBillSubjects } from './summary-inputs.js';
 
@@ -46,7 +51,20 @@ export function readCodeRecord(path: string): CodeRecord | { error: string } {
   };
 }
 
-export interface AssembleResult { drafted: number; lintedOut: number; toCheck: number; replaced: string[] }
+/** `file|politician_id` of every rewrite that carries a written reason. A line that is not JSON, or has a blank reason, counts for nothing. */
+export function readRewriteReasons(draftsDir: string): Set<string> {
+  const path = join(draftsDir, 'rewrite-reasons.jsonl');
+  const out = new Set<string>();
+  if (!existsSync(path)) return out;
+  for (const line of readFileSync(path, 'utf8').split('\n')) {
+    let j: { file?: unknown; politician_id?: unknown; reason?: unknown };
+    try { j = JSON.parse(line); } catch { continue; }
+    if (typeof j?.reason === 'string' && j.reason.trim()) out.add(`${String(j.file)}|${String(j.politician_id)}`);
+  }
+  return out;
+}
+
+export interface AssembleResult { drafted: number; lintedOut: number; toCheck: number; replaced: string[]; bareOnly: string[] }
 
 export function assemble(o: { profile: Profile; batch: string; store?: string }): AssembleResult {
   const { profile } = o;
@@ -70,6 +88,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   const hasBillText = (id: string) => !!subjects.get(id)?.length || !!instrumentTexts(store, index, [id]).get(id)?.operative_text?.trim();
   const clean = new Map<string, { draft: SummaryDraft; text: string; sources: string[]; sha256: string; cites: string[][]; sentences: string[]; findings: Finding[]; code: CodeRecord }>();
   const rewritten = new Set<string>();
+  const reasons = readRewriteReasons(draftsDir);
   const replaced: string[] = [];
   let drafted = 0;
   for (const file of files) {
@@ -87,9 +106,11 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!person) { refuse(file, draft, ['politician is not in people.json for this batch']); continue; }
       if (draft.topic_key !== profile.topic_key) { refuse(file, draft, [`draft is for ${draft.topic_key}, not ${profile.topic_key}`]); continue; }
       const rewrite = isRewrite(file);
-      if (rewrite && rewritten.has(draft.politician_id)) { refuse(file, draft, ['more than one rewrite for this person; the first rewrite was kept']); continue; }
+      if (rewrite && rewritten.has(draft.politician_id) && !reasons.has(`${file}|${draft.politician_id}`)) {
+        refuse(file, draft, ['more than one rewrite for this person and no reason in drafts/rewrite-reasons.jsonl; the earlier rewrite was kept']); continue;
+      }
       if (!rewrite && clean.has(draft.politician_id)) { refuse(file, draft, ['more than one draft for this person; the first one was kept']); continue; }
-      // A rewrite is used up when it is read, clean or not: the recipe allows one.
+      // A rewrite counts when it is read, clean or not: the next one needs a reason.
       if (rewrite) rewritten.add(draft.politician_id);
       let pf: ReturnType<typeof readPersonFindings>;
       try { pf = readPersonFindings(store, draft.politician_id); } catch (e) { refuse(file, draft, [`findings file is unreadable: ${(e as Error).message.slice(0, 120)}`]); continue; }
@@ -102,7 +123,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!code.success) { refuse(file, draft, ['code file unreadable: does not match the code schema']); continue; }
       const codeRecord = readCodeRecord(codePath);
       if ('error' in codeRecord) { refuse(file, draft, [`code file unreadable: ${codeRecord.error}`]); continue; }
-      const problems = lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText });
+      const problems = [...lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText }), ...pronounProblems(draft, person.name)];
       if (problems.length) { refuse(file, draft, problems); continue; }
       const built = buildSummary(draft, findings);
       if (rewrite && clean.has(draft.politician_id)) replaced.push(draft.politician_id);
@@ -118,7 +139,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   for (const id of ids) {
     const c = clean.get(id)!;
     const person = people.get(id)!;
-    const summary = { politician_id: id, topic_key: profile.topic_key, text: c.text, sha256: c.sha256, sources: c.sources, cites: c.cites, sentences: c.sentences };
+    const summary = { politician_id: id, topic_key: profile.topic_key, text: c.text, sha256: c.sha256, sources: c.sources, cites: c.cites, sentences: c.sentences, ...(c.draft.sentences.some((x) => x.why) ? { why_index: c.draft.sentences.length - 1 } : {}) };
     const got = instrumentTexts(store, index, c.findings.map((f) => f.instrument_id).filter((x): x is string => !!x));
     const titles = new Map([...got].map(([k, v]) => [k, v.title]));
     const texts = new Map([...got].map(([k, v]) => [k, billTextWithReading(v.operative_text, subjects.get(k))]));
@@ -137,7 +158,12 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   for (const p of prompts) writeFileSync(join(checkerDir, p.file), p.text);
   writeFileSync(join(dir, 'summaries.jsonl'), lines.map((l) => `${l}\n`).join(''));
   writeFileSync(join(dir, 'lint-refused.jsonl'), refused.map((r) => `${JSON.stringify(r)}\n`).join(''));
-  return { drafted, lintedOut: refused.length, toCheck: lines.length, replaced };
+  // summary-write refuses a new row whose every source is a bare site address. Say so here, before the two checks are paid for.
+  const written = lines.map((l) => JSON.parse(l) as { politician_id: string; sources: string[]; code_outcome?: string });
+  const bareOnly = written.filter((x) => x.sources.length > 0 && x.sources.every(isBareRoot)).map((x) => x.politician_id);
+  // The same for a seat on plain Ballotpedia pages, unless the row in the database already holds the survey link.
+  const ballotpediaOnly = written.filter((x) => x.code_outcome === 'seated' && onlyPlainBallotpedia(x.sources)).map((x) => x.politician_id);
+  return { drafted, lintedOut: refused.length, toCheck: lines.length, replaced, bareOnly, ballotpediaOnly };
 }
 
 export function main(argv: string[]): void {
@@ -149,6 +175,8 @@ export function main(argv: string[]): void {
   const profile = JSON.parse(readFileSync(profilePath, 'utf8')) as Profile;
   const r = assemble({ profile, batch, store: last('store') });
   for (const id of r.replaced) console.log(`rewrite replaced the earlier draft for ${id}`);
+  for (const id of r.bareOnly) console.log(`BARE SOURCES ${id}: every source is a bare site address; summary-write refuses a new row like this. Cite the page or section before the checks.`);
+  for (const id of r.ballotpediaOnly) console.log(`PLAIN BALLOTPEDIA ${id}: every source is a Ballotpedia page without #Campaign_themes; summary-write refuses it unless the row already holds the survey link.`);
   console.log(`drafted ${r.drafted}, linted out ${r.lintedOut}, to check ${r.toCheck}`);
 }
 

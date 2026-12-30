@@ -421,6 +421,366 @@
           "sha256": "79af2b9f1e3b2967b40f051ee7540cd4f3d0d7f9ae0f8c6802c5cd20ab4d37f4"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "caae066ea25de43e314f47d75a1b01375edc181dfc4e0e0c9ed34c569b7a83ff",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: yea (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "8fbaeec610d5083377ba0b39b633f36a72c0bd3388ef513bb43512b712537821",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "co sponsor of TX-HB-900-2023 (introduced 2023-03-07, sponsor list on file): HB 900 (2023-2024 Texas Regular Session): Relating to the regulation of library materials sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "0d440a441ec23d6f2f1dae05f58162683bc76027d690cdb9faba1cba0b86a8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB3058",
+      "date": "2023-05-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3058-2023",
+      "act": "yea",
+      "motion": "concur in Senate amendments, Record 2177 (final vote)",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, concur in Senate amendments, Record 2177 (final vote), 2023-05-26: yea (tally 128–12); census gate: near-unanimous.",
+      "subjects": [
+        "exception clarification: ectopic and PPROM treatment"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0c4c450fff9781dad28480aa611f102abd927ea2a6f04cbf4184d86a070f8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70a03b974fc33a5b09a6b34efa2334a94f9bf0296d3e8c3adf4d1ce3bd1b2443",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#206",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#206, 2023-04-14: yea (tally 141–1); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "1e421af1373c7f236d0ebb01d8c6eee2e5bc5072816d3af5d4632486875dc510",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/in-their-own-words-runoff-candidates-on-the-border-invasion/",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "Texas has been in this fight to defend our border against cartels and gangs and their never-ending attempts to move drugs and people across the border, spending close to $3 billion this budget cycle. The Texas National Guard, DPS, and local law enforcement agencies are Texas’ first line of defense, and because of the failures of the Biden administration, we must continue to fund their efforts to secure our border and keep Texans safe. Ending Title 42 will make the border crisis even worse and is the last of the Trump administration’s effective border control policies. As a board member of the Texas Board of Criminal Justice, I have seen the challenges of the border crisis created by the Biden administration and the need for Texas to manage its own border security. I’m prepared and ready to lead on border security in the Texas House for District 133.”",
+      "note": "Written answer to a news site that asked candidates about the border.",
+      "subjects": [
+        "Title 42",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/0127237ea50d5d20113244cdb54ef57e0f241ab7351bf3da83c076207d9be2c6",
+          "sha256": "0127237ea50d5d20113244cdb54ef57e0f241ab7351bf3da83c076207d9be2c6"
+        }
+      }
+    },
+    {
+      "id": "21e526ca9fc3245b06da5b45c05db24ef143dc289de7ecd5fa71f69ed147117f",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/in-their-own-words-runoff-candidates-on-ending-abortion/",
+      "date": "2022-05-18",
+      "date_precision": "day",
+      "passage": "If SCOTUS does not overturn Roe v Wade back to the states, I will protect and defend the Heartbeat Bill, the Trigger Ban and any other current life laws on the books. I will support additional legislation to protect life.",
+      "note": "Own written answer as a candidate for the Texas House in May 2022, printed in full by a news site that asked how candidates plan to protect life if the U.S. Supreme Court does not overturn Roe v. Wade. Texas SB 8 of 2021 (the Heartbeat Act) bans abortion once a fetal heartbeat can be detected, at around six weeks; its only exception is a medical emergency, with none for rape or incest. Texas HB 1280 of 2021 (the trigger ban) bans abortion at any stage; its only exception is a risk of the woman's death or serious harm to a major bodily function, with none for rape or incest. Read on the page with Chris Andrews present, 2026-12-27.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 35 (the last pages opened together)",
+        "fetched_at": "2026-12-27T14:33:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/db2d5c421e5d6b362f127d82fcbed25a8fd2c51eca2a0ca29778e14421e3525b",
+          "sha256": "db2d5c421e5d6b362f127d82fcbed25a8fd2c51eca2a0ca29778e14421e3525b"
+        }
+      }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7b9f5d75d1417e2e42963b64159f8e649802c7565c1ca51c071d18e1b01b32e0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB290",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-290-2023",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "TX House, House passage, 2023-04-26: yea (tally 149–0).",
+      "subjects": [
+        "let people who work for themselves without employees join health plans that groups of employers share, and hold newer shared plans to more i"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -486,6 +846,125 @@
       "found": 3,
       "at": "2026-10-30T22:42:11.663Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mano DeAyala\" Texas state representative asylum seekers border immigration: finished; 3 pages listed, 0 opened, 3 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mano DeAyala\" Texas state representative campaign website issues abortion life reproductive rights; \"Mano DeAyala\" Texas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Mano DeAyala\" Texas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mano DeAyala Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:42:49.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 1 opened and read, 16 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mano DeAyala\" Texas state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/4134/race/288/election/943",
+        "blocked: https://ivoterguide.com/candidate/4134/race/17717/election/932"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mano DeAyala\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 2 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/4134/race/288/election/943 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4134/race/288/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4134/race/17717/election/932 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/4134/race/288/election/1079 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Mano DeAyala of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Mano DeAyala Texas house of representatives official website issues health care\": finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:12:37Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

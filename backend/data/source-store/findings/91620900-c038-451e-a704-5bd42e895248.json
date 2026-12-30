@@ -1034,6 +1034,507 @@
           "sha256": "297d9a046bda04209142dc8d8ec98a14f6fc5c155f325c14f1bdd7b1b21748bd"
         }
       }
+    },
+    {
+      "id": "bace19d2c1cb9b512e6ac5853bf513475d0344a91dabf5874ec4fd394712b59e",
+      "kind": "record",
+      "url": "http://billstatus.ls.state.ms.us/documents/2024/pdf/SB/2001-2099/SB2085IN.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2085-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-19, sponsor list on file",
+      "note": "prime sponsor of MS-SB-2085-2024 (introduced 2024-01-19, sponsor list on file): SB 2085 (2024 Mississippi Regular Session): Crime of distribution of obscene materials; delete exemption for public and private school libraries.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MS-SB-2085-2024.txt",
+          "sha256": "1b2e2da93ff05a30198d783adb01be34210d99d662500dbf70e6377b915b2140"
+        }
+      }
+    },
+    {
+      "id": "67dce35e99d7f41939f1f6bfe3a17319ef07752e64192554981e7609a131ba46",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2800-2899/SB2812IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2812-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-19, sponsor list on file",
+      "note": "prime sponsor of MS-SB-2812-2026 (introduced 2026-01-19, sponsor list on file): SB 2812 (2026 Mississippi Regular Session): Crime of distribution of obscene materials; delete exemption for public and private school libraries.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MS-SB-2812-2026.txt",
+          "sha256": "d574136cd4b7edd93b206e0ccc21eced40c2bb80ef77462f71f993341e5f37b4"
+        }
+      }
+    },
+    {
+      "id": "6ae31d1d125a53b6c9f70821b404fb4baf82f98e92f3a493fe42b0de1ba63475",
+      "kind": "record",
+      "url": "http://billstatus.ls.state.ms.us/documents/2023/pdf/SB/2100-2199/SB2141IN.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2141-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-01-09, sponsor list on file",
+      "note": "prime sponsor of MS-SB-2141-2023 (introduced 2023-01-09, sponsor list on file): SB 2141 (2023 Mississippi Regular Session): Distribution of obscene materials; delete exemption for public school libraries.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MS-SB-2141-2023.txt",
+          "sha256": "bb2aea46bd46fe910aa4cb0827c8808e3c8f57a583ade01eef9aef01280f67b2"
+        }
+      }
+    },
+    {
+      "id": "d0f7e4b331f942cd41c0aaf373879e05579cedca5c8e5e6a2afab3a99712f39c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1300-1399/HB1350SG.pdf",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1350-2018",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage as Amended, 2018-03-06: yea (tally 50–1); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled oil and gas wells from 2018 to 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:55:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1350-2018.comm-sub.txt",
+          "sha256": "9e146acf7d18fdef74e4fbb6beb5800556d03034e74147967e08fdbeb8e1e64f"
+        }
+      }
+    },
+    {
+      "id": "23a171fb15dc3cebf4c8d88ff67f470f8f22cb97da1d8cc36336a9b63c3b0f5f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2800-2899/SB2858PS.pdf",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2858-2018",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2018-02-06: yea (tally 51–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the reduced severance tax on oil and gas from horizontally drilled wells to 2023"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-SB-2858-2018.introduced.txt",
+          "sha256": "e17adc6a03c4cc751b602b23b9ca3c4d9a8120a750ab2fd3a6adf4544949e7fb"
+        }
+      }
+    },
+    {
+      "id": "5f55cf9daa3c5065c00e4d647b4727be0361fd2d277fac98acf27d4810769b5e",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HC/HC0039SG.pdf",
+      "date": "2021-03-22",
+      "date_precision": "day",
+      "instrument_id": "MS-HC-39-2021",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2021-03-22: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges the president to end the pause on offshore oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HC-39-2021.introduced.txt",
+          "sha256": "b65332e1a5c102bdb5afde6a0d3dfbf5c908482aab91e8336fc936234dc9d0bd"
+        }
+      }
+    },
+    {
+      "id": "2630f294872f6a0b43c31b67d6fdd443d1a60d922690442ed2eebf7793f82171",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0300-0399/HB0383SG.pdf",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-383-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2023-03-02: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled wells to 2028"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-383-2023.introduced.txt",
+          "sha256": "84457d583b86dc992e70830a16cdc0493cb366ba3bf2f80b0a03ec18a4f2490a"
+        }
+      }
+    },
+    {
+      "id": "fe175973cde25d376d2bd94b4e218ab283fb59debc76a185d266ac953736a88d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage as Amended, 2024-04-16: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "c02328d842a37e124f8f99613af19f68ef911eb1053e2180717b6a4edaad5dfa",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-04-29: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "28cfad22f049d790832608f5fe6a8e25079611c0580c313a4d29cdc319b1bf71",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1500-1599/HB1510SG.pdf",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1510-2018",
+      "act": "yea",
+      "motion": "H.B. 1510 passed as amended (third reading), YEAS AND NAYS",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, H.B. 1510 passed as amended (third reading), YEAS AND NAYS, 2018-03-06: yea (tally 35–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8def612f0a8401640d70152f5b063436b8b19f8cac26b91de618f66e95159b32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2100-2199/SB2116SG.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, Passage, 2019-02-13: yea (tally 34–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2116-2019/MS-SB-2116-2019.amended.txt",
+          "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
+        }
+      }
+    },
+    {
+      "id": "96f1700b1af45bbe36b97a293a8d6f178c4f38c1c6fbdfac4d964b7e92cb1b8d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-06-17",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, Passage as Amended, 2020-06-17: yea (tally 33–11); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f6b16dda71ea6184c0437b3e467f31449c6038c60eebaf3a3f02c132e82ab9f9",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2001-2099/SB2058IN.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2058-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-SB-2058-2018 (Open States sponsor list): Abortion; prohibit an abortion of an unborn human individual with a detectable heartbeat..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2058-2018/MS-SB-2058-2018.introduced.txt",
+          "sha256": "8ec67c7305edf5511a2528f9aa15d5f4d6f06f7725f6beed1a6cfef1fd48f76f"
+        }
+      }
+    },
+    {
+      "id": "508513d042c3948edd414a8a4dc0ec14e9d90571bb5fefcd86bdd5de18895f04",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2100-2199/SB2114SG.pdf",
+      "date": "2026-01-09",
+      "date_precision": "day",
+      "passage": "directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant […] Asylum under 8 USC § 1158",
+      "act": "sponsor",
+      "motion": "Mississippi Senate Bill 2114 (2026), a bill to make illegal entry into Mississippi a crime",
+      "note": "ACT: sponsor of Mississippi Senate Bill 2114 (2026), as printed in the text. Title as introduced: \"Immigration; criminalize illegal entry and require cooperation with federal authorities.\" The passage is from the final version. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3f203dec066c5cba3b40142930e0230dc46a2661a7581f68a11ff2e0fdff06f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MS Senate, Passage as Amended, 2024-04-10: yea (tally 38–14).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e98ec0b7d1ed4423c5cadaabfca04713f29fccf1a9e88951f0bcf118c013461",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-05-02: yea (tally 42–9).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55ce157610792a8d69e54d9d52b592d11175e19a8a0a0d7cd79cd028c75bfa61",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/3100-3199/SB3118IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-3118-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 3118 (2026): Income tax; implement pilot program authorizing credit for educational expenses, awarded by lottery system.",
+      "subjects": [
+        "give parents a tax credit for school costs, including private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f72da686bc36a09a3cdddd50afbc136fea84fa1a8ac3708da60e296df9680e1a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1200-1299/HB1229SG.pdf",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1229-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-05-01: yea (tally 35–13).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a5aeb249ee0ef334ba92f8837071c6dac5e22bef5c86190c9a5ea836f6a754a6",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/SB/2500-2599/SB2594SG.pdf",
+      "date": "2020-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2594-2020",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Passage, 2020-03-06: yea (tally 40–9).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1080,6 +1581,81 @@
       "found": 10,
       "at": "2026-11-05T23:52:51.755Z",
       "by": "identity-ms-2026-11-05"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Angela Burks Hill\" Mississippi state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Angela Burks Hill Senator Mississippi 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:32:12.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Angela Burks Hill\" Mississippi state senator oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://justfacts.votesmart.org/candidate/130344",
+        "blocked: https://ivoterguide.com/candidate/44732/race/7005/election/1024"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Angela Burks Hill\" Mississippi state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 0 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/44732/race/7005/election/1024 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44732/race/7005/election/1069 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44732/race/7005/election/716 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

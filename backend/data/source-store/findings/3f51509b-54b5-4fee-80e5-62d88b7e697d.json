@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:07:15.113Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d5c2e2aa38e719f81bd9a407fcc4e27287ef7b65ad0c62aaa539236c80660d25",
+          "sha256": "d5c2e2aa38e719f81bd9a407fcc4e27287ef7b65ad0c62aaa539236c80660d25"
+        }
       }
     },
     {
@@ -199,7 +203,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T20:50:49.825Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/588eb0fa904841df36b4aa0919aa5e0d361e03400d7d8aac2dc9535920bf0994",
+          "sha256": "588eb0fa904841df36b4aa0919aa5e0d361e03400d7d8aac2dc9535920bf0994"
+        }
       }
     },
     {
@@ -220,7 +228,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T20:50:49.825Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/588eb0fa904841df36b4aa0919aa5e0d361e03400d7d8aac2dc9535920bf0994",
+          "sha256": "588eb0fa904841df36b4aa0919aa5e0d361e03400d7d8aac2dc9535920bf0994"
+        }
       }
     },
     {
@@ -525,6 +537,875 @@
           "sha256": "abc26212fcdd2ced433b042efb2f17e7287787752032e5f4e6f1cba78f99f4e2"
         }
       }
+    },
+    {
+      "id": "9c805c38736c99a78d59ab45fce0f58b39f2eaabff1124c6d5e7332903dceba3",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1277",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-1277-2022",
+      "act": "nay",
+      "motion": "Floor: SB 1277 PN 1832, Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "PA Senate, Floor: SB 1277 PN 1832, Final Passage, 2022-06-29: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. 1832); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-1277-2022.txt",
+          "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
+        }
+      }
+    },
+    {
+      "id": "7cfb6b8b2a29772acf29fbe03e8be5fae582c77e5db490af6b978c7a4f6bfd58",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB442/2025",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-442-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 442 (2025). The bill lets people register on election day if they prove where they live. A driver's license works, but so does another approved document or a sworn statement from a registered neighbor, so photo ID is not required. The bill says: \"providing proof of residence ... By the written statement of an elector registered to\". Joined as a sponsor of Pennsylvania Senate Bill 953 (2023).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4eb631fb45c517f844645423bfa70454a8770753f6ca5ddf3c8cede860d31044",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/SB953/2023",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-953-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 442 (2025). The bill lets people register on election day if they prove where they live. A driver's license works, but so does another approved document or a sworn statement from a registered neighbor, so photo ID is not required. The bill says: \"providing proof of residence ... By the written statement of an elector registered to\". Joined as a sponsor of Pennsylvania Senate Bill 953 (2023).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6243eca171d51ba9fd9a038174a162f3bd6569777fb613cacec3b4bde13fc863",
+      "kind": "record",
+      "url": "https://www.senatorstevesantarsiero.com/?p=119472",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Every vote cast for Joe Biden was cast freely and fairly, whether in person or by mail. In each state the vote-counting process was transparent and undertaken pursuant to law. Local and state officials, both Republican and Democratic alike, have attested to those facts, and, as noted, the courts have agreed. Joe Biden won the election. Donald Trump has lost his bid for re-election; he seems incapable of accepting that fact.",
+      "act": "signed",
+      "motion": "Signed: joint statement of 16 Pennsylvania state senators and senators-elect on the Texas lawsuit, December 10, 2020",
+      "note": "Joint statement; every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:24:31.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e194c93226f9db37c24d2d828c967a74987044a2cbad50d7b3cd4377ebac8e96",
+      "kind": "own-words",
+      "url": "https://pasenate.com/senator-santarsiero-defends-integrity-of-pennsylvania-elections-calls-for-unity/",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "“There was nothing illegal about the votes that have elected Joe Biden to be the 46thPresident of the United States,” said Sen. Santarsiero. “There was nothing fraudulent or improper about the process here in Pennsylvania that delivered our 20 electoral votes to Joe Biden to make him the next President of the United States.”",
+      "note": "Speech on the floor of the state Senate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:24:31.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "328c6366101ce2ac67f12a0c5809fa969a12520137d49723dcf514209946a8dd",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-11-20",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "nay",
+      "motion": "Senate Floor: HB 321 PN 1404, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA Senate, Senate Floor: HB 321 PN 1404, FINAL PASSAGE, 2019-11-20: nay (tally 27–22); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "854cf7690e5d4ec6fa3176529f968be9359174f49ad9128b03108b7812198202",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=S&type=B&bn=279",
+      "date": "2016-06-15",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-279-2015",
+      "act": "nay",
+      "motion": "House Floor: SB 279 PN 1903, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: SB 279 PN 1903, FP, 2016-06-15: nay (tally 141–46); census gate: none.",
+      "subjects": [
+        "cancels the 2016 well-site standards for conventional oil and gas wells",
+        "council must plan to increase Pennsylvania grade crude oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:57:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-279-2015.amended.txt",
+          "sha256": "fe9b72c1fc1b3c0e2392af0280c54bba630247004403147239652587523d3300"
+        }
+      }
+    },
+    {
+      "id": "5ac7729ce414c9af3b7bae6807011d74590d1e46be631a654036689bc3d85129",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1557",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1557-2019",
+      "act": "nay",
+      "motion": "Senate Floor: HB 1557 PN 2193, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: HB 1557 PN 2193, FINAL PASSAGE, 2019-09-25: nay (tally 46–3); census gate: near-unanimous.",
+      "subjects": [
+        "removes the one-year cap on extensions that delay covering idle coal refuse areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1557-2019.introduced.txt",
+          "sha256": "4d696b8fc597f7d9174cf1098935f9885ae410ddf749f7e18efa9b174e7c9a59"
+        }
+      }
+    },
+    {
+      "id": "ecd4f79a47e80d253fcd6f097372d56035eb0761e50f5212676ef6132756d400",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1191, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1191, FINAL PASSAGE, 2019-09-25: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b0e419ac6e558ae191e0ad6d8ea0ea8c2571c2965f38f943a4f7b77d55b416e7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS, 2019-10-29: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b6eafee1adebedbcd00f260fb42cfb9c7486aba43a5a26ed29231901cb18ebcf",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2019-10-21",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "Senate Floor: SB 790 PN 1051, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1051, FINAL PASSAGE, 2019-10-21: nay (tally 26–23); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "2f064b39ef763a0e6bd63cbbcd94a1da819e8dc22eb390505967bbbad62083ea",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS, 2020-11-17: nay (tally 29–19); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "6a6749c23898a5bcdbe91b0c860af8dc26d61ab9317989be7fc55f11c409f61b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=800",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-800-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-800-2013 (LegiScan sponsor list): Further providing for well location restrictions..",
+      "subjects": [
+        "Bars wells at, and fracking or horizontal drilling within 2,500 feet of, community drinking water sources, with no waivers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:58:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-800-2013.introduced.txt",
+          "sha256": "e4d251dc21c2bd187cbdb7c1cf6a19865927b2b6f0beb39c62dc790edb081bdd"
+        }
+      }
+    },
+    {
+      "id": "47cb73c48f0e9168325c7f4c3ac2e11afc45c173aeb29a1500bbe69c6fb0269b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=801",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-801-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-801-2013 (LegiScan sponsor list): Further providing for definitions and for well location restrictions..",
+      "subjects": [
+        "Makes unconventional well operators record and publicly report their drilling waste"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:59:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-801-2013.introduced.txt",
+          "sha256": "8438fb67280b65bd7ce99e1acd05b0ac7a1c5986ef9a9bab012ecc5be16acfbe"
+        }
+      }
+    },
+    {
+      "id": "a4d4c32a5b40fc1c989a6f4c027cdf3ecf26271e1401cafd6f041d5fb5da34e2",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=950",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-950-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-950-2013 (LegiScan sponsor list): Providing for a moratorium on leasing lands owned and managed by the Department of Conservation and Natural Resources for the purposes of oil and natural gas development..",
+      "subjects": [
+        "Bans new oil and gas leases on all land owned and managed by the Department of Conservation and Natural Resources, with no end date"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:59:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-950-2013.introduced.txt",
+          "sha256": "868c1bbf82da465031c9f36f358ff463a44b5fed409d4d46cfc82af3d4677e33"
+        }
+      }
+    },
+    {
+      "id": "aea58d39daf009fe51f8ff9e71c92ed96d951388e172391e68951be07ea1249a",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=R&bn=106",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-106-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HR-106-2013 (LegiScan sponsor list): Memorializing the Congress of the United States to repeal the provision in the Federal Safe Drinking Water Act that exempts oil and gas industries from restrictions on hydraulic fracturing operations located near drinking water sources, and to require oil and gas industries to disclose all hydraulic fracturing chemicals and chemical constituents in the event of a medical emergency..",
+      "subjects": [
+        "Urges Congress to end the Safe Drinking Water Act exemption for fracking",
+        "Urges Congress to require disclosure of fracking chemicals in medical emergencies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:59:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-106-2013.introduced.txt",
+          "sha256": "c885819447312dd38e24ec0ef5e1004122b4b463b5d47da8c0a0231c08435cd5"
+        }
+      }
+    },
+    {
+      "id": "aab2ff8c863bce0718bf53bc86d8e718d35cdc6236f5110b3f2ff8d1e70a0b9d",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=R&bn=500",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-500-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HR-500-2013 (LegiScan sponsor list): Encouraging the Governor and the Secretary of Conservation and Natural Resources to prevent drilling operations in the Clarence Moore Lands and preserve the character of the Loyalsock State Forest..",
+      "subjects": [
+        "Urges the Governor and the conservation secretary to prevent drilling in a named part of a state forest"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-500-2013.introduced.txt",
+          "sha256": "10f1245e0f39fcfae00bb4f6af4e80954b8179cb25b7a7a6df4c9623ee629b1d"
+        }
+      }
+    },
+    {
+      "id": "c279db788fe41e40b544ebefc8eaa6e9d33d4e5c331d581857d33226282084ba",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=650",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-650-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-650-2021 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-650-2021.introduced.txt",
+          "sha256": "de4840dfe4fbc5b28370a629e2da39df02d1c2727cc745061ee866a48a45d068"
+        }
+      }
+    },
+    {
+      "id": "1a74e8643a6c54beb583d7f29c0668b6df22256fe883090043521152d21968f5",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=581",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-581-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-581-2023 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-581-2023.introduced.txt",
+          "sha256": "d129d41ccd9a49adf399b4870a2c1c3d8f7849d962672a58198c918d1fd4fe12"
+        }
+      }
+    },
+    {
+      "id": "7745874cfd5de527efcbee2fd377474a74f8d91e1a058290275a81bd73a85356",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb1083",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1083-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-1083-2025 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:51:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1083-2025.introduced.txt",
+          "sha256": "f0c6d65375430ec81bee7e65a808e203ea522b0fefbab8aee922a4f3aae017bc"
+        }
+      }
+    },
+    {
+      "id": "ec0062cb7edd19b0cd9cff5e392cf9c80408829fbc1aeb3d377478ef919ee30e",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/193088/20210920185252363_19-1392%20BRIEF%20OF%20AMICI%20CURIAE%20896%20STATE%20LEGISLATORS%20IN%20SUPPORT%20OF%20RESPONDENTS.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "For this reason too, this Court should reaffirm the right to pre-viability abortion established in Roe and repeatedly reaffirmed in Casey, Whole Woman’s Health, and June Medical.",
+      "act": "signed",
+      "motion": "Brief of 896 State Legislators supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name in the appendix of the brief. It asks the Court to affirm the judgment against Mississippi's 15-week ban.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec04e1a4d6a5b6c90487c3b3eb075fbb19bd50d073eab3e085e545a3b6e13728",
+      "kind": "record",
+      "url": "https://www.palegis.us/senate/roll-calls/summary?sessYr=2023&sessInd=0&rcNum=390",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Pennsylvania Senate Resolution 234 (2024), which urged the President \"to secure our border\" and encouraged the governor to support the actions of the governor of Texas",
+      "note": "ACT: voted No in the Senate on Pennsylvania Senate Resolution 234 (2024), 28 to 21. The text (https://www.palegis.us/legislation/bills/text/PDF/2023/0/SR0234/PN1354): \"urge the President of the United States to secure our border and provide the needed policies and resources to protect American citizens and communities throughout this country from the effects of illegal immigration […] encourage Governor Josh Shapiro to join with dozens of governors from across the country in support of Texas Governor Greg Abbott's actions to protect our citizens […] suspended new enrollments in Migrant Protection Protocols policy, also known as the \"remain in Mexico\"\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4c85bd07ffcb85484079c1ff4b57258d6101fa453ee204bf4e1ee3167710830",
+      "kind": "own-words",
+      "url": "https://www.senatorstevesantarsiero.com/category/climate/",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "passage": "I applaud the Delaware River Basin Commission (DRBC) on its historic vote today to protect our environment and public health by banning high-volume hydraulic fracturing. I will work to ensure this resolution is implemented here in Pennsylvania and is upheld in the courts.",
+      "note": "Their senate site statement on the DRBC fracking ban vote, as senator.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d78ae2241049a96b44ae3b34c933904fa21e98d396fdab5fcb955c9bafabbf92",
+          "sha256": "d78ae2241049a96b44ae3b34c933904fa21e98d396fdab5fcb955c9bafabbf92"
+        }
+      }
+    },
+    {
+      "id": "de458131646c2613fb51b75869f038887ca2ba14fe2cfcc9e0199671cb8eebc1",
+      "kind": "own-words",
+      "url": "https://www.senatorstevesantarsiero.com/category/climate/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“Methane emissions – especially those from oil and gas activities – are shown to have accelerated climate change significantly,”",
+      "note": "Their senate site, on regulating methane from oil and gas, as senator.",
+      "subjects": [
+        "methane",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d78ae2241049a96b44ae3b34c933904fa21e98d396fdab5fcb955c9bafabbf92",
+          "sha256": "d78ae2241049a96b44ae3b34c933904fa21e98d396fdab5fcb955c9bafabbf92"
+        }
+      }
+    },
+    {
+      "id": "48415bf0b8fb74a11a55d3cabab28b82e33827a272369a2a13631739e8b19f2d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-06-02",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "House Floor: SB 293 PN 988, FP",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA House, House Floor: SB 293 PN 988, FP, 2015-06-02: yea (tally 195–0).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30d56d82935eabacd4f35001798fc0109bc185a1c5aa81948d31d1d68236f0b6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb51",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-51-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 51 (2025): Providing for individual and group health care insurance coverage protections and for core health benefits; imposing penalties; and providing for applicability ",
+      "subjects": [
+        "require health plans for individuals and groups to cover basic benefits such as hospital care, maternity care and prescription drugs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45ad9f263f7f1abaa128e960ca05ca5387c9fe6fdbe1d0cd42374fa683b2e888",
+      "kind": "own-words",
+      "url": "https://www.senatorstevesantarsiero.com/tag/senator-maria-collett/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "While the ACA isn’t perfect, we want to ensure coverage for pre-existing conditions is protected and to make out-of-pocket costs and premiums more affordable.",
+      "note": "Quoted in a joint release as Senator-elect on SB 50 and SB 51, ACA protections.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7eb9d45c7faec718b29984b8c334ff1e303fe7e67fd1d09125347c7f18e478c3",
+      "kind": "own-words",
+      "url": "https://www.senatorstevesantarsiero.com/statement-senator-santarsiero-applauds-supreme-court-decision-on-obamacare/",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "passage": "Today’s Supreme Court decision in California v. Texas sends a clear message—stop attacking the Affordable Care Act.",
+      "note": "His press statement on the Supreme Court ACA ruling.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e03dbd7503450be40001d8d3f2cbab38718a1ebc4b5ea7676802a5efe798485a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb150",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-150-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 150 (2025): Further providing for title of the act, for findings and declaration of policy, for right to freedom from discrimination in employment, housing and public accom",
+      "subjects": [
+        "a bill to ban discrimination in Pennsylvania based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "80f18b64e7f71595f0ca71e95a407149cae23a32dd98e41b635b2ec50b9569e2",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/hb1686",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1686-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1686 (2013): Further providing for definitions; providing for same-sex marriages; and making a repeal.",
+      "subjects": [
+        "a bill to let same-sex couples marry in Pennsylvania"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5cea21707dcec7f07b0061fd87d704d664e69ee1eda980a5de5c9c42e0cc350e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=H&type=B&bn=752",
+      "date": "2015-05-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-752-2015",
+      "act": "yea",
+      "motion": "Floor: HB 752 PN 1473, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 752 PN 1473, FP, 2015-05-11: yea (tally 166–26).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, which are for families earning up to about $75,000 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32cf94bb0907015c2b5088583f0c7e375954833e93ecb30aeb8ab297e5639216",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=800",
+      "date": "2019-06-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-800-2019",
+      "act": "nay",
+      "motion": "Floor: HB 800 PN 1676, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: HB 800 PN 1676, FINAL PASSAGE, 2019-06-11: nay (tally 28–21).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, and raise the family income limit for them from $85"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "269703643c4f281c86de4fce25d50a5ce110ca5b608fd34118d406bb78abfe15",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=1216",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1216-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1216 (2020): In preliminary provisions, further providing for Keystone Exams and graduation requirements, for special provisions applicable to the Keystone Exams, graduation It passed the Senate 50 to 0.",
+      "subjects": [
+        "change the state's high school tests and graduation rules, along with other school laws"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9f94df0d5181160d47f8b4da4bdc9eadf0881e71db7cf75d4dd92e1c59a5407f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=931",
+      "date": "2021-12-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-931-2021",
+      "act": "yea",
+      "motion": "Floor: SB 931 PN 1196, Final Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: SB 931 PN 1196, Final Passage, 2021-12-14: yea (tally 41–8).",
+      "subjects": [
+        "stop counting pandemic aid as income for private school scholarships paid by donors who receive a state tax credit, which are for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9d4e74098eb3059fcea0aaef93b256914f5dd6b327912a809c9a08d32b26c45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb479",
+      "date": "2023-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-479-2023",
+      "act": "nay",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, FINAL PASSAGE, 2023-06-29: nay (tally 29–21).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school and whose family earn"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -620,6 +1501,105 @@
       "found": 8,
       "at": "2026-10-30T20:50:49.825Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472",
+        "opened by script: https://pasenate.com/senator-santarsiero-defends-integrity-of-pennsylvania-elections-calls-for-unity/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472",
+        "opened by script: https://pasenate.com/senator-santarsiero-defends-integrity-of-pennsylvania-elections-calls-for-unity/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:24:18.447Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472",
+        "opened by script: https://pasenate.com/senator-santarsiero-defends-integrity-of-pennsylvania-elections-calls-for-unity/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:24:31.737Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steven Santarsiero\" Pennsylvania state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steven Santarsiero\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://legiscan.com/PA/sponsors/SB581/2023"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steven Santarsiero\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

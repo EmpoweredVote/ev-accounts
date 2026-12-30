@@ -1,0 +1,130 @@
+{
+  "id": "GU-B-291-2022",
+  "scope": "state:gu",
+  "title": "Bill 291-36 (LS) (2022): Guam Heartbeat Act of 2022 [text here: two clauses of the bill as passed]",
+  "urls": [
+    "https://archives.guamlegislature.gov/36th_Guam_Legislature/Voting_Records_36th/ABill%20No.%20291-36%20(LS)%20PASSED.pdf"
+  ],
+  "version": "other",
+  "operative_text": "Except as provided in § 91B105 relative to a medical emergency, a physician may not knowingly perform or induce an abortion on a pregnant woman if the physician detected a fetal heartbeat for the unborn child as required in §91B103 as required by this Chapter or failed to perform a test to detect a fetal heartbeat. [...] Section 91B104 does not apply if a physician believes a medical emergency exists, whereby the physician believes that absent performing or inducing an abortion, a pregnant woman may lose her life or her health would be severely impaired.",
+  "sponsors": [
+    {
+      "name": "Telena Cruz Nelson",
+      "role": "prime",
+      "version": "introducers printed on the bill"
+    },
+    {
+      "name": "Christopher M. Duenas",
+      "role": "co",
+      "version": "introducers printed on the bill"
+    },
+    {
+      "name": "Amanda L. Shelton",
+      "role": "co",
+      "version": "introducers printed on the bill"
+    },
+    {
+      "name": "V. Anthony Ada",
+      "role": "co",
+      "version": "introducers printed on the bill"
+    },
+    {
+      "name": "Frank Blas Jr.",
+      "role": "co",
+      "version": "introducers printed on the bill"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2022-12-16",
+      "body": "Guam Legislature",
+      "motion": "passage",
+      "kind": "roll-call",
+      "yes": 8,
+      "no": 7,
+      "absent": 0,
+      "note": "Read from a scanned page by eye; the names add up to the printed totals. politician_id is set only for people this step used.",
+      "members": [
+        {
+          "name": "Ada",
+          "vote": "yea"
+        },
+        {
+          "name": "Blas Jr.",
+          "vote": "yea"
+        },
+        {
+          "name": "Brown",
+          "vote": "yea"
+        },
+        {
+          "name": "Dueñas",
+          "vote": "yea"
+        },
+        {
+          "name": "Moylan",
+          "politician_id": "2871900f-ebd6-4171-8800-a0f2acb9cde0",
+          "vote": "yea"
+        },
+        {
+          "name": "Nelson",
+          "vote": "yea"
+        },
+        {
+          "name": "Shelton",
+          "vote": "yea"
+        },
+        {
+          "name": "Taitague",
+          "vote": "yea"
+        },
+        {
+          "name": "Barnes",
+          "vote": "nay"
+        },
+        {
+          "name": "Perez",
+          "vote": "nay"
+        },
+        {
+          "name": "Ridgell",
+          "vote": "nay"
+        },
+        {
+          "name": "San Agustin",
+          "vote": "nay"
+        },
+        {
+          "name": "J. Terlaje",
+          "vote": "nay"
+        },
+        {
+          "name": "T. Terlaje",
+          "vote": "nay"
+        },
+        {
+          "name": "Torres",
+          "vote": "nay"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+    "fetched_at": "2026-12-27T13:37:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "step34/src/gu-pass.pdf",
+      "sha256": "2004ef3c8b3738439d16bdcafd8e2494d864abe0c5e241606363b4574ecaf407"
+    }
+  }
+}

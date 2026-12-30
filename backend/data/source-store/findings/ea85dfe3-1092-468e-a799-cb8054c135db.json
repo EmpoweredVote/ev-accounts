@@ -24,26 +24,139 @@
       }
     },
     {
-      "id": "ff005d59e1d65dcb7ab08053fd501724884dbf249d235f72475f76e4d4ee1b92",
+      "id": "d2a55887efa9c28173314503e0e6359d4c9de071c333fbe92ef71a9cdc30633c",
+      "kind": "own-words",
+      "url": "https://www.sco.ca.gov/eo_pressrel_27432.html",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "passage": "We cannot in good conscience sit idle to such action and allow the President, or any individual acting under direction of the President, to flout California laws and legal systems to commandeer oil pipelines and facilities",
+      "note": "Release on the federal order to restart the Sable offshore oil operation. About who decides, state or federal, more than about drilling.",
+      "subjects": [
+        "restarting offshore oil operations in California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/75a15dfed4b91094e49fabc89395d1ef90a8d27cd4e2a700014cd125c6ba5785",
+          "sha256": "75a15dfed4b91094e49fabc89395d1ef90a8d27cd4e2a700014cd125c6ba5785"
+        }
+      }
+    },
+    {
+      "id": "6576f735d4004d0dbc84276b69a9f1dc9c1775ea9c821c91569866d6df9ea0db",
+      "kind": "own-words",
+      "url": "https://vigarchive.sos.ca.gov/2022/general/candidates/controller-candidate-statements.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As Controller, I will ensure our tax dollars address the homelessness crisis, protect our environment, and provide access to healthcare and reproductive freedom.",
+      "note": "Her candidate statement in the 2022 California voter guide for Controller.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/372fbb9bc3b7ad27ae759ca82e53a1ab1b728b8d94116010d9da07b8479e891a",
+          "sha256": "372fbb9bc3b7ad27ae759ca82e53a1ab1b728b8d94116010d9da07b8479e891a"
+        }
+      }
+    },
+    {
+      "id": "c9c7757f709f25cf6728bdf4e153f254708e7f042e9cb5296e8615cd2be56a87",
       "kind": "record",
-      "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-supervisors-approve-restrictions-on-ammunition/",
-      "date": "2013-03-05",
+      "url": "https://webapi.legistar.com/v1/sfgov/matters/26390/sponsors",
+      "date": "2013-01-15",
       "date_precision": "day",
       "act": "sponsor",
-      "motion": "San Francisco ordinances on ammunition: ban on possessing certain hollow-point bullets, and notice to police of purchases of 500+ rounds (co-sponsored with the mayor)",
+      "motion": "as a San Francisco supervisor, sponsor of file 130039 (Ordinance 37-13, passed 2013), which requires firearms dealers to report a sale of 500 or more rounds of ammunition to the Chief of Police.",
       "local_record": true,
-      "note": "A news story reports she co-sponsored two city ordinances limiting certain ammunition; the board gave them unanimous initial approval, with final approval due the next week. Ordinance numbers not confirmed.",
+      "note": "as a San Francisco supervisor, sponsor of file 130039 (Ordinance 37-13, passed 2013), which requires firearms dealers to report a sale of 500 or more rounds of ammunition to the Chief of Police. The official record says: \"MatterSponsorName\":\"Malia Cohen\"",
       "subjects": [
-        "limits on ammunition sales and possession",
-        "local gun ordinance"
+        "ammunition"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T01:27:26.617Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10f0a19a536882ee9d63bf13fc9ab2a98cfd0a3a13661af9d0c360ddd33f489f",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/sfgov/matters/26391/sponsors",
+      "date": "2013-01-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a San Francisco supervisor, sponsor of file 130040 (Ordinance 38-13, passed 2013), which bans having or selling certain ammunition, including Black Talon ammunition.",
+      "local_record": true,
+      "note": "as a San Francisco supervisor, sponsor of file 130040 (Ordinance 38-13, passed 2013), which bans having or selling certain ammunition, including Black Talon ammunition. The official record says: \"MatterSponsorName\":\"Malia Cohen\"",
+      "subjects": [
+        "ammunition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5bc99f3a70b0ef4d13221c064de7b8619eb9f4bcd3214c6a48f0d4273b3602f9",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/sfgov/matters/26932/sponsors",
+      "date": "2013-06-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as a San Francisco supervisor, sponsor of file 130585 (Ordinance 249-13, passed 2013), \"Ordinance amending the Police Code to ban the possession of large capacity magazines for firearm ammunition\", with rules on lost or stolen guns and ammunition sales.",
+      "local_record": true,
+      "note": "as a San Francisco supervisor, sponsor of file 130585 (Ordinance 249-13, passed 2013), \"Ordinance amending the Police Code to ban the possession of large capacity magazines for firearm ammunition\", with rules on lost or stolen guns and ammunition sales. The official record says: \"MatterSponsorName\":\"Malia Cohen\"",
+      "subjects": [
+        "large magazines",
+        "ammunition",
+        "lost or stolen guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be36026fd534fa1506aaa1e31b6ff339257b94905a6dff0a606cbaa62ecbd3c5",
+      "kind": "own-words",
+      "url": "https://sfgov.legistar.com/LegislationDetail.aspx?ID=2990488&GUID=3874B564-EFEE-421C-9BCF-6E4CA1DEBEEE",
+      "date": "2017-03-21",
+      "date_precision": "day",
+      "passage": "Resolution supporting California State Senate Bill 562, authored by Senators Lara and Atkins, the Californians for a Healthy California Act, that would establish a comprehensive universal single-payer health care coverage program",
+      "note": "ACT: co-sponsor of resolution 170304, as listed on the page of the San Francisco Board of Supervisors, a member of that board then",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 29",
+        "fetched_at": "2026-12-30T13:39:14Z",
+        "method": "curl"
       }
     }
   ],
@@ -100,6 +213,203 @@
       "found": 2,
       "at": "2026-11-13T01:27:26.617Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Malia Cohen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Malia Cohen statement January 6 2021 Capitol Biden president-elect certified (no relevant results; no pages opened)",
+        "search: Malia Cohen California 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Malia Cohen \"2020 election\" interview OR debate",
+        "search: \"Malia Cohen\" Board of Equalization January 6 2021 Capitol statement Trump",
+        "search: Malia Cohen controller candidate 2022 voters election integrity 2020 Trump election statement",
+        "no page opened; nothing found to open (results were about her 2022 controller race and finances)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Malia Cohen California Controller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sco.ca.gov/eo_pressrel_27017.html"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Malia Cohen\" California Controller asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Malia Cohen\" California Controller oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Malia Cohen\" California Controller campaign website issues abortion life reproductive rights; \"Malia Cohen\" California Controller candidate questionnaire voter guide answers abortion exceptions weeks; \"Malia Cohen\" California Controller abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 11 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 13 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Malia Cohen\" California Controller official campaign website issues priorities",
+        "search: \"Malia Cohen\" California Controller candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Malia Cohen\" California Controller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://MaliaCohenForCA.com",
+        "https://maliacohen.us",
+        "https://sco.ca.gov/eo_about_bio.html",
+        "https://www.sco.ca.gov/eo_environment_energy_transportation.html",
+        "https://www.sco.ca.gov/eo_health_and_science.html",
+        "https://sco.ca.gov/Files-EO/SCO_Strategic_Plan_FY2024-2026.pdf",
+        "https://sco.ca.gov/eo_about_transparency.html",
+        "https://www.sco.ca.gov/eo_pressrel_27274.html",
+        "https://growsf.org/voter-guide/questionnaires/june-2026/malia-cohen/",
+        "https://growsf.org/voter-guide/questionnaires/nov-2022/malia-cohen/",
+        "https://calmatters.org/california-voter-guide-2022/controller/malia-cohen/",
+        "https://calmatters.org/california-voter-guide-2026/controller/",
+        "https://voterguide.sos.ca.gov/candidates/controller-candidate-statements.htm",
+        "https://vigarchive.sos.ca.gov/2026/primary/candidates/controller-candidate-statements.htm",
+        "https://vigarchive.sos.ca.gov/2022/general/candidates/controller-candidate-statements.htm",
+        "https://laist.com/news/politics/voter-guides/2026-election-california-primary-california-controller-candidates",
+        "https://www.sco.ca.gov/index.html",
+        "https://maliacohenforca.com/",
+        "https://maliacohenforca.com/about",
+        "https://maliacohenforca.com/issues"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 3,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Malia Cohen\" California Controller candidate questionnaire library book bans: finished",
+        "12 pages listed, 6 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "ff005d59e1d65dcb7ab08053fd501724884dbf249d235f72475f76e4d4ee1b92",
+        "kind": "record",
+        "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-supervisors-approve-restrictions-on-ammunition/",
+        "date": "2013-03-05",
+        "date_precision": "day",
+        "act": "sponsor",
+        "motion": "San Francisco ordinances on ammunition: ban on possessing certain hollow-point bullets, and notice to police of purchases of 500+ rounds (co-sponsored with the mayor)",
+        "local_record": true,
+        "note": "A news story reports she co-sponsored two city ordinances limiting certain ammunition; the board gave them unanimous initial approval, with final approval due the next week. Ordinance numbers not confirmed.",
+        "subjects": [
+          "limits on ammunition sales and possession",
+          "local gun ordinance"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T01:27:26.617Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: a reporter's account of a local act, not the person's own words or an official record. Replaced by the city's own legislative records (files 130039, 130040, 130585).",
+      "at": "2026-12-27T15:01:04Z"
     }
   ]
 }

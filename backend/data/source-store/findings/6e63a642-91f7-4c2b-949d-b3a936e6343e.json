@@ -1,0 +1,190 @@
+{
+  "politician_id": "6e63a642-91f7-4c2b-949d-b3a936e6343e",
+  "findings": [
+    {
+      "id": "0900bb37ce263a5ef8e2e98b2e966acd2fe8f1c45255e04a85b78ad63c9401bf",
+      "kind": "own-words",
+      "url": "https://www.liz4ab.com/about",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Councilor Breadon strongly believes that Boston must continue to lead by protecting immigrants, advancing racial and economic justice, investing in public education, by treating housing as a human right, and by standing firmly for LGBTQ+ equality, reproductive freedom, and the dignity of all people.",
+      "note": "Text of her campaign site (third person), general statement on reproductive freedom",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e1e03e5018b5f6e5a61cd2e88142258432aad4d1bd0157134dec47f17037e92a",
+          "sha256": "e1e03e5018b5f6e5a61cd2e88142258432aad4d1bd0157134dec47f17037e92a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Boston city council Michelle Wu \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Liz Breadon\" Boston Massachusetts asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Liz Breadon\" Boston Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Liz Breadon\" Boston City Councillor Massachusetts campaign website issues abortion life reproductive rights; \"Liz Breadon\" Boston City Councillor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Liz Breadon\" Boston City Councillor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Liz Breadon City Councillor City of Boston Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:20:05.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Liz Breadon\" Boston Massachusetts oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Liz Breadon\" Boston Massachusetts candidate questionnaire library book bans: finished",
+        "3 pages listed, 2 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Liz Breadon Boston Massachusetts city councillor candidate questionnaire health care insurance\": finished",
+        "16 pages listed, 15 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:28:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -30,7 +30,389 @@
           "sha256": "541d477ef09b83d6555700233abc760ce80a58d9602aff90b0ac2befb0f6afdd"
         }
       }
+    },
+    {
+      "id": "bd4633fad2e219aa1964a395c5b815e9d806fc07a5d2d7b95dae012d33724071",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1468&year=2016&code=R",
+      "date": "2016-04-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1468-2016",
+      "act": "nay",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: nay on MO-HB-1468-2016, 2016-04-26. HB1468 (2016 Regular Session): Allows any person to carry a concealed firearm anywhere that isn't expressly prohibited by law Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d00cd9cf3513e09fc258966d97ff489d3ae39419386c921caa95f79bb980f013",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2057&year=2016&code=R",
+      "date": "2016-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2057-2016",
+      "act": "nay",
+      "motion": "floor vote, MO House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Missouri House: nay on MO-HB-2057-2016, 2016-04-25. HB2057 (2016 Regular Session): Specifies that except for credit card fees incurred no additional fee beyond $100 may be charged to process concealed carry permits and allows military members extra tim Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07fd94da6839a3994607cdc2a3e79741ef4412f588cbc30a4ea0c4681dd124b7",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "nay",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: nay (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "8ce59cbe61f127ea185eb130e398ae8280ecb5e171e299c7c9349b2106566abb",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "nay",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: nay (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76b035d751d5cc69ef2ccd139b2d41be20cc924bb6c5e23f254f8c194e41fd73",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB194&year=2017&code=R",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-194-2017",
+      "act": "nay",
+      "motion": "House: HB 194 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 194 HBs FOR THIRD READING, 2017-04-24: nay (tally 117–40); census gate: none.",
+      "subjects": [
+        "abortion clinic inspections, fetal tissue and consent rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29928431fd9cfdce9f56c014b28d65cabe8ab2f0cd79924817bae244d01d61d0",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-04-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "House: HB 2381 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, House: HB 2381 HBs FOR THIRD READING, 2016-04-11: yea (tally 148–4); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "1b3aad3754a94829a67eaeefdc0cb8c6866fccf750e0f8ba6064b92a306e7792",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Truly agreed to and finally passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, Truly agreed to and finally passed, 2016-05-11: yea (tally 137–11); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "2a6490d18a6a8eaf5517085685ac21ec6dd8f1bb6c16e89d27b2d67415571840",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "House adopts the Senate substitute",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, House adopts the Senate substitute, 2016-05-11: yea (tally 136–11); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "4c25012137191fc05dfabf42d64173203e3ce8c702448fba1638a53a6186a879",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR15&year=2015&code=R",
+      "date": "2015-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-15-2015",
+      "act": "nay",
+      "motion": "HCR 15 HCRs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO House, HCR 15 HCRs FOR THIRD READING, 2015-02-17: nay (tally 125–25); census gate: none.",
+      "subjects": [
+        "Asks the president to support and facilitate permits for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:15:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HCR-15-2015.introduced.txt",
+          "sha256": "87592f157444a0c1587cb862bee47d128a2a15e90256bcfc4dc951b42e58011e"
+        }
+      }
+    },
+    {
+      "id": "7f0f37896a497ed67d88ae6f39f160d14bd7bf57d71d9094a03a3bb67d46af3b",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2100&year=2018&code=R",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2100-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2100 (2018): Modifies provisions relating to complaints filed with the Missouri Commission on Human Rights regarding discrimination based upon a person's sexual orientation ",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: City of St. Louis Missouri \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" aldermen mayor Spencer Megan Green"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Butler\" St. Louis Missouri asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Michael Butler\" St. Louis Missouri guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Butler\" St. Louis Recorder of Deeds Missouri campaign website issues abortion life reproductive rights; \"Michael Butler\" St. Louis Recorder of Deeds Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Butler\" St. Louis Recorder of Deeds Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Michael Butler Recorder of Deeds City of St. Louis Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:24:58.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Butler\" St. Louis Missouri oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Butler\" St. Louis Missouri candidate questionnaire library book bans: finished",
+        "6 pages listed, 0 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Michael Butler St. Louis Missouri recorder of deeds candidate questionnaire health care insurance\": finished",
+        "17 pages listed, 9 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:28:46Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
 }

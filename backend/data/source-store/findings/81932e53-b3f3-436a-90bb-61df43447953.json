@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:12:43.623Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba",
+          "sha256": "d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba"
+        }
       }
     },
     {
@@ -38,7 +42,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:12:43.623Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba",
+          "sha256": "d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba"
+        }
       }
     },
     {
@@ -102,7 +110,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba",
+          "sha256": "d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba"
+        }
       }
     },
     {
@@ -253,6 +265,328 @@
           "sha256": "aec24880eb60a1cd8426dd2df4725f2ab3d34a596d3b9e887d080e4018887f72"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "c41ddd960dbe183f95d0b74bcfc960b288357d63d8ef6e59ac00d036d0451f6f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4198",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4198-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-10, sponsor list on file",
+      "note": "co sponsor of TX-HB-4198-2025 (introduced 2025-03-10, sponsor list on file): HB 4198 (2025-2026 Texas Regular Session): Relating to the standards for a school district's library collection development policies; providing a civil penalty.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:42.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4198-2025",
+          "sha256": "eda8e15c12bbba1b192241389412549f1bebfe932f62c324b8a05d4e2bfb78e4"
+        }
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3c2523a89d814ab9d8d098c87fbadb0a013c9883f06dfdda3883b5388f70e6ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-7-S1-2025 (LegiScan sponsor list): Relating to prohibitions on the manufacture and provision of abortion-inducing drugs, including the jurisdiction of and effect of certain judgments by courts within and outside this state with respect to the manufacture and provision of those drugs, and to protections from certain counteractions under the laws of other states and jurisdictions; authorizing qui tam actions..",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0c4c450fff9781dad28480aa611f102abd927ea2a6f04cbf4184d86a070f8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "fe936b7fd7d1dbe5e8ac08af807424423590640e51b1f9da2b4f0d8c0c6ab6ee",
+      "kind": "own-words",
+      "url": "https://whartonfortexas.com/#:~:text=Regain%20the%20sovereignty%20of%20Texas%20by",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Regain the sovereignty of Texas by controlling our borders.",
+      "note": "Own campaign site list of priorities",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba",
+          "sha256": "d367759876d0629a1b9b9cad9be743daea555eefbd5f25e9ec3985386f55d7ba"
+        }
+      }
+    },
+    {
+      "id": "618994f6bbaf22fb0a0b46f24433ea9cd46c42b6af7055bf1003c0095bd42fc6",
+      "kind": "own-words",
+      "url": "https://whartonfortexas.com/release-state-representative-trey-wharton-announces-reelection-campaign-for-texas-house/",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "passage": "Over $3 billion for border security, along with legislation empowering law enforcement to crack down on illegal immigration and human trafficking.",
+      "note": "ACT: own campaign site release listing measures he supported in the 89th session",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ad3fd5dedfc2ffdd30c3170d3ae40a2e4b1bf4dd5903babf48386b71314f7488",
+          "sha256": "ad3fd5dedfc2ffdd30c3170d3ae40a2e4b1bf4dd5903babf48386b71314f7488"
+        }
+      }
+    },
+    {
+      "id": "25293fa24b3ce7d18f2bd8be64857695f099056bd841edf00856a29445e1f523",
+      "kind": "own-words",
+      "url": "https://whartonfortexas.com/release-state-representative-trey-wharton-announces-reelection-campaign-for-texas-house/",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "passage": "From historic property tax relief to major investments in our schools, water infrastructure, and border security, we advanced a conservative agenda that puts Texans first.",
+      "note": "Own reelection announcement quoting him on session results incl. border security",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ad3fd5dedfc2ffdd30c3170d3ae40a2e4b1bf4dd5903babf48386b71314f7488",
+          "sha256": "ad3fd5dedfc2ffdd30c3170d3ae40a2e4b1bf4dd5903babf48386b71314f7488"
+        }
+      }
+    },
+    {
+      "id": "882bc37bf7eb2d7a3112f03374112ec02d8ee973bca26c8af8b1d3caf1f7d099",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/state/in-their-own-words-runoff-candidates-on-solutions-for-border-crisis/",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "I stand with Governor Abbott in using any and all available state assets and personnel to repel this invasion. We must immediately deport illegals who cross into Texas under state authority, long before they ever have the chance to disappear into the American heartland.",
+      "note": "Own written answer to a news site that asked candidates what more the state should do at the border. Read on the page opened with Chris on 2026-12-27.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security pages opened with Chris Andrews (steps 30 and 33)",
+        "fetched_at": "2026-12-27T14:52:26.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/9098d27873da7dc8b8a16bda90bbdb1b696cc2aee3fc345845e01ee926de961d",
+          "sha256": "9098d27873da7dc8b8a16bda90bbdb1b696cc2aee3fc345845e01ee926de961d"
+        }
+      }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -319,6 +653,123 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Trey Wharton\" Texas state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Trey Wharton\" Texas state representative campaign website issues abortion life reproductive rights; \"Trey Wharton\" Texas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Trey Wharton\" Texas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Trey Wharton Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:44:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 9 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Trey Wharton\" Texas state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages opened together with Chris Andrews in a visible browser, 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:52:26.000Z",
+      "by": "border-security pages opened with Chris Andrews (steps 30 and 33)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Trey Wharton\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/78088/race/94/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78088/race/94/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78088/race/21548/election/1192 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78088/race/32387/election/1471 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Trey Wharton of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Trey Wharton Texas house of representatives official website issues health care\": finished",
+        "20 pages listed, 8 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:10:18Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -235,6 +235,100 @@
           "sha256": "2508f8d504ffef2135bd62ad653531d1a771dc248b2048eb830dbcc74d638bef"
         }
       }
+    },
+    {
+      "id": "c62353dff9b2489932b381f6321ab8e11860f3c7d0106245cc104ab07653e195",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "yea",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2024-02-12: yea (tally 63–7); census gate: none.",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "479b5357592cca92314dcd3f7d2d2f9b2d9e048baf307c13500cb1d452fc37d6",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HCR-6008-2024 (Open States sponsor list): Opposing an initiated measure to place the right to an abortion in the Constitution of South Dakota..",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "227794c8cd67a52b53c8b4ae969cabbd91d45b14667a0f1d33b501a9ba65237b",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/264175.pdf",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "the Legislature recognizes the need to protect our national border and mitigate the impact of the crisis at the United States' southern border",
+      "act": "sponsor",
+      "motion": "South Dakota House Concurrent Resolution 6010 (2024), which recognized \"the need to protect our national border\"",
+      "note": "ACT: sponsor of South Dakota House Concurrent Resolution 6010 (2024), as listed on https://sdlegislature.gov/Session/Bill/25303 Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ccd9da660572efc95cd33dd5e5908df94fb397f12169cf33f09f6bab4a9ca71",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/24817",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1197-2024",
+      "act": "yea",
+      "motion": "House Do Pass",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "SD House, House Do Pass, 2024-02-06: yea (tally 67–0); census gate: near-unanimous.",
+      "subjects": [
+        "HB 1197 (2024 South Dakota Regular Session): require the publication of measures taken to restrict the access of obscene"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -265,6 +359,125 @@
       "found": 0,
       "at": "2026-11-17T22:58:27.119Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tony Venhuizen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tony Venhuizen South Dakota 2020 election Biden Trump fraud statement",
+        "search: Venhuizen Noem 2020 election South Dakota election integrity Biden",
+        "search: Venhuizen legislator Sioux Falls 2020 election audit OR election integrity OR Biden",
+        "opened: https://politicalwire.com/2020/12/08/noem-appears-to-acknowledge-biden-as-president/ (does not mention him)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.054Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tony Venhuizen\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Tony Venhuizen\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Tony Venhuizen\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tony Venhuizen\" South Dakota Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tony Venhuizen\" South Dakota Lieutenant Governor campaign website issues abortion life reproductive rights; \"Tony Venhuizen\" South Dakota Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Tony Venhuizen\" South Dakota Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 5 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tony Venhuizen\" South Dakota Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tony Venhuizen\" South Dakota Lieutenant Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Tony Venhuizen of South Dakota Lieutenant Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Tony Venhuizen South Dakota Lieutenant Governor official website issues health care\": finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:04:17Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

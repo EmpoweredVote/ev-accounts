@@ -569,6 +569,481 @@
         "fetched_at": "2026-11-01T02:26:55.142Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "424068479e921e5c1b3b262e12d2c30d4c8db67abcb40763857c9faa9f8b427f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3598",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3598-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2025-01-16, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-3598-2025 (filed 2025-01-16, petitioner list printed on the bill): H 3598 (2025-2026 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-H3598-2025",
+          "sha256": "0d3bb75a0d8d984614ab6059f98e96b24dc4fcbfcc27be6c7525f693d781c7d0"
+        }
+      }
+    },
+    {
+      "id": "65d559b3a7f15f45de78ccf5637805c9649afd6b623c8e92f609d7f97f6e6f18",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4005",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4005-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-14, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4005-2023 (filed 2023-06-14, petitioner list printed on the bill): H 4005 (2023-2024 Massachusetts Regular Session): Ensuring freedom to read in the Commonwealth.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4005-2023.introduced.txt",
+          "sha256": "a88ea758e26d43f853063a5094b229175c4121097d6490fe02a23cf1aac90f7e"
+        }
+      }
+    },
+    {
+      "id": "7e4b305aff4b7a6e8e3de4af72c7aa01354e5be9f894430dba22e12dab687249",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4229",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4229-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-12-04, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4229-2023 (filed 2023-12-04, petitioner list printed on the bill): H 4229 (2023-2024 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4229-2023.introduced.txt",
+          "sha256": "2853d3ac64e5c2112e170d5464387a104d3310ac357faaabb38b7300f09bd584"
+        }
+      }
+    },
+    {
+      "id": "a4e04d7843fb7eca6f7328cfe247b9bcea941c50054528a5e0e6692219c50b96",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S2528",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2528-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-30, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2528-2023 (filed 2023-06-30, petitioner list printed on the bill): S 2528 (2023-2024 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.250Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-S-2528-2023.introduced.txt",
+          "sha256": "bc8b1723a7cc80149f709b32d8f48866fb405115f8d68cdc8ee31edb538b6fa4"
+        }
+      }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.612Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4050b23515653c57f2c127887f52344dd758108a21d5c66ab03c570c57a550f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3594",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-H-3594-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d538c016862c67e1803b679135e1856d34dacaf7f35212e1cb1978a6b5b874f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H592.pdf",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-592-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 592 (2017): An Act restoring affordable health connector coverage",
+      "subjects": [
+        "give people with low incomes a plan with no premium, and limit premiums for others who get state help"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbee145c55d1abc488d8021d9603093e8b8a93ea40aa656752c6c17fee3e0fc4",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H2987.pdf",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2987-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 2987 (2017): An Act establishing improved Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2d5fc69189d1c5ba2da5b611d41aef5b0c81e8520bb566ae243693c3d1d1e623",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H1194.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1194-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1194 (2019): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddcd7d362b68b8c0807fb573cfcd15182fac46b77957b0fd97ee98f8d8c0af1b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H1267.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1267-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1267 (2021): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "743c737f9c8a341c2591b8cde71e2d41f8d9d6e96f2ae224090a7f61e1e3f93a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H1239.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1239-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1239 (2023): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b7053179514bf747b479df1b83de6feeca3ffbe1aa9bb2e1130600f1883f4dc8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H1186.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1186-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1186 (2023): An Act expanding affordable coverage through ConnectorCare",
+      "subjects": [
+        "test, for five years, state help with premiums for people who earn up to five times the poverty level"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8979f2f63a95d937ee7e0e8e92ad45c036000a7a052684c70784cc85a80d1ef",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H1405.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1405-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1405 (2025): An Act establishing Medicare for All in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f792a0392fec0f1e947b664a9d1d630a8c756cdd6b6230865e02806849e4cec0",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/HD3448.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-3448-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HD 3448 (2019): An Act establishing a special commission to study the implementation of single payer health care in the Commonwealth",
+      "subjects": [
+        "set up a commission to study single-payer health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "98060e163079d17677d9dc996f3f74f9997bfd0d5e093c7e79d3f4ceb78ce25f",
+      "kind": "own-words",
+      "url": "https://www.davidlinsky.org/social-justice",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "He is incredibly proud of his role in leading the fight for the passage of marriage equality in 2003 and 2004, making Massachusetts the first in the nation to legalize equal marriage. He continues to be an advocate for equal rights regardless of race, religion, gender, sexual orientation, or disability across all of his work in the Legislature.",
+      "note": "Proud of leading fight for marriage equality",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 39",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -653,6 +1128,128 @@
       "found": 1,
       "at": "2026-11-01T02:26:55.142Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Massachusetts voter ID ballot question 2026 legislators statement",
+        "search: Massachusetts state representative candidate questionnaire voter ID Vote411",
+        "search: Massachusetts Legislature Election Laws Committee hearing voter ID bill testimony",
+        "search: Massachusetts state senator SAVE Act proof of citizenship statement Spilka OR Finegold OR Edwards",
+        "search: Massachusetts Republican legislators voter ID Tarr Ayers Tarsky Kilcoyne Donaghue",
+        "search: Massachusetts House Speaker Mariano voter ID comments",
+        "search: Massachusetts voter ID initiative petition 2026 Republicans signatures legislators",
+        "search: Massachusetts mail-in voting ID number Legislature VOTES Act Galvin legislators",
+        "search: Massachusetts House debate amendment voter ID roll call Republicans",
+        "search: Massachusetts lawmakers SAVE America Act oppose state legislators letter",
+        "search: Massachusetts candidate debate voter ID photo ID polls state senate race",
+        "search: Massachusetts League of Women Voters voter guide state representative voter ID answer",
+        "search: Ternullo condemns Michael Day vote against voter ID amendment 1587",
+        "search: Massachusetts politicians decry SAVE America Act voter ID February 2026",
+        "search: Jeff Roy Franklin Observer debate in print voter ID Question",
+        "search: House rejects voter ID amendment Lombardo budget 27-131 State House News",
+        "search: voter ID Massachusetts state rep op-ed OR newsletter OR my position Democrat representative",
+        "search: GOP push to require voter ID fizzles out Massachusetts",
+        "search: Massachusetts Senate budget amendment voter ID Senate vote Dooner OR Cronin OR Rodrigues OR Moore",
+        "search: Massachusetts Republican candidate state rep 2024 campaign website election integrity voter ID Question 5",
+        "search: Massachusetts voter ID ballot question 2026 legislators say",
+        "search: Massachusetts Joint Committee on Election Laws hearing voter ID bill testimony",
+        "search: Massachusetts House debate voter ID amendment Mariano Michlewitz",
+        "search: Massachusetts SAVE Act proof of citizenship Galvin Spilka Mariano statement",
+        "search: Massachusetts Senate Republicans voter ID Tarr Tarsky Dooner bill",
+        "search: Massachusetts voter ID initiative petition 2026 ballot Legislature Democrats respond",
+        "search: Massachusetts mail-in ballot ID number bill legislators",
+        "search: State House News Service voter ID Massachusetts Republicans amendment rejected",
+        "search: malegislature.gov voter identification bill H. S. photo ID polls",
+        "search: Massachusetts lawmakers SAVE America Act oppose Trump executive order elections citizenship",
+        "search: Massachusetts voter ID Question 2026 Keenan Cronin Rodrigues Michlewitz op-ed",
+        "search: Massachusetts voter ID poll lawmakers Ayers Cahill Ouellette Hamilton Reid",
+        "search: Massachusetts House rejects photo ID amendment FY2027 budget Lombardo Thurber",
+        "search: Massachusetts politicians decry SAVE America Act voter ID Boston Globe February 2026",
+        "search: GOP push to require voter ID fizzles out Massachusetts signatures",
+        "search: Massachusetts Senate budget amendment voter ID Fattman Dooner rejected roll call",
+        "search: Massachusetts House Democrats voter ID ballot question 2026 statement Mariano",
+        "search: Massachusetts legislators SAVE Act letter oppose state legislators sign",
+        "search: Massachusetts Republican legislators voter ID bill Tarr Ayers Cahill press release",
+        "search: Massachusetts voter ID ballot question 2026 Spilka Mariano op-ed",
+        "search: Massachusetts Senate Democrats statement Trump executive order elections proof of citizenship mail ballots",
+        "search: Massachusetts lawmakers testimony voter ID hearing Joint Committee on Election Laws",
+        "search: Massachusetts state representative op-ed voter ID photo ID polls",
+        "search: Massachusetts Senate Republican Caucus voter ID initiative petition legislature",
+        "search: Massachusetts Galvin SAVE Act voter rolls DOJ lawsuit legislators statement",
+        "search: Massachusetts legislators amicus brief mail ballot ID proof of citizenship executive order",
+        "search: Massachusetts voter ID question November 2026 ballot lawmakers quoted",
+        "search: Massachusetts state senator newsletter voter ID SAVE America Act",
+        "search: Massachusetts politicians decry SAVE America Act voter ID boston.com",
+        "search: Massachusetts House Republican Leader Brad Jones voter ID OR Andrew Tarr voter ID",
+        "search: Massachusetts legislature Election Laws committee voter ID hearing July 2025 Republicans testify Cataldo Cronin",
+        "search: Massachusetts lawmakers react Trump executive order mail-in voting state Rep Sen statement Election Laws",
+        "search: Massachusetts Democratic lawmakers letter Congress delegation SAVE Act state legislators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Linsky\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.612Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Linsky\" Massachusetts state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Linsky\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -1148,8 +1148,9 @@ function mdCompare(vote: string, day: MdDay): number | null {
   if (day.m === undefined) return null;
   return Math.sign((m - day.m!) * 40 + (d - day.d!));
 }
-/** Misspellings a member page prints, each read on a page (2026-12-07): "Januaey 11, 2023" (taveras01, 2026RS). */
-const MD_TENURE_TYPOS: [RegExp, string][] = [[/\bJanuaey\b/g, 'January']];
+/** Misspellings a member page prints, each read on a page: "Januaey 11, 2023" (taveras01, 2026RS, 2026-12-07);
+ *  "since January 9,, 2019" (feldmark01) and "Memberof the House" (johnson01), 2019RS, 2026-12-28. */
+const MD_TENURE_TYPOS: [RegExp, string][] = [[/\bJanuaey\b/g, 'January'], [/,{2,}/g, ','], [/\bMemberof\b/g, 'Member of']];
 
 /**
  * When a member was in a chamber, from the Tenure entry of their page as of the session. The pages say it in many
@@ -1648,8 +1649,8 @@ function readKansas(bodies: string[], r: KsVoteRef): KsVoteRecord | { refused: s
     const sub = [...html.matchAll(/<p class="list-hero-sub">([^<]*)<\/p>/g)];
     if (sub.length !== 1) return fail('the page prints no one question');
     question = htmlText(sub[0][1]).replace(/;$/, '');
-    const crumbs = [...html.matchAll(/<li class="breadcrumbs-item"><a href="\/([^/"]+)\/bills\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
-    const hero = [...html.matchAll(/gavel<\/span>\s*<a href="\/([^/"]+)\/bills\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
+    const crumbs = [...html.matchAll(/<li class="breadcrumbs-item"><a href="\/([^/"]+)\/(?:bills|resolutions)\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
+    const hero = [...html.matchAll(/gavel<\/span>\s*<a href="\/([^/"]+)\/(?:bills|resolutions)\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
     if (crumbs.length !== 1 || hero.length !== 1 || crumbs[0][1] !== r.prefix || hero[0][1] !== r.prefix || crumbs[0][2] !== hero[0][2]) return fail('the page does not name one bill of this session');
     const b = ksBill(crumbs[0][2]);
     if (!b || ksBill(crumbs[0][3]) !== b || ksBill(hero[0][3]) !== b) return fail(`a bill the reader cannot read: ${crumbs[0][2]}`);
@@ -2305,8 +2306,10 @@ function readNorthDakota(bodies: string[], r: NdVoteRef): NdVoteRecord | { refus
       if (labels[v].length !== want[v]) return fail(`the ${v} group lists ${labels[v].length} members and the question prints ${want[v]}`);
     }
     // the line after the last group: "Engrossed HB 1017 passed.", "HB 1326 failed.", "HCR 3021 was declared adopted ..."
+    // over a veto: "The Senate overrode the Governor's veto of SB 2360, as enrolled." (2023), "... sustained ..." (2025)
     const named = [...end.matchAll(/\b([HS][A-Z]{1,3}) (\d{4})\b/g)].map((x) => `${x[1]} ${Number(x[2])}`);
-    if (named.length !== 1 || named[0] !== bill || !/\b(passed|failed|adopted|lost)\b/.test(end)) return fail(`the roll call does not end on the bill's result: ${end}`);
+    const result = /over the Governor's veto$/i.test(q) ? /\b(?:passed|failed|overrode the Governor's veto of|sustained the Governor's veto of)\b/ : /\b(?:passed|failed|adopted|lost)\b/;
+    if (named.length !== 1 || named[0] !== bill || !result.test(end)) return fail(`the roll call does not end on the bill's result: ${end}`);
     const all = ND_VOTES.flatMap((v) => labels[v]);
     if (all.length > ND_SIZE[r.chamber]) return fail('more members than the chamber has');
     if (new Set(all.map(ndKey)).size !== all.length) return fail('a member is listed twice');
@@ -3587,6 +3590,18 @@ export function meMajorityReport(q: string): 'for' | 'against' | null {
   return /not|ontp|otnp/.test(way) ? 'against' : 'for';
 }
 
+/**
+ * A House roll call whose PDF names the report without saying which one ("acc otp-am by ca "a""), where the bill's own official
+ * history names it: one entry a roll call, with the history's words. The bare wording stays a motion everywhere else.
+ */
+const ME_REPORT_BY_HISTORY: Record<string, { question: RegExp; history: string }> = {
+  '132/738/2208': { question: /^acc otp-am by ca "a"$/i,
+    history: 'LD 2208, 2026-04-07: "On motion of Representative MATHIESON of Kittery, the Majority Ought to Pass as Amended Report was ACCEPTED. ROLL CALL NO. 738 (Yeas 77 - Nays 70)"' },
+};
+export function meMajorityByHistory(legislature: number, rollNum: number, ld: number, q: string): boolean {
+  return ME_REPORT_BY_HISTORY[`${legislature}/${rollNum}/${ld}`]?.question.test(squash(q)) ?? false;
+}
+
 /** Is a Maine question read? A vote on the bill (meQuestionIsOnTheBill), or on its Majority report (meMajorityReport). */
 export function meQuestionIsRead(q: string): boolean {
   return meQuestionIsOnTheBill(q) || meMajorityReport(q) !== null;
@@ -3676,7 +3691,7 @@ function readMaineHouse(body: string, r: MeVoteRef): MeVoteRecord {
   const motions = items.filter((i) => i.y > tallyAt + 2 && /^MOTION: /.test(i.s));
   if (motions.length !== 1) throw new Error('the vote prints no question, or more than one');
   const question = squash(motions[0].s.slice('MOTION: '.length));
-  if (!meQuestionIsRead(question)) throw new Error(`the question is not a vote on the bill: ${question}`);
+  if (!meQuestionIsRead(question) && !meMajorityByHistory(r.legislature!, r.rollNum, r.ld, question)) throw new Error(`the question is not a vote on the bill: ${question}`);
   // the header: the rows above the tally hold only what is read above, the bill's title and the votes required
   const known = new Set([title.it, leg.it, sess.it, no.it, ld.it, dt.it, motions[0]]);
   for (const i of items.filter((x) => x.y > tallyAt + 2 && !known.has(x))) {

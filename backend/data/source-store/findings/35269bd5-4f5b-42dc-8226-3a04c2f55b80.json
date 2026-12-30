@@ -1,0 +1,162 @@
+{
+  "politician_id": "35269bd5-4f5b-42dc-8226-3a04c2f55b80",
+  "findings": [
+    {
+      "id": "ec709748b8214203a8dfc9b7e9a9817541719057f902cc40cdf5f5a2342c64c6",
+      "kind": "own-words",
+      "url": "https://sos.wyo.gov/Media/2026/SoS_Release_2026-03-26.pdf",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "we write today in complete and total support of the Safeguard American Voter Eligibility (SAVE) America Act",
+      "note": "As the state's top elections official, signed a March 2026 letter urging the U.S. Senate to pass the SAVE America Act, which requires proof of citizenship to register to vote. The letter says: \"we write today in complete and total support of the Safeguard American Voter Eligibility (SAVE) America Act\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7b164a9b866ff53e7816a597b247c3696cf4a69556343cfcb38780f81451f16",
+          "sha256": "e7b164a9b866ff53e7816a597b247c3696cf4a69556343cfcb38780f81451f16"
+        }
+      }
+    },
+    {
+      "id": "8d8d7a1f5aa97f1cc1539f8c9db865521004506dabf34b6858ad7538c1f84a91",
+      "kind": "own-words",
+      "url": "https://www.wthr.com/article/news/politics/howey-diego-morales-destiny-wells-and-judge-luttig-trump-indiana-insurrection/531-4aa8d8fc-a233-4554-83b6-651adda3dd9c",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "I proudly voted for Trump twice, but Joe Biden was elected president in 2020 and legitimately occupies that office today. There were a number of irregularities in that election. Those kinds of actions are unacceptable.",
+      "note": "Campaign text sent to the columnist in June 2022, the newer of two statements. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/61bcee855a2ee19864f11b30efa37245142171d7e4077be9310d1e57140f426c",
+          "sha256": "61bcee855a2ee19864f11b30efa37245142171d7e4077be9310d1e57140f426c"
+        }
+      }
+    },
+    {
+      "id": "482bbf9122c428e8c0c19d3de5d352f3ab37d4547e734bd83f267ebbe2bd90ab",
+      "kind": "own-words",
+      "url": "https://www.wthr.com/article/news/politics/howey-diego-morales-destiny-wells-and-judge-luttig-trump-indiana-insurrection/531-4aa8d8fc-a233-4554-83b6-651adda3dd9c",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "Let me make my own position on 2020 crystal clear: The 2020 election was flawed and the outcome is questionable.",
+      "note": "From an article by Morales on the site Hoosier State Today, as quoted in the column; the older of two statements. The article itself was not found. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/61bcee855a2ee19864f11b30efa37245142171d7e4077be9310d1e57140f426c",
+          "sha256": "61bcee855a2ee19864f11b30efa37245142171d7e4077be9310d1e57140f426c"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Diego Morales \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Diego Morales Indiana 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Diego Morales \"2020 election\" interview OR debate",
+        "search: Diego Morales Biden \"legitimately\" OR \"scam\" 2020 election",
+        "opened: https://idsnews.com/article/2022/10/ind-secretary-of-state-candidate-three-other-midterm-candidates-deny-election-results (no direct quote)",
+        "opened: https://www.ibj.com/articles/battered-gop-secretary-of-state-candidate-has-dems-hoping-for-1st-statewide-win-in-decade (reporter's description only)",
+        "opened: https://www.ipm.org/2022-11-08/morales-seeks-indiana-elections-office-that-ousted-him (AP paraphrase, only the word \"scam\")",
+        "opened: https://www.wsls.com/news/politics/2022/06/02/ex-pence-aide-seeks-indiana-elections-office-that-fired-him/ (AP paraphrase, only the word \"scam\")",
+        "blocked: https://wthr.com/article/news/politics/howey-diego-morales-destiny-wells-and-judge-luttig-trump-indiana-insurrection/531-4aa8d8fc-a233-4554-83b6-651adda3dd9c (HTTP 504)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.042Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Diego Morales\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Diego Morales\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Diego Morales\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://impunityobserver.com/?p=9724",
+        "https://publicnow.com/view/5D960C307F2029EA28F24A4158B44891DD570634"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Diego Morales\" Indiana Secretary of State asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.wthr.com/article/news/politics/howey-diego-morales-destiny-wells-and-judge-luttig-trump-indiana-insurrection/531-4aa8d8fc-a233-4554-83b6-651adda3dd9c"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:15:52.100Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Diego Morales of Indiana Secretary of State said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Diego Morales Indiana Secretary of State official website issues health care\": finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:30:20Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -519,6 +519,209 @@
           "sha256": "c91abe999e21b6dd893bbacfab47724a4fd204e65636297ea6b7c57273fa0657"
         }
       }
+    },
+    {
+      "id": "fbaa72a4f31a8fa1257bce3e2acb072530fa5c939dcae35721558df29bb5fea8",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7050/id/1311025",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7050-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (28-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f50e5ef64bfff0477c5cb00cad883f4657e61d79e58e707c2064ca8ac36af71",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#29",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#29, 2025-04-23: yea (tally 37–1); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "871921447ab1854c067c471e8bfbaa3d0a0c0795778ce63227c949c36a8614c9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "yea",
+      "motion": "SB 300 Third Reading (passed as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, SB 300 Third Reading (passed as amended), 2023-04-03: yea (tally 26–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "120bf6d6d5528a81c45fa46799021356d1daeed6f8bc1be166fe1325088d3859",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/government-politics/2026-01-12/collins-announces-bid-for-governor-as-desantis-wavers-on-whether-to-endorse",
+      "date": "2026-01-12",
+      "date_precision": "day",
+      "passage": "As governor, I will be a strong partner to President Trump in fighting for secure borders, a strong economy, and an America First agenda that puts families and freedom first.",
+      "note": "Statement announcing run for governor, quoted in news report; on secure borders",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7d98cd52d71783b748753d1b206da25c2d255bd6262de1ab60c75485802c5289",
+          "sha256": "7d98cd52d71783b748753d1b206da25c2d255bd6262de1ab60c75485802c5289"
+        }
+      }
+    },
+    {
+      "id": "7ed7637a69b458bdf5ace776f86d115a8a8a3e7e23691e7962b28a32df21e08a",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/752697-collins-business-usual",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "failed border policy",
+      "note": "Phrase quoted from his remarks in California on an extradition case, blaming a truck driver's licensing on border policy",
+      "subjects": [
+        "border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c1693136c48871be3210fc2e231239028cdd793229f68d0e505bdc260f666d0",
+          "sha256": "2c1693136c48871be3210fc2e231239028cdd793229f68d0e505bdc260f666d0"
+        }
+      }
+    },
+    {
+      "id": "a820eb57535c33edb6822125e479488bcbfa8eed0d638048236dc5a7e67e2000",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1069/ByCategory",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1069-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#3",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#3, 2023-05-03: yea (tally 27–12); census gate: none.",
+      "subjects": [
+        "HB 1069 (2023 Florida Regular Session): Education"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "26bf5b8bcf9e114b7b7d9310e3d7c16247e0f334e76afbab2a44a4595ab0d067",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#6",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#6, 2025-04-03: yea (tally 32–4).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "91d7558286320b7f6a61c1209157640aa00f1f0dfbc6da179731e41010c10512",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS#2",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#2, 2023-03-23: yea (tally 26–12).",
+      "subjects": [
+        "let every student in Florida who can attend public school get a state scholarship that can pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -558,6 +761,100 @@
       "found": 0,
       "at": "2026-11-15T02:23:24.806Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jay Collins Florida \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jay Collins Florida 2020 presidential election results OR \"January 6\" statement",
+        "search: Jay Collins lieutenant governor \"2020 election\" interview OR debate",
+        "search: \"Jay Collins\" Tampa senator election Biden OR 2020 stolen OR rigged",
+        "opened: https://www.flgov.com/eog/leadership/people/jay-collins (no mention of 2020 election)",
+        "blocked: https://www.wabe.org/collins-and-other-gop-candidates-still-echo-trumps-2020-claims/ (403)",
+        "blocked: https://electjon.com/ajc-collins-on-2020-trump-won/ (403)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1484285209201848325 (403); a search result suggested a retweet but it was not opened and the account owner is unconfirmed. Many search hits concern Mike Collins of Georgia, a different person, and were not used."
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Jay Collins Florida lieutenant governor \"voter ID\" OR \"photo ID\"",
+        "search: Jay Collins Florida \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Jay Collins Florida lieutenant governor voter ID would support sworn statement utility bill interview",
+        "https://floridaphoenix.com/2026/08/13/jay-collins-says-gop-voters-need-to-rally-around-him-to-stop-byron-donalds/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jay Collins\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"claim asylum\" OR \"asylum seekers\": finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 7 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jay Collins\" Florida Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jay Collins\" Florida Lieutenant Governor candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

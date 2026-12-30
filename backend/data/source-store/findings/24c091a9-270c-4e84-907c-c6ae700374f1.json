@@ -1,0 +1,52 @@
+{
+  "politician_id": "24c091a9-270c-4e84-907c-c6ae700374f1",
+  "findings": [
+    {
+      "id": "e406a1218cb9fd1db64aa144d7af8bce570207200d3fda3c5f11cb2ec84567d7",
+      "kind": "own-words",
+      "url": "https://www.deschutescounty.gov/DocumentCenter/View/3253/May-16-2023-Special-District-Election-Voters-Pamphlet",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "There will be no banning books in Bend-La Pine Schools.",
+      "note": "Her statement in the official county voters' pamphlet, May 16, 2023 election. Source type: voter guide.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:26:34.173Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/guides-or/desch-2023.txt",
+          "sha256": "c176736028f252d1b38684390f77cdee7d26c125d1a7c6c9879f2dc5d05501ba"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.deschutescounty.gov/DocumentCenter/View/3253/May-16-2023-Special-District-Election-Voters-Pamphlet",
+        "search: county voters' pamphlets May 2021, 2023, 2025 (keyword search: librar, book, ban, censor, curriculum, parent)",
+        "search: web searches for candidate questionnaires and board members on library books",
+        "search: \"Bend-La Pine school board book challenge vote library appeal\"",
+        "search: \"Bend-La Pine school board candidates book bans library question\""
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:31:21.878Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

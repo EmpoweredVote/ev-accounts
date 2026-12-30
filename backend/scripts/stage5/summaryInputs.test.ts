@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import type { Finding } from '../lib/sourceStore.js';
 import { buildSummary } from '../lib/stage5Summary.js';
 import { readFileSync } from 'node:fs';
-import { BILL_TEXT_CAP, billTextBlock, billTextWithReading, readBillSubjects, capFindings, checkerFacts, gateLabel, checkerPrompt, main, markersOf, selectPeople, writerPersonBlock, writerPrompt } from './summary-inputs.js';
+import { BILL_TEXT_CAP, billTextBlock, billTextWithReading, readBillSubjects, capFindings, checkerFacts, gateLabel, checkerPrompt, seatLine, main, markersOf, peopleOption, selectPeople, writerPersonBlock, writerPrompt } from './summary-inputs.js';
 
 const TOPIC = 'gun-policy';
 const RUNG_TEXT = 'Limit who may have a gun, such as by court orders that take guns from a person found dangerous';
@@ -96,6 +96,19 @@ describe('writer prompt', () => {
 });
 
 describe('checker prompt', () => {
+  // Chris, 2026-12-23: a placed person's summary names the evidence that could point to another rung and says why it
+  // weighed less. Rule 3 used to fail exactly that sentence. A mention with no true reason still fails.
+  it('rule 3 wants evidence for another position with its reason, and still fails it without one', () => {
+    const T = join(__dirname, '../../../.claude/skills/season-topic-prep/templates');
+    const flat = (f: string) => readFileSync(join(T, f), 'utf8').replace(/\s+/g, ' ');
+    const checker = flat('stage5-summary-checker.md'); const writer = flat('stage5-summary-writer.md');
+    for (const t of [checker, writer]) expect(t).not.toContain('nothing may point to the other side');
+    expect(checker).toContain('could point to another position, and says why it weighed less');
+    expect(checker).toContain('With no reason, or with a reason the findings contradict or do not show, it fails');
+    expect(writer).toContain('say in the same sentence why it weighed less');
+    expect(seatLine({ outcome: 'seated', value: 3 }, '1,2,3/4,5')).toContain('only with the reason it weighed less');
+  });
+
   it("contains the summary, every cited finding's full note and URL, the outcome and the sides", () => {
     const fs = [finding(1, { note: 'A long note about HB 1 that must appear whole, including its last words.' }),
       finding(2, { kind: 'own-words', act: undefined, instrument_id: undefined, motion: undefined, passage: 'I back red flag laws.', url: 'https://example.com/speech' }),
@@ -152,11 +165,22 @@ describe('checker prompt', () => {
     expect(billTextBlock(['A'], new Map([['A', '  ']]))).toBe('');
   });
 
+  it('gives the writer the recorded reason for a blank, and the checker rule 12 for its closing line', () => {
+    expect(seatLine({ outcome: 'doesnt-fit', open_note: 'All No votes.', blank_class: 'nay-only', tags: ['direction-only'] }, null))
+      .toContain('why it fits none (for the last sentence) [nay-only, direction-only]: All No votes.');
+    const f = finding(1);
+    const text = `He voted for a bill [1]. That vote shows a direction only.`;
+    const p = checkerPrompt({ politician_id: pid(1), topic_key: TOPIC, text, sha256: 'x', sources: [f.url], cites: [[f.id], [f.id]],
+      sentences: ['He voted for a bill [1].', 'That vote shows a direction only.'], why_index: 1 }, [f], { outcome: 'doesnt-fit' }, null);
+    expect(p).toContain('closing "why" line, no marker: judge it by rule 12');
+    expect(p).toContain('12. The closing "why" line');
+  });
+
   it('tells the writer when a vote is gated, and why it shows no position', () => {
     const f = finding(1, { gate_by_topic: { [TOPIC]: 'multi-subject' } } as never);
     const block = writerPersonBlock({ politician_id: pid(1), name: 'P', office: '', level: '', state: 'pa', code: code(pid(1), 'seated', [f.id], 4), findings: [f] } as never,
       capFindings([f], [f.id], 25), null, new Map());
-    expect(block).toContain('gated: multi-subject (the bill covers several subjects, so this vote shows no position on guns)');
+    expect(block).toContain('gated: multi-subject (the bill covers several subjects, so this vote shows no position on the topic)');
     expect(gateLabel({ gate_by_topic: { [TOPIC]: 'none' } })).toBe('');
     expect(gateLabel({})).toBe('');
   });
@@ -216,6 +240,13 @@ describe('checker prompt', () => {
     expect(checkerFacts([[], ms.filter((m) => !m.gatedOnly)])).not.toContain('Opening line:');
     expect(markersOf([finding(6, { act: 'sponsor', motion: 'prime sponsor' })], () => 1)[0].line).toBe('[1] PA-HB-6-2024: sponsorship (prime sponsor). No vote finding.');
     expect(markersOf([finding(7, { against_bill: true } as never)], () => 1)[0].line).toContain('vote (yea, against_bill: a vote AGAINST the bill)');
+  });
+
+  it('does not gate an act from an earlier office, except on a judicial topic (codebook 0.7, V5)', () => {
+    const at = (topic: string) => markersOf([finding(8, { gate_by_topic: { [topic]: 'pre-seating' } } as never)], () => 1)[0];
+    expect(at(TOPIC).line).not.toContain('GATED');
+    expect(at(TOPIC).gatedOnly).toBe(false);
+    expect(at('judicial-interpretation').line).toContain('GATED: pre-seating');
   });
 
   it("puts the bill reading's subject lines before the stored excerpt, and drops a line that names a rung", () => {
@@ -281,5 +312,15 @@ describe('CLI', () => {
     expect(people).toHaveLength(3);
     expect(people[0]).toMatchObject({ outcome: 'seated', value: 3, left_out: 1, writer_file: 'writer/1.md' });
     expect(people[0].finding_ids).toHaveLength(1);
+  });
+});
+
+describe('peopleOption', () => {
+  it('no --people means everyone; a list means those ids', () => {
+    expect(peopleOption(undefined)).toBeUndefined();
+    expect(peopleOption('a, b')).toEqual(['a', 'b']);
+  });
+  it('an empty --people is refused: read as everyone, it wrote 476 prompts and cost 2.2 million tokens (2026-12-23)', () => {
+    for (const v of ['', ' ', ',', 'true']) expect(() => peopleOption(v)).toThrow(/--people is empty/);
   });
 });

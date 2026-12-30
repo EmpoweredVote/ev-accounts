@@ -143,6 +143,175 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "7efb4bb48489b8adc32e0dc1c2820ac9918db7a67e25d1e0f14e184f65c78045",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69496",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-122-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-122-2025 (LegiScan sponsor list): Persons and their rights; life from the moment of conception is accorded same rights and protections guaranteed to all persons; provide.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-122-2025/GA-HB-122-2025.introduced.txt",
+          "sha256": "d6238c8ba5145592cdd06d1afa874ca7c270aaea18bace56e89c614bd5299c1c"
+        }
+      }
+    },
+    {
+      "id": "46c4c5524ff13d4222a5cc055e5810e91a20ed2abdaa488ea146bf1800dab63c",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Noelle-Kahaian-Candidate-Survey-2022.pdf",
+      "date": "2022-01-04",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) \"no\" written on the line To prevent the death of the mother. (b) \"no\" written on the line In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) \"no\" written on the line In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: a) The lives of both mother and child should be protected, both are patients. b-c) Adoption protects innocent life even with evil beginnings 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2022 election, filled in under the candidate's name; the signature line of the public copy is empty. Office sought: Georgia House District 117. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: none. Written by the candidate: \"a) The lives of both mother and child should be protected, both are patients. b-c) Adoption protects innocent life even with evil beginnings\" The candidate wrote \"no\" beside all three. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e9ee1434561bb5d8bc266dd3281ecef6cc38de776ab5080ccb5bfc109db3b1f0",
+          "sha256": "e9ee1434561bb5d8bc266dd3281ecef6cc38de776ab5080ccb5bfc109db3b1f0"
+        }
+      }
+    },
+    {
+      "id": "f41a6d20b93b5445a9cead5abf098b42b491c53df3b781162f3b1a1832c63b61",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Kahaian_updated_version_public.pdf",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) [left blank] To prevent the death of the mother. (b) [left blank] In cases of rape when the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest committed against a minor and it has been reported to an appropriate agency. (d) Other: a) The lives of both mother and child should be protected, both are patients b&c) Adoption protects innocent life even with evil beginnings 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2024 election, filled in and signed by the candidate. Office sought: Georgia House District 81. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: none. Written by the candidate: \"a) The lives of both mother and child should be protected, both are patients b&c) Adoption protects innocent life even with evil beginnings\" Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cbc70c810e793c2533786abb5690df08ba4076e8eb060ff1cf72ad3d09a965bc",
+          "sha256": "cbc70c810e793c2533786abb5690df08ba4076e8eb060ff1cf72ad3d09a965bc"
+        }
+      }
+    },
+    {
+      "id": "4b1aa567e8a3e266928784fcc6c40ee3d24258e7233ee138d0dd59552c7f4f5e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72910",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-1220-2025",
+      "act": "yea",
+      "motion": "House Vote #616",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #616, 2026-03-04: yea (tally 106–63).",
+      "subjects": [
+        "let more military families and students with disabilities get private school scholarships that are paid by donors who receive a state tax cr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "391878f986e6f3fbe223fd63144d8973fe4134d14dbe422de82e0947d3389c59",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "yea",
+      "motion": "House Vote #267",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #267, 2025-03-06: yea (tally 98–75).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe841a35a8a558799fefbd7e29d18da547a085be5ca67e33da0bb2207da54b7e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "yea",
+      "motion": "House Vote #831",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #831, 2026-03-31: yea (tally 99–67).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a7073695edc9ec5c00257259f3be9fa9dcfd3fd6814de68b2ed0be68c244a682",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/65505/race/32174/election/1470",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -175,6 +344,98 @@
       "found": 1,
       "at": "2026-10-28T20:28:59.741Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Noelle Kahaian\" Georgia state representative asylum seekers border immigration: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Noelle Kahaian\" Georgia state representative campaign website issues abortion life reproductive rights; \"Noelle Kahaian\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Noelle Kahaian\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 1 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Noelle Kahaian Representative Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:20:21.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Noelle Kahaian\" Georgia state representative oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/65505/race/11836/election/884",
+        "blocked: https://ivoterguide.com/candidate/65505/race/32174/election/1470"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Noelle Kahaian\" Georgia state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/65505/race/32174/election/1470 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65505/race/20052/election/1103 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65505/race/11836/election/884 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65505/race/18172/election/939 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/65505/race/20052/election/1226 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Noelle Kahaian of Georgia house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Noelle Kahaian Georgia house of representatives official website issues health care\": finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:30:25Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1,0 +1,234 @@
+{
+  "politician_id": "84224f86-0dcc-4f38-b5ba-fe88b0f3d4f2",
+  "findings": [
+    {
+      "id": "4a9a995583b5a20f0acfa88d6e7bcda9f5e3ac36452633d64ba1eaa7cbd28ade",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Dennis_Milligan#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "privately pressuring U.S. banks and financial institutions to refuse to lend to or invest in coal, oil, and natural gas companies, as part of a misguided strategy to eliminate the fossil fuel industry in our country.",
+      "note": "May 2021 letter to John Kerry signed by state financial officials, as Arkansas auditor, on bank financing of coal, oil and gas. Signed paper.",
+      "subjects": [
+        "coal oil gas financing",
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2bceb11d96739b822dadde07f9cb1aac9bba75424116b0c8c5d65f8827f835d2",
+          "sha256": "2bceb11d96739b822dadde07f9cb1aac9bba75424116b0c8c5d65f8827f835d2"
+        }
+      }
+    },
+    {
+      "id": "c921a470b3a428373507b6892b6c3312fb8f9bd716ade1194ef399dc3d83ac0a",
+      "kind": "record",
+      "url": "https://treasurer.utah.gov/wp-content/uploads/SFOF-Letter-Declaration-of-Americas-Energy-Independence.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "providing certainty on oil and natural gas leasing by compelling the Department of Interior (DOI) to meet deadlines and honor its obligation to lease on federal lands and waters.",
+      "act": "signed",
+      "motion": "Letter of state financial officers to the President on American energy production, 2022-04-05 (full text)",
+      "note": "Signed as a state financial officer, one of 27. It asks the President to have the Interior Department keep to its deadlines and lease federal land and waters for oil and gas.",
+      "subjects": [
+        "more federal lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02",
+          "sha256": "e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Dennis Milligan\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dennis Milligan Arkansas auditor 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Dennis Milligan\" \"2020 election\" interview OR debate",
+        "search: Dennis Milligan State Financial Officers Foundation 2020 election letter OR statement",
+        "search: Dennis Milligan Arkansas election Trump stolen OR fraud OR Biden",
+        "blocked: https://www.pressreader.com/usa/northwest-arkansas-democrat-gazette/20211021/281990380722624 (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Dennis Milligan\" Arkansas Auditor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dennis Milligan\" Arkansas Auditor of State asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dennis Milligan\" Arkansas Auditor of State guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 9 opened and read, 0 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dennis Milligan\" Arkansas Auditor of State campaign website issues abortion life reproductive rights; \"Dennis Milligan\" Arkansas Auditor of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Dennis Milligan\" Arkansas Auditor of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dennis Milligan\" Arkansas Auditor of State oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Dennis Milligan\" Arkansas Auditor of State official campaign website issues priorities",
+        "search: \"Dennis Milligan\" Arkansas Auditor of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Dennis Milligan\" Arkansas Auditor of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://auditor.ar.gov/",
+        "https://auditor.ar.gov/about-us/about-dennis-milligan/",
+        "https://auditor.ar.gov/about-us/news",
+        "https://auditor.ar.gov/?p=957",
+        "https://auditor.ar.gov/news-feed/milligan-sworn-in-as-auditor-of-state-takes-official-oath-of-office/",
+        "https://auditor.ar.gov/?p=425",
+        "https://auditor.ar.gov/?p=2850",
+        "https://auditor.ar.gov/?p=113",
+        "https://ballotpedia.org/Dennis_Milligan",
+        "https://www.ballotready.org/people/dennis-milligan",
+        "https://ballotpedia.org/Arkansas_Auditor_election,_2026"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Dennis Milligan Arkansas Auditor of State campaign website issues abortion; Dennis Milligan Arkansas candidate questionnaire forum abortion Roe v. Wade; What has Auditor of State Dennis Milligan of Arkansas said about abortion?); 11 pages listed or crawled, 5 opened, 4 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dennis Milligan\" Arkansas Auditor of State candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/21306/race/3115/election/301 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Dennis Milligan of Arkansas Auditor of State said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Dennis Milligan Arkansas Auditor of State official website issues health care\": finished",
+        "12 pages listed, 10 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:31:45Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

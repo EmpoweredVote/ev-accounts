@@ -1,0 +1,171 @@
+{
+  "politician_id": "584caa5f-c27c-43e8-9d77-3a2121267212",
+  "findings": [
+    {
+      "id": "f67d5f493ca386e1a585a135b6a0016e9b0be7d61de2f2194db63f5b5e3400d2",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/hundreds-of-santa-clara-county-families-face-displacement/",
+      "date": "2025-12-10",
+      "date_precision": "day",
+      "passage": "We must be unequivocal: Stable, permanent housing is not a backup plan for homelessness prevention — it is the pinnacle of it. It is the single most effective, proven tool we have to keep families safely housed and to stop homelessness before it starts.",
+      "note": "Called permanent housing the best tool against homelessness, in a statement published in December 2025. Their words: \"It is the single most effective, proven tool we have to keep families safely housed and to stop homelessness before it starts.\"",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "homelessness-response Stage 5 step 3",
+        "fetched_at": "2026-12-23T08:45:00Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "saved-pages/9b3d85fea80997d50c8914e64ba25a174fe960620f3537b96070695ba7546d2d",
+          "sha256": "9b3d85fea80997d50c8914e64ba25a174fe960620f3537b96070695ba7546d2d"
+        }
+      }
+    },
+    {
+      "id": "1a1ba5dc164f8bc92762bdfd5eb8317731230f10ebdd17407d4735bd55f999c6",
+      "kind": "own-words",
+      "url": "https://abc7news.com/amp/post/immigrants-title-42-what-does-expiring-mean-santa-clara-county-migrants/13236049/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We need to be ready to welcome any immigrants and asylees who make their way to our community.",
+      "note": "Told ABC7 about county preparations as Title 42 ended",
+      "subjects": [
+        "Title 42",
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c0d12f7587077ff076d79fbc529fcce5dd2ca4a5572a51523a0a7e60f01e129d",
+          "sha256": "c0d12f7587077ff076d79fbc529fcce5dd2ca4a5572a51523a0a7e60f01e129d"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Santa Clara County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" supervisors OR Jeffrey Rosen OR sheriff Jonsen"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg\" Santa Clara County California asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg\" Santa Clara County California guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Susan Ellenberg\" Santa Clara County Supervisor California campaign website issues abortion life reproductive rights; \"Susan Ellenberg\" Santa Clara County Supervisor California candidate questionnaire voter guide answers abortion exceptions weeks; \"Susan Ellenberg\" Santa Clara County Supervisor California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 2 opened, 8 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Susan Ellenberg Supervisor Santa Clara County California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:18:11.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg\" Santa Clara County California oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://californialocal.com/localnews/santa-cruz/ca/government/show/46-county-of-santa-clara/representative/5-susan-ellenberg/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg\" Santa Clara County California candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Susan Ellenberg Santa Clara County California supervisor candidate questionnaire health care insurance\": finished",
+        "17 pages listed, 8 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:56:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

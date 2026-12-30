@@ -46,7 +46,7 @@ At the end it prints the PREVIEW numbers (step 13 is still written by hand, and 
 import csv, glob, json, os, re, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
-from _onfile import dataset_gaps, newest_roll_call, onfile_env, sessions_on_disk
+from _onfile import dataset_gaps, ds_state, newest_roll_call, onfile_env, sessions_on_disk
 
 BACKEND = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 FINDINGS = os.path.join(BACKEND, 'data', 'source-store', 'findings')
@@ -101,7 +101,7 @@ def lines(b, f): return [l for l in read(b, f).splitlines() if l.strip()]
 
 def steps(c, b):
     st, key, unit, lvl, state = c['stage5'], c['topic'], c['unit'], c['level'], c.get('state', '')
-    scope = f"--level {lvl}" + (f" --state {state}" if lvl == 'state' else '')
+    scope = f"--level {lvl}" + (f" --state {state}" if lvl == 'state' and state else '')   # no state = a batch with people of several states
     host = c.get('official_host', '')
     # optional extra state_legiscan.py flags, e.g. "--session-start odd" (CA, OH: sponsor pages use the session's start year)
     la = (' ' + c['legiscan_args']) if c.get('legiscan_args') else ''
@@ -120,8 +120,10 @@ def steps(c, b):
         'none': [],
     }[c.get('votes', 'legiscan-plan')]
     if c.get('votes') in ('legiscan', 'legiscan-plan', 'federal'):
-        votes += [f"{TSX} scripts/legiscan-evidence-lines.ts --in {b}/legiscan/pairs.csv --out {b}/legiscan/legiscan-evidence.csv",
-                  f"{PY} scripts/stage5/legiscan_merge.py {b} --host {host}"]
+        votes += [f"{TSX} scripts/legiscan-evidence-lines.ts --in {b}/legiscan/pairs.csv --out {b}/legiscan/legiscan-evidence.csv"]
+        # Votes whose roll-call page is closed to crawlers, read from saved official pages such as a journal (Utah ut-01).
+        if os.path.exists(f"{b}/official-records.json"): votes += [f"{TSX} scripts/stage5/official-lines.ts {b}"]
+        votes += [f"{PY} scripts/stage5/legiscan_merge.py {b} --host {host}"]
     mx = f" --max-urls {c['max_urls']}" if c.get('max_urls') else ''
     # --evidence-from pre|research reaches step 4's build_evidence.py as --from-pre / --from-research (Utah ut-01,
     # 2026-11-15: without it a changed research.csv stopped `--from 4` and step 4 had to be run by hand).
@@ -156,8 +158,12 @@ def write_pids(c, b):
     # One-person seat cases (spec 6.4): a held person is never written, even with a code file on disk (one_person.py held).
     import one_person
     held |= set(one_person.held(c['stage5']))
+    # A local unit names its states (local:wa, or local:ca,local:or); one that names none keeps the whole level.
+    # So does a state unit (state:ca,state:or); one that names none keeps the recipe's own state.
+    states = {u.split(':')[1].strip().upper() for u in (c.get('unit') or '').split(',') if u.strip().startswith(c['level'] + ':')}
+    if c['level'] == 'state' and not states: states = {c['state'].upper()}
     rows = [r for r in csv.DictReader(open(c['roster']), delimiter='\t')
-            if r['level'] == c['level'] and (c['level'] != 'state' or r['state'].upper() == c['state'].upper())]
+            if r['level'] == c['level'] and (not states or r['state'].upper() in states)]
     ids = [r['politician_id'] for r in rows if r['politician_id'] in have and r['politician_id'] not in held]
     open(os.path.join(b, 'pids.txt'), 'w').write('\n'.join(ids) + '\n')
     return ids
@@ -202,6 +208,15 @@ def fallback_cmd(b, dry):
 def bundle_cmd(c, b, ids):
     args = ' '.join(f'--politician "{p}:{c["level"]}"' for p in ids)
     return f"{TSX} scripts/build-stance-topic-bundle.ts --dir {b} --season draft {args} > {b}/bundle-output.txt"
+
+
+def hand_rows_lost(b, c):
+    """Names in hand-rows.json with no row in research.csv, held and moved people left out."""
+    if not os.path.exists(os.path.join(b, 'hand-rows.json')): return []
+    want = set(json.load(open(os.path.join(b, 'hand-rows.json')))) - set(read(b, 'held.txt').split()) - set(read(b, 'moved.txt').split())
+    names = {r['politician_id']: r['full_name'] for r in csv.DictReader(open(c['roster']), delimiter='\t')}
+    have = {r['full_name'] for r in csv.DictReader(open(os.path.join(b, 'research.csv')))}
+    return sorted(names.get(p, p) for p in want if names.get(p, p) not in have)
 
 
 def check(n, c, b):
@@ -259,11 +274,14 @@ def check(n, c, b):
         h = gate_high(read(b, 'gate-output-final.txt'))
         if h: raise Stop(HAND, f'HAND: gate high={h} (gate-output-final.txt). Trim (overrides.json + apply_overrides.py, the tools in step 9) '
                                f'or hold; then resume with --from 9.')
+        lost = hand_rows_lost(b, c)
+        if lost: raise Stop(HAND, f'HAND: {len(lost)} hand row(s) are no longer in research.csv ({"; ".join(lost[:4])}): a step rebuilt it from a copy '
+                                  'saved before add_hand_rows.py ran. Move research-pre-federal.csv aside, add the rows, then --from 7.')
         return 'gate high=0'
     if n == 10:
         k = len(lines(b, 'party-sweep-research.jsonl'))
         words = sum(1 for r in csv.DictReader(open(os.path.join(b, 'research.csv')))
-                    for w in re.findall(r'republican|democrat|\bGOP\b', r.get('reasoning', ''), re.I))
+                    for w in re.findall(r'\b(?:non-?|anti-?)?(?:republican|democrat)|\bGOP\b', r.get('reasoning', ''), re.I))
         if k or words: raise Stop(HAND, f'HAND: party words in the research text (sweep {k}, grep {words}): reword, then --from 10.')
         return 'research party check 0'
     if n == 11:
@@ -457,7 +475,7 @@ def main():
     c = json.load(open(os.path.join(b, 'recipe.json')))
     for k in ('stage5', 'topic', 'unit', 'level', 'roster', 'codes', 'saved_root'):
         if k not in c: raise SystemExit(f'recipe.json needs "{k}"')
-    on = onfile_env(c['stage5'], c.get('state', '')) if not c.get('legiscan_live') else {}
+    on = onfile_env(c['stage5'], ds_state(c)) if not c.get('legiscan_live') else {}
     os.environ.update(on)
     if on: print(f"LegiScan: reading the datasets on disk ({on['LEGISCAN_DATASETS']}, {on['LEGISCAN_DATASET_STATES']}); no API call. The live API needs the runner's yes: \"legiscan_live\": true in recipe.json.")
     try:

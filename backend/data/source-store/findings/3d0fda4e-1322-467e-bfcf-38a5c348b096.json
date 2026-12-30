@@ -419,6 +419,728 @@
           "sha256": "f75a8a130253562ce6c920e54ede2d9b9b4362de7a99b54d6b9d7579ce7c5472"
         }
       }
+    },
+    {
+      "id": "3b26a9ff8a4c6360f10630b9726efbb95ba32a4f3b589d9293c2879688249c27",
+      "kind": "record",
+      "url": "https://documents.house.mo.gov/billtracking/bills204/hlrbillspdf/1241H.03I.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "NOW THEREFORE BE IT RESOLVED that the members of the House of Representatives of the one Hundredth General Assembly, Second Extraordinary Session, hereby have no faith in the validity of the results of the 2020 presidential election reported by the states of Pennsylvania, Wisconsin, Michigan, Georgia, Arizona, and Nevada;",
+      "act": "sponsor",
+      "motion": "Sponsor of MO HR2 (2020): Confirms the Missouri House's lack of faith in the 2020 election results",
+      "note": "The measure they co-sponsored, by the Missouri House's own co-sponsor list; the same text was read once for every sponsor. It also says broken election laws were \"of significant magnitude to change the results\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.630Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7298f2866af3ab981f0fb601ad97d8e63fb8aefdf65dda34327840594a95b13",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR15&year=2015&code=R",
+      "date": "2015-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-15-2015",
+      "act": "yea",
+      "motion": "HCR 15 HCRs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO House, HCR 15 HCRs FOR THIRD READING, 2015-02-17: yea (tally 125–25); census gate: none.",
+      "subjects": [
+        "Asks the president to support and facilitate permits for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HCR-15-2015.introduced.txt",
+          "sha256": "87592f157444a0c1587cb862bee47d128a2a15e90256bcfc4dc951b42e58011e"
+        }
+      }
+    },
+    {
+      "id": "29928431fd9cfdce9f56c014b28d65cabe8ab2f0cd79924817bae244d01d61d0",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-04-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "House: HB 2381 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, House: HB 2381 HBs FOR THIRD READING, 2016-04-11: yea (tally 148–4); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "1b3aad3754a94829a67eaeefdc0cb8c6866fccf750e0f8ba6064b92a306e7792",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Truly agreed to and finally passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, Truly agreed to and finally passed, 2016-05-11: yea (tally 137–11); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "2a6490d18a6a8eaf5517085685ac21ec6dd8f1bb6c16e89d27b2d67415571840",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "House adopts the Senate substitute",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, House adopts the Senate substitute, 2016-05-11: yea (tally 136–11); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "ffa6de62b056c220c3abbba85efc2465c2631988fb467696d3716328aaeb8a5b",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=59490285",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "MO-SCR-16-2021",
+      "act": "yea",
+      "motion": "Senate: Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO Senate, Senate: Adoption, 2021-04-20: yea (tally 23–9); census gate: none.",
+      "subjects": [
+        "Asks the president to support and ease permitting for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:42:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/MO-SCR-16-2021.introduced.txt",
+          "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
+        }
+      }
+    },
+    {
+      "id": "d93fb0c671c67b04bd9312b8ac5011b5c322484da4f5457d3df52a7355525f44",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "nay",
+      "motion": "adopt SS SCS HB 126 (Senate substitute) (108-46-1)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, adopt SS SCS HB 126 (Senate substitute) (108-46-1), 2019-05-17: nay (tally 108–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "955771247c5fd14c290e1bbeb41de06a92e3973cf39048010785e8b92cd70e3f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "yea",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: yea (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "f0515f999a5f959af8edb1d9d0651e4225c58bb4b4254e4c6b6053e027e2e6af",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "nay",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: nay (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "f6a777e97545cec1d65b0db167765026ae3cf15318f982acfc16785691a8dcda",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "yea",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: yea (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "902b7eda4e87f0f0e1189ed279ee44915016385644875e8b52c53fb0de288499",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB194&year=2017&code=R",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-194-2017",
+      "act": "yea",
+      "motion": "House: HB 194 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 194 HBs FOR THIRD READING, 2017-04-24: yea (tally 117–40); census gate: none.",
+      "subjects": [
+        "abortion clinic inspections, fetal tissue and consent rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2727ccdb942e2fd91dfc6eef83a045005ca7ed3c17652f1e2a92871edc131293",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2285&year=2020&code=R",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2285-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-2285-2020 (LegiScan sponsor list): Abolishes abortion in the state..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-2285-2020/MO-HB-2285-2020.introduced.txt",
+          "sha256": "a51a1fe1375a495f91f56541dfc748a69c8f5f06a9020ebaec4965e246787a74"
+        }
+      }
+    },
+    {
+      "id": "4c376a6f4700eef1d4608cb8613d6c2bb3409c94673fe4964ef7cad613c87479",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/23info/BTS_Web/Bill.aspx?SessionType=R&BillID=44730",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-356-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-356-2023 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-356-2023/MO-SB-356-2023.introduced.txt",
+          "sha256": "86a23676fe916e1760a096abcb8d1920fad190b7efb7eac2683b504a0b095579"
+        }
+      }
+    },
+    {
+      "id": "12b1b117ec52608d816ac5fcf5e066084815eafbd0801b77970e97aa4dad81bd",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=55985890",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-391-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-391-2021 (LegiScan sponsor list): Establishes the \"Abolition of Abortion in Missouri Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-391-2021/MO-SB-391-2021.comm-sub.txt",
+          "sha256": "209cc7e58702d2414d8919fd758ba1b4d65662dd48a27b78109da5426d098ef1"
+        }
+      }
+    },
+    {
+      "id": "141e4ff2906752be181bec709a5c6ef5050e8a5377c015cc7a4e64ec11258d4f",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=57091257",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-450-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-450-2021 (LegiScan sponsor list): Modifies provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-450-2021/MO-SB-450-2021.introduced.txt",
+          "sha256": "01300f5137f8d631fec9a9667ec45d3c001d3c20ae96280d082d61693d7f412f"
+        }
+      }
+    },
+    {
+      "id": "a87fda8a291077fcd31d01c4142e8873ba950187fb99a916e7aaae697ed3a96f",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=2899287",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-619-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-619-2025 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-619-2025/MO-SB-619-2025.introduced.txt",
+          "sha256": "45ee5e7ff7ee0e88d1f8859b6c03796b4717f28bfb8b00e53154b0ec7cada962"
+        }
+      }
+    },
+    {
+      "id": "b279e16e3437afcecab1e37b9f76ca67db21cd5fd0e743ef0176df9cc0b429e5",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259881",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-699-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-699-2022 (LegiScan sponsor list): Establishes the \"Abolition of Abortion in Missouri Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-699-2022/MO-SB-699-2022.introduced.txt",
+          "sha256": "7ebcc095846558b59ed5acb2a3963677a8d6c465f1ca27dec286b71081a6a6a2"
+        }
+      }
+    },
+    {
+      "id": "883c4dc514d2d8e93c6e1e60a10c213a13b6e173b9d8935ce36ee23743b6ff30",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=388",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-775-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-775-2024 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-775-2024/MO-SB-775-2024.introduced.txt",
+          "sha256": "18a210a10d33f4277e8baeaa7febe3a9ea784c9063d97bccd58799f880a6e35b"
+        }
+      }
+    },
+    {
+      "id": "a626841a21271cc661d2a05dc792673a5d8e45da34ca7e674360cea31515a99c",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=382",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-951-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-951-2026 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-951-2026/MO-SB-951-2026.introduced.txt",
+          "sha256": "81c3a07dd8e95c0de9694d4fb1fcc4ae856eb656b828b08860075fdeaebcf038"
+        }
+      }
+    },
+    {
+      "id": "53a6a511f0e09c34539c68ee93adb9a832f6162ea3897f580dc58340ffbe9a2e",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=396",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SJR-71-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SJR-71-2026 (LegiScan sponsor list): Establishes provisions relating to reproductive health care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-71-2026/MO-SJR-71-2026.introduced.txt",
+          "sha256": "e46b5893a7befa8d460f50f82693fa41ba6f1a82243b94f024b82a9094343040"
+        }
+      }
+    },
+    {
+      "id": "3158e1ca52546b90a330d1b247728426709576796551973c3a816e9cc70ad3f6",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SJR-9-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SJR-9-2025 (LegiScan sponsor list): Establishes provisions relating to reproductive health care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-9-2025/MO-SJR-9-2025.introduced.txt",
+          "sha256": "304cc1e83384fff1a62010f6e8f309b61266e535df5f9dc31e1c642a306597b5"
+        }
+      }
+    },
+    {
+      "id": "d278ec23899cfdf4fa09ef78c92c40170f5fe3055196955f2e5922ed6e722415",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/bill/SB780/2022",
+      "date": "2021-12-01",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-780-2022",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MO 2022 Regular Session SB780: Mike Moon is listed as a primary sponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "33b976a815bbafa1c670b9f7ff80bda4215aa2c7e76a00a152ddca9b051d5b75",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=400",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "On March 8, a senator offered an amendment to Senate Bill 775 to protect Missouri students from the influence of pornographic books in school libraries. I support this amendment. The innocence of the minds of our youth must be protected, and we should not allow books to be displayed in public that depict explicit scenes.",
+      "note": "Missouri Senate news release statement on an amendment about books in school libraries, as senator.",
+      "subjects": [
+        "school library books",
+        "explicit content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:50:47.730Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "75bf544a6bfc2da74a92fd0ceb7cdc1f8a9685a0ea640c176a51e3c9faf80672",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HR99&year=2015&code=R",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MO-HR-99-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HR 99 (2015): Insists that each member of the Missouri Congressional delegation endeavor and resolve to totally and completely repeal the Affordable Care Act",
+      "subjects": [
+        "urge Missouri's members of Congress to completely repeal the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "83cc055c3b968fd739fd04af2214ae096a70e3067c4d9be0a982cd8d2f1e3d47",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB780&year=2017&code=R",
+      "date": "2017-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-780-2017",
+      "act": "nay",
+      "motion": "HB 780 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MO House, HB 780 HBs FOR THIRD READING, 2017-04-03: nay (tally 147–7).",
+      "subjects": [
+        "create a task force to draft a request for federal permission to waive some Affordable Care Act rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddc43cd17114a9b5c49e10f6654bcfe77e4db0757be45581bcc42b1b9db21423",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1107&year=2015&code=R",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1107-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1107 (2015): Modifies provisions of the law relating to marriages other than a marriage between a man and a woman",
+      "subjects": [
+        "a bill to keep and tighten the Missouri law that recognizes only marriage between a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a452b3b8f6b8ac94fb0ad95119fc6ef9fb7c56896205f75a0a364e74b4d63907",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=244",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-727-2024",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading, 2024-03-14: nay (tally 19–10).",
+      "subjects": [
+        "raise teacher pay, change many other school laws, and let more families get private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ef727d1b6d8c139b6f97268d335ed5a538c108df21b3027d51b2dcc2378648a",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "Third Reading (HCS for HB 349)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading (HCS for HB 349), 2021-05-06: yea (tally 20–13).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -506,6 +1228,63 @@
       "found": 0,
       "at": "2026-11-12T21:23:45.937Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Missouri House co-sponsor page of House Resolution 2, 2020 second extraordinary session: https://www.house.mo.gov/CoSponsors.aspx?bill=HR2&year=2020&code=S2"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:16:35.630Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Moon\" Missouri state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Moon\" Missouri state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Moon\" Missouri state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/6005/race/11367/election/690 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/6005/race/11367/election/800 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

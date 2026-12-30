@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:18:39.893Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/98136cd214eb9eb55b287c01e87d6d0438f1aea88a67a27775232858b77d62d3",
+          "sha256": "98136cd214eb9eb55b287c01e87d6d0438f1aea88a67a27775232858b77d62d3"
+        }
       }
     },
     {
@@ -42,7 +46,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:18:39.893Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/98136cd214eb9eb55b287c01e87d6d0438f1aea88a67a27775232858b77d62d3",
+          "sha256": "98136cd214eb9eb55b287c01e87d6d0438f1aea88a67a27775232858b77d62d3"
+        }
       }
     },
     {
@@ -64,7 +72,192 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:18:39.893Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fb75c14d50f760de9de91ad8c4d471c067f6f291b2cc43a591a7fdffe1d71ee6",
+          "sha256": "fb75c14d50f760de9de91ad8c4d471c067f6f291b2cc43a591a7fdffe1d71ee6"
+        }
+      }
+    },
+    {
+      "id": "b339d9a77b3ea6466f41d2a57769f679c8aac378c4501ea04d33c5bea4ff5c16",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240706025424/https://www.azvoterguide.com/candidate/corporation-commissioner/walden-rachel/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "3. Amending the Arizona State Constitution to grant a fundamental right to every individual to an abortion. O",
+      "note": "Own answer as a candidate for the Corporation Commission in 2024 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b5c7b9b267b6dc06c3f6b458c035c51179f3a807eb3808e6bf183d98e2561ad8",
+          "sha256": "b5c7b9b267b6dc06c3f6b458c035c51179f3a807eb3808e6bf183d98e2561ad8"
+        }
+      }
+    },
+    {
+      "id": "28890f071e4369cd4ca590fc9e477074ec12dde46ab46b081d74701eee988ea7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80158/race/30551/election/1455",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for AZ Mesa Public Schools Governing Board, 4-Year Seats (vote for two) candidate - Rachel Walden. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/55-walden.txt",
+          "sha256": "98136cd214eb9eb55b287c01e87d6d0438f1aea88a67a27775232858b77d62d3"
+        }
+      }
+    },
+    {
+      "id": "454d0ae2459961daee8d4154cc50e86df767d1b19b89623e6756cf76ae17f3d3",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240706025424/https://www.azvoterguide.com/candidate/corporation-commissioner/walden-rachel/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Securing the border by preventing all illegal crossings. S",
+      "note": "Own answer, as a candidate for the Arizona Corporation Commission in 2024, to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not. The page is read in its archive copy of July 2024.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:55:47.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b5c7b9b267b6dc06c3f6b458c035c51179f3a807eb3808e6bf183d98e2561ad8",
+          "sha256": "b5c7b9b267b6dc06c3f6b458c035c51179f3a807eb3808e6bf183d98e2561ad8"
+        }
+      }
+    },
+    {
+      "id": "609879429c1b0f47aba5d61a4efed2188d86cf33a9a2a8b21e2b32543c41a704",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/walden-rachel/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "developed a model policy to ban sexually explicit materials in libraries and classroom libraries.",
+      "note": "Biography in a voter guide; it is not known who wrote it.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-28T03:28:32Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4e9d8eff3dc8a9ee4e9190012c6921b0b0b305c727c328317e4e007c9526f49",
+          "sha256": "f4e9d8eff3dc8a9ee4e9190012c6921b0b0b305c727c328317e4e007c9526f49"
+        }
+      }
+    },
+    {
+      "id": "7792897d279b42f09aabd2725eacecefe05d32acf305defb042bf2627620f544",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/walden-rachel/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "6. Making available books and instructional materials that include sexually explicit images and themes in school classrooms and libraries. O",
+      "note": "Marked answer in a voter guide (O = opposes).",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-28T03:28:32Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4e9d8eff3dc8a9ee4e9190012c6921b0b0b305c727c328317e4e007c9526f49",
+          "sha256": "f4e9d8eff3dc8a9ee4e9190012c6921b0b0b305c727c328317e4e007c9526f49"
+        }
+      }
+    },
+    {
+      "id": "05815450511db526c4df1b55728d7f2db195bd00d1c873f4d9e334ba61630ff5",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/rachel-walden-92229b/the-taxpayer-buys-those-books-eed0e7/",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "Can go to the library and go through any shelf and pick up books and go through it, and no one knows what they're being exposed to. And also, The taxpayer buys those books. So it's not an issue of what we need to expose kids to. And do parents have a right to expose their kids to that? Yeah. Go buy the book yourself, though.",
+      "note": "PolitiQuote transcript of video interview, Episode 2, as candidate, on library books in schools.",
+      "subjects": [
+        "school library books",
+        "parents' say"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:45:05.310Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d69f86fc6c4c715cadfa1fc6e9947213138ec0edccc9315f775e0f61e4bdcdc8",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/rachel-walden-92229b/the-taxpayer-buys-those-books-eed0e7/",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "If you went on the radio and read those books, the FCC would fine you.",
+      "note": "PolitiQuote transcript of video interview, Episode 2, as candidate, on library books.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 16 search",
+        "fetched_at": "2026-12-28T04:45:05.310Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce2ff2549ce5ae9e8accb706b1726b1f0ed47dd01fd41da6e0819d54ead59fca",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/80158/race/30551/election/1455",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -143,6 +336,157 @@
       "found": 3,
       "at": "2026-11-11T04:18:39.893Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Rachel Walden\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Rachel Walden\" Arizona 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Rachel Walden\" \"2020 election\" interview OR debate",
+        "search: Rachel Walden Arizona Corporation Commission 2024 candidate 2020 election Trump won OR Biden legitimate",
+        "search: Rachel Walden Mesa school board candidate questionnaire election integrity 2020 election",
+        "opened: https://www.kawc.org/news/2024-10-14/arizona-corporation-commission-candidates-republican-rachel-walden (nothing on 2020 election)",
+        "opened: https://breakingbattlegrounds.substack.com/p/rachel-walden-on-getting-schools (Dec 2021, no transcript, nothing on 2020 election)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Rachel Walden Arizona Corporation Commissioner voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://ballotpedia.org/Rachel_Walden"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rachel Walden\" Arizona Commissioner asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rachel Walden\" Arizona Commissioner campaign website issues abortion life reproductive rights; \"Rachel Walden\" Arizona Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Rachel Walden\" Arizona Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 7 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 16 pages listed, 11 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rachel Walden\" Arizona Commissioner oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites, pages saved for other topics"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:55:47.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rachel Walden\" Arizona Commissioner candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80158/race/11091/election/1243 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80158/race/11091/election/1113 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80158/race/30551/election/1455 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Rachel Walden of Arizona Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Rachel Walden Arizona Commissioner official website issues health care\": finished",
+        "18 pages listed, 15 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:30:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

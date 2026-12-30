@@ -18,7 +18,151 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T01:27:26.542Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5aa05ea80cb7c9296eb6da2d995da4addef2c12450b58ab357a6373f2f42661c",
+          "sha256": "5aa05ea80cb7c9296eb6da2d995da4addef2c12450b58ab357a6373f2f42661c"
+        }
+      }
+    },
+    {
+      "id": "17991ad2bc9b29c566255e486f157a8a00858a6258265b0f67f76c5e35ec7572",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "No. MAGA extremists and election deniers who advance the Big Lie and worked to subvert our democracy need to be held accountable. My opponent rallied in San Clemente with now criminally indicted January 6th insurrectionists associated with the Three Percenters militia group who sought to overturn the election. In contrast, I condemn these groups.",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. Candidate for the State Assembly then.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/90a7ee897ec6a88151274aeb45bcf735dfd815af83dcdd536df2caf2043a918d",
+          "sha256": "90a7ee897ec6a88151274aeb45bcf735dfd815af83dcdd536df2caf2043a918d"
+        }
+      }
+    },
+    {
+      "id": "7b6b6ee3d4db1d0f233361c26cd35048af38264b2d3d2e3f9d618cfa0a051f6b",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I am 100 percent pro-choice and believe we need stronger protections for women’s reproductive freedom in California after the Supreme Court overturned Roe.",
+      "note": "Voice of OC candidate questionnaire, State Assembly race, on California abortion laws; then Mayor Pro Tem of San Clemente.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:49:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/90a7ee897ec6a88151274aeb45bcf735dfd815af83dcdd536df2caf2043a918d",
+          "sha256": "90a7ee897ec6a88151274aeb45bcf735dfd815af83dcdd536df2caf2043a918d"
+        }
+      }
+    },
+    {
+      "id": "a780981a8a0785a3ce0f0db956432605019575d25d769784f76ed0559e1aeb13",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "Public noticing and transparency is what allowed our community to expose and then beat back a radical anti-abortion resolution.",
+      "note": "Voice of OC candidate questionnaire, on a local resolution in San Clemente.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:49:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/90a7ee897ec6a88151274aeb45bcf735dfd815af83dcdd536df2caf2043a918d",
+          "sha256": "90a7ee897ec6a88151274aeb45bcf735dfd815af83dcdd536df2caf2043a918d"
+        }
+      }
+    },
+    {
+      "id": "fecd38d700e60208c15b0dca8e14bbbb558826ca9c37a4b0b887bbd638488f9f",
+      "kind": "record",
+      "url": "https://www.usmayors.org/wp-content/uploads/2023/04/USCM-FINAL-FINAL-Mayors-Letter-on-Gun-Safety-Legislation-to-Congress-041923.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "passage": "to ban assault weapons and large capacity magazines and to strengthen the background check system, bills that could have prevented what happened in Louisville and Nashville",
+      "act": "signed",
+      "motion": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of San Clemente, CA: it urges Congress to immediately pass legislation to do this.",
+      "note": "Signed an open letter from mayors to Congress (U.S. Conference of Mayors, 2023-04-19) as Mayor of San Clemente, CA: it urges Congress to immediately pass legislation to do this.",
+      "subjects": [
+        "assault weapons ban",
+        "magazine limits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1022a1779aa22102129ba9ef326e8e598ae92d27aafe2b63b0888119502990e9",
+          "sha256": "1022a1779aa22102129ba9ef326e8e598ae92d27aafe2b63b0888119502990e9"
+        }
+      }
+    },
+    {
+      "id": "7e3e08e86bf0055a2479dff525030abb76359766d730b26232b23b4647eaba8e",
+      "kind": "own-words",
+      "url": "https://www.voterdecoder.org/candidates/2640",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I also support moving California toward a single-payer system over time, because the administrative overhead of our current multi-payer system wastes billions that should be spent on actual care.",
+      "note": "Candidate statement for State Senate race, on single payer",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5395af826d2892f0852f12b81edeaf3504858c91de9cbffee59f2eaa8e465a8",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "she refused to answer whether she supports marriage equality",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -51,6 +195,182 @@
       "found": 1,
       "at": "2026-11-13T01:27:26.542Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: California voter ID Huntington Beach Assembly member statement Proposition",
+        "search: California legislators SAVE Act proof of citizenship statement Assembly Senate Democrats oppose",
+        "search: Vote411 California legislature candidate voter ID answer",
+        "search: Assemblymember Gail Pellerin SAVE Act voter ID statement",
+        "search: Kelly Seyarto OR Suzette Valladares OR Rosilicie Ochoa Bogh voter ID bill California",
+        "search: Assemblymember Tangipa OR Hadwick OR Sanchez OR Chen voter ID photo ID California press release",
+        "search: California Republican legislators voter ID initiative Carl DeMaio Reform California signatures statement",
+        "search: Senator Steve Padilla OR Scott Wiener OR Monique Limón SAVE America Act statement voter ID California",
+        "search: California candidate questionnaire voter ID Assembly District 2024 voter guide",
+        "search: California lawmakers bill banning local voter ID requirements SB 1174 Pellerin statement",
+        "search: California Assembly Republican Caucus voter ID proof of citizenship Assemblymember op-ed",
+        "search: California 2026 voter ID ballot measure lawmakers debate interview Assemblymember",
+        "search: Prop 39 voter ID California voter guide arguments for against signed Assemblymember Senator",
+        "search: Tangipa pushing for voter ID ballot measure",
+        "search: Newsom signs SB 1174 voter ID Min Pellerin Hadwick Seyarto floor debate quotes",
+        "search: California Democrats legislators respond Prop 39 voter ID oppose campaign Rivas Limón Pellerin Wicks",
+        "search: Assemblymember Leticia Castillo OR Heath Flora OR Joe Patterson OR Alexandra Duarte voter ID Proposition 39",
+        "search: California Huntington Beach voter ID Measure A legislators Assembly Senate statement",
+        "search: California AB 1 voter ID ban bill Pellerin Berman statement Huntington Beach voter ID",
+        "search: California SB 1174 voter ID prohibit local Pellerin Senate floor debate Republicans",
+        "search: SAVE Act California legislators Wiener Padilla Pellerin proof of citizenship statement",
+        "search: California voter ID initiative Carl DeMaio Reform California legislators Republicans Tangipa Sanchez voter ID",
+        "search: California bill ban voter ID requirements local governments 2025 Assembly vote Dahle Seyarto Strickland quoted",
+        "search: California Legislature SAVE America Act resolution oppose Assembly Joint Resolution proof of citizenship",
+        "search: Gail Pellerin voter ID Huntington Beach bill voter ID quote",
+        "search: CalMatters voter ID California bill Legislature Republicans Democrats debate mail ballot ID",
+        "search: Prop 50 redistricting California voter ID Trump executive order proof of citizenship California legislators respond",
+        "search: Assembly Elections Committee hearing voter ID bill California AB 2023 2024 2025 testimony",
+        "search: leginfo.legislature.ca.gov SB 1174 voter ID bill analysis floor",
+        "search: Joe Patterson AB 1214 voter ID Assembly Elections Committee",
+        "search: Proposition 39 California voter ID legislators Democrats Republicans arguments ballot pamphlet signed",
+        "search: California lawmakers SAVE America Act state legislators letter Rivas Limón Weber proof of citizenship",
+        "search: Courthouse News California lawmakers knock down voter ID bill in committee Pellerin Patterson Hadwick Tangipa",
+        "search: Republican lawmakers California voter ID press conference Sacramento Assembly Republican Caucus voter ID bill",
+        "search: California legislators SAVE Act proof of citizenship statement Democrats oppose",
+        "search: California Republican legislators voter ID initiative DeMaio Huntington Beach statement",
+        "search: Gail Pellerin voter ID statement SAVE Act",
+        "search: California Senate Republican Caucus press release voter ID photo ID elections",
+        "search: Assembly Republican Caucus voter ID bill Tangipa Sanchez Alanis",
+        "search: Huntington Beach voter ID Measure A legislators amicus brief",
+        "search: California legislative leaders letter Trump executive order elections proof of citizenship Rivas Limón",
+        "search: Seyarto Niello voter ID op-ed California",
+        "search: California SB 1174 local voter ID ban Pellerin Newsom",
+        "search: Assembly member newsletter SAVE America Act married women California",
+        "search: California voter ID ballot measure 2026 legislators support oppose",
+        "search: Legislative caucus statement SAVE Act voter suppression California",
+        "search: Akilah Weber Pierson voter ID bill placeholder statement",
+        "search: Senate Elections Committee Voter Identification in California hearing",
+        "search: Prop 39 voter ID California legislators quoted",
+        "search: Tangipa voter ID ballot measure statement Mother Lode",
+        "search: California lawmakers knock down voter ID bill committee Pellerin",
+        "search: Ochoa Bogh Valladares Alanis Sanchez Hadwick voter ID letter",
+        "search: Poison Pill voter ID Assembly Republican Caucus competing measure"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris Duncan\" California state senator asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris Duncan\" California state senator campaign website issues abortion life reproductive rights; \"Chris Duncan\" California state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris Duncan\" California state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 9 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Duncan\" California state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Duncan\" California state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

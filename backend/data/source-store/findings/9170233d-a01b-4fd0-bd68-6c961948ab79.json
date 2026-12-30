@@ -21,6 +21,128 @@
       "found": 0,
       "at": "2026-10-28T23:12:56.599Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Nick Myers\" \"2020 election\" Biden won OR stolen OR fraud Arizona Corporation Commission",
+        "search: \"Nick Myers\" Arizona 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Nick Myers\" Arizona \"2020 election\" interview OR debate corporation commission",
+        "search: Nick Myers Arizona Corporation Commission candidate 2022 2020 election stolen OR legitimate OR rigged",
+        "opened: https://www.abc15.com/news/political/elections/one-on-one-with-republican-acc-candidate-nick-myers (nothing on 2020 election)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Nick Myers Arizona Corporation Commissioner voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://ballotpedia.org/Nick_Myers_(Arizona)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nick Myers\" Arizona Commissioner asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 8 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nick Myers\" Arizona Commissioner oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nick Myers\" Arizona Commissioner candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/51879/race/28163/election/1426 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51879/race/11091/election/904 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51879/race/11091/election/980 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Nick Myers of Arizona Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Nick Myers Arizona Commissioner official website issues health care\": finished",
+        "21 pages listed, 17 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:02:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

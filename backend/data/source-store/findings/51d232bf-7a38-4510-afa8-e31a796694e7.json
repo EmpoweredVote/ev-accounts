@@ -29,6 +29,190 @@
       "found": 0,
       "at": "2026-11-13T20:38:23.880Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file",
+        "search 1 (name + oil gas drilling): returned only an offshore drilling company named Noble; nothing about this person",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing naming this person",
+        "search 3 (fracking or coal mining): nothing naming this person",
+        "search 4 (energy issues): returned voter-guide profiles confirming a 2026 general-election run for state House, District 32, Position 1 (https://ivoterguide.com/candidate/93097/race/34993/election/1502), and an advocacy-group survey with no energy answers; no energy statement",
+        "search 5 (fossil fuels or natural gas or coal mine statement, Washington): nothing naming this person",
+        "search 6 (campaign site drilling oil gas energy): no results from the campaign site",
+        "campaign site https://electdanica.com and https://www.electdanica.com/platform: read; platform page has only a heading and a support-the-campaign section, no text on energy, drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not reviewed (allowance spent on the six searches and campaign pages)",
+        "not reviewed: https://arcwa.org/wp-content/uploads/2026/06/Danica_Noble.pdf (survey on disability topics per search excerpt)",
+        "not a sitting legislator, so no floor votes or sponsorships to check"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:24.713Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 2 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Danica Noble\" Washington state representative campaign website issues abortion life reproductive rights; \"Danica Noble\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Danica Noble\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 7 pages listed, 2 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Danica Noble\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Danica Noble\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Danica Noble\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://arcwa.org/wp-content/uploads/2026/06/Danica_Noble.pdf",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-32-2026-primary/",
+        "https://www.kuow.org/stories/primary-elections-2026-danica-noble-candidate-for-position-1-legislative-district-32",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_32/55625/721",
+        "https://housedemocrats.wa.gov/blog/2026/03/09/democrats-advance-package-of-bills-to-strengthen-voting-rights-and-election-integrity/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Danica Noble Washington state representative campaign website issues abortion; Danica Noble Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Danica Noble of Washington said about abortion?); 18 pages listed or crawled, 9 opened, 6 barred by the site's robots file, 3 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.845Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.213Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Danica Noble\" Washington state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93097/race/34993/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93097/race/28835/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.132Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Danica Noble of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Danica Noble Washington house of representatives official website issues health care\": finished",
+        "13 pages listed, 11 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:14:20Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1,6 +1,129 @@
 {
   "politician_id": "32768af6-7d8c-4727-aec2-9110f38d375e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10fef9c5322ff201d6bdcc1564a0ae4f93a99d2fa02fde1f3effb86cfd7b1f7f",
+      "kind": "own-words",
+      "url": "https://hud.gov/news/hud-no-25-146",
+      "date": "2025-12-11",
+      "date_precision": "day",
+      "passage": "We cannot forego the thought that because a record number of illegal aliens came to our country under Biden, prices have risen and supply has been squeezed.",
+      "note": "In a Fox Business interview quoted in a HUD release, he blames the number of people who entered illegally for higher housing costs. Nothing here on asylum terms; saved only because no closer statement was found.",
+      "subjects": [
+        "border crisis and illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.250Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6a274a6cdf38aa197c8dbf76e4246a86bf95d3ad820966e23cbb2ea447c76efa",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=84R&Bill=SB757",
+      "date": "2015-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-757-2015",
+      "act": "yea",
+      "motion": "SB 757Third Reading House",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, SB 757Third Reading House, 2015-05-22: yea (tally 106–34); census gate: none.",
+      "subjects": [
+        "Repeals the production tax on crude petroleum"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:05:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-SB-757-2015.enrolled.txt",
+          "sha256": "8a1f714da39116473a35407c5baaa2046f0ddb0b242e826e782d3ffc3bdd3809"
+        }
+      }
+    },
+    {
+      "id": "711fa259c104d2f74bb386fa618fc252fc643f81aa9c286463a14c612729b6ba",
+      "kind": "own-words",
+      "url": "https://www.ortl.org/?p=28493",
+      "date": "2025-11-04",
+      "date_precision": "day",
+      "passage": "They say that we care for babies only when they’re in the womb, but that we care nothing for them or for their mothers once they’re actually born,",
+      "note": "Remarks as HUD Secretary to a pro-life pregnancy help group, rejecting the claim that the pro-life side is only pro-birth.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6eeeee73b35e304097dc71af4193030291a5981fed5a5d9b336cb8121f194bed",
+          "sha256": "6eeeee73b35e304097dc71af4193030291a5981fed5a5d9b336cb8121f194bed"
+        }
+      }
+    },
+    {
+      "id": "9992a2247f6816a8006832e70afcb179ea3c744d475361601ccbdeab3f66e911",
+      "kind": "own-words",
+      "url": "https://www.ortl.org/?p=28493",
+      "date": "2025-11-04",
+      "date_precision": "day",
+      "passage": "But I care for people from the womb to the tomb.",
+      "note": "Remarks as HUD Secretary at the same briefing with a pro-life pregnancy help group.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6eeeee73b35e304097dc71af4193030291a5981fed5a5d9b336cb8121f194bed",
+          "sha256": "6eeeee73b35e304097dc71af4193030291a5981fed5a5d9b336cb8121f194bed"
+        }
+      }
+    },
+    {
+      "id": "8a6d4b5eb30dc9fedad5bc721a06d39fb6684ae7dcce70cf67d8a1435f9d6da7",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/832/pdf/83C2DAY03FINAL.PDF",
+      "date": "2013-07-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2-S2-2013",
+      "act": "yea",
+      "motion": "passage on third reading, Record 29",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, final passage in the House, 2013-07-10: yea (tally 96–49); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, except to prevent the woman's death or serious lasting harm to her body, or when the fetus has a severe abnormality. It also sets rules for clinics, doctors and abortion pills.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -66,6 +189,154 @@
       "found": 0,
       "at": "2026-12-02T21:52:04.803Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border crisis and illegal entry"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 \"Scott Turner\" asylum: returned only mental-asylum history pages, nothing on this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned general program pages, none naming him",
+        "search 3 Title 42 border: returned general Title 42 pages, none naming him",
+        "search 4 border bill asylum 2024: returned Senate border-bill pages; he is not a sponsor (he held no legislative seat)",
+        "search 5 immigration issues border: returned pages about other members with similar names, plus news on his housing and immigration remarks",
+        "search 6 site:hud.gov asylum border: returned HUD press releases on barring illegal aliens from housing aid; none mention asylum",
+        "official site https://www.hud.gov/news/hud-no-25-146 and https://www.hud.gov/news/hud-no-25-051 read: housing and illegal-immigration statements only, nothing on asylum terms",
+        "one more news search on his name with asylum seekers and refugees: no asylum statement found",
+        "not reviewed: https://www.rawstory.com/scott-turner-immigration/ (page text did not load usable article body)",
+        "blocked: https://ballotpedia.org/Scott_Turner (no readable text returned)",
+        "congress.gov: not applicable, he holds an executive office and has no sponsorships or votes"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.250Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "lease sales and drilling permits",
+        "Arctic refuge",
+        "all of the above energy"
+      ],
+      "places": [
+        "confirmed in office: https://www.hud.gov/aboutus/leadership/scott-turner names him Secretary of Housing and Urban Development, confirmed Feb 5 2025; the page says nothing on the subject",
+        "On the Record: 0 appearances",
+        "search 1 (oil gas drilling): nothing on the subject; results were bios and testimony, no drilling statements",
+        "search 2 (offshore drilling OR public lands leasing): nothing on the subject; results were about Interior leasing programs and never mention him",
+        "search 3 (fracking OR coal mining): nothing on the subject; results were about other people named Turner",
+        "search 4 (energy issues): only HUD building energy code rollback for new construction, which is not drilling or mining; a news story at https://justthenews.com/politics-policy/energy/trump-admin-lower-housing-costs-removing-biden-era-green-energy-mandates-hud quotes him only on construction costs",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): nothing on the subject; no result mentions him",
+        "search 6 (official site, hud.gov): nothing on the subject; only a joint task force with Interior on federal land for housing, which is not drilling",
+        "Ballotpedia: https://ballotpedia.org/Scott_Turner fetch returned empty content, not reviewed",
+        "his office does not directly set drilling or mining policy"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:40:02.787Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Turner HUD \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Turner confirmation hearing \"2020\" election Biden won Senate Banking",
+        "search: Scott Turner Trump 2020 election \"stolen\" OR \"rigged\" OR \"fraud\" (returned a different Turner)",
+        "search: Scott Turner HUD January 6 2021 electoral votes statement; 2020 election interview OR debate",
+        "no page opened: no result carried his words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Scott Turner\" HUD Secretary \"voter ID\" OR \"photo ID\"",
+        "search: \"Scott Turner\" HUD \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Scott Turner\" HUD voter ID support sworn statement OR utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 11 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Turner\" Secretary of Housing and Urban Development campaign website issues abortion life reproductive rights; \"Scott Turner\" Secretary of Housing and Urban Development candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Turner\" Secretary of Housing and Urban Development abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 14 opened, 6 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Turner\" Secretary of Housing and Urban Development school library books book ban: finished",
+        "9 pages listed, 6 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Scott Turner of U.S. Secretary of Housing and Urban Development said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Scott Turner U.S. Secretary of Housing and Urban Development official website issues health care\": finished",
+        "27 pages listed, 19 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:21:19Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

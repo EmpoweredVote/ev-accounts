@@ -605,6 +605,706 @@
         "fetched_at": "2026-11-14T14:03:00.503Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5bb7a26fd54ff20b4ba6ea685aab9be8fb88a5c90e8ebfb8415c2ab6f9e2cad7",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "yea",
+      "motion": "Third Reading W/scs1 RSN# 2503",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY Senate, Third Reading W/scs1 RSN# 2503, 2023-02-23: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "1e8436bdc0c29df1fc815bfa6b653c96c0e473e079d9e648844b13aa3e32bab5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 3487",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3487, 2025-03-12: yea (tally 30–7); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "bfbea0f06a76d6d90f8ad3ffa9bc57c24f9ec72259c038c986f147c53207bddf",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/18RS/HB261.htm",
+      "date": "2018-03-22",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-261-2018",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 618",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 618, 2018-03-22: yea (tally 37–0); census gate: near-unanimous.",
+      "subjects": [
+        "Strikes the separate acreage cap on adding underground coal workings through a minor permit revision"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-261-2018.introduced.txt",
+          "sha256": "07e3974d291b7036fb7ca06d10f09c749435ffb981c7687a85df8c0b5abc873d"
+        }
+      }
+    },
+    {
+      "id": "3d24926865991fb4299dc2e2de1c84e5130d31905cb4fa6934bd44ca1d9533ce",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 2736",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2736, 2023-03-29: yea (tally 31–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "186646f6e8b5ceb6ed150518bd22e8ac0fd7dbf3edd0190745c665adafa692a8",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/18RS/SB249.htm",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-249-2018",
+      "act": "yea",
+      "motion": "Senate: Third Reading W/SCA 1 RSN# 524",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading W/SCA 1 RSN# 524, 2018-03-09: yea (tally 38–0); census gate: near-unanimous.",
+      "subjects": [
+        "Drops the hearing and finding once needed before permitting a well closer to a boundary or another well than the spacing rule allows",
+        "Widens the grounds for a well spacing exception to include geologic mapping and reservoir data"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:32:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-249-2018.introduced.txt",
+          "sha256": "0d7674e9d9d2a3fb1b5c7c59ce7370ad6fb5e7fb98d51dffd3691a498dbeeff7"
+        }
+      }
+    },
+    {
+      "id": "cf2c6f8443779777180441fe7690fab16345ec18ad93c378832cb47cc151ffd5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb251.html",
+      "date": "2020-03-17",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-251-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading W/scs1 RSN# 1330",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading W/scs1 RSN# 1330, 2020-03-17: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "takes excavations made from a refuse fill out of the open-pit coal mine definition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-251-2020.introduced.txt",
+          "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
+        }
+      }
+    },
+    {
+      "id": "d3532a7c0c7349e348b9e7222b1dd34301133245b650d57961e778dfb6d037a9",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb251.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-251-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 1462",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 1462, 2020-04-15: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "takes excavations made from a refuse fill out of the open-pit coal mine definition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-251-2020.introduced.txt",
+          "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
+        }
+      }
+    },
+    {
+      "id": "aec274b88bbb370d64d7d400a54f9de6927bcb6135170b4d2788da5b072f7c8b",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb148.html",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-148-2019",
+      "act": "yea",
+      "motion": "pass HB 148 (RSN 1010; final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, pass HB 148 (RSN 1010; final), 2019-03-14: yea (tally 32–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e1e535b4a2baf836cac08d7bd720f4f1797c8ce30f31d2cfec13f82a4a7dbdca",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "yea",
+      "motion": "veto override, final passage (RSN 2353)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, veto override, final passage (RSN 2353), 2022-04-13: yea (tally 31–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53bfd18f67e03cdc42f5d568e1c1b58fc7aceb39bbf853bebd8cd4c9d08945c2",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/sb321.html",
+      "date": "2022-03-16",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-321-2022",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 2134",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2134, 2022-03-16: yea (tally 31–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-321-2022/KY-SB-321-2022.introduced.txt",
+          "sha256": "ddee775aa2b74eed1644ae3d45f48f94d6afb4a5231e1b29f00be3e541bc7ea0"
+        }
+      }
+    },
+    {
+      "id": "1921b38437f60372509d28e67bf9dd0f4b1e81e32bd10d8f660a602d386d795f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/sb9.html",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2019",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 803",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 803, 2019-02-14: nay (tally 31–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-9-2019/KY-SB-9-2019.introduced.txt",
+          "sha256": "6d7c0d2b7e82bb48d51d60d30987777394b643f4bbb62b81791841a862fa0121"
+        }
+      }
+    },
+    {
+      "id": "788e0266c5bd862b62e9f03e6090c6730131cddd757b9c052d2a6d06d3f20b32",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb5.html",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-5-2019",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 957",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 957, 2019-03-13: yea (tally 32–4); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4eb7fbc1175b8a125c326514d9dadbf135fdcefd53574886aaf61b7848b67df",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 1835",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 1835, 2021-03-30: yea (tally 32–6); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acd1f4dca5899730512672a59596bea8d0cdb53b0c69610d6e84d8b77e8d9a19",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb9.html",
+      "date": "2020-01-27",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 1166",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 1166, 2020-01-27: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dfd0d4592f91e5c6a22185af26efe4efd7030f5b3d03458d7b7b5a3591c09074",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/sb9.html",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2021",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 1499",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 1499, 2021-01-07: yea (tally 32–4); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a2c3b06c655aaad5503c38b4f593d75054576c912b537e800230d0f5373f2b0d",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb312.html",
+      "date": "2026-03-20",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-312-2026",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 3966",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3966, 2026-03-20: yea (tally 30–7); census gate: none.",
+      "subjects": [
+        "concealed-carry license for ages 18 to 20",
+        "provisional license valid until age 21",
+        "switch to standard license"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Kentucky); operative text read by a Sonnet fill agent from the official Kentucky text (Chaptered, 0000-00-00; official copy, https://apps.legislature.ky.gov/law/acts/26RS/documents/0173.pdf (LegiScan doc 3442881)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-14T10:05:45.787467Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KY-HB-312-2026.chaptered.pdf",
+          "sha256": "63c37beef2557d8aa85b424bd92efeb42ef4cd70465d63cb2117ec40b0402fee"
+        }
+      }
+    },
+    {
+      "id": "b5237155af359ff1aeddec028716670f8d2d3c2899caa9565e8f312df3d38e78",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb5.html",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-5-2024",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 3009",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3009, 2024-03-15: yea (tally 27–9); census gate: multi-subject.",
+      "subjects": [
+        "no parole or release when a stolen firearm is used or the person is a felon",
+        "confiscated homicide guns destroyed rather than resold",
+        "higher felony class for firing a gun in wanton endangerment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Kentucky); operative text read by a Sonnet fill agent from the official Kentucky text (Chaptered, 0000-00-00; official copy, https://apps.legislature.ky.gov/recorddocuments/bill/24RS/hb5/bill.pdf (LegiScan doc 2980560)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-14T10:05:45.787467Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KY-HB-5-2024.chaptered.pdf",
+          "sha256": "3887df09ff18c27e4fbc73e5ad1761759ef913b5c756480883a1543dcea708e6"
+        }
+      }
+    },
+    {
+      "id": "d59608e798d28c93dedb150557d82140471b2b89bad47d462c40a7f669d4fbab",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb78.html",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-78-2026",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 4024",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 4024, 2026-03-26: yea (tally 32–6); census gate: none.",
+      "subjects": [
+        "no civil suits against gun and ammunition makers or sellers for criminal misuse",
+        "local liability rules preempted",
+        "makers and sellers may sue over barred claims"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk data (gun-policy Stage 5, Kentucky); operative text read by a Sonnet fill agent from the official Kentucky text (Chaptered, 0000-00-00; official copy, https://apps.legislature.ky.gov/law/acts/26RS/documents/0177.pdf (LegiScan doc 3443083)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-14T10:05:45.787467Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KY-HB-78-2026.chaptered.pdf",
+          "sha256": "fd5594be2aacdb70f2dae01bee4fb82fbeaef7443ea9f18e54c02f150620282f"
+        }
+      }
+    },
+    {
+      "id": "d34f8a907e231bf1a880dc7fc1148286bce34646fc2bb786fd6b85217c1d970f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb396.html",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-396-2019",
+      "act": "yea",
+      "motion": "Third Reading RSN# 934",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KY Senate, Third Reading RSN# 934, 2019-03-07: yea (tally 37–0).",
+      "subjects": [
+        "let more kinds of employer groups offer health plans to their members"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f74a4f64a1a9d5e55c88dca3e54c830103a82e339b71a7702112bc06937a20dd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb2.html",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-2-2024",
+      "act": "yea",
+      "motion": "Third Reading RSN# 3008",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading RSN# 3008, 2024-03-15: yea (tally 27–8).",
+      "subjects": [
+        "let voters decide on a change to the state constitution that would allow state money for education outside the public schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a48236c753a8cbcd018e2e3e7c3a3ecc80bfbd16985195fc8f1c2e1a0c6ab8cd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "yea",
+      "motion": "PASS HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, PASS HB 1, 2026-02-27: yea (tally 33–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a05000dc6fca39b5aae79b12a696756f6431b6c84b362bee19ae1ba77e994e0",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "yea",
+      "motion": "OVERRIDE VETO FINAL PASSAGE HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, OVERRIDE VETO FINAL PASSAGE HB 1, 2026-03-17: yea (tally 31–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5dc3584a3f4afd0ca3e97ad9dfdedd041532c3579a2da7a6e3f8b53b8e1409c2",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb563.html",
+      "date": "2021-03-16",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-563-2021",
+      "act": "yea",
+      "motion": "Third Reading W/scs1 RSN# 1782",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading W/scs1 RSN# 1782, 2021-03-16: yea (tally 21–15).",
+      "subjects": [
+        "give a tax credit for donations to education accounts, which could pay for private school, for families earning up to 1.75 times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66deff26962ce001ed4a71a080346d471aa8a455fc77929053b04c4d35c4367a",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb563.html",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-563-2021",
+      "act": "yea",
+      "motion": "Third Reading RSN# 1823",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading RSN# 1823, 2021-03-29: yea (tally 23–14).",
+      "subjects": [
+        "give a tax credit for donations to education accounts, which could pay for private school, for families earning up to 1.75 times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c26f0a3b73b415bb86eef2fa647f051b68528a7497ccbda8a514000ea445c3b9",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/sb171.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-171-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 171 (2022): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46168ad5da2116509d5c5b4636f3fda264f0e5e9a116cf2679c4ba257b5e5d34",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/sb269.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-269-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 269 (2021): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -647,6 +1347,76 @@
       "found": 1,
       "at": "2026-11-14T14:03:00.503Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Julie Raque Adams\" Kentucky state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 3,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Julie Raque Adams Senator Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:55:00.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Julie Raque Adams\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Julie Raque Adams\" Kentucky state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

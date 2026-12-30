@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:51:36.224Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/df5f235fff571f0eb60984c07fd369177601a9002de2f004fb91e8fe503cfcdb",
+          "sha256": "df5f235fff571f0eb60984c07fd369177601a9002de2f004fb91e8fe503cfcdb"
+        }
       }
     },
     {
@@ -86,6 +90,422 @@
         "fetched_at": "2026-12-02T21:51:36.224Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d0ff3b7d40b35b937613dd116aedd255d7f1ad317f519b5b5ae63cfd26fc352c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2292",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-2292-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-07-27",
+      "note": "co sponsor of US-S-2292-2019 (cosponsor 2020-07-27): S 2292 (116th Congress): Asylum Abuse Reduction Act.",
+      "subjects": [
+        "Bars asylum for people who reach the southern land border through another country, unless they sought protection there and were denied, or meet narrow exceptions",
+        "Sends asylum seekers without entry papers at land ports to a U.S. embassy or consulate in Canada or Mexico for screening before admission"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s2292is.txt",
+          "sha256": "df5c7ed3159470b30c4598d4327d228eb8c0652036e885ee56e5ee6bf43c21c8"
+        }
+      }
+    },
+    {
+      "id": "9137c5a2afca8e846fd63cc863af01b7a211ec7d99b98c1ef8e7c73e19fa421a",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/border-czar-harris-downplays-migrant-crisis-during-georgia-fundraising-trip-going-rather-smoothly",
+      "date": "2023-05-14",
+      "date_precision": "day",
+      "passage": "Collecting checks and congrats from liberal elites while border communities descend into chaos is not leadership.",
+      "note": "Quoted in a news story from the outlet Fox News, when she was a former senator, about the border situation after Title 42 ended. She criticizes a visit by the Vice President; no statement on who may ask for asylum or on what terms.",
+      "subjects": [
+        "border enforcement",
+        "Title 42 ending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.837Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2576fe150d57767d5230a925df56d9db5187bc217cb075c57242678f7e880ab0",
+      "kind": "own-words",
+      "url": "https://legacy.sba.gov/article/2025/03/06/administrator-loeffler-announces-sba-reforms-put-american-citizens-first",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "Over the last four years, the record invasion of illegal aliens has jeopardized both the lives of American citizens and the livelihoods of American small business owners, who have each become victims of Joe Biden’s migrant crime spree.",
+      "note": "Statement in her name as SBA Administrator announcing citizenship checks for loan applicants and moving offices out of sanctuary cities. It describes illegal border crossings in strongly negative terms; it does not mention asylum.",
+      "subjects": [
+        "border enforcement",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.837Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0e534ce3d921cc9fd2aeaf1500da521ad9a936cbbe21afc4e0289ff9a735c83b",
+          "sha256": "0e534ce3d921cc9fd2aeaf1500da521ad9a936cbbe21afc4e0289ff9a735c83b"
+        }
+      }
+    },
+    {
+      "id": "b4bc6cb6848df5700617f27ffa391bab04b05351556c0b4b7c5b79613ef2c53b",
+      "kind": "own-words",
+      "url": "https://www.sba.gov/?p=37227",
+      "date": "2026-08-14",
+      "date_precision": "day",
+      "passage": "Since his first term, President Trump has unleashed American energy dominance by ending Green New Scam mandates, reviving clean, beautiful coal, and advancing drill, baby, drill,",
+      "note": "From an SBA news release announcing a 90% loan guarantee for energy producers, including coal mining firms and oil and gas operation support firms. She praises the push for more coal and more drilling and says the guarantee will expand domestic energy production.",
+      "subjects": [
+        "more drilling",
+        "support for coal",
+        "financing for energy producers",
+        "against clean energy mandates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:58.150Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/166fd55d8a850160ff282c5e150758ab9f382b3f75d7e4523c8e9ecd0d26892a",
+          "sha256": "166fd55d8a850160ff282c5e150758ab9f382b3f75d7e4523c8e9ecd0d26892a"
+        }
+      }
+    },
+    {
+      "id": "9d9aad6a6247efec5fa80551f53048a073c3dfb0aeb09cea96a2e6993c786418",
+      "kind": "own-words",
+      "url": "https://legacy.sba.gov/article/2026/08/24/sba-department-energy-partner-advance-president-trumps-american-energy-dominance-agenda",
+      "date": "2026-08-24",
+      "date_precision": "day",
+      "passage": "Through this partnership, the SBA and Department of Energy are strengthening access to capital in the private sector to ensure America’s fossil fuels, nuclear, and electric power technology and infrastructure are the most advanced and plentiful in the world.",
+      "note": "From an SBA news release on an agreement with the Energy Department to steer small-business investment funds toward energy production, including traditional energy. Only closely tied to the subject through support for fossil fuel supply.",
+      "subjects": [
+        "more oil, gas and coal production",
+        "financing for energy producers",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:58.150Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4f96840cda5e9f3a4635f92a8e2b2604926666511f03ee1f0a99c6a8f1527ecd",
+      "kind": "own-words",
+      "url": "https://foxbusiness.com/politics/biden-unleashing-us-fossil-fuels-more-powerful-than-any-bailout-bill-former-sen-loeffler",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "passage": "He's unleashed the power of the regulatory state against oil companies, against gas and other drillers who want to try to provide cheap, affordable, abundant, clean energy to America like no other country can.",
+      "note": "Said on a TV business show as a former senator, criticising the sitting president's rules on oil and gas drillers and saying domestic fossil fuels should be trusted over imports.",
+      "subjects": [
+        "looser drilling rules",
+        "more drilling",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:58.150Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5d9f61783f79df7ceb1d0c98d4812a0231dafa8acd43f6d3a321bfc7fbfc9756",
+          "sha256": "5d9f61783f79df7ceb1d0c98d4812a0231dafa8acd43f6d3a321bfc7fbfc9756"
+        }
+      }
+    },
+    {
+      "id": "e073779675a192d284a7c2a5c00950e1e2c3edcee9558b4f0651ef7b3e5390ce",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/politics/2020-election/loeffler-refuses-say-whether-trump-lost-spars-warnock-over-their-n1250172",
+      "date": "2020-12-06",
+      "date_precision": "day",
+      "passage": "But she did not go further.Asked again, she said that the process \"is still playing out\" and that \"we also have to make sure that Georgians know we have a process that works.\"Asked directly whether Trump lost, Loeffler said he \"has every right to use every legal recourse available.\"Warnock tells Georgia Sen.",
+      "note": "Refusal to answer. At the Dec 6, 2020 Georgia Senate debate she would not say whether Trump lost; she said the election process 'is still playing out'. Published by NBC News (reporter Allan Smith). The page text I could copy was partial.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a7ffac9538a63011697c48ee7479b6de77d5f392b40330797caa70fc44ddbb74",
+          "sha256": "a7ffac9538a63011697c48ee7479b6de77d5f392b40330797caa70fc44ddbb74"
+        }
+      }
+    },
+    {
+      "id": "a6acf6e751536addc39f8b25f99245acc190ccf0a4893ff968c1792d6a39aa1b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/live-update/pro-trump-mob-breaches-u-s-capitol/loeffler-i-cannot-now-in-good-conscience-object-to-electoral-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"I cannot now in good conscience object to the certification of these electors,\" Loeffler said.",
+      "note": "Her Senate floor statement on Jan 6, 2021. She had planned to object to Georgia's electors and withdrew it, giving the day's events at the Capitol as the reason. The page (PBS NewsHour, from AP) says she still believed there were election 'irregularities', but only that one word is directly quoted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5e83fe50e337570c27f8a6f8ff460e10f810e5d228074a43519e38ec4fe00a5e",
+          "sha256": "5e83fe50e337570c27f8a6f8ff460e10f810e5d228074a43519e38ec4fe00a5e"
+        }
+      }
+    },
+    {
+      "id": "aebf24551e9a7769c1116f4f0bce5611e8e32979a947893217b14d3e97886c86",
+      "kind": "own-words",
+      "url": "https://komonews.com/news/connect-to-congress/loeffler-declines-to-rule-out-formal-protest-of-bidens-win",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "5 runoffs as Loeffler takes on Democrat Raphael Warnock and Perdue faces Democrat Jon Ossoff.Loeffler, when asked whether she'd consider disputing the election when a joint session of Congress convenes for the final certification of Biden's election, replied, “I haven't looked at it.”",
+      "note": "Her answer (AP report on a local TV site, 16 Dec 2020) when asked if she would dispute the election result at the Jan. 6 joint session. It is a non-answer on who won; she does not say who won or whether it was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/807c9755fb4793cb95fb6eec225c4858cb081e62dfe82d9951c174946b238748",
+          "sha256": "807c9755fb4793cb95fb6eec225c4858cb081e62dfe82d9951c174946b238748"
+        }
+      }
+    },
+    {
+      "id": "ab2cbd03cdf926659e6fc2c71b0b6311484657ddca4ce67f7004aa8a5a5b0ee3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-S-3275-2019",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to the measure RC# 57",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, Cloture on the motion to proceed to the measure RC# 57, 2020-02-25: yea (tally 53–44); census gate: procedural.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "f64a31b560da1a283cf8ec1bd862ac4b594c10e0f75943d7fc731f2755ef832e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/160/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-160-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-160-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-160-2019/US-S-160-2019.introduced.txt",
+          "sha256": "35168a2938ac5a2bca489105f3c749d721fa890c3880b49f36a38ae0d9dd0599"
+        }
+      }
+    },
+    {
+      "id": "7dea0446346a21d689e04ad22e23958657fa504af4a38f4497e000cfbff601b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3275/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3275-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-3275-2019 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3275-2019/US-S-3275-2019.pcs.txt",
+          "sha256": "d78bc025728796f14f00cad116ffa29a3ca38d28ac722be83903a41c8a04459a"
+        }
+      }
+    },
+    {
+      "id": "90cd1909335a53394d1304d9927c3ed38724f49230815d8240d5c22621fa0636",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/69",
+      "date": "2020-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-S-69-2019",
+      "act": "sponsor",
+      "note": "Co-sponsor of S. 69 (116th Congress), Constitutional Concealed Carry Reciprocity Act of 2019, joined 2020-01-28 as a U.S. senator (official bill status file, govinfo BILLSTATUS-116s69).",
+      "subjects": [
+        "honor other states' carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 61",
+        "fetched_at": "2026-12-27T00:54:56Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s119/bills/BILLSTATUS-116s69.xml",
+          "sha256": "5e014a02d643ece3db088bd084da2a177e12b854f595502449e5c121193c7a48"
+        }
+      }
+    },
+    {
+      "id": "6d037f4c74986067461308ee0c693223467bcf49b239879d316ed0b6842011e3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS18-2.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I believe that there were last-minute changes to the November 2020 election process and serious irregularities that resulted in too many Americans losing confidence not only in the integrity of our elections but in the power of the ballot as a tool of democracy.",
+      "note": "On the Senate floor (Congressional Record). As a senator from Georgia.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (2020-election step 58)",
+        "fetched_at": "2026-12-27T01:25:45.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a3af2cf980a0d1411ea7973b3fd5a4578bf6072ce650ea351e848557c0c49934",
+          "sha256": "a3af2cf980a0d1411ea7973b3fd5a4578bf6072ce650ea351e848557c0c49934"
+        }
+      }
+    },
+    {
+      "id": "3c48ef956bf5d7625ccdecc1e578435490ea024b9a49577fe254092568bb3cf8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3610",
+      "date": "2020-05-07",
+      "date_precision": "day",
+      "instrument_id": "US-S-3610-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3610 (2020): American Healthshare Plans Act of 2020",
+      "subjects": [
+        "let groups called healthshare pools offer health plans to their members as an employer can"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6d91ef85efaee6260bccfe2542b89eab852bbf73ee05e0643af5f16af1c4603d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/695",
+      "date": "2020-08-04",
+      "date_precision": "day",
+      "instrument_id": "US-S-695-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 695 (2019): Education Savings Accounts for Military Families Act of 2019",
+      "subjects": [
+        "create accounts that children of military families can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f8bc71eb450e050b7e9f6e68b760abb6ebffa90e2ab67d54dc6c71ecf22a9d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/145",
+      "date": "2020-08-13",
+      "date_precision": "day",
+      "instrument_id": "US-S-145-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 145 (2019): CHOICE Act",
+      "subjects": [
+        "change the rules for private school scholarships for low-income families in Washington, D.C., and support private school programs for childr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -117,6 +537,122 @@
       "found": 4,
       "at": "2026-12-02T21:51:36.224Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "stopping asylum claims at the border",
+        "border wall",
+        "border enforcement"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract found no appearances)",
+        "search 1 \"Kelly Loeffler\" asylum: only biography pages and unrelated asylum stories; nothing from her on asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: policy pages only, none naming her; nothing on the subject",
+        "search 3 Title 42 border: one news story quoting her on a 2023 border visit (saved); nothing on Title 42 itself",
+        "search 4 border bill asylum 2024: Congressional Record and analyses of the 2024 Senate border bills, none naming her; she was not in the Senate then",
+        "search 5 immigration issues border: an issue-tracker page listing her 2019-2020 positions (lead only; its original sources not reached); cosponsorship of S.2292 is already on file",
+        "search 6 SBA official site asylum border: agency news releases on citizenship verification for loans and office moves; one release read (saved), nothing on asylum terms",
+        "the agency's official site (SBA news release of 2025-03-06 read via the legacy address)",
+        "the 2020 campaign site: not reviewed, no longer live as a source for this office",
+        "blocked: https://ballotpedia.org/Kelly_Loeffler (fetch returned empty page)",
+        "congress.gov: not opened; bill text for S.2292 read from the saved store (already on file), no other asylum or border sponsorship found by search"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.837Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "regulation of drillers",
+        "coal mining support",
+        "all of the above energy",
+        "oil and gas production support",
+        "financing for energy producers",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned a 2022 TV interview with her on fossil fuels, which was saved; the rest was about other people",
+        "search 2 offshore drilling OR public lands leasing: nothing on the subject, no result named her",
+        "search 3 fracking OR coal mining: nothing on the subject in her words; only a conservation-group score page and general coal coverage",
+        "search 4 energy issues: leads only (a vote-tracker page with a 2019 remark against the Green New Deal, which names no fuel); nothing else on the subject",
+        "search 5 statement drilling permits OR lease sale OR Arctic refuge: nothing on the subject, no result named her",
+        "search 6 SBA site drilling oil gas energy: two agency news releases quoting her, saved",
+        "https://www.sba.gov/?p=37227 (agency news release 26-82, read)",
+        "https://legacy.sba.gov/article/2026/08/24/sba-department-energy-partner-advance-president-trumps-american-energy-dominance-agenda (agency news release 26-86, read)",
+        "https://foxbusiness.com/politics/biden-unleashing-us-fossil-fuels-more-powerful-than-any-bailout-bill-former-sen-loeffler (TV interview story, read)",
+        "ontheissues.org (lead only; shows only a general 2019 remark on the Green New Deal, no votes)",
+        "congress.gov and Ballotpedia: not reviewed, allowance used on the SBA and interview sources; she held a Senate seat only about a year and no drilling-specific vote was found in any result",
+        "She is the current head of the Small Business Administration, an appointed office, not a candidate in 2026"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:38:58.150Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kelly Loeffler \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kelly Loeffler January 6 2021 electoral votes statement objection",
+        "search: Kelly Loeffler \"2020 election\" interview OR debate",
+        "opened: https://www.nbcnews.com/politics/2020-election/loeffler-refuses-say-whether-trump-lost-spars-warnock-over-their-n1250172",
+        "opened: https://www.pbs.org/newshour/live-update/pro-trump-mob-breaches-u-s-capitol/loeffler-i-cannot-now-in-good-conscience-object-to-electoral-certification",
+        "blocked: https://www.rev.com/blog/?p=19003 (redirected, not followed)",
+        "search: Kelly Loeffler Biden legitimately won 2020 election said",
+        "opened: https://komonews.com/news/connect-to-congress/loeffler-declines-to-rule-out-formal-protest-of-bidens-win",
+        "search: Kelly Loeffler Biden won 2020 election SBA administrator confirmation hearing asked",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-119shrg59472/html/CHRG-119shrg59472.htm (first 100000 characters; nothing on the 2020 result)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Kelly Loeffler \"voter ID\" OR \"photo ID\"",
+        "search: Kelly Loeffler \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Kelly Loeffler voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.ajc.com/opinion/opinion-misleading-narratives-abound-about-gas-new-voting-law/Q6XGGOXGYBFFTOPAPFDIQPA43Y",
+        "https://votesmart.org/public-statement/1489721/loeffler-election-security-legislation-gains-new-support",
+        "https://wjla.com/news/beyond-the-podium/georgia-gop-leaders-who-stood-up-to-trump-back-voting-bills"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kelly Loeffler\" Administrator of the Small Business Administration school library books book ban: finished",
+        "10 pages listed, 8 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

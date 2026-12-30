@@ -88,7 +88,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T21:29:25.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c371e94b0553d77ff7ac89b0d20410edaf1df7b06ae68e174273614f158dd3fd",
+          "sha256": "c371e94b0553d77ff7ac89b0d20410edaf1df7b06ae68e174273614f158dd3fd"
+        }
       }
     },
     {
@@ -108,7 +112,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T21:29:25.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c371e94b0553d77ff7ac89b0d20410edaf1df7b06ae68e174273614f158dd3fd",
+          "sha256": "c371e94b0553d77ff7ac89b0d20410edaf1df7b06ae68e174273614f158dd3fd"
+        }
       }
     },
     {
@@ -318,6 +326,256 @@
         "fetched_at": "2026-11-01T01:53:19.545Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S396 (2019). People could register and vote on election day by showing proof of where they live. Photo ID is not required: other proof, such as a utility bill or bank statement, is accepted. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bill S371 (2017).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1aede8fe2109750830ad87841a88d32acfe4dede960f89be0f15423882e04f99",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S371/2017",
+      "date": "2017-01-23",
+      "date_precision": "day",
+      "instrument_id": "MA-S-371-2017",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S396 (2019). People could register and vote on election day by showing proof of where they live. Photo ID is not required: other proof, such as a utility bill or bank statement, is accepted. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bill S371 (2017).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f30c52db0635a1edf6e49287b087341050f159c35c5b8d7e68c4586cc0562e93",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/immigrants-and-emergency-assistance/",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "passage": "At the same time, those federal immigration policy changes will strand a lot of refugees trying to make their way to a better life.",
+      "note": "Own blog, on federal changes that reduce entries at the border.",
+      "subjects": [
+        "federal border policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/319edad6f822d5b555b005e69aebb6e8f51e5c419b9e1ff00dab14b2dbd195d1",
+          "sha256": "319edad6f822d5b555b005e69aebb6e8f51e5c419b9e1ff00dab14b2dbd195d1"
+        }
+      }
+    },
+    {
+      "id": "a8489fafc65bff0f5313321f40830bfd8959f0d70b5618773455a115aa2f3c65",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/gas-provisions-in-the-energy-bill/",
+      "date": "2024-06-23",
+      "date_precision": "day",
+      "passage": "This post identifies the provisions of S.2829 , the senate draft energy bill, that speak to the future of natural gas in the Commonwealth. I am prepared to vote for these provisions as written.",
+      "note": "His own blog post, as state senator, on gas provisions of the Senate energy bill.",
+      "subjects": [
+        "natural gas",
+        "energy bill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a79f8aa01cbdf61b53386baa94d62e6cf2ff1a7808a932e2d57da5bd3c04e609",
+          "sha256": "a79f8aa01cbdf61b53386baa94d62e6cf2ff1a7808a932e2d57da5bd3c04e609"
+        }
+      }
+    },
+    {
+      "id": "300574df0907f17253479793f271492c0028d35849c72f683e6351b99fa0fcd2",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/category/justice-2/freedom-of-speech/",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "passage": "Yesterday the senate passed An Act Regarding Free Expression, protecting our freedom to read.",
+      "note": "Summary line of Brownsberger's post 'Freedom to Read' on willbrownsberger.com, as senator.",
+      "subjects": [
+        "freedom to read",
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:13.845Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2fe092d71285dfc9e18b036332093a850da8d45610f394b760d11186d478a637",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/anti-book-ban-bill-sent-to-governor/",
+      "date": "2026-08-12",
+      "date_precision": "day",
+      "passage": "Below is an official press release from July 31 announcing the final passage of legislation to protect librarians in public schools and public libraries from harassment by people intent on censorship.",
+      "note": "Post on willbrownsberger.com about the anti-book ban bill signed into law, as senator.",
+      "subjects": [
+        "school library books",
+        "censorship",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:11.589Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e0fa691ccaf49e088647f94b755fe2bd3bd49512bc4d98c57a07346a59add16",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/will-brownsberger-2026-questionnaire",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Right to Read. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES",
+      "note": "Progressive Massachusetts 2026 questionnaire, Brownsberger's answer on legislation about book removal in public and school libraries, as senator.",
+      "subjects": [
+        "school library books",
+        "book removal",
+        "librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:42:08.812Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a7159194161b77db67358ddf31a51255b0422569944ea936396db2a588a26d5",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H2672",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2672-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 2672 (2013): Relative to same-sex marriage equality",
+      "subjects": [
+        "a bill to give a state tax credit to state employees who pay extra federal tax on health benefits for a same-sex spouse"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "513abd4162b24c319a671dfacd119f2997fa5d4979cbeaeb208ed8a102f217f9",
+      "kind": "own-words",
+      "url": "https://willbrownsberger.com/category/health/costs/",
+      "date": "2012-05-15",
+      "date_precision": "day",
+      "passage": "The single payer amendment came to a vote this afternoon during the first day of debate on the Senate health care bill. After a vigorous debate, the Senate voted it down in a roll call with 15 voting yes (including me) and 22 voting no.",
+      "note": "ACT: own site, on a vote for a single payer amendment",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -403,6 +661,79 @@
       "found": 4,
       "at": "2026-11-01T01:53:19.545Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"William Brownsberger\" Massachusetts state senator asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"William N. Brownsberger Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:31:08.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"William Brownsberger\" Massachusetts state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"William Brownsberger\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.foxnews.com/media/massachusetts-democrats-push-new-rules-limit-ability-challenge-explicit-library-books-critics-say (NOT OPENED bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has William N. Brownsberger of Massachusetts state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"William N. Brownsberger Massachusetts state senate official website issues health care\": finished",
+        "33 pages listed, 32 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:06:37Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

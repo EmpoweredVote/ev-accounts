@@ -1,0 +1,172 @@
+{
+  "politician_id": "d41ccb51-4068-4fce-82d2-61c2e8472137",
+  "findings": [
+    {
+      "id": "4b07749caccb2ac5be46f2ab4b3bd2dcea522c82d351f16038e56b41707fe662",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "Gun violence is not abstract. It’s personal. Its families, its classrooms, it’s communities like ours that carry this weight every single day. As a councilmember who’s been impacted by gun violence, I’m undoubtedly giving my full support to passing the gun violence prevention ordinance.",
+      "note": "City press release statement backing Saint Paul ordinance on assault weapons, large magazines, ghost guns and guns in public spaces",
+      "subjects": [
+        "assault weapons ban",
+        "ghost guns",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/90ac0bcd8f6faf201f6b32ef480e9e87dc3f011d79093cac833bf7bcbfad3df8",
+          "sha256": "90ac0bcd8f6faf201f6b32ef480e9e87dc3f011d79093cac833bf7bcbfad3df8"
+        }
+      }
+    },
+    {
+      "id": "3c22965f800e0be30a25d9328bd491f3f6f53803f7c29fa5bc43a220e42cb75d",
+      "kind": "own-words",
+      "url": "https://sahanjournal.com/democracy-politics/st-paul-city-council-election-results-cheniqua-johnson-wins-anika-bowie/",
+      "date": "2023-11",
+      "date_precision": "month",
+      "passage": "This election brought out historic turnout and a wide range of choices on the ballot, thanks to ranked-choice voting.",
+      "note": "Written statement of the new city council.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-24T11:04:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/592d802950042c569da2a518685785a276eda76a6991a37625e78be0de051e1b",
+          "sha256": "592d802950042c569da2a518685785a276eda76a6991a37625e78be0de051e1b"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Saint Paul Minnesota \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Her",
+        "search: Kaohly Her voter ID constitutional amendment vote Minnesota House"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Anika Bowie\" Saint Paul Minnesota asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Anika Bowie\" Saint Paul Minnesota guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Anika Bowie\" Saint Paul Councilmember Minnesota campaign website issues abortion life reproductive rights; \"Anika Bowie\" Saint Paul Councilmember Minnesota candidate questionnaire voter guide answers abortion exceptions weeks; \"Anika Bowie\" Saint Paul Councilmember Minnesota abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anika Bowie\" Saint Paul Minnesota oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Anika Bowie Councilmember City of Saint Paul Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:03:29.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Anika Bowie\" Saint Paul Minnesota candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Anika Bowie Saint Paul Minnesota city council candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 12 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:34:29Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

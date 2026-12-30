@@ -328,7 +328,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:44:42.648Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e2ded70edeae668b8cd749cddc6d9176d7b3f2c5852c5a5f9105cc9d256714a0",
+          "sha256": "e2ded70edeae668b8cd749cddc6d9176d7b3f2c5852c5a5f9105cc9d256714a0"
+        }
       }
     },
     {
@@ -349,7 +353,37 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:44:42.648Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/35e07ea0c84399370f2dba4a759f4d52c420dd21dd94d2cfe5795db669ce16bf",
+          "sha256": "35e07ea0c84399370f2dba4a759f4d52c420dd21dd94d2cfe5795db669ce16bf"
+        }
+      }
+    },
+    {
+      "id": "c71d8be959ab25a06a74666f10bfd73720b48a6e43754f14bc75e68cc1beeae2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5084/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5084-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MN-HF-5084-2025 (LegiScan sponsor list): Preborn child given recognized right to life, and constitutional amendment proposed..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-5084-2025/MN-HF-5084-2025.introduced.txt",
+          "sha256": "e20678762c68251814cee4afa9e303b69a4d637e42f1b76db4a1da751c984615"
+        }
       }
     }
   ],
@@ -379,6 +413,93 @@
       "found": 2,
       "at": "2026-12-03T23:44:42.648Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jimmy Gordon\" Minnesota state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jimmy Gordon\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Jimmy Gordon\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jimmy Gordon\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jimmy Gordon Representative Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:26:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jimmy Gordon\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jimmy Gordon\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82123/race/12163/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82123/race/12163/election/1122 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jimmy Gordon of Minnesota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jimmy Gordon Minnesota house of representatives official website issues health care\": finished",
+        "15 pages listed, 15 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:20:30Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

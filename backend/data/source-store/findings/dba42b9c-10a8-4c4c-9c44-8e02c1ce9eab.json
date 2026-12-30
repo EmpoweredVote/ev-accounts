@@ -936,6 +936,449 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "34497fc69d465e4df3f0526fa137ce45777d01093f0fbee4c524604bfc955151",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Pass, 2022-04-06: yea (tally 96–0); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "50ebe5783d27096f8ab1f9fcc045166fd2c1a631e58da70ffbf3f702626f85c8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb43",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-43-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-43-2023 (Open States sponsor list): HB43 (135th Legislature (2023-2024)): Ban taking, removal of oil or natural gas from or under Lake Erie.",
+      "subjects": [
+        "bans state permits and leases for oil and gas under Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-43-2023.introduced.txt",
+          "sha256": "5a8169cb6167c86748b2b660c8b54bbb74e7e6f132c2c5250b47c432661223c9"
+        }
+      }
+    },
+    {
+      "id": "28c40ded48556cd98b5a4ebcfa18143d86777deb9a8bfee6e644e5f9f90f787f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: nay (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aafaa2a6d6549ad62e2a4d3db61f52113205c9477370f37233cdb4a4e8ca43b1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "nay",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-17: nay (tally 54–30); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b1491baddf4bcc9d7d72b2e38e9a2f8656e9a42373c61c39dcc9cfa6f491804",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "nay",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-03: nay (tally 60–36); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5aa7e889103da0f663280b6b00508f63a11e16aa0deda1d2e4490265ebb84e21",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HJR-5",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HJR-5-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HJR-5-2021 (Open States sponsor list): CA: Guarantee reproductive freedom.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HJR-5-2021/OH-HJR-5-2021.introduced.txt",
+          "sha256": "42fa400ba10179c901cdc0ce58ec1ce26b07fa285640ca47541be73b82746286"
+        }
+      }
+    },
+    {
+      "id": "7d8e121a46f53130ee266f12cfa49e37494e6f949cb648c23dc24b366ca7e176",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb343",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-343-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-343-2023 (Open States sponsor list): Enact the Reproductive Care Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-343-2023/OH-HB-343-2023.introduced.txt",
+          "sha256": "575d9d4c65845557b93d0bad7591bee9361435ae9b30ad1efc03121663f67746"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.614Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "ecbbe3697c406cd00a79a6c0e693c6cc5652eeb9fb716631e5a26039254dd34c",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "condemn the efforts of the insurrectionary mob on January 6, 2021, to threaten members of Congress and prevent the certification of the electors to declare Joseph R. Biden and Kamala D. Harris as President-Elect and Vice President-Elect of the United States",
+      "act": "sponsor",
+      "motion": "OH HR 14 (2021): condemns the January 6 attack on the U.S. Capitol",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.614Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d0cd7bfce91ce773e961b35c44632decdf88f17e30f13fa57e8afebc318faa6d",
+      "kind": "own-words",
+      "url": "https://www.ohiohouse.gov/news/democratic/rep-robinson-statement-on-insurrection-and-mob-takeover-of-us-capitol-building-105011",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "This mob was incited into an angry riot by Pres. Trump and others promoting baseless conspiracy theories and blatant lies about our election results.",
+      "note": "Own statement on the day of the attack on the U.S. Capitol.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.614Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/53c6b3d26d5b3362329e101fceb3a70652bc81203164466be18244e96efedd4d",
+          "sha256": "53c6b3d26d5b3362329e101fceb3a70652bc81203164466be18244e96efedd4d"
+        }
+      }
+    },
+    {
+      "id": "86b3d80b8036af768182f606257a8ee9b0c2cf259600bafec9d97d2645846555",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/journals/journal_h_20211711/pdf/",
+      "date": "2021-11-17",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Ohio House Concurrent Resolution 22 (2021), which urged the federal government \"to secure its southern border\"",
+      "note": "ACT: voted No in the House on Ohio House Concurrent Resolution 22 (2021), 59 to 26. Title in the journal: \"To urge the United States government to secure its southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2e2b74650c941a706615eb502556ecf81bb965c89011ac5b042e9c448b0376ef",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/assets/press-releases/104871/files/7000.pdf",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The underlining goal of this bill is to aid fossil fuel and energy companies in suppressing concerns and protest against air, land, and water pollution, and the potential health issues caused by these companies.",
+      "note": "Their Ohio House press release on SB 33, a protest bill, as state representative.",
+      "subjects": [
+        "fossil fuel companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/506bcd8679c19334b94130c915649c39e7057eac38a35e62c022ef564c814524",
+          "sha256": "506bcd8679c19334b94130c915649c39e7057eac38a35e62c022ef564c814524"
+        }
+      }
+    },
+    {
+      "id": "cf1fa5b7e9e41b45527056045eb90b11463e37bf2136dd7ec094258b02c6d53b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb125",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-125-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 125 (2021): Regards health insurance premiums and benefits",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c0acc7f33e139a02e3e6df212031ba20619ca672caa866079a7feb07cdc57554",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb438",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-438-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 438 (2025): Enact the FAMILY Act",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f05689ae8d5f28992db0bf97af7c6fe5e7a13bb02913e32f1f9a8d842b13092e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OH House, House Passed, 2025-11-12: nay (tally 65–31).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d8186a90fe7cf8843c4f22f0809e44e931be4e196f5762af185d0918f517bd1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hjr4",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HJR-4-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 4 (2025): CA:Reconcile same sex marriage law; right to interracial marriage",
+      "subjects": [
+        "a proposed amendment to change the marriage rule in the Ohio constitution from one man and one woman to two individuals"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acf452d04539b7ed93ea99b14e5c6a2f6f542409b6e825ad97b7d05fa66a90df",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb636",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-636-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 636 (2024): Regards same-sex marriage and interracial marriage",
+      "subjects": [
+        "a bill to change the marriage law of Ohio from one man and one woman to two persons, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -952,6 +1395,152 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.678Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Ohio General Assembly candidate voter ID photo ID answer",
+        "search: Ohio House Bill 458 photo ID voting Rep. statement Roegner McColley",
+        "search: Ohio legislature proof of citizenship voter registration bill sponsor statement",
+        "search: Ohio Democratic legislators oppose photo ID law testimony Antonio Liston Craig",
+        "search: Ohio Capital Journal voter ID mail ballots Rep. Stephen Huffman Rep. Tracy Richardson",
+        "search: Ohio SAVE Act Ohio legislators statement proof of citizenship Dovilla Callender",
+        "search: Ohio candidate questionnaire 2024 state house voter ID League of Women Voters Ohio",
+        "search: Ohio HB 458 voter ID 2023 House floor debate Democrats Republicans quotes",
+        "search: Ohio Senate Bill 153 OR House Bill 1 2025 voter ID proof of citizenship Ohio senator",
+        "search: Ohio state representative candidate debate voter ID interview 2024 Statehouse News Bureau",
+        "search: Ohio lawmaker campaign website election integrity voter ID priorities",
+        "search: Ohio Senate Democrats statement voter ID bill burden voters Hicks-Hudson DeMora Thomas",
+        "search: Richardson HCR 18 SAVE Act resolution Ohio House vote Democrats floor remarks",
+        "search: ohiohouse.gov Democrat press release SJR 10 voter ID amendment Isaacsohn Synenberg Brent Upchurch Sims",
+        "search: Ohio Senate vote SJR 10 photo ID amendment Roegner McColley Huffman Reynolds Wilson floor remarks",
+        "search: Ohio House Democrats veto HB 472 DeWine override vote Republicans Hoops Callender Oelslager Demetriou",
+        "search: Issue 3 Ohio photo ID amendment November 2026 state representative op-ed guest column voter ID",
+        "search: Ohio Rep. Cockley Isaacsohn Tims Rader Abdullahi voter ID mail ballots statement 2026",
+        "search: Ohio House vote HB 472 absentee photo ID Republicans quoted Hoops Huffman Dovilla Hutson Stidham",
+        "search: Ohio House Bill 233 proof of citizenship Ohio House Republicans hearing testimony 2025",
+        "search: Ohio HB 458 photo ID Roegner McColley",
+        "search: Ohio SB 153 proof of citizenship testimony",
+        "search: Ohio HB 1 voter ID mail ballots floor debate Huffman Antonio",
+        "search: Ohio HB 458 2023 photo ID debate House Democrats",
+        "search: Ohio Capital Journal voter ID citizenship 2025",
+        "search: Ohio SAVE Act Ohio lawmakers react",
+        "search: Ohio mail ballot grace period SB 293 lawmakers quoted",
+        "search: Ohio 2026 voter ID amendment legislators",
+        "search: Ohio Senate committee voter ID McColley Antonio Craig",
+        "search: Ohio House Government Oversight voter ID Dovilla Callender Stidham Brewer",
+        "search: Ohio HB 458 signed DeWine reaction",
+        "search: Ohio proof of citizenship Hutson Richardson Hoops",
+        "search: HB 472 Democrats Isaacsohn Brewer Sims Upchurch",
+        "search: SJR 10 HJR 9 Senate vote Roegner Antonio Liston Craig",
+        "search: ohiohouse.gov photo ID amendment Humphrey Jarrells Abdullahi Mohamed",
+        "search: DeWine veto HB 472 override",
+        "search: Ohio HB 54 proof of citizenship BMV",
+        "search: Ohio Senate Democrats Antonio Liston DeMora Craig statements",
+        "search: Ohio House Republicans HJR 9 sponsor testimony",
+        "search: HB 472 Senate General Government testimony",
+        "search: Ohio House Bill 458 proof of citizenship voter ID Republican lawmaker statement",
+        "search: Ohio Senate Bill 293 photo ID mail ballots McColley Roegner statement",
+        "search: Ohio photo ID law 2023 HB 458 Democrats Isaacsohn testimony",
+        "search: Ohio SAVE Act proof of citizenship register vote state legislators op-ed",
+        "search: Ohio bill proof of citizenship voter registration Hoops Huffman Callender sponsor",
+        "search: Ohio Democrats oppose voter ID law press release House Democratic Caucus",
+        "search: Ohio Senate Democrats voter ID photo ID statement Antonio Liston DeMora Hicks-Hudson",
+        "search: Ohio legislature SAVE America Act resolution urge Congress",
+        "search: Ohio lawmakers expired ID student ID no-fee state ID testimony",
+        "search: Ohio bill ID number absentee ballot application last four SSN lawmaker",
+        "search: Ohio 2026 election bill proof of citizenship vote House committee testimony",
+        "search: Ohio legislators letter Congress SAVE Act married women name change",
+        "search: ohiohouse.gov Issue 3 SJR 10 Republican representative applauds passage",
+        "search: ohiosenate.gov Roegner voter ID HB 472 Senate passes",
+        "search: Ohio House Democrats Issue 3 voter ID amendment vote no statement",
+        "search: Ohio HB 472 DeWine veto absentee photo ID lawmakers react",
+        "search: Ohio House Democrats proof of citizenship BMV budget provision lawsuit",
+        "search: Ohio Senate Democrats SB 153 proof of citizenship opposition"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Phillip Robinson\" Ohio state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/",
+        "opened by script: https://www.ohiohouse.gov/news/democratic/rep-robinson-statement-on-insurrection-and-mob-takeover-of-us-capitol-building-105011"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:37:09.614Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phillip Robinson\" Ohio state representative oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Phillip Robinson\" Ohio state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/32323/race/2745/election/478 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/32323/race/2745/election/606 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/32323/race/2745/election/766 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

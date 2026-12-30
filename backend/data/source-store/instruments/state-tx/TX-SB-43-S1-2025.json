@@ -1,0 +1,81 @@
+{
+  "id": "TX-SB-43-S1-2025",
+  "scope": "state:tx",
+  "title": "Relating to exceptions to and the repeal of certain laws prohibiting abortion.",
+  "urls": [
+    "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB43",
+    "http://capitol.texas.gov/tlodocs/892/billtext/pdf/SB00043I.PDF",
+    "https://capitol.texas.gov/tlodocs/892/billtext/html/SB00043I.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "By:AAAlvarado, et al. S.B.ANo.A43 A BILL TO BE ENTITLED AN ACT relating to exceptions to and the repeal of certain laws prohibiting abortion. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTIONA1.AASection 170A.002, Health and Safety Code, is amended by adding Subsection (b-1) to read as follows: {+(b-1)AAIt is an exception to the application of Subsection+} {+(a) that the pregnant patient indicates the pregnancy resulted from+} {+sexual assault in violation of Section 22.011, Penal Code,+} {+aggravated sexual assault in violation of Section 22.021, Penal+} {+Code, or conduct constituting an offense under Section 25.02, Penal+} {+Code. This subsection may not be construed to require:+} {+(1)AAthe pregnant patient to file a police or+} {+investigative report;+} {+(2)AAthe pregnant patient to provide forensic evidence;+} {+or+} {+(3)AAprosecution of the alleged offense.+} SECTIONA2.AAThe heading to Section 171.205, Health and Safety Code, is amended to read as follows: Sec.A171.205.AA{+EXCEPTIONS+} [[-EXCEPTION FOR MEDICAL-] [-EMERGENCY-]]; RECORDS. SECTIONA3.AASection 171.205, Health and Safety Code, is amended by adding Subsection (a-1) to read as follows: {+(a-1)AASections 171.203 and 171.204 do not apply to an+} 89S20291 JG-D 1 S.B.ANo.A43 {+abortion performed or induced by a person in accordance with an+} {+exception provided by Section 170A.002.+} SECTIONA4.AASection 171.206(b), Health and Safety Code, is amended to read as follows: (b)AAThis subchapter may not be construed to: (1)AAauthorize the initiation of a cause of action against or the prosecution of a {+pregnant patient+} [[-woman-]] on whom an abortion is performed or induced or attempted to be performed or induced in violation of this subchapter; (2)AAwholly or partly repeal, either expressly or by implication, any other statute that regulates or prohibits abortion[[-, including Chapter 6-1/2, Title 71, Revised Statutes-]]; or (3)AArestrict a political subdivision from regulating or prohibiting abortion in a manner that is at least as stringent as the laws of this state. SECTIONA5.AASection 171.207(b), Health and Safety Code, is amended to read as follows: (b)AASubsection (a) may not be construed to: (1)AAlegalize the conduct prohibited by this subchapter [[-or by Chapter 6-1/2, Title 71, Revised Statutes-]]; (2)AAlimit in any way or affect the availability of a remedy established by Section 171.208; or (3)AAlimit the enforceability of any other laws that regulate or prohibit abortion. SECTIONA6.AAChapter 6-1/2, Title 71, Revised Statutes, is repealed. SECTIONA7.AAThis Act takes effect on the 91st day after the 2 S.B.ANo.A43 last day of the legislative session. 3",
+  "sponsors": [
+    {
+      "name": "Carol Alvarado",
+      "politician_id": "6ed2b57e-4930-4099-8567-d5a6bf7b999f",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Cesar Blanco",
+      "politician_id": "32608fd7-5038-4474-bfa9-7392b5e0eb80",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Molly Cook",
+      "politician_id": "e9ae7dbc-e266-4d10-ad47-4cd63efc5d0d",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Sarah Eckhardt",
+      "politician_id": "2775a1c4-d7e5-45ce-9633-f1ad137c546a",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Roland Gutierrez",
+      "politician_id": "3aee54f8-89eb-425d-b850-19fff9f2c8ea",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Jose Menendez",
+      "politician_id": "ada67d5b-b7d5-4ab9-a751-59355715c3e1",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Borris Miles",
+      "politician_id": "67a35228-1353-4044-90b2-cd8fcf48de7b",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Royce West",
+      "politician_id": "1ff93be4-a2d0-432b-af59-ef6ace1eb77b",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-43-2025ss/TX-SB-43-2025.introduced.txt",
+      "sha256": "2a50eb6f5c88dffa09ace56e37ce797e4e5aae9bb54b287e1db722b987150705"
+    }
+  }
+}

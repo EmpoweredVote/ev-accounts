@@ -1,0 +1,226 @@
+{
+  "politician_id": "fc29e15f-f4eb-4683-bdb7-14d15f3d7dac",
+  "findings": [
+    {
+      "id": "e761ea3bfe163cec0de44b707c34ac5f460f8f557bfd96982974d509079e5ea8",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/062122.pdf",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "instrument_id": "PR-P-del-S-693-2022",
+      "act": "nay",
+      "motion": "Votación Final, P. del S. 693 (segundo informe), as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, P. del S. 693 (segundo informe), as amended, 2022-06-21: nay (tally 16–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 5 (step 21)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f876c97e4b4add6f033ae2bbaf784a1cf618dfb1c7338cdc5e4424126abd064",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/030724.pdf",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "El proceso de investigación incluirá, la entrevista a la pareja consensual y expareja consensual de la persona solicitante de una licencia de armas. Este requisito será uno compulsorio. Si la pareja o expareja consensual del solicitante se negare a ser entrevistada, así se hará constar como parte del expediente de investigación y, de ser posible, incluirá las razones para tal negativa. La negativa a entrevista por parte de la pareja o expareja consensual no se utilizará como una razón para denegar la licencia solicitada",
+      "instrument_id": "PR-PC-1671-2023",
+      "act": "yea",
+      "motion": "Votación Final, PC 1671",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 1671, 2024-03-07: yea (tally 18–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It makes an interview with the current or former partner of a person who asks for a gun license a required part of the check. A refusal to be interviewed could not be used to deny the license. The House and the Senate passed it; its author withdrew it on 2024-03-12.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ef25dbd97fe9ffe8cb47c5950f2d3bfabadeaf5508efea45452c66888e4a7efb",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/136779",
+      "date": "2023-06-30",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral. No se permitirá el voto de personas sin tarjeta de identificación válida",
+      "instrument_id": "PR-PC-4-2021",
+      "act": "yea",
+      "motion": "Votación Final, PC 4",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 4, 2023-06-30: yea (tally 16–10; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed on 2023-06-30 it changes many parts of the 2020 election code. A person without a valid ID card could not vote until they get one.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Rosamar Trujillo Plumey alcaldesa Puerto Rico identificación electoral OR \"voter ID\" OR \"prueba de ciudadanía\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rosamar Trujillo Plumey\" Puerto Rico alcalde Humacao Mayor asilo frontera inmigrantes: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rosamar Trujillo Plumey\"  Puerto Rico armas de fuego Ley de Armas posición candidato: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Rosamar Trujillo Plumey\" Mayor Puerto Rico página oficial campaña propuestas aborto vida; \"Rosamar Trujillo Plumey\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Rosamar Trujillo Plumey\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 10 pages listed, 9 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Rosamar Trujillo Plumey alcalde Humacao elecciones presidenciales 2020 Biden Trump ganó fraude\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:28:02.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rosamar Trujillo Plumey\" Puerto Rico petróleo gas carbón perforación energía: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rosamar Trujillo Plumey\" Puerto Rico candidato libros bibliotecas escolares prohibir censura: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Rosamar Trujillo Plumey Humacao Mayor Puerto Rico mayor candidate questionnaire health care insurance\": finished",
+        "15 pages listed, 8 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:07:22Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

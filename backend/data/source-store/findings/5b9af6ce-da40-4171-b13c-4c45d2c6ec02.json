@@ -1,0 +1,166 @@
+{
+  "politician_id": "5b9af6ce-da40-4171-b13c-4c45d2c6ec02",
+  "findings": [
+    {
+      "id": "c29359ee379d6431e5274d8b572edbdc5410aec00c83e489cac0882c0ac67330",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/2024-tallahassee-town-hall-the-village-square-if8e93",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "BECAUSE GUNS ARE SO EASILY AVAILABLE TO YOUNG PEOPLE, PARTICULARLY, THESE DAYS, BUT WHAT WE KNOW FROM OUR POLICE STAFF 53% OF THE POLICE -- GUN VIOLENCE IN OUR COMMUNITY COME FROM GUNS THAT WERE STOLEN FROM UNLOCKED CARS. LOADED GUNS FROM UNLOCKED CARS.",
+      "note": "Town hall on public television, as a city commissioner, asked what the city can do about gun violence.",
+      "subjects": [
+        "access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-22T18:24:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9b2f8a22be88b420763670dabe8052393c7e5b3cf270a19997b4d36fa5648ea8",
+          "sha256": "9b2f8a22be88b420763670dabe8052393c7e5b3cf270a19997b4d36fa5648ea8"
+        }
+      }
+    },
+    {
+      "id": "f6e0b322679fb7ecf2cdfb3c274c16c250f560677438707ed54820af2dd74bbb",
+      "kind": "record",
+      "url": "https://floridapolitics.com/archives/468365-tallahassee-commission-passes-resolution-urging-legislators-to-protect-abortion-rights",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Voted no on Tallahassee Resolution 21-R-30 asking the Legislature to protect abortion rights (3-2, October 2021); reasons as reported.",
+      "note": "Voted no on Tallahassee Resolution 21-R-30 asking the Legislature to protect abortion rights (3-2, October 2021); reasons as reported. The page says: The two Commissioners who opposed the resolution — Curtis Richardson and Dianne Williams-Cox — said they supported abortion rights but did not think the City Commission should pass a resolution requesting action from the state Legislature because the Commission has no authority over it.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Tallahassee city commission OR mayor Dailey \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Curtis Richardson\" Tallahassee Florida asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Curtis Richardson\" Tallahassee Florida guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Curtis Richardson\" Tallahassee City Commissioner Florida campaign website issues abortion life reproductive rights; \"Curtis Richardson\" Tallahassee City Commissioner Florida candidate questionnaire voter guide answers abortion exceptions weeks; \"Curtis Richardson\" Tallahassee City Commissioner Florida abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Curtis Richardson City Commissioner City of Tallahassee Florida 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:02:06.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Curtis Richardson\" Tallahassee Florida oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Curtis Richardson\" Tallahassee Florida candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Curtis Richardson Tallahassee Florida city commissioner candidate questionnaire health care insurance\": finished",
+        "14 pages listed, 9 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:45:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

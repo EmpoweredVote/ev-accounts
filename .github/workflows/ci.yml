@@ -1,6 +1,11 @@
 name: CI
 
-# 💰 THIS REPO IS PRIVATE, SO EVERY JOB IN THIS FILE IS BILLED, AND BILLED WITH A ONE-MINUTE MINIMUM
+# 🟢 THE REPO IS PUBLIC NOW (checked 2026-12-27), AND STANDARD GITHUB-HOSTED RUNNERS ARE FREE FOR PUBLIC
+# REPOS. The billing history below explains why jobs were merged; it no longer argues against splitting
+# one. What a job costs now is WAITING TIME: `ci ok` reports when the slowest job ends. If the repo goes
+# private again, the numbers below apply again.
+#
+# 💰 WRITTEN WHEN THIS REPO WAS PRIVATE, SO EVERY JOB IN THIS FILE IS BILLED, AND BILLED WITH A ONE-MINUTE MINIMUM
 # PER JOB — not per run, and not by actual seconds used. ev-accounts IS the org's Actions bill: 523 of
 # the 524 private-repo runs in the 30 days to 2026-08-26 were this repo.
 #
@@ -46,7 +51,7 @@ on:
   # `docs/superpowers/specs/2026-09-20-master-branch-protection-design.md` §2a.
   #
   # The saving the filter bought is kept where it still can be: the `changes` job does the same
-  # path test once, and the five PR jobs skip themselves when nothing outside docs changed. A
+  # path test once, and the PR jobs skip themselves when nothing outside docs changed. A
   # docs-only PR now costs TWO job-minutes (`changes` + `ci ok`) instead of zero. That is the
   # price of having a required check at all, and it was paid knowingly — the 18-of-90 measurement
   # that justified the filter still stands, it just no longer outweighs an unmergeable PR.
@@ -144,8 +149,10 @@ concurrency:
 # one, with each guard still visible as a step. A new guard added there MUST be dependency-free and
 # carry the same `if:` — otherwise it belongs in its own job.
 #
-# EXCEPTION 2 — `backend`: lint → typecheck → test is one pipeline over one commit, where the run order
-# IS the fix order, so it deliberately stops on the first failure.
+# EXCEPTION 2 — `backend`: the checks that need node_modules but no database share one `npm ci`. Every
+# step after the first check carries `if: ${{ !cancelled() }}`, for the reason given in exception 1. The
+# unit tests were the last step here until 2026-12-27; they are `backend-tests` now, so a lint error no
+# longer hides a failing test.
 jobs:
   # ──────────────────────────────────────── THE GATE ────────────────────────────────────────
   # Decides whether anything outside docs changed. Every PR job below hangs off this, and `ci ok`
@@ -158,18 +165,23 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       code: ${{ steps.filter.outputs.code }}
+      instrument: ${{ steps.filter.outputs.instrument }}
     steps:
+      # Only a pull request has a diff to take. `github.sha` is then GitHub's test merge of the PR into
+      # its base, so depth 2 brings that commit and both its parents. `sparse-checkout` also makes this
+      # a blobless fetch: file NAMES come down, contents do not. The full clone it replaced took ~30 s
+      # of every PR, before any other job could start.
       - uses: actions/checkout@v7
+        if: github.event_name == 'pull_request'
         with:
-          # Both sides of the comparison have to be present, so no shallow clone.
-          fetch-depth: 0
+          fetch-depth: 2
+          sparse-checkout: .github
 
       - id: filter
         name: Did anything outside docs change?
         shell: bash
         env:
           EVENT: ${{ github.event_name }}
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           set -euo pipefail
@@ -179,11 +191,23 @@ jobs:
           if [ "$EVENT" != "pull_request" ]; then
             echo "event=$EVENT - not a pull request, running the full set"
             echo "code=true" >> "$GITHUB_OUTPUT"
+            echo "instrument=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
-          base=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
-          echo "comparing $base..$HEAD_SHA"
+          # The diff below is the PR's only if HEAD really is the merge of this PR's head. If it is
+          # not, run everything: a wrong "docs only" would skip every check and still go green.
+          if [ "$(git rev-parse --verify --quiet HEAD^2 || true)" != "$HEAD_SHA" ]; then
+            echo "HEAD is not the merge of $HEAD_SHA - running the full set"
+            echo "code=true" >> "$GITHUB_OUTPUT"
+            echo "instrument=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Into a variable first, so a failing `git diff` fails this step; inside `< <(...)` its exit
+          # code is lost and an empty list reads as "docs only". --no-renames lists BOTH names of a
+          # moved file, so source renamed to *.md still counts as code.
+          files=$(git diff --name-only --no-renames HEAD^1 HEAD)
 
           code=false
           while IFS= read -r f; do
@@ -195,13 +219,23 @@ jobs:
               *.md|.planning/*) echo "  docs  $f" ;;
               *)                echo "  CODE  $f"; code=true ;;
             esac
-          done < <(git diff --name-only "$base" "$HEAD_SHA")
+          done <<< "$files"
 
-          echo "code=$code"
+          # The instrument-topic self-test reads the whole explanation corpus, so a PR runs it only when it
+          # changes the scorer or this file. No pipe into `grep -q`: under pipefail an early exit reads as a miss.
+          instrument=false
+          while IFS= read -r f; do
+            case "$f" in
+              backend/scripts/instrument-topic-affinity.mjs|.github/workflows/ci.yml) instrument=true ;;
+            esac
+          done <<< "$files"
+
+          echo "code=$code instrument=$instrument"
           echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "instrument=$instrument" >> "$GITHUB_OUTPUT"
 
   backend:
-    name: backend lint · typecheck · test
+    name: backend lint · typecheck
     runs-on: ubuntu-latest
     # Skipped on the nightly schedule: no commit means no new code to lint, and the scheduled run
     # exists only for the live-DB jobs below.
@@ -229,7 +263,74 @@ jobs:
         run: npm run lint
 
       - name: Typecheck
+        if: ${{ !cancelled() }}
         run: npm run typecheck
+
+      # The rulings store (.claude/skills/season-topic-prep/rulings/): one file per ruling. Fails on a
+      # bad id or field, a stale coder line, a ruling marked names_people in the repo root, a generated
+      # page or sheet (RULINGS.md, sheets/*.md) that differs from its render, a missing rulings root or
+      # _frame.md, and, by a mechanical scan of rulings/ and lessons/, a UUID or an office title followed
+      # by a capitalised word ("Sen. Smith"; exceptions in rulings/_names-allowed.tsv). It cannot see a
+      # bare name. The local root (never pushed) is absent in CI; the check says so and still passes.
+      - name: Rulings store check
+        if: ${{ !cancelled() }}
+        run: npm run check:rulings
+
+      # The two ../tests/** files that read source text only — no database, no secrets, no app —
+      # so they can run on every PR, unlike the rest of that suite. They ride this job for its
+      # node_modules (vitest); a job of their own would pay a second `npm ci` for under a second
+      # of tests. Named by path, so a new file in ../tests/** is NOT picked up here by accident.
+      #
+      # 🔴 "supabaseAdmin exists only in expected files" was red on master from the Civic Trivia
+      # fold until #1511 (2026-11-17) and nothing noticed, because nothing ran it.
+      - name: Static architecture guards (dual-client, coordinate leakage)
+        if: ${{ !cancelled() }}
+        run: npm run test:static-guards
+
+      # Rides this job because it needs node_modules (it imports pg through the check it drives)
+      # but no DATABASE_URL — so unlike the live check it also runs on PRs and on forks.
+      #
+      # It proves that a FAIL in the seating verdicts actually reaches the exit code, which the
+      # unit tests on their own cannot say. The two DDL tampers it replays were performed against
+      # production once, inside BEGIN/ROLLBACK, and are written up in the control's header: a
+      # verdict nobody has watched fail is not a gate.
+      - name: Seating invariant control (verdicts reach the exit code)
+        if: ${{ !cancelled() }}
+        run: npm run check:seating:control
+
+  # The unit tests, in three groups that run at the same time. As one step they took ~140 s after lint
+  # and typecheck, which made one job the whole wait for `ci ok`.
+  #
+  # Nothing is dropped: vitest sorts the full file list by a hash of each path and gives each group one
+  # back-to-back slice of it, so every file is in exactly one group and a new file joins one by itself.
+  # The group count comes from the matrix (`strategy.job-total`), so the list below is the only place to
+  # change it. ⚠ `vitest list` IGNORES --shard (4.1.11) and prints every file for every group: compare the
+  # "Test Files" totals of real runs instead.
+  #
+  # `fail-fast: false` so a failure in one group does not cancel, and so hide, the others.
+  backend-tests:
+    name: backend tests (${{ matrix.shard }})
+    runs-on: ubuntu-latest
+    needs: changes
+    if: github.event_name != 'schedule' && needs.changes.outputs.code == 'true'
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
 
       # Unit tests only. Integration tests (../tests/**) need a live database
       # and secrets; run those separately, not on every PR.
@@ -281,38 +382,7 @@ jobs:
       # test/essentialsService-finance-summary.test.ts took `npm run lint` to exit 1; and dropping
       # the treasury exclusion put that file back in the red list, so it is doing work.
       - name: Unit tests
-        run: npm run test:unit
-
-      # The rulings store (.claude/skills/season-topic-prep/rulings/): one file per ruling. Fails on a
-      # bad id or field, a stale coder line, a ruling marked names_people in the repo root, a generated
-      # page or sheet (RULINGS.md, sheets/*.md) that differs from its render, a missing rulings root or
-      # _frame.md, and, by a mechanical scan of rulings/ and lessons/, a UUID or an office title followed
-      # by a capitalised word ("Sen. Smith"; exceptions in rulings/_names-allowed.tsv). It cannot see a
-      # bare name. The local root (never pushed) is absent in CI; the check says so and still passes.
-      - name: Rulings store check
-        run: npm run check:rulings
-
-      # The two ../tests/** files that read source text only — no database, no secrets, no app —
-      # so they can run on every PR, unlike the rest of that suite. They ride this job for its
-      # node_modules (vitest); a job of their own would pay a second `npm ci` for under a second
-      # of tests. Named by path, so a new file in ../tests/** is NOT picked up here by accident.
-      #
-      # 🔴 "supabaseAdmin exists only in expected files" was red on master from the Civic Trivia
-      # fold until #1511 (2026-11-17) and nothing noticed, because nothing ran it.
-      - name: Static architecture guards (dual-client, coordinate leakage)
-        if: ${{ !cancelled() }}
-        run: npm run test:static-guards
-
-      # Rides this job because it needs node_modules (it imports pg through the check it drives)
-      # but no DATABASE_URL — so unlike the live check it also runs on PRs and on forks.
-      #
-      # It proves that a FAIL in the seating verdicts actually reaches the exit code, which the
-      # unit tests on their own cannot say. The two DDL tampers it replays were performed against
-      # production once, inside BEGIN/ROLLBACK, and are written up in the control's header: a
-      # verdict nobody has watched fail is not a gate.
-      - name: Seating invariant control (verdicts reach the exit code)
-        if: ${{ !cancelled() }}
-        run: npm run check:seating:control
+        run: npm run test:unit -- --shard=${{ matrix.shard }}/${{ strategy.job-total }}
 
   static-guards:
     name: static guards
@@ -456,6 +526,23 @@ jobs:
       - name: office-terms incumbency guards
         if: ${{ !cancelled() }}
         run: node backend/scripts/check-office-terms-incumbency-guards.mjs
+        env:
+          BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+
+      # --- profile decision ------------------------------------------------------------------------
+      # A migration that seats someone says what happens to their profile (photo, contact details).
+      - name: profile decisions
+        if: ${{ !cancelled() }}
+        run: node backend/scripts/check-profile-decisions.mjs
+        env:
+          BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+
+      # --- duplicate pair decision -----------------------------------------------------------------
+      # A migration that lowers the duplicate-name guard records its pair in the reviewed list. The live
+      # check (`duplicate people`) cannot run on a PR, so CA_0819 went red only after merge.
+      - name: duplicate pair decisions
+        if: ${{ !cancelled() }}
+        run: node backend/scripts/check-duplicate-pair-decisions.mjs
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
 
@@ -693,7 +780,9 @@ jobs:
       # Skips itself (exit 0) when DATABASE_URL is absent — forks get no secrets, and a green skip is
       # better than a red build nobody can fix.
       - name: Check every seeded officeholder is reachable by address
-        run: npm run check:reachability
+        # A push tests polygon validity only when a boundary changed in the last 72 h; the daily run tests every
+        # polygon. That test read ~0.7 GB on every push (2026-12-29). Rule: backend/scripts/lib/shape-check-mode.mjs.
+        run: npm run check:reachability -- --shapes ${{ github.event_name == 'push' && 'auto' || 'full' }}
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
@@ -942,10 +1031,14 @@ jobs:
     # data checks that can fail for unrelated reasons should not share a job, however similar their
     # setup: sharing optimises for a few seconds of `npm ci` and pays for it in diagnosis.
     #
-    # Same triggers and same prod-drift reasoning as `reachability` — NOT on pull_request, because
+    # Same triggers and same prod-drift reasoning as `child-county` — NOT on pull_request, because
     # migrations here are applied ad hoc and never replayed by a deploy, so a PR's SQL has not touched
     # prod yet. What this guards is the corpus as it actually stands.
-    if: github.event_name != 'pull_request'
+    # 💾 DAILY, NOT PER PUSH, since 2026-12-30: `stance-sources`, `coverage-honesty` and
+    # `duplicate-people` together read about 5.5 GB a day from the production disk on ~80 pushes, to look at data that
+    # a push does not change (ev-cto decision 0038). After a migration that writes people, the apply tool runs
+    # `check:duplicate-people` at once. To run any of them now: workflow_dispatch, or the npm script.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     defaults:
       run:
         working-directory: backend
@@ -1010,7 +1103,11 @@ jobs:
     #
     # ⚠ There is a lag by design: greying a chip in essentials turns this green only once that deploy
     # regenerates the catalog. That is correct — until the deploy, the false chip is still on screen.
-    if: github.event_name != 'pull_request'
+    # 💾 DAILY, NOT PER PUSH, since 2026-12-30: `stance-sources`, `coverage-honesty` and
+    # `duplicate-people` together read about 5.5 GB a day from the production disk on ~80 pushes, to look at data that
+    # a push does not change (ev-cto decision 0038). After a migration that writes people, the apply tool runs
+    # `check:duplicate-people` at once. To run any of them now: workflow_dispatch, or the npm script.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     defaults:
       run:
         working-directory: backend
@@ -1046,7 +1143,11 @@ jobs:
     # Its own job for the reason given on `stance-sources`: a failing early step masks every later one.
     # NOT on pull_request, same as the other live-DB jobs: migrations are applied by hand, so a PR's SQL
     # has not touched prod yet. The daily schedule is what catches a pair the day a load creates it.
-    if: github.event_name != 'pull_request'
+    # 💾 DAILY, NOT PER PUSH, since 2026-12-30: `stance-sources`, `coverage-honesty` and
+    # `duplicate-people` together read about 5.5 GB a day from the production disk on ~80 pushes, to look at data that
+    # a push does not change (ev-cto decision 0038). After a migration that writes people, the apply tool runs
+    # `check:duplicate-people` at once. To run any of them now: workflow_dispatch, or the npm script.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     defaults:
       run:
         working-directory: backend
@@ -1115,12 +1216,14 @@ jobs:
     name: instrument-topic self-test
     runs-on: ubuntu-latest
     needs: changes
-    if: needs.changes.outputs.code == 'true'
+    if: >-
+      github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      || (github.event_name == 'pull_request' && needs.changes.outputs.instrument == 'true')
     # Guards a DETECTOR, not production data: scripts/instrument-topic-affinity.mjs answers "is the
     # bill this row cites actually about this row's topic?", and it answers it by learning each
     # topic's vocabulary from the reasoning corpus. Two different things can break it, which is why
-    # this runs on every trigger rather than taking the `!= 'pull_request'` shape of the other
-    # live-DB jobs:
+    # this runs on a PR that changes the scorer and on the daily schedule, and on nothing else. Until
+    # 2026-12-30 it ran on every trigger and read about 5 GB a day (ev-cto decision 0038):
     #
     #   * CODE — someone edits the scorer. That lands in a PR, and a PR is exactly when you want to
     #     know. The first build of this script failed EVERY known instrument and still printed 376
@@ -1585,6 +1688,11 @@ jobs:
           # they want the whole answer, not tonight's slice.
           if [ "$(date -u +%u)" = "7" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "=== FULL CORPUS sweep (both columns, our storage)"
+            # 🔴 `shell: bash` RUNS AS `bash -eo pipefail`, and `set -uo pipefail` above does not
+            # clear the -e. Without this line a red face step ended the script on the spot, so
+            # `faces=$?` and the whole framing sweep below never ran (Sunday 2026-12-20, and the
+            # manual runs of 2026-12-23). The verdict is the last test in this branch.
+            set +e
             python scripts/check-headshot-faces.py --workers 8 --fail-on-unreachable \
               --json "$RUNNER_TEMP/headshot-faces.json"
             faces=$?
@@ -2052,7 +2160,7 @@ jobs:
   ci-ok:
     name: ci ok
     if: always() && (github.event_name == 'pull_request' || github.event_name == 'push')
-    needs: [changes, backend, frontends, static-guards, migration-reservations, instrument-topics, answer-seasons]
+    needs: [changes, backend, backend-tests, frontends, static-guards, migration-reservations, instrument-topics, answer-seasons]
     runs-on: ubuntu-latest
     steps:
       - name: Every required job succeeded or was deliberately skipped
@@ -2062,6 +2170,7 @@ jobs:
           # subtraction, yields an empty string, and would read as a failure forever.
           R_CHANGES: ${{ needs.changes.result }}
           R_BACKEND: ${{ needs.backend.result }}
+          R_BACKEND_TESTS: ${{ needs['backend-tests'].result }}
           R_FRONTENDS: ${{ needs.frontends.result }}
           R_GUARDS: ${{ needs['static-guards'].result }}
           R_MIGRATIONS: ${{ needs['migration-reservations'].result }}
@@ -2078,6 +2187,7 @@ jobs:
           }
           check "changes"                 "$R_CHANGES"
           check "backend"                 "$R_BACKEND"
+          check "backend tests"           "$R_BACKEND_TESTS"
           check "frontends"               "$R_FRONTENDS"
           check "static guards"           "$R_GUARDS"
           check "migration reservations"  "$R_MIGRATIONS"

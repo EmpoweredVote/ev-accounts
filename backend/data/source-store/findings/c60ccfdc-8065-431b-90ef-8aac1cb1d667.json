@@ -396,6 +396,662 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "8abad50c14e1d4d103bb09ee6d2d04300fb735724baaafb46a3a3d69436c96ff",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-16): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "0adc247061be3180d36fc3800652c93ca457f6b8afa2a8494de947cd718d3ff6",
+      "kind": "own-words",
+      "url": "https://baumgartner.house.gov/issues/immigrationborder-security",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "I strongly support securing our border and enforcing existing immigration laws to prevent drugs and unvetted migrants from entering the country illegally.",
+      "note": "Issue-page statement in his name, in general terms about border security and enforcing current immigration law. It does not mention asylum. Date is the page's last-modified date.",
+      "subjects": [
+        "enforcing existing immigration law",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:57.140Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/091402e7df359c13b29e3404acad8763df603411295c4ad0e4b0378fa9cd1e29",
+          "sha256": "091402e7df359c13b29e3404acad8763df603411295c4ad0e4b0378fa9cd1e29"
+        }
+      }
+    },
+    {
+      "id": "5fd57d2186d8bf57c47b37115488c1e4822518742cee47d367ddbe46db741487",
+      "kind": "own-words",
+      "url": "https://www.votebaumgartner.com/post/khq-5th-district-congressional-candidates-spar-on-immigration",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "“There is no more pressing issue than the crisis on our southern border. It impacts our fight against homelessness, drug abuse, crime — and our agriculture and foreign policy. We need to enforce current immigration law and focus on policies that deter rather than encourage illegal immigration,” Baumgartner said.",
+      "note": "Campaign-site post quoting his remarks to a local TV station during his 2024 race. It speaks of enforcing current law and deterrence; it does not mention asylum.",
+      "subjects": [
+        "enforcing existing immigration law",
+        "border security",
+        "deterrence of illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:57.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d88a72b7b3e5bc2f0d15ef0af326f2b08985c9247068cb11d5fcdf01d84329cc",
+      "kind": "record",
+      "url": "https://baumgartner.house.gov/2026/06/09/baumgartner-votes-to-fund-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, House passage, funding for border and immigration enforcement agencies",
+      "note": "His office release says he voted to pass the Secure America Act, which funds CBP, ICE and related DHS operations through fiscal year 2029. The release says the vote was 214 to 212. It does not describe any asylum rules.",
+      "subjects": [
+        "border security funding",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:57.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4b789861baa46378a774405462e41fafd8c1128c3ccead3ff7490d78f7402568",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=1100&year=2017",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1100-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#12)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#12), 2017-04-06: yea (tally 32–17); census gate: none.",
+      "subjects": [
+        "mailed renewal notices for concealed pistol licenses",
+        "license fee share funds notification account"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Comm Sub, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/House%20Bills/1100-S.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-HB-1100-2017.comm-sub.html",
+          "sha256": "760516af81d7eb0ec3bc5abaac385f0fa84ec0a0828f8779c356373ea2e14256"
+        }
+      }
+    },
+    {
+      "id": "bfb7e1d5b7a147bdfde27e1b432d1f36f1f16d631bc784430bba9c1c8b6097a4",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=1501&year=2017",
+      "date": "2017-04-20",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1501-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate (#25)",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate (#25), 2017-04-20: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "dealers report denied gun purchases to State Patrol",
+        "denied-purchase database and investigation of false applications",
+        "notify protected persons when a restrained person fails a gun background check"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Comm Sub, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/House%20Bills/1501-S.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-HB-1501-2017.comm-sub.html",
+          "sha256": "590a8bbae5216d06cdb7fa15555419ce8fd408f35a48c3fc8ca8f427f3b0f0bb"
+        }
+      }
+    },
+    {
+      "id": "4eff0df81a3d99db571fc9295a29841c1b67ab71b8f48274059fc1100ffa9944",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=1612&year=2017",
+      "date": "2017-04-11",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1612-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate (#36)",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate (#36), 2017-04-11: yea (tally 47–2); census gate: multi-subject.",
+      "subjects": [
+        "background check exemption for temporary transfer to prevent suicide",
+        "suicide-safer homes task force with firearms industry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Engrossed, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/House%20Bills/1612-S2.E.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-HB-1612-2017.engrossed.html",
+          "sha256": "d5aea8fa0944c429242aa2726f4d6135da26113a4b60e82c26afd08d9c91359c"
+        }
+      }
+    },
+    {
+      "id": "20782ce5174c13fdc4007e6bcd7d14dd9a804d343a286b7b2f0aa0fe15170c0c",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=1965&year=2017",
+      "date": "2017-03-31",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1965-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate (#18)",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate (#18), 2017-03-31: yea (tally 45–0); census gate: multi-subject.",
+      "subjects": [
+        "one set of fingerprints, not two, on concealed pistol license applications",
+        "same change for alien firearm licenses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Introduced, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/House%20Bills/1965.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-HB-1965-2017.introduced.html",
+          "sha256": "59908da4a534af9f3f42388d79d7e80a1bd00f3d0d4c150f321f2c47a6504e8b"
+        }
+      }
+    },
+    {
+      "id": "745c1cff6774d2fff279375dcd8f22a91f8afdb23d59d504418374492b111fa7",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5268&year=2017",
+      "date": "2017-04-20",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5268-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#10)",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#10), 2017-04-20: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "email notice before concealed pistol license expires"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Introduced, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/Senate%20Bills/5268.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-SB-5268-2017.introduced.html",
+          "sha256": "a8d85b480b3108e4ee25db646715e16ffa5f7594e4225c9758b28d50ea6f8ec9"
+        }
+      }
+    },
+    {
+      "id": "b8eeef183a5b10a8d0f5a0833709478fc6ca8a3cebc18492f28263ab4fa31bc8",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5552&year=2017",
+      "date": "2017-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5552-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#29)",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#29), 2017-04-17: yea (tally 48–0); census gate: near-unanimous.",
+      "subjects": [
+        "background check exemptions for firearm transfers",
+        "temporary transfer to prevent suicide",
+        "flare guns and construction tools not counted as firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Engrossed, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/Senate%20Bills/5552-S.E.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-SB-5552-2017.engrossed.html",
+          "sha256": "d7c245a1e29cb71329545a0015fa1c6a5c588938a7d385b82789e3001a4267b7"
+        }
+      }
+    },
+    {
+      "id": "ddf49f4f292bc93bffb81e145934ea38213e3d454e42ee43f5daa185ca39b35f",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5553&year=2017",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5553-2018",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#15)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#15), 2018-03-05: yea (tally 36–13); census gate: none.",
+      "subjects": [
+        "voluntary waiver of firearm rights",
+        "dealers barred from delivering firearms to people with a waiver"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Comm Sub, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/Senate%20Bills/5553-S.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-SB-5553-2018.comm-sub.html",
+          "sha256": "105b54bda970f5ed09badb79982f9ab0fcdd7f7adaf2923a51f03c23d31f3684"
+        }
+      }
+    },
+    {
+      "id": "56d89a5e433cbcd68c913fa4c5c7b909ed827553862edacaffc4b39ce30fd039",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6298&year=2017",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6298-2018",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#28)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#28), 2018-03-05: yea (tally 39–10); census gate: none.",
+      "subjects": [
+        "domestic violence harassment conviction bars firearm possession"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States public data converted to LegiScan layout (gun-policy Stage 5, Washington); operative text read by a Sonnet fill agent from the official Washington Legislature text (Introduced, https://lawfilesext.leg.wa.gov/Biennium/2017-18/Htm/Bills/Senate%20Bills/6298.htm, downloaded directly)",
+        "fetched_at": "2026-11-13T18:45:04.141319Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WA-SB-6298-2018.introduced.html",
+          "sha256": "97f81ce4ebfb198c0a82344be65e8e194cd5e73142bb91539696683b4360cb42"
+        }
+      }
+    },
+    {
+      "id": "e530b3bfe2538d9c2e266f75f79c2ca06df5a7c6998ad4082e48bf19a0a7f9d9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-02",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-07-02): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "c9988f3754d10d88dc8f4065e2837f8a282fcf166b56269e2bd1902bf8af178b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4546",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4546-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-18",
+      "note": "co sponsor of US-HR-4546-2025 (cosponsor 2025-12-18): HR 4546 (119th Congress): FIRE Act.",
+      "subjects": [
+        "end of state and local limits on magazine size"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4546-2025.introduced.txt",
+          "sha256": "697cfac8ff1c5f112c888ab3d97ee47736a254949ee75788f64436cb2c979736"
+        }
+      }
+    },
+    {
+      "id": "94d1c6c94edbfa16ea0266310db23cd74bdd1b76fb28830f5badec3e14d2a452",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4676",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4676-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-25",
+      "note": "co sponsor of US-HR-4676-2025 (cosponsor 2025-07-25): HR 4676 (119th Congress): Modern Firearm Safety Act.",
+      "subjects": [
+        "end of state handgun safety-feature and cartridge-marking rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4676-2025.introduced.txt",
+          "sha256": "274c45dfafa291e99ac0b8956c9e01261f7e10c4539f601e9bdd78b7c06e2460"
+        }
+      }
+    },
+    {
+      "id": "a00cd8da1d120c538dbb332b977d609eb6389bf3b52c72bfef06ce20d6a9c2f9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-23",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-06-23): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c8b22a8b5c28d5d0287e3de425ff2c06758987d6a3edb62ec1373beb397716c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -424,6 +1080,97 @@
       "found": 4,
       "at": "2026-10-22T21:10:53.041Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security funding",
+        "enforcing existing immigration law"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned only unrelated people and an immigration judge with a similar surname; nothing on this member",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general pages on the program; none named him",
+        "search 3 (name + Title 42 border): returned only general Title 42 pages; none named him",
+        "search 4 (name + border bill asylum 2024): returned only Congressional Record and bill explainers; none showed him acting on asylum",
+        "search 5 (name + immigration issues border): found his House issues page, a June 2026 House release, a 2024 campaign-site post, and a third-party profile (lead only, not cited)",
+        "search 6 (site-limited official site search on asylum border): the site filter was ignored and returned other members' pages; no page on his site mentioned asylum. I read his official issues page directly instead",
+        "On the Record (1 meeting, a 2026-11-17 House floor day): nothing on the subject",
+        "his official House issues page: read, border and immigration enforcement statement only; no asylum language",
+        "campaign site post: read, immigration quote from March 2024",
+        "bill text US-HR-273-2025 (REMAIN in Mexico Act of 2025) read from saved copy; his cosponsorship is already on file so not repeated",
+        "not reviewed: congress.gov cosponsor page (fetch returned nothing usable)",
+        "Ballotpedia: not opened separately; the other pages covered his stated positions",
+        "third-party issue-profile sites: leads only, not cited"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:39:57.140Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Baumgartner \"2020 election\" Biden won OR stolen OR fraud (no relevant results)",
+        "search: Michael Baumgartner January 6 2021 electoral votes statement (no relevant results; he was Spokane County treasurer then, not in Congress)",
+        "search: Baumgartner Spokane 2020 election interview OR debate",
+        "opened: https://spokesman.com/stories/2024/oct/13/how-michael-baumgartner-became-the-frontrunner-to- (the reporter writes that he agreed Biden was legitimately elected; no direct quote from him, so not saved)",
+        "opened: https://spokesman.com/stories/2020/nov/09/northwest-republicans-react-to-biden-win-trumps-ch (does not mention him)",
+        "opened: https://www.yahoo.com/news/northwest-lawmakers-reflect-capitol-riot-030400138.html (his Jan 2025 words are about the peaceful 2025 certification, not the 2020 result; not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Baumgartner\" Washington Congress campaign website issues abortion life reproductive rights; \"Michael Baumgartner\" Washington Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Baumgartner\" Washington Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 8 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Baumgartner\" Washington Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Baumgartner\" Washington Congress school library books book ban: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://news.yahoo.com/republicans-democrats-clash-book-bans-130004251.html?fr=sycsrp_catchall (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -16,14 +16,14 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - No political party labels in any field — no Democrat/Republican/Independent anywhere
  *
  * CURRENT OFFICEHOLDERS:
- * - Governor: Josh Shapiro (term ends January 2027)
- * - Lieutenant Governor: Austin Davis (term ends January 2027)
+ * - Governor: Josh Shapiro (reelected 2026; new term runs January 2027 to January 2031)
+ * - Lieutenant Governor: Austin Davis (reelected 2026; same term)
  * - Attorney General: David W. Sunday Jr. (term ends ~January 2029)
  * - State Treasurer: Stacy Garrity (term ends ~January 2029)
  * - Auditor General: Timothy L. DeFoor (term ends ~January 2029)
  * - Supreme Court Chief Justice: Debra Todd (term ends December 2027)
- * - Senate President Pro Tempore: Kim Ward (session ends November 2026)
- * - House Speaker: Joanna McClinton (session ends November 2026)
+ * - Senate President Pro Tempore: Jay Costa (nominee; formal vote January 5, 2027; follows Kim Ward)
+ * - House Speaker: Joanna McClinton (nominee for another session; formal vote January 5, 2027)
  *
  * STATE-SCALE RULE: Questions must not overlap with any future city collections.
  * Test: "Could a future Philadelphia or Pittsburgh collection own this?" If yes, cut it.
@@ -93,14 +93,15 @@ export const pennsylvaniaConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Josh Shapiro', role: 'Governor', termEnd: '2027-01-21T00:00:00Z' },
-    { name: 'Austin Davis', role: 'Lieutenant Governor', termEnd: '2027-01-21T00:00:00Z' },
+    { name: 'Josh Shapiro', role: 'Governor', termEnd: '2031-01-21T00:00:00Z' },
+    { name: 'Austin Davis', role: 'Lieutenant Governor', termEnd: '2031-01-21T00:00:00Z' },
     { name: 'David W. Sunday Jr.', role: 'Attorney General', termEnd: '2029-01-21T00:00:00Z' },
     { name: 'Stacy Garrity', role: 'State Treasurer', termEnd: '2029-01-21T00:00:00Z' },
     { name: 'Timothy L. DeFoor', role: 'Auditor General', termEnd: '2029-01-21T00:00:00Z' },
     { name: 'Debra Todd', role: 'Supreme Court Chief Justice', termEnd: '2027-12-31T00:00:00Z' },
-    { name: 'Kim Ward', role: 'Senate President Pro Tempore', termEnd: '2026-11-30T00:00:00Z' },
-    { name: 'Joanna McClinton', role: 'House Speaker', termEnd: '2026-11-30T00:00:00Z' },
+    // Awaiting a formal chamber vote on 2027-01-05; termStart is the day after. Confirm once it happens.
+    { name: 'Jay Costa', role: 'Senate President Pro Tempore', termStart: '2027-01-06T00:00:00Z', termEnd: '2028-11-30T00:00:00Z' },
+    { name: 'Joanna McClinton', role: 'House Speaker', termStart: '2027-01-06T00:00:00Z', termEnd: '2028-11-30T00:00:00Z' },
   ],
 
   sourceUrls: [

@@ -1,6 +1,6 @@
 {
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
-  "_updated": "2026-12-06",
+  "_updated": "2026-12-30",
   "pairs": {
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
@@ -11,6 +11,26 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-11-28 (CC_0523). 00482c08 is an Antelope Valley Joint Union High School District trustee, Trustee Area 3, LA County (CA_0158, avdistrict.org board roster). f4f88028 is the elected City Clerk of Indio, Riverside County, since 2004 (indio.org Other Elected Officials page). Different bodies, counties and roles."
+    },
+    "010f42d6-62f1-5bfe-b7c4-e3c20861457a|7f6c4fa3-192b-4abf-885b-2006c43a3fc9": {
+      "names": "Andrew H. Kim ~ Andrew K. Kim",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": true,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0838). Andrew H. Kim won District 2 of the La Palma City Council (Orange County) in November 2026 (cityoflapalma.org); the other is an attorney who ran for Los Angeles mayor in June 2026. Different middle initials, cities and offices."
+    },
+    "010f42d6-62f1-5bfe-b7c4-e3c20861457a|e4a6ffc5-4cb7-41f8-9f28-b9bbf6da642a": {
+      "names": "Andrew H. Kim ~ Andrew C. Kim",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0838). Andrew H. Kim won District 2 of the La Palma City Council (Orange County) in November 2026 (cityoflapalma.org); the other is a sitting Los Angeles County Superior Court judge. Different middle initials, cities and offices."
     },
     "02ff3b3f-11e6-5b11-a0a0-f142a381522d|0b37fd1e-30be-419e-8633-38ea12cf598b": {
       "names": "David Williams ~ David Williams",
@@ -142,6 +162,16 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Warren County prosecuting attorney (CC_0545) and Union County council at-large (CC_0545): different counties."
     },
+    "26931a0b-1fef-4e37-9d6a-ea5a1dfeb279|b7d0f3a2-5c41-4e8e-9a63-1f0c2d7e8a11": {
+      "names": "Mallory Cook ~ Mallory Cook",
+      "state": "me",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "DIFFERENT PEOPLE, recorded 2026-12-28 from the evidence in the CA_0819 header, which split them. 26931a0b is Mallory A. Cook, Maine House District 149, residence South Berwick, York County, on the South Berwick Town Council 2017-2026 (legislature.maine.gov/house/MemberProfiles/Details/3191). b7d0f3a2 is the Bangor School Committee member elected 2025-11-04, who \"has lived in Bangor for nine years\" (bangordailynews.com 2025-10-09). They were one row until CA_0819; do not merge them again."
+    },
     "28a5f098-7f90-4fa9-af7e-c034d49cb538|8bfb459b-9823-4b0d-81f4-49cb97831a80": {
       "names": "Robert Garcia ~ Robert Garcia",
       "state": "ca",
@@ -161,6 +191,16 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). 7c6be1d8 is the 2026 Virginia U.S. Senate candidate (CA_0222); the other is a Delaware County IN official (CC_0542/CC_0549)."
+    },
+    "2a879796-9ffa-5640-bcc8-aba155caadf4|ada1526e-32a3-47b2-9535-c4988e8db633": {
+      "names": "Christine Bierman ~ Chris Bierman",
+      "state": "tx",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0842). Christine Bierman won Position 4 of the Wood Village, Oregon council in November 2026 (Multnomah County final results); Chris Bierman has sat on the Lucas, Texas city council since 2024 (lucastexas.us)."
     },
     "2bba1c13-f1e5-4ae9-9633-71229f75b452|c5f6d8ec-f6c2-4560-ab67-4c4cf3cbba5b": {
       "names": "C. Joseph Chang ~ Joseph Chang",
@@ -251,6 +291,16 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Perry County circuit court clerk from 2027 (CC_0541); the other is Indianapolis City-County Councilor D8 (Marion County). Different counties."
+    },
+    "4be87059-1598-5837-9701-c7dfee2f01a0|d9bf358a-c777-5837-8b4e-5e017d62ed96": {
+      "names": "Bill Breeding ~ Will Breeding",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CC_0631). Bill Breeding is president of the Crawford County IN council, at-large (in.gov/counties/crawford county-council page); as William Breeding, incumbent, he listed wife Darlene and 14 children (Clarion News, 2024-04-24). Will Breeding is the sheriff's chief deputy and won Sheriff in November 2026; he listed wife Emily and three children (Clarion News, 2026-03-25). That profile names a father Bill Breeding but does not say he is the council president, so no relationship is asserted here."
     },
     "4d5a9218-2d9d-4453-9f6b-bc4caafcabb7|dc24ba72-839a-4842-8c20-4f36b5be8338": {
       "names": "Steve Webb ~ Steven E. Webb",
@@ -352,6 +402,16 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Crawford County council at-large (CC_0547) and Madison County circuit court clerk (CC_0544): different counties."
     },
+    "77343ceb-ee93-4c1c-8c0d-83dc27bd9f8b|89471531-b070-5e1c-a764-afbb7fc29f36": {
+      "names": "Hector Delgado ~ Hector Delgado",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0836). One sits on the South El Monte City Council (cityofsouthelmonte.org), the other on the Covina City Council since 2022-07-05 (sac.media 2022-07-08). Both are on the LA County roster of city officials of 2026-07-29, each under their own city."
+    },
     "78f3bb2d-90e4-4263-925e-6203385bc6eb|a0e4e813-6c10-45d8-8f59-f444c6747b61": {
       "names": "William C. Galvin ~ William Francis Galvin",
       "state": "ma",
@@ -361,6 +421,16 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-12-05. 78f3bb2d is a state representative (malegislature.gov: \"Representative William C. Galvin ... Democrat - 6th Norfolk\"). a0e4e813 is the Secretary of the Commonwealth (sec.state.ma.us: \"William Francis Galvin\"). Different middle names and offices."
+    },
+    "7929543d-8327-5f29-88a3-77d674351928|7c0d3bdd-a363-4d97-93a9-67034c6a0ead": {
+      "names": "Monica Rodriguez ~ Monica Rodriguez",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0835). One is the Los Angeles City Council member for District 7 since 2017; the other joined the Vernon City Council in 2026 (the LA County roster of city officials of 2026-07-29 lists one under each city)."
     },
     "7f6c4fa3-192b-4abf-885b-2006c43a3fc9|e4a6ffc5-4cb7-41f8-9f28-b9bbf6da642a": {
       "names": "Andrew K. Kim ~ Andrew C. Kim",
@@ -381,6 +451,16 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-12-05. 88216292 is Lynwood USD trustee Maria G. Lopez (mylusd.org: \"Maria G. Lopez - Vice President\"; RR/CC Nov 2024: \"*MARIA G. LÓPEZ ... Lynwood Unified\"). dd088bfc is Long Beach USD District 1 member Maria Isabel López (lbschools.net: \"Maria Isabel López serves District 1\"; RR/CC Nov 2022, LBUSD District 001: \"MARIA ISABEL LOPEZ ... LAKEWOOD, CA 90712\"). Different middle names, districts and elections."
+    },
+    "8b253307-7d21-5a64-8660-ebf104ed0d95|9e65a60c-4016-44f5-a830-c8562f08a7ac": {
+      "names": "James Burns ~ James Mikell \"Mike\" Burns",
+      "state": "sc",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "DIFFERENT PEOPLE, checked 2026-12-06 against both SC Legislature member pages (fetched directly, not summarised). James Burns (8b253307, seated by CA_0546) is Senator, District 15 - York County: born March 29, 1983, car dealer, Rock Hill, Rock Hill School Board trustee, married Jennifer Wallace Burns, no prior House service (scstatehouse.gov/member.php?code=0230113610, sha256 5c8fea4b7bfc...). James Mikell \"Mike\" Burns (9e65a60c) is Representative, District 17 - Greenville County: born June 9, 1952 in Columbia, businessman, Tigerville, married Anne Marie Park, \"House of Representatives, March 12, 2013 - Present\" (scstatehouse.gov/member.php?code=0257954515, sha256 adc8f76518fc...). The House list for the 2027-2028 session still shows him in District 17. Nobody moved House -> Senate: no merge, and House 17 is not vacant."
     },
     "949199d0-3c83-5f6f-9f1c-4401f6da5abd|db6db0c9-2eb5-474f-bb91-ca6ac9750dbf": {
       "names": "Elizabeth Jones ~ Elizabeth L Jones",
@@ -458,7 +538,7 @@
       "why": [
         "NAME_STATE"
       ],
-      "split": true,
+      "split": false,
       "verdict": "different_people",
       "note": "DIFFERENT PEOPLE, checked 2026-10-20 (CC_0269). Bill Brown is the elected Sheriff-Coroner of Santa Barbara County. William Brown Jr. is a candidate for California State Senate District 12 (Central Valley) created from the SOS certified general-election list. Geometry: Santa Barbara County against SD-12 returns ST_Intersects = TRUE but an area share of 0.0% -- they touch along a boundary line and share no territory; control SD-19 returns false/0.0%. A sheriff of a county that lies wholly outside the district is not that district's senate candidate, and the suffix on the candidate's name points the same way. NOTE THE TRAP: the boolean said yes, the area said no -- read the area share, never ST_Intersects alone."
     },
@@ -472,15 +552,135 @@
       "verdict": "different_people",
       "note": "Different people, checked 2026-10-21. FEC H6CO06165 is CLARK, JASON, Republican, Colorado District 06, first filed 2026-06-13 (api.open.fec.gov/v1/candidate/H6CO06165). Jason Clark (d71c4160) is on the CO 2026 general ballot for U.S. Representative District 6 and holds the confirmed link. Lawrence Kyle Clark (ce8aef29, created by CC_0276) is on the same ballot for District 7; FEC has no Clark filing for CO-07. His fec_house link is a needs_research surname guess (score 0.6, written 2026-10-21 06:03) and is wrong: do not confirm it."
     },
-    "8b253307-7d21-5a64-8660-ebf104ed0d95|9e65a60c-4016-44f5-a830-c8562f08a7ac": {
-      "names": "James Burns ~ James Mikell \"Mike\" Burns",
+    "4be87059-1598-5837-9701-c7dfee2f01a0|d9bf358a-c777-5837-8b4e-5e017d62ed96": {
+      "names": "Bill Breeding ~ Will Breeding",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, father and son (CC_0631, checked 2026-12-29). Bill Breeding sits on the Crawford County Council at large (in.gov/counties/crawford). Will Breeding is the sheriff-elect from 2027-01-01 and the chief deputy (crawfordcountyinsheriff.com: 'William Breeding Chief Deputy'). The Clarion News candidate profile of March 2026 names 'father Bill Breeding' (read in a search result only)."
+    },
+    "a4d121e2-ef29-56b2-988f-2bc451c04461|f19575de-a7df-4ca5-9b7e-31c8b2522a97": {
+      "names": "Jennifer Smith ~ Jennifer Smith",
+      "state": "ut",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0853). One sits on the Santa Monica-Malibu Unified board in California since 2020; the other won Salt Lake City School Board District 6 in Utah on 2026-11-03 (electionresults.utah.gov) and takes office 2027-01-04."
+    },
+    "77b1b97c-1c5a-4e76-a58c-2832d65792a5|a4d121e2-ef29-56b2-988f-2bc451c04461": {
+      "names": "Jennifer Smith ~ Jennifer Smith",
+      "state": "ut",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0853). One is Election Commissioner, District 3, in Harrison County, Mississippi; the other won Salt Lake City School Board District 6 in Utah on 2026-11-03 (electionresults.utah.gov) and takes office 2027-01-04."
+    },
+    "5ed1bb77-2b50-4872-bdad-c76af7fb7913|91e259f5-dc63-5568-b513-038bf977035b": {
+      "names": "Vance Smith ~ Vance Smith",
+      "state": "ut",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-29 (CA_0853). One is a state representative in Georgia; the other won Box Elder County Commission Seat A in Utah on 2026-11-03 (electionresults.utah.gov) and takes office 2027-01-04."
+    },
+    "59b781ad-22f8-46c9-b536-e19971e47fc1|ba811f6c-f2eb-5040-b588-685037fb651b": {
+      "names": "Justin Jones ~ Justin Jones",
+      "state": "ga",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0857). The people already stored under this name are a state representative in Tennessee, a commissioner in Clark County, Nevada, and a councilmember in Pasadena, California; this pair is one of them and the winner of Baldwin County Commission District 3 in Georgia on 2026-11-03 (sworn in 2026-12-21, unionrecorder.com), who takes office 2027-01-01."
+    },
+    "8b40944d-30a6-42f4-b4d0-bfa9427e36a6|ba811f6c-f2eb-5040-b588-685037fb651b": {
+      "names": "Justin Jones ~ Justin Jones",
+      "state": "ga",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0857). The people already stored under this name are a state representative in Tennessee, a commissioner in Clark County, Nevada, and a councilmember in Pasadena, California; this pair is one of them and the winner of Baldwin County Commission District 3 in Georgia on 2026-11-03 (sworn in 2026-12-21, unionrecorder.com), who takes office 2027-01-01."
+    },
+    "40bad041-2a76-48fa-a65b-2bb1763dfaeb|ba811f6c-f2eb-5040-b588-685037fb651b": {
+      "names": "Justin Jones ~ Justin Jones",
+      "state": "ga",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0857). The people already stored under this name are a state representative in Tennessee, a commissioner in Clark County, Nevada, and a councilmember in Pasadena, California; this pair is one of them and the winner of Baldwin County Commission District 3 in Georgia on 2026-11-03 (sworn in 2026-12-21, unionrecorder.com), who takes office 2027-01-01."
+    },
+    "58eb7358-4138-59c6-b297-8c9fb24e5088|9f2780f0-597d-4eda-ab82-0b49f4e96829": {
+      "names": "Darrell Jackson Jr. ~ Darrell Jackson",
       "state": "sc",
       "why": [
         "NAME_STATE"
       ],
       "split": false,
       "verdict": "different_people",
-      "note": "DIFFERENT PEOPLE, checked 2026-12-06 against both SC Legislature member pages (fetched directly, not summarised). James Burns (8b253307, seated by CA_0546) is Senator, District 15 - York County: born March 29, 1983, car dealer, Rock Hill, Rock Hill School Board trustee, married Jennifer Wallace Burns, no prior House service (scstatehouse.gov/member.php?code=0230113610, sha256 5c8fea4b7bfc...). James Mikell \"Mike\" Burns (9e65a60c) is Representative, District 17 - Greenville County: born June 9, 1952 in Columbia, businessman, Tigerville, married Anne Marie Park, \"House of Representatives, March 12, 2013 - Present\" (scstatehouse.gov/member.php?code=0257954515, sha256 adc8f76518fc...). The House list for the 2027-2028 session still shows him in District 17. Nobody moved House -> Senate: no merge, and House 17 is not vacant."
+      "note": "Father and son, 2026-12-30 (CA_0857). Darrell Jackson is the state senator for District 21; Darrell \"DJ\" Jackson Jr., his son, won Richland County Council District 11 on 2026-11-03 and takes office 2027-01-01 (carolinapanorama.com)."
+    },
+    "59823fe7-c247-53c2-b29c-408e86705b53|ae4d08d2-71c8-4861-b418-8c981d78d13d": {
+      "names": "James White ~ James White, Jr.",
+      "state": null,
+      "why": [
+        "NAME"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0859). ae4d08d2 is an Indiana candidate row (source indiana_discovery). 59823fe7 won Somerset County (Maryland) school board District 3 on 2026-11-03 and takes office 2027-01-01 (elections.maryland.gov)."
+    },
+    "59823fe7-c247-53c2-b29c-408e86705b53|cfa073a3-70af-4552-ae30-7c3236137cf0": {
+      "names": "James White ~ James White, Jr.",
+      "state": null,
+      "why": [
+        "NAME"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0859). cfa073a3 is the Maine state representative for District 30. 59823fe7 won Somerset County (Maryland) school board District 3 on 2026-11-03 and takes office 2027-01-01 (elections.maryland.gov)."
+    },
+    "0401da2b-e24b-5d1b-a360-92c131d2259f|0acea6a3-2323-5423-a922-f5a71a0e9660": {
+      "names": "Robert D. Miller ~ Robert Miller",
+      "state": null,
+      "why": [
+        "NAME"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0859). 0acea6a3 is a Wilsona (California) school board member. 0401da2b won Constable District 1 in Fayette County, Kentucky on 2026-11-03 and takes office 2027-01-04 (lex.vote/constable)."
+    },
+    "0401da2b-e24b-5d1b-a360-92c131d2259f|6b95b80c-22bd-4176-8346-4c5459b5a090": {
+      "names": "Robert N. Miller ~ Robert Miller",
+      "state": null,
+      "why": [
+        "NAME"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0859). 6b95b80c is a Racine County, Wisconsin supervisor. 0401da2b won Constable District 1 in Fayette County, Kentucky on 2026-11-03 and takes office 2027-01-04 (lex.vote/constable)."
+    },
+    "0401da2b-e24b-5d1b-a360-92c131d2259f|64b7a0e5-8db2-57f8-ac58-87eebc860706": {
+      "names": "Robert Miller ~ Rob Miller",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0859). 64b7a0e5 is the Huntington County, Indiana commissioner for District 1 (huntington.in.us, elected 2022). 0401da2b won Constable District 1 in Fayette County, Kentucky on 2026-11-03 and takes office 2027-01-04 (lex.vote/constable)."
     }
   }
 }

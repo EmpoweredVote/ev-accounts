@@ -270,7 +270,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:01.922Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/03494a204116ba3b64ab034ec0e7c833a92b2731580291adc2f478d57fd8bdae",
+          "sha256": "03494a204116ba3b64ab034ec0e7c833a92b2731580291adc2f478d57fd8bdae"
+        }
       }
     },
     {
@@ -332,6 +336,431 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/GA-SB-204-2025.enrolled.pdf",
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
+      }
+    },
+    {
+      "id": "b74c928d7833fc89acdda79f5993e903c73dd73b3bcebe80ca36dcbb372f84c7",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage: House Vote #772",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA House, Passage: House Vote #772, 2022-03-25: yea (tally 97–61); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "acbc70e7aa477a16fd7f8f3b177cc826643505b3915e5ccc03c6bbf4ba07f3ce",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-516-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2021-02-17, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of GA-HB-516-2021 (introduced 2021-02-17, sponsor list on file, which does not name a lead sponsor): HB 516 (2021-2022 Georgia Regular Session): Crimes and offenses; sale or distribution of harmful materials to minors; provisions.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (LC 41 2889/a); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/GA-HB-516-2021.txt",
+          "sha256": "90c182ed9bd280acb624f2009ebb844e2df54ebfa24337ea00a67163d7314c29"
+        }
+      }
+    },
+    {
+      "id": "44d009e208b86e3c9b501517255fa748b38388697d431a51c9df619a25ce231e",
+      "kind": "record",
+      "url": "https://wendyrogers.org/wp-content/uploads/2021/11/MFR-Election-Integrity-Statement-v6.pdf",
+      "date": "2021-11-23",
+      "date_precision": "day",
+      "passage": "If it is shown that either Joe Biden would receive fewer than 270 tallied electoral votes, or Donald Trump would receive more than 270 electoral votes, then we call for the US House of Representatives to convene and vote per the US Constitution by means of one vote per state to decide the rightful winner of the election in accordance with the constitutional process of choosing electors.",
+      "act": "signed",
+      "motion": "Signed: Letter from State Legislators to the American People Reference the 2020 Election",
+      "note": "Signed paper, dated 2021-11-23; the same text was read once for every signer. It also says: then it is clear that certification of many electors was improperly rendered in January 2021 of the November 2020 United States presidential election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.251Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f578ff15c1815500fa9428e275a6ed8e2654d84cfe03945cff39309de09951ba",
+          "sha256": "f578ff15c1815500fa9428e275a6ed8e2654d84cfe03945cff39309de09951ba"
+        }
+      }
+    },
+    {
+      "id": "293d45df30a20bb25dd3ca75a57ae790b3e324932ee4c4250edcc1e6ddffb6f8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63157",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-1147-2021",
+      "act": "yea",
+      "motion": "Adopt: House Vote #874",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, Adopt: House Vote #874, 2022-04-04: yea (tally 99–70); census gate: none.",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-1147-2021.introduced.txt",
+          "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
+        }
+      }
+    },
+    {
+      "id": "9fd7ab4465c70074ffc7cedc6e7d640ba02dd61ef4ea0c4ab9e8c684b321359b",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Beth-Camp-Questionnaire-2020.pdf",
+      "date": "2020-03-21",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) [marked] To prevent the death of the mother. (b) [marked] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2020 election, filled in and signed by the candidate. Office sought: Georgia House District 131. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother, reported rape. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82ac29d70b65fbf9a7abdad6001ddb69698294428ba3a67ea97769cf8b7a0888",
+          "sha256": "82ac29d70b65fbf9a7abdad6001ddb69698294428ba3a67ea97769cf8b7a0888"
+        }
+      }
+    },
+    {
+      "id": "b079e830c85e9fdb9efe9cdc6fd42023401225f5d819c44f41d3e6465aee960c",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Beth-Camp-Candidate-Survey-2022.pdf",
+      "date": "2022-04-20",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"yes\" to question 1, do you believe there should be an exception to laws prohibiting abortion in any of the following circumstances? (please initial all that you agree with) (a) [marked] To prevent the death of the mother. (b) [left blank] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked]",
+      "note": "Georgia Life Alliance candidate form for the 2022 election, filled in and signed by the candidate. Office sought: Georgia House District 135. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2724ec1d0108baa867f9b6edf226148df2d0ef4511d97b0770d04b062469f3ac",
+          "sha256": "2724ec1d0108baa867f9b6edf226148df2d0ef4511d97b0770d04b062469f3ac"
+        }
+      }
+    },
+    {
+      "id": "e9c052a39ad3f5f17575e7bc80c353f8f036ffd87559b7dbd483e740c65ea725",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/53139/race/11902/election/796",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for GA State Rep., Dist. 131 candidate - Beth Camp. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/34-camp.txt",
+          "sha256": "03494a204116ba3b64ab034ec0e7c833a92b2731580291adc2f478d57fd8bdae"
+        }
+      }
+    },
+    {
+      "id": "1eaba23645a8a7245ca5d2ba869323b12685780d8a6191e7d289b3628f5a7cec",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/213905",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-284-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 284 (2023): Insurance; health care sharing ministry; change definition; provisions",
+      "subjects": [
+        "widen which medical bill sharing groups are exempt from insurance laws, and let their members deduct payments from state taxable income"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b09bc3f247ae2cc4b09a9247e76dfbdec4111ba4209dc4bcc5feb97bfd4ce6c6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Passage: House Vote #206",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #206, 2021-03-08: yea (tally 98–71).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a4eb1da3ba50b07360f67dd5ed23ea8df45fcfa2c5572f20c5b346b0a84d0dfc",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Agree To Senate Sub As Am: House Vote #591",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Agree To Senate Sub As Am: House Vote #591, 2022-03-03: yea (tally 94–66).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "402c292a0457c054c111016452af04507e2a70a575b15110dd2932b441ebf371",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Adopt Ccr: House Vote #903",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Adopt Ccr: House Vote #903, 2022-04-04: yea (tally 98–68).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e94bd89b5ff05fb259e07f707ec5754d5d0c26931475730614029b7f8e9d4663",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "yea",
+      "motion": "Passage: House Vote #309",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #309, 2021-03-25: yea (tally 91–71).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "790947c92671be65d88ecdb88c29fba013945d459db8545fc7cfe55df28bdbb2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Passage: House Vote #369",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #369, 2023-03-29: nay (tally 85–89).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b1aa567e8a3e266928784fcc6c40ee3d24258e7233ee138d0dd59552c7f4f5e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72910",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-1220-2025",
+      "act": "yea",
+      "motion": "House Vote #616",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #616, 2026-03-04: yea (tally 106–63).",
+      "subjects": [
+        "let more military families and students with disabilities get private school scholarships that are paid by donors who receive a state tax cr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "391878f986e6f3fbe223fd63144d8973fe4134d14dbe422de82e0947d3389c59",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "yea",
+      "motion": "House Vote #267",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #267, 2025-03-06: yea (tally 98–75).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe841a35a8a558799fefbd7e29d18da547a085be5ca67e33da0bb2207da54b7e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "yea",
+      "motion": "House Vote #831",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #831, 2026-03-31: yea (tally 99–67).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e629e3ee53a2a20f8dd25242f89698098eb0debbd5e423cc1014a6d504486d56",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/53139/race/11902/election/796",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "Governments should define marriage as between one man and one woman; no other definition of marriage should be legalized or supported with taxpayer or public funds. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2020-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -401,6 +830,144 @@
       "found": 1,
       "at": "2026-11-12T01:42:01.922Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.251Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Beth Camp\" Georgia state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Beth Camp\" Georgia state representative campaign website issues abortion life reproductive rights; \"Beth Camp\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Beth Camp\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Beth Camp\" Georgia state representative oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/53139/race/12619/election/884",
+        "blocked: https://ivoterguide.com/candidate/53139/race/12619/election/961"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Beth Camp\" Georgia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/53139/race/11902/election/796 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

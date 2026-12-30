@@ -48,7 +48,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:29:45.472Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c6806605501ef8f12963c30bbb649fdc05cffa59a2cca4867e154a02841d041b",
+          "sha256": "c6806605501ef8f12963c30bbb649fdc05cffa59a2cca4867e154a02841d041b"
+        }
       }
     },
     {
@@ -287,6 +291,366 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "889e4f1b92bcd5c7ffe761fa464c531f51033ec1da435894ffb12d9df425a24b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-03-19: nay (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "8c04169eb61dbb59d6bf974f4384446f9f2fc1bcba525a3ff5937b9716b1c3cc",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "nay",
+      "motion": "adopts conference committee report",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, adopts conference committee report, 2025-05-31: nay (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "b45410cb1e2f774861ffbc1188e8e227afcdfe8118ffa1bc52d9d957578ca6be",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB102",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-102-2027",
+      "act": "sponsor",
+      "motion": "listed as an author",
+      "note": "Joined as an author of Texas Senate Bill 102, filed on November 9, 2026. The bill lets voters prove who they are with a photo ID or with papers that carry no photo, such as a utility bill, a bank statement or a voter registration certificate. The bill says: \"The following documentation is acceptable as proof of identification under this chapter: (1) a government document that shows the name and address of the voter\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T22:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5860e7f0a38f0a4aaf6bbfd6de284d2350e5d2342ffe3b826bb3e68027812fd",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-09-03: nay (tally 17–8); census gate: none.",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8c802ce919e58285c787f3618cbcf361c7314deff5414309101cbbfda2a59b26",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-16: nay (tally 22–9); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "163c3fb8c71f02f5eccb65852713eca598da5fed60a72e15a70dd1c834f38628",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB43",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-43-S1-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-43-S1-2025 (LegiScan sponsor list): Relating to exceptions to and the repeal of certain laws prohibiting abortion..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-SB-43-2025ss/TX-SB-43-2025.introduced.txt",
+          "sha256": "2a50eb6f5c88dffa09ace56e37ce797e4e5aae9bb54b287e1db722b987150705"
+        }
+      }
+    },
+    {
+      "id": "31ce2588d0eca84bde47a12a0b95aa11fa28460d240c8c34f9ce28859fcfe6f4",
+      "kind": "record",
+      "url": "https://journals.senate.texas.gov/SJRNL/89R/PDF/89RSJ05-21-F.PDF",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax",
+      "note": "ACT: voted No in the state Senate on Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax, 23 to 8, on second reading. The text: \"\"Border security infrastructure\" means a wall, barrier, fence, road, trench, apparatus, or other improvement designed or adapted to surveil or impede the movement of persons or objects crossing the Texas-Mexico border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "df439a5e107af6a20293787c00943e1fbc0815ed3249e8c62f9ab984182b1b26",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/houston/bellaire-meyerland-west-university/election/2024/09/25/qa-get-to-know-the-candidates-running-for-texas-senate-district-15",
+      "date": "2024-09-25",
+      "date_precision": "day",
+      "passage": "Public schools serve every child, regardless of abilities, and therefore deserve the utmost support. I oppose school vouchers, book bans and the expansion of charter schools, emphasizing that public education policy in Texas should be evidence-based and centered around the voices of teachers and students.",
+      "note": "Answer in a newspaper questionnaire for candidates.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-25T02:18:57Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/20615bceb0f76616eb81b7599c27f9eddaed525fd7244df27ad60567d91895b6",
+          "sha256": "20615bceb0f76616eb81b7599c27f9eddaed525fd7244df27ad60567d91895b6"
+        }
+      }
+    },
+    {
+      "id": "10c9614e0c1555edd352d7354d27afa196def4ff52c699f51c14e3759460bf93",
+      "kind": "own-words",
+      "url": "https://www.mollyfortexas.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Molly is opposed to school vouchers, charter school expansion, and book bans.",
+      "note": "Text of Cook's campaign site (mollyfortexas.com), issues page, on book bans, as candidate for Texas Senate.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:52:40.765Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20a30a4dbb98e7f4dc0423adf332b2cd1b24efe0eca05dd2bd3abce78f17c8a3",
+      "kind": "own-words",
+      "url": "https://teachthevote.atpe.org/Candidates/Molly-Cook",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "On a state level, expanding Medicaid is a pillar of my platform. I support a single-payer system nationwide as well.",
+      "note": "Her answer to a teacher-group questionnaire on health care costs, Senate District 15 candidate",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3535642be612670d84a8ec842865b474725587aba334e019fe2b27b8c102b310",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1832",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1832-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-24: nay (tally 19–12).",
+      "subjects": [
+        "let students who were victimized by a public school employee move to another public school or get money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b90dd8a2a2285cad106253dd8436b257449cc83420164376e85dbaadb0426b24",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-02-05: nay (tally 19–12).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96fcfafc289e4f9d0b4ed8f2bb73f743c34a68a3cdd5ddcd6e6d441e0ab41026",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "nay",
+      "motion": "concurs in House amendment(s)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, concurs in House amendment(s), 2025-04-24: nay (tally 19–12).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d4e0c1f5ef43b4e4c64958e1c31db7bb50a8bb0852e95aa9be01d225bf83666",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB294",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-294-2027",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 294 (2026): Relating to the repeal of the education savings account program.",
+      "subjects": [
+        "end the state's education savings account program, which pays for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "83d3981e80b154c8b81412efbcb541510ca3105711bf8d5fa425e3e00385b624",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB190",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-190-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 190 (2025): Relating to the repeal of statutes regarding the criminality or unacceptability of homosexual conduct and to the recognition of certain same-sex relationship st",
+      "subjects": [
+        "a bill to repeal old Texas laws against homosexual conduct and to allow the state to recognize certain same-sex relationships"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -314,6 +678,193 @@
       "found": 5,
       "at": "2026-10-28T15:29:45.472Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Texas League of Women Voters candidate questionnaire voter ID House",
+        "search: Texas House Democrats SAVE Act proof of citizenship statement",
+        "search: Texas Senate Bill 16 proof of citizenship register to vote House debate Democrats",
+        "search: Texas Tribune voter guide candidates voter ID photo ID position",
+        "search: Taylor Rehmet voter ID SB 8 senate campaign",
+        "search: Molly Cook senator voter ID proof of citizenship statement",
+        "search: Texas mail ballot ID number SB 1 2021 Rafael Anchia Senfronia Thompson voter ID statement",
+        "search: Brett Ligon voter ID election integrity district attorney statement",
+        "search: Texas candidate debate voter ID Republican House candidates Brad Buckley Matt Morgan Mike Olcott",
+        "search: Texas Democratic legislators letter SAVE America Act Texas voters",
+        "search: Texas lawmakers op-ed voter ID mail ballot driver license number Texas Legislature",
+        "search: Texas Legislature 2025 proof of citizenship voter registration bill hearing testimony House Elections Committee",
+        "search: Texas Democrats credit cards hospital bracelets voter ID bill SB 102 senator",
+        "search: Texas Democrats voter ID bill filed 2026 prefiled representative alternative ID student ID",
+        "search: John Bucy III proof of citizenship HB 5337 Elections Committee quote",
+        "search: Texas Tribune voter ID Democrat state representative photo ID reasonable impediment declaration quoted",
+        "search: Rehmet Senate District 9 special election voter ID election position",
+        "search: Texas House candidate issues page voter ID Democrat state representative campaign website elections",
+        "search: Texas Democrats quorum break 2025 voter ID SAVE Act Gene Wu Chris Turner statement elections",
+        "search: Texas legislature Democratic Caucus press release SB 1 mail ballot ID number Jolanda Jones Ann Johnson Penny Morales Shaw",
+        "search: Texas Senate Bill 1 2021 voter ID mail ballot Democrats quoted House debate",
+        "search: Texas SB 16 proof of citizenship voter registration 2025 House Democrats testimony",
+        "search: Texas SB 1 2021 mail ballot ID number Anchia Martinez Fischer Turner voter ID",
+        "search: Texas SB 14 2011 voter ID House debate Thompson Davis Dutton",
+        "search: Texas SAVE Act Democrats legislators statement proof of citizenship Wu Jones",
+        "search: Texas Tribune voter ID mail ballot SB 1 Ligon Moody Johnson Cain",
+        "search: Texas Prop 16 2025 SJR 37 citizenship voting",
+        "search: Texas House Journal SB 1 2021 voter ID mail ballot record vote statement",
+        "search: Texas HB 1 SB 7 2021 quorum break voter ID Hinojosa Collier",
+        "search: Texas voter ID mail ballot ID Rehmet Cook proof of citizenship",
+        "search: Texas Legislature 2025 election bills Buckley Morgan Schoolcraft Olcott",
+        "search: Texas 2017 SB 5 voter ID reasonable impediment House debate",
+        "search: Texas SB 16 House Democrat quoted Elections Committee",
+        "search: Texas Prop 16 House Democrats floor debate 2025",
+        "search: Texas SB 1 2021 House debate Jones Johnson Thompson Walle",
+        "search: Texas SB 1 2021 Senate floor Ligon Alvarado West transcript",
+        "search: Texas 2023 2025 mail ballot ID fix Rehmet Ligon special session",
+        "search: Texas Democrats Collier Hinojosa Anchia SAVE America Act statement",
+        "search: Texas House Democrats statement SAVE Act proof of citizenship voter ID",
+        "search: Texas SB 16 proof of citizenship voter registration House Democrats testimony",
+        "search: Chris Turner Texas House Democratic Caucus press release voter ID",
+        "search: Rafael Anchia SAVE Act op-ed Texas voters",
+        "search: Senfronia Thompson voter ID statement",
+        "search: Trey Martinez Fischer proof of citizenship voting bill statement",
+        "search: Texas mail ballot ID number SB 1 2021 Democrats quoted Gene Wu",
+        "search: Texas Legislative Black Caucus SAVE America Act statement",
+        "search: Mexican American Legislative Caucus proof of citizenship statement",
+        "search: Molly Cook senator voter ID proof of citizenship Texas Senate",
+        "search: Brad Buckley OR Brett Ligon OR Matt Morgan election integrity proof of citizenship voter ID",
+        "search: Texas lawmakers letter SAVE Act Congress signed legislators",
+        "search: Texas Democrats SB 102 voter ID Menendez Cook House companion",
+        "search: Texas Tribune April 2025 House hearing proof of citizenship HB 5337 Democrat said",
+        "search: Texas Democrats warn SAVE Act new barriers state representative quoted",
+        "search: Texas House Democrat lawsuit SB 1 voter ID mail ballot plaintiff",
+        "search: Jolanda Jones OR Ann Johnson OR Gene Wu voter ID proof of citizenship SAVE Act",
+        "search: Texas state representative newsletter voter ID SB 16 constituents Democrat",
+        "search: Taylor Rehmet OR Gina Hinojosa voter ID proof of citizenship",
+        "search: Texas voter ID 2011 SB 14 House debate Democrats quoted",
+        "https://dailysignal.com/2026/12/04/texas-democrats-credit-cards-hospital-bracelets-voter-id/",
+        "https://news4sanantonio.com/news/local/bill-would-allow-library-cards-prescriptions-labels-other-documents-as-voter-id-at-polls",
+        "https://redstate.com/kyle-becker/2026/12/02/after-midterms-victory-texas-democrats-immediately-go-to-work-gutting-election-integrity-n2210038",
+        "https://www.thegatewaypundit.com/2026/12/its-texas-democrats-move-weaken-photo-id-requirements/",
+        "https://www.votebeat.org/texas/2025/04/01/senate-bill-16-sb16-proof-of-citizenship-approved-texas-senate",
+        "https://api.texastribune.org/2025/04/01/texas-proof-of-citizenship-voting-senate-bill-16/",
+        "https://app.legiplex.com/profile/molly-cook-3047/tx/legislatures/2025/89r/legislation/page/3",
+        "https://www.yahoo.com/news/bill-requiring-voters-show-proof-225025310.html",
+        "https://www.yahoo.com/news/texas-senate-majority-unveils-bill-181204274.html",
+        "https://www.dallasnews.com/news/politics/2025/03/21/texas-voters-would-have-to-prove-citizenship-under-a-state-bill",
+        "https://fastdemocracy.com/bill-search/tx/90/bills/TXB00083913/",
+        "https://www.texastribune.org/2025/03/12/texas-proof-of-citizenship-vote-senate-bill-16",
+        "https://www.yahoo.com/news/texas-considers-requiring-citizenship-proof-230321389.html",
+        "https://www.tpr.org/government-politics/2025-03-12/a-republican-backed-bill-would-upend-voter-registration-here-are-8-things-to-know",
+        "https://www.senate.texas.gov/members/d15/nl/es/Cook-NL-2025-ES.pdf",
+        "https://www.texastribune.org/?p=132943",
+        "https://open.pluralpolicy.com/tx/bills/89R/SB16"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Molly Cook\" Texas state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Molly Cook\" Texas state senator campaign website issues abortion life reproductive rights; \"Molly Cook\" Texas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Molly Cook\" Texas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 18 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Molly Cook Senator Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:43:47.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 17 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Molly Cook\" Texas state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Molly Cook\" Texas state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/83316/race/15217/election/1214 (closed to us)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

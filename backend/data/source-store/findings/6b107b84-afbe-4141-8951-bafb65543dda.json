@@ -350,6 +350,470 @@
         "fetched_at": "2026-11-21T17:07:52.091Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a77644ea51fd4188bc2ae85bddd9cc2811117898934d01ed93e353808a7fb778",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2107",
+      "date": "2023-06-24",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2107-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (17-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0502e85d17293cfae91d50423060f8008e6da6b7b8b05c5fcaac5d71f3cb9b13",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "nay",
+      "motion": "Third reading. Carried by Manning Jr. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Manning Jr. Passed., 2019-05-29: nay (tally 17–11); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "fae5fd744f2ed2058cd828a8a26c27e06b2db4e614c1f1eced158df9dccb7907",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Roblan. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Roblan. Passed., 2019-02-19: yea (tally 23–6); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "56b4c1fae23512d97d4c610cac3f6d4c73567ac9fab90505e4e211b35129a2bf",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Taylor. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Taylor. Passed., 2020-08-10: yea (tally 24–3); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "7fa810c189d4430246bbe115acc2dab13425c99f991567ffa52ac99866c4b717",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB3017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3017-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3017-2017 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3017-2017/OR-HB-3017-2017.introduced.txt",
+          "sha256": "9b889ac62b53ebb34a7772ecca8744bf4025bcead90dfdd6f8f34d06802377a7"
+        }
+      }
+    },
+    {
+      "id": "ae63fc67c2afbf10ba1b6f51f877df54cfb66a705f6fe275287917db666a5b44",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB3053",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3053-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3053-2019 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3053-2019/OR-HB-3053-2019.introduced.txt",
+          "sha256": "dc4a0d10de75f60087e531fd45366f5646f5b0c7670d6e0fb373070e45bfb6b7"
+        }
+      }
+    },
+    {
+      "id": "5f2f1a8aca01a234460232d0a45fdaed01de0028820e23859ad8ecc4f1ff4ca3",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020R1/Measures/Overview/HB4048",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4048-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4048-2020 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-4048-2020/OR-HB-4048-2020.introduced.txt",
+          "sha256": "b67722861867c63c451f7eadb698463b6f3476ca66aca1eb4101e54e25bc308c"
+        }
+      }
+    },
+    {
+      "id": "9bc174d6a7480596bb2dc4b634e32495850fb3afa646f48d0bc25e7b7373f13b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2018R1/Measures/Overview/HB4057",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4057-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4057-2018 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-4057-2018/OR-HB-4057-2018.introduced.txt",
+          "sha256": "972a6bd64f1afe422d3f82c7e3987d72551f75165d76f792644d61ed292b376c"
+        }
+      }
+    },
+    {
+      "id": "812ad08a0a9feedd754d21437b661ac8812df73e199c471b34d41e0e96430450",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1536",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1536-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-SB-1536-2024 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-1536-2024/OR-SB-1536-2024.introduced.txt",
+          "sha256": "5bf39475d5f8ca8ea6742a238a761626c0639f1b9ec9930357f4ff1cdde0e208"
+        }
+      }
+    },
+    {
+      "id": "cd45bef64d6436c7b419d92148d4e0e327c80d9d78b2df27512b98ec5157cc54",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB513",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-513-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-513-2023 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-513-2023/OR-SB-513-2023.introduced.txt",
+          "sha256": "5cd92ed0b95cf12dcc9ffacd48d944dc5bf6b239a0e75e07273db84f9634d751"
+        }
+      }
+    },
+    {
+      "id": "c355bfba0b3fba39eb98f2f8b4e0592ee8569b1c0aabde2d6b6b24eac77c80e8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1554",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1554-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-1554-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "421e920c71172c0c112dc7da28a36a3aa3ea481f6911e22d96c39396830ceac6",
+      "kind": "record",
+      "url": "https://www.oregonlegislature.gov/smithd/Documents/OR%20Republicans%202024-2-5%20Joint%20letter%20on%20Texas%20(002).pdf",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "We stand in solidarity with you, Governor Abbott, and the State of Texas in utilizing every tool and strategy to secure the border. We do it in part because the Biden Administration refuses to enforce immigration laws already on the books and is illegally allowing mass parole across America of migrants who entered our country illegally.",
+      "act": "signed",
+      "motion": "Letter of state lawmakers to Governor Abbott of Texas on the border, February 5, 2024",
+      "note": "ACT: signed this letter of state lawmakers to the governor of Texas.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f8edb275f674a1f945c902d59a621765b1eb80ec60bb1c826c440f76329777e7",
+          "sha256": "f8edb275f674a1f945c902d59a621765b1eb80ec60bb1c826c440f76329777e7"
+        }
+      }
+    },
+    {
+      "id": "cdb8e153b20ac552ca12f87514efb9ccb647b37ae265ed6677789102709f4097",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Frederick. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Frederick. Passed., 2025-03-31: nay (tally 18–10); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b42d4e259aa323ab59704d277bcca91ba9476a4406e864c303ac4d7d5ded1c3a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1583",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1583-2024",
+      "act": "nay",
+      "motion": "Rules suspended. Third reading. Carried by Frederick. Pass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Frederick. Pass, 2024-02-27: nay (tally 17–12); census gate: none.",
+      "subjects": [
+        "SB 1583 (2024 Oregon Regular Session): Relating to access to materials; declaring an emergency"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "72f5f12237b3f38cc1f2b3f3b2f639472fd8562824a95caa4ce2877f3537af01",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2010",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2019",
+      "act": "yea",
+      "motion": "Third reading.  Carried by Steiner Hayward.  Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR Senate, Third reading.  Carried by Steiner Hayward.  Passed., 2019-02-28: yea (tally 23–7).",
+      "subjects": [
+        "extend and raise a charge on health insurance premiums, and extend a fund paying part of insurers' large claims for people who buy their own"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67d3b8068a85c4d9d648a352bc0c8a7538b144d91f87315da1267663f3ef9b88",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2046",
+      "date": "2021-06-01",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2046-2021",
+      "act": "nay",
+      "motion": "Third reading.  Carried by Patterson.  Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR Senate, Third reading.  Carried by Patterson.  Passed., 2021-06-01: nay (tally 25–3).",
+      "subjects": [
+        "set minimum grace periods for late health insurance premiums, including 30 days for plans people buy themselves, and require warnings on sho"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8cbdc51f9a1d5ece8b9c23ef6732b6f945fcf9fe21b8c95ae419065b1c9e59ed",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2010",
+      "date": "2025-03-17",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2025",
+      "act": "yea",
+      "motion": "Third reading.  Carried by Meek.  Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR Senate, Third reading.  Carried by Meek.  Passed., 2025-03-17: yea (tally 22–5).",
+      "subjects": [
+        "extend state charges on health plans and hospitals, and a fund paying part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24dff6cf52fcb91308e55861fcc9ec5c8540476de93994cd8c2243b1c606cecd",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1089-2023",
+      "act": "nay",
+      "motion": "Third reading.  Carried by Manning Jr.  Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR Senate, Third reading.  Carried by Manning Jr.  Passed., 2023-06-20: nay (tally 17–8).",
+      "subjects": [
+        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -375,6 +839,149 @@
       "found": 1,
       "at": "2026-11-21T17:07:52.091Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Oregon Vote411 voter guide candidate legislature voter ID question",
+        "search: Oregon legislator voter ID photo ID polls statement Republican",
+        "search: Oregon SAVE Act proof of citizenship legislators statement",
+        "search: Oregon voter ID initiative petition Kevin Mannix Christine Drazan",
+        "search: Oregon mail ballot signature verification ID number legislators Senate Republicans",
+        "search: Oregon candidate questionnaire election integrity voter ID state representative 2024",
+        "search: Oregon Capital Chronicle voter ID bill hearing lawmakers",
+        "search: OPB voter ID Oregon lawmakers say",
+        "search: Oregon DMV motor voter noncitizens registered legislators response proof of citizenship",
+        "search: Oregon Republican caucus newsletter voter ID election integrity",
+        "search: Oregon congressional candidate Alek Skarlatos voter ID",
+        "search: Oregon governor debate 2026 voter ID Drazan Kotek",
+        "search: Oregon lawmakers raise alarms SAVE Act mail-in ballots registration KLCC",
+        "search: Oregon House Bill 3872 2025 in-person voting government ID Drazan",
+        "search: Oregon Senate Bill 210 end vote by mail David Brock Smith testimony voter ID",
+        "search: Oregon Catalyst lawmakers urge Trump action voter ID letter signers",
+        "search: Oregon officials clash voter registration reforms SAVE Act debate KATU",
+        "search: particularly horrendous Oregon leaders slam SAVE Act",
+        "search: Oregon motor voter legislature 2026 session bill citizenship verification",
+        "search: Oregon Republican lawmakers call for voter roll audit motor voter error",
+        "search: oregoncatalyst.com Oregon Lawmakers urge Trump action on Voter ID",
+        "search: Oregon 2024 voters pamphlet candidate statement state representative voter ID election integrity",
+        "search: Oregon Senate Republicans press release voter ID proof of citizenship Bonham Thatcher Linthicum",
+        "search: Oregon legislators voter ID bill hearing testimony Republican Democrat",
+        "search: Oregon Initiative Petition voter ID IP 2026 ballot measure legislators say",
+        "search: Oregon Capital Chronicle voter ID Republicans Drazan Bonham Mannix",
+        "search: Oregon SAVE Act proof of citizenship legislators statement Oregon Senate Republicans",
+        "search: Oregon Legislature voter ID bill House Rules Committee Senate Rules testimony olis",
+        "search: Oregon vote by mail signature verification ID number bill Skarlatos Reschke Breese-Iverson voter ID",
+        "search: Oregon Senate floor debate voter ID bill Thatcher Linthicum Girod Hayden",
+        "search: Oregon Democrats Fahey Prozanski Lieber elections bill proof of citizenship voter ID quote",
+        "search: Oregon Journal Senate House voter identification bill SB HB 2025 session",
+        "search: Oregon Republican caucus press release voter ID",
+        "search: Oregon OPB voter ID ballot measure signatures Republicans lawmakers",
+        "search: Oregon lawmakers voter ID Trump executive order mail ballots respond",
+        "search: Oregon SB 210 Brock Smith end vote by mail voter ID Senate Rules hearing lawmakers quoted",
+        "search: Oregon lawmakers rally to defend voting by mail Trump",
+        "search: Oregon HB 3470 Drazan citizenship verification automatic voter registration hearing",
+        "search: Oregon 1,600 noncitizens registered motor voter legislators hearing proof of citizenship",
+        "search: Oregon 2026 session voter ID bill SB 1508 SB 1592 elections Rules committee",
+        "search: Oregon legislators SAVE Act proof of citizenship vote statement Republican Oregon",
+        "search: Oregon voter ID initiative legislators Republican caucus press release",
+        "search: Oregon Rep. Christine Drazan voter ID op-ed",
+        "search: Oregon Senate Republicans voter ID photo ID bill Linthicum Hayden Thatcher",
+        "search: Oregon vote by mail signature verification ID number legislators letter Secretary of State Read",
+        "search: Oregon Democrats oppose SAVE America Act statement Wyden Merkley Bynum Dexter Hoyle Salinas",
+        "search: Oregon DMV motor voter noncitizens registered legislators Republicans call for proof of citizenship",
+        "search: Oregon Trump executive order elections proof of citizenship lawsuit Rayfield legislators",
+        "search: Oregon voter ID ballot measure 2026 initiative petition Mannix OR Reschke OR Breese-Iverson",
+        "search: Oregon House Republicans newsletter election integrity voter ID Diehl Boice Helfrich Wright",
+        "search: Oregon legislator quoted voter ID Salem hearing testimony Senate Rules committee",
+        "search: Oregon Capital Chronicle voter ID legislators say",
+        "search: Oregon Republicans ask governor Kotek protect voter rolls letter signed legislators Drazan Anderson",
+        "search: Oregon Senate Republicans Brock Smith Linthicum end vote by mail SB 210 voter ID in person press release",
+        "search: Oregon legislators Democrats respond Republican letter Trump voter ID Motor Voter Fahey Lieber Golden",
+        "search: oregonlegislature.gov houserepublicans voter ID citizenship automatic voter registration press release",
+        "search: Oregon Republican candidate legislature voter ID campaign photo ID voter guide 2026",
+        "search: SB 1075 Oregon proof of citizenship register to vote chief sponsors Senators",
+        "https://www.oregonlegislature.gov/senaterepublicans/Documents/2024-9-16%20Letter%20to%20GK%20re%20Election%20Integrity.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Fred Girod\" Oregon state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Fred Girod Senator Oregon 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 0 opened, 6 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:49:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Fred Girod\" Oregon state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Fred Girod\" Oregon state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

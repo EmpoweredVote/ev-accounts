@@ -518,6 +518,275 @@
           "sha256": "f4e90a411047b882c22ff5dcf4c8729a467e4dafc3e4c923f7c40dc258ef97ae"
         }
       }
+    },
+    {
+      "id": "2a87be96a987b03e0b867419c459457f21c6f700831e2f272f303867d61f11af",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Sponsored Michigan HJR B (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0b7589e888b44c55bbe32e0e697b9e5c9369cf754fd8026b7b02e56acd81885e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "nay",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "270694f029cd1fd6ea74402e4cd61a650ebe6574d72768e6ff20943f71feaca5",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "830108f98bbe5ffbf47ad35412ede75889e2a92450aafd46d471e9d96dd985ef",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 58",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 58, 2023-04-13: nay (tally 56–51); census gate: none.",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5b4fb9a29942987eef11417fe51f0c97ce7ac00440cbf46ede9db1cbebc40f8",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "nay",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe97d9cd597a7b47167a39e0cb592353d74e4f06d6d67880dc9deda8ac27f034",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8cece325a40733ce07daba6dd6a28fa18fe42c9320ca43d379f3089ffaa25912",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0196.pdf",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "passage": "we urge the Governor of Michigan to express her full support for the Governor of Texas as he continues to fight for his state’s right to sovereignty and self-determination […] we call on the federal government to reverse course and enforce federal immigration law",
+      "act": "sponsor",
+      "motion": "Michigan House Resolution 196 (2024), which urged the governor of Michigan to support the governor of Texas, and called on the federal government to \"enforce federal immigration law\"",
+      "note": "ACT: sponsor of Michigan House Resolution 196 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ccf4ef7dcba337bb8c5543a32b5cdaf0d20845f122ed9288412fb892839c9665",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-06-28",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 254",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 254, 2023-06-28: yea (tally 84–24).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "302c64907906e115037632741d1d8b42395799bc614bda263d173b5f8f5131cf",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-10-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 348",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 348, 2023-10-12: yea (tally 84–26).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88697cb41b77727eb963cd472ad4e0742e525a59de8f1009192632ac2f6aab4f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4003",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4003-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 19",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 19, 2023-03-08: yea (tally 64–45).",
+      "subjects": [
+        "a bill to ban discrimination in Michigan based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "69326ff5be39f6eb79f283c3df24756848dbff4d3c82e812499b9081caf65b75",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0004",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-4-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 18",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 18, 2023-03-08: yea (tally 64–45).",
+      "subjects": [
+        "a bill to ban discrimination in Michigan based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -557,6 +826,94 @@
       "found": 3,
       "at": "2026-10-28T22:55:46.331Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kathy Schmaltz\" Michigan state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kathy Schmaltz\" Michigan state representative campaign website issues abortion life reproductive rights; \"Kathy Schmaltz\" Michigan state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kathy Schmaltz\" Michigan state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kathy Schmaltz Representative Michigan 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T00:35:02.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kathy Schmaltz\" Michigan state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/67348/race/8600/election/976",
+        "blocked: https://ivoterguide.com/candidate/67348/race/8600/election/898"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kathy Schmaltz\" Michigan state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/67348/race/8600/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/67348/race/8600/election/898 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/67348/race/8600/election/976 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

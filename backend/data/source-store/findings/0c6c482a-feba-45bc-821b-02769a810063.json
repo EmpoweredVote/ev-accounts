@@ -54,48 +54,6 @@
       }
     },
     {
-      "id": "2cb5679fff2525e9e019ab935b37dc7972582ac0ab8971f35b5ef6c3def86174",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? None.",
-      "note": "His answer to a voter-guide questionnaire (question and answer as shown on the page, which lists his 2022 and 2024 races; the year of this answer is not stated).",
-      "subjects": [
-        "restrictions on gun ownership",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:08.474Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "36ba8e3153441b9afe2bc295eddaa0997060b98d00cd7cabf3bd03b553d8ccde",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "His answer to the same voter-guide questionnaire; year of the answer not stated on the page.",
-      "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:08.474Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "40bdd74171b6d037a4fc657814fe3725f5de590f8e53903ae8d6470c9a160e4f",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1596",
@@ -241,6 +199,395 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "04421b409aeeda50a03ec7b9b8b03969615de6dd012070756a2dd19dfa44ed3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-03-19: yea (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "c466e862ca1ed0082a270237946536ffb52317b32331f753b8d2fbf0042a76c9",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX Senate, adopts conference committee report, 2025-05-31: yea (tally 23–8); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "f933fac4ed8319b2d49405f3f16fada53d20a4ebf34eed7482ceafd528c566a6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-12, sponsor list on file",
+      "note": "co sponsor of TX-SB-13-2025 (introduced 2025-02-12, sponsor list on file): SB 13 (2025-2026 Texas Regular Session): Relating to a school district's library materials and catalog, the establishment of local school library advisory councils, and parental rights regarding public school library catalogs and access by the parent's child to library materials.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "4304e7944bd69b51ae71b30f25c118d27e3fda7dd70622a24508325aa8ba6866",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-09-03: yea (tally 17–8); census gate: none.",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02d349812698fc083cdfd00876a68f73df63dcb7f66cdeee63bc85d554fa9f95",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-16: yea (tally 22–9); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3c2523a89d814ab9d8d098c87fbadb0a013c9883f06dfdda3883b5388f70e6ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-7-S1-2025 (LegiScan sponsor list): Relating to prohibitions on the manufacture and provision of abortion-inducing drugs, including the jurisdiction of and effect of certain judgments by courts within and outside this state with respect to the manufacture and provision of those drugs, and to protections from certain counteractions under the laws of other states and jurisdictions; authorizing qui tam actions..",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62d16c1354d7d148d30a4cd5ef096196c5d653a93af30ce413673847b9b52f1a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-31-2025 (LegiScan sponsor list): Relating to exceptions to otherwise prohibited abortions based on a physician's reasonable medical judgment..",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "597ce5751ab49bc3f0ccfa5a5c8bce7862c153ceb7e6d1177f506e6e0f283fe5",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "388df2d58efe1888b6c901bbf698bfd076df40cc6e1d74c2e46439dff38c6fc8",
+      "kind": "own-words",
+      "url": "https://www.electadamhinojosa.com/newsletter",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "From delivering historic property tax relief to investing in public education, infrastructure, and border security, this session brought real and lasting results.",
+      "note": "Campaign site newsletter in first person, on the legislative session's border security spending",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/61c5e727cdd37d711f949036bf7866a81a2172ef7d6e8f9cf4d68dc47ca36856",
+          "sha256": "61c5e727cdd37d711f949036bf7866a81a2172ef7d6e8f9cf4d68dc47ca36856"
+        }
+      }
+    },
+    {
+      "id": "2e681f0d7cde7181de77157343c99f5730f589f526d1af3bd85a5b10f36437c2",
+      "kind": "own-words",
+      "url": "https://www.electadamhinojosa.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Like our community, I am pro-life and fully against the radical liberal attempt to allow abortions through all stages of pregnancy. We must protect the lives of pregnant women, new mothers, and their babies.",
+      "note": "Own campaign site, issues page (undated, read in December 2026).",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be4ec9085feb8b3e0c0d91be9afd9ee6ace6c64f8818920e945bf98fd510bfab",
+          "sha256": "be4ec9085feb8b3e0c0d91be9afd9ee6ace6c64f8818920e945bf98fd510bfab"
+        }
+      }
+    },
+    {
+      "id": "5cd31943f061b0d376be0814954f6ccc344f0c635c9a44f19899626c9b3b418c",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2022/10/26/texas-republicans-abortion-exception-rape-incest/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "commonsense exceptions that we may consider.",
+      "note": "As a candidate for state senator, about adding exceptions for rape and incest to the abortion ban of Texas; quoted in a news story.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 33 (open copies for the last page list)",
+        "fetched_at": "2026-12-27T04:58:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ed11dfa5fd349f5335169cec0a875ee56f2deeaf6a40884f2738b9c3af2aaddd",
+          "sha256": "ed11dfa5fd349f5335169cec0a875ee56f2deeaf6a40884f2738b9c3af2aaddd"
+        }
+      }
+    },
+    {
+      "id": "da8686ba6820fb117acb182affaa925bd2dd5fe9a15cf4eea0412f20cb4ab3a7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1832",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1832-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-24: yea (tally 19–12).",
+      "subjects": [
+        "let students who were victimized by a public school employee move to another public school or get money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "621d82660e30f8a453cdaedd0a84864d9a4b5c430576b74bf89070a0ee029bf6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3412e0268b41d8a2f521fbd8ab5c19f5aad864b64389455428e11531e3239354",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-02-05: yea (tally 19–12).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddeaa4648b16b2d45fc9bc7a902021c9e29bc3435a9cad89c481de3126d49459",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "concurs in House amendment(s)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, concurs in House amendment(s), 2025-04-24: yea (tally 19–12).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d5d149e7be13e0c9c6c9a3d108ad3b878651613e5cd7b01da1469dc072628a30",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2024-11-05); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -296,6 +643,160 @@
       "found": 2,
       "at": "2026-10-30T15:17:08.474Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adam Hinojosa\" Texas state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adam Hinojosa\" Texas state senator campaign website issues abortion life reproductive rights; \"Adam Hinojosa\" Texas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Adam Hinojosa\" Texas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 5 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Adam Hinojosa Senator Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:38:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 12 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Hinojosa\" Texas state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adam Hinojosa\" Texas state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/60422/race/11233/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60422/race/11233/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/60422/race/11233/election/943 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Adam Hinojosa of Texas state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Adam Hinojosa Texas state senate official website issues health care\": finished",
+        "21 pages listed, 7 opened and read, 14 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:06:37Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "2cb5679fff2525e9e019ab935b37dc7972582ac0ab8971f35b5ef6c3def86174",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? None.",
+        "note": "His answer to a voter-guide questionnaire (question and answer as shown on the page, which lists his 2022 and 2024 races; the year of this answer is not stated).",
+        "subjects": [
+          "restrictions on gun ownership",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:08.474Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "36ba8e3153441b9afe2bc295eddaa0997060b98d00cd7cabf3bd03b553d8ccde",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "His answer to the same voter-guide questionnaire; year of the answer not stated on the page.",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:08.474Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -1,0 +1,200 @@
+{
+  "politician_id": "59ae2b63-0e76-4e21-93ce-e16994f64581",
+  "findings": [
+    {
+      "id": "a45d3d9f237d47f6d307625b4f03a2149af7f95eadad6471e1f92e587316281a",
+      "kind": "record",
+      "url": "https://www.mikesmith.vote/#:~:text=Aided%20in%20drafting%20and%20securing",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "Helped write, and signed with all 29 Utah sheriffs, a document pledging to safeguard Second Amendment rights",
+      "local_record": true,
+      "note": "Own campaign site, as county sheriff, in a list of what was done in office. The page says: Aided in drafting and securing the signatures of all 29 sheriffs in the State of Utah on a document pledging our dedication and service in safeguarding Constitutional Rights and specifically Second Amendment Rights.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:52:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e294bdfa154b33e620de06899b557e2b865da38a9ea6d23373a16667498dc4a",
+      "kind": "record",
+      "url": "https://www.mikesmith.vote/#:~:text=Aided%20in%20drafting%20and%20establishing",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Helped write a Utah County resolution protecting Second Amendment rights",
+      "local_record": true,
+      "note": "The same list. The page says: Aided in drafting and establishing a Utah County Resolution protecting rights guaranteed under the second amendment of the US Constitution",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:52:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c7171d30674047605e3c09c0ab159050bfa8080afcf6047de18ff3fcec463b6c",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/627781.pdf",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as Utah County Sheriff, met with a county commissioner on a resolution declaring Utah County a Second Amendment sanctuary, which the commission passed 3 to 0.",
+      "local_record": true,
+      "note": "as Utah County Sheriff, met with a county commissioner on a resolution declaring Utah County a Second Amendment sanctuary, which the commission passed 3 to 0. The official record says: ADOPT A RESOLUTION DECLARING UTAH COUNTY A SECOND AMENDMENT SANCTUARY, AND FOR THE SUPPORT OF THE CONSTITUTIONAL RIGHT TO BEAR ARMS … MET WITH SHERIFF SMITH",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, official records in place of news pages (step 70)",
+        "fetched_at": "2026-12-27T14:56:04Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Utah County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioner Amelia Powers Gardner clerk"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Smith\" Utah County Utah asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mike Smith\" Utah County Utah guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Smith\" Utah County Sheriff campaign website issues abortion life reproductive rights; \"Mike Smith\" Utah County Sheriff candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Smith\" Utah County Sheriff abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mike Smith Sheriff Utah County Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:51:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Smith\" Utah County Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 1,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Smith\" Utah County Utah candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Mike Smith Utah County Utah sheriff candidate questionnaire health care insurance\": finished",
+        "15 pages listed, 10 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:24:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

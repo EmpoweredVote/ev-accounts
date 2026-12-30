@@ -1,0 +1,627 @@
+{
+  "politician_id": "2568b40c-a517-4eaa-b0da-eb946f9b6df9",
+  "findings": [
+    {
+      "id": "b29bc4df45fd30008563f38adef3de6c7d1afd7ca564ed57c5e425e31f0732ef",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll459.xml",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4844-2005",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (228-196).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ba9e88868807223e1c530f8082104401f6d6fee7ee0bd969b84f70cec9bb453",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2011/roll852.xml",
+      "date": "2011-11-16",
+      "date_precision": "day",
+      "instrument_id": "US-HR-822-2011",
+      "act": "yea",
+      "motion": "On Passage (Roll 852)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "US House, On Passage (Roll 852), 2011-11-16: yea (tally 272–154); census gate: none. As a member of the U.S. House.",
+      "subjects": [
+        "carry permits honored in other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s103/pages/roll852.xml",
+          "sha256": "fb6322e3dade3dbf6f96a1485a40dcc96d22f73745436a6c67186cb6c47ad523"
+        }
+      }
+    },
+    {
+      "id": "2ae3991c471f57ba35dd74ee44d1fdfbf46b5e1ac6cd25f3aa61d6650e1bf382",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-110hr1964ih/html/BILLS-110hr1964ih.htm",
+      "date": "2007-04-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1964-2007",
+      "act": "sponsor",
+      "note": "Named among the sponsors of US-HR-1964-2007 on the official page. What the bill does: It protects a right to abortion until a fetus could survive outside the womb. After that point it protects abortion only when necessary for the woman's life or health.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57d3c657f4ec7b5bac297c13d7c5c7674fc884b43ecfc6fc58f15cfd1f4078fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/5429",
+      "date": "2006-05-25",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 5429, on passage",
+      "note": "HR 5429 (American-Made Energy and Good Jobs Act): nay, 225-201. From our vote records, compared with the House Clerk (roll call 209, 2006). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "opens the Arctic refuge coastal plain to oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1942cb24f7e0aaa78e61a8f7cd6ad974eb472534b0237fa7dbd53de02d0b928f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/4761",
+      "date": "2006-06-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 4761, on passage",
+      "note": "HR 4761 (Deep Ocean Energy Resources Act): nay, 232-187. From our vote records, compared with the House Clerk (roll call 356, 2006). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "ends offshore leasing bans unless a state asks to keep them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc91d91790e4157d5f8d3ed7760cc61918af274c9809c5ddb142b514c5ced6d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1230",
+      "date": "2011-05-05",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 1230, on passage",
+      "note": "HR 1230 (Restarting American Offshore Leasing Now Act): nay, 266-149. From our vote records, compared with the House Clerk (roll call 298, 2011). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "requires three lease sales in the Gulf of Mexico and one off Virginia"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f492f07552ae87f74c98a101df12fe68a23fbffcfe1707d997bc73bf1a6a6c0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1229",
+      "date": "2011-05-11",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 1229, on passage",
+      "note": "HR 1229 (Putting the Gulf of Mexico Back to Work Act): nay, 263-163. From our vote records, compared with the House Clerk (roll call 309, 2011). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "sets deadlines for offshore drilling permits, with approval if the deadline passes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ef424d3fa5b05e5d71226c675466602c31e31d98300604cc7583389120b4340c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1231",
+      "date": "2011-05-12",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 1231, on passage",
+      "note": "HR 1231 (Reversing President Obama's Offshore Moratorium Act): nay, 243-179. From our vote records, compared with the House Clerk (roll call 320, 2011). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "requires lease sales in every offshore area with large oil and gas resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d73cfa22d1065ecc8d6a67a7094ac35953d37d1f3738a7b5cfb46f42c1d9f43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/2021",
+      "date": "2011-06-22",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 2021, on passage",
+      "note": "HR 2021 (Jobs and Energy Permitting Act of 2011): nay, 253-166. From our vote records, compared with the House Clerk (roll call 478, 2011). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "loosens air-pollution duties for offshore drilling and sets a time limit for its permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4233a801431db3471a39d7f46eab84473bf323f72bcfdedf73a1278d91456bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/6082",
+      "date": "2012-07-25",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HR 6082, on passage",
+      "note": "HR 6082 (Congressional Replacement of President Obama's Energy-Restricting and Job-Limiting Offshore Drilling Plan): nay, 253-170. From our vote records, compared with the House Clerk (roll call 511, 2012). Cast as a U.S. Representative. The bill text was read.",
+      "subjects": [
+        "adds offshore lease sales in areas the federal plan left out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32 (head)",
+        "fetched_at": "2026-12-27T10:32:08Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "812055a9199f3b4f95e6e2e3063601a82a7fa7cd7b86db49b48050dbc1f83834",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/house-concurrent-resolution/400",
+      "date": "2008-09-08",
+      "date_precision": "day",
+      "instrument_id": "US-HCONRES-400-2008",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Con.Res. 400 (2008): Expressing the support of the Congress regarding the need to ensure health care for women and health care for all in national health care reform.",
+      "subjects": [
+        "commit Congress to health care for everyone with a choice of public and private plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d8b7e2e42c3e0bd5fa69aae3bef393b718e293e41b91c492111f03f3d7f4141",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590",
+      "date": "2009-09-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3590-2009",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3590 (2009): Patient Protection and Affordable Care Act",
+      "subjects": [
+        "pass the Affordable Care Act, with help paying premiums and rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a155b34936d71bcce6bde0535a890028374e6d4969c2762bd5badb3a305d5ed6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3590",
+      "date": "2010-03-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3590-2009",
+      "act": "yea",
+      "motion": "On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Motion to Concur in Senate Amendments: Patient Protection and Affordable Care Act, 2010-03-21: yea (tally 219-212).",
+      "subjects": [
+        "pass the Affordable Care Act, with help paying premiums and rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d386d2b8ef4553026b1ed5ef542a4d64edc9a622eace9c18c03ca79a0210cba1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/3962",
+      "date": "2009-11-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3962-2009",
+      "act": "yea",
+      "motion": "On Passage: Affordable Health Care for America Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Affordable Health Care for America Act, 2009-11-07: yea (tally 220-215).",
+      "subjects": [
+        "set up a public health insurance option beside private plans, with credits to help people pay"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "154f796e0a4e49a7914d102202b84fbf7c3146390920bd7675fc2b70db7dc0cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/660",
+      "date": "2003-06-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-660-2003",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2003",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2003, 2003-06-19: nay (tally 262-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55ad52d6ea9a5de9e436949e880e1b4ef849fae8672e1f9737577bfbea2cd38a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/2",
+      "date": "2011-01-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2011",
+      "act": "nay",
+      "motion": "On Passage: Repealing the Job-Killing Health Care Law Act",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Repealing the Job-Killing Health Care Law Act, 2011-01-19: nay (tally 245-189).",
+      "subjects": [
+        "repeal the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1b10013d3692f063df7ed77edaf0414a6f1014efc81bd94c81a4fdc4dc0f7b3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/4281",
+      "date": "2004-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4281-2004",
+      "act": "nay",
+      "motion": "On Passage: Small Business Health Fairness Act of 2004",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage: Small Business Health Fairness Act of 2004, 2004-05-13: nay (tally 252-162).",
+      "subjects": [
+        "allow association health plans that do not have to follow state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ca4bde5c9c36ac59d2f1109239d2dd4f5634a995c0794e1aadf8e6434d42cd3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/471",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-471-2011",
+      "act": "nay",
+      "motion": "On Passage, roll call 204",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 204, 2011-03-30: nay (tally 225-195).",
+      "subjects": [
+        "restart the federal program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d426d960df1572b366cae940e63b39d8480709c158ae996e9485a2a078e9b2b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/2765",
+      "date": "2003-09-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2765-2003",
+      "act": "yea",
+      "motion": "On Agreeing to the Norton of the District of Columbia Amendment (H.Amdt. 367), roll call 479",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Agreeing to the Norton of the District of Columbia Amendment (H.Amdt. 367), roll call 479, 2003-09-05: yea (tally 203-203).",
+      "subjects": [
+        "take out the money for a new Washington, D.C., school voucher program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "545d418e2a7cd973870f6e90c86e908358da0081ee081f82426c8cbe37aac396",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/2765",
+      "date": "2003-09-09",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2765-2003",
+      "act": "nay",
+      "motion": "On Agreeing to the Tom Davis of Virginia Amendment (H.Amdt. 368), roll call 490",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Agreeing to the Tom Davis of Virginia Amendment (H.Amdt. 368), roll call 490, 2003-09-09: nay (tally 209-208).",
+      "subjects": [
+        "create a program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a2132b0d179d3f8e684dd3b49fdb92a1dd53b174babbca2c87e7168b0fe0548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/4609",
+      "date": "2012-04-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4609-2012",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4609 (2012): Social Security Equality Act of 2012",
+      "subjects": [
+        "a bill to treat permanent same-sex partners like married couples for Social Security benefits"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29b22bc8f37ce1f849e332a205198e1c4ebc96950039d67bbd7b50193ea3d971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1116",
+      "date": "2011-03-16",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1116-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1116 (2011): Respect for Marriage Act",
+      "subjects": [
+        "a bill to repeal the Defense of Marriage Act and have the federal government recognize same-sex marriages that were legal where they took pl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Las Vegas Nevada city council OR mayor Berkley \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shelley Berkley\" Las Vegas Mayor Nevada campaign website issues abortion life reproductive rights; \"Shelley Berkley\" Las Vegas Mayor Nevada candidate questionnaire voter guide answers abortion exceptions weeks; \"Shelley Berkley\" Las Vegas Mayor Nevada abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 7 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Shelley Berkley City of Las Vegas Nevada 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 1 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:50:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

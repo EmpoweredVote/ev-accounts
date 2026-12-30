@@ -418,6 +418,222 @@
           "sha256": "61c277d8f18470a4bdb2ff50e0479fb5688be2e5cc82c8b5ffac77fa24122558"
         }
       }
+    },
+    {
+      "id": "c4ff5f6dc58e670409a7b091f080b9463948fc444b9ef457061a1ddd6f36da85",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "note": "Listed as one of 57 cosponsors of House Concurrent Resolution 12, titled 'Express that Ohio stands with Texas; denounce open-border policy'. The resolution was offered in the House and sent to committee; the page shows no adoption vote. The resolution text could not be read, so what it says about asylum is not known. Date is the 2023 session; the exact day was not on the page.",
+      "subjects": [
+        "opposing open-border policy",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:57.874Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "524fabac097d3462a3d0cf5bcc88baef45c8897620abc9cb29406aa63df666f1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: yea (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "eb549ed60a318dce00c58d32c3f4ff999fb43f2dcec661493c599cbb82b40c28",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: yea (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74ed474c36aae5369eb30571886c5620d1dda3669e2829e4f38179ed12c4ddb3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-347-2025 (Open States sponsor list): Enact SHE WINS Act.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9ca83fa71a156c415d31f0428416ad4a631ff6408ffb8844cc6b4a071a6d0ff3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 21 (2025): Enact the Health Care Sharing Ministries Freedom to Share Act",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3e1ec7ff80cc7995574d3188eaf5899af25e8288e8cf04e8e90cfa383b2caaf",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OH House, House Passed, 2025-11-12: yea (tally 65–31).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc24ab2efbc9f3efdbe20e98460896a8cb4591ded6c27a9dbf352dad06f0130c",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb99",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-99-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 99 (2025): Exclude certain agricultural entities from insurance regulations",
+      "subjects": [
+        "let certain long-established farm organizations offer their members health coverage that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "710f976a7b9ca581ad513bd956cf6d04ba0c44274a569860af7f22a8471c35fe",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb100",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-100-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 100 (2025): Exclude certain agricultural entities from insurance regulations",
+      "subjects": [
+        "let certain long-established farm organizations offer their members health coverage that state insurance rules do not apply to, if members a"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "63ec830fdb40728db1b8989d9e0a0f9be2f6e03d824bbd3beacad2371cecd31a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb100",
+      "date": "2025-06-04",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-100-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "OH House, House Passed, 2025-06-04: yea (tally 90–3).",
+      "subjects": [
+        "let certain long-established farm organizations offer their members health coverage that state insurance rules do not apply to, if members a"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -458,6 +674,96 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.681Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "border bill",
+        "border wall, agents or troops",
+        "state resolution on open-border policy"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 \"Roy Klopfenstein\" asylum: returned nothing about this person",
+        "search 2 \"Roy Klopfenstein\" Remain in Mexico / Migrant Protection Protocols: returned nothing about this person",
+        "search 3 \"Roy Klopfenstein\" Title 42 border: returned nothing about this person (results were about a different official)",
+        "search 4 \"Roy Klopfenstein\" border bill asylum 2024: returned nothing about this person",
+        "search 5 \"Roy Klopfenstein\" immigration issues border: returned nothing about this person; no campaign or issue page found",
+        "search 6 site search of the Ohio House site for asylum border immigration: surfaced House Concurrent Resolution 12 (135th General Assembly), which lists him as a cosponsor",
+        "https://ohiohouse.gov/members/roy-klopfenstein/legislation: his member page, read; only immigration-related item besides HCR 12 is H.B. 42 on citizenship data reporting, not on the subject",
+        "https://ohiohouse.gov/members/roy-klopfenstein/news: nothing on the subject",
+        "https://www.legislature.ohio.gov/legislation/135/hcr12: read; lists him among 57 cosponsors; page shows no date and no text",
+        "https://www.legislature.ohio.gov/legislation/135/hb671: read; he is not a sponsor of the America First Act",
+        "blocked: https://ballotpedia.org/Roy_Klopfenstein (page body came back empty)",
+        "blocked: https://www.legiscan.com/OH/sponsors/HCR12/2023 (403)",
+        "blocked: bill text of HCR 12 (our saved copy not found, state site returned 404, and the download link returned a bot check)",
+        "no campaign site found; no own-words statement on asylum found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:34:57.874Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Roy Klopfenstein\" Ohio state representative campaign website issues abortion life reproductive rights; \"Roy Klopfenstein\" Ohio state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Roy Klopfenstein\" Ohio state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 11 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Roy Klopfenstein Representative Ohio 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:23:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Roy Klopfenstein\" Ohio state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Roy Klopfenstein\" Ohio state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 4 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/64482/race/18027/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/64482/race/18027/election/937 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/64482/race/18027/election/978 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

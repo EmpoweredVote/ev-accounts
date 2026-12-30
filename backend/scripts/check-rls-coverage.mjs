@@ -23,15 +23,19 @@
  * at all is not a read exposure, so it is not flagged. Supabase-internal schemas
  * (auth, storage, realtime, vault, cron, …) are excluded — we do not own them.
  * Verified 2026-09-23 against prod kxsdzaojfaibhuzmclfq: this query returns exactly
- * the ALLOWLIST, matching the advisor's rls_disabled_in_public = 1.
+ * the ALLOWLIST, matching the advisor's rls_disabled_in_public = 1. Since the PostGIS
+ * move the ALLOWLIST is empty and the expected number of offenders is 0.
  *
  * 🔴 POSITIVE CONTROL (the project's rule: run one on any detector that reports
  * "nothing found"). A query typo that silently matched zero rows would report a
  * clean database while checking nothing. So the scan must still SEE every
- * ALLOWLIST member as a live RLS-off table; if it does not, the scan has gone
- * blind and the check ERRORS (exit 2) instead of passing. spatial_ref_sys is
- * permanently RLS-off and anon-readable here (ev-cto decision 0006), so it is a
- * reliable control that is always present.
+ * CONTROL table as a live RLS-off table; if it does not, the scan has gone
+ * blind and the check ERRORS (exit 2) instead of passing. The control is PostGIS's
+ * spatial_ref_sys, which is permanently RLS-off and anon-readable (ev-cto decision
+ * 0006). Its schema is read from pg_extension: Supabase moved PostGIS from `public` to
+ * `extensions` in December 2026, and a control that named `public` went blind every night.
+ * So the scan reads EVERY schema, the control is looked up in that full set, and
+ * the system schemas are dropped afterwards, when offenders are picked.
  *
  * Live-DB check, so like check-spatial-ref-baseline it runs on the daily schedule
  * (and workflow_dispatch), NOT on push/PR — a commit here does not apply a
@@ -54,12 +58,7 @@ import { Pool } from 'pg';
  * with RLS off is a finding UNLESS it is here. Keep this list tiny; every entry is
  * a standing exception someone must be able to justify.
  */
-const ALLOWLIST = new Map([
-  ['public.spatial_ref_sys',
-    'PostGIS EPSG reference table, owned by supabase_admin — EV\'s postgres role cannot ALTER it, ' +
-    'so RLS cannot be enabled. Accepted by ev-cto decision 0006; tampering is watched separately by ' +
-    'check-spatial-ref-baseline.mjs.'],
-]);
+const ALLOWLIST = new Map([]);
 
 // Supabase-internal / system schemas we do not own or govern.
 const SYSTEM_SCHEMAS = [
@@ -85,35 +84,36 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
        JOIN pg_namespace n ON n.oid = c.relnamespace
       WHERE c.relkind = 'r'
         AND NOT c.relrowsecurity
-        AND n.nspname <> ALL ($1::text[])
         AND (has_table_privilege('anon', c.oid, 'SELECT')
              OR has_table_privilege('authenticated', c.oid, 'SELECT'))
       ORDER BY 1, 2`,
-    [SYSTEM_SCHEMAS],
   );
 
   const rawSet = new Set(rows.map((r) => `${r.schema}.${r.name}`));
 
-  // ── Positive control: the scan must still see every allowlist member as a live
-  // RLS-off table. If it sees none of them, it has gone blind — refuse to pass.
-  const controlsSeen = [...ALLOWLIST.keys()].filter((t) => rawSet.has(t));
-  if (controlsSeen.length === 0) {
+  // ── Positive control: the scan must still see PostGIS's spatial_ref_sys, wherever the
+  // extension lives, as a live RLS-off table. If it does not, it has gone blind — refuse to pass.
+  const { rows: ext } = await pool.query(
+    `SELECT n.nspname AS schema FROM pg_extension e JOIN pg_namespace n ON n.oid = e.extnamespace
+      WHERE e.extname = 'postgis'`,
+  );
+  const control = `${ext[0]?.schema ?? '(postgis not installed)'}.spatial_ref_sys`;
+  if (!rawSet.has(control)) {
     console.error(
-      'FAIL (blind scan): the RLS-off scan matched none of its positive controls\n' +
-      `  (${[...ALLOWLIST.keys()].join(', ')}).\n` +
-      'These are permanently RLS-off and anon-readable, so an empty match means the query is\n' +
+      `FAIL (blind scan): the RLS-off scan did not match its positive control (${control}).\n` +
+      'That table is permanently RLS-off and anon-readable, so a miss means the query is\n' +
       'broken, not that the database is clean. Fix the scan before trusting a green result.',
     );
     await pool.end();
     process.exit(2);
   }
 
-  const offenders = rows.filter((r) => !ALLOWLIST.has(`${r.schema}.${r.name}`));
+  const offenders = rows.filter((r) => !SYSTEM_SCHEMAS.includes(r.schema) && !ALLOWLIST.has(`${r.schema}.${r.name}`));
 
   if (offenders.length === 0) {
     console.log(
-      `RLS coverage OK — ${rawSet.size} anon-readable RLS-off table(s), all ${ALLOWLIST.size} allowlisted ` +
-      `(control(s) seen: ${controlsSeen.join(', ')}). Matches rls_disabled_in_public floor.`,
+      `RLS coverage OK — no unallowlisted anon-readable RLS-off table in any application schema ` +
+      `(${ALLOWLIST.size} allowlisted; control seen: ${control}).`,
     );
     await pool.end();
     process.exit(0);
@@ -130,7 +130,7 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
     '  ALTER TABLE <schema>.<table> ENABLE ROW LEVEL SECURITY;   -- RLS on, no policy\n' +
     '(add a permissive SELECT policy instead only if the table is public on purpose), mirroring ' +
     '1891_source_hubs_rls_default_deny.sql / CA_0186_fabricated_ca0156_removed_rls.sql. If a table ' +
-    'is genuinely un-fixable like public.spatial_ref_sys, add it to ALLOWLIST with a reason.',
+    'is genuinely un-fixable, add it to ALLOWLIST with a reason.',
   );
   await pool.end();
   process.exit(1);

@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:05:56.794Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1a642023ceb88090701fc73a8c32ba2fbecb1ffa3ecd5f7e0ac4b9a15271a47d",
+          "sha256": "1a642023ceb88090701fc73a8c32ba2fbecb1ffa3ecd5f7e0ac4b9a15271a47d"
+        }
       }
     },
     {
@@ -128,7 +132,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/10a87bb3d36236e440107e39502c7f8efc143c486afd6d5c35c0f1efbe05d5ac",
+          "sha256": "10a87bb3d36236e440107e39502c7f8efc143c486afd6d5c35c0f1efbe05d5ac"
+        }
       }
     },
     {
@@ -295,6 +303,294 @@
           "sha256": "65a5f4847629a43127721168bc31890a6fd60f0aefae6ac528a3cd698d73d35e"
         }
       }
+    },
+    {
+      "id": "92bc64dde28ae50f7fed56840f0f41ca6867472d1597bdf642bc0325c6a87b1e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "nay",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: nay (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "161eeffa1d0b4d3b6893fde5a8b58f4167c7d0cbcc88ad5b65351b0b240af526",
+      "kind": "own-words",
+      "url": "https://www.repjillcooper.com/News/36393/Latest-News/Cooper--Natural-Gas-Revenue-to-Contribute-Nearly-$600-000-to-55th-District-Neighborhoods",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "“We know municipal budgets are stretched thin and local officials work hard to keep real estate taxes as low as possible,” Cooper said. “Act 13 revenue is an important bridge that enables townships, boroughs and cities to provide important services while respecting our shared constituencies’ finances.”",
+      "note": "Her office news release, as state representative, on natural gas impact fees under Act 13.",
+      "subjects": [
+        "natural gas",
+        "impact fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bcf4dc274ba7e8cec6b98b1c5548b2c7c58348969e71e0f387559a5915d62c78",
+          "sha256": "bcf4dc274ba7e8cec6b98b1c5548b2c7c58348969e71e0f387559a5915d62c78"
+        }
+      }
+    },
+    {
+      "id": "82a9e7db4c00a3dc756bd34d8fe26bd586a5bc0a1d133027bd7fce9782ca9b63",
+      "kind": "record",
+      "url": "http://www.pahousegopnews.com/AttachedFiles/Letter%20to%20Governor%20Shapiro..pdf",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "We write to urge you to join several other governors in offering vital support to the efforts undertaken by the state of Texas to secure the southern border of the United States. […] Consequently, we urge you to send much-needed personnel and resources to combat the historic rise in illegal immigration in Texas.",
+      "act": "signed",
+      "motion": "Letter of Pennsylvania state House members to the governor on Texas and the southern border",
+      "note": "ACT: signed. Printed among the signers, with the same House district. The letter has no printed date: the date is the day the file was made, and a news report of 2024-02-05 describes the letter. A paper with many signers is an act, not the person's own words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5b4f50162bf1f1499e2db63b8478a55f88e12d7c836fa495b01ab4e707532543",
+          "sha256": "5b4f50162bf1f1499e2db63b8478a55f88e12d7c836fa495b01ab4e707532543"
+        }
+      }
+    },
+    {
+      "id": "aba074fe0c06691bc854a703a476e453670d1ce21f91ac2789546b4c9f3509be",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2234",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2234-2023",
+      "act": "nay",
+      "motion": "House Floor: HB 2234 PN 3056, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2234 PN 3056, FINAL PASSAGE, 2024-06-05: nay (tally 106–96).",
+      "subjects": [
+        "create financial help for people who buy plans on the state insurance marketplace, which marketplace fees on insurers may fund"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2908456daa9198f3e4b00da806f6efa1a56522de5efd223c809096945c11d2d4",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb555",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-555-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 555 (2023): Providing for association health plans; imposing penalties; and making repeals.",
+      "subjects": [
+        "set rules for health plans that employer associations offer members, including covering people with preexisting conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee677748d91e04998f1137b879b0167d902b75c68cbe7864df04a7c85e404f2b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2564",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2564-2023",
+      "act": "yea",
+      "motion": "House Floor: HB 2564 PN 3600, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2564 PN 3600, FINAL PASSAGE, 2024-10-09: yea (tally 174–28).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe6e85cddbbe5467c858fa5f389b3140b08219599c19341277b3fbbe1800e6a8",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1444",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1444-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1444 (2025): Providing for association health plans; imposing penalties; and making repeals.",
+      "subjects": [
+        "set rules for health plans that employer associations offer members, including covering people with preexisting conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e4d1eee5612336d31fde46058d074c07a78d9fbbb6fff0fee8d191062ddf13c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "nay",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: nay (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ffb1899f8152829a2cf3fdc0b728583b64ebb33b0fcecc98efa863b7e31899d7",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1489",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1489-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1489 (2025): Establishing the Lifeline Scholarship Program and the Lifeline Scholarship Fund; and conferring powers and imposing duties on the State Treasury and Auditor Gen",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school or whose family earns"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c11e67e8f46e4c62a17c625c00b7b44c2eb565338806e1d387579e3909a0822e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2623",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2623-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2623 (2026): In educational tax credits, further providing for tax credits and for limitations, providing for Pennsylvania Learning Investment Tax Credit, for displaced stud",
+      "subjects": [
+        "give parents a tax credit for each child who is not in public school, with no income limit, and create private school scholarships for stude"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2356ad5387e3e8b05bcbc00895b3c83dc98fa961ad9878b6d21a0a86050162e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "nay",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: nay (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42c1d45edf925c98d78d54ad71e6e992b1f7a37fc189fb8b021b2213ffe465f5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/66469/race/11617/election/1092",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2024-04-23); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -385,6 +681,102 @@
       "found": 1,
       "at": "2026-10-31T18:07:00.902Z",
       "by": "identity-pa-2026-10-31-raw-votes"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jill Cooper\" Pennsylvania state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jill Cooper\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Jill Cooper\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jill Cooper\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jill N. Cooper Representative Pennsylvania 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:53:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jill Cooper\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "13 pages listed, 5 opened, 8 would not open",
+        "blocked: https://www.votejillcooper.com/issues",
+        "blocked: https://www.votejillcooper.com/issues/",
+        "blocked: https://www.votejillcooper.com/priorities",
+        "blocked: https://www.votejillcooper.com/platform",
+        "blocked: https://www.votejillcooper.com/on-the-issues",
+        "blocked: https://www.votejillcooper.com/about",
+        "blocked: https://www.votejillcooper.com/energy",
+        "blocked: https://www.votejillcooper.com/policies"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "letter of Pennsylvania state House members"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jill Cooper\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66469/race/11617/election/948 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66469/race/33113/election/1477 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66469/race/11617/election/1092 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66469/race/11617/election/1228 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66469/race/11617/election/875 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

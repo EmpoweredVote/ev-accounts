@@ -1,0 +1,185 @@
+{
+  "politician_id": "1a2da915-ec61-4935-8936-9919264e8765",
+  "findings": [
+    {
+      "id": "8c288118ca7394288d7e4754f2ff3cdee79442debda7a9a371dc03821b045369",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/secretary-of-state-candidate-wes-allen-i-do-not-believe-in-election-month-i-believe-in-election-day",
+      "date": "2022-05-09",
+      "date_precision": "day",
+      "passage": "“[W]e saw around the country in 2020,” he continued, “chaos and confusion in Georgia, Pennsylvania, Wisconsin, Michigan and Arizona and those other states that just disregarded lawfully passed bills by their duly elected representatives.”",
+      "note": "Wes Allen, radio interview on WVNN. Yellowhammer News interview, May 9 2022, Allen as secretary of state candidate (then a state representative), on the 2020 election: 'we saw around the country in 2020' this in those states and others that 'disregarded lawfully passed bills'. Does not say who won or whether fraud changed it. Interviewer question not on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.035Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cf32e34933a5ee42aed12a7c7a147b739a4194bc2877b0c5da7e505ce1c5cc67",
+      "kind": "own-words",
+      "url": "https://www.sos.alabama.gov/newsroom/alabama-secretary-state-wes-allen-oral-testimony-united-states-senate",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "Steps like these, that we have taken in Alabama, serve to solidify the foundation of voter confidence",
+      "note": "Listed Alabama's photo ID rule for voters among the steps that make its elections trusted, in testimony to the U.S. Senate in March 2024. Their words: \"Steps like these, that we have taken in Alabama, serve to solidify the foundation of voter confidence\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/beef7c984f01c9ad6a6c250eb60f93d4d6dc28a11a4c0604913dec84a41871d5",
+          "sha256": "beef7c984f01c9ad6a6c250eb60f93d4d6dc28a11a4c0604913dec84a41871d5"
+        }
+      }
+    },
+    {
+      "id": "bd23724ddfe7d1afe9901aa4890be83b2ddc317a8ad9478fd5237f5684808cdf",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/2018-02-27/same-sex-marriage-flashpoint-alabama-considers-quitting-the-marriage-business",
+      "date": "2018-02",
+      "date_precision": "month",
+      "passage": "I believe marriage is between a man and a woman and firmly believe that biblical world view",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Wes Allen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Wes Allen Alabama 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Wes Allen Alabama state representative 2020 election Texas lawsuit OR stolen OR Biden secretary of state candidate interview",
+        "search: \"Wes Allen\" secretary of state asked whether Biden legitimately won 2020 election",
+        "opened: https://yellowhammernews.com/secretary-of-state-candidate-wes-allen-i-do-not-believe-in-election-month-i-believe-in-election-day",
+        "opened: https://www.washingtonexaminer.com/?p=190832 (reporter summary only)",
+        "blocked: https://www.washingtontimes.com/news/2022/jun/17/election-skeptics-seek-office-of-alabama-secretary/ (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.035Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Wes Allen\" Alabama \"voter ID\" OR \"photo ID\"",
+        "search: \"Wes Allen\" Alabama \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Wes Allen\" Alabama voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.rules.senate.gov/imo/media/doc/allen_testimony.pdf",
+        "https://www.sos.alabama.gov/newsroom/alabama-secretary-state-wes-allen-oral-testimony-united-states-senate",
+        "https://www.sos.alabama.gov/newsroom/wes-allen-ban-foreign-national-driver-licenses-voting-great-day-alabama",
+        "https://www.sos.alabama.gov/node/3642",
+        "https://www.cullmantribune.com/2024/03/16/allen-testifies-before-united-states-senate/",
+        "https://www.sos.alabama.gov/newsroom/secretary-state-wes-allen-partners-department-homeland-security-identify-and-remove",
+        "https://www.alreporter.com/2025/03/11/alabama-secretary-of-state-urges-dhs-to-improve-citizenship-verification-system/",
+        "https://www.foxnews.com/politics/alabama-election-official-says-biden-executive-order-gives-illegal-immigrants-mechanism-register-vote"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Wes Allen\" Alabama Secretary of State asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Wes Allen\" Alabama Secretary of State official campaign website issues priorities",
+        "search: \"Wes Allen\" Alabama Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Wes Allen\" Alabama Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://sos.alabama.gov/sos-office/biography",
+        "https://www.sos.alabama.gov/node/8",
+        "https://www.sos.alabama.gov/node/3512",
+        "https://www.sos.alabama.gov/node/3607",
+        "https://www.alreporter.com/2022/06/20/allen-speaks-on-election-security-defends-zuckerbucks-bill-ahead-of-the-republican-runoff",
+        "https://alreporter.com/2025/02/18/secretary-of-state-wes-allen-announces-bid-for-alabama-lt-governor-in-2026",
+        "https://ballotpedia.org/Wes_Allen",
+        "https://yellowhammernews.com/wes-allen-reflects-on-2024-and-looks-ahead-to-2026",
+        "https://www.sos.alabama.gov/newsroom/alabama-secretary-state-wes-allen-oral-testimony-united-states-senate",
+        "https://www.rules.senate.gov/download/06/11/2024/testimony_allenupdated1",
+        "https://www.sos.alabama.gov/newsroom/secretary-state-wes-allen-delivers-monumental-results-alabama-voter-integrity-database",
+        "https://www.alreporter.com/official/wes-allen",
+        "https://www.yahoo.com/news/alabama-current-former-top-election-115958796.html",
+        "https://www.Sos.Alabama.Gov/sites/default/files/newsletters/2023-Q3-Newsletter.pdf",
+        "https://www.sos.alabama.gov/node/3341",
+        "https://www.sos.alabama.gov/newsroom/secretary-state-wes-allen-partners-department-homeland-security-identify-and-remove",
+        "https://www.sos.alabama.gov/newsroom/wes-allen-ban-foreign-national-driver-licenses-voting-great-day-alabama",
+        "https://www.rules.senate.gov/imo/media/doc/allen_testimony.pdf",
+        "https://www.alreporter.com/2025/06/19/alabama-to-verify-citizenship-of-registered-voters-with-save-program/",
+        "https://www.alreporter.com/2025/03/11/alabama-secretary-of-state-urges-dhs-to-improve-citizenship-verification-system/",
+        "https://www.foxnews.com/politics/alabama-election-official-says-biden-executive-order-gives-illegal-immigrants-mechanism-register-vote.print",
+        "https://www.sos.alabama.gov/node/3642",
+        "https://www.sos.alabama.gov/node/3568"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Wes Allen of Alabama Secretary of State said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Wes Allen Alabama Secretary of State official website issues health care\": finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:30:01Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

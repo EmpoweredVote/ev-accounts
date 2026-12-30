@@ -1,0 +1,661 @@
+{
+  "politician_id": "e533950e-ee4c-45fc-90b1-d66a93763b63",
+  "findings": [
+    {
+      "id": "99c52a37fd720049094f76477f587c12bac065c8353617f89e901ba1cfda1f4b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes on Senate: Veto Override (15-5).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3acf951edcfb5dfdf56ac7707b811f83630ee721442785b8ee89bfedf1a8ac8f",
+      "kind": "record",
+      "url": "https://www.akleg.gov/pdf/33/M/SJUD2023-05-141401.pdf",
+      "date": "2023-05-14",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Senate Judiciary minutes, motion to adopt committee substitute for HB 61 on firearm restrictions during disasters",
+      "note": "Senate Judiciary minutes, motion to adopt committee substitute for HB 61 on firearm restrictions during disasters The page says: SENATOR GIESSEL moved to adopt the Senate committee substitute (SCS) for HB 61, work order 33-LS0333\\D, as the working document.",
+      "subjects": [
+        "emergency firearm restrictions"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c51cc3bf083e0040b055afd22e07d22da4a36968843c6d3dd489351dff1052c",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB61",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-HB-61-2023, AK Senate member, named on the official bill page as \"Giessel\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "ae890c0a7d7097d3556bd5d26c9b465d5afaced4ff27db805bc9b8960efefcfa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20%2061&Page=01211",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 17 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 17 nays 3, 2023-05-16: yea (tally 17–3); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "95d60fe33d90fe8dfefcb605ce637e42cd0df9b17c92f711697c750334fb0caa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HJR%20%203&Page=02599",
+      "date": "2024-05-11",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 14 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 14 nays 5, 2024-05-11: yea (tally 14–5); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "9ea3619daa8ce8fd7e38bce5433e94ec118585a4488b53d169081ebc52b01cf7",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "Senate (S) PASSED Y19 N- E1 #1130",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK Senate, Senate (S) PASSED Y19 N- E1 #1130, 2025-05-05: yea (tally 19–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "ad07ec7dc3544864c467723025228c0f12bfbc432854a21e30b90370c42d3a55",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "Senate (S) CONCUR AM OF (H) Y20 N- #1341",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK Senate, Senate (S) CONCUR AM OF (H) Y20 N- #1341, 2025-05-19: yea (tally 20–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "070da62602084bb125dfa3a3876904beef6f067a90370dc37162b5d58e2f4f9d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=SJR7",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AK-SJR-7-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-SJR-7-2019 (Open States sponsor list): Requesting that the United States Department of the Interior Bureau of Land Management implement an oil and gas leasing program in the coastal plain of the Arctic National Wildlife Refuge..",
+      "subjects": [
+        "Asks the federal land agency to carry out oil and gas leasing in the Arctic refuge coastal plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-SJR-7-2019.introduced.txt",
+          "sha256": "bb226742b75292743ff6ca13b7e27989602e24567a1eddd4cbfc120353a00be5"
+        }
+      }
+    },
+    {
+      "id": "a441d4b01eeee6a58c1b20c281acb5240b602fc23ff73a8f18894caf35ff5e01",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR6",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-6-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-6-2023 (Open States sponsor list): Supporting oil and gas leasing and development within the National Petroleum Reserve in Alaska; and urging President Biden and the United States Department of the Interior to approve the Willow Master Development Plan..",
+      "subjects": [
+        "Urges the federal government to make as much of the reserve as possible available for oil and gas leasing",
+        "Urges final approval of the Willow project"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-6-2023.openstates.txt",
+          "sha256": "255ddae6aeeddd41650f918dae5eb627afad5a0b08661a962cbb98ffcd8e9e00"
+        }
+      }
+    },
+    {
+      "id": "d9072b2e8aa88a5000526fb77b750745c0b6cf46bb38eb29bbbd3e9a2db03a2d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-SJR-19-2025 (Open States sponsor list): Urging the United States Congress to honor the terms of the Mineral Leasing Act and the Alaska Statehood Act and provide the state with a 90 percent share of all bonuses, royalties, and rentals received by the federal government from the Arctic National Wildlife Refuge and the National Petroleum Reserve in Alaska..",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "5f9645d85f687ba4664758b4d40f2b66cb829a380f71626e6117399db1423714",
+      "kind": "own-words",
+      "url": "https://docs.legis.wisconsin.gov/misc/lc/hearing_testimony_and_materials/2023/sjr94/sjr0094_2024_02_08.pdf",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "I encourage Wisconsin to stay open to a new system such as this one, not ban it in your constitution. I would urge you to keep watching Alaska and other states, and their citizens, who have or will be adopting this collaborative public policy approach to governing. We can update our electoral incentives to better serve our constituents by accomplishing the best for our states.",
+      "note": "As a state senator, signed testimony to a committee in Wisconsin against a ban in the constitution.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T15:44:22Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6b81a2165e873baa3f29b4553e7aaac1389446f6aac97d8b2575ed133dcc381",
+          "sha256": "b6b81a2165e873baa3f29b4553e7aaac1389446f6aac97d8b2575ed133dcc381"
+        }
+      }
+    },
+    {
+      "id": "1e23ea819ef6e32bbf1e93369d17b1ecd2f4f9613c6ab843e0da945b83cd416c",
+      "kind": "own-words",
+      "url": "https://fairvote.org/our-reforms/ranked-choice-voting/endorsers/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m kind of a fan. I think this will allow the voters – especially what sometimes people call the ‘silent majority,’ the people in the middle – the opportunity to really have a voice and not just have the parties run these elections.",
+      "note": "As a state senator, on the site of a group that supports ranked-choice voting.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T19:35:44Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/afe3ece69bc22b8269aef5e2404a253b68ed2faccff4e11db4a439fbf97f1d4c",
+          "sha256": "afe3ece69bc22b8269aef5e2404a253b68ed2faccff4e11db4a439fbf97f1d4c"
+        }
+      }
+    },
+    {
+      "id": "ed28ffbf1ebca855de9cf47ca2e58cdb536439c7fddbe398028bd29a85b32d38",
+      "kind": "record",
+      "url": "https://mustreadalaska.com/sen-giessel-once-alaskas-pro-life-champion-opposes-a-constitutional-amendment-protecting-unborn-alaskans",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "sponsored SB 124 in 2018 (born-alive duties of physicians during abortions); page dated 2023-01-26, died in Senate Finance.",
+      "note": "sponsored SB 124 in 2018 (born-alive duties of physicians during abortions); page dated 2023-01-26, died in Senate Finance. The page says: It’s a 180-degree turn from the bill Sen. Giessel proposed in 2018, Senate Bill 124, which was known as the “Born Alive Bill.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "93b3d16ecaa99808a0c67461e7230a08ecc7435e9fb924df47f262550feb1bfa",
+      "kind": "own-words",
+      "url": "https://mustreadalaska.com/sen-giessel-once-alaskas-pro-life-champion-opposes-a-constitutional-amendment-protecting-unborn-alaskans",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "Alaska does have constitutional protection for abortion and so I would suspect, although I don’t know this, that he [the governor] would be proposing a constitutional amendment that would put some restrictions on abortion services.",
+      "note": "Said at Senate majority press conference about the governor's possible constitutional amendment on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f36d0da5eab45bf6c0d7900bd515519f0a763ed8f2c9276c3c038900f05f4029",
+          "sha256": "f36d0da5eab45bf6c0d7900bd515519f0a763ed8f2c9276c3c038900f05f4029"
+        }
+      }
+    },
+    {
+      "id": "53c54ca0963fdebca86cec6011c0c913b7e213082b50b2701ba61a0f34a6e86d",
+      "kind": "own-words",
+      "url": "https://mustreadalaska.com/sen-giessel-once-alaskas-pro-life-champion-opposes-a-constitutional-amendment-protecting-unborn-alaskans",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "I personally would not, but we’ll see what happens with the Senate body. We’ll see.",
+      "note": "Answer when asked if she would support sending an abortion constitutional amendment to voters.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f36d0da5eab45bf6c0d7900bd515519f0a763ed8f2c9276c3c038900f05f4029",
+          "sha256": "f36d0da5eab45bf6c0d7900bd515519f0a763ed8f2c9276c3c038900f05f4029"
+        }
+      }
+    },
+    {
+      "id": "4b0b469ece5ce2b39598f67f7f9a265e017ca81bfb218c489605faa198d2eb17",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/29?Root=SB%20179",
+      "date": "2016-02-12",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-179-2016",
+      "act": "sponsor",
+      "note": "Named among the sponsors of AK-SB-179-2016 on the official page. What the bill does: It bans abortion once the unborn child could survive outside the womb, except after sexual assault or incest or when it is medically necessary. Before that point a doctor may still perform an abortion. It died in committee.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "be1dfff01e4e45df153d2db14f62430ac277c8fe3d4c6509efdbbea0263f4d87",
+      "kind": "own-words",
+      "url": "https://alaskasenate.org/senator/giessel/042326_newsletter.htm",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "The Senate Resources Committee is meeting every day to examine the details. Would you buy something without knowing the price? We don't do that either.",
+      "note": "Own newsletter on the 2026 natural gas pipeline proposal, as official.",
+      "subjects": [
+        "gas pipeline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c24f0f168c81e8b05de6cb41cf528edc8ce26eac65977bf17f366fc065911596",
+          "sha256": "c24f0f168c81e8b05de6cb41cf528edc8ce26eac65977bf17f366fc065911596"
+        }
+      }
+    },
+    {
+      "id": "11a7824e125f2ee50fc28315f6ff2bbe604fff9511992f9c9b68c6db87bc9328",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR9",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HJR 9 (2025): Urging the United States Congress to extend enhanced tax credits for health insurance premiums under the Affordable Care Act.",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "1aa09ccd6f304f1b455b11c7d76b25773992ab5bf702fad1cfd8246de6c440a3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HJR9&Page=01258#1258",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "Senate (S) PASSED Y15 N5 #1258",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK Senate, Senate (S) PASSED Y15 N5 #1258, 2025-05-13: yea (tally 15–5).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots",
+        "https://www.adn.com/politics/alaska-legislature/2026/03/25/alaska-legislature-sends-sweeping-election-reform-bill-to-governors-desk/",
+        "https://alaskapublic.org/news/politics/alaska-legislature/2026-03-25/long-sought-compromise-election-reform-bill-heads-to-gov-dunleavys-desk",
+        "https://www.yahoo.com/news/alaska-senate-passes-elections-overhaul-135557857.html",
+        "https://mustreadalaska.com/democrats-election-bill-passes-state-senate",
+        "https://news.ballotpedia.org/2026/08/18/dunleavy-vetoed-both-election-bills-the-alaska-legislature-passed-during-its-2026-session/",
+        "https://www.akleg.gov/pdf/34/M/SSTA2025-01-301531.pdf",
+        "https://www.yahoo.com/news/election-reforms-agenda-alaska-lawmakers-140005526.html",
+        "https://adn.com/politics/alaska-legislature/2023/05/03/alaska-lawmakers-advance-bipartisan-election-bill-to-implement-ballot-curing-signature-verification",
+        "https://thealaskacurrent.com/2024/05/03/alaska-senate-omnibus-election-bill-same-day-voter-registration/",
+        "https://www.yahoo.com/news/alaska-senate-committee-proposes-same-022506855.html",
+        "https://www.yahoo.com/news/election-reform-alaska-meets-obstacles-205639621.html",
+        "https://alaskabeacon.com/2026/08/03/getting-ready-to-vote-compare-candidates-with-the-2026-alaska-voter-guide/",
+        "https://www.juneauempire.com/news/alaska-beacon-voter-guide-answers-to-15-questions-by-legislative-u-s-house-candidates",
+        "https://alaskabeacon.com/2022/08/02/a-qa-with-alaskas-state-senate-candidates-ahead-of-the-2022-primary-election/",
+        "https://alaskapublic.org/news/2022-08-16/2022-alaska-election-guide-qas",
+        "https://www.adn.com/politics/alaska-legislature/2024/05/05/alaska-senate-committee-proposes-same-day-voter-registration-but-key-republicans-oppose-the-idea/",
+        "https://www.adn.com/politics/alaska-legislature/2021/04/15/republicans-proposal-for-alaska-elections-drops-some-controversial-pieces-and-adds-a-new-optional-id/",
+        "https://alaskapublic.org/news/2021-04-29/alaska-voting-reform-proposals-reflect-national-divides",
+        "https://www.adn.com/opinions/2026/04/16/opinion-the-governor-asked-for-this-bill-he-should-sign-it/",
+        "https://www.akleg.gov/pdf/33/M/SSTA2023-03-071531.pdf",
+        "https://www.akleg.gov/pdf/33/M/SSTA2024-03-051530.pdf",
+        "https://www.alaskapublic.org/2021/04/28/alaska-voting-reform-proposals-reflect-national-divides"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cathy Giessel\" Alaska state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cathy Giessel\" Alaska state senator guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cathy Giessel\" Alaska state senator campaign website issues abortion life reproductive rights; \"Cathy Giessel\" Alaska state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Cathy Giessel\" Alaska state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 4 opened, 9 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cathy Giessel Senator Alaska 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:34:43.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cathy Giessel\" Alaska state senator oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.petroleumnews.com/pnarchpop/558737743.shtml"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cathy Giessel\" Alaska state senator candidate questionnaire library book bans: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

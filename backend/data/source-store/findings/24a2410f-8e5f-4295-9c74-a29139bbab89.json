@@ -350,6 +350,230 @@
           "sha256": "2f5dc12ef153c0522ded230925540f44679a8e8bf8d246ad23dd814badc35b98"
         }
       }
+    },
+    {
+      "id": "9f1d6b26e81b704070caa12b7911075a1ff395257dd842568cfb9c0278e093c8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Motion 11, Roll Call #215)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC Senate, Veto override (Motion 11, Roll Call #215), 2023-05-16: yea (tally 30–20); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8f3df875244d381a0b82bb0494037138514d7cca7136c177cabd82f742a23e04",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "NC Senate, Second Reading, 2015-09-24: yea (tally 41–3); census gate: near-unanimous.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3971c127b224619e0e6654d4c5f825a439752dc4abbd406925393e625d944283",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "NC-S-405-2021",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Second Reading, 2021-05-11: yea (tally 28–21); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f02cb92d4cb648fd2dbdeab45d0604b592640e2293359dc2577a67e67990a5e",
+      "kind": "own-words",
+      "url": "https://www.whqr.org/local/2024-10-21/2024-election-candidates-questionnaires-state-senate-candidate-michael-lee",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "The law in NC (and my position) affirms a woman’s right to choose in the first three months of pregnancy. After that, it includes important exceptions: (i) up to five months if the pregnancy resulted from rape or incest, (ii) up to six months if there is a serious fetal abnormality, and (iii) at any point if the life or health of the mother is in jeopardy.",
+      "note": "His answer in a 2024 candidate questionnaire on North Carolina's 12-week law",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e5cf440697d66693028fabb19a829216c389531e3094bfb7b325f5632f1680ff",
+          "sha256": "e5cf440697d66693028fabb19a829216c389531e3094bfb7b325f5632f1680ff"
+        }
+      }
+    },
+    {
+      "id": "be9636b830b0a19bd3432337074809d69b881c69cc7f33527c7b42b607323ab9",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Second Reading, 2025-06-24: yea (tally 27–4); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8eef869f07a44a4031b3448f8b53081dc3334d86267bb6d10c0f1cad6e00e7b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2025-07-29: yea (tally 30–19); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18a49fa349deae28591e7e78b432597279ea13ac418f1eead646ac44eec03156",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2024-05-02: yea (tally 28–15).",
+      "subjects": [
+        "add money to the state's private school scholarships so that every student who applies can get one, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be80fd7f5a38cdebd6111e5b6e67ad0dce728e4d8dc1ca49018874fdbb501dff",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2025-07-29: yea (tally 30–19).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96611a8137fb54749cc08e56295573e0808a5869923c4f74b0f7acaa9f8c83af",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2026-06-03: yea (tally 30–19).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -377,6 +601,96 @@
       "found": 0,
       "at": "2026-10-22T23:39:04.574Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Lee\" North Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Lee\" North Carolina state senator campaign website issues abortion life reproductive rights; \"Michael Lee\" North Carolina state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Lee\" North Carolina state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 4 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Michael V. Lee Senator North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 1 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:49:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Lee\" North Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Lee\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/21157/race/30775/election/1457 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/21157/race/17565/election/946 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/21157/race/17565/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/21157/race/11241/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/21157/race/1571/election/246 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Michael V. Lee of North Carolina state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Michael V. Lee North Carolina state senate official website issues health care\": finished",
+        "18 pages listed, 12 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:20:38Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

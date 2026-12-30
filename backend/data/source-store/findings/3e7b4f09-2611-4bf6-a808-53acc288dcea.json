@@ -1,0 +1,539 @@
+{
+  "politician_id": "3e7b4f09-2611-4bf6-a808-53acc288dcea",
+  "findings": [
+    {
+      "id": "a9d1af6b96802ac1e75cff769c26da291ebf97d5afeead397ed661f03daf4cdc",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (23-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adc83b8a5175369b6f0802abc0f2f73efb8fa8a0a049613e23595b211e569ceb",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HR6#tab5_4",
+      "date": "2018-02-21",
+      "date_precision": "day",
+      "instrument_id": "AK-HR-6-2017",
+      "act": "yea",
+      "motion": "House Shall HR 6 am pass the House?",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AK House, House Shall HR 6 am pass the House?, 2018-02-21: yea (tally 33–5); census gate: none.",
+      "subjects": [
+        "Asks the Interior Department to keep three Arctic Ocean lease sales, and separately two in Cook Inlet",
+        "Asks the Interior Department to drop possible lease sales in other named waters off Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/AK-HR-6-2017.introduced.txt",
+          "sha256": "e720a5b269824365d2e78c1c05d2704361d9d7a4d8c83d1e945e790c7903934f"
+        }
+      }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "cb25a039c583c1e3c38d7d50dfa093962080557617908e3ae23108a8083356c0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-7-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-HJR-7-2025 (Open States sponsor list): Supporting and expressing gratitude to President Donald J. Trump for the Executive Order titled \"Unleashing Alaska's Extraordinary Resource Potential\" and for the president's recognition of the role of the federal government in revitalizing the state's economy, energy production, and resource development..",
+      "subjects": [
+        "Backs restoring cancelled leases and starting more leasing in the Arctic refuge",
+        "Urges federal agencies to carry out the order, including timely permitting and leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-7-2025.openstates.txt",
+          "sha256": "02cd898b51e0ded74f685f5c34f8064269f5a91c69fcf5dabf2c391146d0ff2e"
+        }
+      }
+    },
+    {
+      "id": "d9072b2e8aa88a5000526fb77b750745c0b6cf46bb38eb29bbbd3e9a2db03a2d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of AK-SJR-19-2025 (Open States sponsor list): Urging the United States Congress to honor the terms of the Mineral Leasing Act and the Alaska Statehood Act and provide the state with a 90 percent share of all bonuses, royalties, and rentals received by the federal government from the Arctic National Wildlife Refuge and the National Petroleum Reserve in Alaska..",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "0b7e63d9875183d5cc16b8fabd86eb0a0abdd526eb12b16f4c7ab99d8fbb40e7",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-10-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Alaska needs to be ready to import natural gas in the short term, as well as support and incentivize an array of energy solutions to diversify our single source supply dependency. This includes exploration and development of natural gas production in Cook Inlet, clean coal-fired energy production plants, hydro, wind, tidal, geothermal and solar energy solutions.",
+      "note": "Alaska Beacon 2024 voter guide, their answer on energy supply, as candidate for House District 10.",
+      "subjects": [
+        "Cook Inlet gas",
+        "coal power",
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a74345b1e2d0859c94c3655009a7bc6a68afecf8ea71984ea0a181233154633",
+          "sha256": "9a74345b1e2d0859c94c3655009a7bc6a68afecf8ea71984ea0a181233154633"
+        }
+      }
+    },
+    {
+      "id": "47b5bb607f4b2c9463a6ef5fc5fda15995b4d2e35165d6c0da2db6ad3210dc7e",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/race-details/alaska-state-house-district-10-candidates-election-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Oil will be central to Alaska's economy for a long time. World and domestic demand for oil and gas ensure it will be foundational to our economic future for at least several more decades.",
+      "note": "Alaska Beacon 2024 voter guide, their answer on oil and the state economy, as candidate for House District 10.",
+      "subjects": [
+        "oil",
+        "oil and gas demand"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a74345b1e2d0859c94c3655009a7bc6a68afecf8ea71984ea0a181233154633",
+          "sha256": "9a74345b1e2d0859c94c3655009a7bc6a68afecf8ea71984ea0a181233154633"
+        }
+      }
+    },
+    {
+      "id": "ba2961e1a77dc90dcdf32c14542c0625688bc0b60cdb00c3291903fb4dd02fd6",
+      "kind": "own-words",
+      "url": "https://www.peninsulaclarion.com/opinion/alaska-voices-alaskas-resource-future-can-be-a-win-win",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "passage": "In Cook Inlet, oil and gas exploration, development and production have existed alongside a significant commercial and sport fishing industry for nearly 70 years.",
+      "note": "Peninsula Clarion, their Alaska Voices column on resource development, as state representative.",
+      "subjects": [
+        "Cook Inlet",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c4d2564f72627b62d4e8a3bb315fe8462ef0dcc9863f346ce899f8d2c914c7e",
+          "sha256": "3c4d2564f72627b62d4e8a3bb315fe8462ef0dcc9863f346ce899f8d2c914c7e"
+        }
+      }
+    },
+    {
+      "id": "a9c329b6e211eb93cc9787f15e3cd7199387a622cc7f2d92409b389201f7aacc",
+      "kind": "own-words",
+      "url": "https://www.peninsulaclarion.com/opinion/alaska-voices-alaskas-resource-future-can-be-a-win-win",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "passage": "And the North Slope oil and gas industry has demonstrated to the world that polar bears, caribou and other wildlife can thrive alongside one of the world’s largest oil producing basins.",
+      "note": "Peninsula Clarion, their Alaska Voices column on resource development, as state representative.",
+      "subjects": [
+        "North Slope",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c4d2564f72627b62d4e8a3bb315fe8462ef0dcc9863f346ce899f8d2c914c7e",
+          "sha256": "3c4d2564f72627b62d4e8a3bb315fe8462ef0dcc9863f346ce899f8d2c914c7e"
+        }
+      }
+    },
+    {
+      "id": "a983d3a1b87ced066211892df47993d32a8722e62364a47e90b2a58b99d580b3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=HB302",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "An Act prohibiting abortion after detection of fetal cardiac activity or fetal heart contractions.",
+      "act": "sponsor",
+      "motion": "Co-sponsored House Bill 302 of 2020",
+      "note": "Sponsor or co-sponsor of Alaska House Bill 302. Only the official title could be read, not the text of the bill: the title does not say which exceptions the bill has. The bill was read on 2026-12-27 (step 47): see AK-HB-302-2020.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f9960e50fbee731e14afd838e33209ee7d4057e145617ebd641a047a22ca0eb8",
+          "sha256": "f9960e50fbee731e14afd838e33209ee7d4057e145617ebd641a047a22ca0eb8"
+        }
+      }
+    },
+    {
+      "id": "27080e0477b6556921b90ebee5ba3fa15d763279df2e1da7e970bc96f5c7a04b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HB266",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "An Act relating to the duties of physicians and health care practitioners when performing or inducing abortions; providing that a child removed from a pregnant woman's womb alive after an abortion may be surrendered and found to be a child in need of aid; and providing for an effective date.",
+      "act": "sponsor",
+      "motion": "Co-sponsored House Bill 266 of 2018",
+      "note": "Sponsor or co-sponsor of Alaska House Bill 266. Only the official title could be read, not the text of the bill.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "708504d7a2b045626d61179157a2c291992361319436f68882a6fd1745de7a33",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=HB302",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-302-2020",
+      "act": "sponsor",
+      "note": "Co-sponsor of AK-HB-302-2020: the official page prints \"Kopp\" in its list of sponsors. What the bill does: It bans abortion once a fetal heartbeat is detected, unless the abortion is medically necessary. It has no exception for rape or incest. It died in committee. Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 47 (own words on pages opened with Chris present)",
+        "fetched_at": "2026-12-28T01:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/pages-opened-2026-12-27d/ak-hb302-bill.html",
+          "sha256": "742cecbfef60e2cbabf2a670cc727122ad3d258db665dc7d07d2b4c2cc45d2fb"
+        }
+      }
+    },
+    {
+      "id": "4a0f3ff99a4b585eb366439d1c382424a03337bb90c4eecbf8544534af7b5e80",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HJR9&Page=00912#0912",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y27 N10 E3 #912",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED Y27 N10 E3 #912, 2025-04-25: yea (tally 27–10).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "e318ecb1294528d285d45acca1cb6792daf402cd0f3112612ac18aa31d963f6b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HJR9&Page=00927#0927",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED ON RECONSIDERATION Y26 N14 #927",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED ON RECONSIDERATION Y26 N14 #927, 2025-04-28: yea (tally 26–14).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chuck Kopp\" Alaska state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chuck Kopp\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 4 opened and read, 10 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chuck Kopp\" Alaska state representative campaign website issues abortion life reproductive rights; \"Chuck Kopp\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Chuck Kopp\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 3 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Chuck Kopp Representative Alaska 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:34:57.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chuck Kopp\" Alaska state representative oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://alaskabeacon.com/2025/01/10/state-lawmakers-plan-to-continue-to-focus-on-the-need-for-new-cook-inlet-natural-gas/"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chuck Kopp\" Alaska state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

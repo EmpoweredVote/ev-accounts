@@ -25,6 +25,185 @@
       "found": 0,
       "at": "2026-12-02T21:51:33.250Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 appearances; also searched by name, 0 candidates)",
+        "search 1 '\"Keith Sonderling\" asylum': nothing on the subject; results were general asylum policy pages, none naming him",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing on the subject",
+        "search 3 'Title 42 border': nothing on the subject",
+        "search 4 'border bill asylum 2024': nothing on the subject; results were about the 2024 Senate border bill and did not name him",
+        "search 5 'immigration issues border': nothing on the subject; hearings and senators' pages, none naming him",
+        "search 6 'site:dol.gov asylum border': nothing on the subject; the site filter was not honoured and no dol.gov page matched",
+        "extra search on his title with immigration and border: only workforce-program and employer-enforcement items, no asylum or border-entry statement",
+        "his official Labor Department biography page https://www.dol.gov/agencies/osec/keith-sonderling (read; confirms he was confirmed as Secretary of Labor on 2026-09-30 and sworn in 2026-10-02; nothing on asylum, border or immigration)",
+        "blocked: https://www.dol.gov/agencies/osec/secretary (404)",
+        "not reviewed: https://ballotpedia.org/Keith_Sonderling (page returned empty)",
+        "not reviewed: https://www.foxnews.com/person/s/keith-sonderling (author page with a border topic link, no article text; no passage found)",
+        "congress.gov sponsorships: not applicable, he has never held a legislative seat",
+        "office touches the subject only indirectly (labor, work eligibility); no asylum, border or entry-terms statement found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.180Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "new permits and leases",
+        "offshore and public land leasing",
+        "fracking",
+        "coal mining",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "search 1 oil gas drilling: results were about other people and general drilling news, nothing naming him",
+        "search 2 offshore drilling or public lands leasing: Interior leasing news only, nothing naming him",
+        "search 3 fracking or coal mining: general fracking and coal pages, nothing naming him",
+        "search 4 energy issues: other members' issue pages only, no issue page for him",
+        "search 5 drilling permits, lease sale, Arctic refuge: advocacy and Interior pages, nothing naming him",
+        "search 6 official site (dol.gov) drilling oil gas energy: only older safety pages on well drilling, nothing in his name",
+        "extra search on Labor Secretary and coal miners or mine safety: older hearings and a Senate letter to the mine safety agency, nothing in his name on the subject",
+        "blocked: https://www.dol.gov/agencies/osec/keith-sonderling",
+        "blocked: https://ballotpedia.org/Keith_Sonderling",
+        "blocked: https://www.help.senate.gov/download/05/08/2025/sonderling_-help-committee-opening-statementpdf",
+        "https://www.govinfo.gov/content/pkg/CHRG-119shrg59493/html/CHRG-119shrg59493.htm: his Senate confirmation hearing, energy appears only in a list of agencies, nothing on the subject",
+        "He holds an executive office with no legislative record, so no votes or sponsorships to search; none of his own pages could be read, as listed above"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:39:04.148Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Keith Sonderling \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Keith Sonderling January 6 2021 electoral votes statement objection",
+        "search: Keith Sonderling \"2020 election\" interview OR debate",
+        "search: Kratsios OR Sonderling asked whether Biden won 2020 election confirmation hearing answer (no mention of Sonderling)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Keith Sonderling \"voter ID\" OR \"photo ID\"",
+        "search: Keith Sonderling \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Keith Sonderling voter ID would support sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 1 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Keith Sonderling\" Secretary of Labor campaign website issues abortion life reproductive rights; \"Keith Sonderling\" Secretary of Labor candidate questionnaire voter guide answers abortion exceptions weeks; \"Keith Sonderling\" Secretary of Labor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 4 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics"
+      ],
+      "found": 0,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Keith Sonderling Secretary of Labor campaign website issues abortion; Keith Sonderling candidate questionnaire forum abortion Roe v. Wade; What has Secretary of Labor Keith Sonderling said about abortion?); 19 pages listed or crawled, 9 opened, 6 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Keith Sonderling\" Secretary of Labor school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Keith E. Sonderling of U.S. Secretary of Labor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Keith E. Sonderling U.S. Secretary of Labor official website issues health care\": finished",
+        "18 pages listed, 10 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:26:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -40,7 +40,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:09:20.226Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a41c5768f57571624380c552350630947c32a323e0d8e7372812195eaeffb084",
+          "sha256": "a41c5768f57571624380c552350630947c32a323e0d8e7372812195eaeffb084"
+        }
       }
     },
     {
@@ -61,7 +65,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:09:20.226Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a41c5768f57571624380c552350630947c32a323e0d8e7372812195eaeffb084",
+          "sha256": "a41c5768f57571624380c552350630947c32a323e0d8e7372812195eaeffb084"
+        }
       }
     },
     {
@@ -82,7 +90,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:09:20.226Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/82fe422ddcf0329b5defa64fbd1b6b2af1b1235de4d2ecf4ad021a154e8742d3",
+          "sha256": "82fe422ddcf0329b5defa64fbd1b6b2af1b1235de4d2ecf4ad021a154e8742d3"
+        }
       }
     },
     {
@@ -183,9 +195,9 @@
       }
     },
     {
-      "id": "fc5db24ed7606ca3331032250313d6868d6b7d43770da5d6876688b5e26be0fb",
+      "id": "06a0401ff36aed8e94d40e717996dd643754c37c6f31540ea475b8578f49be9a",
       "kind": "record",
-      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135 (403 via WebFetch and curl)",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
       "date": "2015-05-22",
       "date_precision": "day",
       "instrument_id": "CA-AB-1135-2016",
@@ -1696,6 +1708,1016 @@
           "sha256": "bf18858ee6a3b69982554e97b6a486abb09a7319cabcadc09e5804d695dbb80f"
         }
       }
+    },
+    {
+      "id": "d2dc9d5efba36093f01eff31d6367a71af40a1a2431728ef7bf1e2b532dd4fe0",
+      "kind": "own-words",
+      "url": "https://www.wunc.org/2026-06-09/californias-attorney-general-refutes-trumps-baseless-claim-of-election-fraud",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "\"Every count, recount, hand count, audit and court case has demonstrated there is no widespread voter fraud,\" Bonta said. \"It is very unfortunate that we're in a place now where people disregard inconvenient facts, manufacture their own facts.\"",
+      "note": "Rob Bonta, NPR Morning Edition interview. NPR interview carried by WUNC, June 9 2026, about Trump's fraud claims on California's primary. Does not name 2020 or Biden in the part read; interviewer question not on the page. Relevant only as his general view of fraud claims.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/97981b31408ff82131991bf7809095b96c5506ec7dc64ce0461e767635c1ceee",
+          "sha256": "97981b31408ff82131991bf7809095b96c5506ec7dc64ce0461e767635c1ceee"
+        }
+      }
+    },
+    {
+      "id": "9f9f54341039a92b018889a3a4b169505c6a3bab5b93794250905ad0876f6b83",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/543424",
+      "date": "2021-08-02",
+      "date_precision": "day",
+      "passage": "Today’s action comes in the aftermath of the 2020 presidential election where the then-sitting president, assisted by certain elected officials, took steps to try to directly undermine the election.",
+      "note": "Rob Bonta, quoted in his office's press release. California AG release, Aug 2 2021, urging Congress to pass voting rights legislation. Bonta's own quote does not name 2020 or Jan 6; the release narrative about 2020 is not attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7fa63a40a9e873010c8f65d78cdc928229d39c38084fa25763928fd4d3b5431a",
+          "sha256": "7fa63a40a9e873010c8f65d78cdc928229d39c38084fa25763928fd4d3b5431a"
+        }
+      }
+    },
+    {
+      "id": "df2e19915a25ac98156ebd3f01d7e28e5e5630d9a5e5f18f4eca3c870efa7beb",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/543424",
+      "date": "2021-08-02",
+      "date_precision": "day",
+      "passage": "“Instead of strengthening those rights, several states across the country have passed laws that create new barriers to voting or make it easier to overturn election results. These actions are a threat to the integrity of our federal elections.",
+      "note": "Rob Bonta, quoted in his office's press release. California AG release, Aug 2 2021, urging Congress to pass voting rights legislation. Bonta's own quote does not name 2020 or Jan 6; the release narrative about 2020 is not attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7fa63a40a9e873010c8f65d78cdc928229d39c38084fa25763928fd4d3b5431a",
+          "sha256": "7fa63a40a9e873010c8f65d78cdc928229d39c38084fa25763928fd4d3b5431a"
+        }
+      }
+    },
+    {
+      "id": "9e4787365b26a2ddd7ac71b2ccabdd203051da24f34319437db835f0abb310ae",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/543424",
+      "date": "2021-08-02",
+      "date_precision": "day",
+      "passage": "Rather than standing up to the former president’s ill-conceived, deleterious attempts to challenge the results of the 2020 presidential election that directly contributed to the unprecedented Jan. 6 insurrection at the U.S. Capitol, numerous elected officials across the country have instead taken steps to further efforts to undermine free and fair elections.",
+      "note": "Rob Bonta, quoted in his office's press release. California AG release, Aug 2 2021, urging Congress to pass voting rights legislation. Bonta's own quote does not name 2020 or Jan 6; the release narrative about 2020 is not attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7fa63a40a9e873010c8f65d78cdc928229d39c38084fa25763928fd4d3b5431a",
+          "sha256": "7fa63a40a9e873010c8f65d78cdc928229d39c38084fa25763928fd4d3b5431a"
+        }
+      }
+    },
+    {
+      "id": "34c0f2f79c9b08ac978d84f2922450462f14f3e982fd30243ae0b6a43cb2b32c",
+      "kind": "record",
+      "url": "https://www.illinoisattorneygeneral.gov/Page-Attachments/Multistate%20Comment%20Letter.pdf",
+      "date": "2023-03-27",
+      "date_precision": "day",
+      "passage": "The Proposed Rule undermines this right by hinging asylum eligibility on the applicant’s manner of entry or arrival.",
+      "act": "signed",
+      "motion": "Comment letter of twelve attorneys general on the proposed rule \"Circumvention of Lawful Pathways\" (2023)",
+      "note": "Signed by name. The letter asks the agencies to drop the presumption of ineligibility, and objects to raising the first screening standard. It also supports the goal of encouraging lawful pathways.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1a733d5fb37be89dda0108fc361fa3a930e789501169590632017aff1a0a1ca3",
+          "sha256": "1a733d5fb37be89dda0108fc361fa3a930e789501169590632017aff1a0a1ca3"
+        }
+      }
+    },
+    {
+      "id": "964a5c0a81683a80ee4918f1d0cb053ddeae85a27d2f266bad276f4fead42e23",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/sites/default/files/letters/multistate-letter-to-congress-on-save-america-act-letters-2026.pdf",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "We urge the Senate to reject the SAVE America Act and stand up against the nationalization of elections",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Letter opposes the SAVE America Act and proof of citizenship The letter's signature page lists this person as a state attorney general.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/efe4d53856b5b633b9c080b78c21bdf9241c7470fb3c13a09368e3fa4c6bc1eb",
+          "sha256": "efe4d53856b5b633b9c080b78c21bdf9241c7470fb3c13a09368e3fa4c6bc1eb"
+        }
+      }
+    },
+    {
+      "id": "a1dc0244f9286275f2f67fb352c50c06f3508992e7453c3a12fd6bfa9ac02cde",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-rebukes-deficient-environmental-analysis-trump",
+      "date": "2026-09-21",
+      "date_precision": "day",
+      "passage": "Once again, the Trump Administration is pushing to expand oil and gas development into additional areas of California, continuing a pattern that favors fossil fuel interests at the expense of public health and the environment. This lease sale would place a greater burden on communities that already experience severe air pollution, while ignoring the thorough environmental review required by law,",
+      "note": "Press release on comment letter against a federal oil and gas lease sale in Central California.",
+      "subjects": [
+        "federal leasing",
+        "oil and gas lease sale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/50c188359f964905e57947895a904af95d56a76217f72dbb04897385f0e83228",
+          "sha256": "50c188359f964905e57947895a904af95d56a76217f72dbb04897385f0e83228"
+        }
+      }
+    },
+    {
+      "id": "a8c169b1fee9bb0994265511a1114a4f062563a5a78fdd081d0055e696fc6089",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-rejects-trump-administration%E2%80%99s-offshore-oil-and-gas",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "This time, he’s attempting to expand lease sales for oil and gas drilling off California's coast. My office stands firmly opposed to this plan and will continue to push back against attacks on California’s natural resources and public health.",
+      "note": "Press release on comment letter opposing federal offshore leasing program.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/88d2ad795559de7d4bd85a495f380303a3de12321972918e11224d577b74c2d6",
+          "sha256": "88d2ad795559de7d4bd85a495f380303a3de12321972918e11224d577b74c2d6"
+        }
+      }
+    },
+    {
+      "id": "5641b2cf50c53487d82201e9b8fcbff798ff8621924e69f28633b0ca46131f8f",
+      "kind": "own-words",
+      "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-blasts-boem-planning-fracking-california%E2%80%99s-coast",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "We won’t let the Trump Administration drill off our coast at the expense of California’s coastline, our communities, and our future.",
+      "note": "Press release on comment letter about offshore fracking at Platform Gilda.",
+      "subjects": [
+        "offshore drilling",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1ab2f20fa16204201b141e985c2096381689dc5ab68387fb942ab33ff8e1d7a7",
+          "sha256": "1ab2f20fa16204201b141e985c2096381689dc5ab68387fb942ab33ff8e1d7a7"
+        }
+      }
+    },
+    {
+      "id": "a2e7131b85b226d924d0f6dfdba15fc963f89b8e245e35e4b651c9644edff884",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/625290",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "The California Department of Justice won't stand idly by — we urge the court to block BLM’s unlawful efforts.",
+      "note": "Press release on amicus briefs against expanded oil and gas program in Alaska's Coastal Plain.",
+      "subjects": [
+        "Arctic refuge",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/647a1bb38194879658ba335d2f8ed2e5c2ccb69c1c820851e39375aba6faf3af",
+          "sha256": "647a1bb38194879658ba335d2f8ed2e5c2ccb69c1c820851e39375aba6faf3af"
+        }
+      }
+    },
+    {
+      "id": "3968b0b0a25e580d9ad4035721bf73b1fc4dcf1ddd9247d261c3f740afd45e48",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_356&sess=1516&house=A",
+      "date": "2015-06-04",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-356-2015",
+      "act": "yea",
+      "motion": "AB 356 WILLIAMS Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 356 WILLIAMS Assembly Third Reading, 2015-06-04: yea (tally 28–33); census gate: none.",
+      "subjects": [
+        "Lets the state require monitoring for leaks at underground tanks and at disposal and injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-356-2015.amended-assembly.txt",
+          "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
+        }
+      }
+    },
+    {
+      "id": "341dc09e4fdaabad2273d27a7cb7eec4e6626aafc5f64911a06baa9d307bb5e8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "AB 1472 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 1472 LIMÓN Assembly Third Reading, 2017-05-15: yea (tally 74–4); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "efdcc3634307230e5d39406f1d910bbd38bb0df4b1c3e3825d7fe7f469fc37d9",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "AB 1775 MURATSUCHI Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Assembly Third Reading, 2018-05-30: yea (tally 45–24); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "04b70bba40f4fd1944506f5b000ae9c79fdbfc18cad0beb36ae451d70fa51092",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "AB 1775 MURATSUCHI Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Concurrence in Senate Amendments, 2018-08-29: yea (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "9839f041207d02d8bf51832cd1de433fa350098d744ac38a5624c3e8bc696dff",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2018-02-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "yea",
+      "motion": "AJR 29 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AJR 29 LIMÓN Assembly Third Reading, 2018-02-08: yea (tally 56–9); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "0ff123de65ab18082153fff87ec887e24d409a1f8b7323f0bf8e73536de53d97",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "yea",
+      "motion": "SB 834 Jackson Senate Third Reading By MURATSUCHI",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 834 Jackson Senate Third Reading By MURATSUCHI, 2018-08-27: yea (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "7dd03665f9ca9b0dfb249cf8e558fcc508ec6e9ff8f989cf64a58ddb633f2cc4",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1057",
+      "date": "2019-05-24",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1057-2019",
+      "act": "yea",
+      "motion": "AB 1057 Limón Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1057 Limón Assembly Third Reading, 2019-05-24: yea (tally 43–19); census gate: none.",
+      "subjects": [
+        "Lets the state demand extra financial security from well operators based on risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1057-2019.chaptered.txt",
+          "sha256": "7bc1a55a090d838e82a5b64bb03014ce27e32579c0235f9484bd71353a632e5d"
+        }
+      }
+    },
+    {
+      "id": "cdb5f653167068cd686ed67874d8571f0fc29aa5403c97a85c67b0a267e0ae67",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1057",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1057-2019",
+      "act": "yea",
+      "motion": "AB 1057 Limón Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1057 Limón Concurrence in Senate Amendments, 2019-09-11: yea (tally 55–13); census gate: none.",
+      "subjects": [
+        "Lets the state demand extra financial security from well operators based on risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1057-2019.chaptered.txt",
+          "sha256": "7bc1a55a090d838e82a5b64bb03014ce27e32579c0235f9484bd71353a632e5d"
+        }
+      }
+    },
+    {
+      "id": "80b8ac5645fba5f94ec1b70b124f162244cc79be994a49a48fdc592c1b70a885",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1440",
+      "date": "2019-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1440-2019",
+      "act": "yea",
+      "motion": "AB 1440 Levine Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1440 Levine Assembly Third Reading, 2019-05-30: yea (tally 48–21); census gate: none.",
+      "subjects": [
+        "replaces the regulator's duty to encourage oil and gas development with a duty of wise oversight"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1440-2019.enrolled.txt",
+          "sha256": "8032a3799e9d518ba6d7e1bd37f4443f066f16f7403a375867ef38d589c087d5"
+        }
+      }
+    },
+    {
+      "id": "5ecf74a8f1cfe86e8c1d02f033ac7d664acfcb138fa9756a8e1a9c5c556a54f3",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1440",
+      "date": "2019-09-05",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1440-2019",
+      "act": "yea",
+      "motion": "AB 1440 Levine Concurrence Vote: Final Form",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1440 Levine Concurrence Vote: Final Form, 2019-09-05: yea (tally 47–20); census gate: none.",
+      "subjects": [
+        "replaces the regulator's duty to encourage oil and gas development with a duty of wise oversight"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1440-2019.enrolled.txt",
+          "sha256": "8032a3799e9d518ba6d7e1bd37f4443f066f16f7403a375867ef38d589c087d5"
+        }
+      }
+    },
+    {
+      "id": "8ca77e513332cedaec488e955a8db070f86a4884906f1c397d21aa9890b87e30",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "yea",
+      "motion": "AB 342 Muratsuchi Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 342 Muratsuchi Assembly Third Reading, 2019-05-22: yea (tally 51–19); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "fe7cd06ca9bd1fe5e5e62ee3dc54e218420e49de4567c7750cca43a16ed9f648",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "yea",
+      "motion": "AB 342 Muratsuchi Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 342 Muratsuchi Concurrence in Senate Amendments, 2019-09-09: yea (tally 59–19); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "7248ba5319bfff548a263b0468de38381cdde61bf926a03603115ef277d17179",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB345",
+      "date": "2020-01-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-345-2019",
+      "act": "yea",
+      "motion": "AB 345 Muratsuchi Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "CA House, AB 345 Muratsuchi Assembly Third Reading, 2020-01-27: yea (tally 42–30); census gate: multi-subject.",
+      "subjects": [
+        "Requires regulations setting a minimum distance between oil and gas operations and homes, playgrounds and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-345-2019.amended-senate.txt",
+          "sha256": "5a3688c0644b47b323ccdaebdc2036de33c0e4ebb354f8154876ad3216195555"
+        }
+      }
+    },
+    {
+      "id": "89c8b6d463ccc4eef59c1429add07ec3d393d5f73d8365cac816252b93051947",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of CA-AJR-29-2017 (LegiScan sponsor list): Oil and gas: offshore drilling: operations: leases..",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "031c6ba3109156f7adf764cc99146130886ed4173e16174f4e3425da2b59baaf",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "SB 320 Leyva Senate Third Reading By CARRILLO",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 320 Leyva Senate Third Reading By CARRILLO, 2018-08-29: yea (tally 52–25); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5af090d02a3af4ef1b7d20a70a178dd062ef23af0a7dc72b7a4e023293ccb77",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/192963/20210920135240540_19-1392%20Amicus%20Brief.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "But this Court has long adhered to a bright-line constitutional rule that States may not ban abortions before the point of viability.",
+      "act": "signed",
+      "motion": "Brief of California and other states supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Named as attorney general in the signature block. The brief calls viability the \"proper dividing line\" and asks the Court to keep it.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c580557109cfab021d63182e8e2e0bdd94f50848e896bdec414818ac08105e0c",
+      "kind": "record",
+      "url": "https://portal.ct.gov/-/media/AG/Press_Releases/2022/Pelosi-Schumer-Ltr-Re-Dobbs-6922.pdf",
+      "date": "2022-06-09",
+      "date_precision": "day",
+      "passage": "We are grateful for your efforts to codify Roe through the Women’s Health Protection Act, and remain steadfast in our support for its passage, regardless of the final decision in Dobbs v. Jackson Women’s Health.",
+      "act": "signed",
+      "motion": "Letter of 19 attorneys general to the leaders of Congress on the Women's Health Protection Act, June 9, 2022",
+      "note": "Signed by name. The bill protects abortion before viability, and after viability only for the patient's life or health.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "785fb437b62e64231670ebcc9b3904113280dfa0b40acfc4deeba1c019418c72",
+      "kind": "record",
+      "url": "https://oag.maryland.gov/News/Documents/pdfs/061625_Comments.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "we urge you to exclude all portions of the Atlantic and Pacific OCS Planning Areas from the forthcoming Draft Proposed Program.",
+      "act": "signed",
+      "motion": "Letter of ten attorneys general on the 11th National Outer Continental Shelf Oil and Gas Leasing Program (90 Fed. Reg. 17972)",
+      "note": "Signed as attorney general, one of ten named signers. It answers the federal ocean energy bureau's request for information.",
+      "subjects": [
+        "keeping the Atlantic and Pacific coasts out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c15d099d023d47e5a04d1ce71d666634845710495632c33f01e623abe3a7daf6",
+          "sha256": "c15d099d023d47e5a04d1ce71d666634845710495632c33f01e623abe3a7daf6"
+        }
+      }
+    },
+    {
+      "id": "508a276b5662bcb779323d46afff55fe99085e8ea1b416b3897e16c88a6e8e02",
+      "kind": "own-words",
+      "url": "https://www.oag.ca.gov/news/press-releases/illegal-book-bans-attorney-general-bonta-governor-newsom-and-state",
+      "date": "2023-06-01",
+      "date_precision": "day",
+      "passage": "“In the first half of this school year alone, 1,477 books were banned nationally, with teachers and librarians threatened with prison time for shelving the wrong book,” said Governor Newsom, Attorney General Bonta, and Superintendent Thurmond . “As state leaders elected to represent the values of all Californians, we offer our response in one shared voice: Access to books — including books that reflect the diverse experiences and perspectives of Californians, and especially, those that may challenge us to grapple with uncomfortable truths — is a profound freedom we all must protect and cultivate.”",
+      "note": "California Attorney General press release on a joint letter to school officials cautioning against book bans, as Attorney General.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:04:13.201Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3b5c399d3d5856cbb8bc73ec492516b9d6ecef542c46badfce33e8c4cd7cbdc9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB562",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-562-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 562 (2017): The Healthy California Act.",
+      "subjects": [
+        "create Healthy California, a state program giving all residents health coverage paid through a single public system, once money is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46571b55358ce8416911c5e1c22a3500de91c7cbef921f41d87b72d3cbb350f9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
+      "date": "2018-08-16",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-910-2017",
+      "act": "yea",
+      "motion": "SB 910 Hernandez Senate Third Reading By WOOD",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 910 Hernandez Senate Third Reading By WOOD, 2018-08-16: yea (tally 51–21).",
+      "subjects": [
+        "ban insurers from selling short-term health insurance policies in the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8573591039bab2b368c8f6d407c501bdaefd847fd8a05e9e6a835c685f83b04",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB414",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-414-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 414 (2019): Health care coverage: minimum essential coverage.",
+      "subjects": [
+        "require a yearly state tax agency report on the requirement to have health coverage, its penalty and state subsidies"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82a8be7e328865b448fa36fa9e461dd29e8828ccbb7b9a604f13f26c6aadd9af",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB414",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-414-2019",
+      "act": "yea",
+      "motion": "AB 414 Bonta Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 414 Bonta Assembly Third Reading, 2019-05-29: yea (tally 55–18).",
+      "subjects": [
+        "require a yearly state tax agency report on the requirement to have health coverage, its penalty and state subsidies"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42444ffc013e1c79b39ae2c4ad822b7b3ef840dee7511442fff9a1bb38e5efee",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB414",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-414-2019",
+      "act": "yea",
+      "motion": "AB 414 Bonta Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CA House, AB 414 Bonta Concurrence in Senate Amendments, 2019-09-12: yea (tally 71–0).",
+      "subjects": [
+        "require a yearly state tax agency report on the requirement to have health coverage, its penalty and state subsidies"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "531024e54d1dd8f08a510b54c3c087a8baea0b71c1da1b464fb1b714c503a4f5",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320141AB2",
+      "date": "2013-02-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2-S1-2013",
+      "act": "yea",
+      "motion": "AB 2 PAN Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2 PAN Assembly Third Reading, 2013-02-28: yea (tally 53–25).",
+      "subjects": [
+        "require insurers to sell all their individual market health plans to every applicant and their dependents during set enrollment periods"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89a207c5a9150da5ba2b14eae03dab895fadf44fe77f332e0722f4ab45280b93",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320141AB2",
+      "date": "2013-04-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2-S1-2013",
+      "act": "yea",
+      "motion": "AB 2 PAN Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2 PAN Concurrence in Senate Amendments, 2013-04-29: yea (tally 52–25).",
+      "subjects": [
+        "require insurers to sell all their individual market health plans to every applicant and their dependents during set enrollment periods"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1bde06c31a4f5f56fb354b9ccc319713a95061d6f23eec1832e64c99a5a48263",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2565",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2565-2017",
+      "act": "yea",
+      "motion": "AB 2565 CHIU Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2565 CHIU Assembly Third Reading, 2018-05-30: yea (tally 59–15).",
+      "subjects": [
+        "require the state marketplace to help pay premiums for enrollees who qualify for federal premium tax credits, if the budget funds it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ddb62bebf1036d71fb01af10dcc6a7b13cf3107c9e0c4c15c6ecb0e4754eab3",
+      "kind": "record",
+      "url": "https://ag.ny.gov/sites/default/files/letters/state-attorneys-general-letter-to-congress-on-affordable-care-act-letters-2025.pdf",
+      "date": "2025-12-08",
+      "date_precision": "day",
+      "passage": "Such a proposal should be soundly and swiftly rejected by our elected representatives as a brazen attempt to stymie extension of the tax credits",
+      "act": "signed",
+      "motion": "Letter of attorneys general to the leaders of Congress against abortion limits on marketplace health plans",
+      "note": "Signed as attorney general, one of 21. The letter asks Congress to reject a ban on abortion coverage in marketplace health plans as a condition for extending the premium tax credits. Its request is about what plans may cover; it speaks well of the credits but does not itself ask for them.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6f94e77a05c796d510ff4acef9085b2fc819cdfc420b52af977ae74c87a20df",
+          "sha256": "c6f94e77a05c796d510ff4acef9085b2fc819cdfc420b52af977ae74c87a20df"
+        }
+      }
+    },
+    {
+      "id": "dcab9c2b87bdebd8ba6f4bcaf3f881a909a9ba1109f9d2b069ab4394cf0434cf",
+      "kind": "own-words",
+      "url": "https://robbonta.com/about/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "He’s delivered real results to keep people safe, and to protect basic rights like access to reproductive health care and the freedom to marry.",
+      "note": "Calls freedom to marry a basic right",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 39",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1721,6 +2743,94 @@
       "found": 7,
       "at": "2026-10-28T16:09:20.226Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rob Bonta \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rob Bonta December 2020 Texas lawsuit Supreme Court election Biden statement",
+        "search: Rob Bonta 2020 election stolen OR lie attorney general interview",
+        "opened: https://www.npr.org/transcripts/nx-s1-5850269 (timeout)",
+        "opened: https://laist.com/news/californias-attorney-general-refutes-trumps-baseless-claim-of-election-fraud",
+        "opened: https://www.wunc.org/2026-06-09/californias-attorney-general-refutes-trumps-baseless-claim-of-election-fraud",
+        "opened: https://www.yahoo.com/news/articles/trump-trying-subvert-californias-nov-211514385.html (no direct 2020 quote)",
+        "opened: https://oag.ca.gov/node/543424",
+        "opened (unreadable PDF): https://www.padilla.senate.gov/wp-content/uploads/AG-Remarks-Election-DC-3.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Rob Bonta\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Rob Bonta\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Rob Bonta\" voter ID would support instead sworn statement utility bill interview",
+        "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-urges-us-senate-reject-save-america-act",
+        "https://oag.ca.gov/news/press-releases/attorney-general-bonta-joins-coalition-opposing-federal-legislation-would-create",
+        "https://www.oag.ca.gov/news/press-releases/ag-bonta-leads-multistate-coalition-opposing-citizenship-requirement",
+        "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-secretary-state-weber-warn-city-huntington-beach-proposed",
+        "https://www.sos.ca.gov/administration/news-releases-and-advisories/2024-news-releases-and-advisories/secretary-state-shirley-n-weber-phd-and-attorney-general-rob-bonta-file-lawsuit-challenge-voter-id-law",
+        "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-appellate-decision-striking-down-huntington-beach",
+        "https://www.nationalreview.com/2026/07/california-attorney-general-sabotages-voter-id-proposal/amp/",
+        "https://www.kalw.org/bay-area-news/2026-07-26/ag-bonta-responds-to-allegations-of-rigging-prop-39-language"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rob Bonta\" California Attorney General oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rob Bonta\" California attorney general asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Rob Bonta\" California Attorney General candidate questionnaire library book bans: finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

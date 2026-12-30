@@ -1067,6 +1067,681 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "4220d8badd9c706166150480b4cd53093f160bb5a1d04e4ce643bc16e7a079e2",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2018-01-31",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "yea",
+      "motion": "House pass_300",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House pass_300, 2018-01-31: yea (tally 85–12); census gate: none.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "597ec27b4d297a33b9447daa626dede2386a17bc5c8f75e41dccba30a9d065d2",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2018-06-07",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "yea",
+      "motion": "House msg_507",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House msg_507, 2018-06-07: yea (tally 73–13); census gate: none.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "87b855834f0ad7d3f1f5bfefd702c9223478c2edd8587a954fe0c87e404489a3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-12-07",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "Senate Pass",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH Senate, Senate Pass, 2022-12-07: yea (tally 22–7); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "2fae6c06a452a7bd9a941af7a9ce6bb904967c1f7f97692f2299481ef2f7e5dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "Senate Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH Senate, Senate Passed, 2025-11-19: yea (tally 25–8); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "62cc04da8c31fc2047faa4927f1efe505d242d18ff6b70d6dd03ddb97def133b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "Senate Concurred in House amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Concurred in House amendments, 2026-06-10: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "2efff8f9657d05a41c9b5f7c20d6aa3cb86693ff2a8ee75598575a2e43f3f907",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sr121",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "OH-SR-121-2023",
+      "act": "yea",
+      "motion": "Senate Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Adopted, 2024-04-24: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "praises natural gas and its industry and urges investment in gas infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-121-2023.introduced.txt",
+          "sha256": "be2c9900e7fa39122205211cdb39f5851c5f5f85520f0ed16d30273c9e572572"
+        }
+      }
+    },
+    {
+      "id": "14b22be96e25c329b37fdf578b2d1c756719a3cfc118a99000d6dff46f8d47ae",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SR-176",
+      "date": "2021-09-15",
+      "date_precision": "day",
+      "instrument_id": "OH-SR-176-2021",
+      "act": "yea",
+      "motion": "Senate Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH Senate, Senate Adopted, 2021-09-15: yea (tally 25–5); census gate: none.",
+      "subjects": [
+        "Urges Congress to oppose higher taxes and punitive measures on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-176-2021.enrolled.txt",
+          "sha256": "028378319233e3195033b8dac9946e368e7ad8314e358ad332328a0171134a9e"
+        }
+      }
+    },
+    {
+      "id": "699dd0742d0b4b56b8c208d4937cf37a45f23f5143378bf2c531af03e0f703dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-430-2017 (Open States sponsor list): HB430 (132st Legislature (2017-2018)): Expand sales tax exemption for oil and gas production property.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "da623318ea8ef95ac5f026006e275f6df96f029a763cfe14fdf2944e8450fcf1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-507-2021 (Open States sponsor list): HB507 (134th Legislature (2021-2022)): Revise number of poultry chicks that may be sold in lots.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "652d40e2fa72a4609592ddd5bfe52b7dbcb215c42009e3e89eb684ae17c2c56a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-219-2025 (Open States sponsor list): SB219 (136th Legislature (2025-2026)): Revise the law governing oil and gas wells.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "64550b387a1c24be519b7c54e3caf29cb95653b592c4d1c502249123465131fb",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sr121",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-121-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SR-121-2023 (Open States sponsor list): SR121 (135th Legislature (2023-2024)): Urge continued investment in natural gas infrastructure.",
+      "subjects": [
+        "praises natural gas and its industry and urges investment in gas infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-121-2023.introduced.txt",
+          "sha256": "be2c9900e7fa39122205211cdb39f5851c5f5f85520f0ed16d30273c9e572572"
+        }
+      }
+    },
+    {
+      "id": "500d72795285732e36f501c6a39b09541360d6b1609a411cac18e68c15250412",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "yea",
+      "motion": "House passage of substitute bill (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House passage of substitute bill (final House vote), 2019-04-10: yea (tally 56–40); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9848389476ae6ebccaf338d8342a08d3c839617bb6b103d6f47d78cae09c81a3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-17: yea (tally 54–30); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bea681a7adcdcda2f6902e0f1d3724dea14584951f61878d539b762ecc595a8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-03: yea (tally 60–36); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89ffbbcb97a2818c332a7c633e52be5f521936e016bd8385f6b2d34c96c38d27",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-258",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-258-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-258-2017 (Open States sponsor list): Prohibit abortion if unborn has detectable heartbeat.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-258-2017/OH-HB-258-2017.introduced.txt",
+          "sha256": "43c644c2c41551365611862a55e903202b08f017d6cc47119e7a1da4e811e6a3"
+        }
+      }
+    },
+    {
+      "id": "fd0a3ceb3a5998c40ea0b39cf1c2619608658db10640ed126347ec1c75162f57",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-HB-413",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-413-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-413-2019 (Open States sponsor list): Define offenses: aggravated abortion murder and abortion murder.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-413-2019/OH-HB-413-2019.introduced.txt",
+          "sha256": "c412b8cbbce924a8f7701d7daf322784c49c39984d715f2a06567e1a07aa9068"
+        }
+      }
+    },
+    {
+      "id": "3307b3665bdeaf930b847a86427c50bca16e9ce66c475b5e71fc117b4cf02f59",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-HB-538",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-538-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-538-2019 (Open States sponsor list): Prohibit abortions based upon condition precedent.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-538-2019/OH-HB-538-2019.introduced.txt",
+          "sha256": "2fab6fde829b95de8700b249486c56b3fbb815411d6ab41f0c11f9299e7a903b"
+        }
+      }
+    },
+    {
+      "id": "9e0f531ec5175f1dae214942c234b93e23e350b00e3800bb0b14cb80720e4b1e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-HB-68",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-68-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-68-2019 (Open States sponsor list): Prohibit abortion if detectable heartbeat.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-68-2019/OH-HB-68-2019.introduced.txt",
+          "sha256": "48c185ca6e55ea52320ac8f07ba08d443b2f124588366c1461bbce4a426e3108"
+        }
+      }
+    },
+    {
+      "id": "b94c56304d2b02ed5b569b481b187f32ccc4b81befd3ae1537570561cde29488",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SB-123",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-123-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-123-2021 (Open States sponsor list): Enact the Human Life Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-SB-123-2021/OH-SB-123-2021.introduced.txt",
+          "sha256": "0abac0e3a58a1b213935c92c2a7f86b9dca369d641fecac433786e9d722bf356"
+        }
+      }
+    },
+    {
+      "id": "ad2288433ec3cac13dba4c8befe0bae4df82827ecf5cc4016e4f3f771d75f76d",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-23-2019 (Open States sponsor list): SB 23 (Sub. S.B. 23, Human Rights and Heartbeat Protection Act) (2019-20 (133rd General Assembly)) — Bans abortion once a fetal heartbeat is detected, felony of the fifth degree, with a medical-procedure exception; no rape or incest exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "827d4492de5cc9e5ac1d74003810652cd3731e149b37a085396be6bdbfa9ec99",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-27-2019 (Open States sponsor list): Regards disposition of fetal remains from surgical abortion.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9d08fcd4fca3cb9515909802d9d54176f30617a7fdd934b2322aa0fc65ebcb64",
+      "kind": "record",
+      "url": "http://www.rationalohio.com/2020/12/14/ohio-representatives-who-signed-on-to-overturn-election/",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "We have seen irregularities in the vote count, unexplained statistical anomalies, as well as grave allegations of irregularities and misconduct in the swing states of Wisconsin, Michigan, Georgia and Pennsylvania.",
+      "act": "signed",
+      "motion": "Signed: letter of Ohio House members to the state's Attorney General, December 10, 2020",
+      "note": "Letter of 42 members of the Ohio House to the state's Attorney General, asking the state to join the Texas lawsuit. This page lists every signer in text and shows the letter itself as pictures; the passage was read from the pictures. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.626Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e21e53ec8922ad063b08ca8e7c7e6f4dfd66a51400f5f6b046ad9c7285b205c4",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/sr273/00_IN/pdf/",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "commend the state of Texas for the state's policies and actions to secure the national border",
+      "act": "sponsor",
+      "motion": "Ohio Senate Resolution 273 (2024), which praised Texas for its \"policies and actions to secure the national border\"",
+      "note": "ACT: sponsor of Ohio Senate Resolution 273 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8620aa3ae481e6d47807615752f1b68b739545f6d47fe59894da4c777912e81c",
+      "kind": "own-words",
+      "url": "https://www.senate.state.oh.us/members/mark-romanchuk/news/romanchuk-praises-modern-energy-policy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Senate Bill 2 also establishes Priority Investment Areas (PIA’s) for new power generation projects. This is key to revitalizing brownfields and decommissioned coal power plant sites for new generation projects.",
+      "note": "Ohio Senate site, Romanchuk news page 'Romanchuk Praises Modern Energy Policy', on Senate Bill 2 and decommissioned coal plant sites, as senator.",
+      "subjects": [
+        "coal plant sites",
+        "energy policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7cdbad2cd05a7bd0258a3456c1afeeb0055b24b3d510780bd79bea201eb3c935",
+          "sha256": "7cdbad2cd05a7bd0258a3456c1afeeb0055b24b3d510780bd79bea201eb3c935"
+        }
+      }
+    },
+    {
+      "id": "532fa0dd966197cf2e4aaf3b636f83db2e69f0e991ffff7297343f7ef12559dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/sb139",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-139-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 139 (2021): Regards multiple employer welfare arrangements",
+      "subjects": [
+        "drop the rule that a group must exist for five years before it can run a shared health plan for employers, if it has a real purpose besides "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c17d31e83cae7afb4188410ea82955f7861df57419181117d5dfd27ac42cb8f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-129-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 129 (2025): Authorize tax credit for employer group health plan premiums",
+      "subjects": [
+        "give employers a state tax credit for a small part of what they pay for group health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1108,6 +1783,80 @@
       "found": 8,
       "at": "2026-11-06T16:28:34.673Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mark Romanchuk\" Ohio state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://www.rationalohio.com/2020/12/14/ohio-representatives-who-signed-on-to-overturn-election/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.626Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Romanchuk\" Ohio state senator oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Romanchuk\" Ohio state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/3897/race/20940/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3897/race/8430/election/766 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3897/race/2826/election/478 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3897/race/2826/election/400 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/3897/race/8430/election/672 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

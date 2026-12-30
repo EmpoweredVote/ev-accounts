@@ -1,0 +1,276 @@
+{
+  "politician_id": "168705cc-2899-4432-b062-cb8583ac99e6",
+  "findings": [
+    {
+      "id": "5b54a06320f3a19d75d89c6875cfa2edb113b6d35bdecb6ada22219092a718ed",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4923/Overview",
+      "date": "2017-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-124-2017",
+      "act": "yea",
+      "motion": "floor vote, NV House",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "NV Assembly, House Assembly final passage (3rd Reprint) passed, 2017-06-03: yea (tally 28–9). As a member of the Nevada Assembly: yea on NV-SB-124-2017, 2017-06-03. SB124 (2017 Regular): Revises provisions concerning the ownership, possession and control of firearms by certain persons. (BDR 3-307) Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "78b2ee6d5d18126dd13bc1e659224fb668717688b881f3493912739d80b76214",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=314",
+      "date": "2017-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-159-2017",
+      "act": "yea",
+      "motion": "AssemblyAssembly Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NV House, AssemblyAssembly Final Passage, 2017-05-26: yea (tally 26–15); census gate: none.",
+      "subjects": [
+        "Bans fracking statewide, while permits already issued stay valid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:16:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NV-AB-159-2017.introduced.txt",
+          "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
+        }
+      }
+    },
+    {
+      "id": "d2e1cf67774a095277452ea8997028c2555e77820f140f22caa62e842ac527fd",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 374 (2017): Requires the Department of Health and Human Services, if authorized by federal law, to establish a health care plan within Medicaid for purchase by persons who ",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "236e6dc707d01be5160df4f559e097dafd01be916906a27317aa3fd7baa77590",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-05-30: yea (tally 27–13).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "58072a801214a7367763f64ad8e90541782dc2021da5f3392de41c98432a111c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AJR 9 (2017): Urges Congress not to repeal the Patient Protection and Affordable Care Act or its most important provisions. (BDR R-1084)",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "bf2cbdd2ba6207009b0325a684da990f4369b2140aac2aa71d463ee9efb9d62f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-04-25: yea (tally 27–15).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "7dfe8df2861e216272fee677503f290f61369593bc50777de72adf19c2a7907b",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=216",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-2-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AJR 2 (2017): Proposes to amend the Nevada Constitution to require the recognition of all marriages regardless of gender. (BDR C-690)",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Nevada constitution with a duty to recognize marriages and issue marriag"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Las Vegas Nevada city council OR mayor Berkley \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Olivia Diaz\" Las Vegas Nevada asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Olivia Diaz\" Las Vegas Nevada guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Olivia Diaz\" Las Vegas Council Member Nevada campaign website issues abortion life reproductive rights; \"Olivia Diaz\" Las Vegas Council Member Nevada candidate questionnaire voter guide answers abortion exceptions weeks; \"Olivia Diaz\" Las Vegas Council Member Nevada abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Olivia Diaz City of Las Vegas Nevada 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 1 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:50:29.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Olivia Diaz\" Las Vegas Nevada oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Olivia Diaz\" Las Vegas Nevada candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    }
+  ]
+}

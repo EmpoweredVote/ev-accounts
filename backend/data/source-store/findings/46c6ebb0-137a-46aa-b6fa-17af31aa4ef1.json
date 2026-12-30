@@ -361,7 +361,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T20:57:10.127Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/338be0761c537a92410da812873a3a168e820cd9b9584a724e07f0a193599002",
+          "sha256": "338be0761c537a92410da812873a3a168e820cd9b9584a724e07f0a193599002"
+        }
       }
     },
     {
@@ -467,7 +471,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T20:57:10.127Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/170999083abef592e61dd18523a34b93c0de20f85f1bfd5251bc69947e319b74",
+          "sha256": "170999083abef592e61dd18523a34b93c0de20f85f1bfd5251bc69947e319b74"
+        }
       }
     },
     {
@@ -532,6 +540,726 @@
         "fetched_at": "2026-10-30T20:57:10.127Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ec5cad22830e463e1e062535f729507c29516dcbc90f1b644089770ab37b1e3b",
+      "kind": "record",
+      "url": "https://augustafreepress.com/news/rep-spanberger-introduces-amendment-to-protect-virginia-from-offshore-drilling/",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Amendment to the Strategic Production Response Act to block new oil and gas leasing off the coast of Virginia",
+      "note": "As a U.S. Representative she introduced an amendment to the Strategic Production Response Act that would block new oil and gas leasing in any tract off Virginia's coast. A news story reports it; the date is the story's publication date.",
+      "subjects": [
+        "offshore drilling",
+        "no new oil and gas leases off Virginia coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:16.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8873d0c3510b8f5b1ffd9257bd382a130bc506e1a051b910d051eeb0ce6f353b",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/va-journalists-forum-spanberger-talks-102434149.html",
+      "date": "2025-12-01",
+      "date_precision": "month",
+      "passage": "We will continue to need a mix of energy generation into the future.",
+      "note": "At a press association forum as governor-elect, quoted in a news story, she said a mix of energy generation will still be needed. Nothing on drilling or mining itself; saved because nothing closer was found. Date is approximate (month).",
+      "subjects": [
+        "energy mix",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:16.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "09dd0de5e96af66615ebb2e2a5283917d5b6f5d8089be7d0d1db4d98e02214d7",
+      "kind": "own-words",
+      "url": "https://abigailspanberger.com/wp-content/uploads/2025/06/Spanberger_EnergyAffordabilityPlan_L4.pdf",
+      "date": "2025-06-01",
+      "date_precision": "month",
+      "passage": "Expand and incentivize the development and deployment of solar energy projects in commonsense locations such as abandoned mine sites, former industrial sites, rooftops, and parking lots, and locations where the reduction in energy costs would have an impact on the local community, such as schools and public buildings.",
+      "note": "Campaign energy plan: puts solar on abandoned mine sites. Says nothing about new or existing drilling or mining; saved as the closest campaign-page text.",
+      "subjects": [
+        "solar on abandoned mine sites",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:16.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.269Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "499fee69d4cb1e9d21b319181946e58b378e6ab86a35ef8f60161ff8b7687f31",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/spanberger-we-cannot-and-should-not-move-on-from-the-events-of-jan-6/",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "In those moments, there is no question that we witnessed firsthand a violent attempt to undermine a free and fair election — not on foreign shores, but in the U.S. Capitol Building.",
+      "note": "Spanberger, in her own opinion piece. Spanberger, then a U.S. Representative, in an opinion column on Jan. 6, 2022 published by Augusta Free Press. The column does not name the 2020 election or say who won; it calls Jan. 6 an attempt to undermine a free and fair election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5ffdba9b3adc5555630e0abe3046ea395e89db16deb1337467440e96d21e3b29",
+          "sha256": "5ffdba9b3adc5555630e0abe3046ea395e89db16deb1337467440e96d21e3b29"
+        }
+      }
+    },
+    {
+      "id": "684127e485509aeac7485ae5edf196a28a4cab8cc990c1c3e1b42089699096f9",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/spanberger-we-cannot-and-should-not-move-on-from-the-events-of-jan-6/",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "The events of that day are a warning about what can happen to the threads of our democracy when American lawmakers — including former President Donald Trump — choose to traffic in dangerous conspiracy theories.",
+      "note": "Spanberger, in her own opinion piece. Spanberger, then a U.S. Representative, in an opinion column on Jan. 6, 2022 published by Augusta Free Press. The column does not name the 2020 election or say who won; it calls Jan. 6 an attempt to undermine a free and fair election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5ffdba9b3adc5555630e0abe3046ea395e89db16deb1337467440e96d21e3b29",
+          "sha256": "5ffdba9b3adc5555630e0abe3046ea395e89db16deb1337467440e96d21e3b29"
+        }
+      }
+    },
+    {
+      "id": "3c9ab95026535d1c3446d18d6461921eec1c49c5ceed741e584961c047e141ab",
+      "kind": "own-words",
+      "url": "https://www.wamc.org/2021-01-13/democratic-congresswoman-on-move-to-impeach-trump-again",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "KELLY: It's the numbers, though, as you said, 10 Republicans who voted to impeach, 197 who voted no.SPANBERGER: That's right.KELLY: Yeah.SPANBERGER: You know, and frankly, that wasn't surprising because we saw more than 140 vote to try and actually undermine the validity and - of the elections with their efforts either in support of lawsuits or to actually try and discount the electoral votes sent to the United States Congress by Pennsylvania and Arizona. So there are already so many members whose allegiance and fidelity to this president has already caused them to take steps beyond those that I think would be reasonable to most people as it relates to honoring the oath of office that we have taken.",
+      "note": "Spanberger, answering interviewer Kelly. Clipped fragment of her NPR interview answer of Jan. 13, 2021 (host Mary Louise Kelly, on the impeachment vote); she describes more than 140 House members' votes or lawsuit support as an effort to undermine the validity of the elections and discount electoral votes from Pennsylvania and Arizona. Only a fragment was available.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.055Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/70e6422dae468cb53842b3cd7a649ac76bddfbdefc4375d8b1a80d6c9f89e1ae",
+          "sha256": "70e6422dae468cb53842b3cd7a649ac76bddfbdefc4375d8b1a80d6c9f89e1ae"
+        }
+      }
+    },
+    {
+      "id": "80d58ea310d3a336e3ba46c0d3137d4391082ddd884ac1aaad08eba643371558",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2870",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2870-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-02",
+      "note": "co sponsor of US-HR-2870-2023 (cosponsor 2023-10-02): HR 2870 (118th Congress): Raise the Age Act of 2023.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2870-2023.introduced.txt",
+          "sha256": "a0aee4013315b854be3e0e6ff62c2499e13de08154e097f441067731e20dd601"
+        }
+      }
+    },
+    {
+      "id": "bdd3e9ea8991685b6ec15446dd2a39e438b09d8537ab2482cca1d300454caf91",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/625",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-625-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-03",
+      "note": "co sponsor of US-HR-625-2023 (cosponsor 2023-04-03): HR 625 (118th Congress): Keep Americans Safe Act.",
+      "subjects": [
+        "ban on magazines over 15 rounds, existing ones kept",
+        "serial numbers on new magazines",
+        "federal grants may pay for magazine buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-10-31T00:23:59.657689Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-625-2023.htm",
+          "sha256": "837aa4a98bb8c6552ee59f25e22fa2bcd653656d77c46b4d2a9748250faaa295"
+        }
+      }
+    },
+    {
+      "id": "6c598c613c7284091f090c0b44d4ba3e5fab6de88632249645b4e0df460fbaac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/698",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-698-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-HR-698-2023 (cosponsor 2023-02-01): HR 698 (118th Congress): Assault Weapons Ban of 2023.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-10-31T00:23:59.657689Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-698-2023.htm",
+          "sha256": "e8e3045c550b38b0e296d1456d24f02de012c8a9d7ac42fbf88e42bfe29222d6"
+        }
+      }
+    },
+    {
+      "id": "5de18474d39a071cc1c1132295231d9ceae965eac154867643e2cec46a6fdd02",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/715",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-715-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-HR-715-2023 (cosponsor 2023-02-01): HR 715 (118th Congress): Bipartisan Background Checks Act of 2023.",
+      "subjects": [
+        "background check required for private firearm sales and transfers",
+        "family, emergency, range and hunting transfer exceptions",
+        "dealer notice and certification form"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-10-31T00:23:59.657689Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-715-2023.htm",
+          "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
+        }
+      }
+    },
+    {
+      "id": "3f26701addebacc4ab921472cc393c46146e159e111950b02b1a33e9657b50a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8907",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8907-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-28",
+      "note": "co sponsor of US-HR-8907-2024 (cosponsor 2024-06-28): HR 8907 (118th Congress): Virginia Plan to Reduce Gun Violence Act of 2024.",
+      "subjects": [
+        "background checks on private transfers",
+        "one handgun a month",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8907-2024.introduced.txt",
+          "sha256": "1e110d2ca18103f5f96ddbc1dd52f086adde1f03891ac4258f43cbf4e36a2b65"
+        }
+      }
+    },
+    {
+      "id": "5e1119543963a60360736538e171a8e5b56ca375354b7bbaa3062c2b1699d2d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: yea (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8225ab6c5378d979098917c4b82c9781034522fd99c80c73b31752f60e3e3aa3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: yea (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b714be66b40f75969b858b6a784a5f9f919e517785c1894542af7111e1dd152",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: yea (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "8e3dc128582acb5ae102201850d21af02f8160bc7ee729fc208fd12adfb1b66c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-3755-2021 (LegiScan sponsor list): H.R. 3755 (Women's Health Protection Act of 2021) (117th Congress, 2021) — Creates a statutory right for providers and patients to provide/receive abortion services, bars pre-viability prohibitions, and bars post-viability prohibitions where life or health is at risk.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9be800aa4f44847738184051100460cd607a6a83bd17257ec2d78cd97cc808f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-8297-2022 (LegiScan sponsor list): H.R. 8297 (Ensuring Access to Abortion Act of 2022; printed short title 'Ensuring Women's Right to Reproductive Freedom Act') (117th Congress, 2022) — Bars State-law interference with interstate travel for, providers of, and movement of FDA-approved drugs for, lawful abortion services; sets no gesta.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "0ad43626e3d520678404a247281d4c26d1ac43793cbaf8996c25d7546232e93a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "nay",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: nay (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "3842cc9e0e4d02a0a0adb34a20c719a1405df289a489ab68895fcff11f8c0d56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-14",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-05-14): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a3f7445048584c4b188f26a51ab2d4d43c7c3c5b48d996e72cc4b13a5125aeaf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/815",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-815-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-14",
+      "note": "co sponsor of US-HR-815-2021 (cosponsor 2021-04-14): HR 815 (117th Congress): Arctic Refuge Protection Act.",
+      "subjects": [
+        "Repeals the Arctic Refuge oil and gas program",
+        "Makes the refuge's coastal plain protected wilderness"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-815-2021.introduced.txt",
+          "sha256": "cd5cdf93e06c6ee0444a4719b5c75fd86119ffe1fdb2e717885447b6f0a4ca23"
+        }
+      }
+    },
+    {
+      "id": "5374a7cb8ffe58881b67b673516b497b36164dcabaeb98d7684aad2ad9f03360",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2019-07-16/html/CREC-2019-07-16-pt1-PgH5858.htm",
+      "date": "2019-07-16",
+      "date_precision": "day",
+      "passage": "if we are to keep Americans safe while also responsibly addressing the situation at the border, we must address the conditions at the core of the instability we are seeing in Central America.",
+      "note": "On the House floor (Congressional Record). On an amendment about trafficking groups.",
+      "subjects": [
+        "causes of migration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Congressional Record search by topic words (border-security step 24)",
+        "fetched_at": "2026-12-27T02:22:51Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d2a88557e07f08e0dd8293e98161b2fdf613b8599f5ad48ef02f69ad11643f26",
+          "sha256": "d2a88557e07f08e0dd8293e98161b2fdf613b8599f5ad48ef02f69ad11643f26"
+        }
+      }
+    },
+    {
+      "id": "2a8997ff49e9282b603184c0fb596bcb32a5cc16807b0b1db41e2c23e40eb50c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bac09593328380adf23e3862973d4529e7dd166ba3b473ee640e60c957f7fda5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1227",
+      "date": "2021-04-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1227-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1227 (2021): Medicare-X Choice Act of 2021",
+      "subjects": [
+        "offer a public health plan, Medicare-X, on the insurance marketplaces"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71d327f385835692cdc87af5fa65ffd45b3012c8af445c024a02f335e40c297c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1994",
+      "date": "2019-05-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1994-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1994 (2019): Setting Every Community Up for Retirement Enhancement Act of 2019",
+      "subjects": [
+        "change many tax and savings rules, one of which would let college savings accounts pay for more school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "711383adceaaf2523955c74bc6565f65beb36e127121f72046291938b5ab8dbb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB612",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-612-2026",
+      "act": "signed",
+      "motion": "signed the bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "Signed HB 612 (2026) into law: Constitutional amendment; marriage between two adult persons, repeal of same-sex marriage prohibition.",
+      "subjects": [
+        "a bill to have voters decide on an amendment that replaces the same-sex marriage ban in the Virginia constitution with a rule that marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3582b3cbbdd1e7c827cad79bf4c8bca8dbf4061a778e439511e5ba90c82d938a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB311",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-311-2026",
+      "act": "signed",
+      "motion": "signed the bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "Signed SB 311 (2026) into law: Constitutional amdmnt. marriage between two adult persons, repeal of same-sex marriage prohibition.",
+      "subjects": [
+        "a bill to have voters decide on an amendment that replaces the same-sex marriage ban in the Virginia constitution with a rule that marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -593,6 +1321,129 @@
       "found": 10,
       "at": "2026-10-30T20:57:10.127Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off Virginia's coast",
+        "no new oil and gas leasing",
+        "fracking",
+        "coal mining",
+        "natural gas in the energy mix",
+        "solar on abandoned mine sites",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned news on her 2023 offshore-leasing amendment, campaign and governor energy-plan coverage; one vote-tracking transcript page was blocked (bot check): https://justfacts.votesmart.org/public-statement/1642940/strategic-production-response-act",
+        "search 2 offshore drilling or oil and gas leasing Virginia: same 2023 amendment coverage, a 2020 multi-member letter on a drilling moratorium (not opened; signed with others), nothing from her as governor on leasing",
+        "search 3 fracking or coal mining: nothing from her on fracking or coal mining; campaign-donation and critic pieces only",
+        "search 4 energy issues: campaign energy affordability plan, news on the 2026 energy plan, governor's office release; nothing on drilling or mining",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: gas-in-the-mix remarks and the 2026 energy plan coverage; plan wording is from a staff official, not her",
+        "search 6 official site only (abigailspanberger.com): no site page returned; the campaign energy plan PDF was read and has nothing on drilling or mining",
+        "campaign site: read https://abigailspanberger.com/wp-content/uploads/2025/06/Spanberger_EnergyAffordabilityPlan_L4.pdf, no drilling or mining content except solar on abandoned mine sites",
+        "governor's office site: only a July 2026 release surfaced in search, not opened for lack of subject match",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: blocked, empty page: https://ballotpedia.org/Abigail_Spanberger",
+        "blocked: https://insideclimatenews.org/news/03082025/virginia-democratic-gubernatorial-candidate-abigail-spanberger/ (403)",
+        "blocked: https://virginiamercury.com/2025/06/12/kilgore-va-house-gop-members-slam-spanbergers-newly-unveiled-energy-plan/ (bot check; read the Yahoo copy instead)",
+        "blocked: https://www.eenews.net/articles/gas-industry-sees-big-opening-after-virginia-election/ (paywall)",
+        "ontheissues.org: lead only, not cited",
+        "Congress.gov amendment page: not reviewed, used a news story on the amendment"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:33:16.651Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.269Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Abigail Spanberger \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Spanberger Biden legitimately 2020 election governor debate Earle-Sears",
+        "search: Spanberger statement January 6 2021 Capitol electoral votes certify Biden",
+        "search: Spanberger asked Did Joe Biden win ... (extended)",
+        "search: Spanberger January 2021 statement vote to certify electoral college results",
+        "opened: https://augustafreepress.com/news/spanberger-we-cannot-and-should-not-move-on-from-the-events-of-jan-6/",
+        "opened: https://augustafreepress.com/news/was-joe-biden-legitimately-elected-yesli-vega-still-cant-say-one-way-or-the-other/",
+        "opened: https://dccc.org/the-case-against-yesli-vega (no Spanberger words)",
+        "opened: https://www.wamc.org/2021-01-13/democratic-congresswoman-on-move-to-impeach-trump-again",
+        "blocked: https://thehill.com/homenews/campaign/3725450-spanberger-beats-back-gop-challenge-in-virginia-bellwether-race/ (403); the mirror digital-release.thehill.com page opened but its Washington Post passage is about her opponent, so not saved",
+        "not found: her own direct statement that Biden won the 2020 election; her Jan. 2021 certification vote statement; 2025 campaign words"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Abigail Spanberger\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Abigail Spanberger\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Abigail Spanberger\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://ontheissues.org/Governor/Abigail_Spanberger_Government_Reform.htm",
+        "https://www.foxnews.com/politics/spanberger-voting-rights-letters-sent-dead-felons-amid-ballot-access-push",
+        "https://gop.com/rapid-response/spanbergers-mask-is-off-and-virginians-see-the-truth",
+        "https://augustafreepress.com/news/democrats-decry-republican-efforts-to-block-vote/",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/may-releases/name-1117882-en.html",
+        "https://my.lwv.org/sites/default/files/lwv_virginia_statement_on_governor_spanbergers_vetoes.pdf",
+        "https://wjla.com/news/elections/election-roll-voter-roll-cleanup-spanberger-youngkin-governor-executive-order-security-electronic-registration-information-certify-ballots-ineligible-state-federal-database-politics"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Abigail Spanberger\" Virginia governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Abigail Spanberger\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Abigail Spanberger\" Virginia Governor candidate questionnaire library book bans: finished",
+        "13 pages listed, 5 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

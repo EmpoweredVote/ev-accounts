@@ -122,6 +122,174 @@
           "sha256": "6b37958358a3f01548ef0d16c386b3caaf5993d5c100f88279ff5b45ad1fe098"
         }
       }
+    },
+    {
+      "id": "65d559b3a7f15f45de78ccf5637805c9649afd6b623c8e92f609d7f97f6e6f18",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4005",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4005-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-14, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4005-2023 (filed 2023-06-14, petitioner list printed on the bill): H 4005 (2023-2024 Massachusetts Regular Session): Ensuring freedom to read in the Commonwealth.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4005-2023.introduced.txt",
+          "sha256": "a88ea758e26d43f853063a5094b229175c4121097d6490fe02a23cf1aac90f7e"
+        }
+      }
+    },
+    {
+      "id": "421e951bc3d62731a46cb3c04412acb2db555c332fd7f4fcf5633d2187dbfc4f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S2447",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2447-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-30, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2447-2023 (filed 2023-06-30, petitioner list printed on the bill): S 2447 (2023-2024 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.250Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-S-2447-2023.introduced.txt",
+          "sha256": "391fccda80574ac552d361d08e8fa9081bb7614c5316e5ff6b11abe080147bb5"
+        }
+      }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S396 (2019). People could register and vote on election day by showing proof of where they live. Photo ID is not required: other proof, such as a utility bill or bank statement, is accepted. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adf0ca2435cbf8d181f260a464ed499f99b82196bc132bab9cc10179821ca195",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: nay (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e72bbdb7bd94bb8895827374b4f83f475cd2a8cde39c32215606aaf38d48a859",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S860.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-860-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 860 (2025): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a7159194161b77db67358ddf31a51255b0422569944ea936396db2a588a26d5",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H2672",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2672-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 2672 (2013): Relative to same-sex marriage equality",
+      "subjects": [
+        "a bill to give a state tax credit to state employees who pay extra federal tax on health benefits for a same-sex spouse"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -196,6 +364,81 @@
       "found": 0,
       "at": "2026-11-01T01:43:06.131Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Massachusetts legislators candidates Joe Biden legitimately won 2020 election",
+        "search: Massachusetts state lawmakers letter resolution lawsuit 2020 presidential election result",
+        "search: Massachusetts voter guide questionnaire legislative candidates 2020 election Biden legitimate",
+        "search: Nick Collins Massachusetts senator \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Nick Collins Massachusetts senator \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:16:35.626Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nick Collins\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nick Collins\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"Nick Collins\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Nick Collins\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 8 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nick Collins\" Massachusetts state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nick Collins\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.foxnews.com/media/massachusetts-democrats-push-new-rules-limit-ability-challenge-explicit-library-books-critics-say.amp (NOT OPENED bars Claude by name)",
+        "blocked: https://www.boston.com/community/books/should-librarians-decide-what-belongs-on-the-shelf/ (NOT OPENED bars Claude by name)",
+        "blocked: https://bookriot.com/massachusetts-legislators-propose-book-ban-bills/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

@@ -1,0 +1,346 @@
+{
+  "politician_id": "6271d360-d3ec-459e-b879-752facf6bda5",
+  "findings": [
+    {
+      "id": "a9d1af6b96802ac1e75cff769c26da291ebf97d5afeead397ed661f03daf4cdc",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (23-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
+    },
+    {
+      "id": "555bdb8900d49c621bf9badc61b7274c4b2d5264f23c1f202dc040366b2f233f",
+      "kind": "own-words",
+      "url": "https://tedforalaska.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In the wake of the Supreme Court’s decision to overturn Roe v. Wade, Ted will fight for Alaskan women’s access to safe, affordable healthcare. Ted believes that all people should have the freedom and privacy to make choices about their bodies and health. The government should not be telling people how to live their lives!",
+      "note": "Campaign site, priority headed \"Protect women’s right to choose\".",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/654eb822f0daf10af62e14102f792bc715819687fd410422044c92166f12d74b",
+          "sha256": "654eb822f0daf10af62e14102f792bc715819687fd410422044c92166f12d74b"
+        }
+      }
+    },
+    {
+      "id": "a42515cd5d38fef272397512bc0ae9b81202a76f882240390555ab8f42a2e91a",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/2022/07/28/qa-with-alaska-house-district-22-candidate-ted-eischeid/",
+      "date": "2022-07-28",
+      "date_precision": "day",
+      "passage": "We have created a voting system that is often confusing and creates barriers to voting. Voter fraud is essentially nonexistent, and some of the requirements placed on voters is actually reducing voter participation. We need a robust study on the barriers that Alaskans face when voting and we should remove those barriers that have no basis.",
+      "note": "Written answer in a survey of the Alaska Beacon, a news site, sent to candidates for the Alaska House in 2022. The question was: \"What, if any, changes does the state need to make to ensure voting is equitable and secure?\" Page read in the browser with Chris on 2026-12-26.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "page opened in the browser with Chris Andrews (2020-election steps 60 and 62)",
+        "fetched_at": "2026-12-27T02:55:33.801Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/8a879c06da59a5bb6ea1a32af38d3833662189de75060b04c4aa6e76c566c80b",
+          "sha256": "8a879c06da59a5bb6ea1a32af38d3833662189de75060b04c4aa6e76c566c80b"
+        }
+      }
+    },
+    {
+      "id": "4a0f3ff99a4b585eb366439d1c382424a03337bb90c4eecbf8544534af7b5e80",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HJR9&Page=00912#0912",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y27 N10 E3 #912",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED Y27 N10 E3 #912, 2025-04-25: yea (tally 27–10).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "e318ecb1294528d285d45acca1cb6792daf402cd0f3112612ac18aa31d963f6b",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HJR9&Page=00927#0927",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED ON RECONSIDERATION Y26 N14 #927",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED ON RECONSIDERATION Y26 N14 #927, 2025-04-28: yea (tally 26–14).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "900f7fc4fc97b9cc7c5802b8ca94e0b02cdd724b5467736d5c09286ba94501cf",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB301",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-301-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 301 (2026): An Act relating to and prohibiting discrimination based on sexual orientation or gender identity or expression.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots",
+        "https://www.akleg.gov/pdf/34/M/HSTA2025-03-251519.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ted Eischeid\" Alaska state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ted Eischeid\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 20 pages listed, 11 opened and read, 9 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ted Eischeid\" Alaska state representative campaign website issues abortion life reproductive rights; \"Ted Eischeid\" Alaska state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ted Eischeid\" Alaska state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ted Eischeid\" Alaska state representative oil gas drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://alaskabeacon.com/voter-guides/contests/alaska-house-district-22/",
+        "blocked: https://ivoterguide.com/candidate/70679/race/27466/election/1416"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ted Eischeid\" Alaska state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/70679/race/34136/election/1493 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70679/race/15037/election/1091 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70679/race/27466/election/1416 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70679/race/15037/election/1255 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70679/race/15037/election/914 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70679/race/15037/election/989 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

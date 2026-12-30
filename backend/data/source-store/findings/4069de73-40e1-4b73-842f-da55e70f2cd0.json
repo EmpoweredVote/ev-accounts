@@ -1,0 +1,95 @@
+{
+  "politician_id": "4069de73-40e1-4b73-842f-da55e70f2cd0",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Georgia mayors council members county officials sheriffs Joe Biden legitimately won 2020",
+        "search: Georgia county commissioners city council resolution letter lawsuit 2020 election result canvass vote",
+        "search: Georgia local candidates voter guide questionnaire 2020 election legitimate Biden",
+        "search: Danielle Forté Columbus Georgia clerk superior court \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Danielle Forté Columbus Georgia \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:47:37.016Z",
+      "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Columbus Georgia voter ID OR proof of citizenship OR SAVE Act council OR mayor Henderson OR sheriff Countryman"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Danielle Forté\" Columbus Georgia asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Danielle Forté\" Columbus Georgia guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Danielle Forté\" Columbus Clerk of Superior Court Georgia campaign website issues abortion life reproductive rights; \"Danielle Forté\" Columbus Clerk of Superior Court Georgia candidate questionnaire voter guide answers abortion exceptions weeks; \"Danielle Forté\" Columbus Clerk of Superior Court Georgia abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 1 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Danielle F. Forté Columbus Georgia clerk of superior court candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 15 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:56:04Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

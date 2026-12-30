@@ -212,6 +212,325 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "e73ed30592ca783cc2c7c9f8fe1e57dc4ed2e81a3a4e2d29d563d1014353b2ef",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/185241/20210729121545528_Amicus%20Brief.pdf",
+      "date": "2021-07-29",
+      "date_precision": "day",
+      "passage": "Once this Court overturns Roe, it should apply rational basis to state laws regulating abortion",
+      "act": "signed",
+      "motion": "Brief of Representative Steve Carra and 320 other state legislators, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name among the signers (Sen Jim Abeler, MN). The list of names was filed as a separate appendix (https://www.supremecourt.gov/DocketPDF/19/19-1392/185241/20210729121520247_Appendix%20A.pdf). It asks the Court to overturn Roe and let state legislatures make abortion policy. It names no point in pregnancy at which abortion should be banned.",
+      "subjects": [
+        "abortion: who decides, states or courts"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "e7aa7d19a3fc9849d8cb640beff648e1aca689bb12412d13b0eed9c0c2d0aed6",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF0936&SessionKey=235",
+      "date": "2011-05-06",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, third reading, passed, 2011-05-06: yea (tally 82–46); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "574fce290b0bdd1aeb7a59de6182b413fbb77e2343b40624caeb1faaaa568087",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF0936&SessionKey=235",
+      "date": "2011-05-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, final passage, 2011-05-19: yea (tally 84–48); census gate: none. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "78eaa0c8adbe9d6d0f5334562f18af5f919d9b5c948b124fbcd53967d24270e6",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20260321025842/https://www.ncelenviro.org/app/uploads/2026/01/11th-National-OCS-DPP-Letter-12226.pdf",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Opposition to New Lease Sales in the Draft Proposed National OCS Oil & Gas Leasing Program from State Legislators",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 133 named in the letter. It opposes the federal plan to offer 1.27 billion acres of ocean for oil and gas leasing.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf",
+          "sha256": "5e069bc4a2b4620a95deb5dcb7c743564f7f8faa4dd68ff9e4e7eb2fe7d03dcf"
+        }
+      }
+    },
+    {
+      "id": "59201bec82f0846284cce880a25d70a41a77fa60bc418ffd06e423d0d2b89f89",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: yea (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d000edc2104b79643fb31aec3a555a3f4521eb4111b7445c0052a2d17274643e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2265&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2265-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 2265 (2023): Commissioner of human services public health emergency transition procedures establishment; continuous medical assistance eligibility for children establishment",
+      "subjects": [
+        "create a state program that lowers out-of-pocket costs for some people who buy silver-level plans on MNsure, the state marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be851eed3c9e92b00727053211f70755ad28ba0e1b6f4bff634383e9ce1ac654",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-15",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "yea",
+      "motion": "Senate Passage of the bill, as amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN Senate, Senate Passage of the bill, as amended, 2017-03-15: yea (tally 37–29).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "86b9ffe9b89811f232676fd3c9ebcd5c4b1e6c74d7709874414c2b30ed2ed114",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3984&ssn=0&y=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3984-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 3984 (2020): Minnesota Health Risk Pool Association Act;  health insurance reform; unified personal health premium account creation; federal waiver; repealer",
+      "subjects": [
+        "let insurers delay coverage of existing health conditions for some people, drop some health plan rules and create a high-risk pool"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "575a81f42fd43f55e225d3721cb828a40ff2fc5a4699cfe00dbd3ef63c10c8d6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0487&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-487-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 487 (2021): Individual health plans offered by health carriers guaranteed issue to residents requirement",
+      "subjects": [
+        "require insurers to accept Minnesota residents for individual health plans, at premiums that ignore their past claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2635292ceb39e31213002cc3532ac60d6d5d3c32526494dcca079cd8e9215122",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0694&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-694-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 694 (2021): Minnesota premium security plan administration by the Minnesota Comprehensive Health Association requirement",
+      "subjects": [
+        "run the state program that pays part of insurers' large claims through the 2022 plan year"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "409896deb763a47ac2e98c4d5c2a0f4ca18aaa906fd1e34ab706f59bf907e307",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=SF1308&SessionKey=235",
+      "date": "2011-05-21",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-1308-2011",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2011-05-21: yea (tally 70–62).",
+      "subjects": [
+        "an amendment to the Minnesota constitution to recognize only marriage between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4d1304268ed08fa2df8ee00ccfc0b2180a7e43b84cd281e5f161569865d6236",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF0006&SessionKey=226",
+      "date": "2005-03-31",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-6-2005",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2005-03-31: yea (tally 77–56).",
+      "subjects": [
+        "an amendment to the Minnesota constitution to recognize only marriage between one man and one woman and to bar any legal equivalent, such as"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -272,6 +591,78 @@
       "found": 0,
       "at": "2026-12-03T23:57:13.416Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jim Abeler\" Minnesota state senator asylum seekers border immigration: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jim Abeler\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Jim Abeler\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Jim Abeler\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jim Abeler Senator Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:25:08.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jim Abeler\" Minnesota state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jim Abeler\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19640/race/12113/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19640/race/2062/election/242 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19640/race/12113/election/801 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

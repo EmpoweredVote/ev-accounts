@@ -517,7 +517,1135 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "44d05eab8897226684145c228344c68007cf38c21b340cf41492e52357cdbe36",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2870",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2870-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-HR-2870-2023 (cosponsor 2023-04-26): HR 2870 (118th Congress): Raise the Age Act of 2023.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-2870-2023.introduced.txt",
+          "sha256": "a0aee4013315b854be3e0e6ff62c2499e13de08154e097f441067731e20dd601"
+        }
+      }
+    },
+    {
+      "id": "8f02636dc4be5c7688687637cadbca08c1437600b9e1b1f671fa592bf82ad557",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3018",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3018-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-06-06",
+      "note": "co sponsor of US-HR-3018-2023 (cosponsor 2023-06-06): HR 3018 (118th Congress): Federal Extreme Risk Protection Order Act of 2023.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-3018-2023.introduced.txt",
+          "sha256": "81db52c6cabd75ee38f446c5cd74d29ace59b075a2745a019836f99d5cbae51b"
+        }
+      }
+    },
+    {
+      "id": "8e3dc128582acb5ae102201850d21af02f8160bc7ee729fc208fd12adfb1b66c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-3755-2021 (LegiScan sponsor list): H.R. 3755 (Women's Health Protection Act of 2021) (117th Congress, 2021) — Creates a statutory right for providers and patients to provide/receive abortion services, bars pre-viability prohibitions, and bars post-viability prohibitions where life or health is at risk.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e1119543963a60360736538e171a8e5b56ca375354b7bbaa3062c2b1699d2d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: yea (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2842ccc8f73c1dbbf6fb10855cbd19243e080005606d7ce012a414400bceefd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2975/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2975-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-2975-2019 (LegiScan sponsor list): Women’s Health Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-2975-2019/US-HR-2975-2019.introduced.txt",
+          "sha256": "54fd063e168ac98c4fecd049b770d8277ee00716c49c3864be2c95f91ad1fe52"
+        }
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "8225ab6c5378d979098917c4b82c9781034522fd99c80c73b31752f60e3e3aa3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: yea (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3878677dd45807223ad724a4e9d10e3a39c5d59ca5ef31228c199ea542aeb378",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/immigration-is-taking-center-stage-in-texas-senate-race-heres-what-colin-allreds-and-ted-cruzs-records-show/",
+      "date": "2024-07-19",
+      "date_precision": "day",
+      "passage": "We cannot secure the border without fixing our legal immigration system,",
+      "note": "Interview with a news outlet on securing the border and the legal immigration system. The San Antonio Report is a news site.",
+      "subjects": [
+        "border security",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2d09921bc88167ebfc7640cea59b63c051106905b15a9b908d56e7c1ba56d9c0",
+          "sha256": "2d09921bc88167ebfc7640cea59b63c051106905b15a9b908d56e7c1ba56d9c0"
+        }
+      }
+    },
+    {
+      "id": "f9aa8852447709dcaebdd68b57fa03fc1d677b2032d53954007503bdf50ccbcc",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2024/07/17/colin-allred-ted-cruz-border-immigration-senate-race-texas",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "the fact that [the system] doesn't work and that it's so broken that folks feel like they have no legal way to come to the country.",
+      "note": "Interview, on why people cross the border.",
+      "subjects": [
+        "illegal crossings",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd2350f39157d1f542d450f145ec3cd53dccb180090d68d9ab20adcfc647b0c4",
+          "sha256": "cd2350f39157d1f542d450f145ec3cd53dccb180090d68d9ab20adcfc647b0c4"
+        }
+      }
+    },
+    {
+      "id": "64e34b5f565f11acf6242fd66a4a947f3a36053cc7becb21ffb25ecaef84c1cf",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/immigration-is-taking-center-stage-in-texas-senate-race-heres-what-colin-allreds-and-ted-cruzs-records-show/",
+      "date": "2024-07-19",
+      "date_precision": "day",
+      "passage": "It was only intended to be used by folks in an election like this to say, ‘well, you didn’t support this,’",
+      "note": "Interview, on the 2023 House border bill (H.R. 2), which he called an \"unserious partisan messaging bill\". The San Antonio Report is a news site.",
+      "subjects": [
+        "H.R. 2 (2023)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2d09921bc88167ebfc7640cea59b63c051106905b15a9b908d56e7c1ba56d9c0",
+          "sha256": "2d09921bc88167ebfc7640cea59b63c051106905b15a9b908d56e7c1ba56d9c0"
+        }
+      }
+    },
+    {
+      "id": "876ef27d70fd64cbf3cae279c06a4f73da29f0034a12181b4861c53b53732faf",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2024/07/17/colin-allred-ted-cruz-border-immigration-senate-race-texas",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "I disagreed with what I thought was a much-delayed response to what had been an obvious crisis for some time.",
+      "note": "Interview, explaining his vote for a House resolution on the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd2350f39157d1f542d450f145ec3cd53dccb180090d68d9ab20adcfc647b0c4",
+          "sha256": "cd2350f39157d1f542d450f145ec3cd53dccb180090d68d9ab20adcfc647b0c4"
+        }
+      }
+    },
+    {
+      "id": "d11eeeab9ec6fa0978b32879ef5d18aec170bf9ec69efb34b339928e054de4fe",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2024/01/18/colin-allred-biden-border-roland-gutierrez/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "would help secure our border, provide a pathway to citizenship for Dreamers and others who are living here and following our laws, and surge resources to our Border Patrol and border communities.",
+      "note": "ACT: voted for the House resolution condemning border policies (Jan 2024); statement describing the Dignity Act he cosponsors.",
+      "subjects": [
+        "border security",
+        "Dignity Act"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b9647a3933b92bb0ce98f62cc3a08bfca7b53722b5cf5e5dd902d8f0a951a0d6",
+          "sha256": "b9647a3933b92bb0ce98f62cc3a08bfca7b53722b5cf5e5dd902d8f0a951a0d6"
+        }
+      }
+    },
+    {
+      "id": "24fb27ba41672956017c5424343e6c30f757e6ce8de6dccdd06d483420e8cfb7",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2024/01/18/colin-allred-biden-border-roland-gutierrez/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "I have long said we need comprehensive reform. But now more than ever extreme politicians need to stop their political stunts and come to the table to form a real, bipartisan solution,",
+      "note": "Statement on border plans from state and federal officials.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b9647a3933b92bb0ce98f62cc3a08bfca7b53722b5cf5e5dd902d8f0a951a0d6",
+          "sha256": "b9647a3933b92bb0ce98f62cc3a08bfca7b53722b5cf5e5dd902d8f0a951a0d6"
+        }
+      }
+    },
+    {
+      "id": "a6d4b1c62903f6513930a2262042048cac1ff3f909bfcf3ae7a6278f7e8e8854",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2024/07/17/colin-allred-ted-cruz-border-immigration-senate-race-texas",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "I've never supported, and won't ever support, this idea that we need to have some kind of symbol that people are not welcome",
+      "note": "Interview, on a full border wall.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd2350f39157d1f542d450f145ec3cd53dccb180090d68d9ab20adcfc647b0c4",
+          "sha256": "cd2350f39157d1f542d450f145ec3cd53dccb180090d68d9ab20adcfc647b0c4"
+        }
+      }
+    },
+    {
+      "id": "d38830ec8dd4885abb216c94ecb709eb75200437b9decbd28f3634be1facf3db",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2026/05/13/texas-democratic-primary-runoff-colin-allred-julie-johnson-congress/",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "You can see that the resources in South Texas and along the Valley were being diverted to deal with this enormous increase in crossings and in migrants, but there was no subsequent federal response,",
+      "note": "Interview, on his January 2024 vote and border crossings under the prior administration.",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c6c72bb99558771735f4835e7ac8f35cc144215b46414d7938e0e3961c46050",
+          "sha256": "2c6c72bb99558771735f4835e7ac8f35cc144215b46414d7938e0e3961c46050"
+        }
+      }
+    },
+    {
+      "id": "ce808b87838f03790e0d8e551e1dd6acfee5739900a4045eb2266f20d044e173",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1221",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1221-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-11-16",
+      "note": "co sponsor of US-HRES-1221-2020 (cosponsor 2020-11-16): HRES 1221 (116th Congress): Urging the United States to uphold its commitments under international treaties related to refugees and asylum-seekers and halt deportations of Cameroonian citizens.",
+      "subjects": [
+        "Urges the US to keep its legal and treaty commitments to asylum seekers",
+        "Urges alternatives to detention for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hres1221ih.txt",
+          "sha256": "b4cc703f99c33b4b03cc2faf7dce620c49297a32c2a93e5aa0f93f49ad825682"
+        }
+      }
+    },
+    {
+      "id": "b73c3c278ce35ba2ad978d8bbeb7893247253af799932ffda1f42e1aa6f0a524",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3599",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3599-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-10",
+      "note": "co sponsor of US-HR-3599-2023 (cosponsor 2023-10-10): HR 3599 (118th Congress): DIGNIDAD (Dignity) Act of 2023.",
+      "subjects": [
+        "Has asylum officers decide claims, with only complex or uncertain cases going to a judge",
+        "Sends people denied by officers to fast-track removal",
+        "Sets up asylum pre-screening centers in the Western Hemisphere"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3599ih.xml",
+          "sha256": "1f9f71b5cbf6a4b9866d75100c4a357d7c9abc33fdd0a7da246e69391d0da14e"
+        }
+      }
+    },
+    {
+      "id": "af8ea43d42edc51d22b5dc8ae04b26158f975e46c23bd4fcbdd674a43a9e725f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 (Secure the Border Act of 2023)",
+      "note": "She voted no on House passage of H.R. 2, a border bill that included asylum limits; the clerk's roll call lists Lee (PA) as Nay. The bill's asylum provisions were not re-read by me.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "asylum bar for illegal crossing or transit"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:23:19.939Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aa40207a477d448e87a3a59124216064b85c153651ab6e1454f3e4db341673a6",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/09/18/allred-takes-down-anti-fracking-group-endorsement/",
+      "date": "2024-09-18",
+      "date_precision": "day",
+      "passage": "We need an all-of-the-above energy strategy that keeps costs low and helps create a more reliable electric grid,",
+      "note": "Text of his Senate campaign website as quoted by Colorado Politics, about energy strategy.",
+      "subjects": [
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3bf98d917a5696b4ca61545cee4916af8d8a4130274b229cbce557a58fc9b52b",
+          "sha256": "3bf98d917a5696b4ca61545cee4916af8d8a4130274b229cbce557a58fc9b52b"
+        }
+      }
+    },
+    {
+      "id": "271a84dcfedc2301220a4347c335ef9005f96d0f8ad8d5a16d2808ac40911079",
+      "kind": "own-words",
+      "url": "https://www.dailysignal.com/2024/09/06/frack-flopper-colin-allred-takes-pro-energy-stances-campaign-trail-but-voting-record-mixed/",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Fracking is incredibly important for us,",
+      "note": "Daily Signal, quoting a campaign stop as U.S. Senate candidate, about fracking.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1813d3177eec20cce2f2bf4afef5a3faa70bd2181e716028ce19fd702092d5cd",
+          "sha256": "1813d3177eec20cce2f2bf4afef5a3faa70bd2181e716028ce19fd702092d5cd"
+        }
+      }
+    },
+    {
+      "id": "63cf03205bd0f646891a2c6ad672eea0edeefc1fdd609f465d39307b925f3b33",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1059/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1059-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor, as a U.S. House member from Texas.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2255831764a2dbe447b8355d28775cf9325b82896524dbfef87d36742e6e063e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll345.xml",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8281-2024",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted No (221-198), as a member of the U.S. House from Texas.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "a05e624b3acaf8b902b3b7803e6e789dbd0539c3e7849726e7dd9e53e4d12bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: yea (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "0ad43626e3d520678404a247281d4c26d1ac43793cbaf8996c25d7546232e93a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "nay",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: nay (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "d66cf2b02741b38d46fdd740fc784539e6e012e9ba1f9619a72baefb78f036f7",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "Our democracy has been tested, and today the Electoral College will certify Joe Biden's win. Dangerous attempts to subvert democracy show that we must never stop fighting for a more perfect union.",
+      "note": "Statement as a member of the U.S. House, printed in a Texas Tribune list on abc13.com that asked members of Congress whether they accept the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/435334a02f27fc348ec32452a8565e8ce9f8a2da96b1020e0b68f8cd40691c89",
+          "sha256": "435334a02f27fc348ec32452a8565e8ce9f8a2da96b1020e0b68f8cd40691c89"
+        }
+      }
+    },
+    {
+      "id": "62104e3d636a696119ee39823b500d8f7cb6a9e01d5cc8f585d79952c9db4445",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/texas/news/texas-republicans-congress-divided-challenging-2020-presidential-election-results",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "I think that this is really a dangerous attempt to subvert our democracy, and to disregard the will of the American people. And tomorrow, I'm going to vote to affirm the voices of the American people who came out in record numbers.",
+      "note": "Interview with CBS Texas as a member of the U.S. House, on the plan to object to electoral votes on 2021-01-06.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/88a38f146e0d61c64f25b248bbf078d4accf20e310fe2408fe2dada3b49f0819",
+          "sha256": "88a38f146e0d61c64f25b248bbf078d4accf20e310fe2408fe2dada3b49f0819"
+        }
+      }
+    },
+    {
+      "id": "e8fea7465df80dbe8521fb0270454eb495d436730ffe86f84e4bb0030d74c810",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/14/text",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Trump for his call to the Georgia Secretary of State on January 2, 2021, during which he asked Secretary Raffensperger to overturn the results of a freely and fairly administered election in the State of Georgia, thereby compromising the very foundation of our Constitution;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 14, 117th Congress: Censuring and condemning President Donald J. Trump for attempting to overturn the results of the November 2020 presidential election in the State of Georgia.",
+      "note": "The measure they sponsored, dated 2021-01-04; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ef17135d6f6068e48c49ea8beb611509a58e74a3f0cbf5cd1235bb5fdfa9479a",
+          "sha256": "ef17135d6f6068e48c49ea8beb611509a58e74a3f0cbf5cd1235bb5fdfa9479a"
+        }
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d68cd630461de691860751819d7ee1f65bb7531846c423eb2ae57f905bf674c9",
+          "sha256": "d68cd630461de691860751819d7ee1f65bb7531846c423eb2ae57f905bf674c9"
+        }
+      }
+    },
+    {
+      "id": "f01069e3364e357ed7195023275b6a9ba78af4fb9069325b7a126d88d78aa2f4",
+      "kind": "own-words",
+      "url": "https://northdallasgazette.com/?p=80808",
+      "date": "2022-01-27",
+      "date_precision": "day",
+      "passage": "Following the November 2020 election, then President Trump led a now infamous campaign to undermine the credibility of those results. All subsequent investigations into those claims, including those led by Republican governors, confirmed that there was no widespread election rigging and that the results were indeed valid.",
+      "note": "Letter to the U.S. Department of Justice that Allred led as a member of the U.S. House, on the audit of the 2020 election in four Texas counties. Printed in full by the North Dallas Gazette.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.846Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5557eb5b02450db107d337cdb8766125869605d05803b05837e97ef8c430679c",
+          "sha256": "5557eb5b02450db107d337cdb8766125869605d05803b05837e97ef8c430679c"
+        }
+      }
+    },
+    {
+      "id": "09bf6a77e21f3fe033afd996d8306fc82ab21c3719f796596d2e5c5fc421c8ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7301",
+      "date": "2020-06-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "H.R. 7301 (2020), U.S. House: House passage",
+      "note": "Passed 232 to 180. The bill gives housing help during the COVID-19 pandemic, including rent help, limits on evictions and foreclosures, and aid for homeless people. Much of it is about renters and homeowners in general.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2a8997ff49e9282b603184c0fb596bcb32a5cc16807b0b1db41e2c23e40eb50c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0ad7b5860a66b0379c6ae4ab0a922b6373e87be41e18ec1c90527e645e5de5b1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/271",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-271-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.Res. 271 (2019): Condemning the Trump Administration’s Legal Campaign to Take Away Americans’ Health Care.",
+      "subjects": [
+        "urge the Justice Department to stop its court effort against the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7b0a0b5397e98c6946f989766068a3df40712be7b99a724d41ef55b07410f96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "nay",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: nay (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "279aee889e94a53ab1e18e65b623b06879d7bcc084c0fdecdbc054a0e486fee3",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2022-12-08/html/CREC-2022-12-08-pt1-PgH8827-3.htm",
+      "date": "2022-12-08",
+      "date_precision": "day",
+      "passage": "Today, in a strong symbol of the stark differences in the freedoms between our two Nations, the U.S. Congress will vote in a bipartisan way to pass the Respect for Marriage Act enshrining marriage equality into Federal law and protecting marriages just like Brittney's.",
+      "note": "Praises enshrining marriage equality as freedom; centers on 2022 law",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 39",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 4 opened and read, 15 not (refused, barred by robots.txt, gone or no answer); 11 passages kept"
+      ],
+      "found": 11,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Colin Allred\" Texas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 3 opened, 2 would not open",
+        "blocked: https://preview-prod.w.houstonchronicle.com/politics/texas/article/colin-allred-oil-and-gas-19656013.php",
+        "blocked: https://www.isidewith.com/candidates/colin-allred/policies/environmental/oil-drilling"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Colin Allred\" Texas Congress official campaign website issues priorities",
+        "search: \"Colin Allred\" Texas Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Colin Allred\" Texas Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://colinallred.com/?p=1222",
+        "https://colinallred.com",
+        "https://voterguide.dallasnews.com/2018-primary/candidates/207",
+        "https://voterguide.dallasnews.com/2020-general/candidates/1353",
+        "https://voterguide.dallasnews.com/2024-primary/candidates/3845",
+        "https://voterguide.dallasnews.com/2024-general/candidates/4251",
+        "https://dallasnews.com/voter-guide/2024-primary/candidate/144/colin-allred",
+        "https://dallasnews.com/voter-guide/2024-general/candidate/144/colin-allred",
+        "https://colinallred.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://colinallred.com/?p=1222 On the Issues (the site asks our tools to stay out)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T05:06:37.846Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Colin Allred\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.199Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.123Z",
+      "by": "source-collector"
+    }
+  ]
 }

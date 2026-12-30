@@ -1,0 +1,269 @@
+{
+  "politician_id": "2fd0ec31-7193-451a-90aa-1754aba860cb",
+  "findings": [
+    {
+      "id": "3513ddf830ea75c432eb91c1b81167d028814b43e962d3f3e47ecd46c0d0352d",
+      "kind": "record",
+      "url": "https://cowboystatedaily.com/2025/10/08/meier-erupts-at-gray-says-he-keeps-derailing-meetings/",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "unanimous State Building Commission vote on a concealed-carry rule for leased buildings; the page shows Meier speaking at the meeting as State Treasurer but does not list votes by name",
+      "note": "unanimous State Building Commission vote on a concealed-carry rule for leased buildings; the page shows Meier speaking at the meeting as State Treasurer but does not list votes by name The page says: The initial discussion was on a rule change requiring Wyoming agencies to “endeavor” to negotiate concealed-carry permissions with private landlords whose buildings they lease. Meeting Wednesday in Cheyenne, the board voted unanimously to advance that revision to the public comment phase for later review.",
+      "subjects": [
+        "concealed carry",
+        "carry in state buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d7bbb8517b18b0a22d87e544728544b1aebbb8423f8604ce96579f7eb68f6f6",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/2017/Digest/HB0182.pdf",
+      "date": "2017-01-18",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "co sponsor of House Bill 182 (2017)",
+      "note": "Named among the sponsors of Wyoming House Bill 182 (2017), as a state senator. The bill requires physicians to give patients specified information, about ultrasound, before certain nonemergency abortion procedures. It sets no limit on when abortion is allowed.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c921a470b3a428373507b6892b6c3312fb8f9bd716ade1194ef399dc3d83ac0a",
+      "kind": "record",
+      "url": "https://treasurer.utah.gov/wp-content/uploads/SFOF-Letter-Declaration-of-Americas-Energy-Independence.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "providing certainty on oil and natural gas leasing by compelling the Department of Interior (DOI) to meet deadlines and honor its obligation to lease on federal lands and waters.",
+      "act": "signed",
+      "motion": "Letter of state financial officers to the President on American energy production, 2022-04-05 (full text)",
+      "note": "Signed as a state financial officer, one of 27. It asks the President to have the Interior Department keep to its deadlines and lease federal land and waters for oil and gas.",
+      "subjects": [
+        "more federal lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02",
+          "sha256": "e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02"
+        }
+      }
+    },
+    {
+      "id": "85523a1ffe3e73255dd7ec5c14ae31563d7433d28f2fc1dc2704af84fe38de5a",
+      "kind": "record",
+      "url": "https://wyoleg.gov/2018/Digest/SF0098.pdf",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "passage": "providing an exemption for new production of crude oil and natural gas as specified",
+      "act": "yea",
+      "motion": "Wyoming SF 98 (2018), final passage in the Senate",
+      "note": "Wyoming Senate, final passage, 2018-02-28: yea (17 to 13), as state senator; also moved the change that ends the exemption in 2025. New wells would pay only half of the 6 percent tax on oil and gas for part of their third and fourth years. The House did not pass the bill.",
+      "subjects": [
+        "lower tax on new oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 46",
+        "fetched_at": "2026-12-27T19:25:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step28/pages/18d-wy.txt",
+          "sha256": "b29f8e3ba672cb0d68e7649a7398cc4802ff576770fb3bd208816d2230e8a9bd"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Curt Meier Wyoming treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Curt Meier Wyoming 2020 presidential election results certified OR lawsuit OR January 6 statement",
+        "search: Curt Meier \"2020 election\" interview OR debate treasurer",
+        "opened: https://www.wyofile.com/thirty-two-lawmakers-push-gordon-to-fight-biden-election-win/ (says Meier's signature was not on the lawmakers' letter; reporter's account only, not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.057Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Curt Meier Wyoming Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Sen. Curt Meier vote HB0156 proof of citizenship Wyoming Senate",
+        "https://open.pluralpolicy.com/wy/bills/2025/HB156",
+        "https://www.wyoleg.gov/2025/Digest/HB0156.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Curt Meier\" Wyoming Treasurer asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Curt Meier\" Wyoming Treasurer oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Curt Meier\" Wyoming Treasurer guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Curt Meier\" Wyoming Treasurer campaign website issues abortion life reproductive rights; \"Curt Meier\" Wyoming Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Curt Meier\" Wyoming Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 9 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Curt Meier\" Wyoming Treasurer official campaign website issues priorities",
+        "search: \"Curt Meier\" Wyoming Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Curt Meier\" Wyoming Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://curtmeierfortreasurer.com",
+        "https://statetreasurer.wyo.gov/?p=28401",
+        "https://statetreasurer.wyo.gov/",
+        "https://www.wyomingpublicmedia.org/post/new-state-treasurer-plans-changes-accounting-outreach-and-more",
+        "https://projects.wyofile.com/election-guide-2026/candidates/meier-curt/",
+        "https://ballotpedia.org/Curt_Meier",
+        "https://www.wyomingpublicmedia.org/post/treasurer-candidate-wants-get-better-return-state",
+        "https://www.wyomingpublicmedia.org/post/state-senator-curt-meier-wins-republican-candidate-treasurer",
+        "https://onyourballot.vote411.org/candidate-detail.do?id=3674043",
+        "https://www.ballotready.org/people/curtis-meier",
+        "https://justfacts.votesmart.org/candidate/biography/2748",
+        "https://www.wyomingpublicmedia.org/politics/2018-08-21/state-senator-curt-meier-wins-as-republican-candidate-for-treasurer",
+        "https://curtmeierfortreasurer.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Curt Meier\" Wyoming Treasurer candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/70018/race/18066/election/988 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70018/race/18066/election/883 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Curt Meier of Wyoming Treasurer said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Curt Meier Wyoming Treasurer official website issues health care\": finished",
+        "15 pages listed, 10 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:00:43Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

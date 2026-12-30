@@ -637,7 +637,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T02:58:35.976Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3816d59046c20d09cd16eff4b94ca4b071a80f68ebf8742ed8ece5163304f02b",
+          "sha256": "3816d59046c20d09cd16eff4b94ca4b071a80f68ebf8742ed8ece5163304f02b"
+        }
       }
     },
     {
@@ -658,7 +662,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T02:58:35.976Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3816d59046c20d09cd16eff4b94ca4b071a80f68ebf8742ed8ece5163304f02b",
+          "sha256": "3816d59046c20d09cd16eff4b94ca4b071a80f68ebf8742ed8ece5163304f02b"
+        }
       }
     },
     {
@@ -702,6 +710,244 @@
         "fetched_at": "2026-11-21T02:58:35.976Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "78b2ee6d5d18126dd13bc1e659224fb668717688b881f3493912739d80b76214",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=314",
+      "date": "2017-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-159-2017",
+      "act": "yea",
+      "motion": "AssemblyAssembly Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NV House, AssemblyAssembly Final Passage, 2017-05-26: yea (tally 26–15); census gate: none.",
+      "subjects": [
+        "Bans fracking statewide, while permits already issued stay valid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NV-AB-159-2017.introduced.txt",
+          "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
+        }
+      }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bf4bed6a3c2791e7c39af20e1fb252218695687b9c52e82817e2d8be7ceb2588",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed; constitutional majority)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Assembly, Roll call on SJR 7 (passed; constitutional majority), 2023-05-10: yea (tally 28–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b582451e99bf52f0ba64a68cb7f61cc97304d21768c9c783679c961d743e4f42",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10471/Overview",
+      "date": "2023-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-443-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (28-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f18fa6ee66f2e7539eb89421807d6b080670fb603189a5512957a13a386f688c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10391/Overview",
+      "date": "2023-06-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 400 (2023), Nevada: Assembly vote",
+      "note": "Passed 28 to 14. The bill pays for programs to address homelessness, including emergency and supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2e1cf67774a095277452ea8997028c2555e77820f140f22caa62e842ac527fd",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 374 (2017): Requires the Department of Health and Human Services, if authorized by federal law, to establish a health care plan within Medicaid for purchase by persons who ",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "236e6dc707d01be5160df4f559e097dafd01be916906a27317aa3fd7baa77590",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-05-30: yea (tally 27–13).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "58072a801214a7367763f64ad8e90541782dc2021da5f3392de41c98432a111c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AJR 9 (2017): Urges Congress not to repeal the Patient Protection and Affordable Care Act or its most important provisions. (BDR R-1084)",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "bf2cbdd2ba6207009b0325a684da990f4369b2140aac2aa71d463ee9efb9d62f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-04-25: yea (tally 27–15).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "41ec852dc4ee110ea83777a4fc006d812049ab980636bdc000eb825149a508f2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "yea",
+      "motion": "Assembly: Final Passage, 3rd Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly: Final Passage, 3rd Reprint (Final Passage), 2021-05-30: yea (tally 26–15).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -736,6 +982,146 @@
       ],
       "found": 5,
       "at": "2026-11-21T02:58:35.976Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 7 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sandra Jauregui\" Nevada Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sandra Jauregui\" Nevada Lieutenant Governor of Nevada official campaign website issues priorities",
+        "search: \"Sandra Jauregui\" Nevada Lieutenant Governor of Nevada candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Sandra Jauregui\" Nevada Lieutenant Governor of Nevada \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://sandrafornevada.com/issues",
+        "https://sandrafornevada.com/my-story-1",
+        "https://www.fox5vegas.com/2026/10/23/got-minute-assembly-majority-leader-sandra-jauregui-discusses-housing-tourism-gun-violence-prevention-lieutenant-governor-race/",
+        "https://thenevadaindependent.com/article/where-do-nevada-lieutenant-governor-candidates-stand-on-the-issues",
+        "https://thenevadaindependent.com/article/sandra-jauregui-the-no-3-democrat-in-assembly-to-run-for-nevada-lieutenant-governor",
+        "https://giffords.org/candidates/sandra-jauregui/",
+        "https://news3lv.com/news/local/nevada-lieutenant-governor-candidate-las-vegas-tourism-the-strip-sandra-jauregui-stavros-anthony",
+        "https://californiaglobe.com/fr/progressive-state-democrat-launches-bid-for-nevada-lieutenant-governor/",
+        "https://thenevadaindependent.com/es/article/where-do-nevada-lieutenant-governor-candidates-stand-on-the-issues",
+        "https://www.ballotready.org/people/sandra-jauregui",
+        "https://wtop.com/news/2026/06/sandra-jauregui-wins-democratic-nomination-for-lieutenant-governor-in-nevada/",
+        "https://www.reviewjournal.com/?p=3510603",
+        "https://www.newsfromthestates.com/node/430425",
+        "https://www.kold.com/2026/06/02/arizona-senator-mark-kelly-endorses-jauregui-lt-governor/",
+        "https://picso101.sci.pitt.edu/CivicWatch/who/2355424106",
+        "https://www.leg.state.nv.us/App/Legislator/A/Assembly/83rd2025/41",
+        "https://ballotpedia.org/Sandra_Jauregui",
+        "https://thenevadaindependent.com/article/conozca-sandra-jauregui-latina-que-representara-al-distrito-41-en-la-asamblea-estatal",
+        "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:dde8b423-5fd3-4635-a9e5-653e57b5491d/original/as/Notice-Gen-Election-26G.pdf",
+        "https://sandrafornevada.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.856Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sandra Jauregui\" Nevada Lieutenant Governor candidate questionnaire library book bans: finished",
+        "10 pages listed, 6 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50631/race/16102/election/968 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.203Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.125Z",
       "by": "source-collector"
     }
   ]

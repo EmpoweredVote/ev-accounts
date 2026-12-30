@@ -285,7 +285,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:07:36.839Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c",
+          "sha256": "899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c"
+        }
       }
     },
     {
@@ -306,7 +310,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:07:36.839Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c",
+          "sha256": "899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c"
+        }
       }
     },
     {
@@ -327,7 +335,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:07:36.839Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c",
+          "sha256": "899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c"
+        }
       }
     },
     {
@@ -347,7 +359,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:07:36.839Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c",
+          "sha256": "899e411fa7285d9d3749e7d62451c1f6c7d56aca9d53c08ab51d109f5e1b1b8c"
+        }
       }
     },
     {
@@ -854,6 +870,250 @@
           "sha256": "5acf4ec5c895742a76aa688f189d80eeef091f613d6bfa9be334846059ceaea4"
         }
       }
+    },
+    {
+      "id": "9feebb2aaa5f26914204778cd3853eba30a9e020e51e6383104d96af2b05b3c0",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/20/20A115/165483/20210106111344769_Gohmert%20v%20Pence%20Stay%20Appl%20App%20final%202d.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "WHEREAS, that election was marred by irregularities so significant as to render it highly doubtful whether the certified results accurately represent the will of the voters;",
+      "act": "signed",
+      "motion": "Signed: A Joint Resolution of the 54th Legislature, State of Arizona, to the 116th Congress, Office of the President of the Senate, Presiding",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8b37bbbd6194bd12200e06a95539e5cf9d31d96451a54b2537cadb74c6a03cd",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: yea (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2eb9e019aad45efa7f2afc7c9a2fa7d5166d2ce4cf5ce48b5cc73ab4eb407993",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75305",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2650-2021 (LegiScan sponsor list): Abortion prohibition; licensure repealed.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2650-2021/AZ-HB-2650-2021.introduced.txt",
+          "sha256": "5226a104d131467a6bb6d4aa671cbaa2709333b5a07c2ac8643e311796dead21"
+        }
+      }
+    },
+    {
+      "id": "53709a34e12b30c351696c6f6537d376d19a75036a26cfa85bd7bcdf526ba128",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1164-2022 (LegiScan sponsor list): SB 1164 (Laws 2022, Chapter 105) (2022 Second Regular (55th Legislature)) — 15-week gestational limit; medical emergency exception only; class 6 felony; keeps 13-3603 in force.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "79b3102e6ddd562dee5933bc0b9298e0596a8442b86bd21ce1e8d966848482ca",
+      "kind": "own-words",
+      "url": "https://bolickforarizona.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have physically toured several sections of our southern border over the last 16 years. I have met with third generation ranchers who have been adversely impacted by illegal immigration and human and drug trafficking. I have also met with law enforcement agencies, sheriffs, and Border Patrol agents who become the first line of defense. Each legislative session I have voted to increase funding for public safety and to fund border strike programs.",
+      "note": "Campaign site Securing Our Nation's Borders section on border visits and votes for border funding",
+      "subjects": [
+        "border security",
+        "border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3524e650e922d64a9e08c059a4a10314f75deb03028b0ef4f7d175f1aeaba911",
+          "sha256": "3524e650e922d64a9e08c059a4a10314f75deb03028b0ef4f7d175f1aeaba911"
+        }
+      }
+    },
+    {
+      "id": "78691836a8e759cd37af1457a09e2753f3c9fa0efcfd090688d8d7f35bc31361",
+      "kind": "own-words",
+      "url": "https://bolickforarizona.com/#:~:text=I%20have%20fought%20to%20repeal%20the",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I have fought to repeal the rental tax, provide funding for border security and law enforcement, and invest new dollars into our classrooms.",
+      "note": "Campaign site home page on funding border security",
+      "subjects": [
+        "border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2b55afd833730ee6eba674be4d167d0b1d27d1b7f17912ecfe76347ad133dcf7",
+          "sha256": "2b55afd833730ee6eba674be4d167d0b1d27d1b7f17912ecfe76347ad133dcf7"
+        }
+      }
+    },
+    {
+      "id": "dbf2c240813238f36d9f71fd507e57b162bdae18f6bdf07e5431be2fe385aab5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71257",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1085-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-05-01: yea (tally 38–21).",
+      "subjects": [
+        "let more business associations offer health plans to their members, including to people who work for themselves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0458dc1cee053f819aed9ecc02f423676dcef6b9049ac86f6822c02d6054243c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-04-26: yea (tally 31–28).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -895,6 +1155,47 @@
       "found": 4,
       "at": "2026-10-28T23:07:36.839Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.216Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shawnna Bolick\" Arizona state senator asylum seekers border immigration: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 13 pages listed, 6 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
     }
   ]
 }

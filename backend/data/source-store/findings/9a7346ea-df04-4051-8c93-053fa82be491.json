@@ -1,0 +1,156 @@
+{
+  "politician_id": "9a7346ea-df04-4051-8c93-053fa82be491",
+  "findings": [
+    {
+      "id": "b4965c08812b2e7c160201c0e5dd76bb91191d39c4c8451cd78f14899adca65d",
+      "kind": "record",
+      "url": "https://www.in.gov/counties/martin/files/2020-10-Resolution-Council-Right-to-Bear-Arms.pdf",
+      "date": "2020-06-01",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed the Martin County Council's Second Amendment Preservation Resolution, which declares that federal and state gun laws that violate the right to bear arms in the U.S. and Indiana constitutions are void in the county",
+      "local_record": true,
+      "note": "signed the Martin County Council's Second Amendment Preservation Resolution, which declares that federal and state gun laws that violate the right to bear arms in the U.S. and Indiana constitutions are void in the county, and tells the sheriff to prevent enforcement of such federal laws; it names no single gun law The page says: The members of the Martin County Council believe and join with the Martin County Board of Commissioners in declaring",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Martin County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission sheriff"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Warren Albright\" Martin County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Warren Albright\" Martin County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Warren Albright\" Martin County Council - At Large Indiana campaign website issues abortion life reproductive rights; \"Warren Albright\" Martin County Council - At Large Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Warren Albright\" Martin County Council - At Large Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 1 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Warren D Albright Council - At Large Martin County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T15:06:35.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Warren Albright\" Martin County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Warren Albright Martin County Indiana council member campaign website issues abortion; Warren Albright Martin County Indiana candidate questionnaire forum abortion Roe v. Wade; What has council member Warren Albright of Martin County Indiana said about abortion?); 20 pages listed or crawled, 10 opened, 8 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Warren Albright\" Martin County Indiana candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Warren D Albright Martin County Indiana council candidate questionnaire health care insurance\": finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:49:12Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

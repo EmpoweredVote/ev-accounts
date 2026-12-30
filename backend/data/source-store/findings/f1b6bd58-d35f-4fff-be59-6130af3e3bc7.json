@@ -222,7 +222,129 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:39:46.707Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2d934e3cecc260be05f1c7fb24595f63e65dd4298e059fe9d15bd74850fd28ff",
+          "sha256": "2d934e3cecc260be05f1c7fb24595f63e65dd4298e059fe9d15bd74850fd28ff"
+        }
+      }
+    },
+    {
+      "id": "4f018b560c780072e0b2c1528870fb379920079ac0268da67224468122ccc7c0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15639/40149",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "In the committees I served on, we’ve seen bills that attempt to roll back reproductive freedoms, repeal key provisions in Minnesota’s Clean Energy by 2040 goals, and deny health care coverage to our undocumented neighbors. I want you to know that my colleagues and I will not let the Republicans succeed in these efforts.",
+      "note": "Legislative update as state representative, on bills affecting reproductive freedoms.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T03:48:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2d934e3cecc260be05f1c7fb24595f63e65dd4298e059fe9d15bd74850fd28ff",
+          "sha256": "2d934e3cecc260be05f1c7fb24595f63e65dd4298e059fe9d15bd74850fd28ff"
+        }
+      }
+    },
+    {
+      "id": "3b5c4f40894c5c5715199c4f507a50b8801c05f5fa234f2f4baf7c70af2cc6cb",
+      "kind": "own-words",
+      "url": "https://edmnvotes.org/wp-content/uploads/2024/09/62B-Anquam-Mahamoud.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Most educators believe students should have access to a wide range of age-appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups 2024 Candidate endorsement questionnaire : Entry # 1547 are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students’ freedom to read? First, I am happy we are following Illinois' example by banning book bans. This is a good start toward ensuring our students have access to relatable, age appropriate books. We should continue this work by investing in our libraries and our librarians.",
+      "note": "Written answer to a teachers' union questionnaire for legislative candidates.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-25T02:18:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/337d9c13c5ef985d5db5c3b9e3f8ca19687186a7e8572cfcbb7ce55212e28dd3",
+          "sha256": "337d9c13c5ef985d5db5c3b9e3f8ca19687186a7e8572cfcbb7ce55212e28dd3"
+        }
+      }
+    },
+    {
+      "id": "f0894e48cd8dc7ad88505e0453f5ceaa9f5267fa8d14443b7f29b618ba8abe42",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/62B-Anquam-Mahamoud.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Most educators believe students should have access to a wide range of age- appropriate books that include relatable characters and situations that reflect the diversity of Minnesota families. However, certain politicians and big money groups are trying to remove books from school libraries across America, particularly books with LGBTQ+ characters or those that deal with racism in America. How should Minnesota protect its students' freedom to read? We must not allow books to be banned in our schools, plain and simple. This renewed national trend towards censorship is reflective of the broader autocratic and anti-historical undercurrents running through the GOP, elements I push back on consistently in my work at the MN House. As one of a minority of states that has passed anti-book-banning laws, Minnesota must continue to stand strong in our commitment to limit censorship in our schools for younger learners of diverse identities and backgrounds. I am here to work with my colleagues and with local partners to re-evaluate and update our laws regularly to ensure they are as strong as possible and operating as intended. Through this continued collaborative work we can make sure books remain on the shelves so that all learners can enrich their intellectual lives and feel reflected in the materials available to them. I have an open-door policy, and am happy to discuss this topic with you further and integrate ideas that your members have to improve our laws around this topic.",
+      "note": "Written answer to a teachers' union questionnaire for legislative candidates.",
+      "subjects": [
+        "book bans",
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-25T02:18:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0fd3874351ea8baaf07a381fbe3d8b0b87b738fc5719a7645e2a7703b91dd9e3",
+          "sha256": "0fd3874351ea8baaf07a381fbe3d8b0b87b738fc5719a7645e2a7703b91dd9e3"
+        }
+      }
+    },
+    {
+      "id": "54dcac65fcaf4d37401ed0e7df552a1a11cd706799547ac909289952fcf0b966",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3057?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3057-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 3057 (2025): MinnesotaCare public option established, premium scale for public option enrollees established, commissioner of commerce required to seek a section 1332 waiver,",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into that public health program, up to an enrollment limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f88f0f9407c11fd57a8ce9ad2f60cb3fd798f9e941968904b29f2e278d29803",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1812?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1812-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1812 (2025): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -250,6 +372,140 @@
       "found": 1,
       "at": "2026-12-03T23:39:46.707Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Anquam Mahamoud\" Minnesota state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Anquam Mahamoud\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Anquam Mahamoud\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Anquam Mahamoud\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 17 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Anquam Mahamoud Representative Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 4 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:24:35.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Anquam Mahamoud\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Anquam Mahamoud\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 5 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/86366/race/12331/election/1249 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

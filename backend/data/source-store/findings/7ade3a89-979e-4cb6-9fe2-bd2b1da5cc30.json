@@ -576,6 +576,417 @@
           "sha256": "2f5dc12ef153c0522ded230925540f44679a8e8bf8d246ad23dd814badc35b98"
         }
       }
+    },
+    {
+      "id": "9f1d6b26e81b704070caa12b7911075a1ff395257dd842568cfb9c0278e093c8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Motion 11, Roll Call #215)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC Senate, Veto override (Motion 11, Roll Call #215), 2023-05-16: yea (tally 30–20); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "31f246758820c393c90fa6e02767cbad9f9406bfae2926f8c0d4b04acc29117e",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Motion 11 Override Veto",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Motion 11 Override Veto, 2019-04-30: yea (tally 30–20); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3971c127b224619e0e6654d4c5f825a439752dc4abbd406925393e625d944283",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "NC-S-405-2021",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Second Reading, 2021-05-11: yea (tally 28–21); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e439ca59899aaa9ff6eba1c2554cb1eeed791b951005391e2eb7827f69f15c8b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S547",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-S-547-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-S-547-2019 (LegiScan sponsor list): Pain Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-S-547-2019/NC-S-547-2019.amended.txt",
+          "sha256": "380c38ffa2d248cc4905583aee8813ded45bf1f479e51067c4af12795d935abf"
+        }
+      }
+    },
+    {
+      "id": "04e8c29209783137054f745ad6b409f136a1d935d524e3fec3df663b7d303b4c",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-S-359-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-S-359-2019 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a632cbd96fe35d4ef5ac9abb96648173de896b3febe9f8a735f157e5f929b9f",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-S-405-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-S-405-2021 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be9636b830b0a19bd3432337074809d69b881c69cc7f33527c7b42b607323ab9",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Second Reading, 2025-06-24: yea (tally 27–4); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8eef869f07a44a4031b3448f8b53081dc3334d86267bb6d10c0f1cad6e00e7b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2025-07-29: yea (tally 30–19); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c4ee1c6ea1d77ab3d6c1373ec135fa7858f13568ab6b48a4b2c2852931a4bd8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-S-86-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 86 (2019): Small Business Health Care Act",
+      "subjects": [
+        "let more groups of employers, and people who work for themselves, take part in shared health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5893b051782a3596586d05744b3f5464d5f280ddc608e7b5b47d4fffa7dc7e5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Third Reading, 2019-03-14: yea (tally 38–8).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4235a37e77f17c9fc9744ac9fefda8076ae5a557c29943b6ab3c4da117372be",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-13",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2019-08-13: yea (tally 32–9).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67e3ab33df631eab3c377781ee1c3ce01add02ac546ce8130c15c2a3d1ee1419",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S375",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-S-375-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 375 (2023): Health Care Freedom Act",
+      "subjects": [
+        "bar health care providers from refusing to treat people because of their vaccination status"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4418d18d00e64852f639bfaf9ea80f135221103a068a8b9b698a322bfefab642",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S609",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-S-609-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 609 (2019): K-12 Scholarship Changes",
+      "subjects": [
+        "let more families get state scholarships for private school, up to one and a half times the income limit for free or reduced-price school lu"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1fd84d5978a42eb1578122e99bf7aa8ba08170d2ecd3cd5aec9f47915cf7936e",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S609",
+      "date": "2019-05-08",
+      "date_precision": "day",
+      "instrument_id": "NC-S-609-2019",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2019-05-08: yea (tally 27–18).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to one and a half times the income limit for free or reduced-price school lu"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18a49fa349deae28591e7e78b432597279ea13ac418f1eead646ac44eec03156",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2024-05-02: yea (tally 28–15).",
+      "subjects": [
+        "add money to the state's private school scholarships so that every student who applies can get one, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be80fd7f5a38cdebd6111e5b6e67ad0dce728e4d8dc1ca49018874fdbb501dff",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2025-07-29: yea (tally 30–19).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96611a8137fb54749cc08e56295573e0808a5869923c4f74b0f7acaa9f8c83af",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2026-06-03: yea (tally 30–19).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -655,6 +1066,65 @@
       "found": 0,
       "at": "2026-11-06T00:02:09.424Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Todd Johnson\" North Carolina state senator asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Todd Johnson Senator North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 2 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:20:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Todd Johnson\" North Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Todd Johnson\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/31378/race/8488/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31378/race/8488/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/31378/race/30803/election/1457 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

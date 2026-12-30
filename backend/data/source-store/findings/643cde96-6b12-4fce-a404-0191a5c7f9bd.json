@@ -274,7 +274,461 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:26:30.112Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/50abafcd8303fc604b6e1ceba7b79a701bc9560655507f67ae9b4facdb91e602",
+          "sha256": "50abafcd8303fc604b6e1ceba7b79a701bc9560655507f67ae9b4facdb91e602"
+        }
+      }
+    },
+    {
+      "id": "4e23ef5c386f06a06e6ada82efa8549583ea5752f4a7b5b976ae915e5627b625",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-15",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2025-07-15): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "dad6d0fdd6115c075a5b5b351d442bf65b08ad6f483ae856e71ecf4bf5c8f5ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-04",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-06-04): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "0d936e3f303635efb069098953b79b0f56f24a7f311ef627d7a6afd48839dd73",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/gillen-sends-letter-secretary-homeland-security-urging-reinstatement",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "passage": "The CHNV parole program created a safe, legal pathway for Haitian asylum seekers escaping humanitarian crises. Applicants are required to have a lawful U.S.-based sponsor and pass rigorous security vetting.",
+      "note": "In a letter to the Homeland Security Secretary she asks for the humanitarian parole program for Haitians to be reinstated, describing it as a legal, vetted route for people fleeing danger.",
+      "subjects": [
+        "legal pathways for asylum seekers",
+        "humanitarian parole for Haitians"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.399Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "c1849cc2d04e958603a1b19cbcd727a3f93d678876d4ffaac110937c56b634e4",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/gillen-sends-letter-secretary-homeland-security-urging-reinstatement",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "passage": "I am ready to work with DHS on a bipartisan basis to help secure the border, prevent unlawful migration and enforce our laws, while protecting Haitians who deserve special humanitarian status.",
+      "note": "Same letter: she offers to work on border security and enforcement while protecting Haitians with humanitarian status.",
+      "subjects": [
+        "border security with humanitarian protection",
+        "humanitarian parole for Haitians"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.399Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4eb2e77f87aabeaedc260b735c6599f1918e5f00c0a17d7431774357223b8154",
+      "kind": "record",
+      "url": "https://gillen.house.gov/media/press-releases/gillen-sends-letter-secretary-homeland-security-urging-reinstatement",
+      "date": "2025-02",
+      "date_precision": "month",
+      "instrument_id": "US-HR-1689-2025",
+      "act": "sponsor",
+      "note": "She introduced H.R. 1689 with another House member to extend Temporary Protected Status for Haitians, as described in her own letter (the letter gives the bill number and says it was introduced in February; exact day not shown).",
+      "subjects": [
+        "temporary protected status for Haitians",
+        "legal pathways for people fleeing danger"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.399Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "118128655c64639e6c598d0cacf22562f14ae2e3f5e669c70b194e615706f0e2",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/gillen-statement-house-passage-laken-riley-act",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "Long Islanders have been clear that they want action on fixing our broken immigration system and securing our border. I was proud to vote today for a bipartisan bill to keep our communities safe and deter crime.",
+      "note": "Statement on her vote for H.R. 29, a bill on detaining people accused of certain crimes; general border and immigration language only, nothing on asylum terms.",
+      "subjects": [
+        "border security general",
+        "detention of accused migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.399Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "98ad0d04d7fbcb17ea8123cf1069494437dbfeaea10cca527343f2d215caf8d9",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/rep-gillen-pushes-energy-secretary-pursue-energy-policies-lower-costs-long",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "Secretary, I'd like to work together with an all-of-the-above approach to help reduce energy costs and make life more affordable for people on Long Island. And for this reason, like you, I support the NESE natural gas pipeline project to increase energy supply and drive down costs in my district.",
+      "note": "Her remarks to the Energy Secretary at a House Science Committee hearing, published on her official site. She calls for an all-of-the-above approach and states support for the NESE natural gas pipeline. Nothing here on drilling or mining itself.",
+      "subjects": [
+        "all of the above energy",
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:22.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2227651398b36b03cbae94aa48480073c647388b441c2876115e95a93d99954c",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/rep-gillen-pushes-energy-secretary-pursue-energy-policies-lower-costs-long",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "Long Islanders pay some of the highest electricity rates in the nation, and power costs have risen 20% since January. We should do everything possible to lower costs, and that includes supporting clean energy tax credits and embracing renewables.",
+      "note": "From the same hearing remarks: she backs clean energy tax credits and renewables as a way to lower power costs. About energy prices and clean energy, not about drilling or mining.",
+      "subjects": [
+        "moving to clean energy",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:22.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59b271033733b02b51f745a137441ff5d649811d3779612e90c27fa17d1b76c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-15-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 15 (2025): US-HR-15-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -301,6 +755,124 @@
       "found": 1,
       "at": "2026-12-03T00:26:30.112Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "asking for asylum after crossing illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways and appointments",
+        "support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, nothing on the subject)",
+        "search 1 \"Laura Gillen\" asylum: returned her June 2025 letter on Haitian parole (read) and a release on Haiti TPS (not opened); other hits were different people",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing about her",
+        "search 3 Title 42 border: nothing about her",
+        "search 4 border bill asylum 2024: nothing about her; only general coverage of the 2024 Senate border bill",
+        "search 5 immigration issues border: returned her House press releases (Dignity Act, Kate's Law, Laken Riley Act, DHS funding, CR on ICE and CBP, read), a campaign-era news summary and a news story on the Dignity Act",
+        "search 6 official site only (site: operator): returned no pages from her site; I read her press releases directly instead",
+        "her official House site: read press releases on Haiti parole letter, Dignity Act, Kate's Law, Laken Riley Act, DHS funding bill, CR on ICE and CBP, and the law enforcement issue page; no statement on hearings, interviews, waiting in Mexico, asylum bars or stopping claims",
+        "congress.gov: not searched beyond the bill already on file",
+        "blocked: https://dccc.org/the-island-360-gillen-urges-bipartisan-federal-action-on-border-security",
+        "not reviewed: https://politicsny.com/2025/07/17/laura-gillen-backs-immigration-bill-that-would-limit-ice-grant-legal-work-status-to-some/ (fetch returned no text)",
+        "Ballotpedia: page returned an unusual status code (202), not read",
+        "extra web searches on campaign asylum plan and Laken Riley vote: no page of her own on asylum terms"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.399Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore and public-land leasing",
+        "fracking and coal mining",
+        "pipelines and export terminals",
+        "all of the above energy",
+        "moving to clean energy",
+        "energy costs"
+      ],
+      "places": [
+        "On the Record (0 appearances on file for this person)",
+        "search 1 \"Laura Gillen\" oil gas drilling: returned only general drilling pages, none naming her",
+        "search 2 \"Laura Gillen\" offshore drilling OR public lands leasing: nothing naming her",
+        "search 3 \"Laura Gillen\" fracking OR coal mining: nothing naming her",
+        "search 4 \"Laura Gillen\" energy issues: returned her June 2026 House press release on a hearing with the Energy Secretary (saved)",
+        "search 5 \"Laura Gillen\" statement drilling permits OR lease sale OR Arctic refuge: nothing naming her",
+        "search 6 site:gillen.house.gov drilling oil gas energy: search tool returned no pages from her site; fetched her press release and issues index directly",
+        "her official House site: read the June 10 2026 press release; the issues index lists no energy or environment page; site search and the energy issues address were blocked: https://gillen.house.gov/search?keys=drilling",
+        "extra search on her and the NESE pipeline: only the same press release from her",
+        "Ballotpedia: fetch returned an empty page, not reviewed: https://ballotpedia.org/Laura_Gillen",
+        "congress.gov sponsorship lists: not reviewed; the cosponsorship and votes already on file were not re-collected"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:46:22.789Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Gillen \"2020 election\" Biden won OR stolen OR fraud (nothing about her)",
+        "search: Laura Gillen Hempstead supervisor January 6 Biden won (nothing)",
+        "search: Laura Gillen D'Esposito debate 2020 election OR January 6 (nothing)",
+        "search: Laura Gillen Trump stolen OR big lie OR election deniers (nothing)",
+        "search: Rep. Laura Gillen statement January 6 anniversary (nothing from her)",
+        "note: not in Congress on January 6, 2021"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.243Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Laura Gillen\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Laura Gillen\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Laura Gillen\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://gillen.house.gov/media/press-releases/rep-gillen-statement-save-act",
+        "https://gillen.house.gov/media/press-releases/gillen-statement-hr-22",
+        "https://www.quiverquant.com/news/Press+Release%3A+Congresswoman+Laura+Gillen+Votes+Against+SAVE+Act%2C+Citing+Voter+Access+Concerns",
+        "https://capitolreleases.com/releases/d81e7d6a-7bcb-45cd-a910-3aa13b25601c",
+        "https://capitolreleases.com/releases/307ebd6e-a108-4476-9b1d-635f5b12cce1"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Laura Gillen\" New York Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

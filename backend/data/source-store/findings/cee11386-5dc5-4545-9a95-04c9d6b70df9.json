@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T02:02:24.544Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9466b3199274f5c671ade12793acff3189dca223f3d71c39856b9bd48e38f441",
+          "sha256": "9466b3199274f5c671ade12793acff3189dca223f3d71c39856b9bd48e38f441"
+        }
       }
     },
     {
@@ -3349,7 +3353,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T02:40:25.684Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3854062008a8aca8002db01888b4e9f2cda07b3003f8188df3d9ed8a1ca39ae3",
+          "sha256": "3854062008a8aca8002db01888b4e9f2cda07b3003f8188df3d9ed8a1ca39ae3"
+        }
       }
     },
     {
@@ -3370,7 +3378,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T02:40:25.684Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3854062008a8aca8002db01888b4e9f2cda07b3003f8188df3d9ed8a1ca39ae3",
+          "sha256": "3854062008a8aca8002db01888b4e9f2cda07b3003f8188df3d9ed8a1ca39ae3"
+        }
       }
     },
     {
@@ -3393,6 +3405,575 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T02:40:25.684Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "b1a5ed23422426c753d02df770ab8391cb7baa3c7adfd09a238173a59cf66a96",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2022-03-14: yea (tally 73–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "a4e304b90df642bc4ab0ec5d671a39c7a125f284fa26f1146acbec3e893b4e25",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB1944&GA=112",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1944-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-25, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of TN-HB-1944-2022 (introduced 2022-01-25, sponsor list on file, which does not name a lead sponsor): HB 1944 (2021-2022 Tennessee Regular Session): Obscenity and Pornography - As introduced, excludes local education agencies, public schools, and employees and private contractors of LEAs or public schools from the exception to certain obscenity offenses if the LEA, public school, employee, or private contractor possesses obscene material that is harmful to minors on public school premises; prohibits an LEA or public school from making obscene materials or materials harmful to minors available to students in the school libraries controlled by the LEA or public school. - Amends TCA Title 39, Chapter 17, Part 9 and Title 49.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-1944-2022.txt",
+          "sha256": "120e06c624b000db9109bbdcc8fcc8ab04e7f56358df0064c95ba0ca585d9f60"
+        }
+      }
+    },
+    {
+      "id": "314f3bbe7d9bf11fe9242e5c1d13852417a81728b433cb72f18a62b398533821",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB2154&GA=112",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-2154-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-31, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of TN-HB-2154-2022 (introduced 2022-01-31, sponsor list on file, which does not name a lead sponsor): HB 2154 (2021-2022 Tennessee Regular Session): Local Education Agencies - As enacted, enacts the \"Age-Appropriate Materials Act of 2022\"; requires each public school to maintain, and post on the school's website, a list of the materials in the school's library collection; requires each local board of education and public charter school governing body to adopt a policy to establish procedures for the development and review of school library collections. - Amends TCA Title 49, Chapter 6.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-2154-2022.txt",
+          "sha256": "7a6b5fb0e357c72d94b569daded57be524837ba252ba5bd6402bfbedfc21d202"
+        }
+      }
+    },
+    {
+      "id": "93b26ef559e6c483a244f524ab6536b01f3ce50c8c4d5e62bc9f0f812af77b6f",
+      "kind": "record",
+      "url": "https://www.capitol.tn.gov/Bills/113/Bill/HB0841.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-841-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-30, sponsor list on file",
+      "note": "co sponsor of TN-HB-841-2023 (introduced 2023-01-30, sponsor list on file): HB 841 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, Part 9, relative to obscenity.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-841-2023.txt",
+          "sha256": "c443f8b5254cbd531dd088a2a1949c053ff0b9a7f6298137c4d1f9477d04f3bc"
+        }
+      }
+    },
+    {
+      "id": "aefa63cb216b522c2267afc26ff2eb97593d8a51bc21faad4a782b7c05b6e07e",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/HB1085.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1085-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-05, sponsor list on file",
+      "note": "co sponsor of TN-HB-1085-2025 (introduced 2025-02-05, sponsor list on file): HB 1085 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, relative to school materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-1085-2025.txt",
+          "sha256": "ab525ad9861f6265a7a8d21cf779643e0ac5a56ad70962bd14c4dbd196c9f023"
+        }
+      }
+    },
+    {
+      "id": "07d86a4341e8c2d99033826e1df7a953b7f8fed4005ee8b4e66bbdddeb962510",
+      "kind": "record",
+      "url": "https://wpln.org/2020-presidential-election-letter-final1",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "When there are alleged software glitches, lost or destroyed ballots, and questionable practices implemented in some areas of the country, litigation must have a day in court to decide the outcome of this election process. We uphold the idea of protecting the rights of all Americans, liberal or conservative, to have their voices heard. After all legal ballots are counted and any illegal ballots are removed, we support confirming the victor. A peaceful transition to the next term, whether it be the incumbent or the challenger, is paramount to our system of government. We stand with all Tennesseans in defending the integrity of elections. We are asking for the election process to have the ability to finish before prematurely declaring a winner.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state representatives to all Tennesseans on the presidential election, November 12, 2020",
+      "note": "Signed letter, nine days after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.921Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f0c135555a23de07cbeb3fbc6c5005a66bdb865662cbefcc8eb0fb491bb6f750",
+          "sha256": "f0c135555a23de07cbeb3fbc6c5005a66bdb865662cbefcc8eb0fb491bb6f750"
+        }
+      }
+    },
+    {
+      "id": "031e3e754c38c5e3373b20d7e9c4ed45d5a8a963b6e58886a13c452ba8c95670",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0077&ga=111",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-77-2019",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2019-03-07: yea (tally 65–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-77-2019.txt",
+          "sha256": "a93510f87a1a2e931095830f2e3cb210e7b6ce3e1e9b3739048b16901775165f"
+        }
+      }
+    },
+    {
+      "id": "4d8ce7032db332ad9915bc22ccd0ec37e987281dcb02b1c9ace15efdbaaeaa20",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "yea",
+      "motion": "SB 1257 regular calendar passage on third consideration (final House passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, SB 1257 regular calendar passage on third consideration (final House passage), 2019-04-22: yea (tally 69–24); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a504e0b51838880f7c82d37e1ac748f351699e7eff9ea922d92e324dd3e8a617",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION, 2024-04-23: yea (tally 74–24); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9d6929d44bd3815ad289795f943a4a6df24429c3aa0e59f2da92b2b922bec8d0",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2026-04-16: yea (tally 74–20); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9dbeb4b8ddcb9f830abd4f05a5ce2807c792fc8663a5a33069ff072e62d96d97",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB0003&ga=114",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-3-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2025-01-29: yea (tally 96–0); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion excludes contraception and IVF"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "beefac0e3ce284491f46f86279e894670dbce6f32ffb17605006336e25b144c1",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2023-03-30: yea (tally 65–23); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "03eb6f7a14d91c1ede712dc63e3fa8aba3978d8f708babf1c270fd69c31f09f2",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1029&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1029-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-1029-2019 (LegiScan sponsor list): As enacted, enacts the \"Human Life Protection Act,\" which bans abortion in this state effective on the 30th day after the U.S. Supreme Court overturns Roe v. Wade or an amendment to the U.S. Constitution to allow states to prohibit abortion; creates exception for situations where the abortion is necessary to prevent the death of pregnant woman or prevent serious risk of substantial and irreversibl.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-1029-2019.txt",
+          "sha256": "e4c6fb7eed2a52e5ac6ecf4442f888034548f79d95259be0cdf0e5233b045202"
+        }
+      }
+    },
+    {
+      "id": "fe3c0c700697c5657ba63ccecf029d8e0445e49db8a7340a73f27bdd30ee4ca2",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0077&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-77-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-77-2019 (LegiScan sponsor list): As introduced, prohibits abortions from the point a fetal heartbeat is detected; creates exceptions. - Amends TCA Title 39, Chapter 15, Part 2 and Title 68, Chapter 11, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-77-2019.txt",
+          "sha256": "a93510f87a1a2e931095830f2e3cb210e7b6ce3e1e9b3739048b16901775165f"
+        }
+      }
+    },
+    {
+      "id": "6525d19f4e5ce9577fa58c70446499b25e0e9893a73934a4dc81f947f85f7846",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2380&ga=114",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-2380-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-2380-2025 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 4, Chapter 18; Title 29, Chapter 39 and Title 63, Chapter 6, Part 11, relative to civil actions..",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "22203e91f61d6db5c80e87e8ef5d5ed1f02c8fc79fe3cb433a37a9f9d519d7d9",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HJR1009&ga=112",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "TN-HJR-1009-2021",
+      "act": "yea",
+      "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION, 2022-03-28: yea (tally 87–0); census gate: near-unanimous.",
+      "subjects": [
+        "Commends policies that increase domestic oil and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HJR-1009-2021.openstates.txt",
+          "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
+        }
+      }
+    },
+    {
+      "id": "27f44208f76c36bb4cf664673cfd16a189387bea6287b8f93da3a9c3bc859cd3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2026-03-12: yea (tally 69–18); census gate: none.",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
+    },
+    {
+      "id": "67c4ef5a93a4d7c0f9b13ab36fd1bf8049bfd521e3d5941ba57a620bf449975d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TN-HB-2070-2025 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 4; Title 60 and Title 68, relative to the \"Tennessee Energy Freedom Act.\".",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
+    },
+    {
+      "id": "f3fc7ca92e4543829add01720dbc8b10d91f96f169ec1fd78eb01ca6362c5345",
+      "kind": "own-words",
+      "url": "https://www.law.georgetown.edu/icap/wp-content/uploads/sites/32/2025/06/TN-Motion-for-Preliminary-Injunction.pdf",
+      "date": "2025-03-21",
+      "date_precision": "day",
+      "passage": "President Joe Biden failed the American people for four years when he opened our border and allowed millions of illegal immigrants to move throughout our nation,",
+      "note": "From the press release of the Representative of 2025-03-21 on a Tennessee bill on harboring, as quoted in a court filing (footnote 5).",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security search test and shared papers (step 36)",
+        "fetched_at": "2026-12-27T16:33:20Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a2417fd656be2120d23c97fcd3b938c2b854e709eb15dad95e55290c724674a2",
+          "sha256": "a2417fd656be2120d23c97fcd3b938c2b854e709eb15dad95e55290c724674a2"
+        }
+      }
+    },
+    {
+      "id": "b14e46be92292dac6110a7afb4cc7094050ec25d85ba28d7453d56301e34a23a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1163 (2023): Health Care - As enacted, enacts the \"Healthcare Sharing Ministries Freedom to Share Act.\" - Amends TCA Title 48 and Title 56.",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "916fd9451286e4c4492d2362e9dbd35df66e4646babfe8abcdf51818afe4fec6",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113#house-2023-03-23",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "yea",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  3/23/2023  Passed (1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  3/23/2023  Passed (1), 2023-03-23: yea (tally 76–17).",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "9daa6054abd3c42cf7f41af20208f856af5897eccba663c32c84caf138cc12c4",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#house-2026-04-15",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "yea",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR   AS AMENDED PASSAGE ON THIRD CONSIDERATION  4/15/2026  Passed, 2026-04-15: yea (tally 74–20).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -3464,6 +4045,77 @@
       "found": 3,
       "at": "2026-11-14T02:40:25.684Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://wpln.org/2020-presidential-election-letter-final1"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.921Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris Todd\" Tennessee state representative asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Chris Todd\" Tennessee state representative oil gas drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/59320/race/15679/election/1116",
+        "blocked: https://app.legiplex.com/profile/chris-todd-13814/tn/legislatures/2023/2023-r/legislation/page/3"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "web pages found by the search test of step 36"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:33:20Z",
+      "by": "border-security search test and shared papers (step 36)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Todd\" Tennessee state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

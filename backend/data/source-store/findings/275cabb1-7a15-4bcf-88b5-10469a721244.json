@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:21:59.393Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd97f6e097862159ff06990df329d53f26907a73f47fb23dec5e026cb5f96f73",
+          "sha256": "bd97f6e097862159ff06990df329d53f26907a73f47fb23dec5e026cb5f96f73"
+        }
       }
     },
     {
@@ -1004,7 +1008,776 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:33:39.734Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a2809f4efa611e790cc65b2a7f55d85f2b64b4b5ffa7741630d00769864d4481",
+          "sha256": "a2809f4efa611e790cc65b2a7f55d85f2b64b4b5ffa7741630d00769864d4481"
+        }
+      }
+    },
+    {
+      "id": "ef7da6b30fe1e172d71348683db5ba417836231aaa1cfb6cd2f8952e957b9282",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/senate/12",
+      "date": "2023-02-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-12-2023",
+      "act": "nay",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Third reading, 2023-02-28: nay (tally 37–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (committee version 02.COMS, the one voted on); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/d8850273909f0ce417a0b583143a358ab96410e4.txt",
+          "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
+        }
+      }
+    },
+    {
+      "id": "0da3e17cf42858840b09ca1a8a42190c9705998a558e206726162222f9d714f5",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (36-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "45310649b73cd69bd63c757ed1e5fa846d3d660ec567249596624300468bb872",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/bill/SB0139/2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-139-2019",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a7cae7fa35a2cbc96aa87aa61e45f159c013cebbe788f9e7b5de5459fa70de4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "nay",
+      "motion": "Senate concurred in House amendments (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate concurred in House amendments (final), 2022-08-05: nay (tally 28–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b27d0800b6df67c4cb405669c634dfca07351ff9e24e6afa58516b0042791d24",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-02: nay (tally 38–10); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7fd187a53aeb4323ae614726ab4af6f2681b748f0ab6c52b63002511652be65",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2022-02-22: yea (tally 38–10); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c22a57b9a3b50f564ba2bf4f74bdbb03c83b3acda32f1cf0341a65322cb86946",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-04-06",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2021-04-06: nay (tally 36–14); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "50c0f2677a639330a737ca8a1cd1bd5f3fe55d85cb0bf5481c9ada61a976fa20",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/236/details",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-236-2026",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2026-01-27: nay (tally 35–10); census gate: none.",
+      "subjects": [
+        "civil liability for abortion drug providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea641873bb3357ffe4138a970d327d9b00a1ef38daae9131bf7e3c9f96278bae",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: nay (tally 40–9); census gate: none.",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "05efc961b1f10397a01263dfdd8f550ac31b0771b5e7570d3b880ca2e6784711",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20250725074107/https://www.aol.com/3-local-primaries-general-assembly-092804740.html",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "The 2nd amendment would not be harmed if Indiana were to enact legislation for expanded background checks. Legislation requiring even minimal training of firearms would still go much further than no requirement at all. Our current laws concerning firearms also make it difficult for our state’s law enforcement agencies to properly do their jobs of protecting Indiana Hoosiers. Law enforcement agencies throughout the state pleaded with legislators not to enact permitless carry in Indiana state code and my vote heeded law enforcements’ call. Utilizing a commonsense approach to the sales of firearms and safety in their use would go a long way towards lowering senseless home accidents and tragedies.",
+      "note": "Answer to \"What is your view of Indiana's current firearms laws? What, if anything, would you change?\" in the League of Women Voters questionnaire, printed unedited by the South Bend Tribune (\"The Tribune has agreed to run candidate answers unedited\"). Opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "expanded background checks",
+        "firearm training",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/13-niezgodski-archive.txt",
+          "sha256": "5f4510fa5f7186046abf964dcea34fdf8b70f3a44e8fb698be7fbc39474b6e40"
+        }
+      }
+    },
+    {
+      "id": "5867de2b7d367843b17eedee95c24b3067d4c21f92dbc9f82a676b1e1001a7cf",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/senate/204/details",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-204-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 204 (2019): Health status related requirements. Specifies that a state employee health plan, a policy of accident and sickness insurance, and a health maintenance organizat",
+      "subjects": [
+        "require health plans to accept people, renew their coverage and set premiums without regard to their health, including preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a17b737785101973972ffb8f016ed6732442bf9b6f3ff8f5401f721ffc986718",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-16",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-16: yea (tally 48–1).",
+      "subjects": [
+        "let short-term health plans last up to a year without being renewed, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4941cece07d64d68dbef32922d4a86de3bdcec4a1dd2cfb64a39827706883d66",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "nay",
+      "motion": "Senate - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Rules Suspended. Conference Committee Report 1, 2019-04-24: nay (tally 26–23).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for three years or longer, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d853005461331d4f51c81105d956603437b01fcb6589987e175c3ffdb9684551",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2020/resolutions/senate/simple/5",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "IN-SR-5-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 5 (2020): A SENATE RESOLUTION urging Indiana Attorney General Curtis Hill to withdraw Indiana from a lawsuit which is attempting to nullify the Affordable Care Act (ACA) ",
+      "subjects": [
+        "urge the attorney general to withdraw Indiana from a lawsuit against the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8cddfc23d3c26fb213b341f54b01f1cca11ac1677b5810efa37679610479141",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2020/bills/senate/337/details",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-337-2020",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: yea (tally 43–6).",
+      "subjects": [
+        "change many insurance and health care laws, and have the state study changes to its Medicaid program"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2037d8d67d1fb31a0bfa2369808b04c14c7717e10c534172d05259096f7fd5d6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2022-02-01: nay (tally 37–12).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "855637ab0bc6286eb331638f6cf3993e0f0bc4d3ae357e13875b83de286d8259",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2022-03-08: nay (tally 35–15).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5852cf8b0889195a2ae8cfe2935e07424f7724a0ca0cac9cb44ac6e4ea4fe462",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-18",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2023-04-18: yea (tally 45–5).",
+      "subjects": [
+        "change many education rules, including letting four-year-olds get tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6efaba9cdbec556fd707f091ab93049dfa2c0013060ce7c8ebcc2d412a17974b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2023-04-28: nay (tally 40–10).",
+      "subjects": [
+        "change many education rules, including rules for school scholarships that can pay for education or prekindergarten tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7eea21d4fe372701afd06c934f13366c7708915d382b902f2583d22a8b9bd70c",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2024-03-05: nay (tally 38–10).",
+      "subjects": [
+        "change several education rules, including letting brothers and sisters of students with disabilities have state education accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "afc68f1fe100cee58ec5ab0f746a486d6ab84dbdaa414c998c0adab0266f22a7",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2024-03-08: yea (tally 39–8).",
+      "subjects": [
+        "change several education rules, including letting brothers and sisters of students with disabilities have state education accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4eba619e98240dd171bcf333f6fa8d0140b718c6cce554138dbb701e59493837",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2025-04-15: nay (tally 32–16).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "213f4c4e267fb63ee1b56da6d0eaba4b8c35aade623e80fb3ea80501a1e6f1c0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2025-04-24: nay (tally 28–22).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba087cbc1122adcee9418c6397517faca0cb8a46b3f5af2d61601320300f5247",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/358/details",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-358-2025",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2025-02-20: nay (tally 39–10).",
+      "subjects": [
+        "change several education rules, including approved teaching materials and which private schools can take vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cb17e60d8c729777557dce5ef31904cf115b19e5de0177e890bc0839cd88a159",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/358/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-358-2025",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2025-04-24: nay (tally 37–12).",
+      "subjects": [
+        "change several education rules, including approved teaching materials and which private schools can take vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "69386a356902942764f15cfb9c424cedbca465a956944e1406fb31b40d8f0b33",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/363/details",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-363-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 363 (2025): Victims of bullying.",
+      "subjects": [
+        "let students who were bullied get state-funded education accounts that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b10185f95f2d420486691f6d529ffddddf8e8fd4a89c14025719884bf1a5891e",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/373/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-373-2025",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2025-04-24: nay (tally 31–19).",
+      "subjects": [
+        "change several education rules, including when a group can lose the right to give tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fee10593f5500d9f789b84d66fe35acf3cbdeb3898da210441716b77daea966f",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1266/details",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1266-2026",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2026-02-27: nay (tally 28–19).",
+      "subjects": [
+        "change many education rules, including how the state corrects private school voucher payments"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "951cd21944ae15fc417b2fabae5840a63c0115b9581eaac1898bf46666bdab0b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/bills/senate/282/",
+      "date": "2014-02-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-282-2014",
+      "act": "nay",
+      "motion": "Floor -",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, Floor -, 2014-02-24: nay (tally 62–36).",
+      "subjects": [
+        "add special education money to private school vouchers, which have an income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "78599793968033a0708bbbdd238b7f33b62b0d92b603a6ee731b668a2f8544f9",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2016/bills/house/1005/",
+      "date": "2016-03-09",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1005-2016",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2016-03-09: nay (tally 52–43).",
+      "subjects": [
+        "change several education rules, including letting families under an income limit apply for private school vouchers in the middle of the scho"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "619eec2940534d33af1f38ad172c3243a36918b64cae58dac9566d975c92405c",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0185.PDF.pdf",
+      "date": "2011-02-15",
+      "date_precision": "day",
+      "instrument_id": "IN-HJR-6-2011",
+      "act": "yea",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "IN House, Third reading passed, 2011-02-15: yea (tally 70–26).",
+      "subjects": [
+        "an amendment to the Indiana constitution to recognize only marriage between one man and one woman and to bar any similar legal status, such "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1083,6 +1856,148 @@
       "found": 1,
       "at": "2026-10-31T20:33:39.734Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Indiana Vote411 voter guide candidate answers voter ID General Assembly",
+        "search: Indiana House Democrats voter ID proof of citizenship SAVE Act statement representative",
+        "search: Indiana legislator candidate questionnaire voter ID Indiana Capital Chronicle",
+        "search: Indiana Senate Democrats Greg Taylor Fady Qaddoura voter ID citizenship verification bill statement",
+        "search: Indiana mail ballot ID number bill testimony Rep. Carey Hamilton OR Matt Pierce OR Ed Delaney",
+        "search: Indiana candidate debate voter ID election integrity Indiana House candidate interview",
+        "search: Indiana Republican legislators SAVE Act proof of citizenship register to vote Indiana lawmakers",
+        "search: Indiana Citizenship verification voter registration bill 2025 House Elections Committee Wait Lawson Bennett",
+        "search: Indiana House Democratic Caucus news release voter ID absentee ballot",
+        "search: Indiana Senate candidate forum voter ID 2024 Yoder Pol Ellington Fiechter",
+        "search: Indiana Citizen lawmakers voter ID early voting ID bill Senate Elections Committee 2026",
+        "search: League of Women Voters Indiana legislators voter ID candidate responses Indiana Voter Guide",
+        "search: HB 1680 Indiana proof of citizenship Democrats Pierce Hamilton Porter Pryor Summers floor vote",
+        "search: Indiana SB 10 student ID not valid voter ID senators vote",
+        "search: Indiana 2024 HB 1264 House debate Democrats Moed Dvorak Klinker Pack Summers citizenship",
+        "search: Ballotpedia Candidate Connection Indiana House voter ID photo ID candidate survey 2024",
+        "search: Indiana Democrats lawsuit voter citizenship crosscheck naturalized voters lawmaker quoted 2026",
+        "search: Indiana House Republican candidate website election integrity voter ID Cole Novak Dant Chesser",
+        "search: Indiana House Bill 1264 proof of citizenship voter registration legislators debate",
+        "search: Indiana Senate Bill 10 2025 voter ID mail ballot Democrats said floor debate",
+        "search: Indiana mail-in ballot ID number bill Rep. Carey Hamilton Matt Pierce testimony",
+        "search: Indiana Senate Democrats voter ID bill Qaddoura Taylor Yoder",
+        "search: Indiana Capital Chronicle voter ID citizenship bill House committee Wait Lawson",
+        "search: Indiana SAVE Act legislators Garcia Wilburn Hatcher",
+        "search: Indiana 2024 HB 1264 citizenship verification Senate vote Democrats opposed",
+        "search: Indiana voter ID law 2005 Randolph Summers",
+        "search: Indiana student ID voting bill Gore",
+        "search: iga.in.gov voter ID absentee ballot bill Wesco",
+        "search: Indiana Democrats proof of citizenship voting bill House Democrats",
+        "search: Indiana Senate Elections Committee citizenship bill 2026",
+        "search: Indiana HB 1680 2025 proof of citizenship House vote",
+        "search: Hamilton amendment HB 1264 election security floor",
+        "search: Indiana 2026 session elections bill Pol Pierce",
+        "search: indianahousedemocrats.org voter ID student ID",
+        "search: indianasenatedemocrats.org election bill voter ID citizenship",
+        "search: Indiana House passes student ID ban SB 10 floor debate",
+        "search: Indiana Democratic legislators voter ID mail ballots bill statement caucus",
+        "search: Indiana House Democrats press release proof of citizenship voter registration HB 1264",
+        "search: Indiana Senate Democrats SAVE Act statement Qaddoura OR Yoder OR Taylor OR Randolph",
+        "search: Indiana lawmakers op-ed voter ID absentee ballot citizenship verification",
+        "search: Indiana Republican legislators Morales Wait Fiechter Bennett voter ID citizenship bill quote",
+        "search: Indiana legislators letter SAVE America Act Congress signed state lawmakers",
+        "search: Indiana General Assembly 2025 election bill citizenship check voter rolls Carey Hamilton Matt Pierce",
+        "search: Indiana Capital Chronicle voter ID ballots bill lawmakers said",
+        "search: Indiana mail ballot ID number driver's license absentee application law legislators",
+        "search: indianahousedemocrats.org voting ID election bill",
+        "search: Indiana Senate Democrats newsletter election law photo ID voters",
+        "search: Indiana 2026 session bill proof of citizenship vote Democrats oppose House committee testimony",
+        "search: Indiana House Democrat Carey Hamilton OR Ragen Hatcher OR Victoria Garcia Wilburn proof of citizenship voter registration bill said",
+        "search: indems.org press release student ID voting SB 10 Democrats statement",
+        "search: Indiana Senate Democrats Greg Taylor election bill SB 10 student ID voting floor speech",
+        "search: Indiana naturalized citizens lawsuit proof of citizenship voter registration lawmakers react Democrats",
+        "search: Indiana Senate committee HB 1679 HB 1680 proof of citizenship amendment removed lawmakers",
+        "search: Indiana state representative candidate voter ID questionnaire Indiana Citizen voter guide 2026",
+        "search: Indiana House Republicans press release Wesco Wait election integrity citizenship voter ID Rep. quote",
+        "search: Indiana Citizen Election security bill clears Indiana House Democrats concerns"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Niezgodski\" Indiana state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Niezgodski\" Indiana state senator campaign website issues abortion life reproductive rights; \"David Niezgodski\" Indiana state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"David Niezgodski\" Indiana state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"David Niezgodski Senator Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:35:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Niezgodski\" Indiana state senator oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Niezgodski\" Indiana state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29517/race/4872/election/784 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29517/race/4872/election/480 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29517/race/19452/election/1203 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

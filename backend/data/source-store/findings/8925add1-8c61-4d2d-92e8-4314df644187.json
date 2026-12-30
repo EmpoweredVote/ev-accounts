@@ -645,6 +645,296 @@
         "fetched_at": "2026-10-30T23:33:45.270Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "c41ddd960dbe183f95d0b74bcfc960b288357d63d8ef6e59ac00d036d0451f6f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4198",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4198-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-10, sponsor list on file",
+      "note": "co sponsor of TX-HB-4198-2025 (introduced 2025-03-10, sponsor list on file): HB 4198 (2025-2026 Texas Regular Session): Relating to the standards for a school district's library collection development policies; providing a civil penalty.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:42.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4198-2025",
+          "sha256": "eda8e15c12bbba1b192241389412549f1bebfe932f62c324b8a05d4e2bfb78e4"
+        }
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d748811cacb5de1e777c270685b5b344b121f91b96f3dd8aa38aa3767bb1f5f8",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2197",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2197-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-2197-2025 (LegiScan sponsor list): Relating to the protection of an unborn child's rights and criminal liability and justification for prohibited conduct..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-2197-2025/TX-HB-2197-2025.introduced.txt",
+          "sha256": "7796479f7b30892d71b14dfb5b5a3298649e680ed4659425cda207d0e65a9787"
+        }
+      }
+    },
+    {
+      "id": "e0c4c450fff9781dad28480aa611f102abd927ea2a6f04cbf4184d86a070f8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f48a2d1faeea5ca884445a3da874e873c3a8f28ea51673457aa9270f751d7c61",
+      "kind": "record",
+      "url": "https://www.texaspolicyresearch.com/wp-content/uploads/2026/07/Open_Response_Letter_From_TX_Republicans.pdf",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "The individuals unlawfully crossing into Texas are not “migrants.” They are illegal aliens who knowingly violate the laws of both the United States and the State of Texas. Every sovereign nation has both the right and the obligation to determine who may enter its territory. Enforcing those laws is neither immoral nor incompatible with human dignity. It is the foundation of national sovereignty. Your assertion that “the dignity and the life of every migrant must take precedence over any enforcement measure” fundamentally misunderstands the duty of elected officials in Texas. Our first obligation is to protect the lives, liberties, property, and constitutional rights of the citizens we were elected to serve. The dignity and security of Texans will always come before the demands of those who choose to violate our laws. Texas owes no apology for defending its border.",
+      "act": "signed",
+      "motion": "Open letter of Texas House members to Mexican Senator Loera De la Rosa on the border, July 2026",
+      "note": "ACT: signed this open letter of Texas House members to a senator of Mexico.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security unread pages opened one by one (step 26)",
+        "fetched_at": "2026-12-27T05:40:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fd8b795dd929b6be0791fdea673ba8bac45639edbee125fe7669d018621799d5",
+          "sha256": "fd8b795dd929b6be0791fdea673ba8bac45639edbee125fe7669d018621799d5"
+        }
+      }
+    },
+    {
+      "id": "83b8d077c0ff2538123fe9363af499948cd023d6f104a11b26b953f6fb2446d7",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB16/2025",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-16-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session SB16: Wesley Virdell is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec406df0e0fa333280eae4e0254aab4a59c72ecc34fc7d313818df65acb26336",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB2332/2025",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2332-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan TX 89th Legislature Regular Session HB2332: Wesley Virdell is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2de8169187b5942f85f5706f548c338c8fab0391917eeb194b8951cc6a2cd81e",
+      "kind": "own-words",
+      "url": "https://texasscorecard.com/local/congressional-district-11-candidate-interview-wesley-virdell/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Virdell says Obamacare needs to be repealed “lock, stock, and barrel,”",
+      "note": "Quoted in a candidate interview (congressional race), on repealing Obamacare.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -713,6 +1003,111 @@
       "found": 4,
       "at": "2026-10-30T23:33:45.270Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Wesley Virdell\" Texas state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Wesley Virdell Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:44:43.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 2 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages on the list of unread pages, opened one by one in a visible browser"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:40:39.000Z",
+      "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wesley Virdell\" Texas state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Wesley Virdell\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 2 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48431/race/6652/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48431/race/6652/election/871 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48431/race/6652/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48431/race/32428/election/1471 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48431/race/6568/election/671 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Wesley Virdell of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Wesley Virdell Texas house of representatives official website issues health care\": finished",
+        "15 pages listed, 5 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:08:27Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1,0 +1,218 @@
+{
+  "politician_id": "97243dc4-1b2c-4e37-b480-264f47b3f1bd",
+  "findings": [
+    {
+      "id": "967bfdb5fdafa69d486e00bbf459c1f6a85f2d67edf431581dc9467bf96e8a1f",
+      "kind": "own-words",
+      "url": "https://news.wnin.org/2026-04-13/congressional-candidates-take-questions",
+      "date": "2026-04-11",
+      "date_precision": "day",
+      "passage": "We're making up a problem or a solution to a problem that doesn’t exist.",
+      "note": "As city council member and candidate for Congress, at a forum, asked about the SAVE Act.",
+      "subjects": [
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T09:05:28Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d77062c2f6494e80fd1b7baa18c30e6e6ce7aeb036feab92e368d4040a5bc419",
+          "sha256": "d77062c2f6494e80fd1b7baa18c30e6e6ce7aeb036feab92e368d4040a5bc419"
+        }
+      }
+    },
+    {
+      "id": "b07bd19383df20bdcf5dae889e0b5ec7f6a3d5af68a8d5c23f837e83714c7e49",
+      "kind": "own-words",
+      "url": "https://maryallenforcongress.com/priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The current administration has further pulled back on regulations to protect our health, delaying regulation of coal ash and PFAs in drinking water, pulling back mercury and air toxin standards for power plants, and repealing methane emission standards for the oil and gas sector.",
+      "note": "Her congressional campaign site, Priorities page, on federal limits on coal and oil and gas.",
+      "subjects": [
+        "federal limits",
+        "oil and gas methane",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/514d0a1a5165218cd26065419088419f09b9427cc22161d443278687849a3fdf",
+          "sha256": "514d0a1a5165218cd26065419088419f09b9427cc22161d443278687849a3fdf"
+        }
+      }
+    },
+    {
+      "id": "d89c1b69d9341c449bf2b1a9830d532c897cde80cc8b353f768c31c3b7585e26",
+      "kind": "own-words",
+      "url": "https://maryallenforcongress.com/priorities",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Our kids are missing school because of rising asthma rates linked to outdated, polluting coal plants in our backyards.",
+      "note": "Her congressional campaign site, Priorities page, on coal plants.",
+      "subjects": [
+        "coal plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:37:17.413Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/514d0a1a5165218cd26065419088419f09b9427cc22161d443278687849a3fdf",
+          "sha256": "514d0a1a5165218cd26065419088419f09b9427cc22161d443278687849a3fdf"
+        }
+      }
+    },
+    {
+      "id": "d776a1e5dc7b70afad0dc6be6c77a1b6868b8a0da8053237aadfaa096bf6c257",
+      "kind": "own-words",
+      "url": "https://maryallenforcongress.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Universal healthcare lowers costs for all of us by focusing on prevention instead of emergencies. Healthcare not tied to our jobs gives us the freedom to start businesses, leave jobs that aren’t working for us anymore, and transition employers without having to find new doctors.",
+      "note": "Her congressional campaign site, priorities page, on universal healthcare not tied to jobs",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Evansville Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council OR mayor"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mary Allen\" Evansville Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mary Allen\" Evansville Indiana guns gun safety gun rights position candidate questionnaire: finished; 6 pages listed, 5 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mary Allen\" Evansville Council Member Indiana campaign website issues abortion life reproductive rights; \"Mary Allen\" Evansville Council Member Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Mary Allen\" Evansville Council Member Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 8 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 18 pages listed, 12 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T03:43:34Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 64)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mary Allen\" Evansville Indiana oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mary Allen\" Evansville Indiana candidate questionnaire library book bans: finished",
+        "10 pages listed, 4 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/94230/race/30591/election/1456 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Mary Allen Evansville Indiana city council candidate questionnaire health care insurance\": finished",
+        "search 2 \"What has Mary Allen of Evansville Indiana city council said about health insurance, Medicare for All or the Affordable Care Act?\": finished",
+        "20 pages listed, 14 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:43:44Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -6,9 +6,10 @@
  * own words and any of the starter tags (or none). The older blank classes stay as detail under the last
  * two: `source-gap` is no stance found; `gate`, `wording`, `no-lever`, `off-question` and `nay-only` are
  * doesn't fit. `checkCode` is the mechanical check a code passes before it counts: every cited finding is on
- * file, a local record never seats alone (RULINGS.md "Stage 5 rulings"), and `evidence_basis` says what the
+ * file, a local record never seats alone unless it is the body's own ordinance on a topic it controls (local.lr1), and `evidence_basis` says what the
  * cited findings are. Pure.
  */
+import { ladderSize } from './ladderSize.js';
 import { z } from 'zod';
 import { BLANK_CLASSES, type BlankClass } from './seatRate.js';
 import type { Finding, PersonFindings } from './sourceStore.js';
@@ -59,12 +60,27 @@ export function basisOf(cited: Finding[]): 'record' | 'own-words' | 'joint' {
   return kinds.size > 1 ? 'joint' : kinds.has('own-words') ? 'own-words' : 'record';
 }
 
+/** A letter or statement the person signed by name (codebook Q8): their own act, and it can place anyone at any level. A bill signed into law carries a bill id. */
+export const signedLetter = (f: Finding): boolean => f.kind === 'record' && f.act === 'signed' && !f.instrument_id && !f.local_record;
+
+/**
+ * Topics where a city or county itself sets the rules, so a member's Yes on the body's own ordinance can place them
+ * alone (ruling local.lr1, which narrows stage5.local-records-own-words). Add a topic only when its local row in
+ * inform.compass_topic_roles has evidence_basis `record`.
+ */
+export const LOCAL_LEVER_TOPICS: ReadonlySet<string> = new Set(['fossil-fuels']);
+/** The body's own numbered ordinance, voted Yes. A resolution that states a position never passes (local.lr5). */
+export const ownOrdinance = (f: Finding): boolean =>
+  f.kind === 'record' && f.local_record === true && f.act === 'yea' && /\bordinance no\. ?\S*\d/i.test(f.motion ?? '') && !/\bresolution\b/i.test(f.motion ?? '');
+
 /** Problems with one code, in plain words; an empty list means it passes. */
-export function checkCode(code: Stage5Code, pf: PersonFindings): string[] {
+export function checkCode(code: Stage5Code, pf: PersonFindings, now: Date = new Date()): string[] {
   const out: string[] = [];
   const parsed = Stage5CodeSchema.safeParse(code);
   if (!parsed.success) return parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`);
   if (pf.politician_id !== code.politician_id) out.push('the findings file is for another person');
+  // A build script with a typed-in time wrote 15:00 at 08:15; the quote check made in between then looked older than the code (healthcare step 25).
+  if (Date.parse(code.coded_at) > now.getTime() + 5 * 60_000) out.push(`coded_at ${code.coded_at} is in the future: write the real time, or a later quote check does not count`);
   // A seat voters will see never rests on an unchecked script rule: this runs at ingest, in the report and at write.
   if (code.coded_by === SCRIPT_CODER && !code.script_check) out.push(NEEDS_STANDING_CHECK);
 
@@ -79,8 +95,10 @@ export function checkCode(code: Stage5Code, pf: PersonFindings): string[] {
 
   if (code.outcome === 'seated') {
     if (code.value === undefined) out.push('a seat needs a value');
-    if (cited.some((f) => f.local_record) && !cited.some((f) => f.kind === 'own-words')) {
-      out.push('a local record never seats alone: it supports their own words, so cite their own words too');
+    if (code.value !== undefined && code.value > ladderSize(code.topic_key)) out.push(`${code.topic_key} has ${ladderSize(code.topic_key)} rungs, so ${code.value} is not a rung`);
+    const localSeats = LOCAL_LEVER_TOPICS.has(code.topic_key) && cited.some(ownOrdinance);
+    if (cited.some((f) => f.local_record) && !localSeats && !cited.some((f) => f.kind === 'own-words' || signedLetter(f))) {
+      out.push('a local record never seats alone: it supports their own words, so cite their own words, or a letter they signed, too');
     }
   } else if (code.value !== undefined) {
     out.push(`a ${code.outcome} code carries no value`);

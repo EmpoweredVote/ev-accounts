@@ -2387,6 +2387,339 @@
           "sha256": "6950302e239d4bb636250062efdeb8f1013ca8a67b6aba641728c35ec7809ea0"
         }
       }
+    },
+    {
+      "id": "09f961f2b1af196d28c2c9473b55fda1aa9c00f38653e8b31ac2d5b44ce92fb5",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2022-02-24: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "209b6935118c95141debebea09945abc8aed8aee3219aa308169a383b2569527",
+      "kind": "record",
+      "url": "https://wpln.org/tn-senate-gop-letter-supporting-pres-trump",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "We believe that, due to unprecedented mail-in voting and razor-thin margins in multiple states, the ultimate result remains uncertain. There have been reports of irregularities in many critical states such as Michigan, Georgia, Nevada and Pennsylvania. Until these irregularities have been thoroughly investigated and court appeals have been exhausted, no winner should be declared.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state senators to Tennessee voters on the presidential election, November 10, 2020",
+      "note": "Signed letter, a week after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.918Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30",
+          "sha256": "af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30"
+        }
+      }
+    },
+    {
+      "id": "31f8e18db6d32f8f661dfcea29eaa571ca112c76cabef93fb0646452695f791d",
+      "kind": "record",
+      "url": "https://bw-wgnsce-site.s3.amazonaws.com/media_library/TN_Senate_GOP_letter_supporting_Pres._Trump.pdf",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "We believe that, due to unprecedented mail-in voting and razor-thin margins in multiple states, the ultimate result remains uncertain. There have been reports of irregularities in many critical states such as Michigan, Georgia, Nevada and Pennsylvania. Until these irregularities have been thoroughly investigated and court appeals have been exhausted, no winner should be declared.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state senators to Tennessee voters on the presidential election, November 10, 2020",
+      "note": "Signed letter, a week after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:37:04.617Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30",
+          "sha256": "af56d4bdca282914eb2df0711d20c8b973be2afdaf5e7f437addec886d601a30"
+        }
+      }
+    },
+    {
+      "id": "c9bc72e119e8bee9ced3276db7f69ae667b37af1228c37e6b47bb451a6a6c25d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1180&ga=110",
+      "date": "2017-05-01",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1180-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: THIRD CONSIDERATION AMENDED",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: THIRD CONSIDERATION AMENDED, 2017-05-01: yea (tally 27–3); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1180-2017.txt",
+          "sha256": "bb7bba6caf699faaff229d56c4a86cd9cf740588077948d1e1445d88a7935b45"
+        }
+      }
+    },
+    {
+      "id": "e2702a0d2cc6d40569792996717a058544a179f7a5daeb1d3c14c6b4489967b4",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2019-04-22: yea (tally 25–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d8cc3915eef56dddb1a6f945b5ce2464a3d864fe2f2b7fb0a51715bb2d436",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2024-04-10: yea (tally 26–3); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6802075b6a47fd3506fe580a40fc060f4df363d37155147750e9efce01b892f8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2026-04-13: yea (tally 26–6); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7a331dc8c6808748c78ba583f28f333424653b717ddfba349299d7e2c72749b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2023-03-13: yea (tally 27–6); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b07b36eff218628dbb355d8bd3879c1099320f3996b32070396c4db5e69c33f",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-1257-2019 (LegiScan sponsor list): SB 1257 / HB 1029 (Human Life Protection Act), Public Chapter 351 (111th GA 2019) — Trigger ban: abortion is a Class C felony; affirmative defense for a licensed physician acting to prevent death or serious risk of substantial and irreversible impairment of a major bodily function..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ebfc109de7b5eaac27c82da77ea5702b8b6378a4ceb712ea9f898d1dacbccf56",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HJR1009&ga=112",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "TN-HJR-1009-2021",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Motion to Adopt",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TN Senate, FLOOR VOTE: Motion to Adopt, 2022-04-04: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "Commends policies that increase domestic oil and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HJR-1009-2021.openstates.txt",
+          "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
+        }
+      }
+    },
+    {
+      "id": "e99652bc11208c79cd4565204a024fe224bbc28269fda2bc320bd37a64ec0458",
+      "kind": "record",
+      "url": "https://legiscan.com/TN/rollcall/HB0270/id/107240",
+      "date": "2010-05-10",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-270-2009",
+      "act": "yea",
+      "motion": "Senate: passed as amended",
+      "note": "Voted Yes (20-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from the LegiScan dataset on this Mac",
+        "fetched_at": "2026-12-27T16:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "39df7e2921c56996a952c2647a46e6b60d0dc015d113f31e56b7034122840368",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1163&GA=113#senate-2024-02-15",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-1163-2023",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  2/15/2024  Passed (1), 2024-02-15: yea (tally 27–6).",
+      "subjects": [
+        "state that health care sharing ministries, nonprofit groups whose members help pay each other's medical bills, are not in the insurance busi"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "6ebd7a5fba5a471eb2fc22fe7e10afe28ef53306e9d00fca689b2b2aec5b05ef",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2503&GA=114#senate-2026-04-21",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2503-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  4/21/2026  Passed, 2026-04-21: yea (tally 24–9).",
+      "subjects": [
+        "let insurers sell short-term health plans, and plans that pay a fixed amount for hospital care, on the federal health insurance marketplace "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -2428,6 +2761,78 @@
       "found": 11,
       "at": "2026-11-12T15:13:42.074Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://wpln.org/tn-senate-gop-letter-supporting-pres-trump"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.918Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://bw-wgnsce-site.s3.amazonaws.com/media_library/TN_Senate_GOP_letter_supporting_Pres._Trump.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:37:04.617Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ken Yager\" Tennessee state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ken Yager\" Tennessee state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ballotpedia.org/Ken_Yager"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ken Yager\" Tennessee state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/1347/race/20607/election/1116 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1347/race/20607/election/1242 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1347/race/605/election/180 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

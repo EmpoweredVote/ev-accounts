@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T18:25:32.020Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/06737602e39fc324e65daa570dba696711010a92202527c83cb030c01eab1417",
+          "sha256": "06737602e39fc324e65daa570dba696711010a92202527c83cb030c01eab1417"
+        }
       }
     },
     {
@@ -41,7 +45,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T18:25:32.020Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7b150de2c5060fe511e291eb16b4bf90fe78d8972deb03f0e28a130f4e28035f",
+          "sha256": "7b150de2c5060fe511e291eb16b4bf90fe78d8972deb03f0e28a130f4e28035f"
+        }
       }
     },
     {
@@ -62,7 +70,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T18:25:32.020Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fe6904077732377e4ba9a14d88b888c3059a3a6ee64e152d7193d9e7f9de4e41",
+          "sha256": "fe6904077732377e4ba9a14d88b888c3059a3a6ee64e152d7193d9e7f9de4e41"
+        }
       }
     },
     {
@@ -83,7 +95,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T18:25:32.020Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f5455b1e2d39bda27fed84c97202a89cd61ee85bb85f43504f49608ceaf8c9de",
+          "sha256": "f5455b1e2d39bda27fed84c97202a89cd61ee85bb85f43504f49608ceaf8c9de"
+        }
       }
     },
     {
@@ -615,6 +631,285 @@
           "sha256": "0ef291cfd74085bb52894cd80becc9b5ac928f1dbf345370ce65a371b0abdf97"
         }
       }
+    },
+    {
+      "id": "48ddb39c6ef32954f25ca4130f92c7219fe8f5947893cd61f9847af848399ec5",
+      "kind": "own-words",
+      "url": "https://hoptownchronicle.org/?p=96341",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "produces a Social Security card to show the same, should be able to vote",
+      "note": "Argued in 2024 for accepting a Social Security card, which has no photo, from voters who also swear to who they are. Their words: \"produces a Social Security card to show the same, should be able to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4cc428647c1679d9519f38cdff83f2149e975e1f73a6b212295a3219a8421eb",
+          "sha256": "f4cc428647c1679d9519f38cdff83f2149e975e1f73a6b212295a3219a8421eb"
+        }
+      }
+    },
+    {
+      "id": "648a8f49997dd06c874d47cbfe3a56a26d88e94869d05262eeb157770ce58a97",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 3487",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3487, 2025-03-12: nay (tally 30–7); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "e829910aba1be97c91c76b9790e0e0d8a22924b019bda1fbb9876120c2e19360",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-07",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 2553",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2553, 2023-03-07: nay (tally 30–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "dc653e4a50b4e615a2ae978da28b1608f3512366d648a8eae3a43bc0dd9cf4e1",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 2736",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2736, 2023-03-29: nay (tally 31–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "cf5b785c1ea3dfb235b3617cc215e3d4c6999768a552438cafd4f22642416e59",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/law/acts/25RS/documents/0121.pdf",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] The cabinet shall establish licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "nay",
+      "motion": "Voted no on the final passage of House Bill 90 over the governor's veto in the Senate, 31 to 7",
+      "note": "Voted no on House Bill 90 in the Senate on 2025-03-27 (31 to 7 over the governor's veto), which sets license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7f9f33c8712c27c3283180bf11c35c520907bb979e362374edd31364ab58f126",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/24RS/sb103/orig_bill.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "\"freestanding birthing center\" means any health facility, place, or institution which is not a hospital [...] establishing licensure standards for freestanding birthing centers [...] no person shall perform an abortion in a freestanding birthing center.",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of Senate Bill 103 of 2024",
+      "note": "Sponsor or co-sponsor of Senate Bill 103 of 2024, which would set license rules for birthing centers outside hospitals and says that no one may perform an abortion in them.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3b9a8c693dbf4c41109351b59dd3bc16f97c32449b6e85c0a5d6a97a39abfff6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb2.html",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-2-2024",
+      "act": "nay",
+      "motion": "Third Reading RSN# 3008",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, Third Reading RSN# 3008, 2024-03-15: nay (tally 27–8).",
+      "subjects": [
+        "let voters decide on a change to the state constitution that would allow state money for education outside the public schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2692e7024ee7011b79211780c3ba27e23f56537f8aa69bd61c0e94aabcd5c62c",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "nay",
+      "motion": "PASS HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, PASS HB 1, 2026-02-27: nay (tally 33–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d1c69ebe1d109193dd6b7a4299dcb5be5a6cdee577eee61224e9065bda9448e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "nay",
+      "motion": "OVERRIDE VETO FINAL PASSAGE HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, OVERRIDE VETO FINAL PASSAGE HB 1, 2026-03-17: nay (tally 31–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "16c265c6196b25bffe0e465988ef7808025fe6a44836ec1ac2bfbb2160116256",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb186.html",
+      "date": "2024-03-28",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-186-2024",
+      "act": "yea",
+      "motion": "Third Reading W/FINAL ccr1 RSN# 3155",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KY Senate, Third Reading W/FINAL ccr1 RSN# 3155, 2024-03-28: yea (tally 37–0).",
+      "subjects": [
+        "require a report on the cost of any bill that would make health plans cover more"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea0f507de30873fe146ba7cf0240001d9ad1897d2e51bcf142d7f22baa3e0f70",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb115.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-115-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 115 (2026): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -686,6 +981,196 @@
       "found": 4,
       "at": "2026-11-14T14:04:29.636Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Kentucky voter guide candidate questionnaire voter ID General Assembly candidates",
+        "search: Vote411 Kentucky state representative candidate photo ID polls answer",
+        "search: Kentucky HB 44 voter ID 2023 House floor debate representatives quoted",
+        "search: Kentucky Lantern voter ID bill senator says photo ID Reed/Webb/Chambers Armstrong",
+        "search: Kentucky SAVE Act proof of citizenship state legislators statement 2025 2026",
+        "search: Kentucky House Bill 2026 voter ID mail ballots proof of citizenship Berg/Herron/Kulkarni",
+        "search: Kentucky candidate forum interview voter ID state representative election integrity",
+        "search: Kentucky voter ID law HB 574 House debate Dotson/Nemes/Marzian/Aull",
+        "search: Kentucky Senate voter ID Neal/Thomas/Nunn/Rawlings/Bledsoe election bill",
+        "search: Kentucky legislators letter pledge newsletter voter ID photo ID election integrity",
+        "search: Kentucky Herald-Leader Courier Journal candidate questionnaire voter ID 2024 legislative candidates",
+        "search: Kentucky 2026 session election bill photo ID absentee ID number Adams",
+        "search: Sweeping elections bill draws bipartisan opposition but clears Kentucky House HB 139",
+        "search: Kentucky Republicans voter ID Beshear veto override HB 139 Democrats Marzian/Willner/Herron/Burke/Hampton",
+        "search: Ballotpedia Candidate Connection Kentucky House 2024 election integrity voter ID",
+        "search: Kentucky House passes HB 534 citizenship verification noncitizen voting lawmakers said",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators said",
+        "search: Kentucky Senate Bill 216 voter ID 2023 senators debate Thayer",
+        "search: Kentucky House Bill 1 2025 voter ID proof of citizenship Kentucky House vote debate",
+        "search: Kentucky HB 44 2026 voter ID bill House floor Democrats Republicans quoted",
+        "search: Kentucky Lantern voter ID bill committee testimony lawmakers",
+        "search: Kentucky SAVE Act proof of citizenship state legislature bill citizenship verification voter rolls Rep.",
+        "search: Kentucky mail-in absentee ballot ID requirement bill lawmakers 2026",
+        "search: Kentucky House State Government Committee voter ID bill Rep. named",
+        "search: Kentucky Senate State and Local Government voter ID Sen. Neal/Thomas/Chambers Armstrong/Berg",
+        "search: Kentucky voter ID law 2023 HB 574 photo ID polls lawmakers",
+        "search: Kentucky Legislature Research Commission voter ID bill 2026 session news",
+        "search: Kentucky legislators voter ID Rep. Sen. statement Camuel/Bojanowski/Burke/Kulkarni",
+        "search: Kentucky House Bill 534 Senate vote citizenship verification Democrats county clerks",
+        "search: Kentucky House Bill 139 2026 proof of citizenship voter registration documentation sponsor",
+        "search: Kentucky Amendment 1 2024 citizenship voting SB 143 lawmakers debate",
+        "search: Kentucky House Elections Committee voter ID 2020 SB 2 House debate",
+        "search: Kentucky student ID voter bill 2024 House vote HB 374 SB 80",
+        "search: Kentucky veto override 2026 election bills Beshear voter ID",
+        "search: Kentucky House Bill 44 voter ID 2023 legislators statement photo ID",
+        "search: Kentucky legislator op-ed voter ID photo ID polls",
+        "search: Kentucky SAVE Act proof of citizenship legislators Kentucky General Assembly resolution",
+        "search: Kentucky Senate Republican caucus press release voter ID Southworth Mills Adams",
+        "search: Kentucky House Democratic caucus voter ID mail ballots ID number Marzian Neal statement",
+        "search: Kentucky 2026 election bill voter ID mail-in ballot proof of citizenship",
+        "search: Kentucky Lantern voter ID bill lawmakers said",
+        "search: Kentucky lawmaker newsletter constituents voter ID election integrity",
+        "search: Kentucky Cassie Chambers Armstrong voter ID",
+        "search: Kentucky Rep. Decker/Holloway/Calloway voter ID election bill",
+        "search: Kentucky Senator Webb/Thomas/Berg/Herron voter ID suppression",
+        "search: Kentucky Rep. Dotson/Lockett/Bauman/Rabourn/Imes election integrity voter ID",
+        "search: Kentucky HB 534 2026 T.J. Roberts paper ballots Democrats quoted",
+        "search: Kentucky HB 139 2026 veto override voter ID statements",
+        "search: Kentucky House Bill 923 voter registration citizenship 2026",
+        "search: Kentucky Senate bill restrict more forms voter ID Tichenor 2026",
+        "search: Kentucky state representative Facebook post SAVE America Act",
+        "search: Kentucky voter ID veto override 2020 House Democrats quoted",
+        "https://www.wkms.org/2026-02-18/kentucky-senate-advances-bill-to-restrict-more-forms-of-voter-id",
+        "https://apps.legislature.ky.gov/record/26rs/SB154.html",
+        "https://hoptownchronicle.org/?p=96341",
+        "https://hoptownchronicle.org/?p=82469",
+        "https://news.yahoo.com/college-issued-student-ids-wouldn-204501050.html",
+        "https://news.yahoo.com/kentucky-bill-curbing-college-ids-170553022.html",
+        "https://www.lex18.com/news/covering-kentucky/bill-targeting-college-ids-clears-kentucky-senate-in-effort-to-revise-voter-identification-law",
+        "https://lpm.org/news/2024-01-24/ky-senate-bill-rejecting-student-ids-as-valid-voter-identification-passes-committee",
+        "https://www.wkyufm.org/2026-02-18/kentucky-senate-advances-bill-to-restrict-more-forms-of-voter-id",
+        "https://www.weku.org/the-commonwealth/2024-01-30/kentucky-senate-adopts-toughened-voter-id-legislation",
+        "https://www.wuky.org/wuky-news/2026-02-20/kentucky-bill-rolls-back-two-forms-of-accepted-voter-id"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cassie Chambers Armstrong\" Kentucky state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Cassie Chambers Armstrong\" Kentucky state senator campaign website issues abortion life reproductive rights; \"Cassie Chambers Armstrong\" Kentucky state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Cassie Chambers Armstrong\" Kentucky state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 2 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cassie Chambers Armstrong Senator Kentucky 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:54:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cassie Chambers Armstrong\" Kentucky state senator oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Cassie Chambers Armstrong\" Kentucky state senate official campaign website issues priorities",
+        "search: \"Cassie Chambers Armstrong\" Kentucky state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Cassie Chambers Armstrong\" Kentucky state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ballotready.org/people/cassie-chambers-armstrong",
+        "https://spectrumnews1.com/ky/louisville/in-focus-shows/2024/03/14/chambers-armstrong-talks-general-assembly",
+        "https://spectrumnews1.com/ky/louisville/news/2023/02/22/cassie-chambers-armstrong-on-her-special-election-win",
+        "https://lpm.org/news/2023-02-15/metro-council-member-education-activist-vie-for-louisville-senate-seat",
+        "https://spectrumnews1.com/ky/louisville/news/2025/12/12/democrats-hopeful-for-productive-2026-legislative-session",
+        "https://wfpl.org/highlands-metro-council-member-exploring-run-for-state-senate-seat/",
+        "https://www.pbs.org/video/sen-cassie-chambers-armstrong-d-district-19-61gzd9",
+        "https://lpm.org/news/2024-01-24/ky-senate-bill-rejecting-student-ids-as-valid-voter-identification-passes-committee",
+        "https://www.wkms.org/2024-01-24/ky-senate-bill-rejecting-student-ids-as-valid-voter-identification-passes-committee",
+        "https://lexingtonky.news/2024/01/24/ky-senate-bill-rejecting-student-ids-as-valid-voter-identification-passes-committee/",
+        "https://ky.aflcio.org/news/cassie-chambers-armstrong-statement-state-board-elections-decision"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cassie Chambers Armstrong\" Kentucky state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Cassie Chambers Armstrong of Kentucky state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Cassie Chambers Armstrong Kentucky state senate official website issues health care\": finished",
+        "17 pages listed, 11 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:16:11Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

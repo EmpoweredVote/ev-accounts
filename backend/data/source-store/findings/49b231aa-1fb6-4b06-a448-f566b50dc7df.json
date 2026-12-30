@@ -1,6 +1,31 @@
 {
   "politician_id": "49b231aa-1fb6-4b06-a448-f566b50dc7df",
-  "findings": [],
+  "findings": [
+    {
+      "id": "500aafa5bfd9d963e989780bc850ec5f855cd79aaac208c6216942e5d9959319",
+      "kind": "own-words",
+      "url": "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-3-2026-primary/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We protect the right to an abortion.",
+      "note": "Own answer as a candidate for the Washington House in 2026 to the questionnaire of a news site.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/62ce09ab4f24bd1953fd5b1046875e9df194504167de5906a229f9707b30786d",
+          "sha256": "62ce09ab4f24bd1953fd5b1046875e9df194504167de5906a229f9707b30786d"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +56,183 @@
       "found": 0,
       "at": "2026-11-13T20:43:44.826Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings; script returned no appearances)",
+        "search 1 \"Luc Jasmin III\" oil gas drilling: returned only unrelated Canadian drilling material, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned only federal leasing pages, nothing on this person",
+        "search 3 fracking or coal mining: returned only unrelated Canadian coal and shale pages, nothing on this person",
+        "search 4 energy issues: returned only unrelated Canadian energy pages, nothing on this person",
+        "search 5 fossil fuels, natural gas or coal mine statement Washington: returned state coal-plant and gas news, none naming this person",
+        "search 6 site search of the campaign site for drilling, oil, gas, energy: returned no pages from the site",
+        "campaign site https://electluc.org front page read: priorities are cost of living, housing, childcare and education, health care, seniors and rights; nothing on drilling, oil, gas, coal or energy; /issues path is a 404",
+        "Spokesman-Review candidate profile https://www.spokesman.com/stories/2026/jun/03/four-candidates-run-to-replace-democrat-timm-ormsb/ read: education and budget focus, nothing on the subject",
+        "Black Lens News announcement page: no statements on the subject",
+        "status: on the 2026 general-election ballot for the 3rd District House seat, position 2 (campaign site counts down to the Nov 3 vote; a news results page lists him in the general election)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-3-2026-primary/ (403)",
+        "blocked: https://bluevoterguide.org/WA/candidate_Luc_Jasmin_III/757244 (403)",
+        "not reviewed: https://ivoterguide.com/candidate/93016/race/34936/election/1502 (not opened, allowance used on own pages)",
+        "Ballotpedia: not reviewed, not opened",
+        "sponsor list: covered by bulk bill data; he holds no legislative office so no record to search"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:36.492Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 6 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Luc Jasmin\" Washington state representative campaign website issues abortion life reproductive rights; \"Luc Jasmin\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Luc Jasmin\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 3 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 10 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Luc Jasmin\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Luc Jasmin\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Luc Jasmin\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://electluc.org",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-3-2026-primary/",
+        "https://arcwa.org/2024-elections/",
+        "https://www.spokanepublicradio.org/regional-news/2026-07-05/aide-to-washington-governor-looks-to-become-state-legislator",
+        "https://www.ballotready.org/people/luc-jasmin-iii-7075f153-3a4e-496a-a25e-66b5235b541c",
+        "https://electluc.org/",
+        "https://electluc.org/about-luc"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.202Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Luc Jasmin\" Washington state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93016/race/34936/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93016/race/28778/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.125Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Luc Jasmin of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Luc Jasmin Washington house of representatives official website issues health care\": finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:03:05Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

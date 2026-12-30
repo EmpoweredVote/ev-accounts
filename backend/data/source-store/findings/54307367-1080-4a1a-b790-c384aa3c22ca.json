@@ -1,6 +1,276 @@
 {
   "politician_id": "54307367-1080-4a1a-b790-c384aa3c22ca",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7c62a3c98e37d6de62cccd133197105ab4870fca5a00df152cd96d98f8d22bec",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We SHOULD hold big oil accountable to the harm we’ve done to our environment",
+      "note": "A line on her campaign priorities page about making oil companies answer for environmental harm. It says nothing about drilling or mining itself. Saved because nothing closer exists.",
+      "subjects": [
+        "big oil accountability",
+        "no statement on drilling or mining itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:51.771Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/12c398a7921a84a57b37ba737cfd14fd1eedeb1b99a77dbff687704a23763843",
+          "sha256": "12c398a7921a84a57b37ba737cfd14fd1eedeb1b99a77dbff687704a23763843"
+        }
+      }
+    },
+    {
+      "id": "7a0318158a8f4c854274cb4bc76f82a6b307894334698027d7bb79117430ccff",
+      "kind": "own-words",
+      "url": "https://votejaelynn.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We CAN pass common sense gun responsibility legislation by investing in community-led solutions",
+      "note": "Campaign site priorities page for House District 37: gun responsibility legislation",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/12c398a7921a84a57b37ba737cfd14fd1eedeb1b99a77dbff687704a23763843",
+          "sha256": "12c398a7921a84a57b37ba737cfd14fd1eedeb1b99a77dbff687704a23763843"
+        }
+      }
+    },
+    {
+      "id": "89a64e4a08a191b0c20a8aa24fce029bae87964057b608b62c4dfae5084777d4",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-2-Jaelynn-Scott.pdf",
+      "date": "2026-05",
+      "date_precision": "unknown",
+      "passage": "We've already seen cases of our FLOCK camera data being requested by Texas in the investigation of a woman pursuing reproductive healthcare. We need to fight to end this flow of our data.",
+      "note": "Her answer on a 2026 endorsement questionnaire, about data privacy and reproductive care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4c184fe6cbbbfe4868a0cee800c653d5c822b45abab21aabfcb196f0ee61aaab",
+          "sha256": "4c184fe6cbbbfe4868a0cee800c653d5c822b45abab21aabfcb196f0ee61aaab"
+        }
+      }
+    },
+    {
+      "id": "306bc88fb3a914e6ae383f1b530989b011b6919b64933c564683fe76f9b4f6ac",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-2-Jaelynn-Scott.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "When it comes to housing, we have an affordability crisis and an accessibility crisis. Not only is housing too expensive for working class Washingtonians, both in cities and rurally, we lack key investments to link services in the continuum of housing from shelter to permanent supportive housing. When it comes to lower and middle-income levels, there needs to be more wrap- around services, like behavioral healthcare and substance use treatment. We need to build on community-based partnerships like Lavender Rights Project and Chief Seattle Club did in King County to provide inclusive, accessible, and permanent supportive housing. We also need to build housing, not jails.",
+      "note": "Jaelynn Scott, candidate for state representative, written answer in a candidate questionnaire posted by a district organization.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4c184fe6cbbbfe4868a0cee800c653d5c822b45abab21aabfcb196f0ee61aaab",
+          "sha256": "4c184fe6cbbbfe4868a0cee800c653d5c822b45abab21aabfcb196f0ee61aaab"
+        }
+      }
+    },
+    {
+      "id": "acbf03feac47b1daead98e0a220b479ef0e6b6e232936669289ac6ac74290eb8",
+      "kind": "own-words",
+      "url": "https://www.officialhacksandwonks.com/jaelynn-scott-seeks-open-state-house-seat-in-seattles-37th-district/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Do you support using state funds to purchase vacant hotels for immediate homeless shelter? [00:10:37] Jaelynn Scott: Yes.",
+      "note": "Jaelynn Scott, candidate for state representative, yes/no answer in a transcribed interview; the question is asked by the host. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/57eeb32db5d3e89bc975855f74dec0c5229e9875311a4f57b97069cac519afed",
+          "sha256": "57eeb32db5d3e89bc975855f74dec0c5229e9875311a4f57b97069cac519afed"
+        }
+      }
+    },
+    {
+      "id": "89f970df17d69b0d4963b3d05339d85bea3372a00fc5a36f1f7cb5d1d7f619a7",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We CAN build more social housing and permanent supportive housing. We CAN build permanent supportive housing with public partnerships with communities.",
+      "note": "Jaelynn Scott, candidate for state representative, priorities page on the candidate's own campaign site. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/12c398a7921a84a57b37ba737cfd14fd1eedeb1b99a77dbff687704a23763843",
+          "sha256": "12c398a7921a84a57b37ba737cfd14fd1eedeb1b99a77dbff687704a23763843"
+        }
+      }
+    },
+    {
+      "id": "56ca9c2124db7eccf73c6d47b537ae77787d471ab59cf49b314e72e0dcfdea0c",
+      "kind": "own-words",
+      "url": "https://votejaelynn.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Housing & Public Safety Policy — Advanced Housing First solutions and prevention-based public safety strategies that reduce crisis and strengthen community stability.",
+      "note": "Jaelynn Scott, candidate for state representative, the about page of the candidate's own campaign site; describes past policy work, not in public office. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.533Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/915112f2f6ef41c81f61f13e2e4aa1bf5ed28e7046c96bc901271e3cb9bebeeb",
+          "sha256": "915112f2f6ef41c81f61f13e2e4aa1bf5ed28e7046c96bc901271e3cb9bebeeb"
+        }
+      }
+    },
+    {
+      "id": "06169f34b2920ea6e9a54d0b5a442e5e7a64d0e70b5a2dd482a325f9924c5ebb",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We CAN house our communities. Housing is a human right, not a commodity. Decommodify housing. Land and housing belong in public, cooperative, and community-stewarded hands — not on the speculative private market in the hands of private equity.",
+      "note": "Campaign website, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "221557d5c60d3aab4f2499a9a2613baddc0f30ad7a9eed9b4cda21224dde5b91",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Her first project after stepping into leadership? Building a coalition that redirected $16 million public dollars from jail expansion into alternative solutions and permanent supportive housing for QT2BIPOC residents in partnership with the Chief Seattle Club.",
+      "note": "Campaign website, as a candidate for the state house. The page has no date. On work as head of an organization, the Lavender Rights Project.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aab0fc92a8ad263715569d72cc8c844f3445afb93964ba10d01856c5faa38be8",
+      "kind": "own-words",
+      "url": "https://www.officialhacksandwonks.com/jaelynn-scott-seeks-open-state-house-seat-in-seattles-37th-district/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I run, we run a permanent supportive housing facility. It is a home for many people with a beautiful culture built around - that's being built within the building - of folks that are loving and caring for each other. It's thriving, and people stay as long as they want. And it is publicly owned.",
+      "note": "From the transcript of a podcast interview, as a candidate for the state house. On the building the organization of the candidate runs.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e32871007df9cc6b641fb53b76b2350145ceb48694377bad9da8a7f8c4c154c8",
+      "kind": "own-words",
+      "url": "https://www.thestranger.com/news/community-organizer-jaelynn-scott-is-running-to-represent-the-37th-legislative-district-80502219/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "My approach would be, throw everything at it",
+      "note": "Interview in a Seattle paper, as a candidate for the state house. The article ties the words to building more permanent supportive housing with new tax money.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.130Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e356767517f190eeabc64d57335f369a796547a0d1bcfeaf8567e54df90ef92c",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We CAN have universal access to healthcare. Healthcare is a Human Right, that means universal coverage, no deductibles, no debt — and defending abortion and gender-affirming care from federal attack.",
+      "note": "Campaign priorities page, on universal coverage.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +297,205 @@
       "found": 0,
       "at": "2026-11-13T20:40:11.375Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "big oil accountability",
+        "moving to clean energy",
+        "gas tax"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + oil gas drilling): returned only operators and wells with the surname Scott, nothing about this person",
+        "search 2 (name + offshore drilling or oil and gas leasing, Washington): general offshore drilling news, none naming this person",
+        "search 3 (name + fracking or coal mining): nothing about this person",
+        "search 4 (name + energy issues, Washington candidate): campaign coverage and voter guides; none on drilling or mining; led to the campaign site",
+        "search 5 (name + fossil fuels or natural gas or coal mine statement, Washington): nothing by this person; results were about a different legislator",
+        "search 6 (site search of the campaign site for drilling oil gas energy): the search returned nothing from that site; I fetched the campaign home, about and priorities pages directly instead",
+        "campaign site https://www.votejaelynn.com/priorities read: one line on big oil accountability, nothing on drilling or mining; home and about pages read, nothing on the subject",
+        "news stories read (https://www.opb.org/article/2026/08/13/washington-jaelynn-scott-legislator/ and the Urbanist profile): nothing on drilling or mining; the profile quotes her only on a gas tax",
+        "the local party endorsement questionnaire PDF: not reviewed: https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-2-Jaelynn-Scott.pdf (text could not be read by my tool)",
+        "Ballotpedia: not reviewed, not searched",
+        "sponsor list: covered by bulk bill data",
+        "ballot status: a news story from 2026-08-13 reports she won the August primary with over 88 percent against one independent, so she is on the November ballot; she holds no office yet that touches the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:57:51.771Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 13 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jaelynn Scott\" Washington state representative campaign website issues abortion life reproductive rights; \"Jaelynn Scott\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jaelynn Scott\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 5 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 15 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jaelynn Scott\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Jaelynn Scott\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Jaelynn Scott\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://votejaelynn.com",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_37/55627/721",
+        "https://bluevoterguide.org/WA/candidate_Jaelynn_Scott/729278?lang=es",
+        "https://www.theurbanist.org/nonprofit-leader-jaelynn-scott-pitches-herself-to-ld37-voters/",
+        "https://www.opb.org/article/2026/08/13/washington-jaelynn-scott-legislator/",
+        "https://www.kuow.org/elections/2026-08-13/washington-poised-to-elect-its-first-openly-trans-legislator",
+        "https://victoryfund.org/candidate/jaelynn-scott/",
+        "https://www.thestranger.com/?p=296347",
+        "https://sos.wa.gov/node/13727",
+        "https://www.spokesman.com/stories/2026/feb/11/house-republicans-pass-save-america-act-to-require/",
+        "https://federalwaymirror.com/?p=68219",
+        "https://votejaelynn.com/",
+        "https://votejaelynn.com/about",
+        "https://votejaelynn.com/priorities",
+        "https://www.votejaelynn.com/priorities",
+        "https://votejaelynn.com/policies"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.850Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.210Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jaelynn Scott\" Washington state representative candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93102/race/35004/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93102/race/28846/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T16:02:10.533Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.130Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jaelynn Scott of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jaelynn Scott Washington house of representatives official website issues health care\": finished",
+        "17 pages listed, 14 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:20:09Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

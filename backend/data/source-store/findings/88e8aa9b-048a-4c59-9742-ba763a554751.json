@@ -684,6 +684,276 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "3af79f265c800a77b5a0584727f589e388ad387380cbda84f6756d267fef78dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb399",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-399-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-399-2025 (Open States sponsor list): HB399 (136th Legislature (2025-2026)): Prohibit oil and gas removal from under Lake Erie or a state park.",
+      "subjects": [
+        "Bans oil and gas permits and leases under Lake Erie",
+        "Bans oil and gas permits and leases under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-399-2025.introduced.txt",
+          "sha256": "9d6821d77c49f72a81508c6a4e885b6e6e23d0390734c9c4c532957613108d63"
+        }
+      }
+    },
+    {
+      "id": "28c40ded48556cd98b5a4ebcfa18143d86777deb9a8bfee6e644e5f9f90f787f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: nay (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b2cbe8dfdb64c354056bcf2dd0a7c64e7de26814d4053ae0d06138595c7288b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb128",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-128-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-128-2025 (Open States sponsor list): Enact the Reproductive Care Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-128-2025/OH-HB-128-2025.introduced.txt",
+          "sha256": "be9eee7c25825c0f062b69380e4afe94aa4407d5e4907e7865c5dc56a5497ecc"
+        }
+      }
+    },
+    {
+      "id": "7d8e121a46f53130ee266f12cfa49e37494e6f949cb648c23dc24b366ca7e176",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb343",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-343-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-343-2023 (Open States sponsor list): Enact the Reproductive Care Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-343-2023/OH-HB-343-2023.introduced.txt",
+          "sha256": "575d9d4c65845557b93d0bad7591bee9361435ae9b30ad1efc03121663f67746"
+        }
+      }
+    },
+    {
+      "id": "d24a4168928b408ba0baf3dabe13e1478d5a7118b5678c5fd8bd52e81729f004",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr4/00_IN/pdf/",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "passage": "fully disapprove of President Trump's actions and stand against his decision to pardon the criminals who stormed the United States Capitol and assaulted law enforcement officers",
+      "act": "sponsor",
+      "motion": "OH HCR 4 (2025): condemns the pardons of people convicted over January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0acc7f33e139a02e3e6df212031ba20619ca672caa866079a7feb07cdc57554",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb438",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-438-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 438 (2025): Enact the FAMILY Act",
+      "subjects": [
+        "require insurers to accept everyone who applies, ban limits for preexisting conditions, and restrict what premiums can be based on"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f05689ae8d5f28992db0bf97af7c6fe5e7a13bb02913e32f1f9a8d842b13092e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OH House, House Passed, 2025-11-12: nay (tally 65–31).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bcede0601ee15333a0e62fce974804f7b898a43c9c648196149b9a4dfb9e3f9f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb289",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-289-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 289 (2025): Establish Ohio Health Care Plan for universal health coverage",
+      "subjects": [
+        "create the Ohio Health Care Plan, a state program covering all residents, with a single payer for all claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d8186a90fe7cf8843c4f22f0809e44e931be4e196f5762af185d0918f517bd1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hjr4",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HJR-4-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 4 (2025): CA:Reconcile same sex marriage law; right to interracial marriage",
+      "subjects": [
+        "a proposed amendment to change the marriage rule in the Ohio constitution from one man and one woman to two individuals"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acf452d04539b7ed93ea99b14e5c6a2f6f542409b6e825ad97b7d05fa66a90df",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb636",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-636-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 636 (2024): Regards same-sex marriage and interracial marriage",
+      "subjects": [
+        "a bill to change the marriage law of Ohio from one man and one woman to two persons, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -755,6 +1025,168 @@
       "found": 0,
       "at": "2026-11-06T16:42:06.717Z",
       "by": "research-oh-r2-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances and 0 candidate meetings for this person",
+        "search 1 '\"Michele Grim\" asylum': returned her official House member pages and news releases (Ohio House District 43, Lucas County); nothing on asylum or the border, only unrelated historic hospital pages",
+        "search 2 '\"Michele Grim\" Remain in Mexico OR Migrant Protection Protocols': returned only general policy pages that do not name her",
+        "search 3 '\"Michele Grim\" Title 42 border': returned only general Title 42 pages that do not name her",
+        "search 4 '\"Michele Grim\" border bill asylum 2024': returned only federal border bill analyses and Congressional Record pages that do not name her",
+        "search 5 '\"Michele Grim\" immigration issues border': returned other officials' border pages; nothing on her",
+        "search 6 'site:ohiohouse.gov Grim asylum border immigration' (stand-in for her official site): returned other members' immigration bills and a state resolution; no Grim item on the subject",
+        "her official page https://ohiohouse.gov/members/michele-grim (read; names her as State Representative, House District 43; no mention of immigration, asylum or border)",
+        "the House caucus page https://www.ohhousedems.com/elected/michele-grim/ (read; first-term State Representative, District 43; nothing on immigration, asylum or border)",
+        "Ballotpedia https://ballotpedia.org/Michele_Grim (page came back empty; not reviewed)",
+        "Ohio legislature bill pages: checked HCR 12 (135th) by fetch; her name did not appear; no sponsorship found on the subject",
+        "two news stories on Ohio state immigration bills (Yahoo) fetched; her name did not appear in either",
+        "one more news search on her name plus immigrants/ICE: nothing about her",
+        "campaign site: not found in searches; not reviewed"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:35:09.905Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Ohio General Assembly candidate voter ID photo ID answer",
+        "search: Ohio House Bill 458 photo ID voting Rep. statement Roegner McColley",
+        "search: Ohio legislature proof of citizenship voter registration bill sponsor statement",
+        "search: Ohio Democratic legislators oppose photo ID law testimony Antonio Liston Craig",
+        "search: Ohio Capital Journal voter ID mail ballots Rep. Stephen Huffman Rep. Tracy Richardson",
+        "search: Ohio SAVE Act Ohio legislators statement proof of citizenship Dovilla Callender",
+        "search: Ohio candidate questionnaire 2024 state house voter ID League of Women Voters Ohio",
+        "search: Ohio HB 458 voter ID 2023 House floor debate Democrats Republicans quotes",
+        "search: Ohio Senate Bill 153 OR House Bill 1 2025 voter ID proof of citizenship Ohio senator",
+        "search: Ohio state representative candidate debate voter ID interview 2024 Statehouse News Bureau",
+        "search: Ohio lawmaker campaign website election integrity voter ID priorities",
+        "search: Ohio Senate Democrats statement voter ID bill burden voters Hicks-Hudson DeMora Thomas",
+        "search: Richardson HCR 18 SAVE Act resolution Ohio House vote Democrats floor remarks",
+        "search: ohiohouse.gov Democrat press release SJR 10 voter ID amendment Isaacsohn Synenberg Brent Upchurch Sims",
+        "search: Ohio Senate vote SJR 10 photo ID amendment Roegner McColley Huffman Reynolds Wilson floor remarks",
+        "search: Ohio House Democrats veto HB 472 DeWine override vote Republicans Hoops Callender Oelslager Demetriou",
+        "search: Issue 3 Ohio photo ID amendment November 2026 state representative op-ed guest column voter ID",
+        "search: Ohio Rep. Cockley Isaacsohn Tims Rader Abdullahi voter ID mail ballots statement 2026",
+        "search: Ohio House vote HB 472 absentee photo ID Republicans quoted Hoops Huffman Dovilla Hutson Stidham",
+        "search: Ohio House Bill 233 proof of citizenship Ohio House Republicans hearing testimony 2025",
+        "search: Ohio HB 458 photo ID Roegner McColley",
+        "search: Ohio SB 153 proof of citizenship testimony",
+        "search: Ohio HB 1 voter ID mail ballots floor debate Huffman Antonio",
+        "search: Ohio HB 458 2023 photo ID debate House Democrats",
+        "search: Ohio Capital Journal voter ID citizenship 2025",
+        "search: Ohio SAVE Act Ohio lawmakers react",
+        "search: Ohio mail ballot grace period SB 293 lawmakers quoted",
+        "search: Ohio 2026 voter ID amendment legislators",
+        "search: Ohio Senate committee voter ID McColley Antonio Craig",
+        "search: Ohio House Government Oversight voter ID Dovilla Callender Stidham Brewer",
+        "search: Ohio HB 458 signed DeWine reaction",
+        "search: Ohio proof of citizenship Hutson Richardson Hoops",
+        "search: HB 472 Democrats Isaacsohn Brewer Sims Upchurch",
+        "search: SJR 10 HJR 9 Senate vote Roegner Antonio Liston Craig",
+        "search: ohiohouse.gov photo ID amendment Humphrey Jarrells Abdullahi Mohamed",
+        "search: DeWine veto HB 472 override",
+        "search: Ohio HB 54 proof of citizenship BMV",
+        "search: Ohio Senate Democrats Antonio Liston DeMora Craig statements",
+        "search: Ohio House Republicans HJR 9 sponsor testimony",
+        "search: HB 472 Senate General Government testimony",
+        "search: Ohio House Bill 458 proof of citizenship voter ID Republican lawmaker statement",
+        "search: Ohio Senate Bill 293 photo ID mail ballots McColley Roegner statement",
+        "search: Ohio photo ID law 2023 HB 458 Democrats Isaacsohn testimony",
+        "search: Ohio SAVE Act proof of citizenship register vote state legislators op-ed",
+        "search: Ohio bill proof of citizenship voter registration Hoops Huffman Callender sponsor",
+        "search: Ohio Democrats oppose voter ID law press release House Democratic Caucus",
+        "search: Ohio Senate Democrats voter ID photo ID statement Antonio Liston DeMora Hicks-Hudson",
+        "search: Ohio legislature SAVE America Act resolution urge Congress",
+        "search: Ohio lawmakers expired ID student ID no-fee state ID testimony",
+        "search: Ohio bill ID number absentee ballot application last four SSN lawmaker",
+        "search: Ohio 2026 election bill proof of citizenship vote House committee testimony",
+        "search: Ohio legislators letter Congress SAVE Act married women name change",
+        "search: ohiohouse.gov Issue 3 SJR 10 Republican representative applauds passage",
+        "search: ohiosenate.gov Roegner voter ID HB 472 Senate passes",
+        "search: Ohio House Democrats Issue 3 voter ID amendment vote no statement",
+        "search: Ohio HB 472 DeWine veto absentee photo ID lawmakers react",
+        "search: Ohio House Democrats proof of citizenship BMV budget provision lawsuit",
+        "search: Ohio Senate Democrats SB 153 proof of citizenship opposition"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr4/00_IN/pdf/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.623Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michele Grim\" Ohio state representative campaign website issues abortion life reproductive rights; \"Michele Grim\" Ohio state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Michele Grim\" Ohio state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michele Grim\" Ohio state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michele Grim\" Ohio state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/74175/race/17987/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/74175/race/17987/election/978 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

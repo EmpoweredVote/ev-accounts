@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:30:44.342Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6399de37f56a05f3096d9b8c487f347108f2f43837c6f472ccc831686d7b83a6",
+          "sha256": "6399de37f56a05f3096d9b8c487f347108f2f43837c6f472ccc831686d7b83a6"
+        }
       }
     },
     {
@@ -1029,7 +1033,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:40:22.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a",
+          "sha256": "b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a"
+        }
       }
     },
     {
@@ -1049,7 +1057,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:40:22.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a",
+          "sha256": "b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a"
+        }
       }
     },
     {
@@ -1110,7 +1122,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:40:22.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2acbe8aa4a7d5432530247daa3bfe4fc474cf51bdf6d5c339f731ed525b0489f",
+          "sha256": "2acbe8aa4a7d5432530247daa3bfe4fc474cf51bdf6d5c339f731ed525b0489f"
+        }
       }
     },
     {
@@ -1131,7 +1147,901 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:40:22.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3f296c61cc8c82122ca2af0f42462abf1054952c52f73da5bd9b66a398d1fb18",
+          "sha256": "3f296c61cc8c82122ca2af0f42462abf1054952c52f73da5bd9b66a398d1fb18"
+        }
+      }
+    },
+    {
+      "id": "774ed2f81bcb472629eda4c38c70274bb76550e61499fda14a8ac00bfdf9b53e",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (64-30).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7bf2949164b02f644ffb6a0d1f0d1b6b6b1eba062d5b1b66bdea6b59b080d9e8",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "nay",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: nay (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "55dae3c15f219e0d9ea8c62e24569031a11f98c1d0ad55187a60966fdd1a3d0c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading: passed (final House vote), 2022-08-05: nay (tally 62–38); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "adba13f2fa5631909c882d129e2cafb009fe0d30eed72d87a907058c4c7281c9",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "nay",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2019-02-21: nay (tally 71–25); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48d5a5e76ee93a4fe81c1b72c9110982068f6b4745b46b62ad630b16d94969c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2022-01-25: yea (tally 73–18); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f4a18bf7a8a4b6ba3be3500f477fccd65747caef68501762f56a833d82074606",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "nay",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2021-02-22: nay (tally 67–29); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "213dd37032df3f9abb01cba21f5eaa9b220f22d7c6a6c8913cdf37762a212f4e",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "nay",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2020-02-27: nay (tally 78–13); census gate: none.",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a2a5b1d1dad06dd7d351192ee7d3e2f59e0875aa0e8cea9eaa368b7827b77ba9",
+      "kind": "own-words",
+      "url": "https://ibj.com/?p=317757",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "passage": "Let’s look for a more likely solution to the problem of mass shootings: Ban the sale of assault weapons. This won’t put an end to gun violence but could well limit the number of casualties.",
+      "note": "IBJ column by Rep. Ed DeLaney, Indiana House District 86, calling for a ban on assault weapon sales",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a24bdc47a501138dfafebcca2f2424dc7b3f2bdcd596fdac270597b4f653182e",
+          "sha256": "a24bdc47a501138dfafebcca2f2424dc7b3f2bdcd596fdac270597b4f653182e"
+        }
+      }
+    },
+    {
+      "id": "9a45afe925f8d4b6e3341e11d6e086bf3c3d391b701390e88dd70cff00c41142",
+      "kind": "own-words",
+      "url": "https://ibj.com/?p=317757",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "passage": "We could restrict use of these weapons to shooting ranges. This should satisfy those who get a thrill from shooting. What if Indiana were to strengthen the red-flag law and move on to banning the sale of assault weapons? Indiana would be a leader for once.",
+      "note": "IBJ column by Rep. DeLaney on strengthening Indiana's red-flag law and banning assault weapon sales",
+      "subjects": [
+        "red-flag orders",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a24bdc47a501138dfafebcca2f2424dc7b3f2bdcd596fdac270597b4f653182e",
+          "sha256": "a24bdc47a501138dfafebcca2f2424dc7b3f2bdcd596fdac270597b4f653182e"
+        }
+      }
+    },
+    {
+      "id": "9f21f9ada1b860b4db54894b64b1f50a76418bdc3d23603d99f89ebc03b0ca6c",
+      "kind": "own-words",
+      "url": "https://ibj.com/?p=317757",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "passage": "These burdens could be removed or reduced by the General Assembly. This would restore a more reasonable balance between safety and gun rights. But to do this would come at the price of offending supporters of the culture of the gun.",
+      "note": "IBJ column by Rep. DeLaney on reducing the burdens Indiana's red-flag law places on prosecutors",
+      "subjects": [
+        "red-flag orders",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a24bdc47a501138dfafebcca2f2424dc7b3f2bdcd596fdac270597b4f653182e",
+          "sha256": "a24bdc47a501138dfafebcca2f2424dc7b3f2bdcd596fdac270597b4f653182e"
+        }
+      }
+    },
+    {
+      "id": "e61a0daa954f8df3f2c4c0b576288a97f23f5709b4edd90f8363ed1aa643ccc4",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/rep-ed-delaney-there-are-steps-we-can-take-so-we-all-feel-safer",
+      "date": "2022-09-16",
+      "date_precision": "day",
+      "passage": "But when it comes to guns, we are going in reverse. At the same time that horrific acts of gun violence are a daily occurrence, our Legislature has disregarded the objections of law enforcement and removed the license requirement to carry a concealed weapon. The insistence that the Second Amendment does not permit any restrictions has gone way too far and limits our ability to feel safe in our community.",
+      "note": "IBJ column by Rep. DeLaney (reader comments dated Sept 2022) on Indiana dropping the concealed carry license requirement",
+      "subjects": [
+        "permitless carry",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3f296c61cc8c82122ca2af0f42462abf1054952c52f73da5bd9b66a398d1fb18",
+          "sha256": "3f296c61cc8c82122ca2af0f42462abf1054952c52f73da5bd9b66a398d1fb18"
+        }
+      }
+    },
+    {
+      "id": "885fede2d088f91c25a3d4fefa2a8eef0254899c80e3c66c73d13173cf15ba2c",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/rep-ed-delaney-there-are-steps-we-can-take-so-we-all-feel-safer",
+      "date": "2022-09-16",
+      "date_precision": "day",
+      "passage": "The U.S. Supreme Court has upended the balance between gun rights and community safety. But there is still an opportunity to restore some balance. Other states are enforcing permits for concealed carry within the new lines set by Justice Clarence Thomas. There is also an effort to protect entertainment zones by defining them as “sensitive locations” where guns can be excluded. We need to see whether Indiana would allow the same.",
+      "note": "IBJ column by Rep. DeLaney (reader comments dated Sept 2022) on carry permits and sensitive locations after the Supreme Court ruling",
+      "subjects": [
+        "carry permits",
+        "sensitive locations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3f296c61cc8c82122ca2af0f42462abf1054952c52f73da5bd9b66a398d1fb18",
+          "sha256": "3f296c61cc8c82122ca2af0f42462abf1054952c52f73da5bd9b66a398d1fb18"
+        }
+      }
+    },
+    {
+      "id": "28e9a9420a65e9c11f0cb1aa7cac93f082ea3ead84cf1cf6b23bd3d56dc1990b",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news/delaney-reminds-of-the-need-for-gun-reform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The legislature passed a bill in 2022 to allow permitless carry. We have yet to close the loophole that allows the purchase of firearms at gun shows without a background check.",
+      "note": "Statement by Rep. DeLaney on the House (party name removed) Caucus site after a Moms Demand Action advocacy day (Feb 10, year not shown, cites 2024 data)",
+      "subjects": [
+        "background checks",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a",
+          "sha256": "b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a"
+        }
+      }
+    },
+    {
+      "id": "e5d4731504f44036177a2d1df916bcb567aa96110f2cf09978abf771ede78d1b",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news/delaney-reminds-of-the-need-for-gun-reform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The need to enact common-sense gun safety policies remains as strong as ever, even if it isn’t making headlines this session.",
+      "note": "Same Feb 10 statement by Rep. DeLaney on the House (party name removed) Caucus site, general call for gun safety laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a",
+          "sha256": "b8072a00cf486809048bf538b278c0a6320f1c2ccc94202085a9e88361954e1a"
+        }
+      }
+    },
+    {
+      "id": "35d30216cea3a302b5f47dfee763b7391e59976a2ef0b2fea2bd8b79ee31b123",
+      "kind": "own-words",
+      "url": "https://repeddelaney.substack.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "When I said we need to diversify our energy supply, I didn't mean we should go back to coal",
+      "note": "Title of their own Substack newsletter post, on energy supply and coal, as state representative.",
+      "subjects": [
+        "coal",
+        "energy supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6f3aef0c820be103df592d4a509715e74cd35ff476d7da189749f8b6e8713e23",
+          "sha256": "6f3aef0c820be103df592d4a509715e74cd35ff476d7da189749f8b6e8713e23"
+        }
+      }
+    },
+    {
+      "id": "7a7dc415873c52d34bd0de44983f09976c318948d49ebca7ca223cf4b6b340e3",
+      "kind": "own-words",
+      "url": "https://repeddelaney.substack.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Rejecting Alternative Forms of Energy Hurts Us in the Long Run",
+      "note": "Title of their own Substack newsletter post, on energy sources, as state representative.",
+      "subjects": [
+        "energy supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6f3aef0c820be103df592d4a509715e74cd35ff476d7da189749f8b6e8713e23",
+          "sha256": "6f3aef0c820be103df592d4a509715e74cd35ff476d7da189749f8b6e8713e23"
+        }
+      }
+    },
+    {
+      "id": "e2836dfb290980f17258887165889c074c0a5431885fade1336276c2a9790ea8",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news-media/rep.-ed-delaney-amendment-to-coal-bill-blocked-from-debate-by-house-republicans",
+      "date": "2020-01-30",
+      "date_precision": "day",
+      "passage": "This coal bailout would raise the cost of electricity for Hoosiers and worsen the air quality in our state.",
+      "note": "Indiana House Democratic Caucus release on HB 1414 coal bill, as state representative.",
+      "subjects": [
+        "coal subsidy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fccefc4c1d1b44807cef7a5af9f141435881bc37ec3c192d3cd6e476a1eda3ab",
+          "sha256": "fccefc4c1d1b44807cef7a5af9f141435881bc37ec3c192d3cd6e476a1eda3ab"
+        }
+      }
+    },
+    {
+      "id": "e33fc1062f262931c2c7efd471015d6bd1c9deace7ddab4a4993f12052b31ead",
+      "kind": "own-words",
+      "url": "https://indianahousedemocrats.org/news-media/rep.-ed-delaney-amendment-to-coal-bill-blocked-from-debate-by-house-republicans",
+      "date": "2020-01-30",
+      "date_precision": "day",
+      "passage": "It is true that I have opposed legislation aimed at protecting the coal industry since the beginning,",
+      "note": "Indiana House Democratic Caucus release on HB 1414 coal bill, as state representative.",
+      "subjects": [
+        "coal industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fccefc4c1d1b44807cef7a5af9f141435881bc37ec3c192d3cd6e476a1eda3ab",
+          "sha256": "fccefc4c1d1b44807cef7a5af9f141435881bc37ec3c192d3cd6e476a1eda3ab"
+        }
+      }
+    },
+    {
+      "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e6136a0f7c14572d5929e2e183f573696438db62f21a6e9a5afd5a089c68a052",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "nay",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2023-04-27: nay (tally 69–28); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a370a9d65b2637a135c33ea6ee9927380628279cf6d414b136266f9d837d2e85",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1494/details",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1494-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1494 (2019): Health coverage. Requires the department of insurance to provide annual funding for payments to navigators and assisters to maintain 2017 levels of effort for c",
+      "subjects": [
+        "ban limits on coverage for preexisting conditions, and pay for guides who help people sign up for health coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37ab0d80b65144e8750a0123dd01aefacda632e33b5bf1dc4a4dcde362d8e3c1",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN House, Third reading, 2019-02-19: yea (tally 95–0).",
+      "subjects": [
+        "let short-term health plans last up to a year without being renewed, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37eb3d88ff26f5551a6aa37e49322ce758c0bd593a0be465237d109aba273385",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "nay",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2019-04-24: nay (tally 68–29).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for three years or longer, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e88ed09629483e7f48355fb1ef3cf4fd2d1266ccc12fbbe0cb11572267c42f6a",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2021/bills/house/1005/",
+      "date": "2021-02-16",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1005-2021",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2021-02-16: nay (tally 61–38).",
+      "subjects": [
+        "open private school vouchers to more families, up to three times the limit for free or reduced-price school lunch, and create education acco"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd6801e41b44bdbfe135fb574491795438845392210dc9847e5e2fb7e8bdb6d0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2022-02-28: yea (tally 75–22).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "56f8e033486288a34c125544d29b77715b97a437ac4a48bcb03f6f78e2136820",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1001 (2024): Education and higher education matters.",
+      "subjects": [
+        "change several education rules, including rules for the state's career scholarship accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab64b2e441d0d872ef18732c28874a4654b7e60f4b23c43aa026070d99cd8bd6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024-01-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2024-01-23: yea (tally 80–17).",
+      "subjects": [
+        "change several education rules, including rules for the state's career training accounts and education accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6faca6375836b120b1dc97e032a463dafcd7c27c2255c753e64b00b8a3cb2b9f",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1326/details",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1326-2025",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2025-02-18: nay (tally 65–28).",
+      "subjects": [
+        "end the income limit for scholarships that are paid by donors who receive a state tax credit and can be used for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fbd53e019213fa214d63ef5d94e14f72f5f30513d87bad4df2bb3d0f0acd8854",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2025-02-06: nay (tally 57–28).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f5af96082ba3104ed49ddd5e1ad3df2741f4f6abf827741509e9dcf327da45e",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2025-04-24: yea (tally 62–30).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cb17e60d8c729777557dce5ef31904cf115b19e5de0177e890bc0839cd88a159",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/358/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-358-2025",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2025-04-24: nay (tally 58–28).",
+      "subjects": [
+        "change several education rules, including approved teaching materials and which private schools can take vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd501357e2b769840355e893f391edfc29609071e02e9e06812a75079271875b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/373/details",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-373-2025",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2025-04-15: yea (tally 76–20).",
+      "subjects": [
+        "change several education rules, including a test program for sharing buses and buildings among charter and private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fee10593f5500d9f789b84d66fe35acf3cbdeb3898da210441716b77daea966f",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1266/details",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1266-2026",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2026-02-27: nay (tally 66–30).",
+      "subjects": [
+        "change many education rules, including how the state corrects private school voucher payments"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "951cd21944ae15fc417b2fabae5840a63c0115b9581eaac1898bf46666bdab0b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/bills/senate/282/",
+      "date": "2014-02-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-282-2014",
+      "act": "nay",
+      "motion": "Floor -",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, Floor -, 2014-02-24: nay (tally 62–36).",
+      "subjects": [
+        "add special education money to private school vouchers, which have an income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "78599793968033a0708bbbdd238b7f33b62b0d92b603a6ee731b668a2f8544f9",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2016/bills/house/1005/",
+      "date": "2016-03-09",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1005-2016",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2016-03-09: nay (tally 52–43).",
+      "subjects": [
+        "change several education rules, including letting families under an income limit apply for private school vouchers in the middle of the scho"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ee5e7c5501f6ea329367d5c04ecdd9a66b6a19f1b17e5ca6ff6c9566ddeb65a",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2023-04-27: nay (tally 66–28).",
+      "subjects": [
+        "change many education rules, including rules for school scholarships that can pay for education or prekindergarten tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1214,6 +2124,166 @@
       "found": 6,
       "at": "2026-10-31T20:40:22.740Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Indiana lawmakers candidates whether Joe Biden legitimately won 2020 election",
+        "search: Indiana legislators letter lawsuit resolution 2020 election result Congress electoral votes",
+        "search: Indiana legislative candidates voter guide questionnaire 2020 election Biden won",
+        "search: Edward Delaney Indiana \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Edward Delaney Indiana \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election",
+        "search: Ed DeLaney Indiana 2020 election Trump Biden \"big lie\" OR fraud OR legitimate",
+        "opened by script: https://indianahousedemocrats.org/news-media/delaney-reflects-on-the-anniversary-of-january-6th-we-can-restore-faith-in-democracy"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:16:35.626Z",
+      "by": "leg-trial"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Indiana Vote411 voter guide candidate answers voter ID General Assembly",
+        "search: Indiana House Democrats voter ID proof of citizenship SAVE Act statement representative",
+        "search: Indiana legislator candidate questionnaire voter ID Indiana Capital Chronicle",
+        "search: Indiana Senate Democrats Greg Taylor Fady Qaddoura voter ID citizenship verification bill statement",
+        "search: Indiana mail ballot ID number bill testimony Rep. Carey Hamilton OR Matt Pierce OR Ed Delaney",
+        "search: Indiana candidate debate voter ID election integrity Indiana House candidate interview",
+        "search: Indiana Republican legislators SAVE Act proof of citizenship register to vote Indiana lawmakers",
+        "search: Indiana Citizenship verification voter registration bill 2025 House Elections Committee Wait Lawson Bennett",
+        "search: Indiana House Democratic Caucus news release voter ID absentee ballot",
+        "search: Indiana Senate candidate forum voter ID 2024 Yoder Pol Ellington Fiechter",
+        "search: Indiana Citizen lawmakers voter ID early voting ID bill Senate Elections Committee 2026",
+        "search: League of Women Voters Indiana legislators voter ID candidate responses Indiana Voter Guide",
+        "search: HB 1680 Indiana proof of citizenship Democrats Pierce Hamilton Porter Pryor Summers floor vote",
+        "search: Indiana SB 10 student ID not valid voter ID senators vote",
+        "search: Indiana 2024 HB 1264 House debate Democrats Moed Dvorak Klinker Pack Summers citizenship",
+        "search: Ballotpedia Candidate Connection Indiana House voter ID photo ID candidate survey 2024",
+        "search: Indiana Democrats lawsuit voter citizenship crosscheck naturalized voters lawmaker quoted 2026",
+        "search: Indiana House Republican candidate website election integrity voter ID Cole Novak Dant Chesser",
+        "search: Indiana House Bill 1264 proof of citizenship voter registration legislators debate",
+        "search: Indiana Senate Bill 10 2025 voter ID mail ballot Democrats said floor debate",
+        "search: Indiana mail-in ballot ID number bill Rep. Carey Hamilton Matt Pierce testimony",
+        "search: Indiana Senate Democrats voter ID bill Qaddoura Taylor Yoder",
+        "search: Indiana Capital Chronicle voter ID citizenship bill House committee Wait Lawson",
+        "search: Indiana SAVE Act legislators Garcia Wilburn Hatcher",
+        "search: Indiana 2024 HB 1264 citizenship verification Senate vote Democrats opposed",
+        "search: Indiana voter ID law 2005 Randolph Summers",
+        "search: Indiana student ID voting bill Gore",
+        "search: iga.in.gov voter ID absentee ballot bill Wesco",
+        "search: Indiana Democrats proof of citizenship voting bill House Democrats",
+        "search: Indiana Senate Elections Committee citizenship bill 2026",
+        "search: Indiana HB 1680 2025 proof of citizenship House vote",
+        "search: Hamilton amendment HB 1264 election security floor",
+        "search: Indiana 2026 session elections bill Pol Pierce",
+        "search: indianahousedemocrats.org voter ID student ID",
+        "search: indianasenatedemocrats.org election bill voter ID citizenship",
+        "search: Indiana House passes student ID ban SB 10 floor debate",
+        "search: Indiana Democratic legislators voter ID mail ballots bill statement caucus",
+        "search: Indiana House Democrats press release proof of citizenship voter registration HB 1264",
+        "search: Indiana Senate Democrats SAVE Act statement Qaddoura OR Yoder OR Taylor OR Randolph",
+        "search: Indiana lawmakers op-ed voter ID absentee ballot citizenship verification",
+        "search: Indiana Republican legislators Morales Wait Fiechter Bennett voter ID citizenship bill quote",
+        "search: Indiana legislators letter SAVE America Act Congress signed state lawmakers",
+        "search: Indiana General Assembly 2025 election bill citizenship check voter rolls Carey Hamilton Matt Pierce",
+        "search: Indiana Capital Chronicle voter ID ballots bill lawmakers said",
+        "search: Indiana mail ballot ID number driver's license absentee application law legislators",
+        "search: indianahousedemocrats.org voting ID election bill",
+        "search: Indiana Senate Democrats newsletter election law photo ID voters",
+        "search: Indiana 2026 session bill proof of citizenship vote Democrats oppose House committee testimony",
+        "search: Indiana House Democrat Carey Hamilton OR Ragen Hatcher OR Victoria Garcia Wilburn proof of citizenship voter registration bill said",
+        "search: indems.org press release student ID voting SB 10 Democrats statement",
+        "search: Indiana Senate Democrats Greg Taylor election bill SB 10 student ID voting floor speech",
+        "search: Indiana naturalized citizens lawsuit proof of citizenship voter registration lawmakers react Democrats",
+        "search: Indiana Senate committee HB 1679 HB 1680 proof of citizenship amendment removed lawmakers",
+        "search: Indiana state representative candidate voter ID questionnaire Indiana Citizen voter guide 2026",
+        "search: Indiana House Republicans press release Wesco Wait election integrity citizenship voter ID Rep. quote",
+        "search: Indiana Citizen Election security bill clears Indiana House Democrats concerns"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Edward Delaney\" Indiana state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 24 pages listed, 14 opened and read, 10 not (refused, robots.txt, gone or skipped); 7 passages or acts kept"
+      ],
+      "found": 7,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Edward Delaney\" Indiana state representative campaign website issues abortion life reproductive rights; \"Edward Delaney\" Indiana state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Edward Delaney\" Indiana state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 12 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Edward Delaney\" Indiana state representative oil gas coal drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Edward Delaney\" Indiana state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29481/race/4980/election/784 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

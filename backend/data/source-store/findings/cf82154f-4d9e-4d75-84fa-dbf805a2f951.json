@@ -230,6 +230,229 @@
           "sha256": "8f4d9bda94e27d7b46183077c0a7edcfec7d726c3f5b723ab2a3126e22237b9b"
         }
       }
+    },
+    {
+      "id": "727ead1e973fea625967f086cf5ad8868534277298e7985e0cc38b2ae579f526",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2024-03-27: yea (tally 120–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "c02328d842a37e124f8f99613af19f68ef911eb1053e2180717b6a4edaad5dfa",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Adopt Conference Report, 2024-04-29: yea (tally 119–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "e89fda6ffeda45ca7c7d48bfdf90d5e4dab12fac07b4ce9eb086ce94faeca31e",
+      "kind": "own-words",
+      "url": "https://magnoliatribune.com/?p=145077",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "passage": "Our legislation was carefully written to prohibit the unlawful sale, transfer, distribution, or prescribing of abortion-inducing drugs for the purpose of ending an unborn life in Mississippi,",
+      "note": "Her statement as state representative on Mississippi's 2026 law on abortion-inducing drugs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dc391049996591a97cf615bf482f718f4752d3ba2554d4f290b49d121b69f12d",
+          "sha256": "dc391049996591a97cf615bf482f718f4752d3ba2554d4f290b49d121b69f12d"
+        }
+      }
+    },
+    {
+      "id": "cc6199bf5d3a8485fbadef6843931c7d2432140673b19f4152ec9cb5f5b363e1",
+      "kind": "own-words",
+      "url": "https://magnoliatribune.com/?p=145077",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "passage": "The SCOTUS decision does not invalidate Mississippi law or prevent our state from enforcing the protections we passed this session,",
+      "note": "Her statement on the Supreme Court order and the 2026 Mississippi abortion pill law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dc391049996591a97cf615bf482f718f4752d3ba2554d4f290b49d121b69f12d",
+          "sha256": "dc391049996591a97cf615bf482f718f4752d3ba2554d4f290b49d121b69f12d"
+        }
+      }
+    },
+    {
+      "id": "ec8e47684463001eba7fa8acd54196f01569bf98335bfa7be5478e9fdd1f1504",
+      "kind": "record",
+      "url": "https://magnoliatribune.com/?p=145077",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "photo caption says she introduced the amendment adding abortion-inducing drugs to HB 1613 (2026), adopted; she also spoke in support of HB 2.",
+      "note": "photo caption says she introduced the amendment adding abortion-inducing drugs to HB 1613 (2026), adopted; she also spoke in support of HB 2. The page says: Wednesady, she introduced an amendment to include abortion inducing drugs to HB 1613, which was adopted.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a100df592e64a415b5ce59a0023559a4825f84bb96638f953ed7ff1bd21a351c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0850021.pdf",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Mississippi Senate Bill 2114 (2026), a bill to make it a felony to enter Mississippi \"directly from a foreign nation at any location other than a lawful port of entry\"",
+      "note": "ACT: voted Yes in the House on Mississippi Senate Bill 2114 (2026), adopted 76 to 39. The text (https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2100-2199/SB2114SG.pdf): \"directly from a foreign nation at any location other than a lawful port of entry […] The federal government has granted the defendant […] Asylum under 8 USC § 1158\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f87c1248f2ff0d89dd9842faf8482434b4527a6da19bb31d2d030f3ebeac0bf",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2024-02-28: yea (tally 111–6).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e98ec0b7d1ed4423c5cadaabfca04713f29fccf1a9e88951f0bcf118c013461",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MS House, Adopt Conference Report, 2024-05-02: yea (tally 118–3).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fec00cd2ab0dccf2dd8daa376d997b552fd6d23856eb5e637a862dc7a0bc4f32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0001-0099/HB0002PS.pdf",
+      "date": "2026-01-15",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-2-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS House, Passage as Amended, 2026-01-15: yea (tally 61–59).",
+      "subjects": [
+        "create state-funded accounts that students could use for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -297,6 +520,157 @@
       "found": 0,
       "at": "2026-11-18T03:10:51.082Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Mississippi legislators voter ID mail ballot bill statement",
+        "search: Vote411 Mississippi candidate voter ID",
+        "search: Mississippi House member proof of citizenship voting bill SAVE Act statement",
+        "search: Mississippi Today candidate questionnaire voter ID legislature",
+        "search: Mississippi Free Press voter ID absentee ballot ID bill senator said",
+        "search: Mississippi Senate Elections Committee Chairman Hob Bryan Michael McLendon voter ID citizenship",
+        "search: Mississippi legislature 2025 2026 bill require ID absentee ballot driver's license number Rep.",
+        "search: Mississippi lawmakers react SAVE America Act proof of citizenship",
+        "search: Mississippi legislative candidate campaign website voter ID election integrity",
+        "search: Mississippi Legislative Black Caucus voter ID proof of citizenship statement Cheikh Taylor",
+        "search: Mississippi Clarion Ledger voter guide legislature candidates election ID",
+        "search: Mississippi Rep. Jansen Owen OR Dan Eubanks OR Jill Ford OR Brent Powell elections bill citizenship voter rolls",
+        "search: Mississippi SHIELD Act House debate Rep. Blackwell OR Bell OR Hobgood-Wilkes OR Tullos OR Mansell voter citizenship",
+        "search: Mississippi Senate SHIELD Act debate Senator Simmons Blount Chism voter citizenship poll tax",
+        "search: Mississippi legislators 2026 voter ID bill driver's license only HB 1251 sponsor",
+        "search: Mississippi Democrats lawmakers press conference election laws Experian inactive voters Legislative Black Caucus",
+        "search: Mississippi senators birth certificate access new voter law letter",
+        "search: Mississippi Free Press Mississippi governor signs SHIELD Act voter citizenship checks",
+        "search: Jackson Free Press candidate questionnaire legislature voter ID Mississippi House District",
+        "search: Mississippi voter ID Democrats legislator quoted House Mississippi Today 2025 2026 election bills roundup",
+        "search: Mississippi House Bill 1510 voter ID mail-in ballot legislators debate",
+        "search: Mississippi proof of citizenship voter registration bill Senate Hob Bryan Michael McLendon",
+        "search: Mississippi Initiative 27 voter ID 2011 legislators Bill Minor Haley Barbour photo ID",
+        "search: Mississippi Today voter ID absentee ballot bill House Elections Committee Jim Estrada",
+        "search: Mississippi Legislature 2025 absentee ballot ID number bill Senate Elections Committee Jeff Hulum Jeramey Anderson",
+        "search: Mississippi SAVE Act Michael Guest Trent Kelly Bennie Thompson statement proof of citizenship",
+        "search: Mississippi lawmakers citizenship verification voter rolls bill 2026 Senate passes",
+        "search: Mississippi Free Press voter ID ballot initiative restore legislators quoted",
+        "search: Mississippi Legislative Black Caucus voter ID bill Rep. Cheikh Taylor statement",
+        "search: Mississippi Senate Bill voter ID absentee Chism Simmons Blount election bill",
+        "search: Mississippi Legislature voter ID law 2026 session election bills died",
+        "search: Mississippi absentee ballot photo ID copy requirement bill Tullos Mansell Branning",
+        "search: Brent Powell HB 1510 citizenship voter rolls House debate Mississippi 2022 Democrats",
+        "search: Mississippi SB 2670 2024 Blount radical dangerous shameful election bill voter ID",
+        "search: Mississippi SHIELD Act House floor debate Sanford Summers Taylor poll tax",
+        "search: Mississippi election laws most restrictive lawmakers push for change Votebeat December 2026",
+        "search: Mississippi voter ID law legislators statement photo ID polls",
+        "search: Mississippi SAVE Act proof of citizenship legislators statement",
+        "search: Mississippi proof of citizenship to register bill House Elections Committee",
+        "search: Mississippi absentee ballot ID number requirement bill Senate Elections Committee McLendon England",
+        "search: Mississippi Legislative Black Caucus voter ID SAVE Act statement Cheikh Taylor",
+        "search: Mississippi Today voter ID proof of citizenship legislature 2026 quoted",
+        "search: Mississippi Free Press SAVE America Act voter registration citizenship lawmakers",
+        "search: Mississippi Hob Bryan / Derrick Simmons / David Blount voter ID absentee ballot ID",
+        "search: Mississippi secretary of state Watson proof of citizenship voter rolls legislators op-ed",
+        "search: Mississippi lawmaker newsletter press release voter ID election integrity citizenship verification",
+        "search: Mississippi Republican state senator op-ed noncitizen voting citizenship proof",
+        "search: Mississippi voter ID 2011 Initiative 27 legislators lawsuit",
+        "search: Mississippi senators seek easier birth certificate access under new voter law",
+        "search: Mississippi Democrats condemn passage of SHIELD Act poll tax quoted",
+        "search: Mississippi House SHIELD Act debate amendment voter citizenship floor",
+        "search: Don Hartness Mississippi voter ID or citizenship or elections",
+        "search: Mississippi lawmakers push for change election laws most restrictive Votebeat"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Celeste Hurst\" Mississippi state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Celeste Hurst\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Celeste Hurst\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Celeste Hurst\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Celeste Hurst Representative Mississippi 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:32:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Celeste Hurst\" Mississippi state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Celeste Hurst\" Mississippi state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75660/race/8079/election/1069 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

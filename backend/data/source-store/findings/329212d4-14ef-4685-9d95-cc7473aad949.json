@@ -351,6 +351,194 @@
         "fetched_at": "2026-11-01T01:35:15.136Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "02083a88d70a0f19a644ff0a2919148ed553f5e7b3dbf1a07e806239f88471bf",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H564/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-564-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H564 (2015). Everyone applying to register must prove citizenship, for example with a birth certificate or naturalization papers. That is requiring proof of citizenship to register. The bill says: \"An applicant for registration shall prove, to the satisfaction of the Clerk or Registrar, that he is a citizen of the United States.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3aa12a20878a9b2bf97de114b6cd7c6649ade0673b669137d4d50a35086a7b31",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1671",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1671-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1671-2025, An Act relative to firearm laws: repeals chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "repeal of the 2024 firearms law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76f9472c1b664e142388df3b7ede4762d8051d2f71bfcd728a56920c5f3ce608",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H934",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-934-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-934-2017 (LegiScan sponsor list): Relative to unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MA-H-934-2017/MA-H-934-2017.introduced.txt",
+          "sha256": "ae8325611eedfd843db0eb9f123e3c31d49d41c5c6f42b8bbd30373992408542"
+        }
+      }
+    },
+    {
+      "id": "aa863870cd156724f9c4964fbab1e281710b71c81fab02c48ddaf50e284e843f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "nay",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: nay (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "feb93543fc4bc5cf22391526fff13b7d526bd9c3a561fd4284361dff8f959f50",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H793.pdf",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-793-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 793 (2015): Relative to qualifying student health insurance plans",
+      "subjects": [
+        "let students skip their school's insurance if they belong to a religious health care sharing group"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -397,6 +585,62 @@
       "found": 2,
       "at": "2026-11-01T01:35:15.136Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Donald Berthiaume\" Massachusetts state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Donald R. Berthiaume Representative Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:55.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Donald Berthiaume\" Massachusetts state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Donald Berthiaume\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -25,14 +25,14 @@ import type { LocaleConfig } from './bloomington-in.js';
  *   before activation
  *
  * CURRENT OFFICEHOLDERS (verify on indio.org before generation):
- * - Mayor: Waymond Fermon (rotating -- VERIFY current term end)
- * - Mayor Pro Tem: VERIFY on indio.org
+ * - Mayor: Waymond Fermon (sworn in December 2, 2026; rotates each December)
+ * - Mayor Pro Tem: Benjamin Guitron IV
  * - Council District 1: VERIFY on indio.org
  * - Council District 2: VERIFY on indio.org
  * - Council District 3: VERIFY on indio.org
  * - Council District 4: VERIFY on indio.org
  * - Council District 5: VERIFY on indio.org
- * - CA Assembly AD-36: Eduardo Garcia (term ends 2026-12-07)
+ * - CA Assembly AD-36: Ida Obeso-Martinez (from 2026-12-07; term ends 2028-12-04)
  * - CA Senate SD-28: Jeff Stone (VERIFY -- may have changed; check leginfo)
  *
  * VOICE GUIDANCE:
@@ -102,8 +102,9 @@ export const indioCaConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Waymond Fermon', role: 'Mayor (rotating -- verify current term)', termEnd: '2026-12-01T00:00:00Z' },
-    { name: 'Eduardo Garcia', role: 'California State Assembly Member', district: 'AD-36', termEnd: '2026-12-07T00:00:00Z' },
+    { name: 'Waymond Fermon', role: 'Mayor (rotates each December)', termEnd: '2027-12-01T00:00:00Z' },
+    { name: 'Benjamin Guitron IV', role: 'Mayor Pro Tem', termEnd: '2027-12-01T00:00:00Z' },
+    { name: 'Ida Obeso-Martinez', role: 'California State Assembly Member', district: 'AD-36', termEnd: '2028-12-04T00:00:00Z' },
   ],
 
   // Wikipedia-first source URLs per carry-forward rule (Phase 58-02)

@@ -1,0 +1,83 @@
+{
+  "id": "US-S-2986-2023",
+  "scope": "federal",
+  "title": "S 2986 (118th Congress): WHALE Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-bill/2986",
+    "https://www.govinfo.gov/bulkdata/BILLS/118/1/s/BILLS-118s2986is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "118 S2986 IS: Warding off Hostile Administrative Leasing Efforts Act U.S. Senate 2023-09-28 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II118th CONGRESS1st SessionS. 2986IN THE SENATE OF THE UNITED STATESSeptember 28 (legislative day, September 22), 2023Mr. Cassidy (for himself, Ms. Lummis, Mrs. Hyde-Smith, Mrs. Britt, Mr. Wicker, Mr. Tuberville, and Mr. Barrasso) introduced the following bill; which was read twice and referred to the Committee on Commerce, Science, and TransportationA BILLTo prohibit the issuance of an interim or final rule, and to prohibit the inclusion in certain oil and gas leases, exploration or development plans, or well permits requirements or recommendations, that establish a vessel speed or operational restriction in the Central or Western Planning Area of the Gulf of Mexico of the outer Continental Shelf until the Secretary of the Interior and the Secretary of Commerce complete a study demonstrating that proposed mitigation efforts would have no negative impact on supply chains, United States offshore energy production and generation, military activities, including readiness, and United States commercial and recreational fishing maritime commerce, and for other purposes.1.Short titleThis Act may be cited as the Warding off Hostile Administrative Leasing Efforts Act or the WHALE Act.2.Vessel speed or operational restrictions in the Gulf of Mexico(a)In generalThe Secretary of Commerce shall not issue an interim or final rule, and the Secretary of the Interior shall not include in an offshore oil and gas lease sale, exploration or development plan, or well permit in the Central or Western Planning Area of the Gulf of Mexico of the outer Continental Shelf a requirement or recommendation, that establishes a vessel speed or vessel operational restriction for any length of time in such a Planning Area until the Secretary of Commerce and Secretary of the Interior—(1)complete a study—(A)assessing the impact of any mitigation protocols developed under subsection (b) on—(i)the core habitat for Rice's whales in the Eastern Planning Area of the Gulf of Mexico; and(ii)seasonal occupation and usage patterns outside such core habitat; and(B)demonstrating that mitigation protocols developed under subsection (b) would have no negative impact on supply chains, United States offshore energy production and generation, military activities, including readiness, and United States commercial and recreational fishing or maritime commerce; and(2)not later than 60 days after completing the study described in paragraph (1), submit a report containing the findings of such study to—(A)the Committee on Commerce, Science, and Transportation and the Committee on Energy and Natural Resources of the Senate; and (B)the Committee on Natural Resources and the Committee on Energy and Commerce of the House of Representatives.(b)Mitigation protocols required(1)In generalThe Secretary of Commerce, in concurrence with the Secretary of the Interior and in consultation with the Secretary of the department in which the Coast Guard is operating, the Secretary of Defense, the Secretary of Transportation, and affected stakeholders, shall develop mitigation protocols that make use of any monitoring system designed under section 11303 of the Don Young Coast Guard Authorization Act of 2022 (16 U.S.C. 1391) to direct sector-specific mitigation measures that reduce the risk of serious injury and mortality to Rice’s whales in the Eastern Planning Area of the Gulf of Mexico.(2)ProhibitionsThe mitigation protocols developed under paragraph (1) may not include—(A)any prohibitions on transit at night; or (B)implementation of a vessel speed or vessel operational restriction.(c)National securityThe Secretary of Commerce shall, in coordination with the Secretary of Defense, provide in any interim or final rule described in subsection (a) an exception for national security activities.(d)Definition of core habitatFor purposes of this section, the term core habitat, with respect to Rice's whales, has the meaning given the term Bryde’s whale area in the Biological Opinion on the Federally Regulated Oil and Gas Program Activities in the Gulf of Mexico published by the Department of Commerce on March 13, 2020.",
+  "sponsors": [
+    {
+      "name": "Bill Cassidy",
+      "politician_id": "eff33c8a-38f6-421f-a8de-24518c52d650",
+      "role": "prime",
+      "version": "introduced 2023-09-28"
+    },
+    {
+      "name": "Cynthia Lummis",
+      "politician_id": "d04b548f-8655-40f6-8d27-9989f473a828",
+      "role": "co",
+      "version": "cosponsor 2023-09-28"
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "politician_id": "4d83f985-9248-4905-a9b6-5742e2df77a8",
+      "role": "co",
+      "version": "cosponsor 2023-09-28"
+    },
+    {
+      "name": "Katie Britt",
+      "politician_id": "0ba1cecc-8493-495b-8d58-34d50bbacfba",
+      "role": "co",
+      "version": "cosponsor 2023-09-28"
+    },
+    {
+      "name": "Roger Wicker",
+      "politician_id": "d53cbad2-d166-4f8d-87a2-f7e5ddc7a237",
+      "role": "co",
+      "version": "cosponsor 2023-09-28"
+    },
+    {
+      "name": "Tommy Tuberville",
+      "politician_id": "7affca4e-db2b-4f7e-b009-9acc6b493139",
+      "role": "co",
+      "version": "cosponsor 2023-09-28"
+    },
+    {
+      "name": "John Barrasso",
+      "politician_id": "e4b27d5e-59de-4e71-a8a7-28e7b9a80807",
+      "role": "co",
+      "version": "cosponsor 2023-09-28"
+    },
+    {
+      "name": "John Kennedy",
+      "politician_id": "ffe3816f-4923-4e10-b71c-8b2590a8f377",
+      "role": "co",
+      "version": "cosponsor 2023-10-30"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "vessel speed rules for all shipping",
+        "whale protection"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:39:09.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2986-2023.introduced.txt",
+      "sha256": "2ccae6fc8259cb48be437628b2b40b95dd6474d6ad524db28c3740470df4230a"
+    }
+  }
+}

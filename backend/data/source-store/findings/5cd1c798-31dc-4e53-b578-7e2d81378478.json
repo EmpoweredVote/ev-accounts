@@ -132,38 +132,6 @@
       }
     },
     {
-      "id": "3cb7a6eb2595e83f808e9aa6a3f3bb5e782a0aa86dc925a943767e1bab71e9ec",
-      "kind": "record",
-      "url": "https://malegislature.gov/Bills/188/House/H4376",
-      "date": "2014-07-31",
-      "date_precision": "day",
-      "instrument_id": "MA-H-4376-2013",
-      "act": "yea",
-      "motion": "Acceptance of the committee of conference report (Yea and Nay No. 483)",
-      "gate_by_topic": {
-        "gun-policy": "multi-subject"
-      },
-      "note": "MA House, Acceptance of the committee of conference report (Yea and Nay No. 483), 2014-07-31: yea (tally 122–30); census gate: multi-subject.",
-      "subjects": [
-        "firearm license classes merged and Class B licences phased out",
-        "new penalties for shooting and for trafficking guns into the state",
-        "background-check records sent to the federal system",
-        "ban on carrying firearms on school and college grounds"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "malegislature.gov roll-call PDFs + LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy",
-        "fetched_at": "2026-10-31T18:34:02.477850Z",
-        "method": "curl",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MA-H-4376-2013.introduced.pdf",
-          "sha256": "b94514a66e779c1400d1b875eb3aac207f6b1b1f12f9928fd8d977feab23bb61"
-        }
-      }
-    },
-    {
       "id": "b217bf7236d592008af6b6b55e2f9966e9a1bad25733c3822a32a66bc1d68a0d",
       "kind": "record",
       "url": "https://malegislature.gov/Bills/188/House/H4376",
@@ -246,6 +214,189 @@
         "fetched_at": "2026-11-01T01:36:38.894Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "851d4f0cd1f067a2dc362f2cf1b4d1d31a650c6287cad743ee1dd18ab0e555e7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2328-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2025-01-08, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2328-2025 (filed 2025-01-08, petitioner list printed on the bill): S 2328 (2025-2026 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:25.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-S2328-2025",
+          "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
+        }
+      }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "872debd562102f99047dd3bbf59c820f3756d8d309d53ae7af542ba0113e7507",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20251219024034/https://senatorjohnkeenan.com/energy-and-the-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "With this in mind, I have resisted calls for the expanded use of natural gas, which would only continue our dependence on carbon-emitting fuels.",
+      "note": "His Senate office site, energy and climate page, about natural gas, as state senator.",
+      "subjects": [
+        "natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94992ef1c68624b881a590a8e26bd7b15bf00bff75773188c9bd7cf1435756c6",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20251219024034/https://senatorjohnkeenan.com/energy-and-the-environment",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The State Senate has taken votes to ban natural gas “fracking,” to prohibit the so-called “pipeline tax” that lets companies finance new pipeline projects by charging higher rates to existing customers, and to prohibit the construction of new gas compressor stations on protected public waterfront.",
+      "note": "His Senate office site, energy and climate page, about fracking, pipelines and compressor stations, as state senator.",
+      "subjects": [
+        "fracking ban",
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9efa2c29be96eb277aea69718881bf4199349d0235c9b51e2c75c4194c8c9c6a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/S554.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-S-554-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 554 (2013): To protect health care reform funding",
+      "subjects": [
+        "put extra federal Medicaid money into a state trust fund for health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "951844193401a833bc31476bb727ad38c392213a0a31161f24eddcce24eaf9bb",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/S766.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-S-766-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 766 (2021): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e72bbdb7bd94bb8895827374b4f83f475cd2a8cde39c32215606aaf38d48a859",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S860.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-860-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 860 (2025): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -320,6 +471,129 @@
       "found": 1,
       "at": "2026-11-01T01:36:38.894Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Massachusetts voter ID ballot question 2026 legislators statement",
+        "search: Massachusetts state representative candidate questionnaire voter ID Vote411",
+        "search: Massachusetts Legislature Election Laws Committee hearing voter ID bill testimony",
+        "search: Massachusetts state senator SAVE Act proof of citizenship statement Spilka OR Finegold OR Edwards",
+        "search: Massachusetts Republican legislators voter ID Tarr Ayers Tarsky Kilcoyne Donaghue",
+        "search: Massachusetts House Speaker Mariano voter ID comments",
+        "search: Massachusetts voter ID initiative petition 2026 Republicans signatures legislators",
+        "search: Massachusetts mail-in voting ID number Legislature VOTES Act Galvin legislators",
+        "search: Massachusetts House debate amendment voter ID roll call Republicans",
+        "search: Massachusetts lawmakers SAVE America Act oppose state legislators letter",
+        "search: Massachusetts candidate debate voter ID photo ID polls state senate race",
+        "search: Massachusetts League of Women Voters voter guide state representative voter ID answer",
+        "search: Ternullo condemns Michael Day vote against voter ID amendment 1587",
+        "search: Massachusetts politicians decry SAVE America Act voter ID February 2026",
+        "search: Jeff Roy Franklin Observer debate in print voter ID Question",
+        "search: House rejects voter ID amendment Lombardo budget 27-131 State House News",
+        "search: voter ID Massachusetts state rep op-ed OR newsletter OR my position Democrat representative",
+        "search: GOP push to require voter ID fizzles out Massachusetts",
+        "search: Massachusetts Senate budget amendment voter ID Senate vote Dooner OR Cronin OR Rodrigues OR Moore",
+        "search: Massachusetts Republican candidate state rep 2024 campaign website election integrity voter ID Question 5",
+        "search: Massachusetts voter ID ballot question 2026 legislators say",
+        "search: Massachusetts Joint Committee on Election Laws hearing voter ID bill testimony",
+        "search: Massachusetts House debate voter ID amendment Mariano Michlewitz",
+        "search: Massachusetts SAVE Act proof of citizenship Galvin Spilka Mariano statement",
+        "search: Massachusetts Senate Republicans voter ID Tarr Tarsky Dooner bill",
+        "search: Massachusetts voter ID initiative petition 2026 ballot Legislature Democrats respond",
+        "search: Massachusetts mail-in ballot ID number bill legislators",
+        "search: State House News Service voter ID Massachusetts Republicans amendment rejected",
+        "search: malegislature.gov voter identification bill H. S. photo ID polls",
+        "search: Massachusetts lawmakers SAVE America Act oppose Trump executive order elections citizenship",
+        "search: Massachusetts voter ID Question 2026 Keenan Cronin Rodrigues Michlewitz op-ed",
+        "search: Massachusetts voter ID poll lawmakers Ayers Cahill Ouellette Hamilton Reid",
+        "search: Massachusetts House rejects photo ID amendment FY2027 budget Lombardo Thurber",
+        "search: Massachusetts politicians decry SAVE America Act voter ID Boston Globe February 2026",
+        "search: GOP push to require voter ID fizzles out Massachusetts signatures",
+        "search: Massachusetts Senate budget amendment voter ID Fattman Dooner rejected roll call",
+        "search: Massachusetts House Democrats voter ID ballot question 2026 statement Mariano",
+        "search: Massachusetts legislators SAVE Act letter oppose state legislators sign",
+        "search: Massachusetts Republican legislators voter ID bill Tarr Ayers Cahill press release",
+        "search: Massachusetts voter ID ballot question 2026 Spilka Mariano op-ed",
+        "search: Massachusetts Senate Democrats statement Trump executive order elections proof of citizenship mail ballots",
+        "search: Massachusetts lawmakers testimony voter ID hearing Joint Committee on Election Laws",
+        "search: Massachusetts state representative op-ed voter ID photo ID polls",
+        "search: Massachusetts Senate Republican Caucus voter ID initiative petition legislature",
+        "search: Massachusetts Galvin SAVE Act voter rolls DOJ lawsuit legislators statement",
+        "search: Massachusetts legislators amicus brief mail ballot ID proof of citizenship executive order",
+        "search: Massachusetts voter ID question November 2026 ballot lawmakers quoted",
+        "search: Massachusetts state senator newsletter voter ID SAVE America Act",
+        "search: Massachusetts politicians decry SAVE America Act voter ID boston.com",
+        "search: Massachusetts House Republican Leader Brad Jones voter ID OR Andrew Tarr voter ID",
+        "search: Massachusetts legislature Election Laws committee voter ID hearing July 2025 Republicans testify Cataldo Cronin",
+        "search: Massachusetts lawmakers react Trump executive order mail-in voting state Rep Sen statement Election Laws",
+        "search: Massachusetts Democratic lawmakers letter Congress delegation SAVE Act state legislators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Keenan\" Massachusetts state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John F. Keenan Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:29:44.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Keenan\" Massachusetts state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Keenan\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

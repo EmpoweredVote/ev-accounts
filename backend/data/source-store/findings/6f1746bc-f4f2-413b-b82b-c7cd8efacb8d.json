@@ -93,18 +93,18 @@
       }
     },
     {
-      "id": "51550100f1ee95d378f86c2892b6903c146122d9dda6117535b11f9e110e8dea",
+      "id": "7277e0f5d66aff7857b2303b8bea940569736ba65b41645baf4a917a253c8421",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb22-1168",
       "date": "2022-03-31",
       "date_precision": "day",
       "instrument_id": "CO-HB-1168-2022",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2022-03-31: yea (tally 47–18); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2022-03-31: yea (tally 59–6); census gate: multi-subject.",
       "subjects": [
         "only inert firearms and dummy rounds in school hunter-education courses"
       ],
@@ -122,18 +122,18 @@
       }
     },
     {
-      "id": "82ed9381780ee08eb586a5b8bcd9992c8df37ae427eae9ee5410c588eacc811a",
+      "id": "636d6b615df642428cea958b90cff24b4ecc14299a6611e1d6a11309b53c1a78",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb19-1177",
       "date": "2019-04-01",
       "date_precision": "day",
       "instrument_id": "CO-HB-1177-2019",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2019-04-01: yea (tally 43–20); census gate: none.",
+      "note": "CO House, House Senate Amendments - REPASS, 2019-04-01: yea (tally 38–25); census gate: none.",
       "subjects": [
         "extreme risk protection orders removing guns for 364 days",
         "firearm surrender to dealer or law enforcement",
@@ -185,18 +185,18 @@
       }
     },
     {
-      "id": "de454442dc67e6b917be7a7dc49bacf507585e8721da7f3475d3a69562daa9f1",
+      "id": "f4b2520ff3052d9d224a44a5cca34324ddb5aa86530281d18ed560c6ff336a6d",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb22-1257",
       "date": "2022-03-23",
       "date_precision": "day",
       "instrument_id": "CO-HB-1257-2022",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2022-03-23: yea (tally 40–21); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2022-03-23: yea (tally 40–21); census gate: multi-subject.",
       "subjects": [
         "more felonies bar firearm possession",
         "juvenile petition to restore firearm possession",
@@ -216,18 +216,18 @@
       }
     },
     {
-      "id": "df640f1a640ea2280df93becf73f25f47f694e00d19e27bdf7a60e1fc6cc6f2f",
+      "id": "14adc45daa1104e56298affc8f03a41dac3a5fe6f87d5ee9ecf47a2a44e4f48a",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb21-1298",
       "date": "2021-06-07",
       "date_precision": "day",
       "instrument_id": "CO-HB-1298-2021",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2021-06-07: yea (tally 53–11); census gate: none.",
+      "note": "CO House, House Senate Amendments - REPASS, 2021-06-07: yea (tally 41–23); census gate: none.",
       "subjects": [
         "dealer must get state approval before any firearm transfer",
         "misdemeanor convictions in past five years bar a firearm transfer",
@@ -602,7 +602,593 @@
           "sha256": "f1eadbddfd387b96ccc75e3f871dc39cdb449f4fed4835b44374e0abca76b62f"
         }
       }
+    },
+    {
+      "id": "66d871ad2235b68f67f7b02e0e13f79df1b7b35d1f679c54ee1347a5bd4e3ac8",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (40-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d187a4ffa89852681c1ef1997e6b6bd4754dfd37c6f27fd007826436abdd7e9c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1071",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1071-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-02-09: yea (tally 34–30); census gate: none.",
+      "subjects": [
+        "Requires the state commission to regulate oil and gas so as to prevent and mitigate harm to health and the environment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1071-2018.engrossed.txt",
+          "sha256": "9c2c60e51062c60625fee2cb76d3837994e1f96774da62d216d8eb017de8bb92"
+        }
+      }
+    },
+    {
+      "id": "25b87b30b5b0c618ec927b1a9dedf57d8babcf0b42da89d2fa901d3012ec2d01",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: yea (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "2472224721b305ca6ab62fed19a85906a59a4eab878a22bfaf92ab7b980987da",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2022-04-27: yea (tally 39–25); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "04ee4865336c18f54fa6d79ceea03ec76c8f7eee8378da655c062c71914e0fef",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "yea",
+      "motion": "House Senate Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Senate Amendments - REPASS, 2022-05-11: yea (tally 41–24); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "899a36b68a43645552eff8d20eda8e05db13f23279840a6d840dfcb88a8f657c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: yea (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "04c1dc2b560e91eafda4e3b232f8fd2323427cbe5584e7d54897c743e080e898",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2019-03-29: yea (tally 36–28); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
+    },
+    {
+      "id": "93e2ed3c40179d3f4c6cab809566e7010c8345bf02a01bc14fdf9ec57390b4f3",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1279",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "CO-HB22-1279-2022",
+      "act": "yea",
+      "motion": "Third reading, Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, Third reading, Bill, 2022-03-14: yea (tally 40–24); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6118c92bc783bc6e63153eb52ae4291f831676bc10b73374cec3c21254921c84",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO Senate, BILL, 2026-05-13: yea (tally 23–12); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b67da32e63e00a3325cd98de0a21d569c0686de150b670e33d5cab8539722d7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-142",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-142-2021",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2021-05-11: yea (tally 39–24); census gate: none.",
+      "subjects": [
+        "publicly funded abortion: provider and site rules eased"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11d0ff6fe825c0a816e6e3b55f1fb7d9492445112d7db896830aa20916337059",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of CO-HB-1335-2026 (Open States sponsor list): Abortion Medication Access on College Campuses.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.611Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "edc74c0225178163ca227a4c0a3f1afa51c002393288d87e14c2fd84d4222173",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1205",
+      "date": "2018-04-25",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1205-2018",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2018-04-25: yea (tally 37–27).",
+      "subjects": [
+        "give temporary premium help in high-cost areas to some people earning four to five times the poverty level who spend over 20 percent of inco"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29cf47158bf1a0e9ebcf950eda09499ffedc85deae3d1b9af1a8377be2d34765",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "yea",
+      "motion": "REPASS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, REPASS, 2019-04-22: yea (tally 45–19).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "60993e8bf94d86bde5c58530d6a815dc7390eb91a3910e9a97147eed04c4f7c5",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1004",
+      "date": "2019-03-04",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1004-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2019-03-04: yea (tally 46–17).",
+      "subjects": [
+        "require state agencies to propose a state health coverage option that competes with other insurance, and to seek federal approval and money "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4697ff071b409f99dcda76791403f58cf70b88b82e7e2f30409e30fcdf81dc26",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1168",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1168-2019",
+      "act": "yea",
+      "motion": "REPASS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, REPASS, 2019-05-03: yea (tally 45–19).",
+      "subjects": [
+        "create a state program that pays part of health insurers' costliest claims for people who buy their own insurance, if the federal government"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "942d525e94d865873976fa09016929f71abe74e2e159332ac120e19cdd9386b7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1168",
+      "date": "2019-04-08",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1168-2019",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2019-04-08: yea (tally 47–15).",
+      "subjects": [
+        "create a state program that pays part of health insurers' costliest claims for people who buy their own insurance, if the federal government"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Colorado legislature voter ID bill 2025 testimony senator representative",
+        "search: Vote411 Colorado 2024 candidate voter ID legislature",
+        "search: Colorado state legislator SAVE Act proof of citizenship statement",
+        "search: Colorado Republican legislators photo ID ballot initiative voter ID 2026",
+        "search: Colorado Sun candidate questionnaire voter ID state house",
+        "search: Colorado Democrats legislators oppose SAVE America Act voter ID Colorado mail ballots",
+        "search: Colorado Newsline voter ID bill Republican Ken DeGraaf Scott Bottoms Matt Soper",
+        "search: Colorado Public Radio candidate voter guide voter ID state senate 2024",
+        "search: Colorado lawmakers Trump executive order elections proof of citizenship Colorado legislators respond",
+        "search: Colorado senator Mark Baisley Lynda Zamora Wilson Rod Pelton voter ID election integrity",
+        "search: Colorado Secretary of State Griswold voter ID legislators hearing ID number mail ballot signature",
+        "search: Colorado candidates debate voter ID legislature candidate says",
+        "search: Colorado General Assembly 2026 bill voter identification mail ballot HB26 SB26 Republican sponsor",
+        "search: Colorado state representative op-ed voter ID Amendment 84 legislator",
+        "search: Colorado lawmakers work to protect voter rights after Trump elections order Colorado Voting Rights Act",
+        "search: Colorado Voting Rights Act SB25-001 floor debate Republicans voter ID amendment",
+        "search: Colorado Republican legislators statement mail ballot voter ID Colorado Voter Trust Initiative",
+        "search: Colorado Politics 2023 2024 voter ID bill House State Affairs DeGraaf HB24-1279",
+        "search: Colorado legislators voter ID bill hearing Republicans Democrats quoted",
+        "search: Colorado House committee kills photo ID voting bill Soper Bottoms Ricks",
+        "search: Colorado proof of citizenship to vote bill legislature SAVE Act Colorado lawmakers",
+        "search: Colorado mail ballot ID number bill Senate State Affairs Baisley Marchman Rodriguez",
+        "search: Colorado voter ID ballot initiative 2026 legislators say",
+        "search: Colorado Newsline voter identification bill Republican lawmaker Democrats reject",
+        "search: Colorado Sun voter ID bill legislature Hanks Weissman Gonzales Bridges",
+        "search: leg.colorado.gov bill voter identification requirement committee hearing",
+        "search: Colorado SB25 HB25 voter identification citizenship verification bill Republicans Marshall Woog Bradley",
+        "search: Colorado Democrats oppose SAVE America Act statement Griswold legislators",
+        "search: Colorado Politics voter ID bill Senate Republicans Kirkmeyer Rich Liston Simpson",
+        "search: Colorado lawmakers noncitizen voting bill proof of citizenship register hearing testimony",
+        "search: Amendment 84 Colorado mail ballot ID Republican lawmakers Democrats legislators quoted",
+        "search: Colorado 2026 legislature bill voter ID HB26 Republicans proof of citizenship mail-in voter registration Democrats vote down",
+        "search: HB25-1193 mail ballot identification Colorado House State Affairs hearing",
+        "search: Colorado lawmakers work protect voter rights after Trump elections order proof of citizenship",
+        "search: Colorado state senator op-ed SAVE Act proof of citizenship voter ID",
+        "search: Colorado Republican legislators press release voter ID photo ID bill House caucus",
+        "search: Colorado legislators letter oppose SAVE America Act",
+        "search: Colorado Senate Republicans voter ID mail ballots ID number Baisley Liston Kirkmeyer",
+        "search: Colorado Democrats statement Trump executive order proof of citizenship Weissman Bridges Gonzales",
+        "search: Colorado voter ID ballot initiative 2026 Bottoms DeGraaf Soper",
+        "search: Colorado lawmakers newsletter voter ID election integrity",
+        "search: Colorado SOS Griswold DOJ voter roll lawsuit legislators react",
+        "search: Colorado Sun legislators voter ID hearing testimony",
+        "search: Colorado Newsline SAVE Act state lawmakers react",
+        "search: Colorado legislator candidate website voter ID photo ID",
+        "search: Dusty Johnson / Ryan Gonzalez / Rick Taggart voter ID proof of citizenship",
+        "search: Colorado lawmakers protect voter rights after Trump elections order",
+        "search: Republicans revive bid proof of citizenship mail-in registration Colorado",
+        "search: Colorado Voter Trust Initiative Initiative 362 legislators endorse",
+        "search: Colorado 2026 bill protect elections federal intrusion Wallace",
+        "search: Colorado state representative voter ID 2026 bill HB26 photo ID",
+        "search: Colorado legislators amicus brief lawsuit election executive order"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adrienne Benavidez\" Colorado state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.611Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adrienne Benavidez\" Colorado state senator campaign website issues abortion life reproductive rights; \"Adrienne Benavidez\" Colorado state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Adrienne Benavidez\" Colorado state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 3 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adrienne Benavidez\" Colorado state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adrienne Benavidez\" Colorado state senator candidate questionnaire library book bans: finished",
+        "12 pages listed, 4 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50558/race/32786/election/1475 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50558/race/9961/election/783 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50558/race/9975/election/950 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

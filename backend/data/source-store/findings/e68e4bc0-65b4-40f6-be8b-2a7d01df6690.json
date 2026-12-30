@@ -1,0 +1,143 @@
+{
+  "politician_id": "e68e4bc0-65b4-40f6-be8b-2a7d01df6690",
+  "findings": [
+    {
+      "id": "5f5dcd1d0369623a91152db0b908ab985c7d4dae9ba8b0c24c693fa506f6487a",
+      "kind": "record",
+      "url": "https://fairandjustprosecution.org/staging/wp-content/uploads/2022/06/FJP-Post-Dobbs-Abortion-Joint-Statement-Press-Release.pdf",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Signed the June 2022 joint statement of elected prosecutors, as District Attorney; the page lists the signer by name. The page reports what the signers pledged.",
+      "note": "Signed the June 2022 joint statement of elected prosecutors, as District Attorney; the page lists the signer by name. The page reports what the signers pledged. The page says: 90 elected prosecutors from around the nation committed to use their well-established discretion and refuse to prosecute those who seek, assist in or provide abortions, calling the criminalization of abortion care “a mockery of justice.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Jefferson County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Amanda Gonzalez OR sheriff",
+        "search: Jefferson County commissioners letter Hickenlooper SAVE America Act NDAA Kerr Zenzinger Dahlkemper"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alexis King\" Jefferson County Colorado asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Alexis King\" Jefferson County Colorado guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Alexis King\" Jefferson County District Attorney Colorado campaign website issues abortion life reproductive rights; \"Alexis King\" Jefferson County District Attorney Colorado candidate questionnaire voter guide answers abortion exceptions weeks; \"Alexis King\" Jefferson County District Attorney Colorado abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alexis King\" Jefferson County Colorado oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Alexis King District Attorney Jefferson County Colorado 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 1 opened, 5 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:53:43.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alexis King\" Jefferson County Colorado candidate questionnaire library book bans: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Alexis King Jefferson County Colorado district attorney candidate questionnaire health care insurance\": finished",
+        "17 pages listed, 14 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:53:12Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

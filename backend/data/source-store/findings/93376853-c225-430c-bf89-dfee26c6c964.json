@@ -1972,7 +1972,704 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-23T21:56:45.476Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/24a53d0ad7453bf101519a0c665ddf71beaded30f976fabd15dd344b5ef5b3fe",
+          "sha256": "24a53d0ad7453bf101519a0c665ddf71beaded30f976fabd15dd344b5ef5b3fe"
+        }
+      }
+    },
+    {
+      "id": "6feb54a768088a30daa910f317637fee871117aec8f0be99bb71d03edf335af6",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "yea",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2023-03-03: yea (tally 25–0); census gate: near-unanimous.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "5f4dd65b150c169642c99b21375f23500c77554659c5160497b955edcc1a86f9",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0437.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-437-2026",
+      "act": "nay",
+      "motion": "Senate Senate/ passed 2nd & 3rd readings/ suspension",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd & 3rd readings/ suspension, 2026-03-05: nay (tally 23–6); census gate: multi-subject.",
+      "subjects": [
+        "Creates a faster permit review track that the oil, gas and mining division may use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-HB-437-2026.enrolled.txt",
+          "sha256": "9e52bb4eedd6cc7ce69e5524d7688169bcc8d87f857bdb3337612c6e130e2004"
+        }
+      }
+    },
+    {
+      "id": "b933371b29c568faa4d2e7734d1d6a364210cdfc2577dc2794068f5deb27feaa",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0207.html",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-207-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 2nd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd reading, 2025-02-18: yea (tally 22–3); census gate: none.",
+      "subjects": [
+        "Creates a new state tax on oil and gas production to pay for road impacts",
+        "Bars counties from charging their own oil or gas mitigation fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-207-2025.enrolled.txt",
+          "sha256": "1f95e3972561daeaa0fcf61d18ab6a018cea21b8b2d8b211cc1c65e42c301fd7"
+        }
+      }
+    },
+    {
+      "id": "d39240f6e42bb90253907094b4bcf7bccd5f8754c99aa63ddb25b4c3ebbafb1b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0207.html",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-207-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT Senate, Senate Senate/ passed 3rd reading, 2025-02-19: yea (tally 25–0); census gate: near-unanimous.",
+      "subjects": [
+        "Creates a new state tax on oil and gas production to pay for road impacts",
+        "Bars counties from charging their own oil or gas mitigation fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-207-2025.enrolled.txt",
+          "sha256": "1f95e3972561daeaa0fcf61d18ab6a018cea21b8b2d8b211cc1c65e42c301fd7"
+        }
+      }
+    },
+    {
+      "id": "25509b9c6fde1985edbaed5fe56151cc71054a61a1650b2691c7ad1d155e730b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0207.html",
+      "date": "2025-03-07",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-207-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ concurs with House amendment",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT Senate, Senate Senate/ concurs with House amendment, 2025-03-07: yea (tally 25–0); census gate: near-unanimous.",
+      "subjects": [
+        "Creates a new state tax on oil and gas production to pay for road impacts",
+        "Bars counties from charging their own oil or gas mitigation fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-207-2025.enrolled.txt",
+          "sha256": "1f95e3972561daeaa0fcf61d18ab6a018cea21b8b2d8b211cc1c65e42c301fd7"
+        }
+      }
+    },
+    {
+      "id": "bfaac74af716505b5c000c9038d7e44d896b75db07713fcce0ea3eb22f15cf8a",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0234.html",
+      "date": "2025-02-21",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-234-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 2nd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd reading, 2025-02-21: yea (tally 22–2); census gate: near-unanimous.",
+      "subjects": [
+        "lets companies use an infrastructure tax credit against severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T22:10:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-234-2025.enrolled.txt",
+          "sha256": "92e68751f3e8c8263d2ff14abaf1295ff0125b2bed2ef5e0ec8412d9a9b702cc"
+        }
+      }
+    },
+    {
+      "id": "c743bcc20cd38da65666b880e6afc75219ee204b1e1e549d320d41bbdf907a23",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0234.html",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-234-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 3rd reading, 2025-02-24: yea (tally 25–3); census gate: none.",
+      "subjects": [
+        "lets companies use an infrastructure tax credit against severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T22:10:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-234-2025.enrolled.txt",
+          "sha256": "92e68751f3e8c8263d2ff14abaf1295ff0125b2bed2ef5e0ec8412d9a9b702cc"
+        }
+      }
+    },
+    {
+      "id": "3e944d7278436673fdaa86944ad6e28c2f1a608bca91c7302cb460042d681720",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0234.html",
+      "date": "2025-03-07",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-234-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ concurs with House amendment",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT Senate, Senate Senate/ concurs with House amendment, 2025-03-07: yea (tally 19–5); census gate: none.",
+      "subjects": [
+        "lets companies use an infrastructure tax credit against severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T22:10:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-234-2025.enrolled.txt",
+          "sha256": "92e68751f3e8c8263d2ff14abaf1295ff0125b2bed2ef5e0ec8412d9a9b702cc"
+        }
+      }
+    },
+    {
+      "id": "f1c47ae40db81ea0f8f29875af347467d4ef142365860aadc54736c2dd9f15d8",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0254.html",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-254-2026",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 2nd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd reading, 2026-02-24: yea (tally 28–1); census gate: multi-subject.",
+      "subjects": [
+        "Faster permitting by the state environmental agency and the oil, gas and mining division"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:18:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SB-254-2026.enrolled.txt",
+          "sha256": "2a41c6b53bc6ab1438f3c573ac332e8adf8c33d7a7cdcfc1b9c0a8962e81098b"
+        }
+      }
+    },
+    {
+      "id": "c242a79a97b9a438fb6eec6f4937d08e0d35982d24c260045f188b840ced5a59",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0254.html",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-254-2026",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT Senate, Senate Senate/ passed 3rd reading, 2026-02-24: yea (tally 21–2); census gate: multi-subject.",
+      "subjects": [
+        "Faster permitting by the state environmental agency and the oil, gas and mining division"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:18:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SB-254-2026.enrolled.txt",
+          "sha256": "2a41c6b53bc6ab1438f3c573ac332e8adf8c33d7a7cdcfc1b9c0a8962e81098b"
+        }
+      }
+    },
+    {
+      "id": "4dea3d761d6cb4cfb7eb42c64f8cf6c4e9dd7c53f29c2e5123155d7fcbe8538b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0254.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-254-2026",
+      "act": "yea",
+      "motion": "Senate Senate Conference Committee - Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT Senate, Senate Senate Conference Committee - Final Passage, 2026-03-06: yea (tally 20–1); census gate: multi-subject.",
+      "subjects": [
+        "Faster permitting by the state environmental agency and the oil, gas and mining division"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:18:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SB-254-2026.enrolled.txt",
+          "sha256": "2a41c6b53bc6ab1438f3c573ac332e8adf8c33d7a7cdcfc1b9c0a8962e81098b"
+        }
+      }
+    },
+    {
+      "id": "fc4fca361201424dc622dc22ab33fef09dff7131da9eab16504697fb30c01560",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SCR004.html",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-4-2026",
+      "act": "nay",
+      "motion": "Senate Senate/ passed 2nd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd reading, 2026-02-03: nay (tally 20–6); census gate: none.",
+      "subjects": [
+        "Urges the state to negotiate a deal with the BLM for faster oil, gas and mining permit reviews"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-4-2026.enrolled.txt",
+          "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
+        }
+      }
+    },
+    {
+      "id": "818ce79f307995c11e9f51e5bdb15b110c59e87a4db1ee802793551e622d707d",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SCR004.html",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-4-2026",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 3rd reading, 2026-02-04: yea (tally 24–3); census gate: none.",
+      "subjects": [
+        "Urges the state to negotiate a deal with the BLM for faster oil, gas and mining permit reviews"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-4-2026.enrolled.txt",
+          "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
+        }
+      }
+    },
+    {
+      "id": "5034c8f7506401a3fc8dfc749526676dbf2a609106d8c33d33543d8a02bb174b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SCR004.html",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-4-2026",
+      "act": "yea",
+      "motion": "Senate Senate/ concurs with House amendment",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT Senate, Senate Senate/ concurs with House amendment, 2026-02-19: yea (tally 19–3); census gate: none.",
+      "subjects": [
+        "Urges the state to negotiate a deal with the BLM for faster oil, gas and mining permit reviews"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-4-2026.enrolled.txt",
+          "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
+        }
+      }
+    },
+    {
+      "id": "d9bd07a57b90c63cc9b1a86050b47c60b4cd8f506e86ce37593a2aff9c8da469",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SCR008.html",
+      "date": "2021-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2021",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2021-03-05: nay (tally 55–16); census gate: none.",
+      "subjects": [
+        "Presses the federal government to hold the lease sales the law requires"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:18:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-8-2021.enrolled.txt",
+          "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
+        }
+      }
+    },
+    {
+      "id": "192b7d7c7d7037ae829d390db0a5ba143b36a6f3726c8273a73ae4a37cfe6951",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "nay",
+      "motion": "passed 3rd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT House, passed 3rd reading, 2022-03-01: nay (tally 59–16); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-HB374-2022",
+          "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
+        }
+      }
+    },
+    {
+      "id": "b1429c3f25752245ff97c12400b5f776a3d2bec8aec4caefbc3c1923b1af8512",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0136.html",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-136-2019",
+      "act": "nay",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, Third reading passed, 2019-02-26: nay (tally 57–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "908dd5850a5c6bd9999d749de57c343f421c7b82245fcf7505a8e0d124ae3896",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0467.html",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "nay",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2023-03-02: nay (tally 22–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/UT-HB-467-2023/UT-HB-467-2023.enrolled.txt",
+          "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
+        }
+      }
+    },
+    {
+      "id": "be5f58e8edf0c4033286ef3fc97bef11cfba35a2ee457124d0ee56d43c8e62b0",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/SB0174.html",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-174-2020",
+      "act": "nay",
+      "motion": "Third reading: final passage (as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, Third reading: final passage (as amended), 2020-03-12: nay (tally 51–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4338b4b133e37d08743170a4f75b30adbea8fded0c4edf034b63124fa06c274",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/HB0141.html",
+      "date": "2017-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-141-2017",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-02-24: nay (tally 56–13); census gate: none.",
+      "subjects": [
+        "informed consent: medication abortion reversal information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1734b32bd9f4176221a4a38d67c4d476b1471ce4f2184f3f055153fe0c377b3b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0166.html",
+      "date": "2019-02-15",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-166-2019",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2019-02-15: nay (tally 54–15); census gate: none.",
+      "subjects": [
+        "reason-based ban (Down syndrome)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e856a92777e85277a6c5891df7032dfb639e0172b05b098c9b8f537414542ca",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0364.html",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-364-2020",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2020-03-05: nay (tally 47–20); census gate: none.",
+      "subjects": [
+        "mandatory ultrasound viewing and heartbeat before consent"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "85b12df0c2974ef19e112e3dbbdb2a6d9832210db823556e25e073335dc2d879",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2018/bills/static/SB0118.html",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-118-2018",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2018-03-06: nay (tally 59–10); census gate: none.",
+      "subjects": [
+        "informed consent information module and enforcement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99902d623b70044b6132c229226cecfddc1963b341ba794d70e9a911c3745362",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/hbillint/HB0349S02.pdf",
+      "date": "2017-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-HB349-2017",
+      "act": "sponsor",
+      "motion": "Name on the bill as cosponsor",
+      "note": "Name on the bill as cosponsor. The page says: 1 RANKED CHOICE VOTING 2 2017 GENERAL SESSION 3 STATE OF UTAH 4 Chief Sponsor: Rebecca Chavez-Houck 5 Senate Sponsor: Lyle W. Hillyard 6 Cosponsors: Sandra Hollins Marc K. Roberts 7 Patrice M. Arent Brian S. King Angela Romero 8 Joel K. Briscoe Karen Kwan Norman K Thurston",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T01:50:36Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97feea1cfdfb110038e0d9901e6bb13cddd2676eee2f3cf41e4397aa55ef4e5c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/SCR008.html",
+      "date": "2017-03-07",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2017",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-03-07: nay (tally 59–12).",
+      "subjects": [
+        "urge the federal government to give states more freedom to shape their own Medicaid programs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -2024,6 +2721,177 @@
       "found": 1,
       "at": "2026-11-23T21:56:45.476Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Utah legislature candidates voter ID questionnaire Vote411 League of Women Voters Utah",
+        "search: Utah lawmaker voter ID mail ballots driver license number bill HB 300 quoted",
+        "search: Utah Rep. Rob Bishop SAVE Act proof of citizenship statement",
+        "search: Utah Senator Kirk Cullimore voter ID photo ID mail ballot bill",
+        "search: Utah Rep. Ken Ivory election bill proof of citizenship voter ID",
+        "search: Utah Democrats legislators oppose voter ID requirement mail ballot Romero Hollins Dailey-Provost",
+        "search: Utah debate candidates voter ID mail-in voting Deseret News voter guide",
+        "search: Utah Rep. Jordan Teuscher OR Casey Snider OR Norm Thurston election bill voter identification",
+        "search: Utah Senate Stuart Adams Daniel McCay election integrity voter ID statement",
+        "search: Utah legislature 2025 2026 proof of citizenship voter registration bill sponsor Utah Public Radio KUER",
+        "search: Utah state senator Nate Blouin OR Stephanie Pitcher OR Luz Escamilla SAVE Act voter ID statement",
+        "search: Utah Rep. Doug Fiefia OR Jen Plumb OR Karen Kwan OR Ashlee Matthews vote by mail ID signature verification",
+        "search: Utah House Democratic Caucus statement H.B. 300 Amendments to Election Law",
+        "search: Utah SB194 election bill McKell Burton floor debate quotes Democrats voter ID",
+        "search: Fox 13 why some Utah GOP leaders disagree with Mike Lee over SAVE Act Riebe",
+        "search: Utah candidate Q&A voter ID Utah House candidate 2024 Salt Lake Tribune questionnaire election integrity",
+        "search: Utah legislator newsletter election bill voter ID mail ballot op-ed representative",
+        "search: Utah Senate Democrats caucus voter ID HB479 statement Kwan Pitcher Blouin Plumb",
+        "search: Utah Rep. Burton HB479 House debate Hollins Dailey-Provost Moss Romero ID mail ballot quotes",
+        "search: Utah state lawmakers react SAVE America Act Trump nationalize elections Utah legislators quoted",
+        "search: Utah legislators voter ID mail ballot bill HB 300 signature verification ID number lawmakers said",
+        "search: Utah Legislature SAVE Act proof of citizenship Utah lawmakers Rep. Senator quoted",
+        "search: Utah HB 300 2025 elections amendments mail ballot ID last four digits Rep. Ken Ivory Sen. Kirk Cullimore",
+        "search: Utah voter ID photo ID polls bill committee hearing Utah House Government Operations",
+        "search: Utah vote by mail phase out HB 300 2025 Sen. Stuart Adams Rep. Dunnigan ID driver license number ballot",
+        "search: Utah citizenship verification voter rolls bill Teuscher McKell McCay",
+        "search: Utah Democrats legislators oppose voter ID mail ballot requirement Blouin Hayes Romero",
+        "search: Utah legislature 2026 election bill ID requirement ballot SAVE America Act Utah delegation Rob Bishop",
+        "search: Utah State Senate floor debate elections bill voter identification utahnewsdispatch",
+        "search: Utah Senate Bill voter ID provisional ballot Escamilla Kwan Pitcher election bill",
+        "search: Utah Rep. Casey Snider Teuscher Eliason election integrity bill ID mail ballot",
+        "search: Utah lawmakers voter ID history McCay Ivory photo ID House floor",
+        "search: Utah HB209 proof of citizenship Maloy Senate vote debate 2026",
+        "search: Utah HB479 Burton in-person ID by-mail ballots House floor vote Democrats",
+        "search: Utah SB194 2026 McKell signature and ID number verify ballot Senate committee",
+        "search: Utah legislators react Trump nationalize elections mail-in ballots Adams Schultz Romero Escamilla",
+        "search: Utah legislators voter ID mail ballot ID number bill HB 300 statement",
+        "search: Utah SAVE Act proof of citizenship Utah legislator op-ed",
+        "search: Utah Rep. Rob Bishop SAVE Act voter ID",
+        "search: Utah Senate Majority Whip Kirk Cullimore voter ID mail ballots signature verification",
+        "search: Utah Rep. Ken Ivory election bill voter ID citizenship",
+        "search: Utah Democrats legislators oppose SAVE America Act voter ID letter",
+        "search: Utah mail ballot last four digits driver license ID number law legislature 2025 2026 lawmakers quoted",
+        "search: Utah lawmakers proof of citizenship voter registration bill 2026 Senator",
+        "search: Utah Rep. Karen Kwan OR Nate Blouin OR Stephanie Pitcher voter ID mail voting SAVE Act",
+        "search: Utah Rep. Jordan Teuscher OR Casey Snider OR Steve Eliason election bill ID voting",
+        "search: Utah Senator J. Stuart Adams OR Daniel McCay OR Michael McKell voter ID elections mail ballot",
+        "search: Utah legislature eliminate universal vote by mail HB 300 voter ID lawmakers debate",
+        "search: Utah state Sen. Kathleen Riebe SAVE Act disenfranchised",
+        "search: Utah House Democrats Angela Romero OR Sandra Hollins OR Jennifer Dailey-Provost voter ID mail ballot HB300 floor debate",
+        "search: Utah HB209 proof of citizenship House vote Democrats Rep. quoted Doug Owens OR Carol Moss OR Ashlee Matthews OR Hoang Nguyen",
+        "search: Utah Rep. Matt MacPherson OR Bridger Bolinder OR Calvin Roberts OR Jon Hawkins election integrity voter ID citizenship",
+        "search: Utah Senate Emily Buss OR Evan Vickers OR Luz Escamilla OR Jen Plumb vote HB300 SB194 ID mail ballot",
+        "search: Utah legislators letter Congress SAVE Act Utah Senate Democrats caucus press release voter ID",
+        "https://www.yahoo.com/news/articles/major-election-changes-stall-utah-223739166.html",
+        "https://www.deseret.com/politics/2026/03/06/utah-legislature-reforms-vote-by-mail-but-rejects-election-oversight-overhaul",
+        "https://www.ksl.com/article/51453133/utah-republicans-weigh-trumps-calls-to-eliminate-mail-in-voting",
+        "https://www.deseret.com/politics/2025/01/15/utah-lawmakers-debate-vote-by-mail-and-signature-gathering/",
+        "https://www.yahoo.com/news/articles/bill-require-person-id-return-212312112.html",
+        "https://www.ksl.com/article/51457259/senate-halts-bill-requiring-utahns-to-turn-in-mail-in-ballots-in-person-with-id",
+        "https://www.kpcw.org/state-regional/2026-03-02/utah-lawmakers-again-weigh-whether-to-require-in-person-id-for-by-mail-ballots",
+        "https://www.kuer.org/politics-government/2026-03-02/house-sends-utah-vote-by-mail-changes-over-to-a-wary-senate",
+        "https://www.yahoo.com/news/articles/trump-calls-nationalize-elections-utah-040001064.html",
+        "https://www.yahoo.com/news/articles/utah-election-reforms-collision-course-040001930.html",
+        "https://www.yahoo.com/news/utah-republicans-move-overhaul-election-025534826.html",
+        "https://www.sltrib.com/news/politics/2025/02/05/voting-by-mail-utahns-know-it-will/",
+        "https://www.kuer.org/politics-government/2026-10-28/midterm-election-utah-mail-ballots-rural-voters-clerks",
+        "https://www.yahoo.com/news/utah-legislature-approves-bill-require-024719633.html",
+        "https://www.deseret.com/politics/2026/02/24/utah-lawmakers-balance-mail-in-voting-demands",
+        "https://www.yahoo.com/news/articles/utah-lieutenant-governor-says-save-230036731.html",
+        "https://www.ksl.com/article/51467895/mike-lee-says-utah-would-adapt-to-vote-by-mail-restrictions-considered-by-senate",
+        "https://www.deseret.com/politics/2026/02/05/utah-republicans-push-to-limit-mail-in-ballots-after-trump-called-for-nationalizing-elections",
+        "https://www.standard.net/news/2026/feb/28/utah-lawmakers-again-weigh-whether-to-require-in-person-id-for-by-mail-ballots/",
+        "https://www.yahoo.com/news/legislature-passes-controversial-reforms-utah-074245648.html",
+        "https://www.kuer.org/politics-government/2025-03-06/utah-lawmakers-push-their-contested-vote-by-mail-changes-over-the-finish-line",
+        "https://www.yahoo.com/news/utah-bill-require-voter-id-232707452.html",
+        "https://www.ksl.com/article/51230160/the-debate-over-how-to-increase-trust-in-utah-elections",
+        "https://sltrib.com/news/politics/2025/03/26/utah-gov-cox-signs-bill-end",
+        "https://www.deseret.com/politics/2025/01/22/utah-election-bills-seek-to-overhaul-vote-by-mail",
+        "https://www.deseret.com/politics/2026/08/16/utah-voters-support-voter-id-in-elections/",
+        "https://www.ksl.com/article/poll-utahns-weigh-in-on-voter-id-and-elections/51610448",
+        "https://www.kuer.org/statestreet/2026-09-28/mike-lees-save-act-crusade-explained",
+        "https://www.sltrib.com/news/politics/2026/02/14/mike-lees-trump-backed-save/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Karen Kwan\" Utah state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Karen Kwan\" Utah state senator campaign website issues abortion life reproductive rights; \"Karen Kwan\" Utah state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Karen Kwan\" Utah state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Karen Kwan State Senator Utah 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:27:09.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Karen Kwan\" Utah state senator oil gas coal drilling energy production: finished",
+        "4 pages listed, 2 opened, 2 would not open",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/2444977166?topic=8",
+        "blocked: https://ivoterguide.com/candidate/57833/race/33715/election/1486"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Karen Kwan\" Utah state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 0 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57833/race/15837/election/1233 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57833/race/16251/election/967 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57833/race/33715/election/1486 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

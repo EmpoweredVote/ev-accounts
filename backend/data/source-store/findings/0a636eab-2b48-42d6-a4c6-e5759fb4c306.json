@@ -378,6 +378,588 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "4e23ef5c386f06a06e6ada82efa8549583ea5752f4a7b5b976ae915e5627b625",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-15",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2025-07-15): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "94c8d6995611513eb5858b7851ed8fd3a2c2849da1aaca21f1e774e69c652135",
+      "kind": "own-words",
+      "url": "https://gabeevans.house.gov/media/press-releases/congressman-gabe-evans-introduces-immigration-reform-legislation",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "As the grandson of Mexican immigrants and a former cop and soldier, I’ve seen firsthand the importance of a secure border and a fair immigration system,",
+      "note": "Statement in his name on introducing the Dignity Act with another member. The release lists the bill's border terms: 24/7 surveillance, barriers, drones and radar, DNA testing to verify family relationships at the border, action against repeat border crossers, and a faster legal immigration system with fewer green card backlogs. It says nothing on asylum terms.",
+      "subjects": [
+        "border wall, agents or technology",
+        "more legal ways to immigrate",
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a30f109ebd82ad6184cda3ced0e0313e9851c7396d12ee4d363ef4e578def0b1",
+      "kind": "own-words",
+      "url": "https://gabeevans.house.gov/issues/border-security-and-immigration",
+      "date": "2026-06-10",
+      "date_precision": "year",
+      "passage": "There are many aspects of the immigration system that need fixing, but my priorities are: secure the physical border, streamline the system for legal immigration, and deport illegal immigrants who commit crimes.",
+      "note": "His issue page names three priorities: a secure physical border, a faster legal immigration system, and removal of people who commit crimes. Page is undated; date is approximate. No mention of asylum.",
+      "subjects": [
+        "border wall, agents or technology",
+        "more legal ways to immigrate"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "98cd199da6bc30033e8a7fa1a4776bef2733d85d3ac08e03935f9b45c618cdf4",
+      "kind": "own-words",
+      "url": "https://gabeevans.house.gov/media/press-releases/congressman-gabe-evans-votes-strengthen-border-security-combat-cartels-protect",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "The Secure America Act equips our federal law enforcement with the personnel, technology, and operational support necessary to secure the border, dismantle cartel networks, combat human trafficking, and remove dangerous criminals from our neighborhoods.",
+      "note": "Statement in his name on voting for the Secure America Act, which the release says funds more Border Patrol agents, surveillance technology, removals and detention. No asylum terms.",
+      "subjects": [
+        "border wall, agents or technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ee5355dbc7fe57ba1d17244ea9f1b9eb0f2c5c553b38716f84c54a715ad02b7",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2025/07/colorado-congressman-defends-ice-claims-100-of-deportations-detentions-are-justified/71335/",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "Twenty-five percent of the folks are folks that have a final order of deportation. So they’ve already gone through the whole due process, immigration court system. They’ve been told by a federal judge, ‘We’ve evaluated your claim. No, sorry, not asylum. Time to leave.’",
+      "note": "Quote from a June 24, 2025 radio interview, as reported by the Colorado Times Recorder. He describes people with final deportation orders, after an immigration judge rejected their asylum claim, as having had due process. Only indirectly about asylum.",
+      "subjects": [
+        "immigration court hearing before removal",
+        "asylum denied then removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "60f38ab6d0f24f464312c829cceb63cf0b6ce1739ecf9c4013b23ff9b791003e",
+      "kind": "record",
+      "url": "https://gabeevans.house.gov/media/press-releases/congressman-gabe-evans-votes-strengthen-border-security-combat-cartels-protect",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, House vote on funding for CBP, ICE and DHS operations (about $70 billion)",
+      "note": "Voted for the bill, which funds more Border Patrol agents, border surveillance technology, removals and detention capacity, and 287(g) agreements. The release does not describe any asylum rule in it.",
+      "subjects": [
+        "border wall, agents or technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df722fcd17233df10f6680a507f82516bd1ed989b4508ee97ca351bafa909c4e",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/01/gop-candidates-in-co-swing-district-support-trump-and-question-obamacare/59281",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "passage": "Asked if they thought the 2020 election was “stolen from Donald Trump,” Andujo responded with “Yes,” James answered with a definitive “No,” and Evans said with “No ish.”",
+      "note": "Colorado Times Recorder (a news outlet) report of the January 2024 CD-8 party debate: asked whether the 2020 election was stolen from Trump, Evans answered 'No ish' (reporter wording: 'Evans said with \"No ish.\"'). Short fragment; he was not asked what 'ish' meant.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b1e7fa095741410ea460830eb91a27a547065542f7f97f89a193f33ede386224",
+          "sha256": "b1e7fa095741410ea460830eb91a27a547065542f7f97f89a193f33ede386224"
+        }
+      }
+    },
+    {
+      "id": "6545e631cb687c3bc13781287041e81d299961f3aeb5b94edc59baf80696a541",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/06/evans-joshi-will-vote-for-trump-support-his-tax-plan-and-question-the-2020-election-results/62234/",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Evans responded that those “aren’t yes-no questions,” saying that the election could have been tainted because information about Hunter Biden’s laptop was concealed by “big tech” companies.",
+      "note": "Colorado Times Recorder report of the June 1, 2024 debate with Janak Joshi; Evans's reply when pressed on the 'No-ish' answer. Reporter's paraphrase says he pointed to big tech hiding Hunter Biden laptop information as possible taint; the paraphrase is not his own words. Words of his spokesperson (not his own) in the Sept 12, 2024 article say he acknowledges the 2020 result while also citing interference by media and tech; not saved as his words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0c10ebbed1fc9e7fb5f52e0dd3fcf9271022943bdf160d5a44f3ee1f46e37a25",
+          "sha256": "0c10ebbed1fc9e7fb5f52e0dd3fcf9271022943bdf160d5a44f3ee1f46e37a25"
+        }
+      }
+    },
+    {
+      "id": "c8139769e61a859e3f393265b64b3782003949733be99cdf8fc63dc45d9c5a20",
+      "kind": "record",
+      "url": "https://coloradotimesrecorder.com/2024/09/pointing-to-election-interference-of-the-media-tech-intelligence-officials-etc-evans-spokesman-defends-evans-for-questioning-the-legitimacy-of-the-2020-prez-election/64279/",
+      "date": "2024-09-12",
+      "date_precision": "day",
+      "passage": "Biden is president. Gabe has said it. There was interference. No doubt about it.”",
+      "act": "other",
+      "motion": "On the 2020 presidential result: These are the words of Evans's campaign spokesperson (Alan Philp) by email, not Evans himself, as published by Colorado Times Recorder. Says Biden is ",
+      "note": "These are the words of Evans's campaign spokesperson (Alan Philp) by email, not Evans himself, as published by Colorado Times Recorder. Says Biden is president and that there was 'interference'; does not say whether it changed who won. The same page reports Evans answered 'No-ish' when asked if 2020 was stolen (Jan 2024) and later said it is not a 'yes-no' question; those are the outlet's report of his words, not opened at the original.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6e9f68fd5fe5e7c707259f526a8d67917df09cac6cfa495dd536c8834b4aebb7",
+          "sha256": "6e9f68fd5fe5e7c707259f526a8d67917df09cac6cfa495dd536c8834b4aebb7"
+        }
+      }
+    },
+    {
+      "id": "91b2261daf63b971e1e22009a92752b657401f5cea35ff075c907e2029719e7d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-190",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-190-2023",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2023-04-01: nay (tally 43–19); census gate: none.",
+      "subjects": [
+        "deceptive abortion advertising and pill reversal ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4206db901d7dc9d9c910bd4ff874d49614cf04c9f9dbd3af8ab78a00511b648",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/662",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-662-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-662-2025 (cosponsor 2025-01-23): HR 662 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-662-2025.introduced.txt",
+          "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
+        }
+      }
+    },
+    {
+      "id": "f78d0488765292eafa15516346d7b8f4b0e017a9493f632b15c707de9659fcf5",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-04-21",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2023-04-21: nay (tally 41–19); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "6980d58718c8d31248b010aa23ef22b37e34ab1bb7c7c5b320df20d325d5084c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-05-07",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "nay",
+      "motion": "House Senate Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Senate Amendments - REPASS, 2023-05-07: nay (tally 46–18); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "9a1fcd4346683b62aad06d5bbef5ffd35c43e6401fc89d5f55894c352241dcd4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7817",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7817-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7817 (2026): No Federal Tax Dollars for Illegal Aliens Health Insurance Act of 2026",
+      "subjects": [
+        "bar states from using certain federal insurance money for people who are not lawfully in the country"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b96870ea41700ee8366698365876f697001764305602f7466f5edf885142333f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -404,6 +986,70 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "border barriers and agents",
+        "more legal ways to immigrate"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned no appearances)",
+        "search 1 \"Gabe Evans\" asylum: nothing about him; results were about an immigration judge with a similar surname and general asylum pages",
+        "search 2 \"Gabe Evans\" Remain in Mexico / Migrant Protection Protocols: nothing about him; only general policy pages",
+        "search 3 \"Gabe Evans\" Title 42 border: nothing about him; only 2022-2023 Title 42 coverage",
+        "search 4 \"Gabe Evans\" border bill asylum 2024: nothing about him (he took office in 2025); only 2024 border bill analyses",
+        "search 5 \"Gabe Evans\" immigration issues border: found his member-site press releases, issue page, and news coverage of his immigration stance; read the ones listed in findings",
+        "search 6 site:evans.house.gov asylum border: the member site is gabeevans.house.gov; nothing on asylum there; a July 2026 House Judiciary border bill text (sponsored by another member) came up but no link to him found",
+        "official member site https://gabeevans.house.gov: read the border security and immigration issue page and three press releases; no asylum statement",
+        "extra search on his name with asylum, credible fear, asylum seekers: only an interview quote about final removal orders after asylum was denied",
+        "National Journal story and NPR transcript read: immigration enforcement and the Dignity Act, nothing on asylum terms",
+        "CPR interview https://www.cpr.org/2025/07/22/rep-gabe-evans-dignity-act-immigration-budget-interview/: page text had no asylum or border passage in what I could read",
+        "blocked: https://ballotpedia.org/Gabe_Evans (empty response); congress.gov bill pages and a separate campaign site were not opened; the two sponsorships already on file cover his bill record"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:29:28.077Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gabe Evans '2020 election' Biden won OR stolen OR fraud interview debate",
+        "search: Gabe Evans Colorado Politics debate 'No-ish' transcript",
+        "search: Gabe Evans 2020 election Biden is the president legitimate laptop",
+        "opened: https://coloradotimesrecorder.com/2024/06/co-congressional-candidate-evans-refused-to-say-the-2020-prez-election-was-legitimate-then-trump-endorsed-him-was-there-a-connection/62456/",
+        "opened: https://coloradotimesrecorder.com/2024/06/evans-joshi-will-vote-for-trump-support-his-tax-plan-and-question-the-2020-election-results/62234/",
+        "opened: https://coloradotimesrecorder.com/2024/09/pointing-to-election-interference-of-the-media-tech-intelligence-officials-etc-evans-spokesman-defends-evans-for-questioning-the-legitimacy-of-the-2020-prez-election/64279/",
+        "opened: https://coloradotimesrecorder.com/2024/01/gop-candidates-in-co-swing-district-support-trump-and-question-obamacare/59281",
+        "search: Gabe Evans 'Did Joe Biden win' answer",
+        "search: Gabe Evans 2020 election questionnaire"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Gabe Evans\" Colorado Congress campaign website issues abortion life reproductive rights; \"Gabe Evans\" Colorado Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Gabe Evans\" Colorado Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

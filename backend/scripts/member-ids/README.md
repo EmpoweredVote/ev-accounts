@@ -43,8 +43,16 @@ types exempt), sitting state legislators with no trusted Open States id, members
 `name` rows per id type, and `politicians.bioguide_id` values that differ from the map. job-health emails when any
 count is higher than the week before; a standing count never alerts.
 
+The state legislator gap is split with the Open States files the sync just read. **Ours**
+(`state_legislators_openstates_unlinked`): Open States lists the family name (in a record's name or email) somewhere in
+that state, or the file was not read; a rise emails. **Waiting** (`state_legislators_waiting_on_openstates`): Open
+States does not list them yet, as after every election until it publishes the winners; logged only, and the next sync
+links them. On 2026-12-16 the 286 split 60 ours / 226 waiting.
+
 `npx tsx scripts/member-ids/id-health-control.ts` prints today's report and proves every count can move: it tampers
-temp copies of the map and of politicians, one change at a time, inside a transaction it always rolls back.
+temp copies of the map and of politicians, one change at a time, inside a transaction it always rolls back. It reads
+the Open States files too, and unlinks one legislator twice: once with Open States still listing them (alerts), once
+with a planted predecessor in their place (quiet).
 
 ## LegiScan ids: paired by seat, and the 2026-12 re-check
 

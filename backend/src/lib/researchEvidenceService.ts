@@ -5,6 +5,7 @@
  */
 
 import type { VerifiedRow } from './researchVerifier.js';
+import type { HandOpenedMark } from './humanSavedCopy.js';
 // A value import is safe: researchVerifier imports nothing (no db.js), unlike seasonService below.
 import { normalizeText, MIN_SNIPPET_WORDS } from './researchVerifier.js';
 import { isRollCallXmlUrl, parseRollCallLine } from './rollCallEvidence.js';
@@ -12,8 +13,11 @@ import { isLegiscanUrl, parseLegiscanLine } from './legiscanEvidence.js';
 import { isIgaRollCallUrl, parseIgaRollCallLine } from './igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine } from './maRollCallEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine } from './stateRollCallEvidence.js';
+import { isOfficialHost, isOfficialLine, parseOfficialLine, parseSignedLine } from './officialRecordEvidence.js';
 import { BLANK_REASONS, isBlankReason } from './blankReasons.js';
 import { namesParty } from './partyLabels.js';
+import { menuLike } from './menuText.js';
+import { wordsNotStored } from './wordsNotStored.js';
 // Type-only: erased at runtime, so it does not pull db.js in before a test's mock (see below).
 import type { Queryable } from './seasonService.js';
 
@@ -136,6 +140,8 @@ export function buildReviewRowForInsert(args: {
   servedRevisionId?: string | null;
   /** decidePublish's reasons for queueing this row. */
   queueReasons?: string[] | null;
+  /** A draft blank's old source pages, checked by hand and never requested (ruling 2026-12-24). A record only. */
+  handOpened?: ({ url: string } & HandOpenedMark)[];
 }): ReviewInsertRow {
   return {
     batch_id: args.batchId,
@@ -145,7 +151,11 @@ export function buildReviewRowForInsert(args: {
     topic_key: args.row.stance.topic_key,
     proposed_value: args.row.stance.value,
     proposed_reasoning: args.row.stance.reasoning,
-    evidence: snippetsForJsonb(args.row.verifiedSources, args.row.failedSources),
+    evidence: [
+      ...snippetsForJsonb(args.row.verifiedSources, args.row.failedSources),
+      // No snippet, so approval never publishes it and never counts it as a source.
+      ...(args.handOpened ?? []).map(({ url, opened_on, sha256 }) => ({ url, hand_opened: { opened_on, sha256 }, snippets: [] })),
+    ],
     verified_source_count: args.row.verifiedSources.length,
     threshold: args.threshold,
     status: args.politicianId === null ? 'unresolved_politician' : 'pending',
@@ -159,20 +169,26 @@ export function buildReviewRowForInsert(args: {
   };
 }
 
+/** DE-326: a dropped quote was never named, and 17 people had a position with no quote. A re-run of the same batch also prints this. */
+function warnNotStored(politicianId: string, topicId: string, url: string, index: number): void {
+  console.warn(`evidence NOT stored: politician ${politicianId}, topic ${topicId}, ${url} #${index}. A row with that page and index exists `
+    + 'for this season, or the season has no context row. Check that the season shows a quote.');
+}
+
 /**
- * Accumulate evidence for a (politician, topic) — upserts each snippet, deduped
- * by the unique index on (politician_id, topic_id, source_url, snippet_index).
+ * Accumulate evidence for a (politician, topic) — inserts each snippet once, deduped by the table's unique index.
  * Never deletes existing rows; safe to re-run with the same or updated batches.
  *
  * Returns the number of rows ACTUALLY inserted (sum of rowCount), which can be fewer than
- * `rows.length`: that unique index has no season column, so a snippet already stored for the
- * pair (from any earlier batch or season) is skipped by ON CONFLICT DO NOTHING.
+ * `rows.length`: a snippet already stored at that (page, snippet_index) is skipped by ON CONFLICT DO NOTHING, and each
+ * skip is logged. DE-326: the index has the season since CA_0821, so an older season's row no longer
+ * blocks a new season's quote. The inserts name no index on purpose: the old column list fails with 42P10.
  *
  * Pass `db` (a transaction client) to write inside the caller's transaction; defaults to pool.
  *
  * A snippet carrying a party label is skipped, never edited, and never reaches voters (RULINGS.md "Party labels
  * never reach a reader": the builder picks a label-free stretch of the page, or the snippet is dropped). Each
- * skip is logged, and is not counted as inserted.
+ * skip is logged, and is not counted as inserted. A snippet that is only a website menu is skipped the same way (DE-256).
  */
 export async function accumulateEvidence(
   rows: EvidenceInsertRow[], db?: Queryable, opts: { seasonId?: string } = {},
@@ -188,6 +204,10 @@ export async function accumulateEvidence(
   for (const r of rows) {
     if (namesParty(r.snippet)) {
       console.warn(`accumulateEvidence: skipped a snippet with a party label (${r.politician_id}, ${r.source_url} #${r.snippet_index}); pick a label-free stretch`);
+      continue;
+    }
+    if (menuLike(r.snippet)) {
+      console.warn(`accumulateEvidence: skipped a snippet that is only a website menu (${r.politician_id}, ${r.source_url} #${r.snippet_index}); if the page has no other snippet, add its words with approve-batch --hand-quote`);
       continue;
     }
     // CA_0301's columns are named only when the row carries a date, so a row without one writes
@@ -206,7 +226,7 @@ export async function accumulateEvidence(
          SELECT $1, $2, c.season_id, $3, $4, $5, $6${dated.vals}
            FROM inform.politician_context c
           WHERE c.politician_id = $1 AND c.topic_id = $2 AND c.season_id = $${params.length + 1}::uuid
-         ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
+         ON CONFLICT DO NOTHING`,
         [...params, opts.seasonId],
       )
       : await runner.query(
@@ -222,9 +242,10 @@ export async function accumulateEvidence(
         WHERE c.politician_id = $1 AND c.topic_id = $2
         ORDER BY s.number DESC
         LIMIT 1
-       ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
+       ON CONFLICT DO NOTHING`,
       params,
     );
+    if (res.rowCount === 0) warnNotStored(r.politician_id, r.topic_id, r.source_url, r.snippet_index);
     inserted += res.rowCount ?? 0;
   }
   return inserted;
@@ -251,6 +272,8 @@ export interface ResearchReviewRow {
     date_precision?: 'day' | 'month' | 'year' | null;
     /** A person-saved copy of this own-site page exists; reviewer information only (humanSavedCopy.ts). */
     human_saved?: { sha256: string; snippets_found: number[]; snippets_total: number };
+    /** An old rung's source page checked by hand on that date, not by the program (draft blanks only). */
+    hand_opened?: HandOpenedMark;
     snippets: Array<{
       snippet_index: number;
       snippet: string;
@@ -732,6 +755,10 @@ function cleanHumanVerifiedUrls(urls: string[]): string[] {
     });
 }
 
+/** The snippet of a hand-checked page when the checker gave no words. A note, never a quote. It says what was done, not who did
+ * it: a session may open the page itself (Chris Andrews, 2026-12-27). Rows written before then say "Human verified". */
+export const HUMAN_VERIFIED_NOTE = '[Quote checked]';
+
 /**
  * Approve a queued review row: write its stance, then its machine-verified citations, then any
  * human-verified URLs, then mark it resolved.
@@ -760,6 +787,10 @@ function cleanHumanVerifiedUrls(urls: string[]): string[] {
  * appended to the review row's notes. stage5/approve-batch.ts --unverifiable-blank is the caller; the admin
  * route never passes it.
  *
+ * `opts.humanQuotes`: the exact words the checker saw on a hand-checked page. They are stored as the page's snippet, which
+ * the profile prints; without them the snippet is only the note HUMAN_VERIFIED_NOTE. Refused (INCOMPLETE): a page that is not
+ * in `humanVerifiedUrls`, empty words, or words with a party label. stage5/approve-batch.ts --hand-quote is the caller.
+ *
  * Also refuses (CONFLICT → 409, LADDER_CHANGED_MESSAGE) a row whose stored ladder revision is known
  * and is not the open season's current pin for the topic (CA_0264): the proposed value answers a
  * sentence the open season no longer asks. A legacy row (revision NULL, queued before CA_0264) is
@@ -772,7 +803,7 @@ export async function resolveResearchReview(
   valueOverride?: number | null,
   reasoningOverride?: string,
   blankReasonOverride?: string,
-  opts: { unverifiableBlankNote?: string } = {},
+  opts: { unverifiableBlankNote?: string; humanQuotes?: { url: string; snippet: string }[] } = {},
 ): Promise<{ ladderRevisionUnknown: boolean }> {
   // Lazy, for the same reason as accumulateEvidence above: a static import of
   // seasonService drags db.js in before the test mock is installed.
@@ -826,6 +857,14 @@ export async function resolveResearchReview(
   }
 
   const cleanedHumanVerifiedUrls = cleanHumanVerifiedUrls(humanVerifiedUrls);
+  const humanSnippet = new Map(cleanedHumanVerifiedUrls.map((u) => [u, HUMAN_VERIFIED_NOTE]));
+  for (const quote of opts.humanQuotes ?? []) {
+    const url = quote.url.trim(), words = quote.snippet.trim();
+    const problem = !humanSnippet.has(url) ? 'its page is not hand-checked' : !words ? 'it is empty'
+      : namesParty(words) ? 'it carries a party label; pick a label-free stretch' : null;
+    if (problem) throw Object.assign(new Error(`a hand-checked quote was refused: ${problem} (${url})`), { code: 'INCOMPLETE' });
+    humanSnippet.set(url, words);
+  }
 
   // I6 (ruling 2026-09-24): a machine-verified snippet is published as its matched on-page span,
   // never as the researcher's full snippet. The span was derived at verification time (matchedSpan)
@@ -877,7 +916,7 @@ export async function resolveResearchReview(
   // different chair publishes none — and a re-approval always overwrites, so a tier from an earlier
   // approval of another chair cannot survive.
   const tierToPublish = row.consensusValue !== null && row.consensusValue === finalValue ? row.evidenceTier : null;
-  const batchId = `human-review-${id}`;
+  const batchId = `quote-checked-${id}`;
   // A row pre-staged into a DRAFT season writes THERE (its answer, context and evidence), never into
   // the open season; every other row keeps the open-season behaviour. Voters see none of it until the
   // season opens (SEASON_IS_PUBLISHED on every voter read).
@@ -912,6 +951,14 @@ export async function resolveResearchReview(
 
     await accumulateEvidence(machineVerifiedRows, client, evidenceOpts);
 
+    // DE-338: the verifier refuses the quoted words when no name stands near them, and the voter would see only a header. Say so now.
+    if (wordsNotStored({ outcome: finalValue === 0 ? 'blank' : 'seated', statement: row.evidenceType === 'statement', reasoning: finalReasoning,
+      snippets: [...machineVerifiedRows.map((r) => r.snippet), ...humanSnippet.values()] })) {
+      const dropped = row.evidence.flatMap((e) => [...new Set(e.snippets.filter((s) => publishable(e.url, s) === null).map((s) => `${e.url} (${s.verdict})`))]);
+      console.warn(`WORDS NOT STORED: ${row.fullNameRaw}, ${row.topicKey}: none of the words the explanation quotes is among the stored quotes. `
+        + `Passages not stored: ${dropped.join('; ') || 'none'}. Store the exact words from our copy of the page (STAGE5.md step 16).`);
+    }
+
     // Only rows that carry a tier, or that could be overwriting one, name the CA_0300 column — so a
     // legacy row's approval writes the same SQL it always did.
     if (row.consensusValue !== null) {
@@ -929,18 +976,19 @@ export async function resolveResearchReview(
     for (const url of cleanedHumanVerifiedUrls) {
       if (draftSeasonId) {
         // A DRAFT-season row: the evidence attaches to that season's own context row.
-        await client.query(
+        const put = await client.query(
           `INSERT INTO inform.politician_context_evidence
              (politician_id, topic_id, season_id, source_url, snippet, snippet_index, batch_id)
            SELECT $1, $2, c.season_id, $3, $4, 0, $5
              FROM inform.politician_context c
             WHERE c.politician_id = $1 AND c.topic_id = $2 AND c.season_id = $6::uuid
-           ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
-          [politicianId, topicId, url, '[Human verified during review]', batchId, draftSeasonId],
+           ON CONFLICT DO NOTHING`,
+          [politicianId, topicId, url, humanSnippet.get(url), batchId, draftSeasonId],
         );
+        if (put.rowCount === 0) warnNotStored(politicianId, topicId, url, 0);
         continue;
       }
-      await client.query(
+      const put = await client.query(
         // Same season derivation as accumulateEvidence above.
         `INSERT INTO inform.politician_context_evidence
            (politician_id, topic_id, season_id, source_url, snippet, snippet_index, batch_id)
@@ -950,9 +998,10 @@ export async function resolveResearchReview(
           WHERE c.politician_id = $1 AND c.topic_id = $2
           ORDER BY s.number DESC
           LIMIT 1
-         ON CONFLICT (politician_id, topic_id, source_url, snippet_index) DO NOTHING`,
-        [politicianId, topicId, url, '[Human verified during review]', batchId],
+         ON CONFLICT DO NOTHING`,
+        [politicianId, topicId, url, humanSnippet.get(url), batchId],
       );
+      if (put.rowCount === 0) warnNotStored(politicianId, topicId, url, 0);
     }
 
     // I5: only a row still pending may be resolved. The status check above ran before this
@@ -1035,6 +1084,9 @@ export function validStoredSpan(snippet: string, span: string | undefined, url?:
   if (url !== undefined && isMaRollCallUrl(url) && parseMaRollCallLine(t) && snippet.trim() === t) return t;
   // A legislature's own roll-call page (le.utah.gov svotes.jsp), the Open States path.
   if (url !== undefined && isStateRollCallUrl(url) && parseStateRollCallLine(t) && snippet.trim() === t) return t;
+  // A saved official vote, sponsor list or governor's signature (officialRecordEvidence.ts). Such a line never falls through to the
+  // word-run rule below, which knows neither the site nor the form.
+  if (isOfficialLine(t)) return url !== undefined && isOfficialHost(url) && (parseOfficialLine(t) ?? parseSignedLine(t)) && snippet.trim() === t ? t : null;
   // Same normalizer as the verifier, padded so the run must sit on whole words.
   const norm = (x: string) => ` ${normalizeText(x)} `;
   const words = normalizeText(t).split(' ').filter(Boolean).length;

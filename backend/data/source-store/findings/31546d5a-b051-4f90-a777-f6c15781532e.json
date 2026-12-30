@@ -1,0 +1,550 @@
+{
+  "politician_id": "31546d5a-b051-4f90-a777-f6c15781532e",
+  "findings": [
+    {
+      "id": "ef7da6b30fe1e172d71348683db5ba417836231aaa1cfb6cd2f8952e957b9282",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/senate/12",
+      "date": "2023-02-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-12-2023",
+      "act": "nay",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Third reading, 2023-02-28: nay (tally 37–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (committee version 02.COMS, the one voted on); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/d8850273909f0ce417a0b583143a358ab96410e4.txt",
+          "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
+        }
+      }
+    },
+    {
+      "id": "6c943943a6ba715d5f07b884e896f5cc6449d5b3c2ffe03217455abcbd3834b9",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1485/id/1038008",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1485-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (42-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "920665d356b84ee669f911ed05ab594528483d48262e3e2099f85c91080195a3",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1296/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1296-2022",
+      "act": "nay",
+      "motion": "floor vote, IN Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Indiana Senate: nay on IN-HB-1296-2022, 2022-03-08. HB1296 (2022 Regular Session): Firearms matters. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a7cae7fa35a2cbc96aa87aa61e45f159c013cebbe788f9e7b5de5459fa70de4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "nay",
+      "motion": "Senate concurred in House amendments (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate concurred in House amendments (final), 2022-08-05: nay (tally 28–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b27d0800b6df67c4cb405669c634dfca07351ff9e24e6afa58516b0042791d24",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2019-04-02: nay (tally 38–10); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c9e09f3d49509693e1d877741bec97dc43f91671535c757bdcd0d49509ea5ad5",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2022-02-22: nay (tally 38–10); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c22a57b9a3b50f564ba2bf4f74bdbb03c83b3acda32f1cf0341a65322cb86946",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-04-06",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2021-04-06: nay (tally 36–14); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea641873bb3357ffe4138a970d327d9b00a1ef38daae9131bf7e3c9f96278bae",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2020-02-04: nay (tally 40–9); census gate: none.",
+      "subjects": [
+        "fetal remains disposition by burial or cremation"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "208d4f30dbf8dd8970e55aa4eaa0b354221612efbced77eb4c91356c84565513",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "nay",
+      "motion": "Senate - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Senate - Rules Suspended. Conference Committee Report 1, 2023-04-27: nay (tally 39–10); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb05fee0be38881fd9e16a530879b901e690bc98ae748abcca3e27d8d89039a7",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/senate/17",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-17-2022",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2022-02-01: nay (tally 34–15); census gate: none.",
+      "subjects": [
+        "material harmful to minors in schools and libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "86896c94be21c1ef274a6240968c9971124481df14da5ecf5338de61edc4132b",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/senate/288",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-288-2021",
+      "act": "nay",
+      "motion": "Senate - Committee Vote",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate committee, Senate - Committee Vote, 2021-02-17: nay (tally 7–6); census gate: none.",
+      "subjects": [
+        "material harmful to minors in schools and libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 18)",
+        "fetched_at": "2026-12-28T11:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5867de2b7d367843b17eedee95c24b3067d4c21f92dbc9f82a676b1e1001a7cf",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/senate/204/details",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-204-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 204 (2019): Health status related requirements. Specifies that a state employee health plan, a policy of accident and sickness insurance, and a health maintenance organizat",
+      "subjects": [
+        "require health plans to accept people, renew their coverage and set premiums without regard to their health, including preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d853005461331d4f51c81105d956603437b01fcb6589987e175c3ffdb9684551",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2020/resolutions/senate/simple/5",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "IN-SR-5-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 5 (2020): A SENATE RESOLUTION urging Indiana Attorney General Curtis Hill to withdraw Indiana from a lawsuit which is attempting to nullify the Affordable Care Act (ACA) ",
+      "subjects": [
+        "urge the attorney general to withdraw Indiana from a lawsuit against the Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2037d8d67d1fb31a0bfa2369808b04c14c7717e10c534172d05259096f7fd5d6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2022-02-01: nay (tally 37–12).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "855637ab0bc6286eb331638f6cf3993e0f0bc4d3ae357e13875b83de286d8259",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2022-03-08: nay (tally 35–15).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b8e2a1f1e005fd79a198c8e84f010086f8fad1673800d5c39167d80421c00e2",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1001/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1001-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1001 (2023): State budget.",
+      "subjects": [
+        "set the state budget"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5852cf8b0889195a2ae8cfe2935e07424f7724a0ca0cac9cb44ac6e4ea4fe462",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-18",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2023-04-18: yea (tally 45–5).",
+      "subjects": [
+        "change many education rules, including letting four-year-olds get tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6efaba9cdbec556fd707f091ab93049dfa2c0013060ce7c8ebcc2d412a17974b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2023-04-28: nay (tally 40–10).",
+      "subjects": [
+        "change many education rules, including rules for school scholarships that can pay for education or prekindergarten tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Gary Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council OR mayor Melton",
+        "https://eddiemelton.com/register-to-vote/",
+        "https://indianasenatedemocrats.org/melton-comments-on-us-appeals-court-decision-to-block-voter-purging-legislation/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Eddie Melton\" Gary Indiana asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Eddie Melton\" Gary Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Eddie Melton\" Gary Mayor Indiana campaign website issues abortion life reproductive rights; \"Eddie Melton\" Gary Mayor Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Eddie Melton\" Gary Mayor Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 21 pages listed, 21 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Eddie Melton Mayor City of Gary Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:50:25.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eddie Melton\" Gary Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eddie Melton\" Gary Indiana candidate questionnaire library book bans: finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

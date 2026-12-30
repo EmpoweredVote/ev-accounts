@@ -106,7 +106,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dd41e12b39b966a0853434b4ac02178979726a2f7035bc91fbd2261611c5cfd6",
+          "sha256": "dd41e12b39b966a0853434b4ac02178979726a2f7035bc91fbd2261611c5cfd6"
+        }
       }
     },
     {
@@ -126,7 +130,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dd41e12b39b966a0853434b4ac02178979726a2f7035bc91fbd2261611c5cfd6",
+          "sha256": "dd41e12b39b966a0853434b4ac02178979726a2f7035bc91fbd2261611c5cfd6"
+        }
       }
     },
     {
@@ -147,7 +155,11 @@
       "provenance": {
         "fetched_by": "source-collector subagent, gun-policy Stage 3 preview, 2026-10-29",
         "fetched_at": "2026-10-30T13:29:50.971Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dd41e12b39b966a0853434b4ac02178979726a2f7035bc91fbd2261611c5cfd6",
+          "sha256": "dd41e12b39b966a0853434b4ac02178979726a2f7035bc91fbd2261611c5cfd6"
+        }
       }
     },
     {
@@ -392,6 +404,484 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "4d56cb5dd1b7c18a5af7a4b3dc6d0b47296c6b1cf55dc06552c734dffba3d675",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1500",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1500-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 1500 PN 1563, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 1500 PN 1563, FP, 2021-06-08: nay (tally 120–83); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5d10a0067c417cff233aaa515de49070c60b1c7884b9f534b186b1b8320d1477",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1957",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1957-2025",
+      "act": "yea",
+      "motion": "House Floor: PN2711, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: PN2711, FINAL PASSAGE, 2025-12-17: yea (tally 102–101); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1957-2025/PA-HB-1957-2025.introduced.txt",
+          "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
+        }
+      }
+    },
+    {
+      "id": "b57619d1b77f0909fb447dbd63e42c842c526827171258a95cd210db50f6cec1",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1144",
+      "date": "2021-05-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1144-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 1144 PN 1199, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HB 1144 PN 1199, FP, 2021-05-25: nay (tally 113–88); census gate: none.",
+      "subjects": [
+        "creates a separate law for conventional oil and gas wells with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:44:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1144-2021.introduced.txt",
+          "sha256": "58611833a9e2a822232e152d1787c22aa4517caa89fbca4b8c8b0981aee0988e"
+        }
+      }
+    },
+    {
+      "id": "88df364072e6ddab685fb55bd5a6b3a672ebe41bd2ebcdfba62fb88c6a91ae9d",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2461",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2461-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 2461 PN 2907, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HB 2461 PN 2907, FP, 2022-04-11: nay (tally 116–84); census gate: none.",
+      "subjects": [
+        "Cancels Executive Order 2015-03 and any other order or policy that conflicts with leasing under state forests and parks",
+        "Sets up a program to lease oil and gas rights under state forests and parks, drilled from outside their borders"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:10:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-2461-2021.amended.txt",
+          "sha256": "9bcdb8f3d0737be00a1eaab9f47e18684d9cb30de610a7624cfd48d86b2c5b37"
+        }
+      }
+    },
+    {
+      "id": "03d998ceb2a7497e474e4cf177630ed0a01df392217dc40fcf7d48beab559a91",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=R&bn=189",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "PA-HR-189-2021",
+      "act": "nay",
+      "motion": "House Floor: HR 189 PN 2879",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HR 189 PN 2879, 2022-03-30: nay (tally 126–72); census gate: none.",
+      "subjects": [
+        "urges the President and Congress to resume regular federal lease sales",
+        "urges an immediate program to allow offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:57:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-189-2021.introduced.txt",
+          "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
+        }
+      }
+    },
+    {
+      "id": "46a5b87958cb191dee7ee3a3d65f25d714488cf8c0e944bc44f31b54ce3ad532",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2234",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2234-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2234 (2024): In preliminary provisions relating to health insurance markets oversight, further providing for definitions; in State-based exchange, further providing for powe",
+      "subjects": [
+        "create financial help for people who buy plans on the state insurance marketplace, which marketplace fees on insurers may fund"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3b0f1480ffd16aa82585b905ef7e03cf1b852ad373b67abb450759477651cf71",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2234",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2234-2023",
+      "act": "yea",
+      "motion": "House Floor: HB 2234 PN 3056, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2234 PN 3056, FINAL PASSAGE, 2024-06-05: yea (tally 106–96).",
+      "subjects": [
+        "create financial help for people who buy plans on the state insurance marketplace, which marketplace fees on insurers may fund"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee677748d91e04998f1137b879b0167d902b75c68cbe7864df04a7c85e404f2b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2564",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2564-2023",
+      "act": "yea",
+      "motion": "House Floor: HB 2564 PN 3600, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 2564 PN 3600, FINAL PASSAGE, 2024-10-09: yea (tally 174–28).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3b9db95c733cc1a26af9b1640d4523985421671026c5f6241c5144049a9a932",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 618 (2025): Providing for health insurance access protections; imposing duties on the Insurance Department and the Insurance Commissioner; and imposing penalties.",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b0c2eae830a11a465438edb510d1d268b4a12004dc8288ef02602d3eae8db6e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb618",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-618-2025",
+      "act": "yea",
+      "motion": "House Floor: HB 618 PN 618, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA House, House Floor: HB 618 PN 618, FINAL PASSAGE, 2025-03-25: yea (tally 125–77).",
+      "subjects": [
+        "bar health insurers from refusing people, charging them more or denying benefits over preexisting conditions, if federal protections are los"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a0b8f9eb4126b3ff1b1adbb61b9910ac50390dd10e841f7c663b67dc2077691",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2763",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2763-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2763 (2026): Establishing the Office of Health Care for the purpose of creating a universal single-payer health care system; providing for powers and duties of the Office of",
+      "subjects": [
+        "create a state-run universal health care system in which a single public payer covers residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "72b2d9a2b600e4cd78503996d788799751dbf870a283911065e53528fcfaed3e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1800",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1800-2025",
+      "act": "yea",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, FINAL PASSAGE, 2026-03-25: yea (tally 127–72).",
+      "subjects": [
+        "a bill to change the marriage law of Pennsylvania from one man and one woman to two individuals, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76d6abffce4f25eb7b91e103798b60bc0220ba783fda2cc7ac7b943d718c2c91",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2103",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2103-2025",
+      "act": "yea",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, FINAL PASSAGE, 2026-04-28: yea (tally 101–100).",
+      "subjects": [
+        "a bill to ban discrimination in Pennsylvania based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "23de75065010c8e42dc5ed2bdb2f99abce37fea81459f4343eac8a83c74ca32c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2103",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2103-2025",
+      "act": "yea",
+      "motion": "A2740",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, A2740, 2026-04-27: yea (tally 101–99).",
+      "subjects": [
+        "a bill to ban discrimination in Pennsylvania based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7510188870f94ee6a69d43ec6a99978d50f41fe025062d289eedd5905b7b615",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2269",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2269-2024",
+      "act": "yea",
+      "motion": "House Floor: HB 2269 PN 3321, FINAL PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, House Floor: HB 2269 PN 3321, FINAL PASSAGE, 2024-07-02: yea (tally 133–68).",
+      "subjects": [
+        "a bill to change the marriage law of Pennsylvania from one man and one woman to two individuals, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cddf8c367d3a990a0b4494416f8cdcc72b2585412aae15868d76c45b9dd2efe6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2269",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2269-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2269 (2024): An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to marriage, further providing for d",
+      "subjects": [
+        "a bill to change the marriage law of Pennsylvania from one man and one woman to two individuals, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "40707df03672474b6e1747e6c0025a20ac56150651a8742fd6250a94cd74d497",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2169",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2169-2021",
+      "act": "nay",
+      "motion": "Floor: HB 2169 PN 3059, FP",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: HB 2169 PN 3059, FP, 2022-04-27: nay (tally 104–98).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6924bc3cb7c3298e64e9cb3f8d70ce97e1abee38a220df98728da032d51051a1",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "yea",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: yea (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f507be479f86fc63c625b89e816c86e3d6d1d15efcc70f98023d77054d65e900",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=H&type=B&BN=2497",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2497-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2497 (2022): An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Nellie Bly Scholarship Program and the Nell",
+      "subjects": [
+        "create state scholarships for students at community colleges and state-owned universities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -481,6 +971,148 @@
       "found": 1,
       "at": "2026-10-31T15:52:56.611Z",
       "by": "identity-pa-2026-10-31-a02365"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Pennsylvania candidate questionnaire voter ID state house",
+        "search: Pennsylvania voter ID constitutional amendment House vote statements Republicans Democrats",
+        "search: Pennsylvania candidates voter guide voter ID state senate candidates answer",
+        "search: Doug Mastriano voter ID statement",
+        "search: Cris Dush voter ID bill Senate State Government Committee",
+        "search: Joe Pittman voter ID Pennsylvania Senate Republicans statement",
+        "search: Pennsylvania lawmakers SAVE Act proof of citizenship legislators react",
+        "search: Pennsylvania mail ballot ID number date requirement legislators hearing testimony voter ID 2025",
+        "search: Pennsylvania House State Government Committee voter ID hearing Seth Grove Scott Conklin",
+        "search: Pennsylvania state representative campaign website election integrity voter ID priority",
+        "search: Pennsylvania state house candidate debate voter ID question 2024",
+        "search: Pennsylvania Democrats voter ID compromise Shapiro Senate Republicans Kim Kenyatta Bradford",
+        "search: Pennsylvania state representative op-ed voter ID Democrat disenfranchise Kenyatta Krajewski Waxman Schlossberg",
+        "search: Kristin Phillips-Hill OR Judy Ward OR Wayne Langerholc OR Camera Bartolotta voter ID",
+        "search: Pa. state legislators WESA OR WITF OR WHYY candidate survey voter ID 2024 state house",
+        "search: Katie Muth OR Lindsey Williams OR Nick Miller OR Patty Kim voter ID Senate statement",
+        "search: Pennsylvania House Republicans voter ID bill Mehaffie Walsh Webster Olsommer Nissley statement",
+        "search: Pennsylvania voter ID constitutional amendment Senate Bill 1 2025 OR 2026 vote Senate roll call",
+        "search: Pennsylvania legislators letter SAVE America Act OR proof of citizenship state lawmakers sign letter",
+        "search: Pennsylvania state house district candidates night League of Women Voters voter ID 2026",
+        "search: Pennsylvania Senate passes voter ID bill January 2026 Scott Martin SB 2 vote",
+        "search: Pennsylvania Senate Democrats voter ID 2026 Senate vote Costa Muth Kim statement",
+        "search: pahouse.com Representative voter ID press release Democrat 2025 Bizzarro Madden Hanbidge Fiedler",
+        "search: Pennsylvania Senate Republican senators voter ID amendment passed 2025 Rothman Stefano Laughlin Robinson",
+        "search: Pennsylvania voter ID constitutional amendment Senate Bill 735 legislators say",
+        "search: Pennsylvania House State Government Committee voter ID bill hearing testimony Republicans Democrats",
+        "search: Pennsylvania mail ballot ID requirement bill Senate Pittman Dush Mastriano quoted",
+        "search: Pennsylvania House voter ID bill vote floor debate Rep. said 2025",
+        "search: Pennsylvania SAVE Act proof of citizenship state lawmakers react",
+        "search: Pennsylvania voter ID Act 18 Corbett 2012 lawmakers Commonwealth Court legislators statement",
+        "search: Shapiro voter ID compromise Pennsylvania House Democrats Bryan Cutler Kerry Benninghoff",
+        "search: Pennsylvania Senate passes voter ID bill Republicans Democrats debate Kristin Phillips-Hill Judy Ward",
+        "search: Pennsylvania Capital-Star voter ID bill House Democrats Rep. Kenyatta Bizzarro Schweyer",
+        "search: legis.state.pa.us voter identification bill co-sponsorship memo",
+        "search: Pennsylvania voter ID amendment ballot question 2026 lawmakers Senate Bill 22 Rep. quoted",
+        "search: Pennsylvania Senate State Government Committee voter ID hearing Sen. Cris Dush Sen. Lisa Boscola Sen. Muth",
+        "search: Pennsylvania Senate voter ID constitutional amendment 2026 Martin Senate Bill 2 vote senators",
+        "search: Pennsylvania Rep. statement voter ID pahouse.com voter ID Democrat",
+        "search: Pennsylvania House Republicans voter ID bill Mehaffie Ismail Smith-Wade-El Kenyatta Krajewski committee vote quotes",
+        "search: Pennsylvania state Democrats voter ID Act 18 2012 House debate Democrats Frankel Josephs Cohen",
+        "search: Pennsylvania voter ID constitutional amendment Senate Republicans Pittman Mastriano statement",
+        "search: Pennsylvania House Democrats voter ID bill press release representative quoted",
+        "search: Pennsylvania mail ballot ID number date requirement Senate Republicans op-ed",
+        "search: SAVE Act proof of citizenship Pennsylvania state legislators letter Congress",
+        "search: Pennsylvania Senate Democrats Muth Kim Schwank voter ID statement",
+        "search: Pennsylvania voter ID Shapiro legislature bill 2025 Grove Republican caucus",
+        "search: Pennsylvania lawmakers SAVE America Act proof of citizenship statement",
+        "search: voter ID Pennsylvania state representative newsletter constituents",
+        "search: Pennsylvania voter ID ballot question 2026 House vote quoted",
+        "search: Pennsylvania Senate State Government Committee voter ID hearing testimony Dush Ward",
+        "search: Pennsylvania Democrats oppose voter ID Kenyatta Krajewski Bizzarro McClinton",
+        "search: Pennsylvania voter ID candidate questionnaire state senate 2026",
+        "search: Senator Judy Ward voter ID constitutional amendment SB 735 press release",
+        "search: pahouse.com Waxman Kenyatta voter ID floor remarks HB 771",
+        "search: Pittman voter ID open primaries Senate Republicans statement 2026",
+        "search: Mastriano voter ID mail-in ballots bill cosponsor memo",
+        "search: Senate Republicans voter ID amendment SB 1 Dush Phillips-Hill Langerholc Bartolotta Stefano",
+        "search: Democratic Policy Committee hearing voter ID election Muth Schwank Kim Pisciottano",
+        "search: House Republicans voter ID HB 771 remarks Gebhard Hohenstein Madden"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Darisha Parker\" Pennsylvania state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Darisha Parker\" Pennsylvania state representative campaign website issues abortion life reproductive rights; \"Darisha Parker\" Pennsylvania state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Darisha Parker\" Pennsylvania state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Darisha K. Parker Representative Pennsylvania 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:52:57.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Darisha Parker\" Pennsylvania state representative oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Darisha Parker\" Pennsylvania state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 7 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

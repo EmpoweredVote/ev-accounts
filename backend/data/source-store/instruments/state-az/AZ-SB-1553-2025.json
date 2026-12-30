@@ -1,0 +1,50 @@
+{
+  "id": "AZ-SB-1553-2025",
+  "scope": "state:az",
+  "title": "Abortion; repeals",
+  "urls": [
+    "https://apps.azleg.gov/BillStatus/BillOverview/82991",
+    "https://www.azleg.gov/legtext/57leg/1r/bills/sb1553p.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "REFERENCE TITLE: abortion; repeals State of Arizona Senate Fifty-seventh Legislature First Regular Session 2025 SB 1553 Introduced by Senator Ortiz: Representatives Abeytia, Liguori An Act repealing sections 1-219, 13-3603.01, 13-3603.02 and 13-3605, Arizona Revised Statutes; amending sections 15-115.01, 32-1401, 32-1408, 32-1451.04, 32-1601, 32-1606, 32-1607, 32-1807, 32-1854, 32-1901, 32-2501, 32-2508, 32-2531, 32-2532, 32-3217, 36-301, 36-402, 36-404 and 36-427, Arizona Revised Statutes; repealing title 36, chapter 4, article 10, Arizona Revised Statutes; amending section 36-2151, Arizona Revised Statutes; repealing sections 36-2153, 36-2153.01, 36-2154, 36-2155, 36-2156, 36-2157, 36-2158 [...] rminate an ectopic pregnancy or to remove a dead fetus. Surgical abortion does not include patient care incidental to the procedure.-] [-15. \"Ultrasound\" means the use of ultrasonic waves for diagnostic or therapeutic purposes to monitor a developing unborn child.-] [-16. \"Unborn child\" means the offspring of human beings from conception until birth.-] END_STATUTE Sec. 23. Repeal A. Sections 36-2153, 36-2153.01, 36-2154, 36-2155, 36-2156, 36-2157, 36-2158, 36-2159 and 36-2160, Arizona Revised Statutes, are repealed. B. Title 36, chapter 20, article 2, Arizona Revised Statutes, is repealed. C. Title 36, chapter 23, articles 1 and 3, Arizona Revised Statutes, are repealed. D. Section 36-3604, Arizona Revised Statutes, is repealed. Sec. 24. Section 41-1033, Arizona Revised Statutes, is amended to read: START_STATUTE41-1033. Petition for a rule or review of an agency practice, substantive policy statement, final rule or unduly burdensome licensing requirement; notice A. Any person may petition an agency to do either of the following: 1. Make, amend or repeal a final rule. 2. Review an existing agency practice or substantive policy statement that the petitioner alleges to constitute a rule. B. An agency shall prescribe the form of the petition and the procedures for the petition's submission, consideration and disposition. The person shall state on the petition the rulemaking to review or the agency practice or substantive policy statement to consider revising, repealing or making",
+  "sponsors": [
+    {
+      "name": "Analise Ortiz",
+      "politician_id": "bb540c4b-e5d2-40b9-bdaf-e41a721572f8",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Anna Abeytia",
+      "politician_id": "1d2e925a-299f-4504-a4de-815d7a2ee7a6",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Sarah Liguori",
+      "politician_id": "eb8215ef-5e68-431a-a5cf-c226e8c0abf1",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T15:57:14.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-SB-1553-2025/AZ-SB-1553-2025.introduced.txt",
+      "sha256": "ab703291058952840d2f094c8cb2514b194649d2f020a9a336401a1851d7db7c"
+    }
+  }
+}

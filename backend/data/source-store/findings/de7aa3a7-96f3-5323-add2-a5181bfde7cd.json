@@ -1,0 +1,50 @@
+{
+  "politician_id": "de7aa3a7-96f3-5323-add2-a5181bfde7cd",
+  "findings": [
+    {
+      "id": "e0194a9318872ee71ea75c56d7b4fed62f1dc51bf6503e420888e5d6da461022",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1sYWeqdcJEa10JgKPG3KSOjvJzKI-bvD_Ar34n-Iac5k/export?format=txt",
+      "date": "2022-11-14",
+      "date_precision": "day",
+      "passage": "any material that either condones, endorses, supports, or attempts to normalize the notion of transgenderism, especially to school-aged children, must be scrutinized. Make no mistake, we are in a battle for the souls and minds of our children.",
+      "note": "Public comment before he joined the board, on the 'gender fluidity' rule. Source type: voter guide. Third-party guide quoting a meeting.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:47.799Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guideA.txt",
+          "sha256": "b371125ab101c0838cb67a8d4a157c28aa2290447abe69c8522a9f606df903e0"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://docs.google.com/document/d/1sYWeqdcJEa10JgKPG3KSOjvJzKI-bvD_Ar34n-Iac5k/export?format=txt",
+        "search: Keller ISD board 2025 2026 library books vote SB 13",
+        "search: Keller ISD trustees 2024 2025 library books vote",
+        "search: Keller ISD September 2025 vote library policy EFB"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

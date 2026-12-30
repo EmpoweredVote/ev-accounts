@@ -323,6 +323,1318 @@
         "fetched_at": "2026-12-03T00:28:11.803Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b7184df559e8a636cd0f2e3c77e8363c691757fa572ea7ed667187c620d1c229",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-215-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-24",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-24): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "60da8c7ac419af11847df7031f4ecb2890a21c5170527e4e5aa2730ced71124c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2849",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2849-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2849-2025 (cosponsor 2025-11-17): HR 2849 (119th Congress): West Coast Ocean Protection Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leases and other authorizations off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2849-2025.introduced.txt",
+          "sha256": "e10f3fba73ec4a6b7ed4884f4841edd63722270ef733e6709724faa57b17a344"
+        }
+      }
+    },
+    {
+      "id": "eb9d8997e6461cfd08749834ca87fa492f073aba22f7c175606b5fa10225f9e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2820-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-04-10): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
+          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
+        }
+      }
+    },
+    {
+      "id": "08b8679e89a4174b6f19e43923e00e54b36953585d8cb7602b16a22d6d2b6ce3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2862",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2862-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2862-2025 (cosponsor 2025-11-17): HR 2862 (119th Congress): Southern California Coast and Ocean Protection Act.",
+      "subjects": [
+        "Bans new leases and other drilling authorizations off Southern California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2862-2025.introduced.txt",
+          "sha256": "19fde03a4de882ece7d23c91a2ae5cf39cbad98306bcb34468467da7acdc0ae8"
+        }
+      }
+    },
+    {
+      "id": "179ca6b8a5e751d8a38f07189d7fe011cf6080478032f2ff1faa47726b1fb8cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2882",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2882-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2882-2025 (cosponsor 2025-11-17): HR 2882 (119th Congress): Central Coast of California Conservation Act of 2025.",
+      "subjects": [
+        "Bans oil and gas leasing in one offshore planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2882-2025.introduced.txt",
+          "sha256": "e35c3a81bf1d36b62d1284687ddeac1164f2d3681d165a847cc20ff01150fad0"
+        }
+      }
+    },
+    {
+      "id": "dfb5b808e4eee02e4e1ff5130024faa7a73699b865fa2ba0d834f1f22987e929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8438",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8438-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-02",
+      "note": "co sponsor of US-HR-8438-2026 (cosponsor 2026-06-02): HR 8438 (119th Congress): Wildlife Corridors and Habitat Connectivity Conservation Act of 2026.",
+      "subjects": [
+        "Withdraws federal land in designated wildlife corridors from mineral leasing, subject to existing rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8438-2026.introduced.txt",
+          "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
+        }
+      }
+    },
+    {
+      "id": "3777c4f88e098c09c10ae027dad62de2643446d673d4d23e7caf57cfa93c5046",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/797",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-797-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-21",
+      "note": "co sponsor of US-HRES-797-2025 (cosponsor 2025-10-21): HRES 797 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-797-2025.ih.htm",
+          "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
+        }
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "72eb261b3db5d2df6c95abde2c00230707baf69eece31b337da7847dd7778de7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-26",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2025-03-26): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "24a05f31fe61bd220cc6ea2b0f6563d1eae6000f28d1a90bbc57e1180161b9e1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-04",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor 2025-06-04): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "f62503e124072a0d2d375187f4df2f44a7cfa8117b7c459bcaac97b4392ddd83",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "yea",
+      "motion": "SB 245 Gonzalez Senate Third Reading By Akilah Weber",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 245 Gonzalez Senate Third Reading By Akilah Weber, 2022-03-17: yea (tally 52–17); census gate: none.",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "031c6ba3109156f7adf764cc99146130886ed4173e16174f4e3425da2b59baaf",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "SB 320 Leyva Senate Third Reading By CARRILLO",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 320 Leyva Senate Third Reading By CARRILLO, 2018-08-29: yea (tally 52–25); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f71d280bb464c3bb42e40df2b6559991d050c740a85ba27ed8ed29bbfcf9ebe2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "yea",
+      "motion": "SCA 10 Atkins Senate Third Reading By RENDON",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SCA 10 Atkins Senate Third Reading By RENDON, 2022-06-27: yea (tally 58–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "a78995b8b92500a2de748e6ed07b356a9492f3508e28547ef9054c5438d18ff9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SB-245-2021 (LegiScan sponsor list): Health care coverage: abortion services: cost sharing..",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45f442510e9134c4e72f69de758d7d2cce7b3fbdc97884536f59aae450301f80",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SCA-10-2021 (LegiScan sponsor list): SCA 10 (2021-22) (2021-22) — Constitutional right to reproductive freedom (lead from task line); no record collected.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "efdcc3634307230e5d39406f1d910bbd38bb0df4b1c3e3825d7fe7f469fc37d9",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "AB 1775 MURATSUCHI Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Assembly Third Reading, 2018-05-30: yea (tally 45–24); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "04b70bba40f4fd1944506f5b000ae9c79fdbfc18cad0beb36ae451d70fa51092",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "AB 1775 MURATSUCHI Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Concurrence in Senate Amendments, 2018-08-29: yea (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "cd535f9437d89c37f2176a77d9a7bb129b20056e348307ad2520415fd00a826e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "yea",
+      "motion": "SB 1137 Gonzalez Senate Third Reading By BRYAN",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1137 Gonzalez Senate Third Reading By BRYAN, 2022-08-30: yea (tally 46–24); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "fe7cd06ca9bd1fe5e5e62ee3dc54e218420e49de4567c7750cca43a16ed9f648",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "yea",
+      "motion": "AB 342 Muratsuchi Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 342 Muratsuchi Concurrence in Senate Amendments, 2019-09-09: yea (tally 59–19); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "8ca77e513332cedaec488e955a8db070f86a4884906f1c397d21aa9890b87e30",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB342",
+      "date": "2019-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-342-2019",
+      "act": "yea",
+      "motion": "AB 342 Muratsuchi Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 342 Muratsuchi Assembly Third Reading, 2019-05-22: yea (tally 51–19); census gate: none.",
+      "subjects": [
+        "bans new state land leases for oil and gas infrastructure that supports production on federally protected lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-342-2019.chaptered.txt",
+          "sha256": "e8f2cd03778d5a836a3f9468832ff2df6ad73c7462fe7d2f8a9f9301eff38b9f"
+        }
+      }
+    },
+    {
+      "id": "9839f041207d02d8bf51832cd1de433fa350098d744ac38a5624c3e8bc696dff",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2018-02-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "yea",
+      "motion": "AJR 29 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AJR 29 LIMÓN Assembly Third Reading, 2018-02-08: yea (tally 56–9); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "0ff123de65ab18082153fff87ec887e24d409a1f8b7323f0bf8e73536de53d97",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "yea",
+      "motion": "SB 834 Jackson Senate Third Reading By MURATSUCHI",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 834 Jackson Senate Third Reading By MURATSUCHI, 2018-08-27: yea (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "0efaf96b94e81ce1be5a039a4a7d8e57ff419917e48ce6e10de7661376c70701",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "yea",
+      "motion": "SB 1314 Limón Senate Third Reading By Cristina Garcia",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1314 Limón Senate Third Reading By Cristina Garcia, 2022-08-30: yea (tally 47–23); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "5333ca1e28d79ad9f93363adaab9680c2305d9c93071fc4c736285df2890a928",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, bill record in our database",
+      "note": "co sponsor of CA-AJR-29-2017 (bill record in our database): Oil and gas: offshore drilling: operations: leases..",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "94f1ea15ebf4b31a7b41c7ebfc1fdfa2d121cf87e310bd7a9f2cd90d9b1ea84b",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, bill record in our database",
+      "note": "co sponsor of CA-SB-1314-2021 (bill record in our database): Oil and gas: Class II injection wells: enhanced oil recovery..",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "18eb09d2671a06d2bdbc3cac490e0d0afb57d9a5eb55492da243e97e8fc242fb",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB704",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-704-2023",
+      "act": "yea",
+      "motion": "SB 704 Min Senate Third Reading By Pellerin",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, SB 704 Min Senate Third Reading By Pellerin, 2023-09-11: yea (tally 68–5); census gate: near-unanimous.",
+      "subjects": [
+        "ends special coastal permit treatment for new or expanded oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-704-2023.chaptered.txt",
+          "sha256": "1649390fc5cc8b6467ddcd0d03fe36695027d892062c8077bce8b6fdbcbd0d65"
+        }
+      }
+    },
+    {
+      "id": "c19c7bb87a3652aa9d544d5df871b96c66909d4017a76bcef570853c92f9c58c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "yea",
+      "motion": "AB 218 Budget Assembly Third Reading By TING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 218 Budget Assembly Third Reading By TING, 2023-03-23: yea (tally 60–14); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "b7a7b7ee96affe43640dce78a45f6a75af1b0a6230936f93457e66c7309d0437",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "yea",
+      "motion": "AB 218 BUDGET Concurrence in Senate Amendments By GABRIEL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 218 BUDGET Concurrence in Senate Amendments By GABRIEL, 2024-08-31: yea (tally 58–17); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "d9a8ca63a000155c94bca6cac8269793d9491db7f3300eaebaedd26b0c1d0aca",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB3155",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-3155-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, stored sponsor list",
+      "note": "prime sponsor of CA-AB-3155-2023 (stored sponsor list): Oil and gas wells: health protection zones: civil liability..",
+      "subjects": [
+        "Makes well operators and owners presumptively liable for certain illnesses of people living within health protection zones"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-3155-2023.amended-assembly.txt",
+          "sha256": "6b30ea7e7cd747ed88681af11b4ca8b204d7c8a2876e055d008f35d029d1377f"
+        }
+      }
+    },
+    {
+      "id": "37d4b3186051dd6efe3310ad9a6db82fe3755c6ec9a8934801a63ba665ab94a6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB2716",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2716-2023",
+      "act": "yea",
+      "motion": "AB 2716 Bryan Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 2716 Bryan Concurrence in Senate Amendments, 2024-08-31: yea (tally 49–13); census gate: none.",
+      "subjects": [
+        "requires all wells in the covered Los Angeles County oil field to be plugged by the end of 2030"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2716-2023.chaptered.txt",
+          "sha256": "80ec8dc3d2de42b2b79873e3748408e44cf847ab432bc58072a2f1a9f688e8e2"
+        }
+      }
+    },
+    {
+      "id": "341dc09e4fdaabad2273d27a7cb7eec4e6626aafc5f64911a06baa9d307bb5e8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "AB 1472 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 1472 LIMÓN Assembly Third Reading, 2017-05-15: yea (tally 74–4); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "d4c2d250c072e754039fec59e200eac129e48bd4e3a3c538e257ff69a7425530",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SJR2",
+      "date": "2023-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-2-2023",
+      "act": "yea",
+      "motion": "SJR 2 Gonzalez Senate Third Reading By Kalra",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SJR 2 Gonzalez Senate Third Reading By Kalra, 2023-09-01: yea (tally 50–14); census gate: none.",
+      "subjects": [
+        "affirms the need for a plan to phase out existing fossil fuel production",
+        "agrees that expansion of coal, oil and gas production must end"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-2-2023.chaptered.txt",
+          "sha256": "bdfe88e6fece30bdbfbc2773654afe360c4a2b07570ff7de062adf3d56b77650"
+        }
+      }
+    },
+    {
+      "id": "81819b41dfa1bf169f2a314c858a898c69f2898ced195e76ac76ccde8bda8185",
+      "kind": "record",
+      "url": "https://democrats-naturalresources.house.gov/download/2026-03-03-moc-letter-to-doi-re-opposition-to-arctic-refuge-lease-sale?download=1",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "The repeated failure of prior lease sales makes clear that Arctic Refuge drilling is not a sound or reliable fiscal strategy and should not be pursued.",
+      "act": "signed",
+      "motion": "Letter of members of Congress to the Secretary of the Interior on an oil and gas lease sale in the Arctic National Wildlife Refuge",
+      "note": "Signed as a member of Congress, on the signature pages of the letter. It opposes a lease sale in the Arctic National Wildlife Refuge and says drilling there should not be pursued.",
+      "subjects": [
+        "no drilling in the Arctic refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e",
+          "sha256": "0b9f13fc25928ebaf262031acda7ae4382737b9bad70c7a20ce9e1bf18f5060e"
+        }
+      }
+    },
+    {
+      "id": "9fc42093be20d7ed9407822a5f3494569e5046953f293449c12060cd18beb330",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/662/2018_03_05_-_227_state_legislators_to_zinke.pdf",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "passage": "we oppose the Proposed Leasing Program and urge you to at least grant all coastal states with the opportunity to opt out of these leases",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Secretary of the Interior on the offshore oil and gas leasing program for 2019-2024",
+      "note": "Signed as a state legislator, one of 227 named in the letter. It opposes the federal plan to open more coasts to oil and gas leasing and asks that every coastal state may opt out.",
+      "subjects": [
+        "coastal states may opt out of offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf",
+          "sha256": "0a868b11cd1d5c5c340a3caa09f9026ac288b0c90f35a470466fa371b27eefdf"
+        }
+      }
+    },
+    {
+      "id": "e0af363e5a4572d22689fa4f580d6ae910ec48e095eaae9a96f14b5d22b3b75e",
+      "kind": "record",
+      "url": "https://democrats-naturalresources.house.gov/media/press-releases/huffman-padilla-lead-california-lawmakers-in-condemning-trumps-plan-to-allow-oil-drilling-along-californias-pristine-coastline",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "express our strongest opposition to the inclusion of the Northern California OCS Planning Area, the Central California OCS Planning Area, and the Southern California OCS Planning Area in the DPP for oil and gas leasing disposition",
+      "act": "signed",
+      "motion": "Letter of California members of Congress to the President and the Secretary of the Interior on offshore leasing",
+      "note": "Signed as a member of Congress from California, named in the release. It opposes offering any waters off California for oil and gas leasing.",
+      "subjects": [
+        "keep the California coast closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6961c734980520e9a27863e23233e8f9810ffcb3141c3942a8eb6440f8bb7520",
+          "sha256": "6961c734980520e9a27863e23233e8f9810ffcb3141c3942a8eb6440f8bb7520"
+        }
+      }
+    },
+    {
+      "id": "b0aba9b3741a7873fc9d5095eae35711d836df7a8b19a17bbac711d979c59682",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069",
+      "date": "2025-04-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3069-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3069 (2025): Medicare for All Act",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24ce299713fe8bc906bff70a10943b631a2e2364902aa9a16397b227d651910b",
+      "kind": "record",
+      "url": "https://randall.house.gov/sites/evo-subsites/randall.house.gov/files/evo-media-document/rep-randall-and-house-dems-letter-to-speaker-johnson-on-aca-credits-compressed.pdf",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "permanently extending the Affordable Care Act’s Enhanced Premium Tax Credits will stave off the looming health care affordability crisis that all of our constituents are facing.",
+      "act": "signed",
+      "motion": "Letter of members of the House to the Speaker on the shutdown and the enhanced premium tax credits",
+      "note": "Signed as a member of the House. The letter asks the Speaker to call the House back and extend the larger tax credits that help people pay for health insurance.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba",
+          "sha256": "e32a152438b830541c898db70ce489c8bc8611bf554fc05fd1e411b3e908ddba"
+        }
+      }
+    },
+    {
+      "id": "5133d6ab0355c67b5b082fedfa4331f536b6304d8d08ad6dc44fd7f913dc8596",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9289",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9289-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 9289 (2026): Keep Public Funds in Public Schools Act of 2026",
+      "subjects": [
+        "end the federal tax credit for donations to groups that pay school scholarships, including for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88777cad8f517a26d65d170f61fdf3128111ed7ec586329597ae093616b4b397",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240ACA5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "CA-ACA-5-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of ACA 5 (2023): A resolution to propose to the people of the State of California an amendment to the Constitution of the State, by repealing and adding Section 7.5 of Article I",
+      "subjects": [
+        "an amendment to the California constitution to replace a ban on same-sex marriage with a right to marry"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59b271033733b02b51f745a137441ff5d649811d3779612e90c27fa17d1b76c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-15-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 15 (2025): US-HR-15-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -352,6 +1664,100 @@
       "found": 2,
       "at": "2026-12-03T00:28:11.803Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "search 1 \"Laura Friedman\" asylum: returned only unrelated people and pages; one page on her official site (a news clip about pool) with nothing on asylum",
+        "search 2 \"Laura Friedman\" Remain in Mexico / Migrant Protection Protocols: nothing linking her to the subject",
+        "search 3 \"Laura Friedman\" Title 42 border: nothing linking her to the subject",
+        "search 4 \"Laura Friedman\" border bill asylum 2024: only general coverage of the 2024 Senate border bill, none naming her",
+        "search 5 \"Laura Friedman\" immigration issues border: returned her office's release on an immigration advisory committee (read; about local enforcement raids, Border Patrol presence at a press event, ICE masks, DACA/TPS bill; no asylum terms)",
+        "search 6 site:friedman.house.gov asylum border: returned no pages from her site, only other government documents",
+        "On the Record: 0 appearances found for her ID or name",
+        "her official site: read the immigration advisory committee release at https://friedman.house.gov/media/press-releases/release-congresswoman-friedman-convenes-immigration-advisory-committee-discuss (nothing on asylum terms); press release list (latest items are food-drive events); site search page returned nothing; /issues/immigration returned no content, her issue list shows congress, economy, education, energy, health, veterans",
+        "extra news search on her name with asylum, refugees and due process: only the same advisory committee release, and a signer list on another member's letter at https://jayapal.house.gov/?p=5673 about bond hearings for detained immigrants (detention policy, not asylum terms; not saved)",
+        "blocked: https://ballotpedia.org/Laura_Friedman (empty response to curl and to fetch)",
+        "blocked: https://www.congress.gov/member/laura-friedman/F000637 (returned a stub page without bill lists); two bills already on file were not re-collected"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.921Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Friedman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Laura Friedman January 6 2021 electoral votes statement objection",
+        "search: Laura Friedman \"2020 election\" interview OR debate",
+        "search: Laura Friedman assemblymember January 6 insurrection statement Biden election",
+        "search: asmdc.org Assemblymember Laura Friedman statement Capitol riots January 2021",
+        "no pages opened: no result held her own words on the 2020 result. She was a state Assembly member in January 2021, not in Congress."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Laura Friedman\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Laura Friedman\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Laura Friedman\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Laura Friedman\" California Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Laura Friedman\" California Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

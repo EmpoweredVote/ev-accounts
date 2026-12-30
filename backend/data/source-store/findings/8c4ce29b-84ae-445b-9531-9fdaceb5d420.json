@@ -22,7 +22,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:35:13.213Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f5a1dfa8d1ddef8bcc8689d6420aadf92d38975e28a86c02cc7f76b5e94a091f",
+          "sha256": "f5a1dfa8d1ddef8bcc8689d6420aadf92d38975e28a86c02cc7f76b5e94a091f"
+        }
       }
     },
     {
@@ -175,7 +179,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:27:15.677Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c52765e9ebec9ece1bb84ccc3cd887585c651b9add25c27a976a993966b3a22c",
+          "sha256": "c52765e9ebec9ece1bb84ccc3cd887585c651b9add25c27a976a993966b3a22c"
+        }
       }
     },
     {
@@ -243,6 +251,326 @@
         "fetched_at": "2026-12-03T00:27:15.677Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "eb75e142d476ff1595f2641b2b788bb29f9ae26fec74245c9db07f879a8d40d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-15",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-05-15): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
+        }
+      }
+    },
+    {
+      "id": "47f098a40653959a40f1945f300f31b99b8ae1517da36c3a82028bb0dd5bd8d8",
+      "kind": "record",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "other",
+      "motion": "Co-sponsor of H.R. 8827, ASSIMILATION Act",
+      "note": "Listed on his own page among bills he co-sponsors. Title V of the bill adds a bar on asylum for anyone who passed through another country first (with limited exceptions), sets a $500 asylum filing fee, bars work permits based on a pending asylum claim, and raises the credible fear standard to 'more likely than not'. Cosponsor date is from the task brief.",
+      "subjects": [
+        "asylum bar for transit through another country",
+        "asylum fee",
+        "stricter asylum interview",
+        "higher credible fear standard",
+        "asylum work permits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.608Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c5f5174237f9287222ba145f4e3b1cfdb580a52a85d199885709733b5ec61b4f",
+      "kind": "own-words",
+      "url": "https://fuller.house.gov/media/press-releases/congressman-fuller-introduced-a-constitutional-amendment-to-end-automatic-citizenship-for-children-born-in-the-united-states-to-illegal-immigrants",
+      "date": "2026-07-01",
+      "date_precision": "day",
+      "passage": "As a prosecutor, I saw the price that having an open border has forced on Northwest Georgia families, and I will keep fighting to protect American citizenship. The Supreme Court has refused to stop this invasion, so Congress must act.",
+      "note": "Statement in his name on his official site about illegal immigration and the border, tied to his birthright citizenship amendment (H.J.Res. 172). It does not address asylum terms. Date is from news coverage dated 2026-07-01 of the same-day ruling; the page itself shows no date in the text I read.",
+      "subjects": [
+        "border security",
+        "birthright citizenship and illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.608Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c33bc25920c5db5f963037c80a1efddd5433eab344789548f1561d1c051bc7c6",
+          "sha256": "c33bc25920c5db5f963037c80a1efddd5433eab344789548f1561d1c051bc7c6"
+        }
+      }
+    },
+    {
+      "id": "6def6be84d0c7fe86030e98cc0cd04211ad4e540385a0aed6185640f36769f7b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2026294",
+      "date": "2026-09-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1501-2026",
+      "act": "yea",
+      "motion": "On Passage, Roll Call 294, Protecting Domestic Mining Act",
+      "note": "Voted yea on H.R. 1501, which adds mining and mineral processing to the projects eligible for the FAST Act fast-track permitting process and blocks a proposed rule narrowing that coverage. The bill text does not name coal, oil or gas; it covers mining generally.",
+      "subjects": [
+        "faster mining permits",
+        "general mining, not fossil-specific"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:46.417Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b056e88ea02ad575da3c8b10f28113b7d495d7270a2943f8889be60b2ecb22f",
+      "kind": "record",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1182-2026",
+      "act": "other",
+      "motion": "Co-sponsorship of H.Res. 1182, listed in his legislative portfolio release",
+      "note": "His portfolio release lists H.Res. 1182 among bills he co-sponsored. It expresses support for rural communities as stewards of the environment and major suppliers of United States energy resources. It does not address drilling or mining rules. Saved only because nothing closer exists.",
+      "subjects": [
+        "energy resources from rural communities",
+        "not specific to drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:46.417Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7904597a320f826cc4709d1f89e500bb68c1479e9ec183167fd3ffeb81a17bb4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-12-08",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2026-12-08): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "3ef76daa65700e7d58f48f716ec9f8eb1adb37ee2e41b57187127e9e36858360",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-03",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2026-06-03): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "ea0a1a07cd55c33fd692cbca78a69e354a57ee833db4ba640d558ff1446a295e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-15",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-04-15): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "2af82a81164e0d846fcb2b92af0dee1ca85ad2d583dbfcaf9a7e477aee91aba0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-02",
+      "note": "co sponsor of US-HR-9009-2026 (cosponsor 2026-06-02): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
+    },
+    {
+      "id": "09d5749044aa346a474bea7f7a96af594156c91a3ba2ea42112fcbcb80d61d32",
+      "kind": "record",
+      "url": "https://theconservativeledger.com/candidates/clay-fuller/",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "page says his office's list shows he sponsored or cosponsored the Life at Conception Act (bill number not printed), as U.S. Representative.",
+      "note": "page says his office's list shows he sponsored or cosponsored the Life at Conception Act (bill number not printed), as U.S. Representative. The page says: His office’s June 4, 2026 list of legislation he had sponsored or cosponsored runs to 52 measures, among them the Life at Conception Act, the National Constitutional Carry Act",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ecf7801806fc60ae19e80749dcb2ecd6e1711add8da77382b1102331e592412",
+      "kind": "own-words",
+      "url": "https://magareportcards.com/fuller/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "a Christian Conservative who will defend the unborn",
+      "note": "His own message in the 2020 Ballotpedia candidate survey for this seat, as quoted on an advocacy site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7b1b6661e8d66546a8e7a54653e9f872f3c626a651699bd08bf33e8cc97a5d5b",
+          "sha256": "7b1b6661e8d66546a8e7a54653e9f872f3c626a651699bd08bf33e8cc97a5d5b"
+        }
+      }
+    },
+    {
+      "id": "344a4eb433818c33870a3cc1f63a5da739aba76cf058138ba524e686cc8e3ae5",
+      "kind": "own-words",
+      "url": "https://irp.cdn-website.com/d51b2a5e/files/uploaded/Fuller-2026-GLA+signed.pdf",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "1. Do you believe abortion should be illegal? YES [marked] NO [left blank] If you answered \"Yes\" to question 1, do you believe there should be any exceptions to laws prohibiting abortion in any of the following circumstances? (Initial all with which you agree.) (a) [marked] To prevent the death of the mother. (b) [left blank] In cases of rape where the rape is reported to an appropriate law enforcement agency. (c) [left blank] In cases of incest where the incest is committed against a minor and it has been reported to an appropriate agency. (d) Other: [left blank] 14. Do you support HB 481, the Living Infants Fairness & Equality Act (The LIFE Act; aka the Heartbeat Bill), ... usually around 6 weeks? YES [marked] 22. Please fully describe your vision for the ultimate pro-life policy / legislation that you would author or sponsor for Georgia. I am solidly pro-life and will support any legislation that protects the innocent life of the unborn",
+      "note": "Georgia Life Alliance candidate form for the 2026 election, filled in and signed by the candidate. Office sought: U.S. House, Georgia District 14. Abortion should be illegal: marked yes. The form lists three exceptions to mark and a line for others. Marked: death of the mother. Question 14, support for Georgia's six-week law (HB 481), which has exceptions for reported rape and incest and for a medical emergency, is marked yes. The answers were read from the picture of the form; words in square brackets describe the marks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 27 (Georgia candidate forms)",
+        "fetched_at": "2026-12-27T03:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a2d73d643d06fdc7902e0328120b0146697186d236b008703b209ec6fdf0b04d",
+          "sha256": "a2d73d643d06fdc7902e0328120b0146697186d236b008703b209ec6fdf0b04d"
+        }
+      }
+    },
+    {
+      "id": "569b3de562cd52901f36086531df14457cf8804201d724de5532c4628c3e0865",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -300,6 +628,111 @@
       "found": 5,
       "at": "2026-12-03T00:27:15.677Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "higher credible fear standard",
+        "asylum fee",
+        "asylum bar for transit through another country",
+        "asylum work permits",
+        "border security",
+        "birthright citizenship and illegal immigration"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 \"Clay Fuller\" asylum: nothing about this person (results were other people named Fuller and mental-health asylum pages)",
+        "search 2 \"Clay Fuller\" Remain in Mexico / Migrant Protection Protocols: nothing about this person",
+        "search 3 \"Clay Fuller\" Title 42 border: nothing about this person",
+        "search 4 \"Clay Fuller\" border bill asylum 2024: nothing about this person (he took office in 2026)",
+        "search 5 \"Clay Fuller\" immigration issues border: returned his official issues page, which lists border security as a priority without detail; a fuller.house.gov/issues/congress fetch was blocked (403) to the fetch tool and curl",
+        "search 6 site:fuller.house.gov asylum border: returned no pages from his site",
+        "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio (his own page, read; lists co-sponsored bills)",
+        "https://fuller.house.gov/media/press-releases/congressman-fuller-introduced-a-constitutional-amendment-to-end-automatic-citizenship-for-children-born-in-the-united-states-to-illegal-immigrants (his own page, read; birthright citizenship, nothing on asylum terms)",
+        "bill text of H.R. 8827 read from the saved copy via the bill-text command",
+        "blocked: https://fuller.house.gov/issues/congress",
+        "not reviewed: Ballotpedia, congress.gov, campaign site, Georgia news coverage beyond one search (allowance used on the steps above); fuller.house.gov news search page blocked (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.608Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "faster mining permits (general, not fossil-specific)",
+        "energy resources from rural communities",
+        "oil and gas drilling",
+        "offshore drilling",
+        "public land leasing",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Clay Fuller\" oil gas drilling: returned only Texas lease records, nothing about this person",
+        "search 2 \"Clay Fuller\" offshore drilling OR public lands leasing: general offshore leasing news, nothing naming him",
+        "search 3 \"Clay Fuller\" fracking OR coal mining: general articles, nothing naming him",
+        "search 4 \"Clay Fuller\" energy issues: nothing on him; a follow-up campaign search found only a presidential endorsement line (not his words) and no energy platform",
+        "search 5 \"Clay Fuller\" statement drilling permits OR lease sale OR Arctic refuge: Arctic refuge lease news, nothing naming him",
+        "search 6 official site (fuller.house.gov) drilling oil gas energy: search returned no pages from his site; I read his press release list, issues pages (economy, congress, sponsored legislation) and legislative portfolio release; none has a sentence on drilling or mining for oil, gas or coal",
+        "House Clerk roll calls 294 and 332 (fetched); bill text for H.R. 1501 (saved copy)",
+        "Ballotpedia https://ballotpedia.org/Clayton_Fuller: not reviewed, page returned a holding response with no text",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/ga-clay-fuller/: a third-party scorecard used only as a lead; it listed no drilling, oil, gas or coal votes for him",
+        "congress.gov: not opened; sponsorship list taken from his own portfolio release",
+        "campaign site: not found by search; confirmed in office after the April 2026 special runoff"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:42:46.417Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Clay Fuller \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Clay Fuller Georgia 14th district special election 2020 election Biden won Trump rigged",
+        "search: Clayton Fuller 2020 election Trump won OR stolen OR rigged forum",
+        "opened: https://newschannel9.com/news/election/fuller-and-harris-meet-in-atlanta-debate-ahead-of-april-7-georgia-14th-district-runoff (nothing on 2020 result)",
+        "opened: https://www.timesfreepress.com/news/2026/mar/29/clay-fuller-qa-his-views-on-iran-immigration-the/ (paywalled; nothing visible on 2020 result)",
+        "Atlanta Press Club forum videos on pbs.org were found but not opened."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Clay Fuller\" Georgia Congress campaign website issues abortion life reproductive rights; \"Clay Fuller\" Georgia Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Clay Fuller\" Georgia Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Clay Fuller\" Georgia Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

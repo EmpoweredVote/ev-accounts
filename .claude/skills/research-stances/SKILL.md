@@ -40,7 +40,8 @@ Read `../season-topic-prep/sheets/researcher.md` first: it is generated from the
    snippets to clear a finding: re-research the pair. **One row per (full_name, topic_key)**: a
    re-research REPLACES the pair's rows in research.csv and evidence.csv; never append a second row.
 5. **Search to find, fetch to cite.** Every cited page is fetched and backed in evidence.csv by a
-   verbatim snippet of 25+ contiguous words. A search result is only a lead. No Playwright.
+   verbatim snippet of 25+ contiguous words. A search result is only a lead. No Playwright while searching;
+   a page the checker cannot confirm afterwards follows `../season-topic-prep/STAGE5.md` section 9.
 6. **Party is never evidence.** Never name a party, label or party-typical position in reasoning.
 7. **No vote411.org or thevoterguide.org URL in any source_url** (LWV terms) — pointer only.
 8. **Ballotpedia only as a Candidate Connection deep link** — a dated ruling; full text in `../season-topic-prep/sheets/researcher.md`.
@@ -81,9 +82,11 @@ cd backend && npx tsx scripts/list-discovered-sources.ts --politician <uuid> [--
 If they are on a race, also `extract-otr.mjs --race <race_id> --names "Full Name 1,Full Name 2"`.
 🔴 **Always pass `--names`**, or every news interview is silently missed.
 
-## STEP 0.6 — Record leads (optional) → Read `reference/step0.6-record-leads.md`
+## STEP 0.6 — Record leads (required for local and school officials) → Read `reference/step0.6-record-leads.md`
 
 `scripts/record-topics/candidate-record-items.ts`. 🔴 A candidate item is a LEAD, never evidence.
+🔴 For a `local` or `school` politician, run it and look in the documents we hold
+(`npm run local-record:documents --prefix backend -- --scopes`) before any web search. Optional for the other levels.
 
 ## STEP 1 — Research each politician yourself → Read `reference/step1-research-contract.md`
 

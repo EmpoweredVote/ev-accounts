@@ -150,9 +150,9 @@ Bridge, and Kitsap County as the island's county government context.`,
     { name: 'Leslie Schneider', role: 'Councilmember', district: 'Central Ward, District 4', termEnd: '2027-12-31T00:00:00Z' },
     { name: 'Ashley Mathews', role: 'Councilmember', district: 'South Ward, District 6', termEnd: '2027-12-31T00:00:00Z' },
     { name: 'Lara Lant', role: 'Councilmember', district: 'North Ward, District 7', termEnd: '2029-12-31T00:00:00Z' },
-    { name: 'Drew Hansen', role: 'State Senator', district: '23rd Legislative District', termEnd: '2027-01-01T00:00:00Z' },
-    { name: 'Tarra Simmons', role: 'State Representative, Position 1', district: '23rd Legislative District', termEnd: '2027-01-01T00:00:00Z' },
-    { name: 'Greg Nance', role: 'State Representative, Position 2', district: '23rd Legislative District', termEnd: '2027-01-01T00:00:00Z' },
+    { name: 'Drew Hansen', role: 'State Senator', district: '23rd Legislative District', termEnd: '2029-01-01T00:00:00Z' },
+    { name: 'Tarra Simmons', role: 'State Representative, Position 1', district: '23rd Legislative District', termEnd: '2029-01-01T00:00:00Z' },
+    { name: 'Greg Nance', role: 'State Representative, Position 2', district: '23rd Legislative District', termEnd: '2029-01-01T00:00:00Z' },
   ],
 
   sourceUrls: [

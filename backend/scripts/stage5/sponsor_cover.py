@@ -8,8 +8,10 @@ usage: python3 -I sponsor_cover.py <bills.json> --state XX --roster <tsv> [--ros
 <bills.json> is the scan of the state's LegiScan datasets (scan_gun.py's output: one dict per bill with bill_id,
 st, y, num, title, res, sponsors[{pid, name}]). <core.json> is the core set so far, a list of LegiScan bill_ids.
 
-1. Without --triage it lists every non-resolution bill since --since that a roster member sponsored and that is not
+1. Without --triage it lists every bill, resolution and memorial since --since that a roster member sponsored and that is not
    yet core, with its roster sponsors, and --candidates saves that list for a title triage.
+   Resolutions count: to its sponsors a memorial is a stated position (codebook V4; LR5). They were left out until
+   2026-12-22, and Washington HJM 4003 (37 sponsors) was missed on fossil-fuels, so sponsors read as "nothing found".
 2. The keyword scan is wide (Georgia: 164 such bills, among them storage tax credits, game and fish, juvenile
    court), and each core bill costs a bill-text fill. So one Opus pass reads the titles
    (templates/stage5-sponsor-triage-prompt.md) and writes <triage.json>: {"<bill_id>": "fill" | "skip", ...}, "fill"
@@ -44,6 +46,7 @@ Prints the LegiScan people it matched by name, so they can be added to idmap.tsv
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts, positional
+import _door
 from _legiscan_people import Matcher, read_idmap, read_people, read_roster
 
 USAGE = 'sponsor_cover.py <bills.json> --state XX --roster <tsv> --core <core.json> --ds <ds root> [--idmap <tsv>] [--since 2017] [--candidates <out.json>] [--triage <json> --write <out.json>] [--refile-tolerance 0.02 | --keep-refiled] [--refiled-out <json>] [--stubs-out <json>]'
@@ -53,7 +56,7 @@ TRIAGE = ('fill', 'stub', 'skip')
 def text_sizes(ds, st, ids):
     """bill_id -> size of its introduced text (else its first text), from the LegiScan dataset files."""
     out = {}
-    for f in glob.glob(os.path.join(ds, f'{st}-*', '*', '*', 'bill', '*.json')):
+    for f in _door.files(ds, st, '*', '*', 'bill', '*.json'):
         b = json.load(open(f)).get('bill', {})
         if b.get('bill_id') not in ids: continue
         t = b.get('texts') or []
@@ -68,7 +71,7 @@ def floor_voters(ds, st, ids, matcher):
     A floor roll call lists more than half as many members as the largest roll call of its chamber in that session.
     """
     out = {}
-    for d in glob.glob(os.path.join(ds, f'{st}-*', '*', '*')):
+    for d in _door.files(ds, st, '*', '*'):
         calls, top = [], {}
         for f in glob.glob(os.path.join(d, 'vote', '*.json')):
             r = json.load(open(f)).get('roll_call', {})
@@ -116,7 +119,7 @@ def main():
     bills = [b for b in json.load(open(bills_path)) if b.get('st') == st]
     add = []
     for b in sorted(bills, key=lambda b: (-b['y'], b['num'])):
-        if b.get('res') or b['y'] < since or b['bill_id'] in core: continue
+        if b['y'] < since or b['bill_id'] in core: continue
         who = sorted({x for x in (m.match(s['pid']) for s in b.get('sponsors', [])) if x})
         if who: add.append(dict(bill_id=b['bill_id'], y=b['y'], num=b['num'], title=b['title'], desc=b.get('desc') or '', sponsors=[roster[x]['full_name'] for x in who]))
     voters = floor_voters(opt('--ds'), st, {a['bill_id'] for a in add}, m)

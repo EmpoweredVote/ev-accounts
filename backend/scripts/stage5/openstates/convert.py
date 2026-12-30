@@ -34,6 +34,8 @@ What is different from a real LegiScan dataset (also written to .openstates.json
     surname + initial; any still unmatched get a "name only" person (listed in .openstates.json).
 """
 import argparse, collections, csv, datetime, glob, hashlib, json, os, re, shutil, sys, unicodedata
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import _door  # noqa: E402
 
 csv.field_size_limit(10**9)
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,6 +53,8 @@ ap.add_argument("--override-routes", default=None, metavar="FILE",
                      "folder and no id registry is written")
 a = ap.parse_args()
 X = os.path.abspath(a.extract)
+if not os.path.exists(os.path.join(X, "extract.json")):
+    sys.exit(f"no extract.json in {X}. Our private copy may hold this state; bring it back (from backend/): python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>")
 # <work>/extracts/<YYYY-MM>/<st>: the work folder is three levels up from the extract
 WORK = os.path.abspath(a.work) if a.work else os.path.dirname(os.path.dirname(os.path.dirname(X)))
 if not os.path.exists(os.path.join(WORK, "id_registry.json")) and not os.environ.get("OPENSTATES_NEW_REGISTRY"):
@@ -59,6 +63,7 @@ if not os.path.exists(os.path.join(WORK, "id_registry.json")) and not os.environ
 a.out = a.out or os.path.join(WORK, "..", "datasets-openstates")
 a.legiscan_root = a.legiscan_root or os.path.join(WORK, "..", "datasets")
 meta = json.load(open(os.path.join(X, "extract.json")))
+WROTE = []   # the session folders of this run
 ST = meta["state"].upper()
 NULL = "\\N"
 
@@ -1042,7 +1047,7 @@ def mi_bill_key(number):
 def mi_dataset(ident):
     if ident in MI_DS:
         return MI_DS[ident]
-    dirs = sorted(glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", ST, f"{ident}_*")))
+    dirs = sorted(_door.files(a.legiscan_root, ST, ST, f"{ident}_*", real=True))
     if len(dirs) > 1:
         sys.exit(f"two LegiScan datasets on disk for {ident}: {', '.join(dirs)}")
     MI_DS[ident] = None
@@ -1859,7 +1864,7 @@ def roster_kind(sid, ch, name):
 # ---------------- LegiScan people bridge (read-only) ----------------
 PHOTO = re.compile(r"(?:memberphoto/|[?&]m=)(\d+)")
 ls_photo, ls_name = {}, collections.defaultdict(set)
-for f in glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", "*", "*", "people", "*.json")):
+for f in _door.files(a.legiscan_root, ST, "*", "*", "people", "*.json"):
     try:
         p = json.load(open(f))["person"]
     except Exception:
@@ -2580,6 +2585,7 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
                            "Vote mark 'other' is shown as NV; check absent/excused against the state's journal if it matters.",
                            "Committee votes may be missing."]}
     json.dump(marker, open(os.path.join(root, ".openstates.json"), "w"), indent=1, ensure_ascii=False)
+    WROTE.append(root)
     print(f"{ST}-{lsid} {ident}: " + ", ".join(f"{k} {v}" for k, v in stats.items())
           + (f"; unmatched name-only voters {sum(name_only.values())}" if name_only else ""), flush=True)
 
@@ -2604,3 +2610,17 @@ if MS_BY_NAME:
     print("Full names linked by the name alone, no membership seating the person in this chamber that session (check each by hand):")
     for (sess, ch, printed, os_name), n in sorted(MS_BY_NAME.items()):
         print(f"  {sess} {ch} {printed!r} -> {os_name!r} ({n} votes)")
+
+# Store what was made, at once: a rebuild may differ, and until 2026-12-29 somebody had to remember it.
+if WROTE:
+    TOOLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "legiscan")
+    sys.path.insert(0, TOOLS)
+    import sessions as _sessions
+    ours = os.path.realpath(_sessions.root() / "research/legiscan-cache")
+    if os.path.realpath(a.out) == os.path.join(ours, "datasets-openstates") and os.path.realpath(WORK) == os.path.join(ours, "openstates"):
+        import subprocess
+        sys.stdout.flush()
+        if subprocess.run([sys.executable, "-W", "ignore", os.path.join(TOOLS, "sessions.py"), "keep", *WROTE]).returncode:
+            sys.exit("🔴 converted, but not everything is stored (named above). The folders stay on this computer.")
+    else:
+        print(f"{a.out} is not our shared folder of sessions: nothing was stored")

@@ -1,6 +1,27 @@
 {
   "politician_id": "843b57b4-f65c-4350-8ad7-784faa04ab95",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a60b2d6fd53b30a9d56eeddfa222c3e2d7de403bf810ec1e4b27af78cc7eb2bd",
+      "kind": "own-words",
+      "url": "https://www.electivawilliams.com/priorities",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Legislative priorities include addressing property taxes for retired individuals, addressing the supply of starter homes, and lowering electricity costs by supporting innovative energy supplies.",
+      "note": "Campaign priorities page. Mentions energy supply only as a way to lower electricity costs; says nothing about drilling or mining for oil, gas or coal. Saved only because nothing closer exists. Page date not shown.",
+      "subjects": [
+        "energy supply and electricity costs (nothing on drilling or mining)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:56.053Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -54,6 +75,189 @@
       "found": 0,
       "at": "2026-11-23T21:48:25.332Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "electricity costs and energy supply",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): returned voter-guide pages and a news story on her House District 42 race; nothing on drilling",
+        "search 2 (offshore drilling / oil and gas leasing Utah): only federal land-office lease pages; nothing naming her",
+        "search 3 (fracking OR coal mining): nothing naming her",
+        "search 4 (energy issues): nothing naming her; a voter-guide page listed her energy line, fetched from the guide's own page",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): nothing naming her",
+        "search 6 (site search of her campaign site): returned nothing from her site; read her campaign site priorities page directly instead: no drilling or mining text",
+        "campaign site https://www.electivawilliams.com/priorities read in full",
+        "news story https://www.sltrib.com/news/politics/2026/10/12/clint-okerlund-faces-iva-williams/ : confirms she is the challenger in House District 42 on the Nov. 3 ballot; nothing on energy production",
+        "https://www.ballotready.org/people/iva-williams: read; no oil, gas or coal",
+        "blocked: https://bluevoterguide.org/UT/candidate_Iva_Williams/721847",
+        "sponsor list: covered by bulk bill data; she holds no office that touches the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:26:56.053Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 1 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Iva Williams\" Utah state representative campaign website issues abortion life reproductive rights; \"Iva Williams\" Utah state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Iva Williams\" Utah state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 0 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 7 pages listed, 1 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Iva Williams\" Utah house of representatives official campaign website issues priorities",
+        "search: \"Iva Williams\" Utah house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Iva Williams\" Utah house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sltrib.com/news/politics/2026/10/12/clint-okerlund-faces-iva-williams/",
+        "https://www.ballotready.org/people/iva-williams",
+        "https://www.ballotready.org/people/iva-williams-8e1d8114-0674-470f-af0a-12e0413cc2fd",
+        "https://bluevoterguide.org/UT/candidate_Iva_Williams/721847",
+        "https://goodparty.org/candidate/iva-williams/sandy-city-council-district-3"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Iva Williams Utah state representative campaign website issues abortion; Iva Williams Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative Iva Williams of Utah said about abortion?); 11 pages listed or crawled, 7 opened, 4 barred by the site's robots file, 0 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.848Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.187Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Iva Williams\" Utah state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95040/race/33774/election/1486 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.115Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Iva Williams of Utah house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Iva Williams Utah house of representatives official website issues health care\": finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:13:44Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

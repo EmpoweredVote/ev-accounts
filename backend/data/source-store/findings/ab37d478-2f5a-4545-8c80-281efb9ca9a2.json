@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T20:33:45.884Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a20c399695378266202da1a6f6593dc3b30f73e19267f79e9159e30c8bfefc46",
+          "sha256": "a20c399695378266202da1a6f6593dc3b30f73e19267f79e9159e30c8bfefc46"
+        }
       }
     },
     {
@@ -676,6 +680,975 @@
           "sha256": "fc99754a68425d6ff2c64c88dbec9cd96d35d673d7ac7d98e30767f1452b49d6"
         }
       }
+    },
+    {
+      "id": "6e130de43ad26730e8b3af4d1a47d41532dd2301a6a438af86ac4b6773c6fd66",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #177",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #177, 2021-03-08: yea (tally 35–16); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "f264a775394d1c36399b4212c337884b5829dd0c9f1615e027355bb6185ba9a8",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "nay",
+      "motion": "Agree To House Substitute: Senate Vote #757",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #757, 2022-03-30: nay (tally 29–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "841c5bdaf5996f6c1722cb8c36004cf1abaa6d78bf071f120ce882520a156326",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (32-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "beeab0de6cf062ca6e4a02e4719d87de3d7de2d218da8f1a5b65937509b8b30b",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB274/2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-274-2025",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90a44a030479bb9bd9e4dd5de885613df793c7529e98895e1246b4bfc533e601",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-24",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #244",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #244, 2017-03-24: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "08ffc7a626f281c729e7a06b9ad283414d5f337921bca03a399be9cf512770ba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-03-09",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "Senate Vote #593",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Vote #593, 2018-03-09: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "5568bd06ceca16590ebc6d132a1652e1130667f79fc79e0a542dc2234381f504",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/53029",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-845-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-845-2017 (LegiScan sponsor list): Georgia's Coastal Tourism and Fisheries; seismic testing and oil drilling activities;oppose.",
+      "subjects": [
+        "voices opposition to oil exploration and drilling off Georgia's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:45:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-SR-845-2017.introduced.txt",
+          "sha256": "18b2a602e0025331afa0faf830553d2b20a38bb87e76c90db782f05672285a6f"
+        }
+      }
+    },
+    {
+      "id": "030eb9cc84d26297e639792616bae00ca002db2896ddddd942c82f3bed3c3dfd",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/53132",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-886-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-886-2017 (LegiScan sponsor list): Georgia's Coastal Tourism and Fisheries; seismic testing and oil and gas drilling activities;oppose.",
+      "subjects": [
+        "Opposes oil and gas drilling and seismic testing off the coast and urges that they not occur"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:46:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-SR-886-2017.introduced.txt",
+          "sha256": "e42311f621e1acd88107cb09c1d1d0b5c5b3ff2eb809cf50bd2c0a55654d0014"
+        }
+      }
+    },
+    {
+      "id": "32cf3f8e074823975d5abf16c00d4af25bc1ee65d83f62ea16768a61318f26fa",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Final Senate vote listed as Senate Vote #227 (substitute passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Final Senate vote listed as Senate Vote #227 (substitute passage), 2019-03-22: nay (tally 34–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d509ac5b002cb8abb0e318d31207488cc5bdcf1e81bfd435ca2a4da48964d4c5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: nay (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "68b47604a2388a636b38880c59758e6f78b807f232f6277e60a62752290c6958",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/49959",
+      "date": "2018-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2017",
+      "act": "nay",
+      "motion": "Senate Vote #496",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Senate Vote #496, 2018-02-23: nay (tally 32–17); census gate: none.",
+      "subjects": [
+        "judicial bypass standard of proof for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ad688be9fb6e71bcfbe70f8d29b09bce6723757d7d150c2caf627ddd6353c24c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "Agree to House substitute: Senate Vote #677",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Agree to House substitute: Senate Vote #677, 2014-03-18: nay (tally 36–18); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0462d1449b00924ab8b9eafa7d04541a90281ff557bf19b1a932b98f4d4b233",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63620",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-15-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-15-2023 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-15-2023/GA-SB-15-2023.introduced.txt",
+          "sha256": "db9b7012cc61086a8f5982cead82fb80fd7811cd89e7611f2ce62b2f23d3744f"
+        }
+      }
+    },
+    {
+      "id": "6a2e0d16c85460056e27226ef862b7530b59671aaa54a098e51f375decf68148",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70721",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-246-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-246-2025 (LegiScan sponsor list): \"Reproductive Freedom Act\"; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SB-246-2025/GA-SB-246-2025.introduced.txt",
+          "sha256": "702354680827e4575a634cbd00f4c18a3b6a57aeffe2e50724636f41c83eb709"
+        }
+      }
+    },
+    {
+      "id": "6fc51a893c5e9b8331cf68073b1b074d50c358edd1cd7863ea97ede931482039",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64336",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-136-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-136-2023 (LegiScan sponsor list): Right to Reproductive Freedom; provide -CA.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SR-136-2023/GA-SR-136-2023.introduced.txt",
+          "sha256": "39c652a797de5bc6d6d5a35e0bbd09ced60a5088a9811c58b3355c345c74af8f"
+        }
+      }
+    },
+    {
+      "id": "263254a7d432c403d80b8843abf9e9d40e2cd3dd54aa7bbfba8d04bd12f523f0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69753",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-84-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SR-84-2025 (LegiScan sponsor list): Right to Reproductive Freedom; provide.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-SR-84-2025/GA-SR-84-2025.introduced.txt",
+          "sha256": "732ae861cba6e9c7343c2d4ab7ba1153c9d046a4b556302e0a09580f2710674c"
+        }
+      }
+    },
+    {
+      "id": "e88fa3628800d5dc9c95a6c5ce84e11bb2f30abeef7f0accc21843623e0cbe78",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/54722",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Georgia Senate Resolution 114 (2019), a resolution to urge Congress to fund security at the southern border",
+      "note": "ACT: voted No in the state Senate on Georgia Senate Resolution 114 (2019), a resolution to urge Congress to fund security at the southern border, 34 to 20. The text: \"Urging congress to pass funding legislation that will secure the southern border of the United States […] the Trump administration has requested $5.7 billion for the construction of a steel barrier along the southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "ab6d8bf2ac73b02ec3a6e52bf6a45e47704543da19d6cd1f52af2a40bc606641",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "nay",
+      "motion": "Senate Vote #65",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate Vote #65, 2019-02-26: nay (tally 32–20).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a755045b4ff2e8b71e371ce9a3d5a353c757bedafb217ff17de831bf21355093",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/196627",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-83-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 83 (2021): Public Assistance; Medicaid public option program to provide healthcare coverage to individuals not eligible for Medicare, Medicaid, or the PeachCare for Kids P",
+      "subjects": [
+        "create a Medicaid public option, if lawmakers fund it, for people who cannot get Medicare, Medicaid or PeachCare and who pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e19ba4ca67f0373327b3cb81cc457049a732e05e4744be7c8915e3add913136d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/232669",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-192-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 192 (2025): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, if Congress l"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ccd75d5cbbc273b0db29194f53617a1369f1e663541e06df7a91364aa5d32d82",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/132773",
+      "date": "2013-03-07",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-236-2013",
+      "act": "nay",
+      "motion": "Senate PASSAGE AS AMENDED",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate PASSAGE AS AMENDED, 2013-03-07: nay (tally 36–17).",
+      "subjects": [
+        "require insurers to tell customers how much of a premium increase comes from the federal Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "807a0f886da9a3522cf754f0232488806d9c3fc704d5ee129efacc23f2bb42e4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239650",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-379-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 379 (2026): \"Georgia Health Insurance Affordability and Consumer Protection Act\"; enact",
+      "subjects": [
+        "require a state program to lower health insurance costs, including premium help for people up to four times the poverty level, unless Congre"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "772c019ab68800b75072f7eb3af99bdc84c2b3e3667cacb0d221c474309f6479",
+      "kind": "record",
+      "url": "https://theusconstitution.org/wp-content/uploads/2017/12/HHS_v_Florida_Merits_Amicus_Final-1.pdf",
+      "date": "2012-01-12",
+      "date_precision": "day",
+      "passage": "Amici State Legislators support the steps toward effective health care reform undertaken in the Affordable Care Act and believe that the Act is fully constitutional.",
+      "act": "signed",
+      "motion": "Supreme Court brief of 518 state legislators in Department of Health and Human Services v. Florida, No. 11-398",
+      "note": "Named as a state legislator among the 518 for whom this court brief was filed. It asks the Supreme Court to uphold the duty to buy insurance in the Affordable Care Act as within the powers of Congress. \"Amici\" are the people who join such a brief.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49",
+          "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
+        }
+      }
+    },
+    {
+      "id": "aedf5f62572f2e86aea9f77aa78f8a2e14e8297d7e56c5facd319556b5b26188",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #293",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #293, 2017-03-28: nay (tally 34–18).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b1b88d1cf5524d944333da3b3bf320d602b960ce8c20f7f8ea0f210b48b227ad",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/57348",
+      "date": "2020-03-10",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-386-2019",
+      "act": "nay",
+      "motion": "Vote #563",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #563, 2020-03-10: nay (tally 33–22).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a6e650078a740e9bbc641ec56d38946d18d28721b4d6c84c819119f423f1e0f",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2021-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #387",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #387, 2021-03-31: nay (tally 30–18).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba91604d7295a1e325fad2ba8cf527be7dd26d5443119ab3c0569b804ecb502b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "nay",
+      "motion": "Adopt Conference Committee Report: Senate Vote #865",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Adopt Conference Committee Report: Senate Vote #865, 2022-04-04: nay (tally 30–21).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "554b4ef3fec4c42c7b2d3c3a04de6c1d2bad7793e5e7fcf0e3f59a1ff6850a0b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #114",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #114, 2021-03-03: nay (tally 30–23).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "708025f1c48c0043a1a7b4d33a85a56d13789f7ddb0e97805d70daedf77eb62d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "nay",
+      "motion": "Agree To House Substitute: Senate Vote #307",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #307, 2021-03-29: nay (tally 30–18).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "03da86177426f1e545d2eaabf84c7324e8d781e139aee72675fc3a3d026e4bab",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #155",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #155, 2023-03-06: nay (tally 33–23).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29086be15f7d69456636a1cd926f3e6feef156b847fdee568b36a4ddadfae6a8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Agree To House Substitute: Senate Vote #705",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #705, 2024-03-20: nay (tally 33–21).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70ff29bbab00d33efec41d6481b71d48d1a9bd744fc7cd99494ddea302cc74f2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70091",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-134-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 134 (2025): Education; repeal Chapter 2B, relating to promise scholarship accounts, including both Articles 1 and 2 of said chapter",
+      "subjects": [
+        "end the state's Promise Scholarship accounts, which pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae6c8793f6d72d70e85ff6e7faa5455ca22a658cb35e60372de904ce3a2373d7",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/73282",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-520-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 520 (2026): State Income Tax Rates; revise; Code Section 20-2A-4; repeal and reserve",
+      "subjects": [
+        "change state income tax rates and credits, including ending the tax credit for donations that pay for private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67bbc7b4c047c9249f220b807f973313bfa1d37c675d427415ca839adc81e1b4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #764",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #764, 2018-03-29: nay (tally 34–20).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862183d4800b2c6e12791bd385990374c646ddf13f2c9def9c2861c5d2f44507",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "Senate Vote #802",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Senate Vote #802, 2026-03-25: nay (tally 30–20).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8587dfd9bdee5b08a04296924534d9a2d406f52b3062fb1be937cce869aa2e9c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "Senate Vote #973",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Senate Vote #973, 2026-04-02: nay (tally 30–22).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eefae5fdacaa362545dc1973361f5fd17b5ae321166f0c1728ae0a81a0543fb8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72695",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-446-2025",
+      "act": "nay",
+      "motion": "Senate Vote #556",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Senate Vote #556, 2026-02-18: nay (tally 31–21).",
+      "subjects": [
+        "have Georgia join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1bea3245bc40316da17accfd7a4572900bb1c2bc0aef67f323a838c1181fd4c1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70173",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-167-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SR 167 (2025): Recognition of Marriage; only the union of man and woman; repeal -CA",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Georgia constitution with a rule that the state must recognize marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e0005a3d3ebadf4c649aef03d0a6dcb95fcfc897e84f03d33c8d549bf3e4fb4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64093",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SR-109-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SR 109 (2023): Recognition of Marriage; only the union of man and woman; repeal- CA",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Georgia constitution with a rule that the state must recognize marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -717,6 +1690,143 @@
       "found": 8,
       "at": "2026-10-28T20:51:14.411Z",
       "by": "identity-ga-2026-10-28"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ed Harbison\" Georgia state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Ed Harbison Senator Georgia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 3 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T22:18:21.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ed Harbison\" Georgia state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Georgia Senate Resolution 114 (2019), a resolution to urge Congress to fund security at the southern border"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ed Harbison\" Georgia state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

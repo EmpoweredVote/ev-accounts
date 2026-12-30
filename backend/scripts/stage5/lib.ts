@@ -1,5 +1,6 @@
 /** Pure helpers for the Stage 5 batch tools (scripts/stage5/README.md). */
 import { namesParty } from '../../src/lib/partyLabels.js';
+import { menuLike } from '../../src/lib/menuText.js';
 import {
   NAME_PROXIMITY_CHARS, aliasesFrom, checkNameProximity, lastNameOf, matchSnippet, matchedSpan,
 } from '../../src/lib/researchVerifier.js';
@@ -60,6 +61,8 @@ export function verifiableWindow(pageText: string, names: WindowNames, size = 30
     for (let i = lower.indexOf(needle); i !== -1; i = lower.indexOf(needle, i + 1)) hits.push(i);
   }
   const tried = new Set<number>();
+  // A menu names the person too, and is kept only when no real text does. It is never published (menuText.ts).
+  let menu: string | null = null;
   // The proximity window is measured in normalized characters; stay well inside it in raw ones.
   const reach = Math.floor(NAME_PROXIMITY_CHARS * 0.8);
   for (const hit of hits) {
@@ -76,10 +79,12 @@ export function verifiableWindow(pageText: string, names: WindowNames, size = 30
       const span = matchedSpan(w, pageText);
       if (!span || span.words < 25 || sweepHit(span.text)) continue;
       const v = checkNameProximity({ ...verdictNames, pageText, matchOffsetInNormalized: span.offset });
-      if (v.verdict === 'verified') return w;
+      if (v.verdict !== 'verified') continue;
+      if (!menuLike(w)) return w;
+      menu ??= w;
     }
   }
-  return null;
+  return menu;
 }
 
 /**
@@ -87,9 +92,10 @@ export function verifiableWindow(pageText: string, names: WindowNames, size = 30
  * date, the ruling, and each cited page with the verifier's verdicts on it, so the record says why no source shows.
  */
 export function unverifiableNote(
-  evidence: { url: string; snippets?: { verdict?: string }[] }[] | null, today = new Date().toISOString().slice(0, 10),
+  evidence: { url: string; snippets?: { verdict?: string }[]; hand_opened?: { opened_on: string } }[] | null, today = new Date().toISOString().slice(0, 10),
 ): string {
   const pages = (evidence ?? []).map((e) => {
+    if (e.hand_opened) return `${e.url} (old source, checked by hand on ${e.hand_opened.opened_on})`;
     const vs = [...new Set((e.snippets ?? []).map((s) => s.verdict ?? 'no verdict'))];
     return `${e.url} (${vs.join(', ') || 'no snippet'})`;
   });
@@ -103,8 +109,9 @@ export function unverifiableNote(
  * one page can never vouch for another (sc-01, 2026-11-11: Joe White's iVoterGuide answer sits ~25,000 characters
  * below his name, past the verifier's 500-character rule; the runner checked the page by hand).
  */
-export function handCheckedUrl(evidence: { url: string }[] | null): string {
-  const urls = [...new Set((evidence ?? []).map((e) => e.url.trim()).filter(Boolean))];
+export function handCheckedUrl(evidence: { url: string; hand_opened?: unknown }[] | null): string {
+  // A hand-opened old source is a record of what was read, not a page the row cites.
+  const urls = [...new Set((evidence ?? []).filter((e) => !e.hand_opened).map((e) => e.url.trim()).filter(Boolean))];
   if (urls.length !== 1) {
     throw new Error(`--hand-checked needs a row that cites exactly one page; this one cites ${urls.length}`
       + (urls.length ? `: ${urls.join('; ')}` : ''));

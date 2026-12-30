@@ -436,7 +436,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:18:25.399Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8efa73d98e80f2b3dac578e3b4c877f7b7163066944e4abec39ee1331ef337da",
+          "sha256": "8efa73d98e80f2b3dac578e3b4c877f7b7163066944e4abec39ee1331ef337da"
+        }
       }
     },
     {
@@ -1002,24 +1006,599 @@
       }
     },
     {
-      "id": "f31656f7aba9c4b79658318fed7e7657fb150c83a76b2e0dcee4972cabc5c8c7",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/2187/race/28213/election/1426",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "There should be no restrictions on law-abiding citizens",
-      "note": "His answer on iVoterGuide's 2026 questionnaire (State Representative, District 19, primary July 21, 2026) to 'What restrictions on gun ownership are needed to protect public safety?'. No exact date is shown on the page.",
+      "id": "a648cafb510d62f6b5d93f00c99814a4069d837d0c6ab1524b18333c1e85e1d8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "yea",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: yea (tally 16–12); census gate: none.",
       "subjects": [
-        "no limits on law-abiding gun owners",
-        "general Second Amendment statement"
+        "named content kept out of every school library"
       ],
       "topic_keys": [
-        "gun-policy"
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "e1dae129b1784ee89d35315659b22622769975b822b37ed122321c5313586c30",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163407/20201210153740090_FINAL%20TO%20FILE%20SCOTUS%20%20SIGNED%202020.12.10%20copy.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "An elite group of sitting Democrat officers in each of the Defendant States coordinated with the Democrat party to illegally and unconstitutionally change the rules established by the Legislatures in the Defendant States, thereby depriving the people of their states a free and fair election—the very basis of a republican form of government.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File Brief of Lieutenant Governor Janice McGeachin, Senator Lora Reinbold, Representative David Eastman, et al. (Elected State Officials) as Amici Curiae in Support of Plaintiff",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.220Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fccfae7a9ea2b7f0ed6af21a30ec131d51ee126a39e20cc699981555dfa4ff07",
+          "sha256": "fccfae7a9ea2b7f0ed6af21a30ec131d51ee126a39e20cc699981555dfa4ff07"
+        }
+      }
+    },
+    {
+      "id": "635636f9315fcd5f608488e0fabe4065ffac6fdfa4d61672d695774c0e882873",
+      "kind": "record",
+      "url": "https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“There are extensive and well-founded accusations of electoral administration mismanagement and deliberate and admitted violations of explicit election laws enacted by state legislatures in Arizona, Georgia, Michigan, Pennsylvania, and Wisconsin,” the state legislators continued, adding: Therefore, we write to ask you to comply with our reasonable request to afford our nation more time to properly review the 2020 election by postponing the January 6th opening and counting of the electoral votes for at least 10 days, affording our respective bodies to meet, investigate, and as a body vote on certification or decertification of the election.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators from five states to Vice President Pence asking for a ten-day delay of the electoral vote count, January 5, 2021",
+      "note": "Signed letter; the page prints this part of its text and its full list of signers by name, state and title. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
       ],
       "provenance": {
         "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:20:16.353Z",
+        "fetched_at": "2026-12-23T21:31:12.600Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "dc7f21ca0f820c5e2de1e7face5ad9ff9f793823464f9d2012528200013a3c94",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-25: yea (tally 36–23); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "0f958679b2c40f93df204f5d82d6bd107825029f529819940d9eb241181e525a",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-04-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2019-04-04: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "eaaa4ad7c59b6f14ff65c008d4975f64bf6ffdfa1365d000b9ee68b7a33e73ee",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2024-06-12: yea (tally 16–11); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "2d99de8b1014951e0d22c20f5d4a2ca49268a4ae318451a8275f8af802ea870d",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82850",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCR-1018-2025",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2025-03-06: yea (tally 17–9); census gate: none.",
+      "subjects": [
+        "Supports disposal of federal BLM lands, citing limits on mining and energy development",
+        "Opposes the federal 30x30 land conservation goal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:28:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCR-1018-2025.engrossed.txt",
+          "sha256": "ea84022352ae10f0481bfc32d63a4ca73a691b1626cbc93548151c98738a7f75"
+        }
+      }
+    },
+    {
+      "id": "c1851ccd13006e227363a9fa2666656f8219078a289ce7e236ca6ba54744b7a7",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-03-10: yea (tally 16–13); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "3047f04a97fad23dd4bc1bd00d0a0e8efc668c94921535662c10393b09a6a1ed",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-06-12: yea (tally 28–0); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "cf3dfda9891ff84189c202a71a7e22407c45e992066da504b097155e13e36fe9",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final Senate vote; no House change)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final Senate vote; no House change), 2022-02-15: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d5a788e09830970e770f0aa4d2591e3b74c09575a1d4457e7d6f2d7d68a8d08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c57ecd6ae9c1719f3089f15ca430cd2c00c89a2bf0e288d5c6681045ee8ba1e3",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-23: yea (tally 33–24); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e33784bd46876f754d564fba2f9ec5c5a3264bf69b1edcdc30b3ffcfe4c8ce9",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2016-03-24: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "909b108b3c8e6981c74c93b86e58f07e9943c2fad239710e4f6a88d121cbdea6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79014",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1366-2023",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-02-22: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "required alternatives-to-abortion information for pregnant patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53709a34e12b30c351696c6f6537d376d19a75036a26cfa85bd7bcdf526ba128",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1164-2022 (LegiScan sponsor list): SB 1164 (Laws 2022, Chapter 105) (2022 Second Regular (55th Legislature)) — 15-week gestational limit; medical emergency exception only; class 6 felony; keeps 13-3603 in force.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f706ddf0cd7592ca7bac0543eb2b68fea12ee938a15b314e1daf33c3e7e1f580",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220812090448/https://www.azvoterguide.com/candidate/state-senate/gowan-david/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state senate in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a8a0993ff6a1ab3e7e8d9e4607eda8b4c1ee4791b361329fd30bba8b3d3f93e8",
+          "sha256": "a8a0993ff6a1ab3e7e8d9e4607eda8b4c1ee4791b361329fd30bba8b3d3f93e8"
+        }
+      }
+    },
+    {
+      "id": "306994543ce5ef94cc112eea67b7bf9b636f5b9dab843f5009a22d7e00262a33",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2023/11/08/gowan-other-officials-come-to-washington-to-plead-for-border-action",
+      "date": "2023-11",
+      "date_precision": "month",
+      "passage": "“I believe in legal immigration. So we have ports of entry and that’s where the legal immigration process should start,” he said. “Not just crossing the border and breaking the laws already, but that’s … at a lower level than what the cartels are doing.”",
+      "note": "Interview in Washington after a border event; entry at ports of entry rather than crossing between them",
+      "subjects": [
+        "ports of entry",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7bef8bcf7b6d7d3f1973f24a7fae3ff665fd1c9778aa8e621425d202210c8338",
+          "sha256": "7bef8bcf7b6d7d3f1973f24a7fae3ff665fd1c9778aa8e621425d202210c8338"
+        }
+      }
+    },
+    {
+      "id": "f33e5281629a1b813805efb7459aaea5bd1f6ddd18e92365650310ae16fa9839",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2023/11/08/gowan-other-officials-come-to-washington-to-plead-for-border-action",
+      "date": "2023-11",
+      "date_precision": "month",
+      "passage": "“It’s the highest incursion we’ve had since I’ve lived down there,”",
+      "note": "Washington border event; on crossing levels near his Cochise County home",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7bef8bcf7b6d7d3f1973f24a7fae3ff665fd1c9778aa8e621425d202210c8338",
+          "sha256": "7bef8bcf7b6d7d3f1973f24a7fae3ff665fd1c9778aa8e621425d202210c8338"
+        }
+      }
+    },
+    {
+      "id": "bce331aaee422a2f7ff0b6f2d7a2bc94ec5e11d3f3291b488ca9358b422a8d17",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2023/11/08/gowan-other-officials-come-to-washington-to-plead-for-border-action",
+      "date": "2023-11",
+      "date_precision": "month",
+      "passage": "“The interior states, we need to get to those congressmen, tell them what’s happening down there, what’s happening with the people on the ground, how we need aid to our police forces. You know, certainly our sheriff offices,”",
+      "note": "Washington border event; on telling Congress about the southern border and aid to local police",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7bef8bcf7b6d7d3f1973f24a7fae3ff665fd1c9778aa8e621425d202210c8338",
+          "sha256": "7bef8bcf7b6d7d3f1973f24a7fae3ff665fd1c9778aa8e621425d202210c8338"
+        }
+      }
+    },
+    {
+      "id": "29f5fc1abc1485d9c63c9ed1126c27143d146fc3a9860fae5e7789d04415a16d",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/1r/laws/0321.htm",
+      "date": "2015-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2643-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-03-11: yea (tally 36–21).",
+      "subjects": [
+        "bar the state and its local governments from using staff or money to enforce or cooperate with the Affordable Care Act in listed ways"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "78aac0c01ca285cc22421a07cd7c4cc0f19075b7757b523fbeeff7c5eb8ad36c",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/1r/laws/0321.htm",
+      "date": "2015-04-02",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2643-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-04-02: yea (tally 34–24).",
+      "subjects": [
+        "bar the state and its local governments from using staff or money to enforce or cooperate with the Affordable Care Act in listed ways"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8f66194664194131eb1f8b30c769d0012dd4a856c5565611a1a5053ecb82df34",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71257",
+      "date": "2019-02-27",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1085-2019",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2019-02-27: yea (tally 24–6).",
+      "subjects": [
+        "let more business associations offer health plans to their members, including to people who work for themselves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e9e71c2f8631335b3e2e15eb87523401e50bfc442dddb04c0384c1808eab7cf9",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2021-02-22: yea (tally 16–14).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1102,6 +1681,123 @@
       "found": 1,
       "at": "2026-11-11T04:20:16.353Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.220Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:31:12.600Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Gowan\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 18 pages listed, 7 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); 3 passages kept"
+      ],
+      "found": 3,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Gowan\" Arizona state senator oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/2187/race/1118/election/385",
+        "blocked: https://ivoterguide.com/candidate/2187/race/28213/election/1426"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Gowan\" Arizona state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 2 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/2187/race/9843/election/1243 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2187/race/1140/election/210 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2187/race/1118/election/385 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2187/race/28213/election/1426 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2187/race/9837/election/677 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/2187/race/9837/election/794 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f31656f7aba9c4b79658318fed7e7657fb150c83a76b2e0dcee4972cabc5c8c7",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/2187/race/28213/election/1426",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "There should be no restrictions on law-abiding citizens",
+        "note": "His answer on iVoterGuide's 2026 questionnaire (State Representative, District 19, primary July 21, 2026) to 'What restrictions on gun ownership are needed to protect public safety?'. No exact date is shown on the page.",
+        "subjects": [
+          "no limits on law-abiding gun owners",
+          "general Second Amendment statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:20:16.353Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

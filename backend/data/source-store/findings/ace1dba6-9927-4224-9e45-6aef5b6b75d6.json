@@ -1397,7 +1397,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:48:52.494Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/81a8ac197b18cca29d8411f283146dff499d315306af567ac4547c32141344e3",
+          "sha256": "81a8ac197b18cca29d8411f283146dff499d315306af567ac4547c32141344e3"
+        }
       }
     },
     {
@@ -1503,7 +1507,600 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:48:52.494Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/517d1713d347480e35fb3b8db0b273f90d3824016fc43d9f553ce174dd8e50c9",
+          "sha256": "517d1713d347480e35fb3b8db0b273f90d3824016fc43d9f553ce174dd8e50c9"
+        }
+      }
+    },
+    {
+      "id": "095299e92375d05b6527f105160ede7ab4c32b4203a8af41329c691ca7e99713",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4373&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4373-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-02-28, sponsor list on file",
+      "note": "co sponsor of MN-HF-4373-2024 (introduced 2024-02-28, sponsor list on file): HF 4373 (2023-2024 Minnesota Regular Session): Book banning prohibited, public library bill of rights established, eligibility requirements modified for various library state aids, and private right of action created and attorney general enforcement provided.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-HF4373-2023",
+          "sha256": "af54ba0d6638ceee7a210128ad4b715b58d43f37c19b356f8f95a01367a9caaf"
+        }
+      }
+    },
+    {
+      "id": "a3243237247d30ddb26f33fc24488ddd6bda863f2fe991fa8b91067f81f2b3ff",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=HR1&version=0&session=ls92&session_year=2021&session_number=0&type=resolution&format=pdf",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "BE IT FURTHER RESOLVED, that the House of Representatives of the State of Minnesota stands behind the will of Minnesota voters and supports the full certification of its electoral college votes by the United States Congress.",
+      "act": "sponsor",
+      "motion": "Sponsor of MN HR1 (2021): A resolution condemning violence and violent rhetoric directed at our United States Capitol and state capitols, and affirming support for democracy, rule of law, and the certified results of Minnesota's election.",
+      "note": "The measure they sponsored, dated 2021-01-19; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.237Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "49422ac5782948c2f96addaa94f574466b52753918539c10f2917f4330b656ad",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/92/2021/0/HR/1/versions/0/",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "BE IT FURTHER RESOLVED, that the House of Representatives of the State of Minnesota stands behind the will of Minnesota voters and supports the full certification of its electoral college votes by the United States Congress.",
+      "act": "sponsor",
+      "motion": "Sponsor of MN HR1 (2021): A resolution condemning violence and violent rhetoric directed at our United States Capitol and state capitols, and affirming support for democracy, rule of law, and the certified results of Minnesota's election.",
+      "note": "The measure they sponsored, dated 2021-01-19; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "mn-address",
+        "fetched_at": "2026-12-23T16:21:21.060Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b115c8fc0f7864f8252786e959276937238e729f3484c2d593445b4530d47f4b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/Profile/News/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "In 2012, Minnesotans decisively rejected a voter ID constitutional amendment, recognizing it for what it was: a discriminatory barrier to the ballot box",
+      "note": "A joint letter to Congress by members of the Minnesota Legislature, sent in February 2026, says the state's voters were right to reject the 2012 voter ID amendment, which would have required photo ID. Mike Freiberg is one of the senders. The letter says: \"In 2012, Minnesotans decisively rejected a voter ID constitutional amendment, recognizing it for what it was: a discriminatory barrier to the ballot box\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/18f2da253c1fd9eb2d0ba21b3f56b890557662aa65f1067ad976ad96de9e40cb",
+          "sha256": "18f2da253c1fd9eb2d0ba21b3f56b890557662aa65f1067ad976ad96de9e40cb"
+        }
+      }
+    },
+    {
+      "id": "e371e595c4df5bec10ed5a005c72e2aa30ae839c21cbfaf7593077fc6d0125d4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: yea (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ec4d1a3faf026159ede03d042920e4f453392c8a6612f762b53847c29c7729",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "yea",
+      "motion": "Repassage, as amended by the Senate",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Repassage, as amended by the Senate, 2023-04-26: yea (tally 70–58); census gate: none.",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a35dde4f5669d1f8906f04bf70cb728bfc39c6aaeeb6196478f6632333710c03",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-809-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 809",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 809, 2017-04-24: nay (tally 77–54); census gate: none.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6630a0d388589004d2f440a07035723f83370a27f5a3dd1383b01891c893d1af",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-812-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 812",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 812, 2017-04-24: nay (tally 79–53); census gate: none.",
+      "subjects": [
+        "clinic licensing standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5e538212e860e78df793472dabbfc0c6248e074fae1ca0c9bc694571ea55268",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1-2023 (Open States sponsor list): HF 1 (Protect Reproductive Options Act; companion SF 1) (2023 (93rd Legislature)) — Declares fundamental right to reproductive freedom including to obtain an abortion; adds Minn. Stat. 145.409.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-259-2021 (Open States sponsor list): Reproductive health rights established..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-259-2021/MN-HF-259-2021.introduced.txt",
+          "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
+        }
+      }
+    },
+    {
+      "id": "8309c8598a53c40e7b464f110d62201c4b243704806b09ce17fc2d30ace99a7c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-366-2023 (Open States sponsor list): Reproductive health care; health records release limited, health-related licensing board acts prohibited, background study disqualification prohibited, judgement enforcement prevented, subpoena enforcement restricted, lawsuit cause of action created, and extradition of persons charged in another state prohibited..",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25a5109fe1fa525c66956ef4608eb9b3a2bb42c65e7ba437203155ccedd30fd3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=HF91&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-91-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-91-2023 (Open States sponsor list): Abortion regulating statutes repealed, sex offenses repealed, statutes governing the sale of articles and information and prohibiting advertisements repealed, limitation removed on performance of abortions at birth centers, language stricken regarding medical assistance coverage of abortion, limitation removed on MinnesotaCare coverage of abortion, and conforming changes made..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-91-2023/MN-HF-91-2023.introduced.txt",
+          "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
+        }
+      }
+    },
+    {
+      "id": "06ffc73da6bf65d13319152234777896fd25120324525efcc02f75bf298df6be",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/43-Mike-Freiberg.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Prohibit school districts from banning books, fund and require comprehensive sexual education",
+      "note": "Education Minnesota legislative screening questionnaire (edmnvotes.org), Q16 answer on freedom to read, as candidate.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:51.481Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70f529142b4cd103a0c0c77de29f97d753f1a15531b121a872f6cb4d7bd365ba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Repassage, as amended by Conference,",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN House, Repassage, as amended by Conference,, 2024-05-15: yea (tally 68–59); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c9d08aadf0fcfa0a4526fc24ee70f1c54cc25da5acfa7d645802eb8f17153748",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2265&ssn=0&y=2023",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2265-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, Passage, 2023-03-30: yea (tally 82–44).",
+      "subjects": [
+        "waive premiums for MinnesotaCare, a public health program, through mid-2024, and set rules for the end of the federal COVID-19 emergency"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "65cef182b528add243e5a9e66e689c84c713ab5bd60dce8a8f1ba88d9101690c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0096&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-96-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 96 (2023): Transitional cost-sharing reduction, premium subsidy, small employer public option, and transitional health care credit established; MinnesotaCare eligibility e",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into it, and add temporary help with insurance costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a595bd8e82b97619ed297576c7678b54d08086eba2b401f7c3aed7782365dee0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2798&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2798-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 2798 (2023): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62fb9f57abc36a54f390145782a7261fb9b03650053468c285457b68717615c0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-13",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-13: nay (tally 78–53).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8920fc6aa5bdabdd76120b34448599e3bf51fdecd24fd9240e355868172eefcd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "nay",
+      "motion": "H.F. NO. 5",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, H.F. NO. 5, 2017-03-30: nay (tally 74–57).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3b2df74cbb36f24dc1d532182092c9ca7ef9aaa530c579a5405d0e160b65ef82",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0358&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-358-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 358 (2017): Health care availability and affordability for every Minnesotan guaranteed; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8f3cfdfa58038fa5edbb40a1a4b5593ac81e90f70f8dc5ef4030bf3770a62606",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0067&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-67-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 67 (2017): Health insurance premium relief provided, and money appropriated.",
+      "subjects": [
+        "have the state pay 25 percent of 2017 premiums for people who buy their own insurance without federal tax credits or public coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6c80d47a02b0d0667ea4e47218a8a575f08afe3636cda33d2c7bae51f41ee4d5",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0092&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-92-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 92 (2017): MinnesotaCare; human services commissioner required to seek federal waivers to permit individuals whose income is greater than the income eligibility limit to p",
+      "subjects": [
+        "require the state to seek federal approval to let people with incomes too high for MinnesotaCare buy that coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "14826d4152d2cec289c7a870d9bdf7cd086f9c875c48468a11fc9498c5cd7e95",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1774&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1774-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1774 (2021): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29b1db8aa50f76e59450a2d1394a31dc57748b5977708915d4f2e2b4dec832ca",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF1054&SessionKey=239",
+      "date": "2013-05-09",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1054-2013",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2013-05-09: yea (tally 75–59).",
+      "subjects": [
+        "a bill to open civil marriage in Minnesota to any two people, with protections for religious groups"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb22b6da6456e756bab5df3b25132ccace20d7dcea40e006c6be62974cba1cbe",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1054&ssn=0&y=2013",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1054-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HF 1054 (2013): Civil marriage between two persons, exemptions, and protections based on religious association provided.",
+      "subjects": [
+        "a bill to open civil marriage in Minnesota to any two people, with protections for religious groups"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1533,6 +2130,179 @@
       "found": 6,
       "at": "2026-12-03T23:48:52.494Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.237Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Minnesota Revisor's page of House Resolution 1 (2021), at its new address: https://www.revisor.mn.gov/bills/92/2021/0/HR/1/versions/0/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:21:21.060Z",
+      "by": "mn-address"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily",
+        "https://www.house.mn.gov/members/profile/news/15398/41208",
+        "https://www.house.mn.gov/dflpdf/9-18-25%20Legislative%20Letter%20to%20MN%20Federal%20Delegation.pdf",
+        "https://www.house.mn.gov/members/profile/news/15398/41556",
+        "https://www.house.mn.gov/members/Profile/News/15594/52383",
+        "https://www.house.mn.gov/members/Profile/News/15398/39253",
+        "https://www.house.mn.gov/Caucus/View/DFL/39253",
+        "https://www.house.mn.gov/sessiondaily/Story/19011",
+        "https://www.house.mn.gov/sessiondaily/Story/19157",
+        "https://www.house.mn.gov/sessiondaily/Story/18957",
+        "https://house.mn.gov/SessionDaily/Story/18693",
+        "https://house.mn.gov/sessiondaily/Story/18206",
+        "https://house.mn.gov/sessiondaily/Story/18132",
+        "https://house.mn.gov/SessionDaily/Story/17631",
+        "https://house.mn.gov/SessionDaily/Story/17921",
+        "https://house.mn.gov/SessionDaily/Story/17089",
+        "https://www.house.mn.gov/amend/H4293A31.htm",
+        "https://www.startribune.com/minnesota-critics-see-new-hurdles-to-voting-in-us-house-measure/601328822",
+        "https://www.house.mn.gov/members/Profile/News/15398/41208",
+        "https://www.house.mn.gov/members/Profile/News/15398/41556",
+        "https://www.house.mn.gov/members/profile/news/15398/39500",
+        "https://www.house.mn.gov/SessionDaily/Story/19011",
+        "https://house.mn.gov/SessionDaily/Story/18564",
+        "https://house.mn.gov/SessionDaily/Story/18271",
+        "https://www.house.mn.gov/SessionDaily/Story/19157",
+        "https://house.mn.gov/SessionDaily/Story/17909",
+        "https://www.house.mn.gov/Committees/minutes/94007/101632",
+        "https://www.house.mn.gov/Committees/minutes/94007/101633",
+        "https://news.yahoo.com/minnesota-lawmakers-shelve-voter-id-and-expanded-access-104400754.html",
+        "https://www.mprnews.org/story/2023/02/08/voter-signup-bill-causes-partisan-split-in-mn-legislature",
+        "https://www.revisor.mn.gov/bills/94/2025/0/HF/2474/versions/1",
+        "https://www.house.mn.gov/members/profile/news/15398/41416",
+        "https://www.house.mn.gov/members/profile/news/15398/41578",
+        "https://www.house.mn.gov/members/profile/news/15398/39253",
+        "https://www.house.mn.gov/Caucus/View/DFL/40820",
+        "https://www.house.mn.gov/sessiondaily/Story/18564",
+        "https://house.mn.gov/SessionDaily/Story/17560",
+        "https://www.cbsnews.com/minnesota/news/minnesota-save-act-steve-simon-tom-emmer",
+        "https://minnesotareformer.com/2023/04/13/house-poised-to-pass-major-elections-bill-over-republican-objections/",
+        "https://www.yahoo.com/news/why-trump-executive-order-elections-110018319.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mike Freiberg\" Minnesota state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Freiberg\" Minnesota state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Freiberg\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46079/race/12342/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/46079/race/12199/election/1249 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

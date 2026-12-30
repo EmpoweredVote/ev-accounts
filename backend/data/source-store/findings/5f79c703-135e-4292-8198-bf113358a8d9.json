@@ -127,6 +127,269 @@
           "sha256": "29c3c905eadc72bf48ca38dd1c01f5ea7582fa8733684688d6d5ce79a216b9db"
         }
       }
+    },
+    {
+      "id": "8d0726f61e87f3c684b44e82a9565502ad9fd49f4b21de880c71b4c13b4c9775",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "last week’s testimony in the Assembly Committee on Campaigns and Elections from Mike Gableman - who you personally selected to be your Special Counsel - has further emboldened those who seek to unlawfully overturn the results of the 2020 election. In the same hearing, Mr. Gableman endorsed legal theories that have been repeatedly debunked and policy approaches that you have personally dismissed.",
+      "act": "signed",
+      "motion": "Signed: letter of Wisconsin legislators to the Assembly Speaker on the review of the 2020 election, March 8, 2022",
+      "note": "Letter to the Speaker of the Assembly. Every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.506Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/66f4e8c639c26dde1cd037b2c5019450e74228b07d4db99e76db88381ed61729",
+          "sha256": "66f4e8c639c26dde1cd037b2c5019450e74228b07d4db99e76db88381ed61729"
+        }
+      }
+    },
+    {
+      "id": "083fdbc6093d46ab936a8830a5d04387512889093a0d232eec06f88d2a9986be",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: nay (tally 55–39); census gate: none.",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "41ca7963d8f9039d933bca75288ee338a75b30894decf1a937d24fe6e382bef6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: nay (tally 55–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a3e64f0a477652017f6f706c9c76ba0cbbb8b0f9cebc0552e0ac01ceee5a12c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb75",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-75-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-75-2021 (LegiScan sponsor list): Eliminating certain abortion prohibitions..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-75-2021/WI-SB-75-2021.introduced.txt",
+          "sha256": "0d651d7151ca77bd6fe91c39d2393ba89803ac821f326345f71e6036dfd6d0d6"
+        }
+      }
+    },
+    {
+      "id": "f50ac13ab20fa6b584c372c47782c0af5e1ab022136b91760ba5f8ef39888b28",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Sara_Rodriguez",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Sara will codify Roe vs. Wade into Wisconsin law and protect access to abortion, miscarriage care, ectopic pregnancy care, and fertility treatments.",
+      "note": "DOUBT: text on Ballotpedia, which looks copied from her campaign platform for governor. Pledge on Roe v. Wade and abortion access.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bb474e7d8d65bf4755534fff727841ff7fb6a8051ffa31bacffce417e645db2b",
+          "sha256": "bb474e7d8d65bf4755534fff727841ff7fb6a8051ffa31bacffce417e645db2b"
+        }
+      }
+    },
+    {
+      "id": "447fc0036ece7326d8d4a655bc9d7415643303cd04277835b3666752ffab123b",
+      "kind": "own-words",
+      "url": "https://civicmedia.us/shows/wisconsin-forward/2025/11/13/an-interview-with-sara-rodriguez/transcript",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "And I've been clear that I want to make sure we enshrine row into the state.",
+      "note": "Said in a radio interview as lieutenant governor and candidate for governor, about abortion. The machine transcript prints \"row\" for Roe (Roe v. Wade).",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f41fea3b2cc7f66a287aab26010cb0eb8391a687eb1e71f818b58f78fdb53859",
+          "sha256": "f41fea3b2cc7f66a287aab26010cb0eb8391a687eb1e71f818b58f78fdb53859"
+        }
+      }
+    },
+    {
+      "id": "87618aacc19d48ba2103cb7f1f731bf2488a1f9db7903ec5db7941cbb45f80ab",
+      "kind": "own-words",
+      "url": "https://civicmedia.us/shows/wisconsin-forward/2025/11/13/an-interview-with-sara-rodriguez/transcript",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "I strongly believe that health care decisions should be between a person and their provider.",
+      "note": "Said just before that.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f41fea3b2cc7f66a287aab26010cb0eb8391a687eb1e71f818b58f78fdb53859",
+          "sha256": "f41fea3b2cc7f66a287aab26010cb0eb8391a687eb1e71f818b58f78fdb53859"
+        }
+      }
+    },
+    {
+      "id": "869d3add2b607123861299c822d0880d0146fd01641a78784e46f410d1626ba9",
+      "kind": "own-words",
+      "url": "https://cbs58.com/news/in-governors-race-rodriguez-proposes-state-run-health-insurance-option-says-police-should-honor-ice-detainers",
+      "date": "2026-02-06",
+      "date_precision": "day",
+      "passage": "Rodriguez released her healthcare plan earlier this week in Madison. The most substantial proposal calls for the creation of a state-run public health option residents could choose if they go to the marketplace to select an insurance plan.",
+      "note": "ACT: released a health care plan as a candidate for governor; news report on it and an interview",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "98adaf1c6a25f39e7e8f3ac12cea00e6c6ab0c8514071c62430b1a923f3ac372",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab970",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-970-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and passed, 2022-02-22: nay (tally 59–34).",
+      "subjects": [
+        "end the income limits for the state's private school voucher programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "053293692790bad279f6c800f0588b4bfa7512d67305fab4b19a80183c528358",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab484",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-484-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 484 (2021): Relating to: adopting gender-neutral terminology and incorporating gender-neutral marriage and parentage rights. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law, with gender-neutral words for spouses and parents"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "325d1ac66face8bd63f462f945cdc4e65021e1b7a97b27cce2c59c6217d09335",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb464",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-464-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 464 (2021): Relating to: adopting gender-neutral terminology and incorporating gender-neutral marriage and parentage rights. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law, with gender-neutral words for spouses and parents"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -143,6 +406,81 @@
       "found": 3,
       "at": "2026-10-28T23:15:12.787Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sara Rodriguez \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sara Rodriguez Wisconsin 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Sara Rodriguez \"2020 election\" interview OR debate",
+        "search: Sara Rodriguez Wisconsin lieutenant governor Trump 2020 election \"Rodriguez said\" fraud Biden",
+        "opened: https://civicmedia.us/shows/wisconsin-forward/2025/11/13/an-interview-with-sara-rodriguez/transcript (no words on the 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.057Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sara Rodriguez\" Wisconsin \"voter ID\" OR \"photo ID\"",
+        "search: \"Sara Rodriguez\" Wisconsin \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Sara Rodriguez\" Wisconsin voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://bluevoterguide.org/es/WI/candidate_Sara_Rodriguez/329836"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.506Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sara Rodriguez\" Wisconsin Lieutenant Governor asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sara Rodriguez\" Wisconsin Lieutenant Governor campaign website issues abortion life reproductive rights; \"Sara Rodriguez\" Wisconsin Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Sara Rodriguez\" Wisconsin Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 9 opened, 8 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

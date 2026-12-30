@@ -406,6 +406,201 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "d1e9f721ff1257510a658c2a0487464bb2f23fa6c9edd5185e38bba8e24a1b18",
+      "kind": "own-words",
+      "url": "https://www.eddinsfornc.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "our state legislature needs to embrace life-affirming protections for mothers and their unborn children",
+      "note": "Own campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/660ea23fb497c087e36abe2396de418ced94c0f4aa74c65caa166b0e257ca4be",
+          "sha256": "660ea23fb497c087e36abe2396de418ced94c0f4aa74c65caa166b0e257ca4be"
+        }
+      }
+    },
+    {
+      "id": "e898902f3b36e91246cb03b230424a20ec5f951765fff10f323c43af0e4097a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "NC-H-636-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a90427773aad5bdb0276cfd4f985974a0f60aaedc38e523c54aa8819146d269",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: yea (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8c4fcd80e548c5ea754eee67891c64001aeb1d8d704206502768768da0340e0c",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-87-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 87 (2025): Educational Choice for Children Act (ECCA)",
+      "subjects": [
+        "change other laws, before a later version made it the school scholarship bill described next"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "beeb480f0eea4c88b43b3dca05b533fec0b194ed1a197ce011980aaffa795763",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-07-30: yea (tally 69–47).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c02b054c46ebd1d602ffd6de7e5c5163760f103dd7e7e515b0508a45633d8f1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: yea (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -481,6 +676,93 @@
       "found": 0,
       "at": "2026-11-05T23:58:38.887Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Blair Eddins\" North Carolina state representative OR senator asylum seekers border immigration: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Blair Eddins\" North Carolina state representative campaign website issues abortion life reproductive rights; \"Blair Eddins\" North Carolina state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Blair Eddins\" North Carolina state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 1 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Blair Eddins Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Blair Eddins\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Blair Eddins\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/77873/race/8398/election/1090 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/77873/race/8398/election/1206 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Blair Eddins of North Carolina house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Blair Eddins North Carolina house of representatives official website issues health care\": finished",
+        "15 pages listed, 9 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:25:12Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

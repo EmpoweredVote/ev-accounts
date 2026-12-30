@@ -38,7 +38,7 @@ import { isPubinfoDoc, readPubinfoDoc } from '../../../src/lib/adapters/caPubinf
 import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
 import { maItemsBody, maItemsOf, ordinal as maOrdinal, parseMaVoteUrl, readMaRollCall, readMaSenateRollCall } from '../../../src/lib/maRollCallEvidence.js';
 import { extractPdfItems, extractPdfText, looksLikePdfBytes } from '../../../src/lib/pdfText.js';
-import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, maineRecordVoteUrl, meQuestionIsRead, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMoreDocs, stateRollCallMinGapMs, statePostbackOf, hawaiiBillPageUrl, hawaiiStatusRows, hawaiiPageBill, hawaiiFloorLine, hawaiiRowHasVote, hawaiiVoteUrl, explainHawaiiVote, parseHawaiiVoteUrl, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
+import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, maineRecordVoteUrl, meMajorityByHistory, meQuestionIsRead, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMoreDocs, stateRollCallMinGapMs, statePostbackOf, hawaiiBillPageUrl, hawaiiStatusRows, hawaiiPageBill, hawaiiFloorLine, hawaiiRowHasVote, hawaiiVoteUrl, explainHawaiiVote, parseHawaiiVoteUrl, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
 
 /** One floor roll call as a bill's vote list gives it. */
 /** tally: null when the vote list prints none (Mississippi): the reader's own checks of the printed totals stand alone. */
@@ -175,7 +175,9 @@ export function meHousePdfs(html: string, session: string): Map<number, string |
   const name = session === '128' ? '()(\\d{5})' : session === '129' ? '(\\d{3})\\.(\\d{3,4})V?' : `(\\d{3})\\.(\\d{3,4})\\.${session}(?:R[12]|S[1-9])`;
   const files = [...html.matchAll(new RegExp(`href="(/house/Repository/Documents/${session}/RollCalls/${name}\\.pdf)"`, 'g'))].map((m) => [m[1], m[1], m[3]]);
   const any = (html.match(/href="\/house\/Repository\/Documents\/[^"]*\/RollCalls\//g) ?? []).length;
-  if (!printed || Number(printed[1]) !== files.length || any !== files.length) throw new Error(`Maine House: the PDF list prints ${printed ? printed[1] : 'no'} files, links ${any} and ${files.length} read`);
+  // a file whose name says another Legislature is not a vote of this one (2026-12-29: 001.001.133R1.pdf in the 132nd's folder)
+  const other = [...html.matchAll(new RegExp(`href="/house/Repository/Documents/${session}/RollCalls/\\d{3}\\.\\d{3,4}\\.(\\d{3})(?:R[12]|S[1-9])\\.pdf"`, 'g'))].filter((m) => Number(session) >= 130 && m[1] !== session).length;
+  if (!printed || Number(printed[1]) !== files.length + other || any !== files.length + other) throw new Error(`Maine House: the PDF list prints ${printed ? printed[1] : 'no'} files, links ${any} and ${files.length} read`);
   for (const m of files) {
     const rc = Number(m[2]);
     if (rc === 0) continue;
@@ -290,7 +292,7 @@ export function meReadVotes(houseList: string, session: string, bill: string, mo
   const unread: string[] = [];
   if (!withSenate) unread.push(`Senate: the ${meOrdinal(Number(session))} Senate's roll-call list is not read`);
   for (const row of meHouseRows(houseList, session).filter((x) => x.paper === `LD ${ld}`)) {
-    if (row.motion && !meListMotionIsOnTheBill(row.motion)) { motions.push(`House ${row.rc} ${row.motion}`); continue; }
+    if (row.motion && !meListMotionIsOnTheBill(row.motion) && !meMajorityByHistory(Number(session), row.rc, ld, row.motion)) { motions.push(`House ${row.rc} ${row.motion}`); continue; }
     const f = pdfs.get(row.rc);
     if (f) { floor.push({ url: `${f}#LD${ld}`, motion: row.motion, tally: null }); continue; }
     const why = f === undefined ? 'no PDF on the House\'s list' : 'the House\'s list holds two PDFs for it';
@@ -502,8 +504,8 @@ export function ksReadHistory(body: string, session: string, bill: string): Bill
   if ('archive' in site) {
     // the archive's bill page: "<h1>HB 2476</h1>", and one table row per action, in tabs of ten, all on the page
     const h1 = [...body.matchAll(/<h1>\s*([^<]+?)\s*<\/h1>/g)].map((x) => x[1].replace(/\s+/g, ''));
-    // a substitute keeps its number: "<h1>S Sub for HB 2278</h1>" (2017-2018), "H Sub for Sub for SB 53"
-    if (!h1.some((x) => x.toUpperCase().replace(/^(?:[HS]SUBFOR|SUBFOR)+/, '') === tag)) throw new Error(`the bill page is not ${bill} of ${session}`);
+    // a substitute keeps its number: "<h1>S Sub for HB 2278</h1>" (2017-2018), "H Sub for Sub for SB 53", "Sub HB 2119" (2021-2022)
+    if (!h1.some((x) => x.toUpperCase().replace(/^(?:[HS]?SUB(?:FOR)?)+(?=[HS])/, '') === tag)) throw new Error(`the bill page is not ${bill} of ${session}`);
     for (const row of body.matchAll(/<tr>([\s\S]*?)<\/tr>/g)) {
       if (!/vote_view/.test(row[1])) continue;
       const cells = [...row[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/g)].map((x) => x[1]);
@@ -540,10 +542,10 @@ const ksTag = (s: string): string => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/
 export const CO_FLOOR_ACTION = /^(?:Third Reading\|BILL|(?:House|Senate) Amendments\|(?:CONCUR|REPASS)|Conference Committee Report\|(?:ADOPT|ADOPT CCR|REPASS)|(?:Veto|Governor's Veto)\|OVERRIDE)$/i;
 /**
  * A Colorado bill-page vote on something other than the bill: a Committee of the Whole amendment or report, a third-reading
- * amendment, a motion to refer, lay over, reconsider, limit debate, not concur, adhere, or a conference report going
+ * amendment, a motion to refer, lay over, reconsider, limit debate ("PREV ?", the previous question: HB25B-1006), not concur, adhere, or a conference report going
  * beyond the scope (BYD SCP) or to a second committee; and a miscellaneous roll call.
  */
-export const CO_MOTION_ACTION = /^(?:Committee of the Whole\|.*|Third Reading\|(?:AMD|AMEND) \([A-Z]?\.\d{3}\)|Third Reading\|(?:RE)?REFER\b.*|Third Reading\|(?:PERM|LO)|(?:House|Senate) Amendments\|(?:NOT CONCUR APPT CC|NOT CNCR|ADHERE)|Conference Committee Report\|(?:ADHERE|NOT CONCUR APPT CC|BYD SCP|2nd COMM)|MISC\|.*|Miscellaneous\|.*)$/i;
+export const CO_MOTION_ACTION = /^(?:Committee of the Whole\|.*|Third Reading\|(?:AMD|AMEND) \([A-Z]?\.\d{3}\)|Third Reading\|(?:RE)?REFER\b.*|Third Reading\|(?:PERM|LO|PREV \?)|(?:House|Senate) Amendments\|(?:NOT CONCUR APPT CC|NOT CNCR|ADHERE)|Conference Committee Report\|(?:ADHERE|NOT CONCUR APPT CC|BYD SCP|2nd COMM)|MISC\|.*|Miscellaneous\|.*)$/i;
 
 /**
  * A Colorado bill page's votes (/bills/hb19-1177): two accordions, "House Votes (22)" and "Senate Votes (5)", each a table
@@ -569,7 +571,8 @@ export function coReadBillVotes(body: string, session: string, bill: string): Bi
   for (let k = 1; k < parts.length; k += 3) {
     const chamber = parts[k];
     const n = Number(parts[k + 1]);
-    const rows = [...parts[k + 2].matchAll(/<tr class='mb-0' role="row">([\s\S]*?)<\/tr>/g)];
+    // the site dropped role="row" from its vote rows by 2026-12-23
+    const rows = [...parts[k + 2].matchAll(/<tr class='mb-0'(?: role="row")?>([\s\S]*?)<\/tr>/g)];
     if (rows.length !== n) throw new Error(`${tag}: ${chamber} prints ${n} votes and lists ${rows.length}`);
     for (const row of rows) {
       const cal = coTag(/data-label="Calendar">\s*<span>([^<]*)<\/span>/.exec(row[1])?.[1] ?? '');
@@ -608,7 +611,8 @@ const ND_BILL = /^([HS](?:B|CR|R|JR|MR|CMR))\s*0*([1-9]\d{3})$/i;
  * A North Dakota bill page's actions (/assembly/65-2017/regular/bill-actions/ba1279.html): one table row per action, its
  * date, chamber and words, and a link into that day's journal ("../journals/hr-dailyjnl-61.pdf#Page1394"). A recorded
  * vote on the bill is "Second reading, passed, yeas 92 nays 0" (also "passed as amended", "failed to pass", "adopted",
- * "failed to adopt", ", Emergency clause carried"); it is cited as the journal page with the bill after a #. The same
+ * "failed to adopt", ", Emergency clause carried"); it is cited as the journal page with the bill after a #. A vote on the
+ * bill over the Governor's veto is "Passed over veto, yeas 33 nays 14" or "Veto sustained, yeas 25 nays 20". The same
  * words with no tally are a voice vote. A committee's report prints its tally bare ("Reported back, do pass, place on
  * calendar 12 0 1") and is counted. A vote on a division of the bill ("Division A passed") is counted as a motion. Any
  * other row with a tally or a vote panel stops the tool.
@@ -636,7 +640,7 @@ export function ndReadBillActions(body: string, session: string, bill: string): 
     const journals = [...row.matchAll(/href="\.\.\/journals\/((?:hr|sr)-dailyjnl-\d{2})\.pdf#Page(\d+)"/g)];
     const panel = /data-bs-target="#vote-modal-/.test(row);
     const tally = /\byeas (\d+) nays (\d+)\b/.exec(desc);
-    if (/^Second reading, (?:passed|passed as amended|failed to pass|adopted|adopted as amended|failed to adopt)\b/.test(desc)) {
+    if (/^(?:Second reading, (?:passed|passed as amended|failed to pass|adopted|adopted as amended|failed to adopt)|Passed over veto|Veto sustained)\b/.test(desc)) {
       if (!tally) { if (panel) throw new Error(`${tag}: a vote with a panel and no tally: ${desc}`); out.voice++; continue; }
       if (journals.length !== 1) throw new Error(`${tag}: a vote with ${journals.length} journal links: ${desc}`);
       const chamber = cells[1];

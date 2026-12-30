@@ -61,7 +61,202 @@
           "sha256": "181442b7833953ec4b01a5ef9cedba712b13b0484ab3e2d3a9c0efc7d8e8bc17"
         }
       }
+    },
+    {
+      "id": "d187a4ffa89852681c1ef1997e6b6bd4754dfd37c6f27fd007826436abdd7e9c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1071",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1071-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-02-09: yea (tally 34–30); census gate: none.",
+      "subjects": [
+        "Requires the state commission to regulate oil and gas so as to prevent and mitigate harm to health and the environment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1071-2018.engrossed.txt",
+          "sha256": "9c2c60e51062c60625fee2cb76d3837994e1f96774da62d216d8eb017de8bb92"
+        }
+      }
+    },
+    {
+      "id": "25b87b30b5b0c618ec927b1a9dedf57d8babcf0b42da89d2fa901d3012ec2d01",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: yea (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "899a36b68a43645552eff8d20eda8e05db13f23279840a6d840dfcb88a8f657c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: yea (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "edc74c0225178163ca227a4c0a3f1afa51c002393288d87e14c2fd84d4222173",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1205",
+      "date": "2018-04-25",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1205-2018",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CO House, BILL, 2018-04-25: yea (tally 37–27).",
+      "subjects": [
+        "give temporary premium help in high-cost areas to some people earning four to five times the poverty level who spend over 20 percent of inco"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dave Young Colorado treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Treasurer Dave Young Colorado statement election denial OR January 6 OR Biden 2021 (no statement by him found; no pages opened)",
+        "search: \"Dave Young\" Colorado treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Dave Young\" Colorado 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Dave Young\" Colorado treasurer \"2020 election\" interview OR debate",
+        "search: Dave Young treasurer Colorado election 2020 Trump claims fraud",
+        "blocked: https://coloradosun.com/2022/10/13/dave-young-lang-sias-colorado-treasurer/ (HTTP 429, not read)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Dave Young Colorado Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dave Young\" Colorado Treasurer asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Dave Young\" Colorado Treasurer official campaign website issues priorities",
+        "search: \"Dave Young\" Colorado Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Dave Young\" Colorado Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.daveyoungforcolorado.com/home-1",
+        "https://treasury.colorado.gov/about-treasurer-dave-young",
+        "https://votesmart.org/candidate/biography/134314/",
+        "https://coloradosun.com/2022/10/13/dave-young-lang-sias-colorado-treasurer/",
+        "https://www.denvergazette.com/2022/06/06/2022-colorado-primary-election-guide-state-treasurer-59f46fed-aab4-5226-a29f-43965b62f969/",
+        "https://cpr.org/2022/11/09/democrat-dave-young-wins-second-term-colorado-state-treasurer",
+        "https://www.yahoo.com/news/dave-young-colorado-state-treasurer-171809043.html",
+        "https://www.coloradopolitics.com/2022/11/09/colorado-treasurer-dave-young-wins-re-election-election-night-2022-24d67590-5ec0-11ed-a7c6-7b4ff36d8f1a/",
+        "https://ballotpedia.org/Dave_Young_(Colorado_Treasurer)",
+        "https://coloradosun.com/2018/10/19/dave-young-bio-colorado-treasurer/",
+        "https://www.cpr.org/2018/11/07/colorado-state-treasurer-democrat-dave-young-defeats-republican-brian-watson/",
+        "https://historicalelectiondata.coloradosos.gov/candidates/view/434",
+        "https://ballotpedia.org/Dave_Young_(Colorado)",
+        "https://news.ballotpedia.org/2022/10/04/three-candidates-running-for-colorado-treasurer-on-nov-8/",
+        "https://saguachepastelections.colorado.gov/candidates/view/143",
+        "https://www.daveyoungforcolorado.com/",
+        "https://www.daveyoungforcolorado.com/about"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    }
+  ]
 }

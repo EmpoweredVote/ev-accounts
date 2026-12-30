@@ -63,6 +63,78 @@
         "fetched_at": "2026-11-13T01:27:26.536Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b1de4a87431c7c9f1eea40904ce8bb2bb4e67c842575ff43c2810a3c382e1c12",
+      "kind": "own-words",
+      "url": "https://gvwire.com/2025/07/09/nathan-magsig-why-our-second-amendment-resolution-matters-to-the-people-of-the-central-valley/",
+      "date": "2025-07-09",
+      "date_precision": "day",
+      "passage": "That is why the Fresno County Board of Supervisors recently adopted a Resolution in Support of the Second Amendment to the United States Constitution. While some may dismiss this as a symbolic act, I believe this resolution sends an essential message to Sacramento: That here in the Central Valley and across Fresno County, we stand firm in defending the rights of law-abiding citizens.",
+      "note": "Opinion article under the person's own name, as county supervisor and candidate for State Senate. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "county resolution for the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/07-gvwire-com-2025-07-09-nathan-magsig-why-our-second-amendment-resolutio.txt",
+          "sha256": "5264899f36a21d4fb57350342bda7645d3e0a2868bdf46267ae7e979b91ea169"
+        }
+      }
+    },
+    {
+      "id": "b41d5be9accf647ad19eaf8ff5b964216419bb77b4b9dbf3243315da384fb024",
+      "kind": "own-words",
+      "url": "https://gvwire.com/2025/07/09/nathan-magsig-why-our-second-amendment-resolution-matters-to-the-people-of-the-central-valley/",
+      "date": "2025-07-09",
+      "date_precision": "day",
+      "passage": "When state or federal policymakers consider measures that threaten to erode Second Amendment protections, it is the duty of local governments to stand up and give voice to the concerns of the people we represent.",
+      "note": "Same opinion article under the person's own name. Read by Claude in the Playwright browser on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "opposes measures that erode Second Amendment protections"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-2026-12-26/07-gvwire-com-2025-07-09-nathan-magsig-why-our-second-amendment-resolutio.txt",
+          "sha256": "5264899f36a21d4fb57350342bda7645d3e0a2868bdf46267ae7e979b91ea169"
+        }
+      }
+    },
+    {
+      "id": "f53921ef75bff7aa11695e28e4fd36fddac1f25e684b8f46e6ec22a1b1d88645",
+      "kind": "own-words",
+      "url": "https://mymotherlode.com/news/local/2404053/candidate-interview-nathan-magsig-is-running-for-californias-5th-congressional-district.html",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "So, I do believe that we need to secure our borders. Right now we have individuals that are crossing into the United States that do not have the best interest of the United States at heart. So really, any country needs to secure its borders.",
+      "note": "Said in an interview with a news site, as a candidate for the U.S. House in California.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6a3fbb5ae0b62e8239d7a18eccaabb240544cc4e23af7dcc04fbfb794cf2ebb0",
+          "sha256": "6a3fbb5ae0b62e8239d7a18eccaabb240544cc4e23af7dcc04fbfb794cf2ebb0"
+        }
+      }
     }
   ],
   "searches": [
@@ -91,6 +163,200 @@
       "found": 3,
       "at": "2026-11-13T01:27:26.536Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: California voter ID Huntington Beach Assembly member statement Proposition",
+        "search: California legislators SAVE Act proof of citizenship statement Assembly Senate Democrats oppose",
+        "search: Vote411 California legislature candidate voter ID answer",
+        "search: Assemblymember Gail Pellerin SAVE Act voter ID statement",
+        "search: Kelly Seyarto OR Suzette Valladares OR Rosilicie Ochoa Bogh voter ID bill California",
+        "search: Assemblymember Tangipa OR Hadwick OR Sanchez OR Chen voter ID photo ID California press release",
+        "search: California Republican legislators voter ID initiative Carl DeMaio Reform California signatures statement",
+        "search: Senator Steve Padilla OR Scott Wiener OR Monique Limón SAVE America Act statement voter ID California",
+        "search: California candidate questionnaire voter ID Assembly District 2024 voter guide",
+        "search: California lawmakers bill banning local voter ID requirements SB 1174 Pellerin statement",
+        "search: California Assembly Republican Caucus voter ID proof of citizenship Assemblymember op-ed",
+        "search: California 2026 voter ID ballot measure lawmakers debate interview Assemblymember",
+        "search: Prop 39 voter ID California voter guide arguments for against signed Assemblymember Senator",
+        "search: Tangipa pushing for voter ID ballot measure",
+        "search: Newsom signs SB 1174 voter ID Min Pellerin Hadwick Seyarto floor debate quotes",
+        "search: California Democrats legislators respond Prop 39 voter ID oppose campaign Rivas Limón Pellerin Wicks",
+        "search: Assemblymember Leticia Castillo OR Heath Flora OR Joe Patterson OR Alexandra Duarte voter ID Proposition 39",
+        "search: California Huntington Beach voter ID Measure A legislators Assembly Senate statement",
+        "search: California AB 1 voter ID ban bill Pellerin Berman statement Huntington Beach voter ID",
+        "search: California SB 1174 voter ID prohibit local Pellerin Senate floor debate Republicans",
+        "search: SAVE Act California legislators Wiener Padilla Pellerin proof of citizenship statement",
+        "search: California voter ID initiative Carl DeMaio Reform California legislators Republicans Tangipa Sanchez voter ID",
+        "search: California bill ban voter ID requirements local governments 2025 Assembly vote Dahle Seyarto Strickland quoted",
+        "search: California Legislature SAVE America Act resolution oppose Assembly Joint Resolution proof of citizenship",
+        "search: Gail Pellerin voter ID Huntington Beach bill voter ID quote",
+        "search: CalMatters voter ID California bill Legislature Republicans Democrats debate mail ballot ID",
+        "search: Prop 50 redistricting California voter ID Trump executive order proof of citizenship California legislators respond",
+        "search: Assembly Elections Committee hearing voter ID bill California AB 2023 2024 2025 testimony",
+        "search: leginfo.legislature.ca.gov SB 1174 voter ID bill analysis floor",
+        "search: Joe Patterson AB 1214 voter ID Assembly Elections Committee",
+        "search: Proposition 39 California voter ID legislators Democrats Republicans arguments ballot pamphlet signed",
+        "search: California lawmakers SAVE America Act state legislators letter Rivas Limón Weber proof of citizenship",
+        "search: Courthouse News California lawmakers knock down voter ID bill in committee Pellerin Patterson Hadwick Tangipa",
+        "search: Republican lawmakers California voter ID press conference Sacramento Assembly Republican Caucus voter ID bill",
+        "search: California legislators SAVE Act proof of citizenship statement Democrats oppose",
+        "search: California Republican legislators voter ID initiative DeMaio Huntington Beach statement",
+        "search: Gail Pellerin voter ID statement SAVE Act",
+        "search: California Senate Republican Caucus press release voter ID photo ID elections",
+        "search: Assembly Republican Caucus voter ID bill Tangipa Sanchez Alanis",
+        "search: Huntington Beach voter ID Measure A legislators amicus brief",
+        "search: California legislative leaders letter Trump executive order elections proof of citizenship Rivas Limón",
+        "search: Seyarto Niello voter ID op-ed California",
+        "search: California SB 1174 local voter ID ban Pellerin Newsom",
+        "search: Assembly member newsletter SAVE America Act married women California",
+        "search: California voter ID ballot measure 2026 legislators support oppose",
+        "search: Legislative caucus statement SAVE Act voter suppression California",
+        "search: Akilah Weber Pierson voter ID bill placeholder statement",
+        "search: Senate Elections Committee Voter Identification in California hearing",
+        "search: Prop 39 voter ID California legislators quoted",
+        "search: Tangipa voter ID ballot measure statement Mother Lode",
+        "search: California lawmakers knock down voter ID bill committee Pellerin",
+        "search: Ochoa Bogh Valladares Alanis Sanchez Hadwick voter ID letter",
+        "search: Poison Pill voter ID Assembly Republican Caucus competing measure"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nathan Magsig\" California state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nathan Magsig\" California state senator campaign website issues abortion life reproductive rights; \"Nathan Magsig\" California state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Nathan Magsig\" California state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 2 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Nathan Magsig Senator California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:28:11.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 11 pages listed, 5 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nathan Magsig\" California state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Nathan Magsig California state senator campaign website issues abortion; Nathan Magsig California candidate questionnaire forum abortion Roe v. Wade; What has state senator Nathan Magsig of California said about abortion?); 16 pages listed or crawled, 7 opened, 4 barred by the site's robots file, 5 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nathan Magsig\" California state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/61616/race/1234/election/894 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Nathan Magsig of California state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Nathan Magsig California state senate official website issues health care\": finished",
+        "8 pages listed, 6 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:08:31Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

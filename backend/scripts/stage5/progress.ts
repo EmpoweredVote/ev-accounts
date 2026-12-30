@@ -21,17 +21,25 @@
  * It also says what the next run would read: a legislature profile on file (`data/legislatures/xx.json`), and with
  * --ds whether bill data is on disk and where it came from (LegiScan, or Open States by its `.openstates.json`).
  *
- * Blind check: no roster row at --level, or a topic with no outcome at all in the draft season, gives no verdict
- * (exit 2): a list of 50 states all "not started" is what a wrong topic key or a wrong season looks like.
+ * Blind check: no roster row at --level gives no verdict (exit 2). So does a topic with no outcome at all in the draft
+ * season, unless that season pins a revision the topic's preparation made (then nobody is written yet, and it says so):
+ * a list of 50 states all "not started" is also what a wrong topic key or a wrong season looks like.
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pool } from '../../src/lib/db.js';
+import { MADE_UP_SESSION, sessionNames } from '../../src/lib/legiscan/sessionDoor.js';
 import { draftSeasonId, flag, topicId } from './batch-db.js';
 import { statusOf, type StateCount, type Status } from '../lib/stage5Progress.js';
 
 const BACKEND = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
+
+/** The season asks the topic with a revision no other season uses, made since Season 3 prep began (next_step.py PREP_START). */
+const PREPARED_PIN = `SELECT coalesce(r.approved_at, r.published_at, r.proposed_at) >= '2026-10-01'
+    AND NOT EXISTS (SELECT 1 FROM inform.season_questions o WHERE o.topic_id = q.topic_id AND o.season_id <> q.season_id AND o.topic_revision_id = q.topic_revision_id) AS prepared
+  FROM inform.season_questions q JOIN inform.compass_topic_revisions r ON r.id = q.topic_revision_id
+  WHERE q.topic_id = $1 AND q.season_id = $2`;
 
 let rosterPath = '', level = 'state', ds = '', out = '', batches = '', topic = '';
 
@@ -43,11 +51,14 @@ function readRoster(path: string) {
   return lines.map((l) => l.split('\t')).map((r) => ({ id: r[id], level: r[lv], state: (r[st] || '').toUpperCase(), scope: r[sc] || 'sitting' }));
 }
 
+let names: string[] | undefined;
 function dataOnDisk(st: string): string {
-  if (!ds || !existsSync(ds)) return '';
-  const dirs = readdirSync(ds).filter((d) => d.startsWith(`${st}-`));
+  if (!ds) return '';
+  names ??= sessionNames(ds); // by the list: a session in our storage counts, and nothing is brought back here
+  if (!names.length && !existsSync(ds)) return '';
+  const dirs = names.filter((d) => d.startsWith(`${st}-`));
   if (!dirs.length) return 'none';
-  return dirs.some((d) => existsSync(join(ds, d, '.openstates.json'))) ? `Open States (${dirs.length})` : `LegiScan (${dirs.length})`;
+  return dirs.some((d) => Number(d.slice(3)) >= MADE_UP_SESSION) ? `Open States (${dirs.length})` : `LegiScan (${dirs.length})`;
 }
 
 async function main() {
@@ -60,7 +71,13 @@ async function main() {
   const sid = await draftSeasonId();
   const written = await pool.query<{ politician_id: string; outcome: string }>(
     'SELECT politician_id, outcome FROM inform.topic_research_outcomes WHERE topic_id = $1 AND season_id = $2', [tid, sid]);
-  if (!written.rows.length) { console.error(`progress: NO VERDICT. No outcome for "${topic}" in the draft season: a wrong topic key, or a season that is no longer the draft.`); return 2; }
+  if (!written.rows.length) {
+    // A topic Stage 5 has not written yet (2026-12-22, education-library-books): every state IS "not started". Said only when
+    // the draft season pins a revision its own preparation made; anything else is still the wrong key or season below.
+    const pin = await pool.query<{ prepared: boolean }>(PREPARED_PIN, [tid, sid]);
+    if (!pin.rows[0]?.prepared) { console.error(`progress: NO VERDICT. No outcome for "${topic}" in the draft season, and the draft season pins no prepared revision of it: a wrong topic key, or a season that is no longer the draft.`); return 2; }
+    console.error(`progress: nobody is written for "${topic}" yet. The draft season pins its prepared revision, so every state is "not started".`);
+  }
   const pending = await pool.query<{ politician_id: string }>(
     // a row the verifier sent back for more research also sits at 'pending', with no verified source: it waits for
     // research, not for an approval (Mississippi 2026-11-18: one such row made a finished state read "to approve")

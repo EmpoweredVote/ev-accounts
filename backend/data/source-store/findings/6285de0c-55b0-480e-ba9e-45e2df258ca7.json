@@ -1,0 +1,399 @@
+{
+  "politician_id": "6285de0c-55b0-480e-ba9e-45e2df258ca7",
+  "findings": [
+    {
+      "id": "9ac24e49ae97291f95d2363732e4c9afe5d912aa50db8d1b6af8cd1140c57d2d",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He is a staunch supporter of the Second Amendment and has earned an “A” rating with the NRA.",
+      "note": "on the person's own campaign site",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564",
+          "sha256": "e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564"
+        }
+      }
+    },
+    {
+      "id": "fdf8913dfd51c5c238c783b844c3a7f8f2b97fe6db4163fd1f85377a13eda01e",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "America is a nation built by immigrants, however we must enforce the rule of law. We must continue to secure our borders and oppose any measures that weaken enforcement or prioritize non-citizens over American safety.",
+      "note": "Illegal Immigration section of his campaign site, on securing the borders.",
+      "subjects": [
+        "secure borders",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564",
+          "sha256": "e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564"
+        }
+      }
+    },
+    {
+      "id": "f4bf13a29e463f49ee4a587210022f0f0a14e5dfb450716e7d8d67828c95bd32",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He strongly supports the Save America Act, which ensures only American citizens can vote in our elections",
+      "instrument_id": "US-HR-7296-2026",
+      "note": "Own campaign page. The page has no date; it is the page of the 2026 race, so it is read as words of 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564",
+          "sha256": "e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564"
+        }
+      }
+    },
+    {
+      "id": "5a9f6ce58173b691b8fb48409927a3220fe82d7b0e65447042920bb97ca30cfa",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ryan is pro-life and believes every life is a sacred gift from God.",
+      "note": "Own campaign website as a candidate for Congress in Florida, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564",
+          "sha256": "e06d1f25127fd9b4f7be6aa709f326e5ae5d05dbc411fc51680da7d82d550564"
+        }
+      }
+    },
+    {
+      "id": "7362f7d0ab8c7a01e897355290b495f3d5fc5c53fe9374f77fcf97135a7101da",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/819406-ryan-elijah-says-he-doesnt-think-the-2020-election-was-stolen-reversing-position-he-held-ahead-of-gop-primary/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "I’m with Cory. I do not believe President Biden got more votes than Donald Trump in that race",
+      "note": "Said at a primary debate as a candidate for the U.S. House, asked whether the 2020 election was compromised. The other candidate had just said it was stolen. Quoted by Florida Politics, which says that the candidate later changed what they say.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.860Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174",
+          "sha256": "d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174"
+        }
+      }
+    },
+    {
+      "id": "00ed7047b133ddbb03ce685f830932ad860d782d4a2f13194a35ad4d8dbbd814",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/819406-ryan-elijah-says-he-doesnt-think-the-2020-election-was-stolen-reversing-position-he-held-ahead-of-gop-primary/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "“No,” Elijah said. “And you know what? Here’s the problem, Matt. People would always ask me that and this is what I hear from Floridians. Look forward. That’s been six or seven years ago.",
+      "note": "Answer to the question whether the election was stolen. Television interview with WKMG News 6 after the primary, as the nominee for the U.S. House, later than the debate answer. Quoted by Florida Politics.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.860Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174",
+          "sha256": "d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174"
+        }
+      }
+    },
+    {
+      "id": "1be31350b49b466948fcd7a7d783c015a237937527461e82ad929b5476795d2c",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/819406-ryan-elijah-says-he-doesnt-think-the-2020-election-was-stolen-reversing-position-he-held-ahead-of-gop-primary/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "I mean, Joe Biden was elected President and nobody’s disputing that.",
+      "note": "Same television interview with WKMG News 6 after the primary, later than the debate answer. Quoted by Florida Politics.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.860Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174",
+          "sha256": "d7e20d113590f5266e934df30f08c295324d35b9d1aa04d8344a9550f4832174"
+        }
+      }
+    },
+    {
+      "id": "618c75ccb86b310754b956ab1f7ac34fa4441d3fbb27992dfb4095bbb70cba79",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/issues.html",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Ryan supports solutions that deliver affordable, patient-centered healthcare options. He also believes healthcare costs can be reduced by providing individuals with tax benefits, such as expanded Health Savings Accounts. Additionally, Ryan supports greater transparency in the system, including requirements for clear pricing from hospitals, insurers, and other providers.",
+      "note": "Campaign website, issues page, healthcare section.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "03d401dd2e95d41e6323f71b61d2f50f469e82db4845f43340157d5bad02af57",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/78497/race/31338/election/1464",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ryan Elijah\" Florida Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Ryan Elijah\" Florida Congress abortion position ban weeks exceptions Roe viability: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 4 opened and read, 9 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 6 opened and read, 15 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ryan Elijah\" Florida Congress oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ryan Elijah\" Florida Congress official campaign website issues priorities",
+        "search: \"Ryan Elijah\" Florida Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Ryan Elijah\" Florida Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.localcandidates.org/politicians/ryan-elijah/positions",
+        "https://www.clickorlando.com/news/local/2026/09/08/in-their-own-words-elijah-and-dalton-on-the-issues-facing-floridas-7th-district/",
+        "https://floridianpress.com/2026/06/ryan-elijah-affirms-his-efforts-to-tackle-affordability-and-healthcare-priorities/",
+        "https://floridianpress.com/?p=93186",
+        "https://flvoicenews.com/ryan-elijah-touts-affordability-american-dream-in-florida-congressional-race/",
+        "https://fox35orlando.com/news/congressional-district-7-meet-gop-candidates",
+        "https://www.fox35orlando.com/video/fmc-69ir4xf4byclhmyn",
+        "https://www.localcandidates.org/politicians/ryan-elijah/about",
+        "https://www.clickorlando.com/news/local/2026/09/08/in-their-own-words-elijah-and-dalton-on-the-issues-facing-floridas-7th-district",
+        "https://www.clickorlando.com/voters-guide/2026/07/31/2026-voters-guide-us-house-district-7-republican-primary/",
+        "https://www.clickorlando.com/voters-guide/2026/10/16/2026-voters-guide-us-house-district-7/",
+        "https://www.localcandidates.org/politicians/ryan-elijah",
+        "https://flvoicenews.com/?p=145079",
+        "https://www.ballotready.org/people/ryan-elijah",
+        "https://elijahforcongress.com/issues.html",
+        "https://www.lanacion.com.ar/estados-unidos/florida/el-famoso-periodista-que-quiere-representar-a-florida-en-el-congreso-ya-tiene-el-respaldo-de-trump-nid30042026/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "not reviewed: a story of 2026-11-14 on political.org, the site asks our tools to stay out",
+        "blocked: https://www.clickorlando.com/news/local/2026/09/08/in-their-own-words-elijah-and-dalton-on-the-issues-facing-floridas-7th-district/ In their own words: Elijah and Dalton on the issues facing Florida’s 7th district (the site asks our tools to stay out)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T05:06:37.860Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ryan Elijah\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.127Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Ryan Elijah of Florida Congress said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Ryan Elijah Florida Congress official website issues health care\": finished",
+        "18 pages listed, 10 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:28:46Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

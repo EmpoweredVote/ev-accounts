@@ -1,0 +1,245 @@
+{
+  "politician_id": "17f90f74-b30b-412a-89e6-d2e3c18de9f4",
+  "findings": [
+    {
+      "id": "6875f59df2f1fd88e819abcca317598e0459f620730f991123da6f8a2d031c01",
+      "kind": "own-words",
+      "url": "https://zachdembo.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The government shouldn’t have a say in how and when you start a family or in what women choose to do with their own bodies.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d1669f24097e99456c61fa0165dc1e35070d41309c519c78040b316a0bb33867",
+          "sha256": "d1669f24097e99456c61fa0165dc1e35070d41309c519c78040b316a0bb33867"
+        }
+      }
+    },
+    {
+      "id": "54fb6ca17419d14ba26a6709f44809be7baa60bd2c2e3688f31884356fe56de5",
+      "kind": "own-words",
+      "url": "https://www.wuky.org/wuky-news/2026-07-07/6th-district-congressional-forum-sees-democrat-republican-adopting-different-strategies-on-trump",
+      "date": "2026-07-07",
+      "date_precision": "day",
+      "passage": "The previous administration, their approach to border security at the southern border, I thought was ridiculous. As a veteran and as a prosecutor, I'll tell you this administration's approach to immigration is ridiculous, inhumane, and unconstitutional,",
+      "note": "Said at a forum of the candidates for the U.S. House in Kentucky, as quoted in a news story. The date is the day of the story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b982cdbe2cb40d73e49b83edc2cd6a535e6366d31c25495df4917627cf7330fc",
+          "sha256": "b982cdbe2cb40d73e49b83edc2cd6a535e6366d31c25495df4917627cf7330fc"
+        }
+      }
+    },
+    {
+      "id": "591d394096b9debf5fe0a8d41731b0a32cb39a81f1cc0d82eb694d6188a4052e",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/candidate-conversations-6th-congressional-GONMlE/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "So my big concern with Medicare for all, Renee, is what we're seeing right now in the federal government, which would be if we allowed the federal government to require everyone to be in a government sponsored health care plan. Robert F Kennedy Jr would be in charge of that plan right now. I'm not in favor of that. I'm definitely in favor of a public option.",
+      "note": "PBS candidate forum 2026, asked why he did not raise his hand for Medicare for All.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 17",
+        "fetched_at": "2026-12-29T22:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Zach Dembo\" Kentucky Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 4 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Zach Dembo\" Kentucky Congress campaign website issues abortion life reproductive rights; \"Zach Dembo\" Kentucky Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Zach Dembo\" Kentucky Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 27 pages listed, 10 opened and read, 17 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Zach Dembo\" Kentucky Congress oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Zach Dembo\" Kentucky Congress official campaign website issues priorities",
+        "search: \"Zach Dembo\" Kentucky Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Zach Dembo\" Kentucky Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Zach_Dembo",
+        "https://bluevoterguide.org/es/KY/candidate_Zach_Dembo/676942",
+        "https://www.ballotready.org/people/zach-dembo",
+        "https://votevets.org/candidates/zach-dembo",
+        "https://spectrumlocalnews.com/louisville/news/2026/10/14/zach-dembo",
+        "https://web.sos.ky.gov/CandidateFilings/Default.aspx?cand=11193",
+        "https://web.sos.ky.gov/CandidateFilings/Default.aspx?cand=11407",
+        "https://bluevoterguide.org/district/KY/Kentucky_District_6/34932/631"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.842Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Zach Dembo\" Kentucky Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.212Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.132Z",
+      "by": "source-collector"
+    }
+  ]
+}

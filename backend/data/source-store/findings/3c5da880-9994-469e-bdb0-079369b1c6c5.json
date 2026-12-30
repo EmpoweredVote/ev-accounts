@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "search-ms-2026-11-05",
         "fetched_at": "2026-11-05T22:51:51.706Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/79ecabc9216ce83f91ed7ebbf9de639bf4fa2b6cac0463196b654a6e5904c16b",
+          "sha256": "79ecabc9216ce83f91ed7ebbf9de639bf4fa2b6cac0463196b654a6e5904c16b"
+        }
       }
     },
     {
@@ -274,6 +278,208 @@
           "sha256": "1267ddbf1a17bf1ac7e955f88b3343875d1522d9fb8cfe802b769ceaeef61097"
         }
       }
+    },
+    {
+      "id": "727ead1e973fea625967f086cf5ad8868534277298e7985e0cc38b2ae579f526",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2024-03-27: yea (tally 120–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "c02328d842a37e124f8f99613af19f68ef911eb1053e2180717b6a4edaad5dfa",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS House, Adopt Conference Report, 2024-04-29: yea (tally 119–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "4b54a2aeb84294d37847d37945b257ec7ab503bf6c78ec6b6870d2ea5e697eb3",
+      "kind": "record",
+      "url": "http://billstatus.ls.state.ms.us/documents/2026/pdf/HB/1500-1599/HB1541IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "A person who manufactures, markets, mails, distributes, transports, delivers, sells, lends, gives away [...] any drug or medicine, for causing * * * an abortion that is prohibited in this state",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of House Bill 1541 of 2026",
+      "note": "Sponsor or co-sponsor of House Bill 1541 of 2026, which would ban making or mailing drugs for an illegal abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "acc787957ec742804f7e52c4535cc7ef1cf2ff599ff86e5a141ba20b24d638b0",
+      "kind": "record",
+      "url": "http://billstatus.ls.state.ms.us/documents/2026/pdf/HB/1500-1599/HB1542IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "An adult who, with the intent to conceal an abortion from the parents or guardian of a pregnant, unemancipated minor, either procures an abortion [...] commits the crime of abortion trafficking.",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of House Bill 1542 of 2026",
+      "note": "Sponsor or co-sponsor of House Bill 1542 of 2026, which would make it a crime to help a minor get an abortion and hide it from the parents.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fec00cd2ab0dccf2dd8daa376d997b552fd6d23856eb5e637a862dc7a0bc4f32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0001-0099/HB0002PS.pdf",
+      "date": "2026-01-15",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-2-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS House, Passage as Amended, 2026-01-15: yea (tally 61–59).",
+      "subjects": [
+        "create state-funded accounts that students could use for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f87c1248f2ff0d89dd9842faf8482434b4527a6da19bb31d2d030f3ebeac0bf",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2024-02-28: yea (tally 111–6).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e98ec0b7d1ed4423c5cadaabfca04713f29fccf1a9e88951f0bcf118c013461",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1600-1699/HB1647SG.pdf",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1647-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MS House, Adopt Conference Report, 2024-05-02: yea (tally 118–3).",
+      "subjects": [
+        "let the insurance commissioner set up and run a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc7a99d568a2185c5dca692e82c1d0d3a769c671a5b1928a1bec16679b93bb15",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0600-0699/HB0605PS.pdf",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-605-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS House, Passage as Amended, 2026-02-12: yea (tally 116–0).",
+      "subjects": [
+        "require the insurance commissioner to set up a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -342,6 +548,92 @@
       "found": 0,
       "at": "2026-11-18T03:05:02.239Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Charles Blackwell\" Mississippi state representative asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Charles Blackwell\" Mississippi state representative campaign website issues abortion life reproductive rights; \"Charles Blackwell\" Mississippi state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Charles Blackwell\" Mississippi state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Charles Blackwell Representative Mississippi 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:32:10.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Charles Blackwell\" Mississippi state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Charles Blackwell\" Mississippi state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/75561/race/7057/election/1024 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Charles Blackwell of Mississippi house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Charles Blackwell Mississippi house of representatives official website issues health care\": finished",
+        "10 pages listed, 4 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:04:32Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

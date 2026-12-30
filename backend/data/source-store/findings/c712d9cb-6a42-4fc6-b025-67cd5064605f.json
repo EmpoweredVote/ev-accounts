@@ -385,6 +385,352 @@
           "sha256": "03263adbf19fccbe1f75a6ef7e353bc5224e4faefa8eb58eea546d06af8dbc71"
         }
       }
+    },
+    {
+      "id": "56ea23f6b15263b8659b369741dbf496e9ba50a78cb1e868b17fc3220d77c2a0",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Manning Jr. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Manning Jr. Passed., 2019-05-29: yea (tally 17–11); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "fae5fd744f2ed2058cd828a8a26c27e06b2db4e614c1f1eced158df9dccb7907",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Roblan. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Third reading. Carried by Roblan. Passed., 2019-02-19: yea (tally 23–6); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "56b4c1fae23512d97d4c610cac3f6d4c73567ac9fab90505e4e211b35129a2bf",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Taylor. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading. Carried by Taylor. Passed., 2020-08-10: yea (tally 24–3); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
+    },
+    {
+      "id": "3c0dadd9eaa055079211e87d9e1bf32ce67bca6263c7321f7d60aaaab1c561ba",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB3343",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3343-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3343-2017 (Open States sponsor list): Relating to fossil fuel infrastructure projects..",
+      "subjects": [
+        "Creates a climate test for state permitting agencies to use on new fossil fuel production, transport and storage projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:43:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/OR-HB-3343-2017.introduced.txt",
+          "sha256": "b68449a29782d1eb00d5d9ef5f2e113037c2bf16eddf873c61e62328b3d5350a"
+        }
+      }
+    },
+    {
+      "id": "070b9b8a585f3cebd885833c29c0c877daeaf159d7820542a37638baed662099",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-256-2019 (Open States sponsor list): Relating to ocean resources..",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "585307dc6bca9b3780e2dddf316eedaae78546c60b5679442b9e259744843646",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/pcive/HB%202002%20Steiner%20%206-16-2023.pdf",
+      "date": "2023-06-16",
+      "date_precision": "day",
+      "passage": "This was the first opportunity since the disastrous Dobbs decision for the Oregon Legislature to further codify the protections we had under Roe v. Wade, and we acted to keep our promise to Oregonians to protect their right to an abortion.",
+      "note": "Her letter as Oregon state senator on House Bill 2002 and Roe v. Wade protections.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5a4a62660374ef071e2d60d47b8c91a689321509050f3d357394e69b548e1076",
+          "sha256": "5a4a62660374ef071e2d60d47b8c91a689321509050f3d357394e69b548e1076"
+        }
+      }
+    },
+    {
+      "id": "bf31bfbc9f7a03730bf45e34fc8ed8453136036fe27af870f22893485735d34e",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/pcive/HB%202002%20Steiner%20%206-16-2023.pdf",
+      "date": "2023-06-16",
+      "date_precision": "day",
+      "passage": "Oregon is a pro-choice state and Oregonians should be proud of House Bill 2002.",
+      "note": "Her letter as Oregon state senator on House Bill 2002.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5a4a62660374ef071e2d60d47b8c91a689321509050f3d357394e69b548e1076",
+          "sha256": "5a4a62660374ef071e2d60d47b8c91a689321509050f3d357394e69b548e1076"
+        }
+      }
+    },
+    {
+      "id": "ad89dec6cd7fab4b39241a06083aed0b40ace4539e233d1769a03f49804a3f3a",
+      "kind": "own-words",
+      "url": "https://elizabethfororegon.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "And I’ve held the line against attacks on our most fundamental rights: working to expand access to reproductive healthcare and protecting public education.",
+      "note": "Her campaign site for State Treasurer, describing her State Senate work on reproductive healthcare.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c1ce8a8efc96cf754d964c6d2449e07c0352c8aa04f099cd98feabd8a887a76",
+          "sha256": "9c1ce8a8efc96cf754d964c6d2449e07c0352c8aa04f099cd98feabd8a887a76"
+        }
+      }
+    },
+    {
+      "id": "cb14442900578a62bd0314f742a5806effad26ab38f5e112ded0ff16ab594063",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/pcive/HB%202002%20Steiner%20%206-16-2023.pdf",
+      "date": "2023-06-16",
+      "date_precision": "day",
+      "passage": "I'm writing today to explain my \"yes\" vote on House Bill 2002. As a Chief Sponsor of this critically important bill, it’s important that I state clearly why I supported this bill vigorously.",
+      "note": "Letter as Oregon state senator on her yes vote and chief sponsorship of House Bill 2002 (2023), the Reproductive Health and Access to Care Bill.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5a4a62660374ef071e2d60d47b8c91a689321509050f3d357394e69b548e1076",
+          "sha256": "5a4a62660374ef071e2d60d47b8c91a689321509050f3d357394e69b548e1076"
+        }
+      }
+    },
+    {
+      "id": "b3cabe5b6cea55195b289b115747e43cb67a5d48783fa45fd5d09063b8209796",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1532",
+      "date": "2024-03-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Oregon Senate Bill 1532 (2024), a bill to create a statewide education plan for students who are asylum seekers, refugees or other immigrants",
+      "note": "ACT: voted Yes in the Senate on Oregon Senate Bill 1532 (2024), passed 22 to 8. The text (https://olis.oregonlegislature.gov/liz/2024R1/Downloads/MeasureDocument/SB1532/Enrolled): \"Is an asylum seeker, a refugee or any other immigrant, regardless of status […] shall develop and implement a statewide education plan for plan students\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44fce149d3bc6fcd658e637279b9ae3a9b3e1628a819744d0922745d388e9cad",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/SB1046",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1046-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1046 (2017): Relating to statewide health care coverage; declaring an emergency.",
+      "subjects": [
+        "create a publicly funded health plan for everyone who lives or works in the state, replacing private insurance for the services it covers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5eac7c9fa7cfcfa041a2094b7d548c2df68da9a3a1e4abc1e1c2786ed5d696ab",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2010",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2010-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2010 (2019): Relating to funding to improve access to health care.",
+      "subjects": [
+        "extend and raise a charge on health insurance premiums, and extend a fund paying part of insurers' large claims for people who buy their own"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "188a3b0b0dc90fe0fb4503c0a45f92b694469a3158e944dbef6f8a77427f0471",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1089-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1089 (2023): Relating to the Universal Health Plan Governance Board; and declaring an emergency.",
+      "subjects": [
+        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07372ebe2dd781dc0c509af8e749994a13ba719b32a2704a5058373b35f3f8cd",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SJR33",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SJR-33-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SJR 33 (2023): Proposing amendment to Oregon Constitution relating to an enumeration of equal rights.",
+      "subjects": [
+        "a proposed amendment to end the ban on same-sex marriage in the Oregon constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -413,6 +759,136 @@
       "found": 0,
       "at": "2026-11-21T17:10:00.932Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Elizabeth Steiner\" Oregon \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Elizabeth Steiner Oregon state senator Trump election results January 6 statement",
+        "search results only; no page opened (nothing found about her)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.052Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Elizabeth Steiner Oregon State Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Steiner\" Oregon State Treasurer asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Elizabeth Steiner\" Oregon State Treasurer campaign website issues abortion life reproductive rights; \"Elizabeth Steiner\" Oregon State Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Elizabeth Steiner\" Oregon State Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 12 opened, 4 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Steiner\" Oregon State Treasurer oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Elizabeth Steiner\" Oregon State Treasurer official campaign website issues priorities",
+        "search: \"Elizabeth Steiner\" Oregon State Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Elizabeth Steiner\" Oregon State Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://elizabethfororegon.com/elizabeths-priorities",
+        "https://www.oregon.gov/treasury/news-data/the-ledger/pages/oregon-state-treasurer-elizabeth-steiner-looks-back-on-her-first-year-in-office-and-ahead-to-2026.aspx",
+        "https://www.oregon.gov/treasury/pages/about-treasurer-steiner.aspx",
+        "https://www.oregon.gov/treasury/about-treasury/Pages/default.aspx",
+        "https://ballotpedia.org/Elizabeth_Steiner",
+        "https://ballotpedia.org/Elizabeth_Steiner_Hayward",
+        "https://sos.oregon.gov/blue-book/government/Pages/treasurer-bio.aspx",
+        "https://www.oregon.gov/treasury/Pages/About-Treasurer-Steiner.aspx",
+        "https://opb.org/article/2024/09/24/oregon-state-treasurer-candidate-elizabeth-steiner-on-financial-challenges-the-kicker-and-divestment",
+        "https://stateside.com/sites/default/files/2024-08/Elizabeth%20Steiner_OR_Treasurer.pdf",
+        "https://victoryfund.org/candidate/elizabeth-steiner",
+        "https://www.salemreporter.com/?p=70185",
+        "https://elizabethfororegon.com/",
+        "https://elizabethfororegon.com/news"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Steiner\" Oregon State Treasurer candidate questionnaire library book bans: finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

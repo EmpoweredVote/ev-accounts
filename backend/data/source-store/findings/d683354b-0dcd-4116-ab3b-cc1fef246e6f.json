@@ -1,0 +1,142 @@
+{
+  "politician_id": "d683354b-0dcd-4116-ab3b-cc1fef246e6f",
+  "findings": [
+    {
+      "id": "69f6083fd2383eb4a7eacaf3e792aac598d567e56f98016d6e494dcbc7dfb9c2",
+      "kind": "own-words",
+      "url": "https://keyt.com/news/santa-barbara-s-county/2022/01/06/santa-barbara-county-elections-czar-reflects-on-attack-on-u-s-capitol-one-year-later/",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "I've been hearing about fraud the 20 years I've been managing elections, not seen any fraud whatsoever. You see one or two but, really, there's no fraud. Elections are very secure. Everybody should have confidence that the elections are secure.",
+      "note": "Said as county clerk and registrar of voters, in a story on the 2020 election and January 6, about how the office answers sceptics. The words do not name 2020 or a winner. The runner listened to the video: it calls the election process in the county safe and reliable. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Santa Barbara County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" Joseph Holland OR Bill Brown OR Savrnoch OR supervisors",
+        "search: Santa Barbara County supervisors resolution SAVE America Act voter ID Joseph Holland clerk recorder",
+        "https://keyt.com/news/top-stories/2026/04/21/santa-barbara-county-draws-the-line-supervisors-advance-ice-limits-and-voter-protections/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joseph Holland\" Santa Barbara County California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Joseph Holland\" Santa Barbara County California guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://keyt.com/news/santa-barbara-s-county/2022/01/06/santa-barbara-county-elections-czar-reflects-on-attack-on-u-s-capitol-one-year-later/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.098Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Joseph Holland\" Santa Barbara County Clerk California campaign website issues abortion life reproductive rights; \"Joseph Holland\" Santa Barbara County Clerk California candidate questionnaire voter guide answers abortion exceptions weeks; \"Joseph Holland\" Santa Barbara County Clerk California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 6 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Joseph Holland\" Santa Barbara County California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Joseph Holland\" Santa Barbara County California candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Joseph E. Holland Santa Barbara County California clerk candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 9 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:41:44Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-01T22:34:45.260Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604",
+          "sha256": "c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604"
+        }
       }
     },
     {
@@ -40,7 +44,175 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-01T22:34:45.260Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604",
+          "sha256": "c07642c0ceb452ff4774c07ac1c5432255b634a4df06a8b4354bdd86a286d604"
+        }
+      }
+    },
+    {
+      "id": "37a0341346e86be2c1d09ac4a33a3a0457f8add87ebc1d6fed7eba107dacf754",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2026/07/23/politics/elections/maine-election-governor-hannah-pingree-planned-parenthood-endorsement/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I have lived it. I saw people who had nowhere else to go walk in and get treated like they mattered. I saw patients access critical preventative care screenings that literally saved their lives, and that’s why this fight is personal to me. It always has been, and right now it could not be more urgent,",
+      "note": "Her statement on Planned Parenthood's endorsement of her for governor; speaks of Planned Parenthood care, does not name a point in pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c54c3486c60c8a3095bd4635786621b9aa4bf2c10eb4b4510d0f25bd7db34526",
+          "sha256": "c54c3486c60c8a3095bd4635786621b9aa4bf2c10eb4b4510d0f25bd7db34526"
+        }
+      }
+    },
+    {
+      "id": "3df51f6eb2a69d09c9248b811014deff06ccd64653156db3f2fd82be8eab7341",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/accomplishments/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a legislator, Hannah cosponsored early ranked choice voting legislation, helping lay the groundwork for the system we use today.",
+      "note": "Campaign website as a candidate for governor, on earlier work in the state House. The bill is not named. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a9cbb5d4e9eec81f37e0f9b3c0326679ab6c9305b750842708ddada5068d44a3",
+          "sha256": "a9cbb5d4e9eec81f37e0f9b3c0326679ab6c9305b750842708ddada5068d44a3"
+        }
+      }
+    },
+    {
+      "id": "30fe4fe900a874030164e9c1cd94bd36633bccd73d1d646a4cea500724e79098",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/housing-plan/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Prioritize eviction prevention programs for seniors, families with children and other vulnerable populations to help more households avoid instability and homelessness. Build on the successful launch of the Home for Good program to house the chronically homeless with wrap-around support by fully implementing the program. End veteran homelessness in her first year in office.",
+      "note": "Hannah Pingree, candidate for governor; housing plan on the candidate's own campaign site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3f32b3a895991bca53142aed139b613050d29255deb19195016585b68e9abee9",
+          "sha256": "3f32b3a895991bca53142aed139b613050d29255deb19195016585b68e9abee9"
+        }
+      }
+    },
+    {
+      "id": "fe1f27102cbaf03ebf0cf84ad16660cc96ac6284332ffa5065ce2dfe2a810c2a",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/housing-plan/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Expand permanent housing solutions for Maine’s most vulnerable residents and invest in efforts to help households avoid evictions.",
+      "note": "Hannah Pingree, candidate for governor; summary in the housing plan on the candidate's own campaign site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3f32b3a895991bca53142aed139b613050d29255deb19195016585b68e9abee9",
+          "sha256": "3f32b3a895991bca53142aed139b613050d29255deb19195016585b68e9abee9"
+        }
+      }
+    },
+    {
+      "id": "7210033967dec25cddd63935757ee21667b7d04451d04a91318c6e98c57c281f",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/housing-plan/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Address homelessness among Maine children and their families through expanded supports to schools and family housing programs. Implement regional homelessness hubs, in partnership with municipal and regional governments and non-profit providers, to reduce homelessness in every county of the state in ways that meet diverse geographic needs.",
+      "note": "Hannah Pingree, candidate for governor; housing plan on the candidate's own campaign site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3f32b3a895991bca53142aed139b613050d29255deb19195016585b68e9abee9",
+          "sha256": "3f32b3a895991bca53142aed139b613050d29255deb19195016585b68e9abee9"
+        }
+      }
+    },
+    {
+      "id": "f4ea067add1a34d168fa6d26d2f39e637062350ecd5fa52aaf88f2338575b2c8",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/gubernatorial-candidate-debate-5nbyxo/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to work on a more regional level to prevent the homelessness crisis.",
+      "note": "Televised debate as a candidate for governor, from the transcript.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d5dc48c81c734f313d0863123a5f2b818207dabf0d32739fc594d4162750510d",
+          "sha256": "d5dc48c81c734f313d0863123a5f2b818207dabf0d32739fc594d4162750510d"
+        }
+      }
+    },
+    {
+      "id": "16f5feab88c559eb04b1ed6f046a4b1db75e0aa66083dcd64b366d252a490b72",
+      "kind": "own-words",
+      "url": "https://hannahforgovernor.com/maine-cant-wait-for-washington-to-fix-our-health-care-crisis/",
+      "date": "2025-12-19",
+      "date_precision": "day",
+      "passage": "And that is why as governor, I am committed to establishing a public health insurance option for Maine.",
+      "note": "Column by the candidate in Bangor Daily News, on a state public option.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -68,6 +240,181 @@
       ],
       "found": 2,
       "at": "2026-12-01T22:34:45.260Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine governor oil gas drilling permits statement: finished",
+        "search 2 \"Hannah Pingree\" offshore drilling fracking governor said: finished",
+        "2 pages listed, 1 opened, 1 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine candidate for governor abortion position ban weeks exceptions Roe viability: finished; 4 pages listed, 2 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 13 opened and read, 11 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Hannah Pingree\" Maine Governor official campaign website issues priorities",
+        "search: \"Hannah Pingree\" Maine Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Hannah Pingree\" Maine Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.dailysignal.com/2026/07/15/democrats-search-new-nominee-maine/",
+        "https://hannahforgovernor.com/affordability/",
+        "https://hannahforgovernor.com/climate/",
+        "https://www.pressherald.com/voter-guide/?p=1279",
+        "https://www.bangordailynews.com/2026/11/10/news/maine-election-2026-hannah-pingree-budget-gap/",
+        "https://www.bangordailynews.com/2026/10/02/opinion/maine-candidates-for-governor-answer-your-questions-joam40zk0w/",
+        "https://www.yahoo.com/news/articles/elected-hannah-pingree-pledges-100m-201657010.html",
+        "https://bangordailynews.com/2025/06/10/politics/elections/hannah-pingree-enters-maine-gubernatorial-race-2025-joam40zk0w/",
+        "https://www.pressherald.com/2026/05/31/compassionate-pragmatic-pingree-the-right-choice-for-governor-letter/",
+        "https://usmfreepress.org/1039/news/voting-rights-forum-and-november-election/",
+        "https://observer-me.com/?p=55192",
+        "https://ballotpedia.org/Hannah_Pingree",
+        "https://www.yahoo.com/news/hannah-pingree-announces-run-maine-163700591.html",
+        "https://hannahforgovernor.com/",
+        "https://hannahforgovernor.com/meet-hannah-pingree/",
+        "https://hannahforgovernor.com/housing-plan/",
+        "https://hannahforgovernor.com/your-vote-2026-maine-calling-candidate-interview-hannah-pingree-democrat-for-governor/",
+        "https://hannahforgovernor.com/hannah-pingree-casts-early-ballot-on-north-haven-as-campaign-enters-final-week-with-commanding-lead/",
+        "https://hannahforgovernor.com/hannah-pingree-issues-statement-on-the-anniversary-of-the-lewiston-tragedy/",
+        "https://hannahforgovernor.com/hannah-in-the-news/",
+        "https://hannahforgovernor.com/media/",
+        "https://hannahforgovernor.com/hannah-pingree-reserves-1-8-million-in-tv-advertising-for-general-election/",
+        "https://hannahforgovernor.com/letter-why-hannah-pingree-has-my-vote/",
+        "https://hannahforgovernor.com/letter-hannah-pingree-gets-our-vote-as-maines-next-governor/",
+        "https://hannahforgovernor.com/hannah-pingree-attends-long-list-of-events-on-saturday-in-last-push-before-election-day/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://www.pressherald.com/voter-guide/?p=1279 Hannah Marie Pingree (the site asks our tools to stay out)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://www.newsfromthestates.com/article/pingree-bellows-and-jackson-band-together-ranked-choice-pitch-voters Pingree, Bellows and Jackson band together with ranked-choice pitch to voters (the site refused our request)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject",
+        "blocked: https://www.yahoo.com/news/articles/elected-hannah-pingree-pledges-100m-201657010.html If elected, Hannah Pingree pledges $100M annual investment in plan to address housing crisis (the site asks our tools to stay out)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.115Z",
       "by": "source-collector"
     }
   ]

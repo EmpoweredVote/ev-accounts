@@ -1,0 +1,193 @@
+{
+  "politician_id": "3d3eac96-2160-4afc-8c12-826351cc7b4f",
+  "findings": [
+    {
+      "id": "6392b58cb5d91677a8433cefbbdab7af3604d0e8e9879108285ea301b68781c3",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/20667",
+      "date": "2006-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1215-2006",
+      "act": "nay",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD Senate, final passage, 2006-02-22: nay (tally 23–12); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2eef81c196a448f6f624b42031b2dffe718930df26ef6ad1de2e8bf5670cebe2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/20013",
+      "date": "2005-02-28",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1249-2005",
+      "act": "nay",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD Senate, final passage, 2005-02-28: nay (tally 25–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a83417cb9fd4b45080e539343f461aa0f4de9f761524d595eb954fd418d65f5",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/20013",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "SD-HB-1249-2005",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of SD-HB-1249-2005. What the bill does: It bans abortion at any stage once the U.S. Supreme Court lets states do so, and the only exception is to preserve the life of the pregnant woman. It has no exception for rape or incest.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Brown County South Dakota \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commission auditor sheriff",
+        "search: Lynn Heupel Brown County auditor citizenship voter registration Aberdeen"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Duane Sutton\" Brown County South Dakota asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Duane Sutton\" Brown County South Dakota guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Duane Sutton\" Brown County County Commissioner South Dakota campaign website issues abortion life reproductive rights; \"Duane Sutton\" Brown County County Commissioner South Dakota candidate questionnaire voter guide answers abortion exceptions weeks; \"Duane Sutton\" Brown County County Commissioner South Dakota abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Duane Sutton County Commissioner Brown County South Dakota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 2 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:52:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Duane Sutton\" Brown County South Dakota oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Duane Sutton\" Brown County South Dakota candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Duane Sutton Brown County South Dakota county commissioner candidate questionnaire health care insurance\": finished",
+        "14 pages listed, 7 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:32:57Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

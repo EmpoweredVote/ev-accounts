@@ -34,6 +34,9 @@
  *     saved only after the run ends cleanly (not in a JOB_HEALTH_STALE_OVERRIDE_MINUTES test run), so a run whose
  *     email failed re-reports the same reads next day.
  *
+ *   - New officeholders with an empty profile (rule (m), 2026-12-22): Mondays only, one summary line for people who took
+ *     office 7 to 60 days ago and still have no photo or contact details (src/lib/officeholderProfiles.ts).
+ *
  * Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep RENDER_PROOFS in
  * step with it.
  */
@@ -41,6 +44,7 @@ import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
 import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
 import { probeResendKey } from './resendKeyCheck.js';
+import { daysBefore, loadFollowUps, PROFILE_GRACE_DAYS, PROFILE_WINDOW_DAYS, profileGapSummary, readNewOfficeholders } from './officeholderProfiles.js';
 import { READ_VOLUME_MAX_LINES, readVolumeLogLines, readVolumeProblems, runReadVolumeCheck, saveReported, saveSnapshot } from './readVolume.js';
 import {
   evaluate,
@@ -247,20 +251,28 @@ export const FEC_COVERAGE_SQL = `
 `;
 
 /**
- * The treasury assert jobs and the table each one asserts on (every one reads only that table's newest row). The assert reads only the newest row; when a person fixes the
+ * The assert jobs and the table each one asserts on (every one reads only that table's newest row). The assert reads only the newest row; when a person fixes the
  * cause and re-runs the check by hand, a passing row lands there, but cron.job_run_details still holds the failed
  * assert until next week. A passing newest row newer than the failure clears it (2026-12-14: both asserts failed early
- * morning, both were fixed that afternoon, and the alert ran on). Small tables (one row a week plus hand runs).
+ * morning, both were fixed that afternoon, and the alert ran on). Small tables (one row a day at most, plus hand runs).
  * Read the newest row in the same order the assert functions do (ran_at, then id): two runs in one transaction share
  * now(), and ran_at alone can pick the older, passing row.
  */
-const ASSERT_RESULT_TABLES: Record<string, string> = {
+export const ASSERT_RESULT_TABLES: Record<string, string> = {
   'anon-execute-sweep-assert': 'treasury.anon_execute_runs',
+  'ev-designation-sweep-assert': 'essentials.office_designation_sweeps',
   'frozen-invariant-assert': 'treasury.frozen_invariant_runs',
   'out-of-period-assert': 'treasury.out_of_period_runs',
   'transaction-tree-assert': 'treasury.transaction_tree_runs',
   'zero-baseline-tie-assert': 'treasury.zero_baseline_tie_runs',
 };
+
+/**
+ * pg_cron jobs that raise to say work is owed, not that something broke. Each raise is reported for its 24 hours and
+ * then dropped: "the latest run failed and none has passed since" would repeat a weekly reminder in every daily email.
+ * ev-designation-review-weekly raises when a rotating Mayor or Vice Mayor title has lapsed with no successor recorded.
+ */
+const REMINDER_JOBS = new Set(['ev-designation-review-weekly']);
 
 /** The pg_cron rows rule (a)/(b) reads, with the latest-run and fixed-by-hand facts filled in. Reads only. */
 export async function readPgCron(): Promise<PgCronRow[]> {
@@ -271,6 +283,7 @@ export async function readPgCron(): Promise<PgCronRow[]> {
     `SELECT jobname, last_start, newest_fail_at, newest_fail_message FROM ops.pg_cron_health(interval '35 days')`)).rows;
   const latestByName = new Map(latest.map((r) => [r.jobname, r]));
   for (const j of pgCron) {
+    if (REMINDER_JOBS.has(j.jobname)) continue;
     const l = latestByName.get(j.jobname);
     j.latest_run_failed = !!(l?.newest_fail_at && l.last_start && l.newest_fail_at.getTime() >= l.last_start.getTime());
     j.latest_fail_message = j.latest_run_failed ? l!.newest_fail_message : null;
@@ -348,6 +361,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     states: Number(r.metrics.states ?? 0),
     loaded: Number(r.metrics.loaded ?? 0),
     failedStates: Array.isArray(r.metrics.failed_states) ? (r.metrics.failed_states as string[]) : [],
+    datasetRefusals: Array.isArray(r.metrics.dataset_refusals) ? (r.metrics.dataset_refusals as string[]) : [],
   }));
 
   // Rule (j): the two newest member-ids runs, through the same index.
@@ -409,7 +423,21 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     }
   };
 
+  // Rule (m): Mondays (UTC) only, and never in a TEST run. A failed read is reported as a problem, never skipped.
+  const profileProblems: Problem[] = [];
+  if (now.getUTCDay() === 1 && staleOverrideMinutes === undefined) {
+    try {
+      const people = await readNewOfficeholders(pool, daysBefore(now, PROFILE_WINDOW_DAYS), daysBefore(now, PROFILE_GRACE_DAYS));
+      const what = profileGapSummary(people, loadFollowUps(), daysBefore(now, 0));
+      console.info(`[job-health] officeholder profiles: ${people.length} new officeholder(s) checked`);
+      if (what) profileProblems.push({ job: 'officeholder-profiles', what, since: null });
+    } catch (err) {
+      profileProblems.push({ job: 'officeholder-profiles', what: `the check could not run: ${(err as Error).message}`, since: null });
+    }
+  }
+
   const problems = [
+    ...profileProblems,
     ...evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveGaps, archiveHeld, archiveCheckError, staleOverrideMinutes }),
     ...readVolumeProblems(
       readVolume ? { result: readVolume.result, classified: readVolume.classified, texts: readVolume.texts } : { error: readVolumeError },

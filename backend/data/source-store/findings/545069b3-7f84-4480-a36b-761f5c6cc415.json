@@ -318,7 +318,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-04T00:00:27.425Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1005bf4d8a15e3745b59eb3e172a84aae7c4e2a716f960315022d5c4247021c4",
+          "sha256": "1005bf4d8a15e3745b59eb3e172a84aae7c4e2a716f960315022d5c4247021c4"
+        }
       }
     },
     {
@@ -339,7 +343,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-04T00:00:27.425Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1005bf4d8a15e3745b59eb3e172a84aae7c4e2a716f960315022d5c4247021c4",
+          "sha256": "1005bf4d8a15e3745b59eb3e172a84aae7c4e2a716f960315022d5c4247021c4"
+        }
       }
     },
     {
@@ -472,6 +480,283 @@
         "fetched_at": "2026-12-04T00:00:27.425Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7c124b168b1d232f3f39ac86ebe0822911e85d8ada93cc56b878b579b11e871f",
+      "kind": "record",
+      "url": "https://wendyrogers.org/update-204-legislators-from-multiple-states-write-a-letter-calling-for-a-50-state-audit/",
+      "date": "2021-11",
+      "date_precision": "month",
+      "passage": "If it is shown that either Joe Biden would receive fewer than 270 tallied electoral votes, or Donald Trump would receive more than 270 electoral votes, then we call for the US House of Representatives to convene and vote per the US Constitution by means of one vote per state to decide the rightful winner of the election in accordance with the constitutional process of choosing electors.",
+      "act": "signed",
+      "motion": "Signed: Letter from State Legislators to the American People Reference the 2020 Election",
+      "note": "Letter of state legislators to the American people. This later copy of the signer list, with 204 names, adds this signer. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d2e8e137cad3213b85e7d10da71e359c2804df82360efc7e07e256ac0902ffa7",
+          "sha256": "d2e8e137cad3213b85e7d10da71e359c2804df82360efc7e07e256ac0902ffa7"
+        }
+      }
+    },
+    {
+      "id": "740e672e2ad1dccf177709fe415a6957cf54526c5b39bed214bd03fa513ab035",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-westrom-responds-to-the-passage-of-the-democrats-extreme-abortion-bill/",
+      "date": "2023-01-29",
+      "date_precision": "day",
+      "passage": "It is a devastating time for Minnesotans. The Democrats’ extreme, up-until-the-moment-of-birth abortion legislation passed out of the Senate, putting our state on par with just seven radical countries in the world. From the numerous emails I have received from constituents, it is evident that this is not what the majority of Minnesotans want. I stand committed to fighting for life and pushing back against the Democrats’ ongoing, extremist abortion agenda.",
+      "note": "Statement on Senate passage of the 2023 state abortion bill (HF 1), Jan 28, 2023.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9ac04538856860118545e405aba6c58f163390e0e10120df44f864c13582c5a2",
+          "sha256": "9ac04538856860118545e405aba6c58f163390e0e10120df44f864c13582c5a2"
+        }
+      }
+    },
+    {
+      "id": "c6ca852e3a85d3055c67fbb16b0e6ceb53cfd5c7453e4fc9330c03894c3e1445",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-westrom-reacts-to-minnesota-senates-blue-dog-caucus/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This includes supporting out-of-the-mainstream abortion policies–with up-to-the-moment-of-birth abortions of babies",
+      "note": "Statement on a Senate caucus of other members and their votes on abortion policy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fc8a056369d28c8bca8b86ed0f419d1aafaf9238a98612a3361d3ac434be237a",
+          "sha256": "fc8a056369d28c8bca8b86ed0f419d1aafaf9238a98612a3361d3ac434be237a"
+        }
+      }
+    },
+    {
+      "id": "f3dd0fbeb4847f07ca67a563890d3ede767b97e67f39fed0735b5f1be6196801",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=house&f=HF1&ssn=0&y=2023",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, Final passage, 2023-01-27: nay (tally 34–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "5e5cfcd4687eca5e5510314c22bc95321c816d41a57944514707f7d6d5825c02",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/87/2011/0/HF/936/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MN-HF-936-2011",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MN-HF-936-2011. What the bill does: It bans abortion from 20 weeks after fertilization, with an exception for the life or serious health risks of the woman.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+        "fetched_at": "2026-12-26T23:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "39819b0de5f958dacce8fd28cf3ea5437f551ba1fb782d8198cc9d5c3c307feb",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/torrey-westrom-460dc47c-87bd-4b69-bf24-6754e267d61a",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must pass resolutions in the Minnesota Legislature to ‘memorialize’ Congress and the President to immediately re-start the construction on the Keystone Pipeline and open up more drilling permits in the US, to get America back on track to energy independence.",
+      "note": "Candidate position on BallotReady, as state senator, on drilling permits and a pipeline.",
+      "subjects": [
+        "drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 31",
+        "fetched_at": "2026-12-27T20:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3a665abb3106ef1f6c92e9f22747d024c96960c5fb696b052246e6c5f30f9689",
+          "sha256": "3a665abb3106ef1f6c92e9f22747d024c96960c5fb696b052246e6c5f30f9689"
+        }
+      }
+    },
+    {
+      "id": "70fde3e0f5443bcf28d73b3de51e92476dab1e5bb2d6d6b9062ebc6871e37432",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "nay",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: nay (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be851eed3c9e92b00727053211f70755ad28ba0e1b6f4bff634383e9ce1ac654",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-15",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "yea",
+      "motion": "Senate Passage of the bill, as amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN Senate, Senate Passage of the bill, as amended, 2017-03-15: yea (tally 37–29).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "409896deb763a47ac2e98c4d5c2a0f4ca18aaa906fd1e34ab706f59bf907e307",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=SF1308&SessionKey=235",
+      "date": "2011-05-21",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-1308-2011",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2011-05-21: yea (tally 70–62).",
+      "subjects": [
+        "an amendment to the Minnesota constitution to recognize only marriage between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4d1304268ed08fa2df8ee00ccfc0b2180a7e43b84cd281e5f161569865d6236",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF0006&SessionKey=226",
+      "date": "2005-03-31",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-6-2005",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2005-03-31: yea (tally 77–56).",
+      "subjects": [
+        "an amendment to the Minnesota constitution to recognize only marriage between one man and one woman and to bar any legal equivalent, such as"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -531,6 +816,81 @@
       "found": 8,
       "at": "2026-12-04T00:00:27.425Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Torrey Westrom\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://wendyrogers.org/update-204-legislators-from-multiple-states-write-a-letter-calling-for-a-50-state-audit/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Torrey Westrom\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Torrey Westrom\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Torrey Westrom\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Torrey Westrom\" Minnesota state senator oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/22530/race/12091/election/981"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Torrey Westrom\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 0 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/22530/race/34319/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22530/race/12091/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22530/race/12091/election/801 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22530/race/12091/election/689 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22530/race/2069/election/242 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/22530/race/2069/election/314 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -369,6 +369,795 @@
           "sha256": "fa1ff70ba178164165b54edc4d889da9c2c6179318956c59d78b3700d1c443f4"
         }
       }
+    },
+    {
+      "id": "1d32c76fc177d2cfc90d83a4cf938a1824a80f82336ba9dc2709b24c0405bb5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-27",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-27): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
+    },
+    {
+      "id": "5787350267a07ae2e1809300cceb497768b5b1d06d02fc36a04028ecc654b5b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5672",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5672-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-23",
+      "note": "co sponsor of US-HR-5672-2023 (cosponsor 2023-09-23): HR 5672 (118th Congress): Bipartisan Keep America Open Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5672ih.xml",
+          "sha256": "8318973ec6f2e614282eca2bf5fdbb248d94956862ffc0246aa3c2b72b59f20b"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bbcaec522bbbfc0566cf3393bcbf1f3f23ed469d0f4819c1b30af4f9199f48e7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2881",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2881-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2881-2025 (cosponsor 2025-04-10): HR 2881 (119th Congress): COAST Anti-Drilling Act of 2025.",
+      "subjects": [
+        "Permanently bans oil and gas leases and other drilling authorizations in four offshore planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2881-2025.introduced.txt",
+          "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
+        }
+      }
+    },
+    {
+      "id": "45e75666690b114022a3b6358facbc8e8f66c9e56eedec169838e07bc9b2da44",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-21-2023 (cosponsor 2023-01-09): HR 21 (118th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "5219666ea99fca0047f2af3d3e0d847f3ae3fc1bce3f6a988d3241e41f192037",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1320",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1320-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-1320-2023 (cosponsor 2023-03-01): HR 1320 (118th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1320-2023.introduced.txt",
+          "sha256": "8a521e3ddafbb6f5edc3f9152d1e7ba8e4e3de040378bd74a937c503abd8c471"
+        }
+      }
+    },
+    {
+      "id": "8bf0130e3864c99f49ce4e26ffcc6367203b035c8935064b910d64b847b1f2b1",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-secure-border-act-2023-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Today the House passed the single strongest border security bill in our history. This legislation takes on the drug traffickers, human smugglers, those on the terror watch list, and any criminals who wish to do our communities harm.",
+      "note": "Statement in his name praising House passage of H.R. 2. The release text describes the bill as fixing the asylum system, reinstating Remain in Mexico, adding Border Patrol agents and resuming the border wall; his quoted words stress border security and drugs, and support legal immigration.",
+      "subjects": [
+        "Secure the Border Act H.R. 2",
+        "waiting in Mexico",
+        "asylum system overhaul",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4c5b03fcc101ce38db9c24a5394798c2d1d2b49a4432b41b96a5b864dade316",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-secure-border-act-2023-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "With this legislation, America will continue to shine bright for those across the world who seek the American Dream, while still supporting a robust system of legal immigration that upholds and respects the rule of law.",
+      "note": "Same statement: says the bill keeps America open to those seeking to come through a legal immigration system.",
+      "subjects": [
+        "legal immigration",
+        "Secure the Border Act H.R. 2"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee7f067906f0aeb3aa523ca9736d7cd0a5de44e6dccabde27bcbeb2c444e6157",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Border security is national security, and our approach to combating illegal immigration must be comprehensive and include permanently securing our border, enforcing the rule of law, and ensuring law enforcement has the resources they need to carry out their duties.",
+      "note": "Issue page on his official site. It does not mention asylum; it calls for securing the border and enforcing the law. Page is undated, so the year is the date fetched.",
+      "subjects": [
+        "border security general",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d19362e8dc1a588372410cf52a208e6f7f2bfa24e083e6e10ee429cf6ff263d4",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-statement-plan-place-illegal-migrants-hunterdon-county-facility",
+      "date": "2024-01-19",
+      "date_precision": "day",
+      "passage": "We cannot ignore the consequences of allowing millions of unvetted illegal migrants to enter our country.",
+      "note": "Statement opposing a state plan to house migrants at a Hunterdon County facility; blames federal border policy. Not about asylum terms.",
+      "subjects": [
+        "border security general",
+        "illegal migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90a09cdf1b48e872e0f8f7c4f6b7e5f6c64be8a384af65eddba957803f0cc199",
+      "kind": "own-words",
+      "url": "https://www.insidernj.com/kean-border/",
+      "date": "2022-01-19",
+      "date_precision": "day",
+      "passage": "From day one of his presidency, Presiden Biden has made it clear that protecting our borders is not a  priority for him or his administration and congressional Democrats are encouraging this approach",
+      "note": "News story (Insider NJ) quoting his campaign release after a visit to the southern border; he was then a House candidate. About border security generally, not asylum.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f74c0151ab02cbecde46bf0417ddde27b1788a0c7654cba5cb219a28471cea13",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-strategic-production-response-act",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "passage": "Promoting American energy production means unleashing the vast potential of our domestic resources in a safe and efficient manner. Draining America’s Strategic Petroleum Reserve for political purposes is not part of that strategy. This bill provides a vital plan to making energy more affordable and reliable for Americans by preserving the Strategic Petroleum Reserve during non-emergency situations. This legislation also included important language to protect the New Jersey coast from offshore drilling. This is a big step forward towards America’s energy independence.",
+      "note": "Statement on H.R. 21, which requires a plan to increase oil and gas leasing on federal lands before any Strategic Petroleum Reserve release. He backs more domestic production and notes the bill's language keeping the New Jersey coast closed to offshore drilling.",
+      "subjects": [
+        "more federal oil and gas leasing",
+        "more domestic oil and gas production",
+        "keep New Jersey coast closed to offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:01.514Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3b0e172f50b4e36ec7e837883ec7bac77b97e501cdf9963585edb066bc5726b6",
+          "sha256": "3b0e172f50b4e36ec7e837883ec7bac77b97e501cdf9963585edb066bc5726b6"
+        }
+      }
+    },
+    {
+      "id": "655336a5abe65411b728c6e022ceb33b821ac969fde12be89463e278b7329b33",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-lower-energy-costs-act",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "Clean and efficient American energy does not have to be unaffordable for American families. Building an economy that promotes, not crushes domestic energy production will make our country more affordable and independent of foreign adversaries such as China and Iran. An America that is energy dominant is a win for New Jersey families and this bipartisan bill puts our country on a fast track to get us there.",
+      "note": "Statement on House passage of H.R. 1, Lower Energy Costs Act, which the release says increases domestic energy production, reforms permitting and streamlines energy infrastructure and exports. He supports more domestic energy production.",
+      "subjects": [
+        "more domestic oil and gas production",
+        "faster permitting",
+        "pipelines and exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:01.514Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e6a44d49196dc2fa445ee9abd2bc4d1e7507f5322c853bb356a67c24da69238a",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/issues/energy-and-environment",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "America possesses a wealth of domestic energy sources, and yet hardworking Americans, New Jerseyans in particular, continue to struggle with unprecedented energy costs. High energy prices slow economic growth and increase inflation. That is why I support an “all-the-above” energy policy to boost domestic energy production so that Americans have affordable, reliable, diverse energy supply.",
+      "note": "Issue page on his official site (undated, current when read). He supports an all-of-the-above policy to boost domestic energy production; it does not name drilling or mining directly.",
+      "subjects": [
+        "all of the above energy",
+        "more domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:01.514Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "592a2f6f32fb9c47a95582ab4e20257ef1b2135eac00159183a1090377020732",
+      "kind": "record",
+      "url": "https://insidernj.com/press-release/tom-kean-jr-scrubs-anti-choice-content-from-website",
+      "date": "2022-09",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "as state senator voted no in January 2022 on a bill codifying Roe in New Jersey, per a press release.",
+      "note": "as state senator voted no in January 2022 on a bill codifying Roe in New Jersey, per a press release. The page says: On his last day in New Jersey’s State Senate this January, Kean Jr. voted against a bill codifying the protections of Roe vs. Wade for women in New Jersey.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f0340749f85c84c2e18658042088b2b6e2db065fc63cc01a758c64a100e2bff",
+      "kind": "own-words",
+      "url": "https://www.insidernj.com/tom-kean-jr-abortion-question/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "Those include life and (the) physical and mental health of the mother and the baby, rape and incest for example ...",
+      "note": "Spoken at the same forum, naming the restrictions he supports.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3e66ab0827cb47a810ad93d6ae4e5d924b976fe76561f0a07fa8e06858687be6",
+          "sha256": "3e66ab0827cb47a810ad93d6ae4e5d924b976fe76561f0a07fa8e06858687be6"
+        }
+      }
+    },
+    {
+      "id": "11b46eaae2acb18effda15ca2b85494a77506074a720c04ba75ebbafb16cc0c8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6501",
+      "date": "2025-12-09",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6501-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6501 (2025): Bipartisan Health Insurance Affordability Act",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums, with changes"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1185444e4498972002b85c688cbbd18b971b78a72ce1860d152a29fcbfa1d6c2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5145",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5145-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 5145 (2025): Bipartisan Premium Tax Credit Extension Act",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84342662ae10368f6d35fb03ee6c178c5ec0e473f2cd8fd655566d6c63127ad9",
+      "kind": "record",
+      "url": "https://kean.house.gov/sites/evo-subsites/kean.house.gov/files/evo-media-document/letter-to-speaker-johnson-on-healthcare-priorities-final.pdf",
+      "date": "2025-10-21",
+      "date_precision": "day",
+      "passage": "Allowing these tax credits to lapse without a clear path forward would risk real harm to those we represent. Nevertheless, we must chart a conservative path that protects working families in our districts across the country who rely on these credits. Let us be clear: significant reforms are needed to make these credits more fiscally responsible and ensure they are going to the Americans who need them most.",
+      "act": "signed",
+      "motion": "Letter of 13 members of the House to the Speaker on the enhanced premium tax credits",
+      "note": "Signed as a member of the House, one of 13. \"These credits\" are the larger tax credits that help people pay for health insurance under the Affordable Care Act, due to end on 2025-12-31. The letter asks to act on them, with changes that cost less and aim them at those most in need.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/48cfedd593425283e93aece40c615d3378a5244cbd9eb001be07aba148e66adc",
+          "sha256": "48cfedd593425283e93aece40c615d3378a5244cbd9eb001be07aba148e66adc"
+        }
+      }
+    },
+    {
+      "id": "86cfab0d0802f7cf8fc0c7c03d26a57da66b37517a7c266aa2d32996e9e97b65",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9462",
+      "date": "2024-09-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9462-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 9462 (2024): Educational Choice for Children Act of 2024",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7e8fe093f434f2927a3db2bbb255a30eb2cdece00e3f8e191c628106218025a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/531",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-531-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 531 (2023): Educational Choice for Children Act",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0ce958e4373f7dff15d0149561a58b6ff805314eaf97740414db71a76283348a",
+      "kind": "own-words",
+      "url": "https://dccc.org/wp-content/uploads/2022/05/220309-Tom-Kean-Jr-NJ-07-Research-Book-ONLINE-FINAL.pdf",
+      "date": "2006-10-25",
+      "date_precision": "day",
+      "passage": "I still believe that marriage is and should be between one man and one woman and I would support an amendment to the state constitution reaffirming that definition",
+      "note": "Supports state constitutional amendment",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 39",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -396,6 +1185,95 @@
       "found": 0,
       "at": "2026-12-03T00:25:44.453Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum system overhaul",
+        "waiting in Mexico",
+        "Title 42 ending",
+        "border wall and agents",
+        "illegal migrants and border security",
+        "legal immigration"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file, nothing on the subject",
+        "search 1 (\"Thomas Kean Jr.\" asylum): returned his Jan 2024 press release on a migrant housing plan, plus unrelated pages about a hospital stay; nothing on asylum terms",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general policy pages, none naming him; his only link found is the H.R. 2 press release",
+        "search 3 (Title 42 border): returned his May 2023 H.R. 2 press release and a Jan 2024 floor special order; read both",
+        "search 4 (border bill asylum 2024): returned the H.R. 2 release, news on the Senate border deal saying NJ's House members gave no stated stance, and floor records; no own-words on the deal found",
+        "search 5 (immigration issues border): returned his issue page, the Roxbury facility letters and coverage, a 2022 border-visit story; read the issue page and the 2022 story",
+        "search 6 (site kean.house.gov asylum border): returned the H.R. 2 release as the only page of his own on the subject",
+        "his official site: read https://kean.house.gov/issues/immigration, the H.R. 2 release and the Jan 2024 statement",
+        "congress.gov: not searched directly; the two sponsorships already on file were not re-collected",
+        "blocked: https://ballotpedia.org/Thomas_Kean_Jr. (fetch returned no usable text)",
+        "https://ontheissues.org/NJ/Thomas_Kean_Jr__Immigration.htm: a lead only, text appears to be an older campaign statement, not used",
+        "not reviewed: https://newjerseymonitor.com/2026/02/25/roxbury-ice-jail-tom-kean-jr/ (fetch returned nothing on asylum; story is about a detention site)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:30:06.096Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more domestic oil and gas production",
+        "more federal oil and gas leasing",
+        "keep New Jersey coast closed to offshore drilling",
+        "all of the above energy",
+        "faster permitting",
+        "pipelines and exports"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name oil gas drilling): nothing by him on the subject; only a campaign-money criticism page and a different person with a similar name",
+        "search 2 (offshore drilling or public lands leasing): nothing naming him",
+        "search 3 (fracking or coal mining): nothing by him; an advocacy scorecard page lists mining-related House votes, used as a lead only",
+        "search 4 (energy issues): led to his official press releases and issue page, read below; also a 2006 campaign summary on ontheissues.org, a lead only",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing naming him",
+        "search 6 (official site only, drilling oil gas energy): returned his Strategic Production Response Act release, the Lower Energy Costs Act release and his energy issues page, all read",
+        "official site: https://kean.house.gov/issues/energy-and-environment, two energy press releases and the July 2025 reconciliation release read",
+        "blocked: https://newjerseyglobe.com/congress/an-interview-with-tom-kean-jr/",
+        "not reviewed: Ballotpedia and congress.gov bill pages (allowance spent on his own pages; votes and sponsorships already on file)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:00:01.514Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Kean Jr. \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Kean Jr. January 6 2021 electoral votes statement objection Pennsylvania Arizona",
+        "search: Thomas Kean Jr. Malinowski debate 2020 election result",
+        "search: Tom Kean Jr. Biden legitimately OR won the election",
+        "opened: https://newjerseyglobe.com/congress/kean-campaign-pledges-to-fight-stolen-election-starts-raising-money-for-legal-defense-fund/ (only his campaign manager's pre-election words, 2020-11-02; not saved)",
+        "opened: https://newjerseyglobe.com/congress/malinowski-on-the-attack-at-7th-district-debate-kean-focuses-on-inflation-pelosi/ (2022-10-16 debate; only a reporter's summary that Kean called Biden the rightful winner, no Kean quote; not saved)",
+        "opened: https://www.cbsnews.com/amp/newyork/news/democrat-tom-malinowski-republic-tom-kean-jr-square-off-in-heated-debate-in-n-j-7th-congressional-district-race (nothing on topic)",
+        "opened: https://newjerseyglobe.com/congress/malinowski-kean-fight-over-trump-pelosi-health-care-in-hard-hitting-debate/ (Sept 2020 pre-election debate; nothing on topic)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.238Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Thomas Kean\" New Jersey Congress campaign website issues abortion life reproductive rights; \"Thomas Kean\" New Jersey Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Thomas Kean\" New Jersey Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 7 opened, 9 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
     }
   ]
 }

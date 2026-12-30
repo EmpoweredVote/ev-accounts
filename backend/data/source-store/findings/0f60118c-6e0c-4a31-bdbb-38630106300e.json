@@ -1,0 +1,206 @@
+{
+  "politician_id": "0f60118c-6e0c-4a31-bdbb-38630106300e",
+  "findings": [
+    {
+      "id": "f9aa66679bbfeb1e7923b89c665ebf7b19aab33efe40ffc7edbf6803322c3200",
+      "kind": "own-words",
+      "url": "https://justthenews.com/politics-policy/elections/watch-fulton-county-commissioner-makes-livid-call-rescind-trumps-2016-win",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "\"I walked out in protest of the big lie. I walked out in protest of the big lie. I do not believe in the big lie, and I’m not going to support it in any way. I’m not gonna give it any oxygen.\"",
+      "note": "Said at a county board meeting on a contract with an election staffing company.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.302Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4bfd59ef15ce9e04f5c40c5752fc46d9c28cb9da40955aca9a43eaf458cc180d",
+          "sha256": "4bfd59ef15ce9e04f5c40c5752fc46d9c28cb9da40955aca9a43eaf458cc180d"
+        }
+      }
+    },
+    {
+      "id": "5aa1e364ac885dadf3952d0f2aab015e3b1b47cfa93917cde627af9a9e084803",
+      "kind": "record",
+      "url": "https://dekalbcountyga.gov/news/2022-07-22/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "introduced resolutions on housing and gun violence as Fulton County Commissioner, per a DeKalb County news release that calls them similar to DeKalb's; the same text is on page 2",
+      "local_record": true,
+      "note": "introduced resolutions on housing and gun violence as Fulton County Commissioner, per a DeKalb County news release that calls them similar to DeKalb's; the same text is on page 2 The page says: On Wednesday, July 14, Commissioners Arrington and Hall introduced similar resolutions regarding the housing crisis and gun violence to the Fulton County Commission with the support of Commissioner Abdur-Rahman, both passing 4-0.",
+      "subjects": [
+        "gun violence resolution"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31052d8c1915170be78ecd832476018e133f85846a7754f4e003aaf5388024a9",
+      "kind": "own-words",
+      "url": "https://dekalbcountyga.gov/news/2022-07-22/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing",
+      "date": "2022-07-22",
+      "date_precision": "day",
+      "passage": "We as legislators are charged with creating sound legislation and balancing citizen’s individual rights with the greater good for all.",
+      "note": "Quoted in a DeKalb County news release on housing and gun control resolutions, as Fulton County Commissioner; the same quote is on page 2, dated 2022-07-21",
+      "subjects": [
+        "gun legislation",
+        "individual rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3a331540658aaca865edf917517944509d2171c0b1dabdea4f2de6583ee2ef2f",
+          "sha256": "3a331540658aaca865edf917517944509d2171c0b1dabdea4f2de6583ee2ef2f"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Fulton County Georgia voter ID OR proof of citizenship OR SAVE Act commission Robb Pitts OR commissioner"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://justthenews.com/politics-policy/elections/watch-fulton-county-commissioner-makes-livid-call-rescind-trumps-2016-win"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.302Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Marvin Arrington\" Fulton County Georgia asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Marvin Arrington\" Fulton County Georgia guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Marvin Arrington\" Fulton County Commissioner Georgia campaign website issues abortion life reproductive rights; \"Marvin Arrington\" Fulton County Commissioner Georgia candidate questionnaire voter guide answers abortion exceptions weeks; \"Marvin Arrington\" Fulton County Commissioner Georgia abortion interview OR debate OR statement ban weeks exceptions Roe viability); 17 pages listed, 12 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Marvin Arrington\" Fulton County Georgia oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Marvin Arrington\" Fulton County Georgia candidate questionnaire library book bans: finished",
+        "6 pages listed, 5 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Marvin S. Arrington Fulton County Georgia commissioner candidate questionnaire health care insurance\": finished",
+        "16 pages listed, 11 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:37:48Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

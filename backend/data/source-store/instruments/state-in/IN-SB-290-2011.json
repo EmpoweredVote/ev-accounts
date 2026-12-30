@@ -1,0 +1,42 @@
+{
+  "id": "IN-SB-290-2011",
+  "scope": "state:in",
+  "title": "SB 290 (2011): Prohibiting abortion",
+  "urls": [
+    "https://archive.iga.in.gov/2011/bills/IN/IN0290.1.html"
+  ],
+  "version": "as-filed",
+  "operative_text": "A person who knowingly, intentionally, or recklessly performs an abortion in violation of this chapter commits illegal performance of an abortion, a Class C felony. [...] may perform an abortion only after the physician has determined, based on sound medical practice, that there is a medical emergency and the abortion is necessary to save the life of a pregnant woman.",
+  "sponsors": [
+    {
+      "name": "Tomes",
+      "role": "prime",
+      "version": "sponsor list on the official page",
+      "politician_id": "dfab8491-551f-4a3f-b76c-d220a9f4b23b"
+    },
+    {
+      "name": "Kruse",
+      "role": "co",
+      "version": "sponsor list on the official page"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+    "fetched_at": "2026-12-26T23:55:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "src/in290.html",
+      "sha256": "59f83899bccb48879d263aab0d0d82f7b0057fd0c3e4e15304b4af26d2fd4571"
+    }
+  }
+}

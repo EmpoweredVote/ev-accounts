@@ -196,7 +196,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:59:31.480Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3052623b760b0035469749251199ec766b81cc849c9d5ef6e0fc81bd6129b75c",
+          "sha256": "3052623b760b0035469749251199ec766b81cc849c9d5ef6e0fc81bd6129b75c"
+        }
       }
     },
     {
@@ -216,7 +220,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:59:31.480Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3052623b760b0035469749251199ec766b81cc849c9d5ef6e0fc81bd6129b75c",
+          "sha256": "3052623b760b0035469749251199ec766b81cc849c9d5ef6e0fc81bd6129b75c"
+        }
       }
     },
     {
@@ -237,7 +245,70 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:59:31.480Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "0d723fa1dfd6f6c1e3db17764bb86f7df134685d641bfee6ff0e4aee0802ef21",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5225/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-5225-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MN-SF-5225-2025 (LegiScan sponsor list): Constitutional Amendment proposal to recognize that a preborn child has the right to life.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-5225-2025/MN-SF-5225-2025.introduced.txt",
+          "sha256": "7fc3655067fc70857e89cded650540a144cc50cad8ebdefc6885211b2a7be9e4"
+        }
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
       }
     }
   ],
@@ -292,6 +363,81 @@
       "found": 5,
       "at": "2026-12-03T23:59:31.480Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Holmstrom\" Minnesota state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Holmstrom\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Michael Holmstrom\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Holmstrom\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Holmstrom\" Minnesota state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Holmstrom\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/88699/race/34336/election/1498 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/88699/race/23513/election/1336 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/88699/race/23429/election/1326 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/88699/race/28968/election/1437 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Michael W. Holmstrom of Minnesota state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Michael W. Holmstrom Minnesota state senate official website issues health care\": finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:03:01Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

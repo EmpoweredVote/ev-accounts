@@ -889,6 +889,1341 @@
           "sha256": "4a9aa7f8303e736d6c6eb53818f3ff150542530ebfa2d0878bd1e9afb7ba9e67"
         }
       }
+    },
+    {
+      "id": "081f2fe94ce3bc3474342d0f10b34d1185bc4b3a9463851994f64e3c50d00092",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "nay",
+      "motion": "House VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (54-Y 45-N), 2021-02-01: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "6df27aa412b1d12773a1b90d4c8b81e26befe8075868729c751f763567498e0a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "House VOTE: Block Vote Passage (100-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA House, House VOTE: Block Vote Passage (100-Y 0-N), 2021-02-01: yea (tally 100–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "13ccd68647ec8a17229e73701bb53f60fa3f07f8fa0195639712b17ae0a68090",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "nay",
+      "motion": "House VOTE: Passage (64-Y 34-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (64-Y 34-N), 2020-02-04: nay (tally 64–34); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "b040a7c602545261d06bc814d351f9c76e4514244952adcdfbe5cfecb3d2b7bc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "nay",
+      "motion": "House VOTE: Adoption (60-Y 37-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (60-Y 37-N), 2020-02-26: nay (tally 60–37); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "4af241e74bb53ceca359954e2635dbc5871c09b6d9320868d4c4d1ed6f24338d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "nay",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2020-02-11: nay (tally 55–45); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "3717bdcaf76b8fe505976dbe7bdee34a0305ce38897fcbf441766f927b863856",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "nay",
+      "motion": "House VOTE: Adoption (53-Y 46-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (53-Y 46-N), 2020-03-07: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "fee2b83688f3530beb6e6e484f301bad5c81870e6224c7a21c297de2f52dcb2d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-03-02: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "9bb7a9e6b3e9662d48d428925c39b8e1306f4c80dbc90ae08270bc5d13eff303",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "nay",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2021-02-15: nay (tally 55–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
+      "id": "4bf51ff7ed2ab9891d38e17b781f6106179e36d2b45c0c4d2f52b7a3548c864e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "nay",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-02-24: nay (tally 61–39); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
+    },
+    {
+      "id": "19faaa9058478edb0a6cc21fac1c8943b2d27c62e29c0312d3e4188167d694cd",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2025/08/14/virginias-energy-future-cant-wait-we-need-nuclear-and-clean-gas-now/",
+      "date": "2025-08-14",
+      "date_precision": "day",
+      "passage": "But nuclear alone won’t close the gap in time. We also need to use cleaner natural gas technologies as a bridge. Modern gas plants equipped with carbon capture systems can dramatically reduce greenhouse gas emissions while delivering round-the-clock power.",
+      "note": "Op-ed by him in Cardinal News. Backs gas-fired power plants with carbon capture as a bridge alongside nuclear. Says nothing about drilling or mining itself; saved because nothing closer was found.",
+      "subjects": [
+        "natural gas power plants",
+        "carbon capture",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:47.799Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c16fd8094232a8945d276179eab2356bf7cb72b1a13cd40398062f769a5fe908",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2026/04/22/webert-virginias-chasing-the-roadrunner-of-affordability/",
+      "date": "2026-04-22",
+      "date_precision": "day",
+      "passage": "One of the simplest ways to restore affordability is to produce more of our own baseload power right here in the commonwealth.",
+      "note": "Op-ed by him in Cardinal News. Calls for more in-state baseload power and promotes fuel cells that work with existing natural gas infrastructure. Not about drilling or mining; saved as the closest available.",
+      "subjects": [
+        "baseload power",
+        "natural gas infrastructure",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:47.799Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/14ee5eb29e8ef8ade97ec3692503fb77e661cc036fefd7728f31eef62eedd516",
+          "sha256": "14ee5eb29e8ef8ade97ec3692503fb77e661cc036fefd7728f31eef62eedd516"
+        }
+      }
+    },
+    {
+      "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: yea (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "34ccf91c8472b7dd8753ba913315b8f8bf1066a7c152a2a58ad61899819fc8eb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of VA-HB-1379-2023 (introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor): HB 1379 (2023 Virginia Regular Session): Public elementary and secondary school libraries; catalog of printed and audiovisual materials, etc.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "26a08727c8992f8ab698f9c77c6de1e97e8e38ec7faeccfc6629b4c72e0987d3",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB1598/id/574436",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1598-2017",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Virginia House Bill 1598 on February 1, 2017. New applicants must give proof of citizenship, such as a birth certificate or passport, to register for state and local elections. Those who do not can vote in federal elections only. The bill says: \"Any person who does not provide the proof of citizenship required by § 24.2-418 shall be registered to vote in federal elections only. ... whether the applicant is presently a United States citizen, accompanied by proof of citizenship\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4dac0644d6dff99dc5e88ffbf2996d2172d07a7394c8ea0f766cac32728cada4",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Read third time and passed House (64-Y 35-N 0-A), 2026-01-29: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "dd0ec400e888ec00da4ee21b8d0af0d16ac4f5342aab43743479a45f76be8485",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "nay",
+      "motion": "Passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House (64-Y 35-N 0-A), 2026-02-02: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "8f279638617a0cada5cba635506c047c4d51252d3c9eb0577c8aeb98cb3916ea",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-13: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "095bc05ec282a67b831eea879beb5d980e5c15e0db8b666eeeae44fab119cf09",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "nay",
+      "motion": "Passed House with substitute (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House with substitute (64-Y 35-N 0-A), 2026-03-04: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d3acf558700af1eae84477fdb2c90742fc55d3f7cd5555e5777c017439232dd2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "nay",
+      "motion": "House: VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, House: VOTE: Passage (54-Y 45-N), 2024-02-20: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fa0cf34b67d7872e347020d4432bdf658486c396a292c7018f23614c8c3b6185",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB2233",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2233-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2233 (2017): Health benefits; sale of plans offered by foreign health insurers.",
+      "subjects": [
+        "let insurers from other states sell plans in Virginia under their home state's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96dc12dcd0d08cbf1c711e221a0df54a93ca377d3060e65ec4c0fc8a914a9d6a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB2233",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2233-2017",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (66-Y 32-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (66-Y 32-N), 2017-02-01: yea (tally 66–32).",
+      "subjects": [
+        "let insurers from other states sell plans in Virginia under their home state's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4943824e9ac96f7d25d5f1219559e0cff507ee1a04f6a2462fb3877e9d2ee55b",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB2443",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2443-2019",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (67-Y 31-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (67-Y 31-N), 2019-02-05: yea (tally 67–31).",
+      "subjects": [
+        "let associations set up trusts that sell health plans to their own members"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e60ccb0e84b21bff6c2e94f59dd325f5e50fea8f7f783ca27c2722a823f5703e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB2443",
+      "date": "2019-02-18",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2443-2019",
+      "act": "yea",
+      "motion": "VOTE: ADOPTION (67-Y 30-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (67-Y 30-N), 2019-02-18: yea (tally 67–30).",
+      "subjects": [
+        "let associations set up trusts that sell health plans to their own members"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb4a2c0a9442ed3eeecb18fb9ca6339177bc46616b8e824fd289fc9372847c46",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1689",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1689-2019",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (61-Y 38-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (61-Y 38-N), 2019-02-19: yea (tally 61–38).",
+      "subjects": [
+        "let associations offer their own health plans, exempt from state rules on premiums and cancellation"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b14ff157f1a5ec681b6fba87faef1f418f96056ee5aea01ab24e1ee7770a3ab1",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB1661",
+      "date": "2019-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1661-2019",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (57-Y 41-N 1-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (57-Y 41-N 1-A), 2019-02-05: yea (tally 57–41).",
+      "subjects": [
+        "let associations such as farm groups offer health plans outside many of the state's insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0fa8114f4c5b4b57c14c1676226eeeb9d1fb6cc35d01e374a432813c64f6f709",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB1661",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1661-2019",
+      "act": "yea",
+      "motion": "VOTE: ADOPTION (58-Y 41-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (58-Y 41-N), 2019-02-19: yea (tally 58–41).",
+      "subjects": [
+        "let associations such as farm groups offer health plans outside many of the state's insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "87203fd82cb284a9180e826ebc91c0264cf524a7004324a94f4dbf7b1619e975",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1141",
+      "date": "2020-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1141-2020",
+      "act": "nay",
+      "motion": "VOTE: Passage (67-Y 32-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (67-Y 32-N), 2020-02-05: nay (tally 67–32).",
+      "subjects": [
+        "stop insurers from selling new plans that do not meet the Affordable Care Act's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c4a86b8ffe24524076657de0ee39538dcbc5a20d204ad1c09e17ac506cc22020",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1141",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1141-2020",
+      "act": "yea",
+      "motion": "VOTE: Adoption (61-Y 37-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (61-Y 37-N), 2020-03-05: yea (tally 61–37).",
+      "subjects": [
+        "stop insurers from selling new plans that do not meet the Affordable Care Act's rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "391daefbb9a8dafda7ba74d4c171b388b45e72f9d309fcc497ae50bb44997ead",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "nay",
+      "motion": "VOTE: Passage (57-Y 43-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (57-Y 43-N), 2020-02-07: nay (tally 57–43).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "681eb6042178512eb73bb082162b1160ac90da50ba782f17db6f380883bf4eb7",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "yea",
+      "motion": "VOTE: Adoption (1-Y 94-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (1-Y 94-N), 2020-02-26: yea (tally 1–94).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b65c6564bb8e6cc5e2fbee42826be3a320a6baede92ee56f539686d3972807da",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1037",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1037-2020",
+      "act": "nay",
+      "motion": "VOTE: Adoption (51-Y 43-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (51-Y 43-N), 2020-03-05: nay (tally 51–43).",
+      "subjects": [
+        "limit short-term health plans to three months at a time"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0cf2b463f0a189b421efc6c466534bf3f1f9df47af1ca72ab01bd36790be3ff3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?211+sum+HB2332",
+      "date": "2021-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2332-2021",
+      "act": "nay",
+      "motion": "VOTE: Passage #2 (64-Y 33-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage #2 (64-Y 33-N), 2021-02-05: nay (tally 64–33).",
+      "subjects": [
+        "set up a state program that lowers premiums by covering part of insurers' highest costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "832eba4fed37f8fea0e2ed4d80d39217197debef6a21185c9061fd8ee82558ae",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB195",
+      "date": "2022-02-25",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-195-2022",
+      "act": "yea",
+      "motion": "VOTE: Passage (63-Y 35-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (63-Y 35-N), 2022-02-25: yea (tally 63–35).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "01513c4dfbb860d84d61db2f9b515e0f77e964367bf1acf9e92c8aa2eb1e443d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB884",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-884-2022",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 884 (2022): Group health benefit plans; sponsoring associations, formation of benefits consortium, definitions.",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6c59f92bfb5c3e8671241f8fd817a05c4e0b45347d22b97baa61293ad048fc49",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB884",
+      "date": "2022-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-884-2022",
+      "act": "yea",
+      "motion": "VOTE: Passage (58-Y 39-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Passage (58-Y 39-N), 2022-02-02: yea (tally 58–39).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82f49409a377e66851fade68a0ec9bed263a36523aa0f29259a9ca8c93b47762",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB884",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-884-2022",
+      "act": "yea",
+      "motion": "VOTE: Adoption (64-Y 33-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: Adoption (64-Y 33-N), 2022-02-28: yea (tally 64–33).",
+      "subjects": [
+        "let groups of employers form their own health plans that do not have to follow some state insurance laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84f4c301117e0bfdfa7a9db2f05493332294e4b13388d98f0e074a4134f22bf2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB327",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-327-2026",
+      "act": "yea",
+      "motion": "Passed House (98-Y 0-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA House, Passed House (98-Y 0-N 0-A), 2026-02-04: yea (tally 98–0).",
+      "subjects": [
+        "extend a state program that lowers premiums by covering part of insurers' highest costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "06efca512668f644dd77683f744282a9c39f657fd6da598227a43bea22d806cb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (72-Y 25-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, Read third time and passed House (72-Y 25-N 0-A), 2026-02-17: nay (tally 72–25).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6d983b75e191ab102c946d676a2b70f80c859071afbd4dedb921a751cd42a53f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "nay",
+      "motion": "Senate substitute agreed to by House (68-Y 30-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, Senate substitute agreed to by House (68-Y 30-N 0-A), 2026-03-12: nay (tally 68–30).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d9f2d70e5b86881af58672fb3cc41128e5ec83241d448078714d6d33f0067f4d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB780",
+      "date": "2013-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-780-2013",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (89-Y 9-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (89-Y 9-N), 2013-02-13: yea (tally 90–10).",
+      "subjects": [
+        "end the state's open enrollment program, which took people without regard to their health"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ceac074d80dea14a0e1f026cdcf1ab2860aa6b617cbad87526f0aa7dc55a99af",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB921",
+      "date": "2013-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-921-2013",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (62-Y 38-N)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (62-Y 38-N), 2013-02-15: yea (tally 62–40).",
+      "subjects": [
+        "bar insurers from refusing to cover conditions people already have, and set other rules on insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6244ea28a39ec691c5dd29193bcc6fbaca66be0efdef2a019451922ea001c218",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB2238",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2238-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2238 (2015): Virginia Parental Choice Education Savings Accounts; established.",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5c3b99f4481b8510e6d460175e1315ddbf256b6860570e353a00b42836d4fef",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB2238",
+      "date": "2015-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2238-2015",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (57-Y 42-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (57-Y 42-N), 2015-02-10: yea (tally 57–42).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0312ec0235a37f8b11f002196572cbc66bc2dd0ae2fb9de1f1a0c2ccf6df4273",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1605",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1605-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1605 (2017): Virginia Parental Choice Education Savings Accounts; established, report.",
+      "subjects": [
+        "create state-funded accounts for private school costs for students who leave public school or start kindergarten, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f4879a90af07cea8021e24a594cf3b0472f6a8d21cc8adcf99016fd3500b571",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1605",
+      "date": "2017-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1605-2017",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (49-Y 47-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (49-Y 47-N), 2017-02-07: yea (tally 49–47).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students who leave public school or start kindergarten, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e57b45aab38a2cb4794b383cb54221fe408f390f16bb9f51c8f90ada9b498a5a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1605",
+      "date": "2017-02-22",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1605-2017",
+      "act": "yea",
+      "motion": "VOTE: ADOPTION (50-Y 49-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (50-Y 49-N), 2017-02-22: yea (tally 50–49).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities in families earning up to three times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a1beb7141bdcc3fe94537a366fca32d7ebd96fc6b5564309e1d9e8bf1ec5cc2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1365",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1365-2019",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (52-Y 45-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (52-Y 45-N), 2019-02-13: yea (tally 52–45).",
+      "subjects": [
+        "pay more to students with disabilities from Virginia's private school scholarships, which are paid by donors who receive a state tax credit "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99b2a34d48f155f0a94136126fe7397f5ce31da2c651768921af0ca0dc73f903",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB294",
+      "date": "2022-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-294-2022",
+      "act": "yea",
+      "motion": "VOTE: Passage (52-Y 48-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: Passage (52-Y 48-N), 2022-02-04: yea (tally 52–48).",
+      "subjects": [
+        "let students who were bullied or attacked at school get Virginia's private school scholarships, which are paid by donors who receive a state"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3c32d2f17a6d83f0239d9f51c4c314e727abe1270a015b219779feea4fb2d625",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1508",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1508-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1508 (2023): Virginia Education Success Account Program; established, report.",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8170755629e1bc2d11d41e76496c5c318d7bdf4ca158fb9746eed93dd4c950df",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1821",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1821-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (50-Y 48-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: Passage (50-Y 48-N), 2023-02-07: yea (tally 50–48).",
+      "subjects": [
+        "let more students, including those already in private school, get Virginia's private school scholarships, which are paid by donors who recei"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "837cb4f97f7e368bd12bf263febe026d44b42aec860e90474cef900c33119057",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB1227",
+      "date": "2013-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1227-2013",
+      "act": "yea",
+      "motion": "VOTE: PASSAGE (69-Y 30-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (69-Y 30-N), 2013-02-13: yea (tally 69–30).",
+      "subjects": [
+        "change some rules of two tax credits for donors, one of which pays for private school scholarships for families earning up to three times th"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bb4ef0d293dd84d95bae720ce017e3bbffcd7ec23b7c3ff9762b95b378f768e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB1227",
+      "date": "2013-02-21",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1227-2013",
+      "act": "yea",
+      "motion": "VOTE: ADOPTION (64-Y 33-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (64-Y 33-N), 2013-02-21: yea (tally 64–33).",
+      "subjects": [
+        "change some rules of two tax credits for donors, one of which pays for private school scholarships for families earning up to three times th"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -966,6 +2301,94 @@
       "found": 3,
       "at": "2026-10-30T20:02:07.473Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "natural gas power plants",
+        "baseload power",
+        "all of the above energy",
+        "carbon capture gas plants",
+        "renewable natural gas",
+        "pipeline infrastructure compatibility"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only other people (an energy professor with a similar name); nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore drilling coverage; none names him",
+        "search 3 fracking or coal mining: nothing about him",
+        "search 4 energy issues: only the similarly named professor; nothing about him",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: led to his opinion-writer page at Cardinal News and a June 2024 release on a vehicle mandate; opened the op-eds",
+        "search 6 official site drilling oil gas energy: no pages from the site returned; nothing on the subject",
+        "blocked: https://michael-webert.com/ (403)",
+        "blocked: https://michael-webert.com/wp-content/uploads/2024/06/EV-Mandate-Release.pdf (403; off subject anyway)",
+        "blocked: https://ballotpedia.org/Michael_Webert (403)",
+        "his Cardinal News author page and three op-eds read (Aug 2025, Apr 2026, Oct 2026 point-counterpoint); gas power-plant material only, nothing on drilling or mining itself",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:32:47.799Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Webert\" Virginia state representative asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Webert\" Virginia state delegate campaign website issues abortion life reproductive rights; \"Michael Webert\" Virginia state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Webert\" Virginia state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 5 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Michael J. Webert Delegate Virginia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:46:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Webert\" Virginia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 0 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/1707/race/18988/election/1312 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1707/race/18988/election/1054 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1707/race/6496/election/848 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1707/race/4403/election/344 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

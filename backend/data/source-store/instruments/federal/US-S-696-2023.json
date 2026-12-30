@@ -1,0 +1,68 @@
+{
+  "id": "US-S-696-2023",
+  "scope": "federal",
+  "title": "S 696 (118th Congress): Border Safety and Security Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-bill/696",
+    "https://www.govinfo.gov/content/pkg/BILLS-118s696is/xml/BILLS-118s696is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Border Safety and Security Act of 2023 .\n2.\nSuspension of entry of aliens\n(a)\nDefinitions\nIn this section:\n(1)\nIn general\nExcept as otherwise provided, the terms used in this section have the meanings given such terms in section 101 of the Immigration and Nationality Act ( 8 U.S.C. 1101 ).\n(2)\nCovered alien\nThe term covered alien means an alien seeking entry to the United States who is inadmissible under paragraph (6) or (7) of section 212(a) of the Immigration and Nationality Act ( 8 U.S.C. 1182(a) ).\n(3)\nOperational control\nThe term operational control has the meaning given such term in section 2(b) of the Secure Fence Act of 2006 ( 8 U.S.C. 1701 note).\n(b)\nAuthority To suspend entry of aliens at borders of the United States\nNotwithstanding any other provision of law, if the Secretary of Homeland Security determines, in the discretion of the Secretary, that the suspension of the entry of covered aliens at an international land or maritime border of the United States is necessary in order to achieve operational control over such border, the Secretary may prohibit, in whole or in part, the entry of covered aliens at such border for such period as the Secretary determines is necessary for such purpose.\n(c)\nRequired suspension of entry of aliens\nNotwithstanding any other provision of law, the Secretary of Homeland Security shall prohibit the entry of covered aliens for any period during which the Secretary cannot—\n(1)\ndetain such covered aliens in accordance with section 235(b)(1)(B) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b)(1)(B) ); or\n(2)\nplace such covered aliens in a program consistent with section 235(b)(2)(C) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b)(2)(C) ).\n(d)\nEnforcement by State Attorneys General\nThe attorney general of a State, or another authorized State officer, alleging a violation of a subsection (c) that affects such State or its residents, may bring an action against the Secretary of Homeland Security on behalf of the residents of such State in an appropriate United States district court to obtain appropriate injunctive relief.",
+  "sponsors": [
+    {
+      "name": "Tommy Tuberville",
+      "politician_id": "7affca4e-db2b-4f7e-b009-9acc6b493139",
+      "role": "prime",
+      "version": "introduced 2023-03-08"
+    },
+    {
+      "name": "Katie Britt",
+      "politician_id": "0ba1cecc-8493-495b-8d58-34d50bbacfba",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "J.D. Vance",
+      "politician_id": "a809747d-3e53-4e9e-b3a1-6641dac2455c",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Marsha Blackburn",
+      "politician_id": "808ab926-365f-4b8a-a42e-628f11ecc48e",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Mike Lee",
+      "politician_id": "4f62ca82-fda1-4386-9a4a-62dd84318f83",
+      "role": "co",
+      "version": "cosponsor 2023-03-08"
+    },
+    {
+      "name": "Ted Cruz",
+      "politician_id": "a8bda21a-a5ca-4c15-9612-10fad5d5c9d6",
+      "role": "co",
+      "version": "cosponsor 2023-03-14"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:01.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s696is.xml",
+      "sha256": "0dbffc202f29722abc6d62ef6a9852f89d8b4041330c3048c2b7015b333c5987"
+    }
+  }
+}

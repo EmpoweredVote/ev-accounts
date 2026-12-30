@@ -44,7 +44,8 @@
       },
       "note": "NC Senate, Second Reading, 2021-08-18: nay (tally 27–20); census gate: none.",
       "subjects": [
-        "pistol purchase permits repealed"
+        "pistol purchase permits repealed",
+        "repeals G.S. 14-402 to 14-405, the law that required a sheriff permit to buy or receive a pistol"
       ],
       "topic_keys": [
         "gun-policy"
@@ -73,7 +74,8 @@
       },
       "note": "NC Senate, Second Reading, 2022-06-30: nay (tally 27–20); census gate: none.",
       "subjects": [
-        "permit renewal training waived for late renewals up to 180 days"
+        "permit renewal training waived for late renewals up to 180 days",
+        "late renewal within 60 days: sheriff must waive the training course; from 60 to 180 days: waived if the person completes a refresher course on gun laws"
       ],
       "topic_keys": [
         "gun-policy"
@@ -135,7 +137,8 @@
       "note": "NC Senate, Motion 9 To Concur, 2021-06-08: nay (tally 30–19); census gate: none.",
       "subjects": [
         "permit holders may carry handguns on church-school property outside school hours",
-        "designated civilian law enforcement employees may carry in law enforcement facilities"
+        "designated civilian law enforcement employees may carry in law enforcement facilities",
+        "applies to property that holds both a school and a place of religious worship, only outside school operating hours and if no notice bans guns"
       ],
       "topic_keys": [
         "gun-policy"
@@ -217,6 +220,594 @@
         "fetched_at": "2026-11-06T14:01:21.292Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3dba63f3cacd18f7439de38e0c7a1bcc99e3a6df4dddba4d05146ef48588167f",
+      "kind": "record",
+      "url": "https://legiscan.com/NC/rollcall/S824/id/780992",
+      "date": "2018-12-18",
+      "date_precision": "day",
+      "instrument_id": "NC-S-824-2018",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (33-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c598c613c7284091f090c0b44d4ba3e5fab6de88632249645b4e0df460fbaac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/698",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-698-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-HR-698-2023 (cosponsor 2023-02-01): HR 698 (118th Congress): Assault Weapons Ban of 2023.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-10-31T00:23:59.657689Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-698-2023.htm",
+          "sha256": "e8e3045c550b38b0e296d1456d24f02de012c8a9d7ac42fbf88e42bfe29222d6"
+        }
+      }
+    },
+    {
+      "id": "f56a5bf234efca9922f69f1058a7d2f02fef75c592d0e7f0e2c2f9cbcf3697e9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/715",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-715-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-02",
+      "note": "co sponsor of US-HR-715-2023 (cosponsor 2023-02-02): HR 715 (118th Congress): Bipartisan Background Checks Act of 2023.",
+      "subjects": [
+        "background check required for private firearm sales and transfers",
+        "family, emergency, range and hunting transfer exceptions",
+        "dealer notice and certification form"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-10-31T00:23:59.657689Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-715-2023.htm",
+          "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
+        }
+      }
+    },
+    {
+      "id": "74526b738bc96fbe0a25130c1fbf47c43e4549d0d80b99270194fb64f4f5365a",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-21",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Second Reading, 2014-05-21: nay (tally 33–13); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "d8ce900623e084bd7a5182d8365b13a9768ce6d40c493bfacd6e6b9e4ed6c362",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Third Reading, 2014-05-22: nay (tally 35–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "b5eb3c0c085f2f8fdd2ae08263b8fd9e1b77c20a8f93ffe48153b804b2977446",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2014-05-29: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "8f3df875244d381a0b82bb0494037138514d7cca7136c177cabd82f742a23e04",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "NC Senate, Second Reading, 2015-09-24: yea (tally 41–3); census gate: near-unanimous.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "097f46292b1408b9d47d48f3054a1937c3a2371ffa6681d79bc60a1ae95ba052",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "nay",
+      "motion": "Motion 11 Override Veto",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Motion 11 Override Veto, 2019-04-30: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b264bff0328160d48f1d508c32116555a1304d9d7b8b77c121b4c9fb9fbf0ec",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "NC-S-405-2021",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Second Reading, 2021-05-11: nay (tally 28–21); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a5dea28ab656b544924efe1cfdf27e17f43751c648078d0a91e942ddc44b318",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: nay (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de0e717d8385dc79536572ec88ba042ddc813a7da79972d39e56de04650897f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/12/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2023 (LegiScan sponsor list): Women’s Health Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2023/US-HR-12-2023.introduced.txt",
+          "sha256": "b7e8fcac57663f8a4eb5447cde74b610cd565f979b3f82d4502f0ef111492f57"
+        }
+      }
+    },
+    {
+      "id": "b3df5029b0a73da3f8c324a238850ae60a9fc5a736f12645a29110c87d1b8d18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "nay",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: nay (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 9)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "0ad43626e3d520678404a247281d4c26d1ac43793cbaf8996c25d7546232e93a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "nay",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: nay (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 9)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "61e6f7aef64432c2bcc9cd3049eacf8f16ed8a250931b1c9e7a727c00c6658ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/897",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-897-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-03",
+      "note": "co sponsor of US-HR-897-2024 (cosponsor 2023-10-03): HR 897 (118th Congress): Alabama Underwater Forest National Marine Sanctuary and Protection Act.",
+      "subjects": [
+        "Bans drilling the seabed in a new marine sanctuary, exempting oil and gas work only under leases or permits already issued"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 9)",
+        "fetched_at": "2026-12-22T19:33:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-897-2023.introduced.txt",
+          "sha256": "8a77478f0ab276d0ca88ba83c7b75cd2531f27466405cbb2b5d12213381a34bd"
+        }
+      }
+    },
+    {
+      "id": "655b43f3cc31351765b691e7a00eef3485646fe8047ced9fa7a14dfbfb51a267",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Third Reading, 2019-03-14: nay (tally 38–8).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4792e092ffdab822a5d92ab5b35a1777a46bfb86e1b77d1117c4e4496ce99c03",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-13",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2019-08-13: nay (tally 32–9).",
+      "subjects": [
+        "set standards for health plans that employer associations and groups of employers offer, including a ban on limits for preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2d9ad26a9d624ddab33fe23eff1cca57a11fc6e22874e10c1d9d245cfe6d301",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S399",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-S-399-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 399 (2021): Essential Health Benefits/Assoc. Health Plans",
+      "subjects": [
+        "require health plans offered by employer associations to cover the basic benefits listed in federal law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ddb62bebf1036d71fb01af10dcc6a7b13cf3107c9e0c4c15c6ecb0e4754eab3",
+      "kind": "record",
+      "url": "https://ag.ny.gov/sites/default/files/letters/state-attorneys-general-letter-to-congress-on-affordable-care-act-letters-2025.pdf",
+      "date": "2025-12-08",
+      "date_precision": "day",
+      "passage": "Such a proposal should be soundly and swiftly rejected by our elected representatives as a brazen attempt to stymie extension of the tax credits",
+      "act": "signed",
+      "motion": "Letter of attorneys general to the leaders of Congress against abortion limits on marketplace health plans",
+      "note": "Signed as attorney general, one of 21. The letter asks Congress to reject a ban on abortion coverage in marketplace health plans as a condition for extending the premium tax credits. Its request is about what plans may cover; it speaks well of the credits but does not itself ask for them.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c6f94e77a05c796d510ff4acef9085b2fc819cdfc420b52af977ae74c87a20df",
+          "sha256": "c6f94e77a05c796d510ff4acef9085b2fc819cdfc420b52af977ae74c87a20df"
+        }
+      }
+    },
+    {
+      "id": "9a1b7a1b6bce37b1528a7d4a50a50a7835adcb46bceedb194f8886b7a21088fc",
+      "kind": "own-words",
+      "url": "https://ncdoj.gov/attorney-general-jeff-jackson-supports-federal-governments-efforts-to-protect-preventive-health-care/",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "The federal government is right to defend the Affordable Care Act, and I support their efforts to uphold the law in court.",
+      "note": "Statement as Attorney General in a press release on a Supreme Court case about ACA preventive care.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "935c9b19df2117f306e77751e8bcbdd5735140491846c91ecd2671766282fe79",
+      "kind": "own-words",
+      "url": "https://ncdoj.gov/attorney-general-jeff-jackson-supports-federal-governments-efforts-to-protect-preventive-health-care/",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "Attorney General Jeff Jackson filed a brief with the U.S. Supreme Court supporting the federal government’s efforts to protect a key provision of the Affordable Care Act (ACA) that guarantees access to critical preventive care for millions of Americans",
+      "note": "ACT: filed a Supreme Court brief as Attorney General supporting the ACA preventive care provision.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "812c086353be63afb6b3101935b4874db9448a26a19e089c9adde6919175bbac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4326",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4326-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4326 (2023): PRIDE Act of 2023",
+      "subjects": [
+        "a bill to apply federal income tax rules to married same-sex couples in the same way as to other married couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "543bd4afb30b52fdb5f634c9bffae15c90f62dfbfa2bf8255f2f55f02a6e536d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/15",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-15-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 15 (2023): Equality Act",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc6aedecc1da54715567af9a9aca9574413ac14c43130d5516cbd5d7798e5cbf",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S609",
+      "date": "2019-05-08",
+      "date_precision": "day",
+      "instrument_id": "NC-S-609-2019",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2019-05-08: nay (tally 27–18).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to one and a half times the income limit for free or reduced-price school lu"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -247,6 +838,88 @@
       "found": 3,
       "at": "2026-11-06T14:01:21.292Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Jackson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Jackson North Carolina 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Jeff Jackson state senator January 6 2021 statement Trump election lost",
+        "search: Jeff Jackson North Carolina state senator tweet Biden won election",
+        "no page opened with his own words on the 2020 result; nothing found (he was a state senator in 2020-21)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Jeff Jackson North Carolina attorney general \"voter ID\" OR \"photo ID\"",
+        "search: Jeff Jackson North Carolina \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Jeff Jackson North Carolina voter ID would support instead sworn statement utility bill interview",
+        "https://ncdoj.gov/attorney-general-jeff-jackson-sues-over-new-mail-in-ballot-rule-that-could-prevent-eligible-north-carolinians-from-voting/",
+        "https://www.foxcarolina.com/2026/04/03/attorney-general-sues-trump-administration-protect-voting-rights/",
+        "https://wlos.com/news/local/north-carolina-attorney-general-jeff-jackson-22-states-lawsuit-president-donald-trump-voting-executive-order-list-eligible-voters-service-members-constitution-unitd-states-postal-office-department-homeland-security-usps",
+        "https://www.aol.com/news/nc-ag-jackson-joins-lawsuit-205947204.html",
+        "https://ncdoj.gov/?p=371953"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeff Jackson\" North Carolina governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff Jackson\" North Carolina Attorney General oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://www.givegreen.com/candidates/jeff-jackson-3"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff Jackson\" North Carolina Attorney General candidate questionnaire library book bans: finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

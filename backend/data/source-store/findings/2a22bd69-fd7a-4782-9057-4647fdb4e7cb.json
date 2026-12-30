@@ -43,7 +43,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T18:43:03.437Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dbf34938d613acba2993bda342bb8ae3a35ab022633940bb196aa51e5483dcab",
+          "sha256": "dbf34938d613acba2993bda342bb8ae3a35ab022633940bb196aa51e5483dcab"
+        }
       }
     },
     {
@@ -322,6 +326,1021 @@
           "sha256": "0756bea215bf2e05254d7841253c5b9c96f55d0e61c40b092589269903a9da84"
         }
       }
+    },
+    {
+      "id": "8e3dc128582acb5ae102201850d21af02f8160bc7ee729fc208fd12adfb1b66c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-3755-2021 (LegiScan sponsor list): H.R. 3755 (Women's Health Protection Act of 2021) (117th Congress, 2021) — Creates a statutory right for providers and patients to provide/receive abortion services, bars pre-viability prohibitions, and bars post-viability prohibitions where life or health is at risk.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e1119543963a60360736538e171a8e5b56ca375354b7bbaa3062c2b1699d2d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3755/all-info",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3755-2021",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2021-09-24: yea (tally 218–211); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2842ccc8f73c1dbbf6fb10855cbd19243e080005606d7ce012a414400bceefd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2975/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2975-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-2975-2019 (LegiScan sponsor list): Women’s Health Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-2975-2019/US-HR-2975-2019.introduced.txt",
+          "sha256": "54fd063e168ac98c4fecd049b770d8277ee00716c49c3864be2c95f91ad1fe52"
+        }
+      }
+    },
+    {
+      "id": "8225ab6c5378d979098917c4b82c9781034522fd99c80c73b31752f60e3e3aa3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "yea",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: yea (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dd05292f2ae41b96ac645a6a32a90aecd78f3b362de043f655ccb33d709bab73",
+      "kind": "own-words",
+      "url": "https://elaineforcongress.com/priorities/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I also know that a strong border is essential to strengthening our nation’s security, and I was proud to support comprehensive efforts in Congress to deter illegal immigration and strengthen border security, while also providing a pathway to citizenship for those who follow our nation’s laws.",
+      "note": "Campaign site priorities page, on border security and illegal immigration",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dbf34938d613acba2993bda342bb8ae3a35ab022633940bb196aa51e5483dcab",
+          "sha256": "dbf34938d613acba2993bda342bb8ae3a35ab022633940bb196aa51e5483dcab"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "57cd24944cb46fb011e559a71928a54273a3119f8ea1079a218326cd7a10a8dd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-06",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-05-06): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "c82dd5a6220646e54f943e62049473d131e5fa6a6f712ada754309370abb79b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2839-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-11",
+      "note": "co sponsor of US-HR-2839-2021 (cosponsor 2022-07-11): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
+      "subjects": [
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+        }
+      }
+    },
+    {
+      "id": "dec848fd4d6be13b7c9042f2f0a982e1926b1b54f6210f9be41d905883456d15",
+      "kind": "own-words",
+      "url": "https://www.13newsnow.com/article/news/politics/virginia-nc-congress-members-introduce-offshore-drilling-bill/291-50843dd2-b229-4554-9cf0-b32fcac8cdf7",
+      "date": "2019-01-08",
+      "date_precision": "day",
+      "passage": "Offshore drilling is a direct threat to my district. It has the potential to hurt our environment, our military, and our economy,",
+      "note": "13NewsNow, press release statement as U.S. Representative on the Defend Our Coast Act and offshore drilling.",
+      "subjects": [
+        "offshore drilling",
+        "mid-Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6644fc6b273d5c7ed6c53fbf77692558d44d460680f323de61e4794cd35d41bc",
+          "sha256": "6644fc6b273d5c7ed6c53fbf77692558d44d460680f323de61e4794cd35d41bc"
+        }
+      }
+    },
+    {
+      "id": "853581c4fe28f58519b4beee3762e4b3e095c6e8853d4ae9100e88cb4081e49c",
+      "kind": "own-words",
+      "url": "https://www.13newsnow.com/article/news/politics/virginia-nc-congress-members-introduce-offshore-drilling-bill/291-50843dd2-b229-4554-9cf0-b32fcac8cdf7",
+      "date": "2019-01-08",
+      "date_precision": "day",
+      "passage": "I’m proud to work across state lines and party lines to ensure that we can ban offshore drilling in the Hampton Roads region and beyond.",
+      "note": "13NewsNow, press release statement as U.S. Representative on banning offshore drilling.",
+      "subjects": [
+        "offshore drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6644fc6b273d5c7ed6c53fbf77692558d44d460680f323de61e4794cd35d41bc",
+          "sha256": "6644fc6b273d5c7ed6c53fbf77692558d44d460680f323de61e4794cd35d41bc"
+        }
+      }
+    },
+    {
+      "id": "b13c1434056a6d21f40cbe739a9c1133ca9fb5de4e4b915471f8c39ad29ee608",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/elaine-luria-votes-to-protect-coasts-from-offshore-drilling/",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "passage": "As a 20-year Navy veteran, I know offshore drilling presents a clear threat to our national security, local economy, and coastal environment,",
+      "note": "Augusta Free Press, statement as U.S. Representative on the Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "offshore drilling",
+        "Atlantic and Pacific coasts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/566b22097298bb752c747004be6d3036c0adfe25aeca769785ac4ddc76c3af37",
+          "sha256": "566b22097298bb752c747004be6d3036c0adfe25aeca769785ac4ddc76c3af37"
+        }
+      }
+    },
+    {
+      "id": "a5b3c73a4de0f3be3aab9c52f7e324f7a8653f7ab8bd6688d0f5bc437abc1d4e",
+      "kind": "own-words",
+      "url": "https://virginiamercury.com/2019/04/14/rookie-va-lawmaker-will-be-loud-in-fight-against-trumps-drilling-plans/",
+      "date": "2019-04-14",
+      "date_precision": "day",
+      "passage": "I have yet to meet anyone throughout my campaign or since I’ve been in office, really, who thinks we should have drilling off the Virginia coast,",
+      "note": "Virginia Mercury interview as U.S. Representative on offshore drilling off Virginia.",
+      "subjects": [
+        "offshore drilling",
+        "Virginia coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/506acfc491fc1529efe5c594695acdfa42ed74bcaaf92eaaa4040359d8cc5650",
+          "sha256": "506acfc491fc1529efe5c594695acdfa42ed74bcaaf92eaaa4040359d8cc5650"
+        }
+      }
+    },
+    {
+      "id": "667838e91431cad6a9482ad2f1f55e1e40487b4f74c70ee3332ae9df4bba2a07",
+      "kind": "own-words",
+      "url": "https://elaineforcongress.com/priorities/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "I will continue to lead efforts to combat climate change’s impact on our local community, fight against offshore drilling, restore the Chesapeake Bay, and ensure Hampton Roads has clean air and water.",
+      "note": "Campaign website priorities page, as candidate, on offshore drilling.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dbf34938d613acba2993bda342bb8ae3a35ab022633940bb196aa51e5483dcab",
+          "sha256": "dbf34938d613acba2993bda342bb8ae3a35ab022633940bb196aa51e5483dcab"
+        }
+      }
+    },
+    {
+      "id": "dff6cebb57c5dac80dca6ceb77ebea5bed1ee9f49fe5d337373bec2a806c917e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1050-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-13",
+      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-02-13): HR 1050 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
+          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "e854f7ac4d5f785d3734e796f5539cc0cb9a96e5dc09d0adedbefc50249d48f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: yea (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "a71bdf5f76193b19f58b6b82c69a986a5cc86bb5b098baed3a1bd78e6bb81a4c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/815",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-815-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-03",
+      "note": "co sponsor of US-HR-815-2021 (cosponsor 2021-09-03): HR 815 (117th Congress): Arctic Refuge Protection Act.",
+      "subjects": [
+        "Repeals the Arctic Refuge oil and gas program",
+        "Makes the refuge's coastal plain protected wilderness"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-815-2021.introduced.txt",
+          "sha256": "cd5cdf93e06c6ee0444a4719b5c75fd86119ffe1fdb2e717885447b6f0a4ca23"
+        }
+      }
+    },
+    {
+      "id": "a44452aa644cf34284eb9f515d0ed3a08767963873d4fbeb42a3cc0308068003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: yea (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "96734418adca514d0da5574f92f31812778d07272954926d3a7bb9c3f3a748c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3116",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3116-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-21",
+      "note": "co sponsor of US-HR-3116-2021 (cosponsor 2021-07-21): HR 3116 (117th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "permanently bars oil and gas leasing and authorizations off the Atlantic coast and in the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3116-2021.introduced.txt",
+          "sha256": "f251b6ac1aa7aed4166d19ae87b0b254c5c7bae17b840e7145f29705a6b765db"
+        }
+      }
+    },
+    {
+      "id": "59f043f5e4a5e8c41a0c6a790515faeba714c0ba991bfde199cbfa6feaa196d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/291",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-291-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-25",
+      "note": "co sponsor of US-HR-291-2019 (cosponsor 2019-02-25): HR 291 (116th Congress): Coastal Economies Protection Act.",
+      "subjects": [
+        "Bars offshore oil and gas leasing in five Atlantic, Florida Straits and Eastern Gulf areas until June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-291-2019.introduced.txt",
+          "sha256": "7c1c34c7b883a8dd6845e2432feb8fc572dec55f009835f2e277c40e9da161ac"
+        }
+      }
+    },
+    {
+      "id": "a17460cbe15dce2fd539a1bce89ddf50a6c061556bcd33692d5b20b95eda78c4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-14",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-02-14): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a05e624b3acaf8b902b3b7803e6e789dbd0539c3e7849726e7dd9e53e4d12bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: yea (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "0c2742e112fb7a0f292adea05ad1b14e3993e7009258db19401dcfd1699488f7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/341",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-341-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-341-2019 (cosponsor 2019-01-08): HR 341 (116th Congress): COAST Anti-Drilling Act.",
+      "subjects": [
+        "Bans new leases and other drilling authorizations in the Atlantic, Straits of Florida and Eastern Gulf planning areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-341-2019.introduced.txt",
+          "sha256": "daafbeefe69c376461de483e59b761c16ab1184c12770358c47e9fc80ba81d6d"
+        }
+      }
+    },
+    {
+      "id": "f51511b69afce03c3ee1705cf5776eb9c3bc235dfeb5fda58c2f3eec31aab542",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/569",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-569-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-569-2021 (cosponsor 2021-01-28): HR 569 (117th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases in the Mid-Atlantic planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-569-2021.introduced.txt",
+          "sha256": "ad11fbef4519c7d06beb4617549fc6e6137ce4428004fec436302a824b5583d5"
+        }
+      }
+    },
+    {
+      "id": "0931c17778b2e6421f26116c9587b22ab6b02dc0c01e95490a7a21a2eee86c8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/337",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-337-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-337-2019 (cosponsor 2019-01-08): HR 337 (116th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases in the Mid-Atlantic planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-337-2019.introduced.txt",
+          "sha256": "a7f981f6b4418420fd6fee94330e016e81a1cf3a26c441f1b6aa89f0b0809829"
+        }
+      }
+    },
+    {
+      "id": "b732e52e062846774135f68d47cc24aef0ba3f34359f8510674038e9102e209f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/309",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-309-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-07",
+      "note": "co sponsor of US-HR-309-2019 (cosponsor 2019-02-07): HR 309 (116th Congress): Stop Arctic Ocean Drilling Act of 2019.",
+      "subjects": [
+        "Bans new or renewed oil and gas leases and authorizations in the Arctic Ocean"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-309-2019.introduced.txt",
+          "sha256": "170016b6238386635e3d81a3e419bea01f3a16d361a521c43d460091fe542f30"
+        }
+      }
+    },
+    {
+      "id": "581e5d34f5f15e2a92cc56fe4f9a5adcf20dbcc3ac2ecfb362d1567589a328f5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-03",
+      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-04-03): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "1d703cf6639c5b2e61eae96b4d1c2e394b8dac7b0397f827ee32c4c418ddd850",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2022-12-14/html/CREC-2022-12-14-pt1-PgH9735.htm",
+      "date": "2022-12-14",
+      "date_precision": "day",
+      "passage": "I would witness an attempt by our own President and his allies to subvert the Constitution and summon a mob to disrupt the counting of electoral votes of a free and fair election.",
+      "note": "Farewell speech in the U.S. House, Congressional Record.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e0ed2471009f43bc8f13f0989975bf92c5c9cb263f8fa42dd7577dd55e600436",
+          "sha256": "e0ed2471009f43bc8f13f0989975bf92c5c9cb263f8fa42dd7577dd55e600436"
+        }
+      }
+    },
+    {
+      "id": "e8fea7465df80dbe8521fb0270454eb495d436730ffe86f84e4bb0030d74c810",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/14/text",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Trump for his call to the Georgia Secretary of State on January 2, 2021, during which he asked Secretary Raffensperger to overturn the results of a freely and fairly administered election in the State of Georgia, thereby compromising the very foundation of our Constitution;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 14, 117th Congress: Censuring and condemning President Donald J. Trump for attempting to overturn the results of the November 2020 presidential election in the State of Georgia.",
+      "note": "The measure they sponsored, dated 2021-01-04; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ef17135d6f6068e48c49ea8beb611509a58e74a3f0cbf5cd1235bb5fdfa9479a",
+          "sha256": "ef17135d6f6068e48c49ea8beb611509a58e74a3f0cbf5cd1235bb5fdfa9479a"
+        }
+      }
+    },
+    {
+      "id": "d7cb15b8ab773c227d450af6fbdeb1c1db9c4797e7d4c395c473e7255acb2592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/24/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "In the months preceding the Joint Session, President Trump repeatedly issued false statements asserting that the Presidential election results were the product of widespread fraud and should not be accepted by the American people or certified by State or Federal officials.",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 24, 117th Congress: Impeaching Donald John Trump, President of the United States, for high crimes and misdemeanors.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d68cd630461de691860751819d7ee1f65bb7531846c423eb2ae57f905bf674c9",
+          "sha256": "d68cd630461de691860751819d7ee1f65bb7531846c423eb2ae57f905bf674c9"
+        }
+      }
+    },
+    {
+      "id": "34241eb0018c3e471ae6b86cd90c1f65e323292eb952569e7cea7a2af092b5ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/21/text",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Biden won the 2020 Presidential election with more than 81 million votes and defeated President Trump 306–232 in the Electoral College, a margin pronounced to be a “landslide” by President Trump when he won by the same Electoral College numbers in 2016, but President Trump never accepted these election results as legitimate and waged a protracted campaign of propaganda and coercive pressure in the Federal and State courts, in the state legislatures, with Secretaries of State, and in Congress to nullify and overturn these results and replace them with fraudulent and fabricated numbers;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 21, 117th Congress: Calling on Vice President Michael R. Pence to convene and mobilize the principal officers of the executive departments of the Cabinet to activate section 4 of the 25th Amendment to declare President Donald J. Trump incapable of executing the duties of his office and to immediately exercise powers as acting President.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b0cc1d2f58a5ff70852538f15a206c17d7598ed8d9416ac84dba4b49b46dbf6b",
+          "sha256": "b0cc1d2f58a5ff70852538f15a206c17d7598ed8d9416ac84dba4b49b46dbf6b"
+        }
+      }
+    },
+    {
+      "id": "3b67cdd2a60d36fee78a22c0e1340f2afa918181970008ec71133059e478d99f",
+      "kind": "own-words",
+      "url": "https://vademocrats.org/news/new-video-rep-luria-upholds-oath-kiggans-doubts-biden-election-win/",
+      "date": "2022-07-21",
+      "date_precision": "day",
+      "passage": "Like all of us, I watched with horror as our Capitol was overrun on January 6 by those seeking to overturn a free and fair election. As a 20-year Navy veteran, I swore an oath multiple times through my career to support and defend our constitution against all enemies foreign and domestic.",
+      "note": "Said as a member of the U.S. House and of the January 6 committee, printed in a party press release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/03540b6deb4b8acd4a1966f4f41362aade6aec62ad2ec7d4594562f18ca89b23",
+          "sha256": "03540b6deb4b8acd4a1966f4f41362aade6aec62ad2ec7d4594562f18ca89b23"
+        }
+      }
+    },
+    {
+      "id": "0ef99eeb230882c8f8420e8e0a4ac149e25d89d467fbd190e4fca9262388f852",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/elaine-luria",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "There are legal means by which to object or question election results, and those are through the courts and through procedures.",
+      "note": "Said at a debate in Virginia Beach as a member of the U.S. House, asked about false claims of stolen presidential elections. Quoted by Raw Story.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba",
+          "sha256": "34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba"
+        }
+      }
+    },
+    {
+      "id": "a5bcf48f8ca437559e2a84436c8e8f1445ec192a56631822be6658102592f991",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/elaine-luria",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "Donald Trump knew that was a lie when he said it, he convinced millions of Americans of it,",
+      "note": "Same debate, on the claim that the 2020 election was stolen. Quoted by Raw Story.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba",
+          "sha256": "34e68e2f388855d307608be40e4c2137478df9b0f6ec1ecaca093bfa71844fba"
+        }
+      }
+    },
+    {
+      "id": "bae5d7699b6b9c90f110cb8cd9cc10cc58d2e1513de123857cdec389ce982a4d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/watch-rep-luria-describes-trumps-coordinated-multi-part-plan-to-overturn-2020-election-results",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "These actions, taken directly by the president himself, made it clear what his intentions were: to prevent the orderly transfer of power",
+      "note": "Said at a hearing of the January 6 committee as a member of the U.S. House, on efforts to overturn the 2020 result. Quoted by PBS News.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.859Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8c86af880387e1ccdc0a4c225716c70f761f29dbbfea71f6451a3a610119dead",
+          "sha256": "8c86af880387e1ccdc0a4c225716c70f761f29dbbfea71f6451a3a610119dead"
+        }
+      }
+    },
+    {
+      "id": "09bf6a77e21f3fe033afd996d8306fc82ab21c3719f796596d2e5c5fc421c8ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7301",
+      "date": "2020-06-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "H.R. 7301 (2020), U.S. House: House passage",
+      "note": "Passed 232 to 180. The bill gives housing help during the COVID-19 pandemic, including rent help, limits on evictions and foreclosures, and aid for homeless people. Much of it is about renters and homeowners in general.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a2cb04d3ad93d2d81a00b558e2c7b231bfe188d3e7d8c772c1ee67206319e3b5",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/luria-backs-bill-helping-homeless-veterans-through-covid-19/",
+      "date": "2020-07-29",
+      "date_precision": "day",
+      "passage": "The Homeless Veterans Coronavirus Response Act takes steps to ensure our homeless veterans are safe, secure, and healthy during this health and economic crisis. We must expand services and swiftly pass this bill to protect those who have bravely served our country.",
+      "note": "Statement as a U.S. representative in support of H.R. 7105, more veterans’ services for homeless veterans during the pandemic.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.124Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0dc3b99bec6040ff48e6b475a7d64630a8c6cf5bd58d42d21144d27202367adc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1884",
+      "date": "2019-05-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1884-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1884 (2019): Protecting Pre-Existing Conditions and Making Health Care More Affordable Act of 2019",
+      "subjects": [
+        "lower premiums for people who buy their own insurance, and block federal rules that loosened standards for association and short-term plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "055588d33a734414f7ad47c8be4edbf83539e054d941f3eeb398d83f17a0a5a8",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/?p=309732",
+      "date": "2022-12-08",
+      "date_precision": "day",
+      "passage": "I was proud to vote today to ensure that the federal government will never stand in the way of Americans marrying the person they love and send the bipartisan Respect for Marriage Act to President Biden’s desk for his signature,",
+      "note": "Praises 2022 law for the freedom to marry",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 39",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -374,6 +1393,139 @@
       "found": 3,
       "at": "2026-10-27T18:43:03.437Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Elaine Luria\" Virginia Congress guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 4 pages listed, 2 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Elaine Luria\" Virginia Congress oil gas coal drilling energy production: finished",
+        "7 pages listed, 6 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1371547/congresswoman-elaine-luria-votes-to-protect-our-coasts-from-offshore-drilling"
+      ],
+      "found": 5,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T05:06:37.859Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Elaine Luria\" Virginia Congress school library books book ban: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://luria.house.gov/media/press-releases/congresswoman-elaine-luria-fights-homeless-veterans-during-covid-19-pandemic Congresswoman Elaine Luria Fights for Homeless Veterans During COVID-19 Pandemic (the site asks our tools to stay out)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.124Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1,0 +1,301 @@
+{
+  "politician_id": "1d62bc74-ec47-43cd-9dbf-4d73467ea8a5",
+  "findings": [
+    {
+      "id": "2676eb693f1fe244de07796c73e32f6df9dca14c868d66394c6eb39534106273",
+      "kind": "own-words",
+      "url": "https://www.capeandislands.org/2022-10-18/voter-id-voter-fraud-take-center-stage-in-connecticut-secretary-of-the-state-debate",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "“You think about the 1.8 million voters who vote here in Connecticut – it’s what most people would call an acceptable risk. I think zero fraud is naive and unrealistic,” Thomas said.",
+      "note": "Stephanie Thomas, in a candidate debate. Debate for Connecticut Secretary of the State, reported by public radio. About voter fraud in general, not the 2020 presidential result; no statement from her on who won 2020 found. Question asked is not in the opened text.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.039Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c105454c29cef3f6fd50fede04bd30810b2f6493d8d75e1d7cc23fd6a2f28bf5",
+          "sha256": "c105454c29cef3f6fd50fede04bd30810b2f6493d8d75e1d7cc23fd6a2f28bf5"
+        }
+      }
+    },
+    {
+      "id": "5ddf15fb19635f5e2dd62bc9ef4fa794dcf325a9c7d55e5ed52dd6e78c5da2c0",
+      "kind": "own-words",
+      "url": "https://ctmirror.org/2025/04/11/cts-election-system-doesnt-need-to-be-saved-democracy-does/",
+      "date": "2025-04-11",
+      "date_precision": "day",
+      "passage": "Both the SAVE Act and the executive order would be bad for Connecticut, bad for voters, and bad for taxpayers.",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opinion article written by this person as Connecticut's top elections official.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c669c93a042d97017dce562e9e7f0de23c0b1726af613f41362cfeb947334c96",
+          "sha256": "c669c93a042d97017dce562e9e7f0de23c0b1726af613f41362cfeb947334c96"
+        }
+      }
+    },
+    {
+      "id": "1fec0b5f05e6492cbdf2b9a1b0e3dd704dcb0b5c0295d00aab3d8d49fafb3d23",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Stephanie_Thomas_(Connecticut)#Campaign_themes",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "We need gun laws that expand upon the work of activists and legislators to make Connecticut an even safer place.",
+      "note": "Ballotpedia candidate survey answer on policy priorities, earlier campaign",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2a61aad57b2ff97f9e9ad19e4281e0dea34724031334d013930778e683bbe3d8",
+          "sha256": "2a61aad57b2ff97f9e9ad19e4281e0dea34724031334d013930778e683bbe3d8"
+        }
+      }
+    },
+    {
+      "id": "b639835a0a69cd7bdf3e9cfd2387c1866640ac3fbf304f62dd78218c7f27f64f",
+      "kind": "own-words",
+      "url": "https://ctnonprofitalliance.org/stephanie-thomas/",
+      "date": "2018-09-26",
+      "date_precision": "day",
+      "passage": "I have seen families torn apart by gun violence when common sense gun laws are not passed.",
+      "note": "Answer to CT Nonprofit Alliance candidate questionnaire, earlier campaign",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/56749427460bbc353bc070fa51b7662d92db164fc8da08aa3456858243917b9e",
+          "sha256": "56749427460bbc353bc070fa51b7662d92db164fc8da08aa3456858243917b9e"
+        }
+      }
+    },
+    {
+      "id": "c4f97b83a0d6065d962316a35caa9504b8669a2096cfe5190679c323785faaa2",
+      "kind": "own-words",
+      "url": "https://www.ctpublic.org/news/2022-10-18/voter-id-voter-fraud-take-center-stage-in-connecticut-secretary-of-the-state-debate",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "a solution very much in search of a problem.",
+      "note": "Debate as a candidate for secretary of the state, in the part \"On presenting photo ID to vote\". The article reads: she says mandating government ID is \"a solution very much in search of a problem.\" \"The incidents of people showing up at the polls - trying to impersonate someone else?\" she said. \"Honestly, we should be so lucky.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 22",
+        "fetched_at": "2026-12-27T08:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7a0e98ab69765fd844b51322ebaf120c334396f6285201b0b9e68a38396e4601",
+          "sha256": "7a0e98ab69765fd844b51322ebaf120c334396f6285201b0b9e68a38396e4601"
+        }
+      }
+    },
+    {
+      "id": "5ef9f02763848d1641258883cba1e5ab6d43e299588a71ab2961817889fa9ba4",
+      "kind": "record",
+      "url": "https://www.cga.ct.gov/2022/VOTE/H/PDF/2022HV-00065-R00HB05414-HV.PDF",
+      "date": "2022-04-19",
+      "date_precision": "day",
+      "instrument_id": "CT-HB-5414-2022",
+      "act": "yea",
+      "motion": "passage as amended, Roll Call 65",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CT House, final passage in the House, 2022-04-19: yea (tally 87–60); census gate: none. What the bill does: It lets nurse-midwives, advanced practice nurses and physician assistants provide some abortions, and protects people in Connecticut against other states' lawsuits and orders about abortion care. It keeps the state's existing line: no abortion once a fetus could survive outside the womb, except for the patient's life or health. It became Public Act 22-19.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a678a9fe7ac9f109c0a319a6d991c7263b21eab307344e149e5aeaede82d3d2",
+      "kind": "own-words",
+      "url": "https://vote.ctnewsjunkie.com/candidates/1834",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "we need affordable healthcare for all Connecticut residents, which is why I support a public option to allow individuals the chance to have insurance separate from their employment, and to give small businesses and nonprofits a more affordable option.",
+      "note": "Her candidate profile answer on health insurance during COVID-19.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Stephanie Thomas \"2020 election\" Biden won OR stolen OR fraud Connecticut",
+        "search: Connecticut Secretary of the State Stephanie Thomas 2020 presidential election Biden legitimate OR big lie OR election denial statement",
+        "search: Stephanie Thomas Connecticut secretary of the state 2022 campaign 2020 election Rapini Thomas said Biden fair",
+        "search: Stephanie Thomas Dominic Rapini debate secretary of the state 2020 election Biden won question answer",
+        "opened: https://ctmirror.org/2022/10/18/ct-secretary-of-the-state-debate-stephanie-thomas-dominic-rapini/",
+        "opened: https://www.capeandislands.org/2022-10-18/voter-id-voter-fraud-take-center-stage-in-connecticut-secretary-of-the-state-debate",
+        "opened: https://www.theday.com/?p=328571 (no article text)",
+        "blocked: https://www.pressreader.com/usa/new-haven-register/20221021/281681143801613 (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.039Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Stephanie Thomas Secretary of the State Connecticut \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://portal.ct.gov/sots/press-releases/2026-press-releases/a-disaster-for-election-administration",
+        "https://portal.ct.gov/sots/press-releases/2025-press-releases/secretary-of-the-state-thomas---save-act-is-bad-for-connecticut",
+        "https://ctmirror.org/2026/03/26/ct-democrats-save-america-act/",
+        "https://connecticut.news12.com/chaos-in-ct-states-top-election-official-raises-alarm-about-proposed-voting",
+        "https://www.newsfromthestates.com/article/ct-governor-secretary-state-speak-out-against-save-america-act",
+        "https://www.ctpublic.org/news/2026-04-20/what-ct-voting-registrars-are-saying-about-save-act",
+        "https://portal.ct.gov/sots/press-releases/2025-press-releases/secretary-thomas-tells-congress-invest---do-not-interfere",
+        "https://portal.ct.gov/sots/press-releases/previous-years/2025-press-releases/sots-stephanie-thomas-slams-trumps-executive-order----its-an-unlawful-overreach-that-hurts-voters"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Stephanie Thomas\" Connecticut Secretary of the State asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stephanie Thomas\" Connecticut Secretary of the State guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 24 pages listed, 20 opened and read, 4 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Stephanie Thomas\" Connecticut Secretary of the State campaign website issues abortion life reproductive rights; \"Stephanie Thomas\" Connecticut Secretary of the State candidate questionnaire voter guide answers abortion exceptions weeks; \"Stephanie Thomas\" Connecticut Secretary of the State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stephanie Thomas\" Connecticut Secretary of the State oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Stephanie Thomas\" Connecticut Secretary of the State candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
+}

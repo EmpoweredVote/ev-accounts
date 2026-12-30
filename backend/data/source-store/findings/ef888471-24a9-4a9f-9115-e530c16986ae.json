@@ -59,6 +59,78 @@
           "sha256": "7636c314559d7c4f2e70edf43f46a29d2a4d2e9a2891fd2c034a70a61f92ffd1"
         }
       }
+    },
+    {
+      "id": "2d37a97bdc03dcc54c2d19acb6ddf6b3720e92d4ba906bc7096bbebde76aee9e",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S2545/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2545-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e10a5e742beb593c553b9583a85222f4b7b8f39e5201c4730a7a62fd1636ceeb",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H4954.pdf",
+      "date": "2022-07-13",
+      "date_precision": "day",
+      "passage": "An Act expanding protections for reproductive rights.",
+      "act": "yea",
+      "motion": "Voted yes on the final passage of House Bill 4954 in the Senate, 40 to 0",
+      "note": "Voted yes on House Bill 4954 in the Senate on 2022-07-13 (40 to 0), titled \"An Act expanding protections for reproductive rights\".",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -136,6 +208,159 @@
       "found": 0,
       "at": "2026-11-01T01:35:40.495Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Massachusetts voter ID ballot question 2026 legislators statement",
+        "search: Massachusetts state representative candidate questionnaire voter ID Vote411",
+        "search: Massachusetts Legislature Election Laws Committee hearing voter ID bill testimony",
+        "search: Massachusetts state senator SAVE Act proof of citizenship statement Spilka OR Finegold OR Edwards",
+        "search: Massachusetts Republican legislators voter ID Tarr Ayers Tarsky Kilcoyne Donaghue",
+        "search: Massachusetts House Speaker Mariano voter ID comments",
+        "search: Massachusetts voter ID initiative petition 2026 Republicans signatures legislators",
+        "search: Massachusetts mail-in voting ID number Legislature VOTES Act Galvin legislators",
+        "search: Massachusetts House debate amendment voter ID roll call Republicans",
+        "search: Massachusetts lawmakers SAVE America Act oppose state legislators letter",
+        "search: Massachusetts candidate debate voter ID photo ID polls state senate race",
+        "search: Massachusetts League of Women Voters voter guide state representative voter ID answer",
+        "search: Ternullo condemns Michael Day vote against voter ID amendment 1587",
+        "search: Massachusetts politicians decry SAVE America Act voter ID February 2026",
+        "search: Jeff Roy Franklin Observer debate in print voter ID Question",
+        "search: House rejects voter ID amendment Lombardo budget 27-131 State House News",
+        "search: voter ID Massachusetts state rep op-ed OR newsletter OR my position Democrat representative",
+        "search: GOP push to require voter ID fizzles out Massachusetts",
+        "search: Massachusetts Senate budget amendment voter ID Senate vote Dooner OR Cronin OR Rodrigues OR Moore",
+        "search: Massachusetts Republican candidate state rep 2024 campaign website election integrity voter ID Question 5",
+        "search: Massachusetts voter ID ballot question 2026 legislators say",
+        "search: Massachusetts Joint Committee on Election Laws hearing voter ID bill testimony",
+        "search: Massachusetts House debate voter ID amendment Mariano Michlewitz",
+        "search: Massachusetts SAVE Act proof of citizenship Galvin Spilka Mariano statement",
+        "search: Massachusetts Senate Republicans voter ID Tarr Tarsky Dooner bill",
+        "search: Massachusetts voter ID initiative petition 2026 ballot Legislature Democrats respond",
+        "search: Massachusetts mail-in ballot ID number bill legislators",
+        "search: State House News Service voter ID Massachusetts Republicans amendment rejected",
+        "search: malegislature.gov voter identification bill H. S. photo ID polls",
+        "search: Massachusetts lawmakers SAVE America Act oppose Trump executive order elections citizenship",
+        "search: Massachusetts voter ID Question 2026 Keenan Cronin Rodrigues Michlewitz op-ed",
+        "search: Massachusetts voter ID poll lawmakers Ayers Cahill Ouellette Hamilton Reid",
+        "search: Massachusetts House rejects photo ID amendment FY2027 budget Lombardo Thurber",
+        "search: Massachusetts politicians decry SAVE America Act voter ID Boston Globe February 2026",
+        "search: GOP push to require voter ID fizzles out Massachusetts signatures",
+        "search: Massachusetts Senate budget amendment voter ID Fattman Dooner rejected roll call",
+        "search: Massachusetts House Democrats voter ID ballot question 2026 statement Mariano",
+        "search: Massachusetts legislators SAVE Act letter oppose state legislators sign",
+        "search: Massachusetts Republican legislators voter ID bill Tarr Ayers Cahill press release",
+        "search: Massachusetts voter ID ballot question 2026 Spilka Mariano op-ed",
+        "search: Massachusetts Senate Democrats statement Trump executive order elections proof of citizenship mail ballots",
+        "search: Massachusetts lawmakers testimony voter ID hearing Joint Committee on Election Laws",
+        "search: Massachusetts state representative op-ed voter ID photo ID polls",
+        "search: Massachusetts Senate Republican Caucus voter ID initiative petition legislature",
+        "search: Massachusetts Galvin SAVE Act voter rolls DOJ lawsuit legislators statement",
+        "search: Massachusetts legislators amicus brief mail ballot ID proof of citizenship executive order",
+        "search: Massachusetts voter ID question November 2026 ballot lawmakers quoted",
+        "search: Massachusetts state senator newsletter voter ID SAVE America Act",
+        "search: Massachusetts politicians decry SAVE America Act voter ID boston.com",
+        "search: Massachusetts House Republican Leader Brad Jones voter ID OR Andrew Tarr voter ID",
+        "search: Massachusetts legislature Election Laws committee voter ID hearing July 2025 Republicans testify Cataldo Cronin",
+        "search: Massachusetts lawmakers react Trump executive order mail-in voting state Rep Sen statement Election Laws",
+        "search: Massachusetts Democratic lawmakers letter Congress delegation SAVE Act state legislators",
+        "https://malegislature.gov/Events/Hearings/Detail/5272"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Cronin\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Cronin\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"John Cronin\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"John Cronin\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 9 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John J. Cronin Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:29:52.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Cronin\" Massachusetts state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Cronin\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has John J. Cronin of Massachusetts state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"John J. Cronin Massachusetts state senate official website issues health care\": finished",
+        "16 pages listed, 15 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:19:47Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -448,6 +448,555 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "b0404e419a1eec976a300c8a71c34136a6416a82bc23d1248ef2e764ebe95bcc",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-07-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "C RPT Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, C RPT Adopted, 2013-07-22: nay (tally 70–40); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "66ad20918c2584102e84a82cddacd362739bec2654071fbc599e9772eef64490",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-28",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Second Reading, 2014-05-28: nay (tally 63–52); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "0b395e8d02c9d85c8526cabdf84692aa282c171e13c716ad7abb2acba7ec1c61",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC House, Third Reading, 2014-05-29: nay (tally 64–50); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6139f6cab5ee1424423cb5cef66ccef52c66a4052110cc4cc0fff51f37f13f94",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: nay (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d9be4620c4425898cd1639ecf4202144131842e12298cbb80da3b89022668",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H716&votesToView=all",
+      "date": "2013-05-07",
+      "date_precision": "day",
+      "instrument_id": "NC-H-716-2014",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-07: nay (tally 79–40); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex selection)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32b10617fe9fb164818543d5ed36453a2f3a6dd526b4e473b09d11e25d76f695",
+      "kind": "record",
+      "url": "https://api.politifact.com/factchecks/2023/may/17/tricia-cotham/after-switching-parties-tricia-cotham-flip-flops-o/",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes on the 2023 abortion bill (SB 20) in the NC House, as described by PolitiFact; the page says she later voted to override the veto on May 16.",
+      "note": "voted yes on the 2023 abortion bill (SB 20) in the NC House, as described by PolitiFact; the page says she later voted to override the veto on May 16. The page says: Cotham voted in favor of the GOP’s abortion bill when it first passed the House on May 3. The bill restricts most abortions after the 12th week of pregnancy, with exceptions for rape, incest, fetal viability and the mother’s health.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4c0911d4b365f7e3784d62b31b5935bdf08de3228bc4a0e87abd172d36637558",
+      "kind": "own-words",
+      "url": "https://api.politifact.com/factchecks/2023/may/17/tricia-cotham/after-switching-parties-tricia-cotham-flip-flops-o/",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "Now, more than ever, we need leaders who will be unwavering and unapologetic in their support of abortion rights. I’ll fight to codify Roe in the (North Carolina General Assembly) and continue my strong record of defending the right to choose.",
+      "note": "Her May 2022 tweet, earlier in her time as a House member of another party.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bc0098b6997d2a6a8892a1eb4bc93b5324c1f2369b654a89f269c8c7da215312",
+          "sha256": "bc0098b6997d2a6a8892a1eb4bc93b5324c1f2369b654a89f269c8c7da215312"
+        }
+      }
+    },
+    {
+      "id": "47ce892deb93bd62805c9fc930e1b9f7145d97e1595db09bf14e7753816093ed",
+      "kind": "record",
+      "url": "https://api.politifact.com/factchecks/2023/may/17/tricia-cotham/after-switching-parties-tricia-cotham-flip-flops-o/",
+      "date": "2023",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "co-sponsored a bill to codify Roe protections in 2023, per PolitiFact (bill number not printed).",
+      "note": "co-sponsored a bill to codify Roe protections in 2023, per PolitiFact (bill number not printed). The page says: After winning her election and taking her seat in the Legislature, Cotham co-sponsored a bill that would have codified abortion protections previously granted by the Supreme Court’s Roe v. Wade decision.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9a90427773aad5bdb0276cfd4f985974a0f60aaedc38e523c54aa8819146d269",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: yea (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "772c019ab68800b75072f7eb3af99bdc84c2b3e3667cacb0d221c474309f6479",
+      "kind": "record",
+      "url": "https://theusconstitution.org/wp-content/uploads/2017/12/HHS_v_Florida_Merits_Amicus_Final-1.pdf",
+      "date": "2012-01-12",
+      "date_precision": "day",
+      "passage": "Amici State Legislators support the steps toward effective health care reform undertaken in the Affordable Care Act and believe that the Act is fully constitutional.",
+      "act": "signed",
+      "motion": "Supreme Court brief of 518 state legislators in Department of Health and Human Services v. Florida, No. 11-398",
+      "note": "Named as a state legislator among the 518 for whom this court brief was filed. It asks the Supreme Court to uphold the duty to buy insurance in the Affordable Care Act as within the powers of Congress. \"Amici\" are the people who join such a brief.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49",
+          "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
+        }
+      }
+    },
+    {
+      "id": "7c337b9d9ef6bab611cca4954c80e073af4487dfd9e1b7209e44bd51184ca824",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2015/H1078",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-1078-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 1078 (2016): The Equality for All Act.",
+      "subjects": [
+        "a bill to ban discrimination in North Carolina based on sexual orientation, gender identity and other traits, for example in housing and job"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "afdb64f321b87c2505a80eca37773b0ebe78b4fe5118bb46573bf704fc169271",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2015/H1118",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-1118-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 1118 (2016): Provide Protections Against Discrimination.",
+      "subjects": [
+        "a bill to ban discrimination in North Carolina based on sexual orientation, gender identity or veteran status in jobs and public places, and"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d9dca4e6badfd943c7e63d3291e0919c2ff8f66558e0527a083e4fbeba490904",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H269&votesToView=all",
+      "date": "2013-05-15",
+      "date_precision": "day",
+      "instrument_id": "NC-H-269-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-15: nay (tally 74–37).",
+      "subjects": [
+        "create state scholarships for children with disabilities that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35dbdbe6b779a94970e16f7233d654a5780836fcfa9eb836be028d8d43f394a5",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H269&votesToView=all",
+      "date": "2013-07-22",
+      "date_precision": "day",
+      "instrument_id": "NC-H-269-2013",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2013-07-22: nay (tally 90–21).",
+      "subjects": [
+        "create state scholarships for children with disabilities that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6b8a4836dfcf2e26fb31796c807fc9e2c0f3a675ccdf505827379ec5d775905",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=S561&votesToView=all",
+      "date": "2015-09-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-561-2015",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2015-09-29: nay (tally 100–14).",
+      "subjects": [
+        "add money to the state scholarships that help children with disabilities attend private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "038f2dc902327e525543285069566ec7483deaa0eaa3edf9a78c65a69c10b30d",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-823-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 823 (2023): Eliminate School Choice Program Waitlists",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8288f07612b30dc1dc77e4e9cc20847c95f821c56f63fc3de4681418742a602",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2023-05-17: yea (tally 65–45).",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "beeb480f0eea4c88b43b3dca05b533fec0b194ed1a197ce011980aaffa795763",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-07-30: yea (tally 69–47).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c02b054c46ebd1d602ffd6de7e5c5163760f103dd7e7e515b0508a45633d8f1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: yea (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -502,6 +1051,75 @@
       "found": 1,
       "at": "2026-10-27T14:26:11.661Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tricia Ann Cotham\" North Carolina state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tricia Ann Cotham\" North Carolina state representative campaign website issues abortion life reproductive rights; \"Tricia Ann Cotham\" North Carolina state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Tricia Ann Cotham\" North Carolina state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 5 opened, 9 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Tricia Ann Cotham Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:20:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tricia Ann Cotham\" North Carolina state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tricia Ann Cotham\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

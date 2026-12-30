@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:28:19.874Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ee5ae8d1e2f5d92bb025b63b93bf95d4b0bf5682d35169b4b040d49d6ec097c2",
+          "sha256": "ee5ae8d1e2f5d92bb025b63b93bf95d4b0bf5682d35169b4b040d49d6ec097c2"
+        }
       }
     },
     {
@@ -39,7 +43,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:28:19.874Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/87f4f919f1a2d37780558a1852de97cb81fe92de0126dfb5450484febf3ad4c1",
+          "sha256": "87f4f919f1a2d37780558a1852de97cb81fe92de0126dfb5450484febf3ad4c1"
+        }
       }
     },
     {
@@ -60,7 +68,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T16:28:19.874Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/87f4f919f1a2d37780558a1852de97cb81fe92de0126dfb5450484febf3ad4c1",
+          "sha256": "87f4f919f1a2d37780558a1852de97cb81fe92de0126dfb5450484febf3ad4c1"
+        }
       }
     },
     {
@@ -931,6 +943,463 @@
         "fetched_at": "2026-11-13T01:27:26.552Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5460009a100defe04bf35aac02d5b2621c8923130513182d284d1799194cc968",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "AB 1973 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 1973 Aguiar-Curry Assembly Third Reading, 2026-05-18: nay (tally 53–16); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a44bbc0d1adfdfe599d4eb455b5c36c689a587cc50893b57d1ed464192883f05",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "nay",
+      "motion": "AB 2540 Stefani Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 2540 Stefani Assembly Third Reading, 2026-05-26: nay (tally 60–18); census gate: none.",
+      "subjects": [
+        "college health centers must offer medication abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "965052aad65aa59aa638e02cd9b211077d1a1ea85d0d68c2b2eb0fdc19dccf8a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB260",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-260-2025",
+      "act": "nay",
+      "motion": "AB 260 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 260 Aguiar-Curry Assembly Third Reading, 2025-05-19: nay (tally 61–11); census gate: none.",
+      "subjects": [
+        "shield and access for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7cac9c0e406f7a48735fcaedca7bbb4d7f90c544c77dd3aa4af496e863822a3e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB54",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-54-2025",
+      "act": "nay",
+      "motion": "AB 54 Krell Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 54 Krell Assembly Third Reading, 2025-05-12: nay (tally 61–10); census gate: none.",
+      "subjects": [
+        "shield for medication abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c6bd0b85fa837a4f52c470ee85f770aa7cbadbb406fa485d73f6f3b652f9648c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1448",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1448-2025",
+      "act": "nay",
+      "motion": "AB 1448 Hart Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1448 Hart Concurrence in Senate Amendments, 2026-08-27: nay (tally 46–18); census gate: none.",
+      "subjects": [
+        "Bars state oil and gas leases in marine protected areas and national marine sanctuaries",
+        "Bars new state-water leases for infrastructure that supports newer federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1448-2025.chaptered.txt",
+          "sha256": "c38d6c267ffd381e7df1021e579592e6e0ad6d1903a7ab885411fb73ae9bed47"
+        }
+      }
+    },
+    {
+      "id": "4ae3785d02ec3110c261b30fe48e4a65d697e3b0dbc1cd37e66fd2d57e0c0b75",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2711",
+      "date": "2026-05-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2711-2025",
+      "act": "yea",
+      "motion": "AB 2711 Ellis Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 2711 Ellis Assembly Third Reading, 2026-05-28: yea (tally 47–4); census gate: near-unanimous.",
+      "subjects": [
+        "Sets deadlines for completeness checks and decisions on drilling notices, with approval by default if the state misses the decision deadline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2711-2025.amended-senate.txt",
+          "sha256": "2391cb042bd8ae3fb51720373973407a263e57a57365fc77d3a116cd2e34f61e"
+        }
+      }
+    },
+    {
+      "id": "69f79b22b272513b7c17ef84932102b6a898202b3236418c9ff7abc8de50b70a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "yea",
+      "motion": "SB 237 Grayson Senate Third Reading By WILSON",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, SB 237 Grayson Senate Third Reading By WILSON, 2025-09-13: yea (tally 66–4); census gate: near-unanimous.",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "d9ac9133be84265682d87b038eebeb7a1ab43d65f361d4dd756879456f68f70c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "nay",
+      "motion": "SJR 12 Laird Senate Third Reading By Hart",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SJR 12 Laird Senate Third Reading By Hart, 2026-08-03: nay (tally 56–13); census gate: none.",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
+    },
+    {
+      "id": "fc8e8ddecf88b62709cc3bbb84151f02f291f050799803cf068ed8a5a98962b3",
+      "kind": "own-words",
+      "url": "https://www.kpbs.org/news/politics/2014/07/11/demaio-peters-answer-questions-climate-change-immi",
+      "date": "2014-07",
+      "date_precision": "month",
+      "passage": "Any immigration reform must start by properly securing the border. If we do not fully secure the border today, we will continue to have crises like the flood of refugees we recently witnessed.",
+      "note": "Answer to KPBS candidate questionnaire in 2014 congressional race, on immigration reform",
+      "subjects": [
+        "border security",
+        "immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1d5594d61aa8e740fd722804cba5a77e8a238f572f5c38000e6e2fe85b2a92a2",
+          "sha256": "1d5594d61aa8e740fd722804cba5a77e8a238f572f5c38000e6e2fe85b2a92a2"
+        }
+      }
+    },
+    {
+      "id": "b3ce1d5d4bddd4b1adeaf909cba4023f348558d46fc1fcc57c2e6ede09a53b06",
+      "kind": "own-words",
+      "url": "https://www.voiceofsandiego.org/2014/07/09/demaio-send-them-back-peters-the-law-says-they-get-a-chance/",
+      "date": "2014-07",
+      "date_precision": "month",
+      "passage": "Until you secure the border you can make all sorts of other changes in immigration rules and it will still not solve the crisis of a steady flow of individuals breaking the law, crossing the border and putting a strain on communities such as San Diego",
+      "note": "Quoted by Voice of San Diego on Central American children arriving at the border in 2014; a separate asylum statement on the page is from his spokesman and is not copied",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b8d13c6dddc3fe0e63497508f09740071f9a452f50e0c64bda00943dd435bdbd",
+          "sha256": "b8d13c6dddc3fe0e63497508f09740071f9a452f50e0c64bda00943dd435bdbd"
+        }
+      }
+    },
+    {
+      "id": "3515dec22fb463eaed3445a11e0f1407b144b10804ef6144726d673a529fb9eb",
+      "kind": "own-words",
+      "url": "https://reformcalifornia.org/news/alarming-spike-in-terror-risk-at-border-in-california",
+      "date": "2024-05-30",
+      "date_precision": "day",
+      "passage": "We have to secure the border, build the wall, end sanctuary state and city policies, repeal and end taxpayer-funded benefits for illegal immigrants, fully staff the border and provide Border Patrol with the resources they need, and stop releasing illegal immigrants into our communities,",
+      "note": "Quoted on Reform California site on border policy steps",
+      "subjects": [
+        "border security",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d34ab2d2eb3426d5bc6bf646fee5cf6e20b5260bc119c7c0b0094d285c203ae7",
+          "sha256": "d34ab2d2eb3426d5bc6bf646fee5cf6e20b5260bc119c7c0b0094d285c203ae7"
+        }
+      }
+    },
+    {
+      "id": "afc09d68874ac30bc7716bc5a0a4e1722bc633e6c3d8b0b8169122779793af8e",
+      "kind": "own-words",
+      "url": "https://inewsource.org/2024/10/09/demaio-border-voter-fraud-fears-california-75th-district/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "We are facing an invasion that is threatening our national security and bankrupting our communities,",
+      "note": "Campaign rally speech in Lakeside for Assembly District 75, on the southern border",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/89cd98c658802ebc553cfdb533fd6cec948fb30fcf6ed386be288fb5c5a6c37d",
+          "sha256": "89cd98c658802ebc553cfdb533fd6cec948fb30fcf6ed386be288fb5c5a6c37d"
+        }
+      }
+    },
+    {
+      "id": "2d71fe008be51bfb8abd44d87895ee0fa083ccc0feb2f946b4e19e36c7f879f3",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/demaio-says-industry-warning-of-california-gas-supply-crisis-that-will-push-prices-to-10-per-gallon",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "Provide for emergency permitting authority for domestic oil production to resume in California without costly and unnecessary regulations and mandates.",
+      "note": "Their column in Lassen News, as assemblymember, on oil production permits in California.",
+      "subjects": [
+        "oil permits",
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c32083ba5607f46d6dd352c2ac64b84abda210d62951e69bed452c72b372f9dd",
+          "sha256": "c32083ba5607f46d6dd352c2ac64b84abda210d62951e69bed452c72b372f9dd"
+        }
+      }
+    },
+    {
+      "id": "4608df5c1e4c67bd839ec401d7179353c7fadbe4322eb5a370c7493fa440d3ee",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/demaio-says-industry-warning-of-california-gas-supply-crisis-that-will-push-prices-to-10-per-gallon",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "Repeal laws and regulations that have made it economically impossible to refine gas within the state of California – leading to the shutdown of more than 50 percent of California’s refining capacity since 2010.",
+      "note": "Their column in Lassen News, as assemblymember, on California refining.",
+      "subjects": [
+        "refining",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c32083ba5607f46d6dd352c2ac64b84abda210d62951e69bed452c72b372f9dd",
+          "sha256": "c32083ba5607f46d6dd352c2ac64b84abda210d62951e69bed452c72b372f9dd"
+        }
+      }
+    },
+    {
+      "id": "b1f6fb5779f7afdad0212b6f9fe4de758780b55260059a8d57df52c9008fb6ae",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/demaio-says-industry-warning-of-california-gas-supply-crisis-that-will-push-prices-to-10-per-gallon",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "The insane regulations and mandates imposed on oil and gas markets by Governor Gavin Newsom and California Democrats are singularly to blame.",
+      "note": "Their column in Lassen News, as assemblymember, on California oil and gas rules.",
+      "subjects": [
+        "oil and gas",
+        "regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c32083ba5607f46d6dd352c2ac64b84abda210d62951e69bed452c72b372f9dd",
+          "sha256": "c32083ba5607f46d6dd352c2ac64b84abda210d62951e69bed452c72b372f9dd"
+        }
+      }
+    },
+    {
+      "id": "e4d4204cde1c2b246f1c451d49528b71c648114d37c8844e40de217f8c388e40",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1929",
+      "date": "2026-05-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1929-2025",
+      "act": "nay",
+      "motion": "AB 1929 Ortega Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 1929 Ortega Assembly Third Reading, 2026-05-27: nay (tally 56–20).",
+      "subjects": [
+        "require nonprofit health plans sold on the state marketplace to disclose their major investments each year, to be posted publicly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cbe861ac541d4e3a6a8bc42a4804dc337bfe084b3275a15c97ab9218d9402d12",
+      "kind": "own-words",
+      "url": "https://californiaglobe.com/?p=10698",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Freedom Care would offer plans across state lines that are free of government-mandated coverage costs, requires providers to charge Freedom Care members their lowest acceptable rate for services, and would feature expanded tax-free Health Savings Accounts.",
+      "note": "DeMaio, as a candidate for Congress, describing a plan of their own as an alternative to the Affordable Care Act; quoted in a news interview",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T02:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e513802ff8521057f4f31d9bac612dbdbc55ba81872c0da98edf1379162a1109",
+      "kind": "own-words",
+      "url": "https://www.lassennews.com/california-democrats-vote-to-raise-healthcare-premiums-some-by-97-percent",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "passage": "DeMaio’s amendment would have funded the premium subsidies for California middle class families by cutting the free healthcare for illegal immigrants.",
+      "note": "ACT: offered a state budget amendment in June 2026 to restore help with premiums for middle class families; news release under DeMaio's own name",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T02:10:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1017,6 +1486,94 @@
       "found": 2,
       "at": "2026-11-13T01:27:26.552Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Carl DeMaio\" California assembly member asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Carl DeMaio\" California assembly member campaign website issues abortion life reproductive rights; \"Carl DeMaio\" California assembly member candidate questionnaire voter guide answers abortion exceptions weeks; \"Carl DeMaio\" California assembly member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 5 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Carl DeMaio Assembly Member California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:27:18.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 17 pages listed, 14 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); 4 passages kept"
+      ],
+      "found": 4,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Carl DeMaio\" California state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ad75.asmrc.org/?p=8244"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Carl DeMaio\" California state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93481/race/30404/election/1454 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19562/race/1281/election/224 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19562/race/1279/election/667 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19562/race/1281/election/290 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

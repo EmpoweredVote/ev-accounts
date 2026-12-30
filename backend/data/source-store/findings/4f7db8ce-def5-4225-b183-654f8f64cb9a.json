@@ -1129,7 +1129,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:05:27.731Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db",
+          "sha256": "956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db"
+        }
       }
     },
     {
@@ -1151,7 +1155,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:05:27.731Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db",
+          "sha256": "956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db"
+        }
       }
     },
     {
@@ -1172,7 +1180,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:05:27.731Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db",
+          "sha256": "956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db"
+        }
       }
     },
     {
@@ -1192,7 +1204,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:05:27.731Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db",
+          "sha256": "956a1539fec08600e0c606d63594fc43de3c5ed82d01b6bcc2cbec6b1fbce0db"
+        }
       }
     },
     {
@@ -1234,6 +1250,719 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:05:27.731Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "a648cafb510d62f6b5d93f00c99814a4069d837d0c6ab1524b18333c1e85e1d8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "yea",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: yea (tally 16–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "f5bca38da1248b06d8c48ca743dfe040fdc8a49c335d5500e9bde5177c27dae8",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-03: yea (tally 20–10); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "8e3f96257d989eec3f584b2471a6f38c4ecd8cd62fad7966b489118edc5b9b46",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2018-04-19: yea (tally 18–12); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "a3cb59ee1ed0de0669df8b1fcc578a82ec0448b7e1566bd2ad93d9c014da16a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: yea (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "eaaa4ad7c59b6f14ff65c008d4975f64bf6ffdfa1365d000b9ee68b7a33e73ee",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2024-06-12: yea (tally 16–11); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "2d99de8b1014951e0d22c20f5d4a2ca49268a4ae318451a8275f8af802ea870d",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82850",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCR-1018-2025",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2025-03-06: yea (tally 17–9); census gate: none.",
+      "subjects": [
+        "Supports disposal of federal BLM lands, citing limits on mining and energy development",
+        "Opposes the federal 30x30 land conservation goal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:28:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCR-1018-2025.engrossed.txt",
+          "sha256": "ea84022352ae10f0481bfc32d63a4ca73a691b1626cbc93548151c98738a7f75"
+        }
+      }
+    },
+    {
+      "id": "c1851ccd13006e227363a9fa2666656f8219078a289ce7e236ca6ba54744b7a7",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-03-10: yea (tally 16–13); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "3047f04a97fad23dd4bc1bd00d0a0e8efc668c94921535662c10393b09a6a1ed",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2026-06-12: yea (tally 28–0); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "e411032b2f28b9acbca5fb684f51b228a8f6829ff5ad18ed0394d9fb272322da",
+      "kind": "own-words",
+      "url": "https://www.kold.com/2024/10/26/arizona-lawmakers-agree-theres-an-immigration-crisis-disagree-solutions/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "This is about getting the worst of the worst. The problem that we have is that the border patrol is so preoccupied with processing all the phony asylum seekers at the ports of entry that there are few border agents that are in the middle areas,",
+      "note": "Quoted by KOLD on Prop 314, the state border enforcement ballot measure",
+      "subjects": [
+        "asylum",
+        "state border law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cd6a25aeab53206abb3dbbfc7840f4de0022e06a050f365df2a5b8596b5f1e86",
+          "sha256": "cd6a25aeab53206abb3dbbfc7840f4de0022e06a050f365df2a5b8596b5f1e86"
+        }
+      }
+    },
+    {
+      "id": "40358cfb9db375df9439b5f1719b2d9d3608af38a6bf024d28e90ee76f4c865b",
+      "kind": "own-words",
+      "url": "https://azcapitoltimes.com/news/2025/05/30/republican-immigration-efforts-continue-despite-vetoes",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "They were going through a legal process to try to scam the federal government based on their illegal claim of refugee status,",
+      "note": "Quoted in Arizona Capitol Times about asylum claims of people arrested at immigration court",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7c509b616f8de284b7fa3671ec625898910f81862bc19bd656dfa4052bbc9771",
+          "sha256": "7c509b616f8de284b7fa3671ec625898910f81862bc19bd656dfa4052bbc9771"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d5a788e09830970e770f0aa4d2591e3b74c09575a1d4457e7d6f2d7d68a8d08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a63b484087400f34e1ae5dbc23b78f0c2b344ba7360a6489845d8363d894134",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015-03-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-25: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb6af494af8756a2d48cdfebe7f0341d2b9fe898c3928683e5636f5ee9b03570",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016-02-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2016-02-25: yea (tally 18–10); census gate: none.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "909b108b3c8e6981c74c93b86e58f07e9943c2fad239710e4f6a88d121cbdea6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79014",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1366-2023",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-02-22: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "required alternatives-to-abortion information for pregnant patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8211462c7deefeb2e951f34c0de635c296d9ba14b51f65f6b4d32ada18ebf5ad",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2017-03-29: yea (tally 18–11); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53709a34e12b30c351696c6f6537d376d19a75036a26cfa85bd7bcdf526ba128",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1164-2022 (LegiScan sponsor list): SB 1164 (Laws 2022, Chapter 105) (2022 Second Regular (55th Legislature)) — 15-week gestational limit; medical emergency exception only; class 6 felony; keeps 13-3603 in force.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e78061852ac0da226a20447e3a654e4ebd942f7c2122307c358e6895406c150",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SB1318",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1318-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SB-1318-2015 (LegiScan sponsor list): Abortion; health care exchange; licensure.",
+      "subjects": [
+        "exchange plan abortion coverage ban, reversal counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a590b2e8117c0d3381d343b4a3fd18b289d32911040bfc0fd6dd976791bd7351",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=115&Bill_Number=SB1324",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1324-2016",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SB-1324-2016 (LegiScan sponsor list): Abortion clinics; medication abortions.",
+      "subjects": [
+        "medication abortion label protocol requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4482016a11e905777195a53352c662ac1200cd0e3face0f162ed83eb1a282a70",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69196",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1367-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-SB-1367-2017 (LegiScan sponsor list): Abortion; live delivery; report; definition.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "978f03be04a8d81bafc3fe7c362a1cb15f0674f8f560b1768e7628cbb9cfc783",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20200713020520/https://www.azvoterguide.com/candidate/arizona-house-of-representatives/john-kavanagh/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state representative in 2020 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fdc5ea147d9c8108870fa4b98ed4dcff6973e99863c81092fdcc73506c2301de",
+          "sha256": "fdc5ea147d9c8108870fa4b98ed4dcff6973e99863c81092fdcc73506c2301de"
+        }
+      }
+    },
+    {
+      "id": "e178ce59a1f73fce1b246d3b2537f2711d395c101587e6b7d345a31790a1c848",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220703200822/https://www.azvoterguide.com/candidate/state-senate/kavanagh-john/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "3. Prohibiting abortion except when it is necessary to prevent the death of the mother. S",
+      "note": "Own answer as a candidate for state senate in 2022 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf5a108adbf31f343f35d03ef6883c4ba50433244685f46e3b9038e9681919bc",
+          "sha256": "cf5a108adbf31f343f35d03ef6883c4ba50433244685f46e3b9038e9681919bc"
+        }
+      }
+    },
+    {
+      "id": "97a4bd95cbf9a3ab11ac9d2100271943ebf595d60c61176a1281ea5f5f30c8d0",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/1r/laws/0321.htm",
+      "date": "2015-03-31",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2643-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-31: yea (tally 16–13).",
+      "subjects": [
+        "bar the state and its local governments from using staff or money to enforce or cooperate with the Affordable Care Act in listed ways"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3e24422ea8c78f7f3c376704df9a923c7a7de9cf39d8344ef06b129c6373224b",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/1r/laws/0321.htm",
+      "date": "2015-04-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2643-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-04-03: yea (tally 16–10).",
+      "subjects": [
+        "bar the state and its local governments from using staff or money to enforce or cooperate with the Affordable Care Act in listed ways"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbf2c240813238f36d9f71fd507e57b162bdae18f6bdf07e5431be2fe385aab5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71257",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1085-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-05-01: yea (tally 38–21).",
+      "subjects": [
+        "let more business associations offer health plans to their members, including to people who work for themselves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0458dc1cee053f819aed9ecc02f423676dcef6b9049ac86f6822c02d6054243c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-04-26: yea (tally 31–28).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d451ca62aac1aa53eb0b59f41bd78fb1e1f499571a5a46f155d4ef7562a342f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/2119/race/30448/election/1455",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -1305,6 +2034,64 @@
       "found": 6,
       "at": "2026-11-11T04:05:27.731Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Kavanagh\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John Kavanagh State Senator Arizona 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:47:50.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Kavanagh\" Arizona state senator oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://ivoterguide.com/candidate/2119/race/9827/election/904",
+        "blocked: https://ivoterguide.com/candidate/2119/race/9827/election/980"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Kavanagh\" Arizona state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

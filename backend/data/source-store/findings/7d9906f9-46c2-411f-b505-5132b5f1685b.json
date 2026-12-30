@@ -607,6 +607,967 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "9720767bc7c995694543c6cf0010ee5ab808214c2444a3a31295c567c629e855",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "motion": "Cosponsor, House Concurrent Resolution 12, Ohio stands with Texas and denounces open-border policies",
+      "note": "Listed as one of 57 House cosponsors of a resolution expressing that Ohio stands with Texas and denouncing the federal administration's open-border policies. Resolution text not read; introduction date not shown on the page.",
+      "subjects": [
+        "border security",
+        "support for Texas border actions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:47.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34497fc69d465e4df3f0526fa137ce45777d01093f0fbee4c524604bfc955151",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Pass, 2022-04-06: yea (tally 96–0); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "388ad16da385a100df6ac6ecef900c4ad7b469d2522ac674542c1013cebef37e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "House Concurred in Senate amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH House, House Concurred in Senate amendments, 2022-12-13: yea (tally 59–33); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "524fabac097d3462a3d0cf5bcc88baef45c8897620abc9cb29406aa63df666f1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: yea (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "eb549ed60a318dce00c58d32c3f4ff999fb43f2dcec661493c599cbb82b40c28",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: yea (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9848389476ae6ebccaf338d8342a08d3c839617bb6b103d6f47d78cae09c81a3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-17: yea (tally 54–30); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bea681a7adcdcda2f6902e0f1d3724dea14584951f61878d539b762ecc595a8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-03: yea (tally 60–36); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c207104b4f949511a74cb18cf3e4e546bf6deeb446400cbe99fd688d62f5c4ea",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Human life begins at conception and deserves legal protection at every stage until natural death.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when life begins"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "67afff6181efdec126d2793c7e7aca8885ff3bae68856f72eed41e932ee38d73",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Abortion providers, including Planned Parenthood, should not receive taxpayer funds or grants from federal, state, or local governments.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "public money for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "ffd76ff8e0070795fc3e2708d090c9118eac4f72dd47df0030ce7b074c3b8e09",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I support the Born Alive Abortion Survivors Protection Act, which requires health care providers to provide life-saving treatment for infants who survive an attempted abortion.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "care for infants born alive"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "b19bf4e12c70a6ed7d53e7f07ed69c288c4c0c20680f18b30aedd0e207bd50fe",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Under what circumstances should abortion be allowed?\nNever. I am proud to be 100% Pro-Life. From the 133rd General Assembly to today, I have voted for the following pro-life legislation and will continue to support such legislation.\n• SB 27 - Unborn Child Dignity Act\n• SB 260 - Telemedicine Abortion Ban\n• HB 405 - The Family Forward Initiative\n• A historically pro-life biennial operating budget which included $7.5 million for the Ohio Parenting and Pregnancy Program that provides funding for critical support and care for women and babies. This represents a $6.5 million increase from the previous two budget cycles.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "when abortion should be allowed"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "d3cab0188f1d1d35da64147499b112ab618bd1e74c002055751ce5d894ae497e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "It is the government’s responsibility to ensure everyone has a livable income.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "income guarantee"
+      ],
+      "topic_keys": [
+        "minimum-wage"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "182db3b9170de9de09dddbcd70d8caf181846a764a76ed92124fa2f2a22a9c10",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "How would you guarantee Social Security benefits for future generations?\nSocial security bypasses the free market. We need to stop government handouts, eliminating fraud and benefit abuse, and implement policies that encourage private accounts. These private accounts yield a higher return, which allows for better financial security.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "Social Security benefits"
+      ],
+      "topic_keys": [
+        "social-security"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "1c8083779da4b6261e223625ee77c866a00dbec35f57b8e8dc8fd1ff4617c078",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "What government spending would you reduce in order to balance the budget?\nI firmly believe in the Balanced Budget Amendment. American families have to live within their means, and it’s time our government does too. First and foremost, I would analyze the necessity of each government subsidy to ensure we are providing hand-ups, not hand-outs. We should be encouraging individuals to be independent of government, not reliant.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "spending cuts to balance the budget"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "01b7a6d22add8a5e10a7ae88565420429041b735cc4cdc8990390418645551b7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Governments should not discriminate against individuals, organizations or small businesses because of their belief that marriage is only a union of one man and one woman.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "beliefs about marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage",
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "90a1f0618dcc0a6841ac2ae242bdf3a36f57405c0d159a8f0136e3fa3fef43a8",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Religious liberty is at risk in the United States and deserves the highest level of protection in the law.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of religious liberty"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "25f87209088f960058246b25b09720f1f8af23c80a5baed50bdf00c35d06da88",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I promise to protect the freedom of Christians to share the Gospel and to practice Biblical principles.\nYes",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "freedom to practice religion"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "02d6425956acce6c90c5ce80c42823d8f769385e301dab2efd8cb15c1142c76c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nSeparation of church and state protects everyone from the government forcing them to go against their belief system, regardless of their religion. Government should not be used to impose a specific belief on others - a religious baker shouldn’t be forced to bake a cake for a same-sex wedding and at the same time a LGBTQ person shouldn’t be forced to bake a cake for a rally opposing same-sex marriage.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "cd01610bbe3efd2657fb7dfdaf4f788de750609e42cb5ee3c3e706fc727ebdd9",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "It is the government’s responsibility to ensure everyone has health insurance.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "government role in health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "2e0c4fb92bedafb3c949ab546637345f23d40e703482bb61e02f08238084b69c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I support the elimination of private healthcare insurance.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "private health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "79870abd4dff35927ec0a06a21069c7f444b69b906e1facd31098b6eb80ef581",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "How would you promote healthcare coverage that is adequate, affordable and accessible for all?\nObamacare failed to deliver on its promises. Now, American families are facing out of control healthcare costs with a severe lack of transparency. I will work on healthcare policy that allows for free enterprise while being transparent with consumers. If we remove state mandates and allow Americans to shop in a competitive market, healthcare providers will have to deliver affordable options, protect pre-existing conditions, and offer flexibility.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "735616d1eea3f44de7e17d66e6b863415af8a688024a1e7c54e6c75c60d30f42",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "The best way to maintain peace is through a strong military.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "strong military"
+      ],
+      "topic_keys": [
+        "defense-spending"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "3a95025d4c222efc2d0139831b79e1482cbebcd0d635cc36737373c008cec261",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "What should the United States do to help eradicate the threat of radical Islamic terrorism?\nTo stop the spread of radical Islam at its start, we need to continue to support our allies in the Middle East, especially Israel, who remains the only democracy in the region. We cannot continue the Obama and Biden strategies of ceding power to appease Iran, who funds Hezbollah; this has only lead to more instability throughout the region. If America does not stand strongly in support of our allies, then Iran and radical Islamic terrorists will never be stopped.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"NATIONAL SECURITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "border and removals"
+      ],
+      "topic_keys": [
+        "border-security",
+        "deportation"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "e7b8b558dcb3668db9184939bc0440de072f3c051a5b9994710ffbb937a11cbb",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I am in favor of construction of a wall and other necessary infrastructure on our border that gives complete control over entering and exiting the United States.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "73a6728d5b150f2ad73662e21e9d129903cf9366276d939f8988d08f27b1812b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Immigration and Customs Enforcement (ICE) should be abolished.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "abolishing ICE"
+      ],
+      "topic_keys": [
+        "deportation"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "54c919f6509c1114687d4aa369069ed3937caabacec872ec6b9434169735058c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "State and federal funds should be denied to any public or private entity, including but not limited to sanctuary cities, that are not in compliance with immigration laws.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "b4dfb8ba487672517d73859e580c5c5eab0f2501fc8583430fa7ed2c83d884eb",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Employers should be required to use E-verify to confirm the eligibility of their employees to work in the United States.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "E-Verify for employers"
+      ],
+      "topic_keys": [
+        "immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "d2578be92758bdaf0440ed70b832d4740e8b6988b3465e1f0694172729118a5a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Who should be allowed to immigrate to the U.S. and under what circumstances?\nI want to restore President Trump’s policies and secure the border. While I encourage the legal, proper path to become a citizen of our great country, I will work every day to protect Ohio’s working class from illegal immigration.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "who may immigrate"
+      ],
+      "topic_keys": [
+        "immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "89b21b38812dc14d141c5abd11b1907081f3ac8c46b2bb234264b21a259212ea",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Judeo-Christian values established a framework of morality that is necessary for our system of limited government.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "religious values in government"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "6399cc9c22fcc78729010db2a5fa7a15010b1e9f4253500c65ec26cd53658229",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I support adding sexual orientation, gender identity and gender expression as protected classes in non-discrimination laws.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"VALUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "gender identity in non-discrimination laws"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "1525cc30c261fbf08f1607952f8bc3736dd63ba38296babb82ae131d1bd4fe2e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Please provide publicly available information validating your answer to the previous question.\nNumerous votes in the Ohio Legislature for Conservative legislation advancing the following policies: pro-life, pro-2nd Amendment, eliminating burdensome regulations, cutting taxes, and promoting healthcare transparency.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"ABOUT YOU\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "own summary of votes in the Ohio Legislature"
+      ],
+      "topic_keys": [
+        "gun-policy",
+        "abortion",
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "3c479a396fee087df9641fd17917231a31cdbed31df13177c3859fb8cd5c5ee1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nThe right to bear arms is guaranteed in our Constitution. I am an unabashed defender of our 2nd Amendment, receiving the highest possible ratings from the NRA and Buckeye Firearms Association, and do not think any restrictions should be placed on gun ownership.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "limits on gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "f602e217e7c2b4ce659561b0d783dc66ef331d62c4202c83b7368ad7fbfa85b8",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I support BDS (boycott, divestment, and sanction) against Israel if they refuse to allow the creation of a Palestinian state.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "boycott of Israel"
+      ],
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "7fb478516743fd05e3131350f5f60dbbbf2cbf75f0bcd253fe50cadf3cf40753",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "I support the legalization of recreational marijuana.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "recreational marijuana"
+      ],
+      "topic_keys": [
+        "cannabis-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "8ad0ed0da15a0b1408f63bb7632555e9f72a4cfd41ef555bc9381f51d08235ac",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Reparations should be given to people on the basis of race.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "reparations"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "92aae66d2a5b6b1a9834d0d7f35b7ed916ddef825b89735fe6f9bdd075427d5d",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "In priority order, what three areas of legislation do you propose to author or sponsor if elected?\nI am committed to border security, energy independence, and cutting burdensome regulations that stifle job growth. I am a proponent of restoring Trump policies when it comes to our border. We do not know who –or what— is coming into our country, and it is bringing danger into our communities. I also believe our great country needs to concentrate on energy independence. If we rely on others for energy, then we have made ourselves vulnerable from a national security standpoint. Finally, I believe government needs to get out of the way of business owners. We need to eliminate burdensome regulations, stop letting government choose winners and losers, and allow the free market dictate our economy.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "border security and energy independence"
+      ],
+      "topic_keys": [
+        "border-security",
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "5e5f24a632318c81683bf80d713395e1ed714fae080fe6fccad600f4004d5dc7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "Is racism a threat to domestic security in the United States? Why or why not?\n“A house divided against itself cannot stand.” Abraham Lincoln said these famous words, and they are just as poignant today as they were over 150 years ago. The words “all men are created equal” are clear, and it is sad that still not every American believes that, but the way to fight racism is not with more racial discrimination and favoritism – this does nothing in the fight to unrig the system other than to perpetuate the victim mentality. Talking about racism is important but working to enact policies that actually improve the lives of Americans regardless of religion, skin tone, or socio-economic background is the only way forward. That is why conservative ideals to “lift all boats” is the right approach.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2021 special primary election, U.S. House, Ohio District 15, section \"OTHER IMPORTANT ISSUES\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "racism in the United States"
+      ],
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg20-52139.html",
+          "sha256": "d45fbd1d4864a89b955f024503527dd7c3d944068aa5da4b3214a9f753e5b400"
+        }
+      }
+    },
+    {
+      "id": "e433ac15e3b87194a1a63774aebef82b261b7019db17088bc209e144b335689e",
+      "kind": "own-words",
+      "url": "https://www.circlevilleherald.com/know-your-candidates-republican-primary-for-oh-15-jeff-lare/article_0751c49b-f938-5576-a7ce-c10263389649.html",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We need to diversify energy sources, so that we are prepared for the attacks. We cannot be vulnerable to the whims of our alleged energy partners. We need energy independence.",
+      "note": "Circleville Herald 'Know your candidates' questionnaire answer, as candidate, on energy supply and pipelines.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c29e205cc0fe88953a05fa4c5766116f514dfa6d5e3c87f43e434a7337d6791b",
+          "sha256": "c29e205cc0fe88953a05fa4c5766116f514dfa6d5e3c87f43e434a7337d6791b"
+        }
+      }
+    },
+    {
+      "id": "e3e1ec7ff80cc7995574d3188eaf5899af25e8288e8cf04e8e90cfa383b2caaf",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OH House, House Passed, 2025-11-12: yea (tally 65–31).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -648,6 +1609,176 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.676Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall",
+        "agents or troops"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Jeff LaRe\" asylum: nothing about this person, only general asylum pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming this person",
+        "search 3 Title 42 border: nothing naming this person",
+        "search 4 border bill asylum 2024: nothing naming this person, only federal bill coverage",
+        "search 5 immigration issues border: led to a voter-guide questionnaire (saved) and the Ohio House member legislation page",
+        "search 6 site:ohiohouse.gov asylum border: led to cosponsored resolution HCR12; no asylum page on his member site",
+        "https://ivoterguide.com/candidate/52139/race/12877/election/836 (candidate questionnaire, read)",
+        "https://www.legislature.ohio.gov/legislation/135/hcr12 (bill page, read via fetch summary for cosponsor list)",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/346753406?topic=9 (no text returned; social media tracker, not reviewed)",
+        "blocked: https://ohiohouse.gov/members/jeff-lare/legislation (no text returned to curl)",
+        "not reviewed: bill text of HCR12 (saved copy not found, official PDF returned 404)",
+        "Ballotpedia and campaign site not separately fetched; no asylum-specific material found in any source"
+      ],
+      "found": 3,
+      "at": "2026-12-22T19:33:47.043Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border security",
+        "immigration"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Jeff LaRe\" Ohio state representative campaign website issues abortion life reproductive rights; \"Jeff LaRe\" Ohio state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Jeff LaRe\" Ohio state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jeff LaRe Representative Ohio 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 1 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:22:36.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 2,
+      "at": "2026-12-27T00:00:13Z",
+      "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff LaRe\" Ohio state representative oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff LaRe\" Ohio state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/52139/race/2780/election/766 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52139/race/12877/election/836 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52139/race/18018/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52139/race/18018/election/1130 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "91c732de2fce72f8f85e7785412050d38c771668596373dfc051e9a0e71ac808",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+        "date": "2021",
+        "date_precision": "year",
+        "passage": "I am in favor of construction of a wall and other necessary infrastructure on our border that gives complete control over entering and exiting the United States.",
+        "note": "Answer in a 2021 candidate questionnaire (U.S. House special primary) supporting a border wall and other border infrastructure. Does not address asylum terms directly.",
+        "subjects": [
+          "border wall"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T19:33:47.043Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "3b636b97030942e4b816e204c40f7783224df2d416f9510811a7c047a90ad94a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+        "date": "2021",
+        "date_precision": "year",
+        "passage": "I want to restore President Trump’s policies and secure the border.",
+        "note": "Same 2021 questionnaire: says he wants to restore the former president's border policies and secure the border; no asylum detail.",
+        "subjects": [
+          "restoring prior border policies",
+          "border security"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T19:33:47.043Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

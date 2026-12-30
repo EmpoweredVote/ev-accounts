@@ -1,0 +1,147 @@
+{
+  "politician_id": "3d68627c-c4cb-44f5-8b13-b48cd0edcd7a",
+  "findings": [
+    {
+      "id": "7818e8fe1275ed1ea6205944f9cf8f4651c92e9b0bc6445edd2ea4030337f71d",
+      "kind": "record",
+      "url": "https://usa.oceana.org/wp-content/uploads/sites/4/2023/07/07-25-2023-LEO-Letter-to-President-Biden_FINAL.pdf",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "passage": "Please issue a final 2023–2028 National Outer Continental Shelf Oil and Gas Leasing Program (“Five-Year Plan”) with no new lease sales.",
+      "act": "signed",
+      "motion": "Letter of state and local elected officials to the President on the offshore oil and gas leasing program for 2023-2028",
+      "note": "Signed as an elected official, one of 104 named in the letter. It asks the President for a five-year offshore program with no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/29dd76ef825907c5d43d008e0c41ccc41822123e4d309570f8798cddb65094f3",
+          "sha256": "29dd76ef825907c5d43d008e0c41ccc41822123e4d309570f8798cddb65094f3"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Newton Massachusetts \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Maria Greenberg\" Newton Massachusetts asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Maria Greenberg\" Newton Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Maria Greenberg\" Newton City Councilor Massachusetts campaign website issues abortion life reproductive rights; \"Maria Greenberg\" Newton City Councilor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Maria Greenberg\" Newton City Councilor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 6 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Maria S. Greenberg City Councilor City of Newton Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:22:08.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Maria Greenberg\" Newton Massachusetts oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Maria Greenberg\" Newton Massachusetts candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Maria S. Greenberg Newton Massachusetts city councilor candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 13 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:23:47Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

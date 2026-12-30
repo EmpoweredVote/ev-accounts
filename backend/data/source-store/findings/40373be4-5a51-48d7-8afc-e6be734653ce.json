@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:53:29.090Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4ddfcb09edaaf29473186271101439e11630d5d93900c0e50f509ef566eed69d",
+          "sha256": "4ddfcb09edaaf29473186271101439e11630d5d93900c0e50f509ef566eed69d"
+        }
       }
     },
     {
@@ -40,7 +44,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:53:29.090Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4ddfcb09edaaf29473186271101439e11630d5d93900c0e50f509ef566eed69d",
+          "sha256": "4ddfcb09edaaf29473186271101439e11630d5d93900c0e50f509ef566eed69d"
+        }
       }
     },
     {
@@ -84,6 +92,138 @@
         "fetched_at": "2026-12-02T21:53:29.090Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f859740bd3a8b09ea018efd699da92afcfda5aa65dd51e8c1ec1c002804c5388",
+      "kind": "own-words",
+      "url": "https://windycitytimes.com/2025/07/20/stratton-outlines-lgbtq-rights-platform-and-policy-agenda-in-senate-bid/",
+      "date": "2025-07-20",
+      "date_precision": "day",
+      "passage": "We’ve protected abortion rights here in Illinois … and passed common-sense gun safety laws, including an assault weapons ban,” Stratton said. “I want to see us continue to do that kind of work in D.C.",
+      "note": "Windy City Times interview during U.S. Senate bid, as lieutenant governor, on abortion rights in Illinois.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-03T01:05:46Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d12de912450e0f2c5fb1336463a2529ca1848189a46c41d760be881c7e9c09c7",
+          "sha256": "d12de912450e0f2c5fb1336463a2529ca1848189a46c41d760be881c7e9c09c7"
+        }
+      }
+    },
+    {
+      "id": "42b3b86ba45bfdec8f2517aa68c56298fca3f32fb7f3736e90d02fd02fb866dc",
+      "kind": "own-words",
+      "url": "https://www.fox32chicago.com/news/illinois-lt-gov-stratton-advocates-for-abortion-rights-in-dc-after-roe-v-wade-overturned",
+      "date": "2022-07-12",
+      "date_precision": "day",
+      "passage": "It's contradictory to what so much of what we've heard today. This is not about helping. This is only gonna harm and cause immeasurable suffering",
+      "note": "As Illinois Lieutenant Governor, speaking in Washington about abortion bans and restrictions after Dobbs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e73eb2d738d24d74da6b3f7e77249ee7ff02b70a77c63878cf9d1b4af30962ff",
+          "sha256": "e73eb2d738d24d74da6b3f7e77249ee7ff02b70a77c63878cf9d1b4af30962ff"
+        }
+      }
+    },
+    {
+      "id": "88d83ce622c78432333699467e83f08b8838a3e609eb8a0bb63e5d0f8a4946c2",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117shrg56947/html/CHRG-117shrg56947.htm",
+      "date": "2022-07",
+      "date_precision": "unknown",
+      "passage": "First and foremost, I would think, as we look at the disproportionate impact that abortion bans and restrictions have on Black women in particular, and the harm that has been caused, it is cruel to deny that access to abortion is actually what is l",
+      "note": "As Illinois Lieutenant Governor, testimony at Senate Judiciary hearing on Dobbs; passage cuts off mid-word.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ee71d886da866a87f36a46da9a4be817fe8d8570e83c8af842eac0d2e71f71f9",
+          "sha256": "ee71d886da866a87f36a46da9a4be817fe8d8570e83c8af842eac0d2e71f71f9"
+        }
+      }
+    },
+    {
+      "id": "315c235dd4b27135d8d15e42d36d72131284216804f3f8bcf4814c9fad0e0584",
+      "kind": "own-words",
+      "url": "https://www.julianastratton.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "In practice that looks like: Securing Medicare for All Fighting for a $25 Minimum Wage Rejecting ALL Corporate PAC Money in this race",
+      "note": "Text of her U.S. Senate campaign site issues page.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ef9a3a7ca9fa456894c5d4bc3fe8205fbe5155ccba515018d08dd774f19960be",
+      "kind": "own-words",
+      "url": "https://southsideweekly.com/frontrunners-kelly-krishnamoorthi-and-stratton-vie-for-senate-seat/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I would support the Medicare for All bill. But what I could say is, there’s lots of different paths to getting there.",
+      "note": "Quoted in an interview with a public media outlet during her U.S. Senate campaign.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7643012e2e3a63b210b194895ecb0160ad3ca18b3dc7c599a8ac52109123a67d",
+      "kind": "own-words",
+      "url": "https://thechicagolandjournal.com/?p=18413",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "With the signing of the Respect for Marriage Act , we will have a law that protects same-sex and interracial unions.",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -117,6 +257,96 @@
       "found": 4,
       "at": "2026-12-02T21:53:29.090Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Juliana Stratton \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Juliana Stratton Illinois 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Juliana Stratton \"2020 election\" interview OR debate",
+        "search: Juliana Stratton Trump stole OR election denier OR January 6 OR insurrection Illinois Senate candidate",
+        "search: Juliana Stratton Senate 2020 election Trump lost OR legitimate OR Jan. 6 interview",
+        "no page opened: results had no statement from her on the 2020 result; only campaign coverage about opposing Trump generally."
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.042Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Juliana Stratton\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Juliana Stratton\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Juliana Stratton\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Juliana Stratton\" Illinois Lieutenant Governor asylum seekers border immigration: finished; 4 pages listed, 2 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Juliana Stratton\" Illinois U.S. Senate campaign website issues abortion life reproductive rights; \"Juliana Stratton\" Illinois U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Juliana Stratton\" Illinois U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 14 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Juliana Stratton\" Illinois Lieutenant Governor oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Juliana Stratton\" Illinois U.S. Senate school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -613,6 +613,874 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "4eba3a724529c58437e146f61d463b12404b0aca08d69253f78c64d19ec65dac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-597-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-27",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-27): HR 597 (118th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "b3d579f00bb03ce4e2d85ad4ec0bac9c81817a546d353fe06ec0124f12426cc4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-01",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-01): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "68078bee0db2965e8a5efc4dfe0914d203c7a5f127aa0e39178479a0dc31ccaa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-23",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-23): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "1493be20f4d281e2621ffb444eb0a4f57f389896ad8a6e7011ad28f320ad0cbe",
+      "kind": "own-words",
+      "url": "https://noticias.foxnews.com/media/u-s-lawmakers-weigh-end-title-42-bidens-border-crisis-need-something.print",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We’re going to secure the border, we’re going to finish the wall, we’re going to reinstitute Remain in Mexico and we’re going to tighten up the asylum process.",
+      "note": "Quoted by a news outlet on the day before Title 42 ended. He says the border wall should be finished, Remain in Mexico brought back, and the asylum process made tighter.",
+      "subjects": [
+        "waiting in Mexico",
+        "tightening the asylum process",
+        "border wall",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/56b2b551c142cca584d0cccd9a850ede5691a9b9a5ede17ab4d7669af9a099c5",
+          "sha256": "56b2b551c142cca584d0cccd9a850ede5691a9b9a5ede17ab4d7669af9a099c5"
+        }
+      }
+    },
+    {
+      "id": "307dc637ddd9ece176b41cc670b20f2f0bffa810459a0d04bfb911a7a4f044eb",
+      "kind": "own-words",
+      "url": "https://noticias.foxnews.com/media/u-s-lawmakers-weigh-end-title-42-bidens-border-crisis-need-something.print",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We need to do something to secure the border. This administration has not had the grit to do something to secure the border. More than six million illegal aliens have come into our country, and it is unacceptable that with a wink and a nod this president has welcomed them in.",
+      "note": "Reply to a news outlet asked whether Congress should codify Title 42. He does not answer that directly; he criticizes the administration's handling of the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/56b2b551c142cca584d0cccd9a850ede5691a9b9a5ede17ab4d7669af9a099c5",
+          "sha256": "56b2b551c142cca584d0cccd9a850ede5691a9b9a5ede17ab4d7669af9a099c5"
+        }
+      }
+    },
+    {
+      "id": "e22184ce40a392834b4b952c71b97b1f427f8d5a7d84a5eb68591f19ec143386",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/trip-southern-border-mark-alford-110000608.html",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "My contention is, 'the best that we can' is not good enough. We need HR 2. We need to secure the border now. On that there will be no compromise.",
+      "note": "Quoted by the Kansas City Star after a border trip with House colleagues. He backs H.R. 2 and rules out compromise. The same story says he wants a bill that limits asylum claims, restarts wall construction and limits parole for people who cross illegally; that line is the reporter's, not his.",
+      "subjects": [
+        "asylum claim limits in a border bill",
+        "border wall",
+        "parole limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/03fa23ce9dac15f1b152799f45f111e7d2e693e512f3b55aafdf8858a141033f",
+          "sha256": "03fa23ce9dac15f1b152799f45f111e7d2e693e512f3b55aafdf8858a141033f"
+        }
+      }
+    },
+    {
+      "id": "e4a64907c664fd2860a4ba361300f7ed01d9e3cabc56534bf70bfe503ac06284",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/trip-southern-border-mark-alford-110000608.html",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "But it has to make our border secure. It can't move more money to hire more Border Patrol agents to process more people and become pencil pushers.",
+      "note": "Quoted by the Kansas City Star on a possible Senate border compromise. He says a deal must not simply add money for more Border Patrol agents to process more people.",
+      "subjects": [
+        "agents or troops",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/03fa23ce9dac15f1b152799f45f111e7d2e693e512f3b55aafdf8858a141033f",
+          "sha256": "03fa23ce9dac15f1b152799f45f111e7d2e693e512f3b55aafdf8858a141033f"
+        }
+      }
+    },
+    {
+      "id": "9ca1151463ab73f5419f6910b6a23ffc2b28d1e83a30ad1e7220a9b681e5fb04",
+      "kind": "own-words",
+      "url": "https://eldoradospringsmo.com/features/the-one-big-beautiful-bill-securing-americas-borders-for-generations/",
+      "date": "2025-08-13",
+      "date_precision": "day",
+      "passage": "It introduces fair fees for asylum applications, employment authorizations, and other processes, ensuring that American taxpayers aren’t footing the bill for endless abuse of our system. Reforms to asylum authority close loopholes that have allowed frivolous claims to overwhelm our courts.",
+      "note": "From a column under his name in a local paper, supporting the 2025 budget reconciliation law. He describes its asylum application fees and asylum-authority changes in favourable terms. The paper's publication date is used; the column was written earlier in 2025.",
+      "subjects": [
+        "asylum fee",
+        "tightening the asylum process",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/de2bbfe1200317b4d917105b028487be3d9d96bc123f382e6ed9ae906f48d3b6",
+          "sha256": "de2bbfe1200317b4d917105b028487be3d9d96bc123f382e6ed9ae906f48d3b6"
+        }
+      }
+    },
+    {
+      "id": "45a4615d29b8485067ecbaa7bdaca8e3a53467f944582ca55ebcd7a987f70413",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 Secure the Border Act (roll call 209)",
+      "note": "Voted yes on House passage of H.R. 2, the Secure the Border Act, a bill that also covers limits on asylum claims and a restart of border wall construction.",
+      "subjects": [
+        "asylum claim limits in a border bill",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8bb0274550335b5d9adfaf2eced893ceeb3e567db3fba83ece6276d83fc12707",
+      "kind": "own-words",
+      "url": "https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "passage": "However, when something of such magnitude that we had of the 2020 election happens, we've got to fully investigate.",
+      "note": "Alford in a candidate interview published by ABC17 News (Missouri). Calls for investigation of the 2020 election; does not say who won. Another line from the same page: \"We're going to investigate the 2020 election.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd",
+          "sha256": "6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd"
+        }
+      }
+    },
+    {
+      "id": "ef1e9ee5992d81d6f956771ba080d7b0afbfa703b57134a2101a39b9af6d9d52",
+      "kind": "own-words",
+      "url": "https://www.aol.com/always-fight-mark-alford-controversial-110000563.html",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "Schmitt, the Republican Senate nominee, supported a baseless lawsuit that sought to block Biden's victory.In his response to The Star's 2022 voter guide questionnaire, Alford did not specifically answer when asked if he believed the 2020 election was secure and that Joe Biden was the legitimate president.\"Both parties have denied election results over the years,\" he wrote.",
+      "note": "Alford's written answer to The Kansas City Star 2022 voter guide (via AOL). The article says he did not directly answer whether the 2020 election was secure and Biden legitimate: a non-answer. Page also has him writing \"I don't support violence in any way.\" The 'has promoted claims' line is the reporters', not his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fdb9e1277157cf4b61092acd5d5197effa3147d1aa620521b8617af8f8ad7b81",
+      "kind": "own-words",
+      "url": "https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "passage": "However, when something of such magnitude that we had of the 2020 election happens, we've got to fully investigate. And until we do, until we find out exactly went on … I don't know if you've seen “2,000 Mules,” we showed it at our headquarters. There are so many discrepancies and so many questions that have just been glossed over.",
+      "note": "More of the same source: Alford in a candidate interview published by ABC17 News (Missouri). Calls for investigation of the 2020 election; does not say who won. Another line from the same page: \"We're going to investigate the 2020 election.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd",
+          "sha256": "6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd"
+        }
+      }
+    },
+    {
+      "id": "a434eddcc6188367658d3fd2463ac59c15b29fca6fa8ed04a95ba4c493f72eaa",
+      "kind": "own-words",
+      "url": "https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "passage": "Four states - four states in our nation went around the Constitution to establish their own rules for voting in 2020, based on what I believe is a man-made virus and this emergency that came about and they were able to really, I think, in a lot of ways to overturn the will of the people.",
+      "note": "More of the same source: Alford in a candidate interview published by ABC17 News (Missouri). Calls for investigation of the 2020 election; does not say who won. Another line from the same page: \"We're going to investigate the 2020 election.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd",
+          "sha256": "6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd"
+        }
+      }
+    },
+    {
+      "id": "07dffb9ef9f6ac5ea662590d7d909efe104e79db34dddd230b150fa347035393",
+      "kind": "own-words",
+      "url": "https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "passage": "I think if a 10th of it is true in “2,000 Mules” that we are in trouble as a nation. There was so much doubt cast and so many answers that still need to be questioned …",
+      "note": "More of the same source: Alford in a candidate interview published by ABC17 News (Missouri). Calls for investigation of the 2020 election; does not say who won. Another line from the same page: \"We're going to investigate the 2020 election.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd",
+          "sha256": "6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd"
+        }
+      }
+    },
+    {
+      "id": "d65b7391c502adb3f2a6326b6a7a4d56dc4cf30bfa4a3038f93b97aab6a8ac25",
+      "kind": "own-words",
+      "url": "https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "passage": "We're going to investigate the 2020 election.",
+      "note": "More of the same source: Alford in a candidate interview published by ABC17 News (Missouri). Calls for investigation of the 2020 election; does not say who won. Another line from the same page: \"We're going to investigate the 2020 election.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd",
+          "sha256": "6bf84e8e39e8ef05e0216e9511b465ff8764dce9d22883d463e8c05732538bcd"
+        }
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "255325747e61fac6771ff6b748868f48eeb6dd72adac03f9bf643c008234d679",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/450",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-450-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-26",
+      "note": "co sponsor of US-HR-450-2023 (cosponsor 2023-01-26): HR 450 (118th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-450-2023.introduced.txt",
+          "sha256": "0b574712334e4bd50feb07356a5ead690685d0860f575abc0de3cf959fa81730"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc1538b0f77231b4109d768fb968bdc98ae82b32452f7dcff10978ff031553d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-H-R-26-2023 (LegiScan sponsor list): H.R. 26 (Born-Alive Abortion Survivors Protection Act) (118th Congress, 2023) — Criminal duty of care for a child born alive after an abortion; no gestational limit and no declared right. Prime sponsor Rep. Wagner, Ann [R-MO-2]..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
+    },
+    {
+      "id": "2787ce9a2012f497fd21a0060ebab0911319fe88cd838c964b5c6c53d6d04762",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "This is not about banning books. This is about promoting transparency.",
+      "note": "House speech for H.R. 5, a parents' rights bill.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T04:57:31.880Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58b9f78b5c6930176929354a7c319bc7b33365be57cad6c6704ad951dbb1cda0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/531",
+      "date": "2023-05-18",
+      "date_precision": "day",
+      "instrument_id": "US-HR-531-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 531 (2023): Educational Choice for Children Act",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -638,6 +1506,118 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "tightening the asylum process",
+        "waiting in Mexico",
+        "asylum claim limits in a border bill",
+        "asylum application fees",
+        "Title 42 expulsions",
+        "border wall",
+        "parole limits"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-07-16 House floor: a tribute speech and a scheduling request, nothing on the subject)",
+        "search 1 \"Mark Alford\" asylum: returned only psychiatric-asylum history pages and an unrelated podcast bio; nothing on the subject",
+        "search 2 \"Mark Alford\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": returned general program pages and hearings that do not name him; his own words on it were found through search 3",
+        "search 3 \"Mark Alford\" \"Title 42\" border: returned a May 2023 news story that quotes him on Remain in Mexico and the asylum process (opened and copied)",
+        "search 4 \"Mark Alford\" border bill asylum 2024: returned Congressional Record pages and Senate bill analyses; a 2024 House floor roll call page, not tied to a specific asylum vote (not used)",
+        "search 5 \"Mark Alford\" immigration issues border: returned a January 2024 Kansas City Star story, a 2025 op-ed under his name, a radio interview write-up and an ontheissues.org page (lead only)",
+        "search 6 site:alford.house.gov asylum border: returned no pages from his site; I then opened his official site press-release list and site search directly: recent items are on other subjects, nothing on asylum; the border-security issue page address gave a 404",
+        "https://alford.house.gov/media/press-releases (official site, first page only)",
+        "https://alford.house.gov/?s=asylum (official site search, nothing on the subject)",
+        "House Clerk roll-call pages for H.R. 2 (Secure the Border Act), May 2023",
+        "the Washington Stand radio interview write-up (https://washingtonstand.com/news/congressman-border-chaos-is-ripping-apart-america-right-now): border crisis, cartels, no asylum-specific passage",
+        "ballotpedia.org/Mark_Alford: not reviewed, page returned no content to me (blocked: https://ballotpedia.org/Mark_Alford)",
+        "congress.gov sponsorship pages: not reviewed; the three cosponsorships already on file were not collected again"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:31:13.036Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Alford \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Alford \"2020 election\" interview OR debate",
+        "search: Mark Alford Kansas City Star 2020 election secure Biden legitimate written answer",
+        "search: Alford Missouri congress Biden legitimate stolen rigged Kansas City Star voter guide",
+        "opened: https://www.aol.com/always-fight-mark-alford-controversial-110000563.html",
+        "opened: https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+        "opened: https://www.yahoo.com/news/town-hall-missouri-congressman-tells-194318456.html (nothing on 2020)",
+        "blocked: https://abc17news.com/video/2022/10/28/interview-with-fourth-congressional-district-candidate-mark-alford/ (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Alford \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Alford \"2020 election\" interview OR debate",
+        "search: Mark Alford Kansas City Star 2020 election secure Biden legitimate written answer",
+        "search: Alford Missouri congress Biden legitimate stolen rigged Kansas City Star voter guide",
+        "opened: https://www.aol.com/always-fight-mark-alford-controversial-110000563.html",
+        "opened: https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+        "opened: https://www.yahoo.com/news/town-hall-missouri-congressman-tells-194318456.html (nothing on 2020)",
+        "blocked: https://abc17news.com/video/2022/10/28/interview-with-fourth-congressional-district-candidate-mark-alford/ (403)"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.052Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mark Alford\" Missouri Congress campaign website issues abortion life reproductive rights; \"Mark Alford\" Missouri Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mark Alford\" Missouri Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Alford\" Missouri Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Alford\" Missouri Congress school library books book ban: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

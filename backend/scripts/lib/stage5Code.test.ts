@@ -22,6 +22,11 @@ const code = (over: Partial<Stage5Code>): Stage5Code => ({
 } as Stage5Code);
 
 describe('checkCode', () => {
+  it('refuses a coding time that has not come yet, so a later quote check is never read as an older one', () => {
+    const now = new Date('2026-12-30T09:00:00Z');
+    expect(checkCode(code({ coded_at: '2026-12-30T15:00:00Z' }), person([vote]), now)).toEqual([expect.stringMatching(/^coded_at 2026-12-30T15:00:00Z is in the future/)]);
+    expect(checkCode(code({ coded_at: '2026-12-30T08:59:00Z' }), person([vote]), now)).toEqual([]);
+  });
   it('accepts a valid code of each outcome', () => {
     expect(checkCode(code({}), person([vote]))).toEqual([]);
     expect(checkCode(code({ outcome: 'doesnt-fit', value: undefined, open_note: 'Backs ID but names no rung act.', tags: ['direction-only'], finding_ids: [words.id], evidence_basis: 'own-words', blank_class: 'wording' }), person([words]))).toEqual([]);
@@ -30,6 +35,13 @@ describe('checkCode', () => {
 
   it('needs a value for a seat', () => {
     expect(checkCode(code({ value: undefined }), person([vote]))).toEqual([expect.stringMatching(/value/)]);
+  });
+
+  it('refuses a rung the ladder does not have', () => {
+    const v = { ...vote, topic_keys: ['2020-election'] }; const p = person([v]);
+    expect(checkCode(code({ topic_key: '2020-election', value: 4 }), p)).toEqual([]);
+    expect(checkCode(code({ topic_key: '2020-election', value: 5 }), p)).toEqual([expect.stringMatching(/4 rungs/)]);
+    expect(checkCode(code({ value: 5 }), person([vote]))).toEqual([]);
   });
 
   it('refuses a value on anything but a seat', () => {
@@ -51,6 +63,23 @@ describe('checkCode', () => {
   it('refuses a seat that rests on local records alone', () => {
     expect(checkCode(code({ finding_ids: [local.id] }), person([local])).join()).toMatch(/local record never seats alone/);
     expect(checkCode(code({ finding_ids: [local.id, words.id], evidence_basis: 'joint' }), person([local, words]))).toEqual([]);
+  });
+
+  it('accepts a local record beside a letter the person signed, never beside the letter of a bill signing (guns step 67, ruling S121)', () => {
+    const letter = mk({ kind: 'record', url: 'https://x.example/letter.pdf', date: '2022-06-08', act: 'signed', passage: 'Ban them.', note: 'n', subjects: ['voter ID at the polls'] });
+    expect(checkCode(code({ finding_ids: [local.id, letter.id] }), person([local, letter]))).toEqual([]);
+    const law = mk({ kind: 'record', url: 'https://x.example/law', date: '2022-06-08', act: 'signed', instrument_id: 'IN-SB-1-2022', note: 'n', subjects: ['voter ID at the polls'] });
+    expect(checkCode(code({ finding_ids: [local.id, law.id] }), person([local, law])).join()).toMatch(/local record never seats alone/);
+  });
+
+  it("lets the body's own numbered ordinance seat alone only where the body sets the rules (ruling local.lr1)", () => {
+    const f = (motion: string, act: 'yea' | 'nay' = 'yea', topic = 'fossil-fuels') => ({ ...local, motion, act, topic_keys: [topic] }) as Finding;
+    const try1 = (x: Finding, topic = 'fossil-fuels') => checkCode(code({ topic_key: topic, value: 1, finding_ids: [x.id] }), person([x])).join();
+    expect(try1(f('Los Angeles Ordinance No. 187709: no new oil or gas wells'))).toBe('');
+    expect(try1(f('Resolution R-314089 on Ordinance No. 12'))).toMatch(/never seats alone/);
+    expect(try1(f('Position on offshore drilling'))).toMatch(/never seats alone/);
+    expect(try1(f('Los Angeles Ordinance No. 187709', 'nay'))).toMatch(/never seats alone/);
+    expect(try1(f('Los Angeles Ordinance No. 187709', 'yea', 'voting-rights'), 'voting-rights')).toMatch(/never seats alone/);
   });
 
   it('needs own words beside any local record a seat cites', () => {

@@ -229,7 +229,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-15T02:18:57.654Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/72e2de4b4bc23dbf22c32905d704d647ca118a1ba646e24e97db744631711aa0",
+          "sha256": "72e2de4b4bc23dbf22c32905d704d647ca118a1ba646e24e97db744631711aa0"
+        }
       }
     },
     {
@@ -314,6 +318,360 @@
         "fetched_at": "2026-11-15T02:18:57.654Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "be1ed71f612e47c1c4404e82e8687e46bd3f795cdae8a5717a74714880f90097",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#4",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#4, 2022-03-10: yea (tally 24–15); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "4869eeef17bdcb403929e37dd044561b7d372e0049ff9936fc83172952b54c4a",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2021-01-06/florida-lawmakers-respond-to-violence-in-u-s-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"The right to protest is very important, but there is absolutely no excuse for attacking law enforcement and destroying property,\" the Senate leader said in a second tweet.",
+      "note": "Wilton Simpson, in a tweet. Part of a Jan. 6, 2021 tweet by then-Florida Senate President Simpson, reported by WUSF. It addresses the Capitol violence only; it does not say who won or whether the election was fair. The page reportedly has no mention of the election result. Quote is a clipped phrase because the page summary would not give the full sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eb7a63116518e5389d9f5f8f454eda8e30b7484351167cd7113cda95bf30a26b",
+          "sha256": "eb7a63116518e5389d9f5f8f454eda8e30b7484351167cd7113cda95bf30a26b"
+        }
+      }
+    },
+    {
+      "id": "03d759af0efb73843485af0685f165793cc98dd45a8036eb59ee8cefd50d1182",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7066/id/857885",
+      "date": "2019-05-02",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7066-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (22-17).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e90a70e9ffaccd3407b96bc0e57ba7d6cd17bc1c9d1c06a8e4a035d5a3a3368b",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/550",
+      "date": "2018-02-08",
+      "date_precision": "day",
+      "instrument_id": "FL-S-550-2018",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#7",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#7, 2018-02-08: yea (tally 28–0); census gate: near-unanimous.",
+      "subjects": [
+        "Supports indefinitely extending the federal ban on oil and gas leasing in the eastern Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-550-2018.introduced.txt",
+          "sha256": "5db1e845e9a03dcf26c23363d1d0109daa9527b8d37ff0cf663864060a912ffe"
+        }
+      }
+    },
+    {
+      "id": "7c3f6674ae819bb64d8a7e6b9c7f51f49b284cdb2d3073f68c6e7e64b8c5716e",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/550",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-S-550-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-S-550-2018 (LegiScan sponsor list): Gulf of Mexico Range Complex.",
+      "subjects": [
+        "Supports indefinitely extending the federal ban on oil and gas leasing in the eastern Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-550-2018.introduced.txt",
+          "sha256": "5db1e845e9a03dcf26c23363d1d0109daa9527b8d37ff0cf663864060a912ffe"
+        }
+      }
+    },
+    {
+      "id": "f384527f34919963f2551707e494937f40c95bb2d2bca216e11522f6bd35040c",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "yea",
+      "motion": "CS/HB 5 Third Reading (final passage of House bill)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, CS/HB 5 Third Reading (final passage of House bill), 2022-03-03: yea (tally 23–15); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "da46597988f6b8788f64216c940bb641daa5ac81c0f96855fdadbaa7f1a8cf12",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/404",
+      "date": "2020-02-06",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-404-2020",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#2",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#2, 2020-02-06: yea (tally 23–17); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3fe3af3c1f81cd134696c80482fa1f020e70d1b64acfe4c5eb1365b51a6ed18",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/amp/miami/news/florida-agriculture-chief-wilton-simpson-immigration-law-challenges",
+      "date": "2023-05-19",
+      "date_precision": "day",
+      "passage": "I think that we get it as farmers and as Americans and Floridians that you cannot keep having an influx of illegal folks coming across that border, realizing the tragedies that are happening on both sides of that border when they get here,",
+      "note": "told a news service after a Tiger Bay Club talk, on crossings at the southern border",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/972a1f0d4adff6aeb4bda15d4f4ce8a660ba988dadce801895d371335d59acb8",
+          "sha256": "972a1f0d4adff6aeb4bda15d4f4ce8a660ba988dadce801895d371335d59acb8"
+        }
+      }
+    },
+    {
+      "id": "dbf60fea80914f944ff51bc9a147981005b75843aea3cf3dcf2073fe69ea7286",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2025-10-18/florida-agricultural-commissioner-wilton-simpson-talks-immigration-school-meals-more",
+      "date": "2025-10-18",
+      "date_precision": "day",
+      "passage": "Joe Biden let, minimally, 10 million people across — terrorists and rapists and murderers and drug gangs. Once President Trump was elected, he shut down the border, and we had a lot of work to do.",
+      "note": "radio interview transcript answer on immigration enforcement",
+      "subjects": [
+        "closing the border",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/86dc50ec91219c209f21625cf604e846627918902ebcaac79f4ab640d093d14f",
+          "sha256": "86dc50ec91219c209f21625cf604e846627918902ebcaac79f4ab640d093d14f"
+        }
+      }
+    },
+    {
+      "id": "7de3572fa05d96e91c1903fdc42bb04ef93811e2b7aeff02f1020d96b49c993d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-S-322-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 322 (2019): Health Plans",
+      "subjects": [
+        "require insurers to offer at least one full health plan that covers preexisting conditions if the Affordable Care Act is repealed or struck "
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "13833e659adda890d5c57e4c895cfcd420a7fe37984b957be3686234c6949dc0",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#9",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#9, 2019-04-25: yea (tally 23–14).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "34954aef44c73664e48b0a6573173c77a3b68b2179663564e19f15cd009e271a",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/322",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-322-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#22",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#22, 2019-05-03: yea (tally 23–13).",
+      "subjects": [
+        "have insurers offer a plan covering preexisting conditions if the Affordable Care Act ends, and change the rules for short-term and associat"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0e28f444735f1f97b0287d859c77386a01e830e92922b8c4e7c2b12d92884f10",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/7070",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7070-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#2",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#2, 2019-04-25: yea (tally 23–17).",
+      "subjects": [
+        "change several education rules, including creating state scholarships for private school for families earning up to three times the poverty "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3a19f862bea6f3c5b81585b6f01a4793ea79ac0f16780d00d560101275786939",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/7045/ByCategory",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7045-2021",
+      "act": "yea",
+      "motion": "Third Reading RCS#16",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#16, 2021-04-26: yea (tally 25–14).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to about 3.75 times the poverty level, and put the state's scholarships for "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -342,6 +700,129 @@
       "found": 5,
       "at": "2026-11-15T02:18:57.654Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Wilton Simpson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Wilton Simpson Florida 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Wilton Simpson \"2020 election\" interview OR debate agriculture commissioner Trump Biden legitimate",
+        "search: Wilton Simpson Senate President Capitol riot statement January 2021 Florida Senate",
+        "opened: https://www.wusf.org/politics-issues/2021-01-06/florida-lawmakers-respond-to-violence-in-u-s-capitol"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Wilton Simpson Florida Agriculture Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://flvoicenews.com/desantis-signs-florida-save-act-aiming-to-end-non-citizen-voting-and-shoring-up-gold-standard-election-laws/",
+        "https://www.wlrn.org/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://cbs12.com/news/florida/florida-news-governor-ron-desantis-signs-floridas-save-act-requiring-voters-to-provide-proof-of-citizenship-safeguarding-american-voter-eligibilty-palm-beach-county-broward-county-elections",
+        "https://www.aol.com/articles/desantis-signs-florida-version-save-181924288.html"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Wilton Simpson\" Florida Commissioner of Agriculture and Consumer Services asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wilton Simpson\" Florida Commissioner of Agriculture and Consumer Services oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/26635/race/6904/election/991"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Wilton Simpson\" Florida Commissioner of Agriculture and Consumer Services official campaign website issues priorities",
+        "search: \"Wilton Simpson\" Florida Commissioner of Agriculture and Consumer Services candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Wilton Simpson\" Florida Commissioner of Agriculture and Consumer Services \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://fdacscoa.fdacs.gov/",
+        "https://fdacscoa.fdacs.gov/Bio.pdf",
+        "https://content.govdelivery.com/accounts/FLDAC/bulletins/3d08c9c",
+        "https://news4jax.com/voters-guide/2022/07/28/florida-agriculture-commissioner",
+        "https://www.news4jax.com/voters-guide/2026/07/31/2026-voters-guide-florida-agriculture-commissioner/",
+        "https://www.clickorlando.com/voters-guide/2026/10/16/2026-voters-guide-florida-commissioner-of-agriculture-race/",
+        "https://www.clickorlando.com/voters-guide/2026/07/31/2026-voters-guide-florida-commissioner-of-agriculture-race-republican-primary/",
+        "https://www.aroundosceola.com/election-2026/voting-central-florida-meet-candidates-states-agriculture-commissioner",
+        "https://news.yahoo.com/news/florida-commissioner-agriculture-voters-guide-100154016.html",
+        "https://ballotpedia.org/Wilton_Simpson",
+        "https://www.ballotready.org/people/wilton-simpson",
+        "https://flvoicenews.com/desantis-signs-florida-save-act-aiming-to-end-non-citizen-voting-and-shoring-up-gold-standard-election-laws/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Wilton Simpson\" Florida Commissioner of Agriculture and Consumer Services candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

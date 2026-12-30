@@ -64,6 +64,269 @@
           "sha256": "d7aab639839e62cbe45d8bd136b6228f40e3066027534512a29563ab25e89d4b"
         }
       }
+    },
+    {
+      "id": "c7298f2866af3ab981f0fb601ad97d8e63fb8aefdf65dda34327840594a95b13",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR15&year=2015&code=R",
+      "date": "2015-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-15-2015",
+      "act": "yea",
+      "motion": "HCR 15 HCRs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO House, HCR 15 HCRs FOR THIRD READING, 2015-02-17: yea (tally 125–25); census gate: none.",
+      "subjects": [
+        "Asks the president to support and facilitate permits for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HCR-15-2015.introduced.txt",
+          "sha256": "87592f157444a0c1587cb862bee47d128a2a15e90256bcfc4dc951b42e58011e"
+        }
+      }
+    },
+    {
+      "id": "29928431fd9cfdce9f56c014b28d65cabe8ab2f0cd79924817bae244d01d61d0",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-04-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "House: HB 2381 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, House: HB 2381 HBs FOR THIRD READING, 2016-04-11: yea (tally 148–4); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "1b3aad3754a94829a67eaeefdc0cb8c6866fccf750e0f8ba6064b92a306e7792",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-11",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Truly agreed to and finally passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO House, Truly agreed to and finally passed, 2016-05-11: yea (tally 137–11); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "955771247c5fd14c290e1bbeb41de06a92e3973cf39048010785e8b92cd70e3f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "yea",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: yea (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "f6a777e97545cec1d65b0db167765026ae3cf15318f982acfc16785691a8dcda",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "yea",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: yea (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "902b7eda4e87f0f0e1189ed279ee44915016385644875e8b52c53fb0de288499",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB194&year=2017&code=R",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-194-2017",
+      "act": "yea",
+      "motion": "House: HB 194 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 194 HBs FOR THIRD READING, 2017-04-24: yea (tally 117–40); census gate: none.",
+      "subjects": [
+        "abortion clinic inspections, fetal tissue and consent rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eee3c755faa9de64a8dc1fe13fabf30df50dee61f42edd493d09c0cf3011aef5",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Scott_Fitzpatrick#Campaign_themes",
+      "date": "2022-04",
+      "date_precision": "month",
+      "passage": "Instead of asking Americans to purchase electric vehicles—which is simply not an option for a great number of American families—government leaders should eliminate barriers to and expand development of these critical resources, bringing down the price of gas at the pump,",
+      "note": "April 2022 letter to President Biden co-signed by 27 state financial officers, reported on Ballotpedia, about oil and gas development. Signed paper.",
+      "subjects": [
+        "oil and gas development",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b3e531f576107e7ff041da819f8266f0cccd541883ea47ca9224fc769498da1",
+          "sha256": "0b3e531f576107e7ff041da819f8266f0cccd541883ea47ca9224fc769498da1"
+        }
+      }
+    },
+    {
+      "id": "e73d7b3b9f94f4433e5be0d12708b3b1ccf3f4ca928b49ed20e9483c74b6970f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Scott_Fitzpatrick#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "privately pressuring U.S. banks and financial institutions to refuse to lend to or invest in coal, oil, and natural gas companies, as part of a misguided strategy to eliminate the fossil fuel industry in our country.",
+      "note": "May 2021 letter to John Kerry co-signed by 14 state treasurers, reported on Ballotpedia, about financing of coal, oil and gas. Signed paper.",
+      "subjects": [
+        "fossil fuel industry",
+        "bank financing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b3e531f576107e7ff041da819f8266f0cccd541883ea47ca9224fc769498da1",
+          "sha256": "0b3e531f576107e7ff041da819f8266f0cccd541883ea47ca9224fc769498da1"
+        }
+      }
+    },
+    {
+      "id": "0574948108fd271527475fcc6a1c7d8970b922159de1ebdf4315ab36ed1815b7",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HB1631/id/541947",
+      "date": "2016-05-04",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1631-2016",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Missouri House Bill 1631 on May 4, 2016, as a member of the Missouri House. Voters must show photo ID at the polls. A voter who has none may sign a sworn statement, show another paper such as a utility bill, and cast a regular ballot. The bill says: \"No form of personal identification other than the forms listed in this section shall be accepted to establish a voter's qualifications to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8f60c60b4f0837490394db9ad7d366cb3ea70a9a0dd089c4f06da27304fb1038",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB780&year=2017&code=R",
+      "date": "2017-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-780-2017",
+      "act": "yea",
+      "motion": "HB 780 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MO House, HB 780 HBs FOR THIRD READING, 2017-04-03: yea (tally 147–7).",
+      "subjects": [
+        "create a task force to draft a request for federal permission to waive some Affordable Care Act rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -92,6 +355,94 @@
       "found": 0,
       "at": "2026-11-12T21:23:45.951Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Scott Fitzpatrick\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Fitzpatrick Missouri State Auditor 2020 presidential election Biden legitimate interview",
+        "search: Scott Fitzpatrick auditor candidate questionnaire \"2020 election\" Missouri Independent OR Missouri Times OR Show Me Institute",
+        "opened: https://www.kbia.org/2022-11-04/candidate-conversations-scott-fitzpatrick (2022 interview; no mention of the 2020 presidential result)",
+        "opened: https://www.stlpr.org/text/government-politics-issues/2026-10-28/missouri-auditor-fitzpatrick-touts-his-independence-in-bid-for-a-second-term (no mention of the 2020 presidential result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Scott Fitzpatrick Missouri State Auditor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scott Fitzpatrick\" Missouri State Auditor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Scott Fitzpatrick\" Missouri State Auditor campaign website issues abortion life reproductive rights; \"Scott Fitzpatrick\" Missouri State Auditor candidate questionnaire voter guide answers abortion exceptions weeks; \"Scott Fitzpatrick\" Missouri State Auditor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 4 opened, 11 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Scott Fitzpatrick\" Missouri State Auditor oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://sfofexposed.org/?p=163"
+      ],
+      "found": 2,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Scott Fitzpatrick\" Missouri State Auditor candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -86,6 +86,8 @@
  *   node scripts/check-address-reachability.mjs                  # gate
  *   node scripts/check-address-reachability.mjs --verbose        # list every offending district
  *   node scripts/check-address-reachability.mjs --sample 1000    # widen the spatial probe
+ *   node scripts/check-address-reachability.mjs --shapes auto    # master pushes: skip ST_IsValid unless a boundary
+ *                                                               # changed lately (lib/shape-check-mode.mjs)
  *   node scripts/check-address-reachability.mjs --update-baseline
  */
 import 'dotenv/config';
@@ -93,6 +95,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Pool } from 'pg';
+import { decideShapeMode, parseShapesArg } from './lib/shape-check-mode.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const GUARD_SRC = path.join(HERE, '..', 'src', 'lib', 'geoIdGuard.ts');
@@ -101,6 +104,7 @@ const BASELINE = path.join(HERE, '..', 'data', 'address-reachability-baseline.js
 const argv = process.argv.slice(2);
 const VERBOSE = argv.includes('--verbose');
 const UPDATE = argv.includes('--update-baseline');
+const SHAPES = parseShapesArg(argv);
 const sampleIdx = argv.indexOf('--sample');
 const SAMPLE = sampleIdx > -1 ? parseInt(argv[sampleIdx + 1], 10) : 500;
 
@@ -229,7 +233,13 @@ const STATEWIDE_RESOLVED = `(d.district_type = 'JUDICIAL' AND d.state IS NOT NUL
    AND NOT EXISTS (SELECT 1 FROM essentials.geofence_boundaries gsw
                     WHERE gsw.geo_id = d.geo_id AND gsw.mtfcc <> 'G4000'))`;
 
-const CLASSIFY = `
+/** The full test loads the outline; the short one reads only whether there is one. */
+const SHAPE_TEST = {
+  full: 'gp.geometry IS NOT NULL AND ST_IsValid(gp.geometry) AND NOT ST_IsEmpty(gp.geometry)',
+  short: 'gp.geometry IS NOT NULL',
+};
+
+const classifySql = (shapeTest) => `
   WITH g AS (
     SELECT d.id, lower(d.state) AS st, d.district_type AS dt, d.label, d.geo_id,
            -- TWO notions, deliberately separate. reachable_spatially is what the GEOMETRY-shaped
@@ -242,10 +252,7 @@ const CLASSIFY = `
            -- geofence row at all. "Bad geometry" is a category error for a seat that is not supposed
            -- to have any.
            bool_or(${GUARD}) AS reachable_spatially,
-           bool_or(${GUARD}) OR bool_or(${STATEWIDE_RESOLVED}) AS reachable,
-           bool_or(gp.geometry IS NOT NULL
-                   AND ST_IsValid(gp.geometry)
-                   AND NOT ST_IsEmpty(gp.geometry)) AS good_geom
+           bool_or(${GUARD}) OR bool_or(${STATEWIDE_RESOLVED}) AS reachable
       FROM essentials.districts d
       LEFT JOIN essentials.geofence_boundaries gp ON gp.geo_id = d.geo_id
      WHERE d.district_type = ANY($1::text[])
@@ -269,13 +276,31 @@ const CLASSIFY = `
       JOIN essentials.offices off ON off.district_id = g.id
       LEFT JOIN essentials.office_current_holder och ON och.office_id = off.id
       LEFT JOIN essentials.politicians p ON p.id = och.politician_id
-     GROUP BY g.id, g.st, g.dt, g.label, g.geo_id, g.reachable, g.reachable_spatially, g.good_geom
+     GROUP BY g.id, g.st, g.dt, g.label, g.geo_id, g.reachable, g.reachable_spatially
+  ), shape AS MATERIALIZED (
+    -- Each boundary ONCE. This test used to sit in g, one row per district, so a shape shared by many districts (408 LA
+    -- court seats on 06037) was loaded once per district: 1,070 MB of loads for 553 MB of shapes (2026-12-29).
+    SELECT gp.geo_id, bool_or(${shapeTest}) AS good_geom
+      FROM (SELECT DISTINCT geo_id FROM o
+             WHERE active_holders > 0 AND coalesce(reachable_spatially, false) = true) c
+      JOIN essentials.geofence_boundaries gp ON gp.geo_id = c.geo_id
+     GROUP BY gp.geo_id
   )
 `;
 
-async function classify() {
+async function shapeMode() {
+  if (UPDATE || SHAPES !== 'auto') return decideShapeMode({ requested: SHAPES, update: UPDATE });
+  try {
+    const { rows } = await pool.query('SELECT bumped_at FROM essentials.geofence_version');
+    return decideShapeMode({ requested: SHAPES, bumpedAt: rows[0]?.bumped_at ?? null });
+  } catch (err) {
+    return decideShapeMode({ requested: SHAPES, error: err.message });
+  }
+}
+
+async function classify(fullShapes) {
   const { rows } = await pool.query(
-    `${CLASSIFY}
+    `${classifySql(fullShapes ? SHAPE_TEST.full : SHAPE_TEST.short)}
      SELECT 'UNREACHABLE' AS chk, st, dt, label, geo_id FROM o
        WHERE active_holders > 0 AND coalesce(reachable, false) = false
      UNION ALL
@@ -294,7 +319,7 @@ async function classify() {
      -- rows (no geofence at all) into BAD_GEOMETRY as a NEW bucket on 2026-08-19.
      SELECT 'BAD_GEOMETRY', st, dt, label, geo_id FROM o
        WHERE active_holders > 0 AND coalesce(reachable_spatially, false) = true
-         AND coalesce(good_geom, false) = false
+         AND NOT EXISTS (SELECT 1 FROM shape WHERE shape.geo_id = o.geo_id AND shape.good_geom)
      UNION ALL
      SELECT 'REPS_FILTER_HIDDEN', st, dt, label, geo_id FROM o
        WHERE active_holders > 0 AND coalesce(passes_reps, false) = false
@@ -309,7 +334,7 @@ async function classify() {
  * drop a point inside the district's own polygon and run the real address-search join. Anything
  * that fails to resolve itself is a live hole no set-based check can see.
  */
-async function roundTrip() {
+async function roundTrip(sample) {
   const { rows } = await pool.query(
     `WITH sample AS (
        SELECT d.id AS did, lower(d.state) AS st, d.district_type AS dt, d.label,
@@ -348,7 +373,7 @@ async function roundTrip() {
            AND ST_Covers(gp.geometry, s.pt)
       )
       ORDER BY s.st, s.dt, s.label`,
-    [ADDRESSABLE, SAMPLE],
+    [ADDRESSABLE, sample],
   );
   return rows;
 }
@@ -458,8 +483,14 @@ function bucketKey(r) {
     process.exit(1);
   }
 
-  const findings = await classify();
-  const rt = (await roundTrip()).map((r) => ({ ...r, chk: 'ST_COVERS_ROUNDTRIP' }));
+  const mode = await shapeMode();
+  console.log(`shapes: ${mode.full ? 'every polygon tested' : 'polygon validity not tested on this run'} — ${mode.why}`);
+  const findings = await classify(mode.full);
+  // On a push with no recent boundary change, a fifth of the sample: it is the first part of the same
+  // ordered list, and the daily run probes all of it. 500 districts read ~86 MB a run (2026-12-30).
+  const sample = mode.full || sampleIdx > -1 ? SAMPLE : Math.ceil(SAMPLE / 5);
+  console.log(`round trip: ${sample} districts`);
+  const rt = (await roundTrip(sample)).map((r) => ({ ...r, chk: 'ST_COVERS_ROUNDTRIP' }));
   const all = [...findings, ...rt];
 
   // observed[check][state|district_type] = count

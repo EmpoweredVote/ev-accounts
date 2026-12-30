@@ -125,6 +125,96 @@
         "fetched_at": "2026-11-13T20:37:22.558Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6829c0945adcdc8808d20bda4e0745a51c6a196b8ba961f69500210db4948a3f",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/WAOSPI/bulletins/3163446",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "I hope they will think deeply about whether they want to go down in history as the group of individuals responsible for stripping the American people of a right and freedom that has been constitutionally protected for nearly 50 years.",
+      "note": "Own statement as state superintendent of public instruction, on the leaked draft of the decision that overturned Roe v. Wade.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d18c5d98065782eafba37651398d569221c009845328511d4e5c99e41cb92415",
+          "sha256": "d18c5d98065782eafba37651398d569221c009845328511d4e5c99e41cb92415"
+        }
+      }
+    },
+    {
+      "id": "5e3cb8d422371bee8980276530234baef5d00ed47b21423366870627cebe6099",
+      "kind": "own-words",
+      "url": "https://wala.memberclicks.net/2024-state-executive-candidate-statements",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "This OSPI office, despite some groups who want us to ban books, should always stand for local control on this issue and never banning books or instructional materials. I do not support banning books and talk about this issue publicly on the campaign trail and in my official capacity as Superintendent. Most districts have book challenge processes, but the ultimate decision should be left to professional teacher-librarians with the expertise of knowing the learning standards, age-appropriate development, and student civil rights. I am very clear that I do not want Moms for Liberty or any other group bringing ideology to this question. I trust professional educators",
+      "note": "Written answer to a library association survey of candidates.",
+      "subjects": [
+        "school libraries",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 23, second reading of saved pages",
+        "fetched_at": "2026-12-28T20:00:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "89217dd410bcc2164d1734d423d12963164629448315a5e02563e861b180f0a5",
+      "kind": "own-words",
+      "url": "https://31stdistrictdemocrats.org/superintendent-of-public-instruction-chris-reykdal",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Do you support achieving a universal, affordable, quality single payer healthcare program? Yes",
+      "note": "Own answer to a Democratic club questionnaire, question 6.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd62a082d063606bf60622d4643ad888c417a0683f4c18c21adc010d8b22b1f9",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/law/Journals/2012/HJ_12_031.htm",
+      "date": "2012-02-08",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6239-2012",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WA House, Final passage, 2012-02-08: yea (tally 55–43).",
+      "subjects": [
+        "a bill to open civil marriage in Washington to same-sex couples, while no church has to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -151,6 +241,142 @@
       "found": 6,
       "at": "2026-11-13T20:37:22.558Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits",
+        "drilling limits",
+        "more drilling",
+        "opening closed land or waters",
+        "pipelines and export terminals",
+        "moving to clean energy"
+      ],
+      "places": [
+        "office held: Washington State Superintendent of Public Instruction, an education office that does not touch drilling or mining; per the brief searches 1 and 4 are enough",
+        "On the Record (0 appearances)",
+        "search 1 (name, oil gas drilling): returned only unrelated pages, none naming this person",
+        "search 4 (name, energy issues): returned only unrelated pages about other people, none naming this person",
+        "searches 2, 3, 5, 6: not run, office does not touch the subject",
+        "official site https://ospi.k12.wa.us/about-ospi/superintendent-chris-reykdal: page confirms the office; site search for drilling, oil and gas returned nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:03:25.131Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Chris Reykdal\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Reykdal January 6 Capitol Trump election statement",
+        "search: Reykdal superintendent Washington election Trump big lie OR insurrection OR January 6 OR legitimate",
+        "search: Chris Reykdal tweet OR statement Capitol riot Trump sedition OR insurrection OR election",
+        "no page opened; results were about his 2020 race and later education-policy statements"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.056Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Chris Reykdal Washington Superintendent voter ID OR photo ID OR proof of citizenship OR SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Chris Reykdal\" Washington Superintendent of Public Instruction asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris Reykdal\" Washington Superintendent of Public Instruction campaign website issues abortion life reproductive rights; \"Chris Reykdal\" Washington Superintendent of Public Instruction candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris Reykdal\" Washington Superintendent of Public Instruction abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Chris Reykdal\" Washington Superintendent of Public Instruction official campaign website issues priorities",
+        "search: \"Chris Reykdal\" Washington Superintendent of Public Instruction candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Chris Reykdal\" Washington Superintendent of Public Instruction \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.chrisreykdal.org/priorities",
+        "https://ospi.k12.wa.us/about-ospi/superintendent-chris-reykdal/superintendents-vision-priorities",
+        "https://ospi.k12.wa.us/index.php/about-ospi/superintendent-chris-reykdal/superintendent-reykdals-vision-measures-progress",
+        "https://spokesman.com/elections/2024/washington-general-election-nov-5/candidates/chris-reykdal",
+        "https://spokesman.com/elections/2024/washington-primary-election-aug-6/candidates/chris-reykdal",
+        "https://spokesman.com/elections/2020/washington-primary-election-aug-4/candidates/chris-reykdal",
+        "https://www.chrisreykdal.org/",
+        "https://www.chrisreykdal.org/about-chris"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Chris Reykdal Washington Superintendent of Public Instruction campaign website issues abortion; Chris Reykdal Washington candidate questionnaire forum abortion Roe v. Wade; What has Superintendent of Public Instruction Chris Reykdal of Washington said about abortion?); 20 pages listed or crawled, 5 opened, 9 barred by the site's robots file, 6 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Reykdal\" Washington Superintendent of Public Instruction candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

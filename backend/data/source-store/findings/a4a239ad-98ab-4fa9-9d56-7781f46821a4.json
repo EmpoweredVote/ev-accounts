@@ -61,7 +61,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:51:13.490Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5595be563ecfe1f238209629fdbb19de52744c6d1438a5cdacc1fc7b311d3432",
+          "sha256": "5595be563ecfe1f238209629fdbb19de52744c6d1438a5cdacc1fc7b311d3432"
+        }
       }
     },
     {
@@ -107,6 +111,164 @@
         "fetched_at": "2026-10-28T22:55:46.342Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ef9bd1cccf978aed3a98e4f8451f9f69e963a0650b0c4b0fd3087ab126ae2d03",
+      "kind": "own-words",
+      "url": "https://katu.com/news/nation-world/michigan-state-leaders-react-to-results-certification-trump-campaign-continues-fight",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "“I commend the three members of the State Board of Canvassers who voted to follow the law and certify the 2020 election results today. The people of Michigan have spoken. President-elect Biden won the State of Michigan by more than 154,000 votes, and he will be our next president on January 20th. I also want to thank Secretary of State Jocelyn Benson and the local clerks across Michigan who made sure this year's election was free, fair and secure, and the voters who turned out in record numbers to make their voices heard. Now, it’s time to put this election behind us and come together as a state to defeat our common enemy: COVID-19.”",
+      "note": "Gov. Gretchen Whitmer in her statement. Governor's statement on the day the State Board of Canvassers certified the 2020 result, as reproduced by a news outlet (the governor's own release page was blocked). Per the page, she also said Biden won Michigan by more than 154,000 votes and thanked officials for a free, fair and secure election; only this short sentence was copied verbatim by the reader tool.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c820bc7b7e51953693144b42de0eb98c9e52b9e37fae7da2220d2339cab8987f",
+          "sha256": "c820bc7b7e51953693144b42de0eb98c9e52b9e37fae7da2220d2339cab8987f"
+        }
+      }
+    },
+    {
+      "id": "61e0ad9d9bab4c01c6437b5998931ed443c54b9a406b3284e0370f31132c6396",
+      "kind": "own-words",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2024/06/04/governor-whitmer-on-president-bidens-executive-action-to-secure-the-southern-border",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "“President Biden’s executive action will help secure our country’s border by making it easier for immigration officers to remove those who are here unlawfully, reducing the burden on our Border Patrol agents. Today’s announcement builds on the president’s work to deploy a record number of border agents and officers to the southern border. The American people want real solutions, and President Biden is delivering today. “However, we still need Congress to act on legislation that will strengthen these efforts. President Biden sent Congress a comprehensive immigration reform plan on day one, and repeatedly requested more border resources from Congress, only to be blocked by Republicans. They should stop playing political games and work with the administration on a coordinated, bipartisan federal solution to fix our broken system.",
+      "note": "Written statement on the governor's site on the June 2024 order.",
+      "subjects": [
+        "June 2024 border order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 statewide own-words search",
+        "fetched_at": "2026-12-23T19:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/95587bd5ef7db7e4daf2f2994f698ae8d541d2e007153868741f006de795f81b",
+          "sha256": "95587bd5ef7db7e4daf2f2994f698ae8d541d2e007153868741f006de795f81b"
+        }
+      }
+    },
+    {
+      "id": "64192e5a3942f734f03a20f483b7afe997bda06a0819138e9b920a1d0e7738d2",
+      "kind": "record",
+      "url": "https://portal.ct.gov/-/media/office-of-the-governor/news/2022/20220503-governors-letter-on-reproductive-rights.pdf",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "We, the undersigned governors, call on honorable members of the Senate from both parties to pass this measure and for Congress to immediately take other steps needed to codify the protections prescribed in Roe v. Wade.",
+      "act": "signed",
+      "motion": "Letter of 17 governors to the leaders of Congress on the Women's Health Protection Act (H.R. 3755, S. 1975), May 3, 2022",
+      "note": "Signed by name. The bill protects abortion before viability, and after viability only for the patient's life or health.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e6f23eb3db975449f68938b23a3faee3a90af278c838717a8918f41e4cca77c",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0373",
+      "date": "2023-07-18",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-373-2023",
+      "act": "signed",
+      "motion": "Approved by Governor",
+      "note": "History on the page of the Michigan legislature: \"APPROVED BY GOVERNOR 07/18/2023\"; Public Act 87 of 2023. Gretchen Whitmer was governor of Michigan on that day. The law defines which cards count as identification for election purposes and says nothing on a voter who has none.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 25",
+        "fetched_at": "2026-12-27T10:10:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f65055eef7665dee3e31cf9a8b54c35d3ae5781790f2342452f82c1df9721343",
+      "kind": "record",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2025/09-2025/governor-lamont-urges-congress-to-extend-affordable-care-act-tax-credits",
+      "date": "2025-09-15",
+      "date_precision": "day",
+      "passage": "We urge you to extend the Affordable Care Act’s enhanced premium tax credits.",
+      "act": "signed",
+      "motion": "Letter of 18 governors to the leaders of Congress on the enhanced premium tax credits",
+      "note": "Signed as governor, one of 18. The letter asks Congress to extend the larger tax credits that help people pay for health insurance bought through the marketplaces.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ed5247598f175a9ae55b3b2711cea2b158b41d3296b2a4ab3bc2e19adf2fe22",
+          "sha256": "0ed5247598f175a9ae55b3b2711cea2b158b41d3296b2a4ab3bc2e19adf2fe22"
+        }
+      }
+    },
+    {
+      "id": "75045231529ac833d4219f263e7812e2bdfbb9df5922f20343d1d19b6c1ab3ef",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/detroit/news/gov-whitmer-codifies-affordable-care-act-provisions-under-michigan-law/",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "Democratic Gov. Gretchen Whitmer signed legislation Thursday that attempts to duplicate the Affordable Care Act, known as \"Obamacare,\" into state law.",
+      "note": "ACT: Signed Michigan legislation copying Affordable Care Act protections into state law, per AP report of Oct 20, 2023.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7df5fd8be5f4422afd16709b26eb9b43a89b4ef37842c6d36ebd602f6f1fa520",
+      "kind": "own-words",
+      "url": "https://www.washingtonblade.com/2023/03/16/mich-governor-signs-statewide-lgbtq-rights-law/",
+      "date": "2023-03",
+      "date_precision": "month",
+      "passage": "Any attempt to strip away gay marriage is wrong.",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -149,6 +311,61 @@
       "found": 1,
       "at": "2026-10-28T22:55:46.342Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gretchen Whitmer \"2020 election\" Biden won certified Michigan statement",
+        "blocked: https://www.michigan.gov/whitmer/news/press-releases/2020/11/23/governor-whitmer-statement-on-state-board-of-canvassers-vote-to-certify-2020-election-results (403)",
+        "opened: https://katu.com/news/nation-world/michigan-state-leaders-react-to-results-certification-trump-campaign-continues-fight"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Gretchen Whitmer\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Gretchen Whitmer\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Gretchen Whitmer\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.clickondetroit.com/news/michigan/2021/10/29/michigan-governor-vetoes-stricter-voter-id-election-bills/",
+        "https://www.fox2detroit.com/news/whitmer-vetoes-gop-backed-voter-laws-that-toughened-in-person-id-and-absentee-ballot-rules",
+        "https://www.michiganpublic.org/politics-government/2021-10-29/whitmer-vetoes-voting-restrictions-adopted-by-gop-legislature",
+        "https://bridgemi.com/michigan-politics/michigan-gop-approves-election-reforms-gov-gretchen-whitmers-veto-next/",
+        "https://michigan.gov/whitmer/news/press-releases/2023/07/18/whitmer-signs-bipartisan-legislation-expanding-voting-rights",
+        "https://www.michigan.gov/whitmer/news/press-releases/2023/11/30/whitmer-signs-election-bills-to-ensure-every-vote-can-be-cast-and-counted",
+        "https://www.yahoo.com/news/michigan-lawmakers-clash-over-push-to-change-voter-id-requirements.html",
+        "https://www.yahoo.com/news/michigan-lawmakers-clash-over-push-212357862.html"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gretchen Whitmer\" Michigan governor oil gas drilling permits statement: finished",
+        "search 2 \"Gretchen Whitmer\" public lands drilling fracking governor said: finished",
+        "1 pages listed, 0 opened, 1 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

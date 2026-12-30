@@ -93,18 +93,18 @@
       }
     },
     {
-      "id": "51550100f1ee95d378f86c2892b6903c146122d9dda6117535b11f9e110e8dea",
+      "id": "7277e0f5d66aff7857b2303b8bea940569736ba65b41645baf4a917a253c8421",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb22-1168",
       "date": "2022-03-31",
       "date_precision": "day",
       "instrument_id": "CO-HB-1168-2022",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2022-03-31: yea (tally 47–18); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2022-03-31: yea (tally 59–6); census gate: multi-subject.",
       "subjects": [
         "only inert firearms and dummy rounds in school hunter-education courses"
       ],
@@ -122,18 +122,18 @@
       }
     },
     {
-      "id": "0ce3b201b239bafd147e83e0995f0f1110b3160de3db441ababcefd46293a7d8",
+      "id": "a4f60b10d9b5ad59c11eae49a455f4145d1774cd558c31e788e4ab4e77aa4b17",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb19-1177",
       "date": "2019-04-01",
       "date_precision": "day",
       "instrument_id": "CO-HB-1177-2019",
       "act": "nay",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2019-04-01: nay (tally 43–20); census gate: none.",
+      "note": "CO House, House Senate Amendments - REPASS, 2019-04-01: nay (tally 38–25); census gate: none.",
       "subjects": [
         "extreme risk protection orders removing guns for 364 days",
         "firearm surrender to dealer or law enforcement",
@@ -185,18 +185,18 @@
       }
     },
     {
-      "id": "8ac91223239aa260c9d466fec9091a90a6f4be146efd0ff08699cbb0fc487066",
+      "id": "c56f293b71490b162afe39fa205ac7f782d4763be81056632d401aee7bca2d3e",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb22-1257",
       "date": "2022-03-23",
       "date_precision": "day",
       "instrument_id": "CO-HB-1257-2022",
       "act": "nay",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2022-03-23: nay (tally 40–21); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2022-03-23: nay (tally 40–21); census gate: multi-subject.",
       "subjects": [
         "more felonies bar firearm possession",
         "juvenile petition to restore firearm possession",
@@ -216,18 +216,18 @@
       }
     },
     {
-      "id": "276f1a81afeebed32f8c015c10c37f5e8ad33fae0cfd8c5c9ba7ffff54e4307e",
+      "id": "6abd482dc0a418578a872abcbab09e5346fcc055a68a9d1de5d1c5fbb5d61a95",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb21-1298",
       "date": "2021-06-07",
       "date_precision": "day",
       "instrument_id": "CO-HB-1298-2021",
       "act": "nay",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2021-06-07: nay (tally 53–11); census gate: none.",
+      "note": "CO House, House Senate Amendments - REPASS, 2021-06-07: nay (tally 41–23); census gate: none.",
       "subjects": [
         "dealer must get state approval before any firearm transfer",
         "misdemeanor convictions in past five years bar a firearm transfer",
@@ -356,6 +356,387 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T03:13:45.222Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eab8401ecc8471f066be09986010955dae54ddec0077b3f4005257f801958b0b",
+          "sha256": "eab8401ecc8471f066be09986010955dae54ddec0077b3f4005257f801958b0b"
+        }
+      }
+    },
+    {
+      "id": "bb7b7338788bf6c8ee1efcc999789041e19980e21deab6488052db3d63f3ae53",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1071",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1071-2018",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-02-09: nay (tally 34–30); census gate: none.",
+      "subjects": [
+        "Requires the state commission to regulate oil and gas so as to prevent and mitigate harm to health and the environment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1071-2018.engrossed.txt",
+          "sha256": "9c2c60e51062c60625fee2cb76d3837994e1f96774da62d216d8eb017de8bb92"
+        }
+      }
+    },
+    {
+      "id": "8ba000f33f50d6f48e2df73eafd7887e3ff29e73e36a3223e31a1f8733e63982",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: nay (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "ba405962c9a62a8ba63e2e517c342b5e98b1960e067b1d55edbedf21a8d456df",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2022-04-27: nay (tally 39–25); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "7dd7629e921ae6df8b6b9af4e8d1577ce3d4cb07f544c486c40aa45e0749cc8d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "nay",
+      "motion": "House Senate Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Senate Amendments - REPASS, 2022-05-11: nay (tally 41–24); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "0621de1081d37d908a3143368ba22222ab12c6e3aa6046289a6eba4f15a7db4e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: nay (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "6dd6f6485c95e482222ee6e13e8b79d8df05f2473c1ef5ab5d96ac81c6e64ac8",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2019-03-29: nay (tally 36–28); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
+    },
+    {
+      "id": "b0b035e307fc097d586481ecafd1d45922cea0ddb35ec9bb5db58e8506907625",
+      "kind": "own-words",
+      "url": "https://terricarver.org/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defend 2A and parental rights; protect unborn life",
+      "note": "Priority line on her campaign site for state senate; she was state representative 2015-2022.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eab8401ecc8471f066be09986010955dae54ddec0077b3f4005257f801958b0b",
+          "sha256": "eab8401ecc8471f066be09986010955dae54ddec0077b3f4005257f801958b0b"
+        }
+      }
+    },
+    {
+      "id": "7d6df4efd7c9f6b25898753c1bbc4e63a711703be635e6104ab18c2435e92a2e",
+      "kind": "own-words",
+      "url": "https://terricarver.org/#:~:text=Defend%202A%20and%20parental%20rights%3B%20protect%20unborn",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defend 2A and parental rights; protect unborn life",
+      "note": "Priority line on her campaign site for state senate; she was state representative 2015-2022.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eab8401ecc8471f066be09986010955dae54ddec0077b3f4005257f801958b0b",
+          "sha256": "eab8401ecc8471f066be09986010955dae54ddec0077b3f4005257f801958b0b"
+        }
+      }
+    },
+    {
+      "id": "8866f387f3717a15401793972d085256b0621f68ad0c88985045923a91415bd5",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (40-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ffa620f795962919661df5fd197d8ad0fbed87c137b9b437154593f21d0e891",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/13632",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House Bill 1071 (2021), Colorado: House repassage",
+      "note": "Passed the House. The bill sets rules for cities and towns that choose instant runoff voting, and lets them hold that election as part of an election the county runs.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "975bdca97f1b4b20708e7b622e34cd562c19defdece0dc1a99c59afac6a1925c",
+      "kind": "own-words",
+      "url": "https://www.terricarver.org/home",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I actively opposed ballot initiatives to undermine TABOR and impose the ill-advised rank-choice voting system on Colorado.",
+      "note": "Campaign website as a candidate for the state senate. The page has no date.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T07:26:59.212Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/140306a4431412b2e97b7f6647807f93cb3b22f4101345c3c6a69fb97fbb19c2",
+          "sha256": "140306a4431412b2e97b7f6647807f93cb3b22f4101345c3c6a69fb97fbb19c2"
+        }
+      }
+    },
+    {
+      "id": "bee7158da8ee3ee65acbf194f569f32c738a494d465aef2a799c06a337d93217",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-242",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Senate Bill 21-242 (2021), Colorado: House vote",
+      "note": "Passed 42 to 22. The bill lets a state housing fund pay for rent help, support for tenants, and hotels turned into shelter or housing for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "578d341a7851643bfb12598e65b30c9e7656935120313142633e8287ed541019",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1377",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House Bill 22-1377 (2022), Colorado: House vote",
+      "note": "Passed 41 to 24. The bill creates grants for homeless services and housing, from emergency shelters to permanent supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e753e5215d344cc30cc28dce221eb73fa2a520067e3a1b034dca094d17e46a9f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1083",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 22-1083 (2022), Colorado: House vote",
+      "note": "Passed 58 to 7. The bill gives a tax credit to people who donate to nonprofits that provide supportive housing, shelter or services for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "55167bb6aace1080d6ac0d7cd70b011d6fb972c42892bcc609a79c172a0cd94d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1292",
+      "date": "2018-04-20",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House Bill 18-1292 (2018), Colorado: House vote",
+      "note": "Passed 38 to 23. The bill creates a pilot grant program for groups that help homeless people, with aid such as job programs, housing vouchers and food.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
         "method": "webfetch"
       }
     }
@@ -388,6 +769,186 @@
       "found": 1,
       "at": "2026-11-19T03:13:45.222Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Terri Carver\" Colorado state senator campaign website issues abortion life reproductive rights; \"Terri Carver\" Colorado state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Terri Carver\" Colorado state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 3 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 13 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Terri Carver\" Colorado state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1109323/issue-position-colorado-environment-and-energy"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Terri Carver\" Colorado state senate official campaign website issues priorities",
+        "search: \"Terri Carver\" Colorado state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Terri Carver\" Colorado state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://terricarver.org/",
+        "https://www.terricarver.org/news/transportation",
+        "https://www.terricarver.org/home",
+        "https://www.coloradopolitics.com/2026/06/17/colorado-state-senate-meet-the-primary-election-candidates/",
+        "https://www.denvergazette.com/2026/06/17/colorado-state-senate-meet-the-primary-election-candidates/",
+        "https://krdo.com/2026-state-senate-races/2026/06/15/terri-carver/",
+        "https://www.coloradopolitics.com/2026/10/13/terri-carver-william-moses-senate-district-9/",
+        "https://www.denvergazette.com/2026/10/13/terri-carver-william-moses-senate-district-9/",
+        "https://www.coloradopolitics.com/2026/10/05/terri-carver-william-moses-senate-district-9/",
+        "https://terricarver.org",
+        "https://www.ballotready.org/people/terri-carver-8edd920d-f394-4e90-91f2-70e821680066",
+        "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20260327Carver.html",
+        "https://www.terricarver.org/news/election-integrity",
+        "https://ballotpedia.org/Terri_Carver",
+        "https://www.terricarver.org/",
+        "https://www.terricarver.org/about-4"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.858Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Terri Carver\" Colorado state senator candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/21518/race/25878/election/1394 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T07:26:59.212Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.131Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Terri Carver of Colorado state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Terri Carver Colorado state senate official website issues health care\": finished",
+        "14 pages listed, 10 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:31:19Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

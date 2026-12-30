@@ -1,0 +1,82 @@
+# OR-HB-3076-2025 | prior law | ORS 166.433, 166.436, 166.438, 166.441 | as of 2025-04-15 (A-Engrossed; no counted vote on record)
+# source 1: Oregon Revised Statutes, 2023 Edition, chapter 166 (official, Oregon Legislative Counsel; edition 2023 carries the acts of the 2023 regular session and earlier) | official https://www.oregonlegislature.gov/bills_laws/archive/2023ors166.pdf | saved copy .planning/research/s3-prep-gun-policy/stage5/prior-law/raw/or-ors2023-ch166.pdf | sha256 101965af4b226fa8e66e5e7c715ed7b70ac9f2352d1c6f3f8eb8502b816e759b | fetched 2026-12-18 with curl
+# dating: the bill amends each section as it stood in the 2023 edition; it was filed in the next odd-year session, after that edition.
+# check: each section (caption and history note left out) compared word for word (script, token comparison) with the words the bill itself shows as existing law (the plain-text copy of its official PDF, .planning/research/s3-prep-gun-policy/stage5/legiscan/texts/OR-HB-3076-2025.a-engrossed.txt, with the [- deleted -] words kept; words the bill adds stay in but cannot lower the score, which counts the edition's words found in order): 166.433 1.000 (tamper "conducting" -> 0.987, 78 words); 166.436 1.000 (tamper "determination" -> 0.999, 1140 words); 166.438 1.000 (tamper "notwithstanding" -> 0.997, 314 words); 166.441 1.000 (tamper "requirements" -> 0.986, 73 words). A one-word change lowered every score (asserted). Gaps are the bill's line numbers and page footers run into the words.
+# saved 2026-12-18 under ruling gun-policy.s5-unshown-change-prior-law (bill-readers chunk W1-C3 round 2). Official sources only (owner rule 2026-12-18). Text quoted as printed; the two-column PDF read column by column, line-end hyphens joined where the edition's own text layer joins them, paragraph breaks at each (1)/(a)/(A) label.
+
+ORS 166.433, as printed in Oregon Revised Statutes, 2023 Edition:
+
+166.433 Findings regarding transfers of firearms. The people of this state find that:
+(1) The laws of Oregon regulating the sale of firearms contain a loophole that allows people other than gun dealers to sell firearms at gun shows without first conducting criminal background checks; and
+(2) It is necessary for the safety of the people of Oregon that any person who transfers a firearm at a gun show be required to request a criminal background check before completing the transfer of the firearm. [2001 c.1 §1; 2015 c.50 §7]
+Note: See note under 166.432.
+
+ORS 166.436, as printed in Oregon Revised Statutes, 2023 Edition:
+
+166.436 Department of State Police criminal background checks for gun show firearm transfers; prohibited transfer report; liability. (1) The Department of State Police shall make the telephone number established under ORS 166.412 (5) available for requests for criminal background checks under this section from persons who are not gun dealers and who are transferring firearms at gun shows.
+(2) Prior to transferring a firearm at a gun show, a transferor who is not a gun dealer shall by telephone verify that the transferee has a valid permit-to-purchase a firearm under ORS 166.505, and request that the department conduct a criminal background check on the recipient upon providing the following information to the department:
+(a) The name, address and telephone number of the transferor;
+(b) The make, model, caliber and manufacturer’s number of the firearm being transferred;
+(c) The name, date of birth, race, sex and address of the recipient;
+(d) The Social Security number of the recipient if the recipient voluntarily provides that number;
+(e) The address of the place where the transfer is occurring; and
+(f) The type, issuer and identification number of a current piece of identification bearing a recent photograph of the recipient presented by the recipient. The identification presented by the recipient must meet the requirements of ORS 166.412 (4)(a).
+(3)(a) Upon receipt of a request for a criminal background check under this section, the department shall immediately, during the telephone call or by return call:
+(A) Determine from criminal records and other information available to it whether the recipient is disqualified under ORS 166.470 from completing the transfer or is otherwise prohibited by state or federal law from possessing a firearm; and
+(B) Notify the transferor when a recipient is disqualified from completing the transfer or provide the transferor with a unique approval number indicating that the recipient is qualified to complete the transfer. The unique approval number is a permit valid for 24 hours for the requested transfer. If the firearm is not transferred from the transferor to the recipient within 24 hours after receipt of the unique approval number, a new request must be made by the transferor.
+(b) If the department is unable to determine whether the recipient is qualified for or disqualified from completing the transfer within 30 minutes of receiving the request, the department shall notify the transferor and provide the transferor with an estimate of the time when the department will provide the requested information.
+(c) The transferor may not transfer the firearm unless the transferor receives a unique approval number from the department and, within 48 hours of the completed transfer, the transferor shall notify the state that the transfer to the permit holder was completed.
+(4) A public employee or public agency incurs no criminal or civil liability for performing the criminal background checks required by this section, provided the employee or agency acts in good faith and without malice.
+(5)(a) The department may retain a record of the information obtained during a request for a criminal background check under this section for the period of time provided in ORS 166.412 (7), as amended by section 6, chapter 1, Oregon Laws 2023.
+(b) The record of the information obtained during a request for a criminal background check under this section is exempt from disclosure under public records law.
+(c) If the department determines that a recipient is prohibited from possessing a firearm under ORS 166.250 (1)(c), the department shall report the attempted transfer, the recipient’s name and any other personally identifiable information to all federal, state and local law enforcement agencies and district attorneys that have jurisdiction over the location or locations where the attempted transfer was made and where the recipient resides.
+(d) If the department determines that, based on the judgment of conviction, the recipient is prohibited from possessing a firearm as a condition of probation or that the recipient is currently on post-prison supervision or parole, the department shall report the attempted transfer to the recipient’s supervising officer and the district attorney of the county in which the conviction occurred.
+(e) If the department determines that the recipient is prohibited from possessing a firearm due to a court order described in ORS 166.255 (1)(a), the department shall report the attempted transfer to the court that issued the order.
+(f) If the department determines that the recipient is under the jurisdiction of the Psychiatric Security Review Board, the department shall report the attempted transfer to the board.
+(g) Reports required by paragraphs (c) to
+(f) of this subsection shall be made within 24 hours after the determination is made, unless a report would compromise an ongoing investigation, in which case the report may be delayed as long as necessary to avoid compromising the investigation.
+(h) On or before January 31 of each year, a law enforcement agency or a prosecuting attorney’s office that received a report pursuant to paragraph (c) of this subsection during the previous calendar year shall inform the department of any action that was taken concerning the report and the outcome of the action.
+(i) The department shall annually publish a written report, based on any information received under paragraph (h) of this subsection, detailing the following information for the previous year:
+(A) The number of recipients whom the department determined were prohibited from possessing a firearm under ORS 166.250 (1)(c), arranged by category of prohibition;
+(B) The number of reports made pursuant to paragraph (c) of this subsection;
+(C) The number of investigations arising from the reports made pursuant to paragraph (c) of this subsection, the number of investigations concluded and the number of investigations referred for prosecution, all arranged by category of prohibition; and
+(D) The number of criminal charges arising from the reports made pursuant to paragraph (c) of this subsection and the disposition of the charges, both arranged by category of prohibition.
+(6) The recipient of the firearm must be present when the transferor requests a criminal background check under this section.
+(7)(a) Except as otherwise provided in paragraph (b) of this subsection, a transferor who receives notification under this section that the recipient is qualified to complete the transfer of a firearm, has the recipient fill out the form required by ORS 166.438 (1)(a) and retains the form as required by ORS 166.438 (2) is immune from civil liability for any use of the firearm from the time of the transfer unless the transferor knows, or reasonably should know, that the recipient is likely to commit an unlawful act involving the firearm.
+(b) The immunity provided by paragraph (a) of this subsection does not apply:
+(A) If the transferor knows, or reasonably should know, that the recipient of the firearm intends to deliver the firearm to a third person who the transferor knows, or reasonably should know, may not lawfully possess the firearm; or
+(B) In any product liability civil action under ORS 30.900 to 30.920. [2001 c.1 §6; 2015 c.50 §3; 2018 c.5 §5; 2018 c.120 §16; 2023 c.1 §8]
+Note: See first note under 166.355.
+Note: See second note under 166.355.
+Note: See third note under 166.355.
+
+ORS 166.438, as printed in Oregon Revised Statutes, 2023 Edition:
+
+166.438 Transfer of firearms at gun shows; penalties. (1) A transferor who is not a gun dealer may not transfer a firearm at a gun show unless the transferor:
+(a)(A) Verifies with the department that the recipient has a valid permit-to-purchase issued under ORS 166.505;
+(B) Requests a criminal background check under ORS 166.436 prior to completing the transfer;
+(C) Receives a unique approval number from the department indicating that the recipient is qualified to complete the transfer; and
+(D) Has the recipient complete the form described in ORS 166.441; or
+(b) Completes the transfer through a gun dealer.
+(2) The transferor shall retain the completed form referred to in subsection (1) of this section for at least five years and shall make the completed form available to law enforcement agencies for the purpose of criminal investigations.
+(3) A person who organizes a gun show shall post in a prominent place at the gun show a notice explaining the requirements of subsections (1) and (2) of this section. The person shall provide the form required by subsection (1) of this section to any person transferring a firearm at the gun show.
+(4) Subsection (1) of this section does not apply if the transferee is licensed as a dealer under 18 U.S.C. 923.
+(5)(a) Failure to comply with the requirements of subsection (1), (2) or (3) of this section is a Class A misdemeanor.
+(b) Notwithstanding paragraph (a) of this subsection, failure to comply with the requirements of subsection (1), (2) or (3) of this section is a Class C felony if the person has two or more previous convictions under this section at the time of the offense.
+(6) It is an affirmative defense to a charge of violating subsection (1) or (3) of this section that the person did not know, or reasonably could not know, that more than 25 firearms were at the site and available for transfer. [2001 c.1 §7; 2015 c.50 §9; 2023 c.1 §9]
+Note: See first note under 166.355.
+Note: See second note under 166.355.
+Note: See third note under 166.355.
+
+ORS 166.441, as printed in Oregon Revised Statutes, 2023 Edition:
+
+166.441 Form for transfer of firearm at gun show. (1) The Department of State Police shall develop a form to be completed by a person seeking to obtain a firearm at a gun show from a transferor other than a gun dealer. The department shall consider including in the form all of the requirements for disclosure of information that are required by federal law for over-the-counter firearms transactions.
+(2) The department shall make the form available to the public at no cost. [2001 c.1 §8]
+
+The notes under ORS 166.355 that these sections point to, as printed in the 2023 Edition:
+
+Note: The Act that comprises chapter 1, Oregon Laws 2023 (Ballot Measure 114 (2022)), was proposed by initiative petition and was approved by the people at the regular general election on November 8, 2022. By proclamation of the Governor dated December 8, 2022, the Act was declared to have received an affirmative majority of the total number of votes cast thereon and to be in full force and effect as provided in Article IV, section 1, of the Oregon Constitution. However, implementation of the Act has been permanently enjoined by the Harney County Circuit Court. See Arnold v. Kotek, Harney County Circuit Court Case No. 22CV41008.
+Note: Chapter 1, Oregon Laws 2023 (Ballot Measure 114 (2022)), provided that 166.355, 166.412, 166.435, 166.436, 166.438, 166.500, 166.503, 166.505, 166.508 and 166.512 and section 10, chapter 1, Oregon Laws 2023, were added to and made a part of ORS 166.210 to 166.490, a nonexistent series. This series has not been included in the Oregon Revised Statutes.
+Note: 166.355, 166.503, 166.505 and 166.508 were enacted as part of Ballot Measure 114 (2022). The measure also amended ORS 166.412, 166.435, 166.436 and 166.438. The measure included a preamble, unit captions and section captions. The preamble and captions have not been included in the Oregon Revised Statutes, but are available by accessing chapter 1, Oregon Laws 2023.
+
+What the bill changes: sections 13 to 16 rewrite ORS 166.433, 166.436, 166.438 and 166.441 (quoted above) for its new state gun dealer license (sections 1 to 9); its own text marks the deleted words in [brackets], and section 17 makes these amendments operative on January 1, 2027. The 2023 Edition prints 166.436 and 166.438 as amended by Ballot Measure 114 (chapter 1, Oregon Laws 2023, sections 8 and 9), whose carrying out its first note says the Harney County Circuit Court had permanently enjoined.

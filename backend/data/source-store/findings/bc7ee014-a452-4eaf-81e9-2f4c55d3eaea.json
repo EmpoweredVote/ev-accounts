@@ -362,7 +362,171 @@
           "sha256": "4c12290d7102e775dd5c835545eb97fc83e2aaa21e31e43c18f939acda36636d"
         }
       }
+    },
+    {
+      "id": "213301a7e4906c7ac62d90caf52df5028b7b49ff0e119ba0d43e21885fb12f33",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0462f.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-462-2026",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 462 (2026). Every in-person voter must show photo ID; a utility bill or similar paper is only an extra beside a non-government photo ID. A voter without it gets a provisional ballot, but the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR ... A VALID NON–GOVERNMENT–ISSUED PHOTO IDENTIFICATION; AND\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6ee5e06d5373113ae1b5e6d7fe409792c8e14f37aaf436bd451265c07dfa72d",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2026-03-17: nay (tally 96–37); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b570610c7d3871152a20f04179fc382e6c53e94e096643101fcb995f629755ff",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1082?ys=2025RS&search=True",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1082-2025",
+      "act": "nay",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2025-03-12: nay (tally 102–37).",
+      "subjects": [
+        "create a state program that helps people pay for insurance if federal help with premiums is cut"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2151980ce3b1fab27b8534c1d887c2cc137f0f42d3645bf5f7c5a2773967b730",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1068?ys=2026RS",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1068-2026",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2026-03-11: yea (tally 119–15).",
+      "subjects": [
+        "let people sign up for insurance when they start work at a small business that offers none"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cfe7bfb7ff17c7120a27f3a7ab85968ca83ceea30e35ab452327e43dba3462c5",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1112?ys=2026RS",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1112-2026",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MD House, Third Reading Passed, 2026-03-18: yea (tally 133–0).",
+      "subjects": [
+        "have a state commission study how to keep the health insurance market steady"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Barry Beauchamp\" Maryland state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Barry Beauchamp\" Maryland state delegate campaign website issues abortion life reproductive rights; \"Barry Beauchamp\" Maryland state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Barry Beauchamp\" Maryland state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 6 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Barry Beauchamp Delegate Maryland 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:12:52.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    }
+  ]
 }

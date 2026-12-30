@@ -1,0 +1,106 @@
+{
+  "politician_id": "9ba19701-6b5f-413e-8d7e-99b98824d25f",
+  "findings": [
+    {
+      "id": "6da6c7e348665fd43e3b25b7c5b58ae4875ba6b17ecbb22663f5cb298d237712",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/two-moms-for-liberty-allies-joining-the-clark-county-school-board-what-happens-now",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "\"We need to rely on our professional educators (librarians and central staff), to guide us through any concerns that parents or community members may have, and to do our best to listen to all voices in an attempt to reach a resolution,\" she said.",
+      "note": "Linda Cavazos statement on the book-review regulation revision. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:22.154Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-ai2.txt",
+          "sha256": "67cc1181bf2e97d71b6c43f85593c34c5d2cdd224c583f925e9c241ae09b69ab"
+        }
+      }
+    },
+    {
+      "id": "b4633f51604dee2199c4a8f2027be0b85ef42593e9bcd67c6ad43cfed60c4b2c",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2024/aug/04/whos-grooming-who-school-board-candidates-fight-ag/",
+      "date": "2024-08-04",
+      "date_precision": "day",
+      "passage": "It would be very disturbing to me to have somebody sitting on the dais spreading that information.",
+      "note": "Linda Cavazos on a group seeking book removals. The passage is part of a direct quotation on the page. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:23.189Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-sun.txt",
+          "sha256": "ece392a9918714a71be950b103f50d3288af2034154c28423be9f43734072e8d"
+        }
+      }
+    },
+    {
+      "id": "8e038bb51607473ab0b08671e7c06fb9dbca0d116babcb54b957d9405ecd7457",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2024/aug/04/whos-grooming-who-school-board-candidates-fight-ag/",
+      "date": "2024-08-04",
+      "date_precision": "day",
+      "passage": "What would alarm me is that if someone who has these beliefs that teachers and trustees ... are so-called, using their term, groomers, and that we are pedophiles, simply because we want to have a truthful conversation, school-age appropriate, with materials and books that are informational.",
+      "note": "Linda Cavazos on a group seeking book removals. The passage is part of a direct quotation on the page. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:23.189Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-sun.txt",
+          "sha256": "ece392a9918714a71be950b103f50d3288af2034154c28423be9f43734072e8d"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://thenevadaindependent.com/article/two-moms-for-liberty-allies-joining-the-clark-county-school-board-what-happens-now",
+        "https://lasvegassun.com/news/2024/aug/04/whos-grooming-who-school-board-candidates-fight-ag/",
+        "search: \"Clark County School District board of trustees library book removal vote policy\"",
+        "search: \"CCSD trustees book policy 6150 vote December 2024\"",
+        "search: \"Clark County school board candidates questionnaire book bans\"",
+        "search: \"CCSD trustees comments library books board meeting\"",
+        "search: \"Nevada Independent 2024 candidate questionnaire library books\""
+      ],
+      "found": 3,
+      "at": "2026-12-22T17:27:30.513Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

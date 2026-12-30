@@ -1,0 +1,53 @@
+{
+  "politician_id": "9754a7c3-3b8b-4b65-9c43-fdc3242751ed",
+  "findings": [
+    {
+      "id": "73f13d4a2bfd022c6500c717faee347c94bccdf3899558b58fcf346b1f38b328",
+      "kind": "own-words",
+      "url": "https://medford-transcripts.github.io/2025-10-16_ntWR6BrwZ7g/2025-10-16_ntWR6BrwZ7g.html",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "So yes, we need to be careful about what's in the schools, but not by way of censorship, by way of providing benefit and community to children.",
+      "note": "At a candidate forum, Erika Reinfeld was asked whether some books should be restricted at any grade level. She said materials should fit the students' age and reflect the community, and rejected censorship. The transcript is AI-generated; a local news account (gkm_forum.txt) reports the same answer. Source type: video.",
+      "subjects": [
+        "school library books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:19:27.981Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/newengland/med_forum.txt",
+          "sha256": "5fae37a0672cf7d413f636c90fab6509e1c734c41d43d8a96b0c81d3f21d2469"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://medford-transcripts.github.io/2025-10-16_ntWR6BrwZ7g/2025-10-16_ntWR6BrwZ7g.html",
+        "search: \"Medford School Committee\" book challenge OR book ban",
+        "search: Medford ... policy IJL vote 2024 2025",
+        "search: Medford school committee 2026 library policy vote",
+        "search: Medford school committee candidate book bans",
+        "search: medford-transcripts ... 2023 forum book banning"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:20:38.665Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

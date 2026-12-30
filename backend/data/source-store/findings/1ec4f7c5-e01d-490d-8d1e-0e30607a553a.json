@@ -1,0 +1,188 @@
+{
+  "politician_id": "1ec4f7c5-e01d-490d-8d1e-0e30607a553a",
+  "findings": [
+    {
+      "id": "501e08ca376381fb269ad45f786a0a4ef4ca797f2f260f4c17f070735476d69a",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "“Based upon the stories I’ve been receiving from the delegate and the ballot irregularities that they have received and heard of, I would venture to say, the voter rolls are nether (sic) up to date nor accurate.”",
+      "note": "From a survey of every county clerk candidate in Utah. The page states what it asked each of them: \"The Salt Lake Tribune reached out to clerk candidates in all of Utah’s 29 counties, and asked two questions: Did President Joe Biden win the 2020 election? And was that election free and fair?\" From their campaign website; they did not answer the survey.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector + script (loc/)",
+        "fetched_at": "2026-12-23T16:47:37.024Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c991aafeebd9a1efd322ffc2fdad081eee01722722b458ada7816ce33183873e",
+          "sha256": "c991aafeebd9a1efd322ffc2fdad081eee01722722b458ada7816ce33183873e"
+        }
+      }
+    },
+    {
+      "id": "75c672c053cb416af2d264712a598bcb215b757f1c85c2e68e558543433115c0",
+      "kind": "own-words",
+      "url": "https://www.heraldextra.com/news/2026/jun/10/utah-county-clerk-aaron-davidson-talks-reelection-bid-with-daily-herald/",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "It’s a worthy cause to make sure that we are cleaning them up and making sure that they are citizens, because that’s the mandate that we’ve received.",
+      "note": "As county clerk, on people on the voter list who are not citizens.",
+      "subjects": [
+        "citizenship checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T05:10:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ee34a7b64011f2c945e8ad0f396cff26c74542896868e2cc1c74ebb0b9cdd96b",
+          "sha256": "ee34a7b64011f2c945e8ad0f396cff26c74542896868e2cc1c74ebb0b9cdd96b"
+        }
+      }
+    },
+    {
+      "id": "d48663707bb1874e0309c70342dbdf1eb4e50aca923901e8f7f82eecfe7c1ac8",
+      "kind": "own-words",
+      "url": "https://davidsonclerk.com/accomplishments/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "SAVE Act Aaron Davidson appears to be the only county clerk in Utah who has come out in favor of the Safeguard American Voter Eligibility (SAVE) Act. The SAVE Act is a federal bill that aims to require documentary proof of U.S. citizenship for voter registration in federal elections and requiring photo ID when voting. It was passed in the U.S. House of Representatives, but the U.S. Senate has refused to vote on it. The SAVE Act would require proof of documentation in order to clean our voter rolls. However, the SAVE Act also gives election officials the authority to use the Systematic Alien Verification for Entitlements (SAVE) program to verify citizenship status without having to ask the voter for additional information, unless the status is not verified. While the Lt. Governor has criticized the SAVE Act, calling it “problematic and impractical on almost all points,” Davidson agrees with Utah’s federal House delegation that this important legislation would be a major improvement towards greater election integrity.",
+      "note": "As county clerk, own campaign site (undated page; it names April 2026).",
+      "subjects": [
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, step 7",
+        "fetched_at": "2026-12-24T19:55:34Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "news survey of Utah county clerk candidates, October 2022"
+      ],
+      "places": [
+        "opened by script: https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:47:37.024Z",
+      "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Utah County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioner Amelia Powers Gardner clerk"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Aaron Davidson\" Utah County Utah asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Aaron Davidson\" Utah County Utah guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aaron Davidson\" Utah County Clerk campaign website issues abortion life reproductive rights; \"Aaron Davidson\" Utah County Clerk candidate questionnaire voter guide answers abortion exceptions weeks; \"Aaron Davidson\" Utah County Clerk abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 9 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aaron Davidson\" Utah County Utah oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Davidson\" Utah County Utah candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Aaron R. Davidson Utah County Utah clerk candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 15 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:36:10Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

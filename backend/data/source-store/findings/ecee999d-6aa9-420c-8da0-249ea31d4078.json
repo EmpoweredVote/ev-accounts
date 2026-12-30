@@ -519,7 +519,147 @@
           "sha256": "da656b648898af17ae7edc650443c93f8a38f7613af74f16685630a98fc0fad8"
         }
       }
+    },
+    {
+      "id": "57676dfa29d39766b840251e2b4ee28e7a9da4f1493aae2b26b1ce0fcb024f8c",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/HB1585/2025",
+      "date": "2025-01-24",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1585-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Washington House Bill 1585 (2025). Every new applicant must have proof of citizenship, through an enhanced licence on record or papers such as a passport or birth certificate, before the registration is complete. Voters already registered must prove citizenship too or be cancelled. The bill says: \"If the applicant has not proven citizenship, the county auditor shall send a notice to the voter stating that the voter registration is incomplete\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5778b224bb87e1abb5f8b403f2cbe15fdd88fbdf4fb5a28827acdef469f82e95",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-02-28: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0335c38cfe1dcb951ffa12382f9d2e2208a2291acfdfa55668ca4593c7319310",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-03-11: nay (tally 57–36); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "989f02bafadfb2fe93b1fe4a5c446519dd6982fdc17c4e69138129d795310f0f",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2025-04-15: nay (tally 56–39).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kevin Waters\" Washington state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kevin Waters\" Washington state representative campaign website issues abortion life reproductive rights; \"Kevin Waters\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kevin Waters\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kevin Waters State Representative (Position 1) Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result",
+        "unread page settled 2026-12-26: https://onyourballot.vote411.org/m/candidate-detail.do?id=3753020 : 404, and no archive copy (step 59)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:52:19.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    }
+  ]
 }

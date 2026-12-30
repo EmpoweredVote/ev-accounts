@@ -547,6 +547,1174 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "56898a6db752358e66976da57c71ddc92b6e946d7f3c2a327e4d5cdb399c617e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-10",
+      "note": "co sponsor of US-HR-8364-2024 (cosponsor 2024-05-10): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
+    },
+    {
+      "id": "51daa96c0b9e0151e7968b39b29b4a71f086fc196de5b7d752c8e74a6ddb0296",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/175/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-175-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-175-2023 (LegiScan sponsor list): Heartbeat Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-175-2023/US-HR-175-2023.introduced.txt",
+          "sha256": "86df1e805d31266380e4988dca52ced39d1e4fc151631889607fe005d1669dc1"
+        }
+      }
+    },
+    {
+      "id": "4bf9663e10f277231dd035506779d66336828ade6e0e3f502f8c5d72943e4415",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1080/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1080-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1080-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1080-2021/US-HR-1080-2021.introduced.txt",
+          "sha256": "90fbd5c37374896f24d5d28dee91d39defef67cb9e57cd87a30eac760ce39232"
+        }
+      }
+    },
+    {
+      "id": "958adfcb4babdc57d16c2a2374adc86644a57ec791a4d5044764ef53fe96253c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/705/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-705-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-705-2021 (LegiScan sponsor list): Heartbeat Protection Act of 2021.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-705-2021/US-HR-705-2021.introduced.txt",
+          "sha256": "3a297cb2d692f344e233eb589d098b365238a76ae55312e0c92d38f7cdb5e1bc"
+        }
+      }
+    },
+    {
+      "id": "d15cc350ebf7d035dc3ab9746744cfd88ad757c7fe6eafe59efe7023dc5a6901",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8814/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8814-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-8814-2021 (LegiScan sponsor list): Protecting Pain-Capable Unborn Children from Late-Term Abortions Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-8814-2021/US-HR-8814-2021.introduced.txt",
+          "sha256": "3573bc48aa4fd830c79c62791970ff7d6921f3b7dd4f4f80c5ae794e0fcce1d2"
+        }
+      }
+    },
+    {
+      "id": "2c70fee548267d5ce03fe4b5df8d232e8cb70f829ff578569d61ee4a7978c22b",
+      "kind": "own-words",
+      "url": "https://1819news.com/news/item/jerry-carl-washington-needs-to-bite-the-bullet-fix-broken-immigration-system-to-allow-people-in-proper-way",
+      "date": "2026-03-22",
+      "date_precision": "day",
+      "passage": "We have to fix it. And half your listeners are going to love that idea, and the other half are going to absolutely hate it. They're going to be saying, 'Oh, they're just opening the borders, letting people in.' No, no, that's the last thing. We've already gone through that. That didn't work very well.",
+      "note": "Podcast interview quote, about fixing the immigration system and not opening the border",
+      "subjects": [
+        "opening the border",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2b52f72acd73533f647e7bd9f62ba651ed49a8ac8d56c71de3e186bf4b145ddf",
+          "sha256": "2b52f72acd73533f647e7bd9f62ba651ed49a8ac8d56c71de3e186bf4b145ddf"
+        }
+      }
+    },
+    {
+      "id": "0cd285699f2b8b463ff6807f6445c2216a3b18b3c94e0c474d6b58a7884aa806",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/al-01-candidate-carl-pledges-to-make-sure-we-never-have-a-sanctuary-city-in-alabama",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "passage": "I’ll get the wall built, end handouts for law-breaking illegals, and make sure we never have a sanctuary city in Alabama.",
+      "note": "Campaign ad transcript, about building the border wall",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5a7db40e748b3abe45b38fdaea1110c7f18327effda75c2e793fd4881c0b020b",
+          "sha256": "5a7db40e748b3abe45b38fdaea1110c7f18327effda75c2e793fd4881c0b020b"
+        }
+      }
+    },
+    {
+      "id": "11dfde53f9a983b760d46de539b6e893be726be06905eeec64d0b7700c8a2c1a",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/rep-jerry-carl-america-needs-a-real-border-security-deal",
+      "date": "2024-01-16",
+      "date_precision": "day",
+      "passage": "While I believe our immigration system needs improvement, that cannot be addressed until we first shut down the southern border completely and manage the millions of illegal immigrants in our country. House Republicans already passed H.R. 2, The Secure the Border Act, which is the strongest border bill in history. If the Senate was serious about addressing the crisis at our border, they would have passed H.R. 2 months ago. We have got to get construction of the border wall back up and running and equip our border patrol agents with what they need to combat this crisis, and that is exactly what H.R. 2 does.",
+      "note": "Own opinion piece on the Senate border deal and H.R. 2.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64fa04e1086583b54401df2fe08aecd602e911fb2fcc52729e0d9f59f23d87af",
+          "sha256": "64fa04e1086583b54401df2fe08aecd602e911fb2fcc52729e0d9f59f23d87af"
+        }
+      }
+    },
+    {
+      "id": "a4274cf59e41b86607ef354dda59303020ea65b2299c0de40d003a2052683b27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-11",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-05-11): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "74f6c5632fa807948b1af759eed0ea05329a98507bcd3b02f92fa9293341fabd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-29-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-20",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-01-20): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
+        }
+      }
+    },
+    {
+      "id": "4eba3a724529c58437e146f61d463b12404b0aca08d69253f78c64d19ec65dac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-597-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-27",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-27): HR 597 (118th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
+        }
+      }
+    },
+    {
+      "id": "3beda866e2eeee6a120887acf8fcba1891b637e624ba89d79dd1cf711009bc85",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 (Secure the Border Act of 2023)",
+      "note": "Voted yes on House passage. The bill's text includes a higher bar at the first asylum interview, a fee of at least $50 per asylum application, no work permit for asylum applicants, and rules that make some people ineligible for asylum.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum eligibility limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31), from the stored bill record",
+        "fetched_at": "2026-12-22T19:25:39.892Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "03795565380cb9d1112b1bb19665bcdb0ffce43b8ff5e9888e28323d1ce43e07",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/29/carl-says-bidens-moratorium-on-oil-and-gas-leases-on-public-lands-will-cost-jobs/",
+      "date": "2021-01-29",
+      "date_precision": "day",
+      "passage": "With the stroke of a pen, President Biden’s latest action will destroy 24,000 Alabama jobs over the next four years. Instead of working with the private sector to move forward toward more free-market innovations and clean-energy solutions, President Biden is declaring war on the oil and gas industry, destroying jobs and threatening America’s energy independence.",
+      "note": "Alabama Political Reporter, statement as U.S. Representative on the federal oil and gas leasing moratorium.",
+      "subjects": [
+        "federal leasing moratorium",
+        "oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/50d94eb78dc9e0bf586f21dbeed281d683fcc3ecd1f68fe65e527e61fbec4c55",
+          "sha256": "50d94eb78dc9e0bf586f21dbeed281d683fcc3ecd1f68fe65e527e61fbec4c55"
+        }
+      }
+    },
+    {
+      "id": "937e04e0455bf4bbc3ed7c6154c2c83b9271b87e916deb0ae82495a47baf2563",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/rep-jerry-carl-calls-for-more-u-s-energy-production-dont-go-to-saudi-arabia-mr-president",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Let’s stay here and let our people, Mr. Seals, get and drill. Release our energy.",
+      "note": "Yellowhammer News, House floor remarks as U.S. Representative on domestic oil production.",
+      "subjects": [
+        "domestic drilling",
+        "offshore oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5ca3deabe27cc8c95a218e3441227de0afcea0ddb30293ebd10ae7e151fe0a8",
+          "sha256": "a5ca3deabe27cc8c95a218e3441227de0afcea0ddb30293ebd10ae7e151fe0a8"
+        }
+      }
+    },
+    {
+      "id": "4d9f113f8b2a5e29b4e9e9b33321a0b601e2e40bddfb57fe1491e51f247faf08",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/rep-jerry-carl-calls-for-more-u-s-energy-production-dont-go-to-saudi-arabia-mr-president",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "President Biden has been driving fuel costs through the roof, and we have been begging him to unleash American energy production for a year and a half.",
+      "note": "Yellowhammer News, tweet as U.S. Representative on American energy production.",
+      "subjects": [
+        "energy production",
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a5ca3deabe27cc8c95a218e3441227de0afcea0ddb30293ebd10ae7e151fe0a8",
+          "sha256": "a5ca3deabe27cc8c95a218e3441227de0afcea0ddb30293ebd10ae7e151fe0a8"
+        }
+      }
+    },
+    {
+      "id": "def3736138475fbbb8fd55d1d810ec99b3aa1e5f45be434aa2ad2f214d60c40f",
+      "kind": "own-words",
+      "url": "https://altoday.com/archives/56037-jerry-carl-wants-to-make-america-energy-independent",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "They do not want new production of anything carbon-related. Until we can change the environment attitude of government as a whole and how we deal with energy, we’re in trouble.",
+      "note": "AL Today, interview remarks as U.S. Representative on new energy production.",
+      "subjects": [
+        "energy production",
+        "federal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b36a27a91542721ea2eae68a34a83ff4b2b143c0aa7cb0d1dac6d0cee33349e6",
+          "sha256": "b36a27a91542721ea2eae68a34a83ff4b2b143c0aa7cb0d1dac6d0cee33349e6"
+        }
+      }
+    },
+    {
+      "id": "66c79a63a198ca2da65ec589e835462546fad79cdc40d86a6ee377158a899c6a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/522",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-522-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-522-2021 (cosponsor 2021-01-28): HR 522 (117th Congress): Conservation Funding Protection Act.",
+      "subjects": [
+        "Requires at least two Gulf of Mexico lease sales every year",
+        "Requires offshore permits to be granted unless there are clear grounds for denial"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-522-2021.introduced.txt",
+          "sha256": "db0707ed3c9373259a9263de96917b1e22612c807887ee33fcc4f874aa5a7728"
+        }
+      }
+    },
+    {
+      "id": "40a4346383189c7133fcc0c88001f37d668f275194245aab0fdaf9707e180939",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/897",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-897-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-09",
+      "note": "prime sponsor of US-HR-897-2024 (introduced 2023-02-09): HR 897 (118th Congress): Alabama Underwater Forest National Marine Sanctuary and Protection Act.",
+      "subjects": [
+        "Bans drilling the seabed in a new marine sanctuary, exempting oil and gas work only under leases or permits already issued"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-897-2023.introduced.txt",
+          "sha256": "8a77478f0ab276d0ca88ba83c7b75cd2531f27466405cbb2b5d12213381a34bd"
+        }
+      }
+    },
+    {
+      "id": "ad154fbee9924e170cf695784cd6e7bd2d2850ccbb50c2e156cfe049a6e8978e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6148",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6148-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-12-07",
+      "note": "prime sponsor of US-HR-6148-2021 (introduced 2021-12-07): HR 6148 (117th Congress): Alabama Underwater Forest National Marine Sanctuary and Protection Act.",
+      "subjects": [
+        "Bans drilling the seabed in a new marine sanctuary, exempting oil and gas work only under leases or permits already issued"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6148-2021.introduced.txt",
+          "sha256": "275ddc308335f85b5807bc982700230e902b5170615602f25b7183e142b9e94b"
+        }
+      }
+    },
+    {
+      "id": "cc2f01c2208e55a3ea68a312f2a6e16fa90b8666c7246a9dcfade6f9a51d2bd6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7285",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7285-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-03-30",
+      "note": "prime sponsor of US-HR-7285-2022 (introduced 2022-03-30): HR 7285 (117th Congress): Unleashing American Energy Act.",
+      "subjects": [
+        "Requires at least two region-wide Gulf of Mexico lease sales each year",
+        "Requires at least two region-wide Alaska offshore lease sales each year",
+        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7285-2022.introduced.txt",
+          "sha256": "69f1ff011deb5bc9bbb203b4306ef80ac6faacbd5e08c7c1c84d2ddfa6c0afff"
+        }
+      }
+    },
+    {
+      "id": "7ebd43a03d0ad7e735e98ac7c8eaaab5fdaa007eb671b458d6e03783c09fbe56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5616",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5616-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-27",
+      "note": "co sponsor of US-HR-5616-2023 (cosponsor 2023-09-27): HR 5616 (118th Congress): BRIDGE Production Act of 2023.",
+      "subjects": [
+        "Requires at least four Gulf oil and gas lease sales in two years",
+        "Lets the Secretary waive planning steps that would delay a sale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5616-2023.introduced.txt",
+          "sha256": "2769544c95bf7d3c9c9b37430424e00976202f1cc463c5226d43910231ddf9ab"
+        }
+      }
+    },
+    {
+      "id": "83b5e30df0c5ec8925b9634d6c28c853e03a324e1c1377277c85b3942ac6ba0e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-356-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-01-13",
+      "note": "prime sponsor of US-HR-356-2023 (introduced 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "subjects": [
+        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
+        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
+          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "f1a8df9147b744d3ac971b41f82d07d5e78348f76c174aaa81daa908c95adc27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-28",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-02-28): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "edde7425a52fff891c67ccc7a4427852a810d215f7561a50b94cd85e7532bc08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1043",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1043-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-14",
+      "note": "co sponsor of US-HR-1043-2023 (cosponsor 2023-02-14): HR 1043 (118th Congress): To restore onshore energy production.",
+      "subjects": [
+        "orders onshore lease sales to resume at once",
+        "requires at least four lease sales a year in each listed state"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1043-2023.introduced.txt",
+          "sha256": "28ecd96fcd7ef530c30ccc63576eaa058ef9d3c6b3c89c24e219983d2bb8a089"
+        }
+      }
+    },
+    {
+      "id": "73b656b94a721a95753191bfc76c7bc2eaa91ac0f8ca4dbe97b9ab317a4ea1d4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7306",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7306-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7306-2022 (cosponsor 2022-03-30): HR 7306 (117th Congress): Strategy to Secure Offshore Energy Act.",
+      "subjects": [
+        "Requires at least two offshore lease sales a year",
+        "Sets a deadline for the 2022 to 2027 offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7306-2022.introduced.txt",
+          "sha256": "c677ea1b11dfbe79ea087efdcabddcf71eae195fb74022b371006b02c1fbf184"
+        }
+      }
+    },
+    {
+      "id": "349f9335460bc7d09bfb2f738e241dec1ad118597b336f7b6584faf543c2a51d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/751",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-751-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-03",
+      "note": "co sponsor of US-HR-751-2021 (cosponsor 2021-02-03): HR 751 (117th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-751-2021.introduced.txt",
+          "sha256": "1ebd5983f242435a4e842ecab5410d93836642d8ff7b26cb76fd5119ccf8f3e4"
+        }
+      }
+    },
+    {
+      "id": "069a74e28057ff52bf6f6bc562d2f6e268a6fe14641181325a12b0dc9e31bc92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/520",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-520-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-02",
+      "note": "co sponsor of US-HR-520-2021 (cosponsor 2021-02-02): HR 520 (117th Congress): Safeguarding Coal Leasing Act of 2021.",
+      "subjects": [
+        "Blocks executive coal leasing moratoriums unless Congress approves them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-520-2021.introduced.txt",
+          "sha256": "478ec658576fcaac4568cffac364d39a868267f19aaf819ea12a55fc5eeddff8"
+        }
+      }
+    },
+    {
+      "id": "bd51a054e76c566725b23ca4f8ee6e685904b2a7c132f695510689d55efb2e04",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7298",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7298-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7298-2022 (cosponsor 2022-03-30): HR 7298 (117th Congress): Promoting Energy Independence and Transparency Act.",
+      "subjects": [
+        "Requires all qualifying pending drilling permits to be issued within 30 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7298-2022.introduced.txt",
+          "sha256": "77c08778f6116383bef14556c5ef2133974fb8e4bedec1ee28ac4a0817db2a0f"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "ee0613edaf3d5fe9643fc4ab00981e6c087f85b01043b3989d22ced9867bc7ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7293",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7293-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7293-2022 (cosponsor 2022-03-30): HR 7293 (117th Congress): Energy Permitting Certainty Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite unrelated pending lawsuits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7293-2022.introduced.txt",
+          "sha256": "4ff30093547dd5b3bbc595d15d7ce1babd4c3cd2cba4ee2e195a04dc78187a26"
+        }
+      }
+    },
+    {
+      "id": "d1acfdf1f1ebcb2b8ea2962dfc60e3561be87716fca720d687e5fdedd46a70c5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/150",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-150-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-150-2023 (cosponsor 2023-01-09): HR 150 (118th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-150-2023.introduced.txt",
+          "sha256": "2b8baf1392c5d4c9eba7a4d1fe23d2c945050ce8e291594afdee6d9f9f290987"
+        }
+      }
+    },
+    {
+      "id": "f0186cad1d8319acc0355a928eecaab1a7784ba3db8a819213663f6ac391e1af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6008",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6008-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-20",
+      "note": "co sponsor of US-HR-6008-2023 (cosponsor 2023-10-20): HR 6008 (118th Congress): R.I.C.E.’s Whale Act.",
+      "subjects": [
+        "Treats compliance with the 2020 Biological Opinion as meeting federal environmental laws for Gulf oil and gas activity",
+        "Bars use of the Rice's whale agreement and notice in offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6008-2023.introduced.txt",
+          "sha256": "ba1bfa72be0ac7c7d4014ae5bca1aead924e9e8fbee41ca9c28d9d2ac9330a1d"
+        }
+      }
+    },
+    {
+      "id": "10da4c37a0f8208843672bbb76170bc82b0fff4474ab95adb6254684e6c0aa39",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/519",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-519-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-02",
+      "note": "co sponsor of US-HR-519-2021 (cosponsor 2021-02-02): HR 519 (117th Congress): Safeguarding Oil and Gas Leasing and Permitting Act of 2021.",
+      "subjects": [
+        "Blocks executive moratoriums on federal oil and gas leasing or permitting unless Congress approves them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-519-2021.introduced.txt",
+          "sha256": "9186fd890502be185708623bfae3857102f4f5d95bbc1aff9acf6bf864a7764a"
+        }
+      }
+    },
+    {
+      "id": "9300037fc5f7b475e6375efff40a2b41e13d88d7b51526b3612178243af8dc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1121",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1121-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-21",
+      "note": "co sponsor of US-HR-1121-2024 (cosponsor 2023-02-21): HR 1121 (118th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1121-2023.introduced.txt",
+          "sha256": "52307df974a4238bc9eac7f10aaac6060e7b005d7e864dc2657e67c67361f3b5"
+        }
+      }
+    },
+    {
+      "id": "8c0bd4873040450c285c046d4982933ccfaefa3af510fc02bea82dcdeae01d4f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7292",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7292-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7292-2022 (cosponsor 2022-03-30): HR 7292 (117th Congress): Securing American Energy and Investing in Resiliency Act.",
+      "subjects": [
+        "Requires all remaining offshore lease sales in the 2017–2022 program to be held by the end of 2022",
+        "Sets a deadline to issue the leases won in Lease Sale 257"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7292-2022.introduced.txt",
+          "sha256": "b97d5b1b03f1bdd880c2344d497f9b8a7e63af32990c9232ae6bc62432911e88"
+        }
+      }
+    },
+    {
+      "id": "91f235b911c7ae175ac1fc2ca892d0ec72c1b0cd38795ff44cdc89de07018a2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7304",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7304-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7304-2022 (cosponsor 2022-03-30): HR 7304 (117th Congress): Restore Onshore Energy Production Act.",
+      "subjects": [
+        "Orders onshore oil and gas lease sales to resume immediately",
+        "Requires at least four lease sales a year in each listed state"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7304-2022.introduced.txt",
+          "sha256": "f1a852fc022bf9ba2cb194f18887da880611289b1dd7f03bb0bac4db9b3d1aab"
+        }
+      }
+    },
+    {
+      "id": "32d36be175b41fe5e1109e1cf034b4cdb7c978a0fa90da9808bae7fecd31b3ea",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/u-s-rep-elects-jerry-carl-barry-moore-sign-on-to-letter-to-pelosi-urging-investigations-into-alleged-2020-voter-fraud",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "Americans should be able to have faith that our elections are free and fair,",
+      "note": "His post on Twitter as a member-elect of the U.S. House, quoted by Yellowhammer News, on why he signed the letter of 2020-12-15 that asked the Speaker to investigate the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e",
+          "sha256": "28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e"
+        }
+      }
+    },
+    {
+      "id": "4d7655dc6a835c95b363678895b1d629849013bce2b017e5ff6726aee5a9256d",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/u-s-rep-elects-jerry-carl-barry-moore-sign-on-to-letter-to-pelosi-urging-investigations-into-alleged-2020-voter-fraud",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "Our constituents demand that these reported gross violations of our elections process are investigated seriously with the intent of restoring confidence in our electoral process,",
+      "note": "Letter to the Speaker of the U.S. House that he signed as a member-elect, quoted by Yellowhammer News. The page says the letter does not claim that an investigation would overturn the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e",
+          "sha256": "28c089535a297e5ffd751639920e32ab7fe8ab551db1c59fc1cc9b32b582ec7e"
+        }
+      }
+    },
+    {
+      "id": "1fc52dde6ba79c4d46fa674f3c36ee85d7c5e41d39ac52b77cb1b5267dcd7492",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2020/12/31/jerry-carl-plans-to-join-brooks-in-challenging-presidential-election-results/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "Americans deserve the right to participate in free and fair elections, but many voters feel they were robbed of this opportunity in states where verified fraud and irregularities occurred on November 3rd. If given the opportunity to challenge electors from these states, I will certainly do so. President Trump has had our backs, and now is the time for us to have his as he rightfully pursues challenges to election fraud.",
+      "note": "Posted as a member-elect of the U.S. House, on objecting to electoral votes on January 6, 2021. Quoted by Alabama Political Reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/991a0895c04fc9ef3fb9201278e2dea972758dee7080ebe0d813c05ea989bbb3",
+          "sha256": "991a0895c04fc9ef3fb9201278e2dea972758dee7080ebe0d813c05ea989bbb3"
+        }
+      }
+    },
+    {
+      "id": "823a4dd16f51e1bc1c219c0f3ec9f675805657a47ddc405d00c6ef0c9a9afde7",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/08/carl-doubles-down-on-vote-to-challenge-to-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "After significant research into the numerous complaints of voter fraud and irregularities in both Arizona and Pennsylvania, I became convinced it was necessary for me to exercise my Constitutional duty to challenge the slate of electors from these two states,",
+      "note": "Statement as a member of the U.S. House, giving the reason for the votes to object to the electoral votes of Arizona and Pennsylvania. Quoted by Alabama Political Reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5",
+          "sha256": "82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5"
+        }
+      }
+    },
+    {
+      "id": "b1f4f4f0cfc4ae0da2c056fae8dc560193034e520fdc167c35b1686a18344c4c",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/08/carl-doubles-down-on-vote-to-challenge-to-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "the evidence of a significant lack of election integrity in both Arizona and Pennsylvania cannot be tolerated.",
+      "note": "Later part of the same statement on the votes to object to electoral votes. Quoted by Alabama Political Reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.840Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5",
+          "sha256": "82e71272bb3fad17c691fb50e6f5678e0ebebcbacfff042c82438f664b473be5"
+        }
+      }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7e8fe093f434f2927a3db2bbb255a30eb2cdece00e3f8e191c628106218025a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/531",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-531-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 531 (2023): Educational Choice for Children Act",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -604,6 +1772,109 @@
       "found": 1,
       "at": "2026-10-27T19:58:25.944Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 6 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); 8 passages kept"
+      ],
+      "found": 8,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jerry Carl\" Alabama Congress oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://votesmart.org/public-statement/1605639/carl-introduces-legislation-to-unleash-american-energy-production"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jerry Carl\" Alabama Congress school library books book ban: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.120Z",
+      "by": "source-collector"
     }
   ]
 }

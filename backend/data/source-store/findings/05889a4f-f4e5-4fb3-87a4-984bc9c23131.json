@@ -42,7 +42,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T00:59:37.345Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0fae519cfe79691465be152cd3627ffb449ece00f45f76270b61c0852c0422e7",
+          "sha256": "0fae519cfe79691465be152cd3627ffb449ece00f45f76270b61c0852c0422e7"
+        }
       }
     },
     {
@@ -63,7 +67,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T00:59:37.345Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f96cfb7882cbe757699fa9a8dd72dfbdf892f0ff09f0d19f6380ab8b68d2c668",
+          "sha256": "f96cfb7882cbe757699fa9a8dd72dfbdf892f0ff09f0d19f6380ab8b68d2c668"
+        }
       }
     },
     {
@@ -84,7 +92,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T00:59:37.345Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6a7a9b75299407ce7a8c7da45dea12122211960ffdbe74324f2d1bff01d17c06",
+          "sha256": "6a7a9b75299407ce7a8c7da45dea12122211960ffdbe74324f2d1bff01d17c06"
+        }
       }
     },
     {
@@ -213,6 +225,446 @@
         "fetched_at": "2026-11-05T23:58:25.352Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "04800cb7a2283b29d2d6782d8f7234433ef62f29f433e0b99ac23913a54fc05f",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163379/20201210144443769_Texas%20v.%20Pennsylvania%20-%20Motion%20and%20Br.%20of%20Amici%20DC%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "296, 309 (1921), by nullifying millions of lawful votes and voiding the result of a free and fair election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief for the District of Columbia and 22 States and Territories as Amici Curiae in Support of Defendants",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.217Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/cbb47c23c82f2d5f4763556f1bfea6a88c7027b1e9c15bb76ea8ecb9f6ea8308",
+          "sha256": "cbb47c23c82f2d5f4763556f1bfea6a88c7027b1e9c15bb76ea8ecb9f6ea8308"
+        }
+      }
+    },
+    {
+      "id": "7cd4b1fe26302f23953db2bbdab323208e61e4c0231262b78320d53f5985e3ee",
+      "kind": "own-words",
+      "url": "https://ncdoj.gov/?p=281512",
+      "date": "2020-11-20",
+      "date_precision": "day",
+      "passage": "But peeling back the overheated rhetoric and manufactured drama, we are watching in real time as the democratic process of this state is working thanks to the board’s actions. Despite the monumental and unforeseen challenges of voting during a global pandemic with unprecedented mail delays, people’s voices were heard. The election may not have looked exactly the same as it usually does, but what did this year? As a candidate and a voter, I take seriously our right to vote and the integrity of our elections. The right to vote is our most fundamental – it is how the people hold those in power accountable. I believe we should all be doing everything we can to ensure that it is safe and easy to vote, just as we should be making sure that each vote that is counted is eligible and legal. That’s the balance the Board successfully struck in a remarkably challenging year, one that presented difficulties we hope we never experience again. When you look at the facts, you see that in the 2020 election, five and a half million North Carolinians, 75 percent of those registered, voted – the highest voter turnout percentage in over a century. It is as remarkable as it is boring – against all odds, exactly what is supposed to happen in an election happened. The process was fair, and the people spoke. I believe history will judge it the same way.",
+      "note": "Josh Stein, own column as Attorney General. Op-ed by then-Attorney General Josh Stein, posted by NC Department of Justice (first in WRAL), on how North Carolina's 2020 election went. Fetch summary text; needs a quote check; it did not name the presidential winner in the part returned.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/05f66489717cd949c8ac97ebf9ea58293bc1d865fe0008625aaaa718c0c12906",
+          "sha256": "05f66489717cd949c8ac97ebf9ea58293bc1d865fe0008625aaaa718c0c12906"
+        }
+      }
+    },
+    {
+      "id": "8f3df875244d381a0b82bb0494037138514d7cca7136c177cabd82f742a23e04",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "NC Senate, Second Reading, 2015-09-24: yea (tally 41–3); census gate: near-unanimous.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5fb7de2bedee600ceba69781cfe0e9317356cf5c1c276c604ecd14b03079e8fd",
+      "kind": "own-words",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "to urge you to maintain the existing moratorium on offshore oil and gas exploration, development, and production off our coasts",
+      "note": "Joint letter with SC governor to the federal ocean energy bureau on the offshore leasing program. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c",
+          "sha256": "ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c"
+        }
+      }
+    },
+    {
+      "id": "6ba162f3e283113a1b7a01cc9496b6ea069941fd8b1ce7729c81a69329d8f467",
+      "kind": "own-words",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "Because of the significant risks associated with offshore oil and gas exploration, development and production off the Carolina coasts, every North Carolina and South Carolina coastal municipality has passed a resolution opposing offshore drilling and seismic testing.",
+      "note": "Joint letter on offshore oil and gas off the Carolina coasts. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c",
+          "sha256": "ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c"
+        }
+      }
+    },
+    {
+      "id": "473ddbd03dd1a65e27fe1e521778856dae0801ce512e056cd87468cc4ef5c720",
+      "kind": "own-words",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We ask you to respect the wishes of our states and our coastal communities and re-affirm President Trump’s decision to protect our coastlines and the industries they support.",
+      "note": "Joint letter closing request on offshore leasing. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c",
+          "sha256": "ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c"
+        }
+      }
+    },
+    {
+      "id": "c5af090d02a3af4ef1b7d20a70a178dd062ef23af0a7dc72b7a4e023293ccb77",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/192963/20210920135240540_19-1392%20Amicus%20Brief.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "But this Court has long adhered to a bright-line constitutional rule that States may not ban abortions before the point of viability.",
+      "act": "signed",
+      "motion": "Brief of California and other states supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Named as attorney general in the signature block. The brief calls viability the \"proper dividing line\" and asks the Court to keep it.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ef6efaf3856c82921032e9863a1ec20bacddd33e98b571ed02c694d55cc4d8e2",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-02-26",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Passage (no motion named in the vote file)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Passage (no motion named in the vote file), 2013-02-26: nay (tally 38–10); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "2343eea343e715c5ec475275f1399cf70c520ac5a731e0579660d41d5b60f036",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-07-23",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Conference Rpt Motion 8 To Adopt",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Conference Rpt Motion 8 To Adopt, 2013-07-23: nay (tally 37–11); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "74526b738bc96fbe0a25130c1fbf47c43e4549d0d80b99270194fb64f4f5365a",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-21",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Second Reading, 2014-05-21: nay (tally 33–13); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "d8ce900623e084bd7a5182d8365b13a9768ce6d40c493bfacd6e6b9e4ed6c362",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Third Reading, 2014-05-22: nay (tally 35–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "b5eb3c0c085f2f8fdd2ae08263b8fd9e1b77c20a8f93ffe48153b804b2977446",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2014-05-29: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 9",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "c9f7901a8fb7ba4fa5db11a8c09589e8d5db59b24e8a8a4ec7249a2e6c472bd2",
+      "kind": "record",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "to urge you to maintain the existing moratorium on offshore oil and gas exploration, development, and production off our coasts.",
+      "act": "signed",
+      "motion": "Letter of two governors asking to keep the offshore drilling moratorium off the Carolinas",
+      "note": "Signed as governor, with the governor of the other Carolina. It asks the federal ocean energy bureau to keep the moratorium off both states.",
+      "subjects": [
+        "keeping the coast off the Carolinas closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 30 (head)",
+        "fetched_at": "2026-12-27T06:54:37Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c",
+          "sha256": "ceedadae06d10691a6c911d34124a7a95c21bdbb016550a97a21b4eeea421b9c"
+        }
+      }
+    },
+    {
+      "id": "f65055eef7665dee3e31cf9a8b54c35d3ae5781790f2342452f82c1df9721343",
+      "kind": "record",
+      "url": "https://portal.ct.gov/governor/news/press-releases/2025/09-2025/governor-lamont-urges-congress-to-extend-affordable-care-act-tax-credits",
+      "date": "2025-09-15",
+      "date_precision": "day",
+      "passage": "We urge you to extend the Affordable Care Act’s enhanced premium tax credits.",
+      "act": "signed",
+      "motion": "Letter of 18 governors to the leaders of Congress on the enhanced premium tax credits",
+      "note": "Signed as governor, one of 18. The letter asks Congress to extend the larger tax credits that help people pay for health insurance bought through the marketplaces.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ed5247598f175a9ae55b3b2711cea2b158b41d3296b2a4ab3bc2e19adf2fe22",
+          "sha256": "0ed5247598f175a9ae55b3b2711cea2b158b41d3296b2a4ab3bc2e19adf2fe22"
+        }
+      }
+    },
+    {
+      "id": "5c0e3e004280becd839041acb41e15673699030d7fb43e6e279169f6ec28c514",
+      "kind": "own-words",
+      "url": "https://www.northcarolinahealthnews.org/?p=57121",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "As Attorney General, I successfully defended Obamacare before the U.S. Supreme Court, protecting four million North Carolinians with pre-existing conditions, saving health care access for hundreds of thousands of North Carolinians, and keeping prescription drug costs down for more than one million seniors across the state.",
+      "note": "Written answer on health care costs, describing his work as Attorney General defending the ACA.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d533f572cc02fd6c11caa3f5d0851c6033ec524a41922f5108ed7fcd54399b18",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H269&votesToView=all",
+      "date": "2013-07-18",
+      "date_precision": "day",
+      "instrument_id": "NC-H-269-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2013-07-18: yea (tally 36–6).",
+      "subjects": [
+        "create state scholarships for children with disabilities that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d24620ce1a21ac8cf9a253585d941862b9e0a5ab00b275835357198e2c06e70",
+      "kind": "own-words",
+      "url": "https://www.hrc.org/press-releases/everything-at-stake-human-rights-campaign-endorses-josh-stein-for-governor-and-jeff-jackson-for-attorney-general-of-north-carolina",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "As Governor, I will continue to fight discrimination and hate against the LGBTQ+ community",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -295,6 +747,104 @@
       "found": 6,
       "at": "2026-11-05T23:58:25.352Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.217Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Stein \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Josh Stein Mark Robinson \"denies the 2020 election results\" Stein said Biden won fair",
+        "opened: https://ncdoj.gov/?p=281512"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Josh Stein governor \"voter ID\" OR \"photo ID\"",
+        "search: Josh Stein \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Josh Stein voter ID would support instead sworn statement utility bill interview",
+        "https://governor.nc.gov/news/press-releases/2026/08/17/protect-our-vote-governor-stein-vetoes-house-bill-958-urges-north-carolinians-call-legislators",
+        "https://governor.nc.gov/fact-sheet-governor-stein-vetoes-hb-958-protects-north-carolina-voters",
+        "https://ncnewsline.com/?p=194110",
+        "https://abc11.com/post/nc-voters-politics-election-bill-shortens-early-voting-days-expected-vetoed-gov-josh-stein/19691956/",
+        "https://www.foxcarolina.com/2026/04/01/unconstitutional-north-carolina-gov-responds-trumps-order-directing-creation-national-voter-list/",
+        "https://wlos.com/news/local/nc-will-appeal-ruling-that-blocked-voter-photo-id-law",
+        "https://www.wunc.org/politics/2025-08-28/gop-backed-elections-rule-could-violate-state-law",
+        "https://www.whqr.org/2024-12-09/attorneys-general-are-part-of-the-resistance-the-gop-is-close-to-ending-that"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Josh Stein\" North Carolina governor OR \"attorney general\" asylum seekers border limits: finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Stein\" North Carolina governor oil gas drilling permits statement: finished",
+        "search 2 \"Josh Stein\" offshore drilling fracking governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Josh Stein\" North Carolina Governor candidate questionnaire library book bans: finished",
+        "11 pages listed, 4 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/1995/race/9987/election/763 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/1995/race/17505/election/1206 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

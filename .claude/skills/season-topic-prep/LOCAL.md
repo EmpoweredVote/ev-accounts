@@ -321,7 +321,8 @@ Fill the brief's `{{STORE_ROOT}}` with `<abs city>/store-staging`.
 Bloomington cost about 9–10 million agent tokens, mostly re-runs after topic-edge disagreements and long collector
 agents resumed for fixes. From Charlotte on:
 
-- **Script the collection where the city publishes a bulk API** (Legistar Web API, Socrata). A script writes the
+- **Script the collection where the city publishes a bulk API** (Legistar Web API, Socrata): one request at a time,
+  only for a city known to use it, and stop at the first refusal. A script writes the
   entries, the saved texts, the roster and the calendar; agents only tag. Keep the scripts in `<city>/tools/`.
 - **Compare the feed with the clerk's minutes by script before tagging.** Parse every motion and vote in the minutes,
   match them to the feed's entries, and give only the unclear cases to one fresh reader. A motion only the minutes
@@ -354,7 +355,10 @@ point.
 
 ### 6. Fetch and read full text (G6)
 
-For every on-topic item, fetch the full text, save it to the staging store and read it. Set `status: "record"`,
+Look in the documents we hold first (`npm run local-record:documents --prefix backend -- --scopes`, SOURCE-STORE.md
+"Local votes and documents"); download only what is not there.
+
+For every on-topic item, get the full text, save it to the staging store and read it. Set `status: "record"`,
 `item_kind` and `deciding_quote`, with `text_store_path` (relative to the store root). The strict check opens that
 file: it must exist under the store root by its real path, must not be empty, and must contain the
 `deciding_quote` (whitespace collapsed). The quote is the operative sentence, never the caption: a quote that is

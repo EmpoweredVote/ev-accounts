@@ -1,0 +1,233 @@
+{
+  "politician_id": "5371d8cf-6e66-47e1-a70b-7d5a7b470969",
+  "findings": [
+    {
+      "id": "9e0a3c9424cb17d2ba77f504f35715b9da3ec2dd82609d2e23602b181487b2a5",
+      "kind": "own-words",
+      "url": "https://poindexterforcongress.com/law-enforcement/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I support a secure border and would work with anyone to make sure our border is strong and secure. We should know who is coming in and out of our country. Our immigration system can be secure without being cruel.",
+      "note": "Law enforcement page of the campaign site.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a1ead1b8ddf49a40ca0f284a750d43c4603b18cca57c3342ffb93206e8eb9856",
+          "sha256": "a1ead1b8ddf49a40ca0f284a750d43c4603b18cca57c3342ffb93206e8eb9856"
+        }
+      }
+    },
+    {
+      "id": "03a196d8efd3a6bf84134ffd25e26f74fcbc446af41a786b342a291de2f4110b",
+      "kind": "own-words",
+      "url": "https://poindexterforcongress.com/healthcare-that-makes-sense/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We should undo the huge health care funding cuts that have led to double-digit premium increases. My opponent supported the biggest health care cut in American history and allowed the Affordable Care Act tax credits to expire, which is one reason we have seen huge premium increases in Ohio. I support restoring that funding so prices come down.",
+      "note": "Campaign site, on restoring ACA tax credits and health care funding.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 17",
+        "fetched_at": "2026-12-29T22:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brian Poindexter\" Ohio Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 5 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brian Poindexter\" Ohio Congress campaign website issues abortion life reproductive rights; \"Brian Poindexter\" Ohio Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Brian Poindexter\" Ohio Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 9 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brian Poindexter\" Ohio Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Brian Poindexter\" Ohio Congress official campaign website issues priorities",
+        "search: \"Brian Poindexter\" Ohio Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Brian Poindexter\" Ohio Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ohiocitizen.org/team/brian-poindexter/",
+        "https://ohiocitizen.org/?p=6970",
+        "https://actionnetwork.org/user_files/user_files/000/137/729/original/brian-poindexter-endorsement-questionnaire.pdf",
+        "https://www.cleveland19.com/2026/10/28/embattled-miller-challenged-by-poindexter-what-know-about-ohio-7th-district-candidates/",
+        "https://www.newsfromthestates.com/article/ohio-congressional-race-national-scrutiny-brian-poindexter-wants-win-his-own-terms",
+        "https://www.ballotready.org/people/brian-poindexter",
+        "https://jewishinsider.com/2026/08/brian-poindexter-israel-stance-ohio-max-miller/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Brian Poindexter Ohio U.S. representative campaign website issues abortion; Brian Poindexter Ohio candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Brian Poindexter of Ohio said about abortion?); 13 pages listed or crawled, 6 opened, 6 barred by the site's robots file, 1 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.845Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brian Poindexter\" Ohio Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.131Z",
+      "by": "source-collector"
+    }
+  ]
+}

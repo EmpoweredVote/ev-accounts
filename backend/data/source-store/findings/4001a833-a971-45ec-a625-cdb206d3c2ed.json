@@ -397,6 +397,563 @@
           "sha256": "79af2b9f1e3b2967b40f051ee7540cd4f3d0d7f9ae0f8c6802c5cd20ab4d37f4"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "caae066ea25de43e314f47d75a1b01375edc181dfc4e0e0c9ed34c569b7a83ff",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: yea (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "8fbaeec610d5083377ba0b39b633f36a72c0bd3388ef513bb43512b712537821",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "co sponsor of TX-HB-900-2023 (introduced 2023-03-07, sponsor list on file): HB 900 (2023-2024 Texas Regular Session): Relating to the regulation of library materials sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "c41ddd960dbe183f95d0b74bcfc960b288357d63d8ef6e59ac00d036d0451f6f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4198",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4198-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-10, sponsor list on file",
+      "note": "co sponsor of TX-HB-4198-2025 (introduced 2025-03-10, sponsor list on file): HB 4198 (2025-2026 Texas Regular Session): Relating to the standards for a school district's library collection development policies; providing a civil penalty.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:42.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4198-2025",
+          "sha256": "eda8e15c12bbba1b192241389412549f1bebfe932f62c324b8a05d4e2bfb78e4"
+        }
+      }
+    },
+    {
+      "id": "f037f3ccc830fb7e0655ae3322de2afeda9c8b594dd386bccf94edc642a4bc80",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB16/2025",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-16-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Texas Senate Bill 16 (2025). The bill requires everyone registering to vote to prove citizenship, with papers such as a passport or birth certificate or through a government record that confirms it. People whose citizenship is not proved may vote only in races for Congress. The bill says: \"A person desiring to register to vote shall submit to the registrar a copy of one of the following documents: (1) a United States passport or passport card issued to the person\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d440a441ec23d6f2f1dae05f58162683bc76027d690cdb9faba1cba0b86a8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB3058",
+      "date": "2023-05-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3058-2023",
+      "act": "yea",
+      "motion": "concur in Senate amendments, Record 2177 (final vote)",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, concur in Senate amendments, Record 2177 (final vote), 2023-05-26: yea (tally 128–12); census gate: near-unanimous.",
+      "subjects": [
+        "exception clarification: ectopic and PPROM treatment"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70a03b974fc33a5b09a6b34efa2334a94f9bf0296d3e8c3adf4d1ce3bd1b2443",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#206",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#206, 2023-04-14: yea (tally 141–1); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "679ad61f6aa2de94a8a1cbdd65b293611b5635c274d14a9e1f00bc1c6d972bc2",
+      "kind": "own-words",
+      "url": "https://www.tpr.org/government-politics/2024-09-27/texas-state-representative-said-he-would-force-women-to-give-birth-after-rape",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "As a Christian man, I'm very pro-life. But, man, I struggled with the rape and incest because, you know, I think if it was my daughter — I don't have any daughters, but if I had a daughter — and that would have been, you know, if it would have been a rape, I think we, as a personally, I would say, 'No, we're going to have the baby,'",
+      "note": "Said at a Texas Public Radio candidate forum, asked about Texas' abortion ban and rape and incest.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9658e8fbc901fffc53ac255b03337fe6b7a5107d492e90941d9d104b9ba4cf8d",
+          "sha256": "9658e8fbc901fffc53ac255b03337fe6b7a5107d492e90941d9d104b9ba4cf8d"
+        }
+      }
+    },
+    {
+      "id": "74eb754582e728c2d773dc2f57792915dbb73a122e7e124a6206c1ae58511c88",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/john-lujan-2026-candidate-for-texas-35th-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Congress must restore the rule of law at the border. Years of federal inaction and executive overreach have created a crisis that has strained Texas communities, endangered public safety, and empowered drug cartels and human traffickers. Texas should not bear the consequences of Washington’s failure. A lawful, orderly system protects citizens, legal immigrants, and our national security. Immigration reform must begin with securing the border, enforcing existing laws, and stopping the flow of fentanyl and illegal crossings. Without enforcement, no immigration system can function fairly or humanely.",
+      "note": "Own answer to a 2026 congressional candidate questionnaire on reforming immigration laws",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b1971741285b07d1c4663430161b9e1a248d0edcc6c998fe4934728a885cf231",
+          "sha256": "b1971741285b07d1c4663430161b9e1a248d0edcc6c998fe4934728a885cf231"
+        }
+      }
+    },
+    {
+      "id": "9aac9017789ace593c7a0a318712312f329ab4e01b1fcbf881c4af1f90bb0b08",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/john-lujan-2026-candidate-for-texas-35th-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Third, border security and immigration reform must be addressed responsibly. Texas bears the cost of federal inaction, and South Texas families deserve a system that is lawful, orderly, and humane.",
+      "note": "Own answer to a 2026 congressional candidate questionnaire on top priorities",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b1971741285b07d1c4663430161b9e1a248d0edcc6c998fe4934728a885cf231",
+          "sha256": "b1971741285b07d1c4663430161b9e1a248d0edcc6c998fe4934728a885cf231"
+        }
+      }
+    },
+    {
+      "id": "f64368de575364f8f9dc50f1770ecba077a2d789de1e53cec397c3960aa4fc3d",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/profile/john-lujan/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Public Safety: Border security, lowering crime rates, and fighting the fentanyl crisis are critical for our community’s well-being. I will continue to support policies that increase resources for law enforcement, strengthen border security, and expand drug prevention and treatment programs.",
+      "note": "Own answer to a 2024 House District 118 candidate questionnaire on district issues",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b214802f8fb56ed2d2154599974eb08dfc09f7e363df636f96f766383bf33b7f",
+          "sha256": "b214802f8fb56ed2d2154599974eb08dfc09f7e363df636f96f766383bf33b7f"
+        }
+      }
+    },
+    {
+      "id": "c833e047232652a1da9ac3e9fb75ed68e0a70a5c658cdc0e1b7164afe79528ab",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2022/11/04/texas-house-district-118-2022-election",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "phenomenal, and we just need to continue and build upon that.",
+      "note": "Quoted at a 2022 rally, describing the governor's state border efforts",
+      "subjects": [
+        "state border operations",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b30e9640c6fca6cfac59bda07549d3938acea82d9ab2ade753873a2096c5496",
+          "sha256": "0b30e9640c6fca6cfac59bda07549d3938acea82d9ab2ade753873a2096c5496"
+        }
+      }
+    },
+    {
+      "id": "29575682dc5cbd0d0baac4f7332167caf514c1a10ba435ca0fe0f09093c46d3a",
+      "kind": "own-words",
+      "url": "https://www.votelujan.com/#:~:text=SECURE%20THE%20BORDER",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "SECURE THE BORDER",
+      "note": "Priority listed on the person's campaign site",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/59a5d5178396262179136711189aed1b8514e8c89a51a512231f3eb7ad3bad3f",
+          "sha256": "59a5d5178396262179136711189aed1b8514e8c89a51a512231f3eb7ad3bad3f"
+        }
+      }
+    },
+    {
+      "id": "ac9b19d214fe5494d9922f791b2da8d5c00a9d54f6d22e0f1adf2a647b355df3",
+      "kind": "own-words",
+      "url": "https://capitol.texas.gov/reports/report.aspx?LegSess=89R&ID=coauthor&Code=A3145",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "Relating to the establishment of the Texas Commission on Border Security and Illegal Immigration.",
+      "note": "ACT: listed as a bill he coauthored (HB 2308, 89th Legislature)",
+      "subjects": [
+        "border security",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/42d6b6d681c8246ebff91bf10dae7fae5d455608b1acd93aebc3b8351e0a839b",
+          "sha256": "42d6b6d681c8246ebff91bf10dae7fae5d455608b1acd93aebc3b8351e0a839b"
+        }
+      }
+    },
+    {
+      "id": "6f0d7f13c18d47fd501a6484d13930fdff2b9bc2b3b38289e1b1e5e758c62b69",
+      "kind": "own-words",
+      "url": "https://capitol.texas.gov/reports/report.aspx?LegSess=89R&ID=coauthor&Code=A3145",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "Urging Congress to reimburse the State of Texas for border security costs incurred under Operation Lone Star.",
+      "note": "ACT: listed as a resolution he coauthored (HCR 40, 89th Legislature)",
+      "subjects": [
+        "state border operations"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/42d6b6d681c8246ebff91bf10dae7fae5d455608b1acd93aebc3b8351e0a839b",
+          "sha256": "42d6b6d681c8246ebff91bf10dae7fae5d455608b1acd93aebc3b8351e0a839b"
+        }
+      }
+    },
+    {
+      "id": "f4732515d6deabc18fb5b4aca72715b5e4e92c524974eb540701d42d0f82dd80",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20250726051705/https://www.votelujan.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "John supports Texas’ vital oil and gas industry, knowing it’s the backbone of our economy and key to lowering energy costs. He will work to help them increase supply, create good Texas jobs, and bring down gas prices.",
+      "note": "Text of their campaign site issues page on the oil and gas industry, as candidate.",
+      "subjects": [
+        "oil and gas industry",
+        "increase supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/84a68f70b9d129a1624de92d1f31865c38dee79479fe7c68bed50fd5f759ce8f",
+          "sha256": "84a68f70b9d129a1624de92d1f31865c38dee79479fe7c68bed50fd5f759ce8f"
+        }
+      }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7b9f5d75d1417e2e42963b64159f8e649802c7565c1ca51c071d18e1b01b32e0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB290",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-290-2023",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "TX House, House passage, 2023-04-26: yea (tally 149–0).",
+      "subjects": [
+        "let people who work for themselves without employees join health plans that groups of employers share, and hold newer shared plans to more i"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -436,6 +993,114 @@
       "found": 4,
       "at": "2026-10-30T20:50:04.567Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Lujan\" Texas state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"John Lujan\" Texas state representative campaign website issues abortion life reproductive rights; \"John Lujan\" Texas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"John Lujan\" Texas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 10 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"John Lujan Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:42:45.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 22 pages listed, 9 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 7 passages kept"
+      ],
+      "found": 7,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Lujan\" Texas state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/29201/race/6693/election/871"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"John Lujan\" Texas state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 2 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/3809/election/477 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/13284/election/851 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/6693/election/943 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/6693/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/13080/election/862 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/23561/election/1343 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/3809/election/403 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29201/race/6693/election/592 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has John Lujan of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"John Lujan Texas house of representatives official website issues health care\": finished",
+        "24 pages listed, 13 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:10:07Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

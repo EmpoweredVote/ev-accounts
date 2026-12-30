@@ -20,6 +20,9 @@ export interface HumanSavedMark {
   snippets_total: number;
 }
 
+/** An old source page opened by hand in a browser and saved; the program did not visit it (scripts/lib/handOpenedPages.ts). */
+export interface HandOpenedMark { opened_on: string; sha256: string }
+
 export const sha256Hex = (raw: string): string => createHash('sha256').update(raw, 'utf8').digest('hex');
 
 /** Check the row's snippets against the saved copy's TEXT. Never produces a verdict or a span. */

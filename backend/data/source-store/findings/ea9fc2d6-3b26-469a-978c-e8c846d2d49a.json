@@ -745,7 +745,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-18T16:46:08.466Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3eed06826126a32af33ec799c850fc6e03b5ce5405cbe84da35c09bacd2f3f55",
+          "sha256": "3eed06826126a32af33ec799c850fc6e03b5ce5405cbe84da35c09bacd2f3f55"
+        }
       }
     },
     {
@@ -769,6 +773,222 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-18T16:46:08.466Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "3be368a071862910fbe7cf2c128b2905e857e2267e9013e97b751218644acd85",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD House, Third Reading, 2017-03-10: yea (tally 97–40); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "c3bb2a6f11481b06ac6573e7704dd1101749ed9af1fc460be093ce558fd55de7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-HB-1325-2017 (Open States sponsor list): Oil and Natural Gas - Hydraulic Fracturing - Prohibition.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "ae97006fb546eb03a62ce55e3a3a50cbf0b7f4cba5c4c83d17aa8a846443c77a",
+      "kind": "own-words",
+      "url": "https://mddems.org/news/lieutenant-governor-aruna-miller-warns-marylanders-about-the-threat-republican-larry-hogan-poses-to-abortion-rights/",
+      "date": "2024-08-25",
+      "date_precision": "day",
+      "passage": "Two years ago, the Supreme Court overturned Roe v. Wade, ending the constitutional right to abortion and opening the floodgates to a patchwork of abortion restrictions across the United States. Now, in Maryland, abortion rights are on the ballot. I’m not just talking about this November’s ballot initiative that would enshrine reproductive freedom into the Maryland state constitution.",
+      "note": "Her August 2024 column as Lieutenant Governor on Roe v. Wade and the Maryland reproductive freedom ballot measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6eb1cc1939ead17bebc2057b4a1aef1e490e75aa9fda9cbe06b1539e9d758e0f",
+          "sha256": "6eb1cc1939ead17bebc2057b4a1aef1e490e75aa9fda9cbe06b1539e9d758e0f"
+        }
+      }
+    },
+    {
+      "id": "790c6ed6a5c611d41169e7e0a79585aab422fa173aabc79f063057b6e09bce2c",
+      "kind": "own-words",
+      "url": "https://mddems.org/news/lieutenant-governor-aruna-miller-warns-marylanders-about-the-threat-republican-larry-hogan-poses-to-abortion-rights/",
+      "date": "2024-08-25",
+      "date_precision": "day",
+      "passage": "Hogan has shown Marylanders time and again that he won’t protect abortion rights.",
+      "note": "Her August 2024 column as Lieutenant Governor on a U.S. Senate candidate's record on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6eb1cc1939ead17bebc2057b4a1aef1e490e75aa9fda9cbe06b1539e9d758e0f",
+          "sha256": "6eb1cc1939ead17bebc2057b4a1aef1e490e75aa9fda9cbe06b1539e9d758e0f"
+        }
+      }
+    },
+    {
+      "id": "27e7b334a4f14f620cee0ba6253b5a9f325607433d033b7a88bc7688798b607a",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1167?ys=2018RS",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1167-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1167 (2018): Protect Maryland Health Care Act of 2018",
+      "subjects": [
+        "set up state help with premiums on top of the federal tax credits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "772c019ab68800b75072f7eb3af99bdc84c2b3e3667cacb0d221c474309f6479",
+      "kind": "record",
+      "url": "https://theusconstitution.org/wp-content/uploads/2017/12/HHS_v_Florida_Merits_Amicus_Final-1.pdf",
+      "date": "2012-01-12",
+      "date_precision": "day",
+      "passage": "Amici State Legislators support the steps toward effective health care reform undertaken in the Affordable Care Act and believe that the Act is fully constitutional.",
+      "act": "signed",
+      "motion": "Supreme Court brief of 518 state legislators in Department of Health and Human Services v. Florida, No. 11-398",
+      "note": "Named as a state legislator among the 518 for whom this court brief was filed. It asks the Supreme Court to uphold the duty to buy insurance in the Affordable Care Act as within the powers of Congress. \"Amici\" are the people who join such a brief.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49",
+          "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
+        }
+      }
+    },
+    {
+      "id": "c5f2da30eb3e1dde023465d5d96c961f160b622cec2a3b781983098e93ac83b3",
+      "kind": "own-words",
+      "url": "https://elections2018.news.baltimoresun.com/primary/us-house/district-6/aruna-miller/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "A healthy population is as important as an educated population, which is why we should be moving toward a single payer system that covers every American.",
+      "note": "2018 Baltimore Sun guide answer, as a candidate for U.S. House.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T08:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9d3b42c31fbc2493aa7cc66816edc18d06c925c1e8b1f2e83dd3af57a3f4bcd",
+      "kind": "own-words",
+      "url": "https://elections2018.news.baltimoresun.com/primary/us-house/district-6/aruna-miller/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "We must not only defend the ACA against efforts to repeal it, but expand upon it to further improve access to healthcare for all Americans.",
+      "note": "Same 2018 answer, as a candidate for U.S. House, on the ACA.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T08:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e83f5956cd7ff75733d40afba73d9d0e5072ce5d350eaeb1bdf84826cf84c52",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2012rs/votes/house/0114.htm",
+      "date": "2012-02-17",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-438-2012",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MD House, Third Reading Passed, 2012-02-17: yea (tally 72–67).",
+      "subjects": [
+        "a bill to let same-sex couples marry in Maryland"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -802,6 +1022,98 @@
       "found": 2,
       "at": "2026-11-18T16:46:08.466Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Aruna Miller \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Aruna Miller Maryland lieutenant governor January 6 Capitol election denial democracy remarks 2020 election",
+        "nothing relevant found (results were about other people named Miller); no page opened",
+        "search: Aruna Miller Maryland 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Aruna Miller \"2020 election\" interview OR debate",
+        "search: \"Aruna Miller\" Maryland delegate January 6 2021 Capitol insurrection statement election",
+        "search: Aruna Miller Wes Moore Dan Cox election 2020 stolen Miller lieutenant governor debate",
+        "no page opened; nothing found to open (results did not contain her own words on the 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.045Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Aruna Miller \"voter ID\" OR \"photo ID\"",
+        "search: Aruna Miller \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Aruna Miller voter ID would support instead sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Aruna Miller\" Maryland Lieutenant Governor asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aruna Miller\" Maryland Lieutenant Governor campaign website issues abortion life reproductive rights; \"Aruna Miller\" Maryland Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Aruna Miller\" Maryland Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 13 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aruna Miller\" Maryland Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aruna Miller\" Maryland Lieutenant Governor candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

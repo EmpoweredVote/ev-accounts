@@ -39,7 +39,7 @@
  * 🔴 Antipartisan rule: LegiScan people records carry `party` and `party_id`. The record fetcher
  * drops every party field before anything else reads the record, and nothing here prints one.
  */
-import { normalizeText, type PageFetcher, type SnippetVerdict } from './researchVerifier.js';
+import { aliasesFrom, normalizeText, type PageFetcher, type SnippetVerdict } from './researchVerifier.js';
 import { getNameVariants } from './legiscan/helpers.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -60,8 +60,12 @@ const CHAMBERS: Record<string, string> = { H: 'House', S: 'Senate', A: 'Assembly
 
 const SPONSOR_LINE = new RegExp(String.raw`^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}): (.+) is listed as an? (primary sponsor|cosponsor|joint sponsor|sponsor)\.$`);
 const SIGNED_LINE = new RegExp(String.raw`^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}): Signed by the Governor on (\d{4}-\d{2}-\d{2})\.$`);
-/** The bill-history action LegiScan prints for a governor's signature. */
-const SIGNED_ACTION = /^signed by (?:the )?governor\.?$/i;
+/**
+ * The bill-history action LegiScan prints for a governor's signature. Arizona prints "Governor Signed"; Utah adds where it was
+ * filed; Florida prints "Approved by Governor" and Maryland "Approved by the Governor - Chapter 129" (2026-12-24); Virginia
+ * "Approved by Governor-Chapter 1 (effective July 1, 2026)" (2026-12-30).
+ */
+const SIGNED_ACTION = /^(?:signed by (?:the )?governor\.?|approved by (?:the )?governor\.?(?: ?- ?chapter \d+)?(?: \(effective [^()]{4,30}\))?|governor signed(?: in lieutenant governor's office for filing)?)$/i;
 const VOTE_LINE = new RegExp(
   `^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}), roll call (\\d+) \\((\\w+), (\\d{4}-\\d{2}-\\d{2}), "(.*)"\\): (.+) voted (${VOTES.join('|')})\\.$`,
 );
@@ -76,7 +80,11 @@ export type LegiscanLine =
 export interface GovernorTerm { state: string; start: string | null; end: string | null }
 
 /** The politician a line is checked for: names from the bundle, and their terms as governor (if any). */
-export interface LegiscanPerson { fullName: string; lastName: string; governorTerms?: GovernorTerm[] }
+export interface LegiscanPerson {
+  fullName: string; lastName: string; governorTerms?: GovernorTerm[];
+  /** The other full names on file (politicians.alternate_names); one-word names are dropped (`aliasesFrom`). */
+  aliases?: string[];
+}
 
 /** Did this person hold a dated term as governor of `state` on `date`? An undated start never counts. */
 export function heldGovernorship(terms: GovernorTerm[] | undefined, state: string, date: string): boolean {
@@ -223,8 +231,9 @@ export function withLegiscanRecords(base: PageFetcher, records: (url: string) =>
 // ---------------------------------------------------------------------------------------------
 
 const SUFFIX = /\b(jr|sr|ii|iii|iv|v)\b\.?/g;
-/** Accents and case folded as the verifier folds names; hyphens and periods become spaces; suffixes dropped. */
-const fold = (s: string): string => normalizeText(s).replace(/[-.,]/g, ' ').replace(SUFFIX, '').replace(/\s+/g, ' ').trim();
+/** Accents and case folded as the verifier folds names; hyphens and periods become spaces; suffixes and
+ * apostrophes dropped (LegiScan prints Kaiali'i Kahele as "Kaialii"). */
+const fold = (s: string): string => normalizeText(s).replace(/['`\u02BB]/g, '').replace(/[-.,]/g, ' ').replace(SUFFIX, '').replace(/\s+/g, ' ').trim();
 
 /** "J.D." / "J. D." → "JD": two or more dotted initials are one name the person goes by, not two letters. */
 const joinInitials = (s: string): string =>
@@ -240,6 +249,15 @@ const joinInitials = (s: string): string =>
 const LEGISCAN_SURNAME_MISSPELLINGS: Readonly<Record<string, readonly string[]>> = {
   bearden: ['beardon'],
   boerner: ['boerner horvath'],
+};
+
+/**
+ * People a record made before a change of name lists under the earlier one, each checked by hand (one member number in
+ * LegiScan for both names): our full name → the whole name the record prints. Exact entries only.
+ * - CA, 2026-12-26: Akilah Weber Pierson (member 22918) is printed "Akilah Weber" in the sessions before 2025.
+ */
+const LEGISCAN_FORMER_NAMES: Readonly<Record<string, readonly string[]>> = {
+  'akilah weber pierson': ['akilah weber'],
 };
 
 /** A title before the name ("Dr. Darshana R. Patel", CA 2026-11-13) is not a given name. */
@@ -261,6 +279,7 @@ const TITLE = /^\s*(?:dr|rev|hon|sen|rep)\.?\s+/i;
  *   so it counts only when no one else of that surname in the record fits.
  */
 function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
+  if (LEGISCAN_FORMER_NAMES[fold(fullName)]?.includes(fold(p.name ?? ''))) return 2;
   const last = fold(lastName);
   let recLast = fold(p.last_name ?? '');
   if (LEGISCAN_SURNAME_MISSPELLINGS[last]?.includes(recLast)) recLast = last;
@@ -288,6 +307,11 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
     if (given.length > 1 && given.every((w) => w.length > 1)) wants.push(given.map((w) => w[0]).join(''));
   }
   const have = [first, fold(joinInitials(p.nickname ?? ''))].filter(Boolean);
+  // Our name written as dotted initials ("J.D. Mesnard") fits a record that prints the first name in full and the middle
+  // one ("Javan" / "D."), when the initials are exactly those two. A part fit: it counts only for the one such surname there.
+  const dotted = /^([A-Za-z])\.\s*([A-Za-z])\.\s/.exec(fullName.trim());
+  if (dotted && !partLast && first.length > 1 && first[0] === fold(dotted[1])
+    && (fold(joinInitials(p.middle_name ?? ''))[0] ?? '') === fold(dotted[2])) return 1;
   if (have.some((h) => wants.some((want) => h === want || getNameVariants(h).includes(want) || getNameVariants(want).includes(h)))) return partLast ? 1 : 2;
   if (partLast) return 0;
   // A second given name, spelled out in full on both sides and letter for letter the same: ours against the
@@ -296,8 +320,15 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
   const whole = (w: string) => w.length >= 3;
   const given = words.slice(0, Math.max(1, words.lastIndexOf(last.split(' ')[0])));
   if (given.slice(1).some((g) => whole(g) && have.includes(g))) return 1;
+  // Pennsylvania, 2026-12-26: the record prints an initial before the name the person goes by ("H. Scott" Conklin / Scott).
+  const after = /^[A-Za-z]\.?\s+(\S+)$/.exec((p.first_name ?? '').trim());
+  if (after && whole(fold(after[1])) && given[0] === fold(after[1])) return 1;
+  // Virginia, 2026-12-28: the same, where our name spells the initial out ("H. Otto" Wachsmann / Howard Otto).
+  if (after && whole(fold(after[1])) && given[1] === fold(after[1]) && given[0][0] === fold((p.first_name ?? '').trim())[0]) return 1;
   const middle = fold(joinInitials(p.middle_name ?? '')).split(' ')[0] ?? '';
   if (!whole(middle)) return 0;
+  // ... or splits one given name in two ("Mary" "Louise" Isaacson / MaryLouise).
+  if (given[0] === first + middle) return 1;
   if (given[0] === middle) return 1;
   if (given[0].length === 1 && given[1] === middle && first.startsWith(given[0])) return 1;
   return 0;
@@ -306,10 +337,20 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
 /**
  * Does this person of the record fit the politician? `all` is every person the record lists beside them (a bill's
  * sponsors, a roll call's voters): a middle-name fit counts only when it is the one fit of that surname there.
+ *
+ * `aliases` are the other full names on file for the politician. One counts only when the record prints that whole name,
+ * for one person, and nobody there fits the politician's own name (DE-133, 2026-12-28: Ellen H. McLaughlin is printed
+ * "Ellen Campbell" in Virginia's 2023 session, Billy Bob Faulkingham "William Faulkingham" in Maine's).
  */
-function fitsAmong(p: Json, all: Json[], fullName: string, lastName: string): boolean {
+export function fitsAmong(p: Json, all: Json[], fullName: string, lastName: string, aliases?: string[]): boolean {
   const fit = personFit(p, fullName, lastName);
-  if (fit !== 1) return fit === 2;
+  if (fit === 0) {
+    const other = new Set(aliasesFrom(aliases).map(fold));
+    const named = (o: Json) => other.has(fold(o.name ?? ''));
+    return other.size > 0 && named(p) && all.filter(named).length === 1
+      && !all.some((o) => personFit(o, fullName, lastName) > 0);
+  }
+  if (fit !== 1) return true;
   return all.filter((o) => personFit(o, fullName, lastName) > 0).length === 1;
 }
 
@@ -350,7 +391,7 @@ export function verifyLegiscanLine(
     who = (rec.votes ?? []).find((v: Json) => sameName(v.person) && v.vote_text === l.vote)?.person;
   }
   if (!who) return { verdict: 'snippet_not_found' };
-  if (!fitsAmong(who, among, names.fullName, names.lastName)) return { verdict: 'name_not_present' };
+  if (!fitsAmong(who, among, names.fullName, names.lastName, names.aliases)) return { verdict: 'name_not_present' };
   return { verdict: 'verified', matchOffset: 0 };
 }
 
@@ -366,7 +407,7 @@ export function legiscanLinesFor(url: string, recordText: string, names: Legisca
     for (const b of rec.bills ?? []) {
       for (const sp of b.sponsors ?? []) {
         const role = ROLES[sp.sponsor_type_id as keyof typeof ROLES];
-        if (role && fitsAmong(sp, b.sponsors, names.fullName, names.lastName)) {
+        if (role && fitsAmong(sp, b.sponsors, names.fullName, names.lastName, names.aliases)) {
           out.push({ kind: 'sponsor', state: rec.state, session: b.session_name, bill: rec.bill_number, name: sp.name, role });
         }
       }
@@ -379,7 +420,7 @@ export function legiscanLinesFor(url: string, recordText: string, names: Legisca
   } else if (rec.kind === 'rollcall') {
     const voters: Json[] = (rec.votes ?? []).map((v: Json) => v.person);
     for (const v of rec.votes ?? []) {
-      if (!fitsAmong(v.person, voters, names.fullName, names.lastName)) continue;
+      if (!fitsAmong(v.person, voters, names.fullName, names.lastName, names.aliases)) continue;
       out.push({ kind: 'vote', state: rec.state, session: rec.session_name, bill: rec.bill_number, rollCallId: rec.roll_call_id,
         chamber: CHAMBERS[rec.chamber] ?? rec.chamber, date: rec.date, motion: rec.desc, name: v.person.name, vote: v.vote_text });
     }

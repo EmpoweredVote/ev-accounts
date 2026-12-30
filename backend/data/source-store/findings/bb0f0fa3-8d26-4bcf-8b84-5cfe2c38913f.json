@@ -1,0 +1,346 @@
+{
+  "politician_id": "bb0f0fa3-8d26-4bcf-8b84-5cfe2c38913f",
+  "findings": [
+    {
+      "id": "0479e4add76b6a1eb17d5a8bd74cefed54557178bf33b80f37cd843d9ad8ac45",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/020325.pdf",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "passage": "VOTOS NEGATIVOS Senadores: Adrián González Costa, Eliezer Molina Pérez y María de L. Santiago Negrón.",
+      "act": "nay",
+      "motion": "Voted no on the final passage of Senate Bill 297 (Proyecto del Senado 297), passed 23 to 3 with 2 abstentions",
+      "note": "Voted no as a senator on the final passage of Puerto Rico Senate Bill 297, from the official record of the session. The bill sets a protocol for abortions of girls of fifteen or younger and requires the informed written consent of a parent or legal guardian before the abortion. It sets no time limit for abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 38 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T17:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f875549d1c7889137c14fe3071ee71ed108d3506406a1035b781e065e766ec0d",
+          "sha256": "f875549d1c7889137c14fe3071ee71ed108d3506406a1035b781e065e766ec0d"
+        }
+      }
+    },
+    {
+      "id": "e9c230bff2f7bd2ab1db01c65d35c18300d6240657ae0eb521a82738b2d6aae5",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/060826.pdf",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "passage": "Cuando el tribunal determine que existen motivos suficientes para creer que la parte peticionaria ha sido víctima de un delito violento en el que medie un arma de fuego o arma blanca, según tipificado en esta Ley, podrá emitir una orden de protección y ordenará a la parte peticionada entregar a la Policía de Puerto Rico para su custodia, bien sea con carácter temporero, indefinido o permanente, cualquier arma de fuego sobre la cual se le haya expedido una licencia de armas, tener o poseer, de portación, de tiro al blanco o cualquier combinación de estas, según fuere el caso, y ordenará la suspensión de la licencia de armas del peticionado bajo los mismos términos",
+      "instrument_id": "PR-PS-1010-2026",
+      "act": "yea",
+      "motion": "Votación Final, PS 1010",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1010, 2026-06-08: yea (tally 23–4; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed by the Senate on 2026-06-08: a victim of a violent crime with a gun or blade could ask a court for a protection order; the court would order the other person to hand their guns to the police and suspend their gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf6f208cad5309d41c849471586cd9a54dac6d4c3003002ba43e7a1892ecb37f",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/111025.pdf",
+      "date": "2025-11-10",
+      "date_precision": "day",
+      "passage": "si el tribunal encuentra mediante prueba clara, robusta y convincente que el peticionado representa un peligro significativo de causar lesiones personales a sí mismo o a otros al tener bajo su custodia o control, o al comprar, poseer o recibir, un arma de fuego o cualquier munición, deberá expedir una orden de protección por riesgo extremo por el período de tiempo que considere apropiado, hasta un máximo de doce (12) meses",
+      "instrument_id": "PR-PS-711-2025",
+      "act": "nay",
+      "motion": "Votación Final, PS 711",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 711, 2025-11-10: nay (tally 15–9; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed by the Senate on 2025-11-10: relatives, health workers and police could ask a court to bar a person found to be dangerous from having or buying guns, for up to 12 months.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f332cacc2cd4f2e3a1bdc31b4923da76281ea05c03b9fc23fc4411f8b99849d",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/158328",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "deberá presentar el Certificado de su Nacimiento en esa jurisdicción, el US Passport u otro documento oficial y fehaciente que exprese inequívocamente su fecha y lugar de nacimiento",
+      "instrument_id": "PR-PS-717-2025",
+      "act": "nay",
+      "motion": "Concurrence with the House changes, PS 717",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Concurrence with the House changes, PS 717, 2026-02-26: nay (tally 18–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It changes many parts of the 2020 election code. It keeps the rule on the papers people give to register, such as a birth certificate or passport for those born outside Puerto Rico.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Puerto Rico Código Electoral identificación con foto votar legisladores posición",
+        "search: Puerto Rico voter ID law photo identification election legislators",
+        "search: SAVE Act Puerto Rico Pablo José Hernández comisionado residente prueba de ciudadanía",
+        "search: voto por correo identificación número licencia Puerto Rico enmienda Código Electoral Cámara Senado",
+        "search: Thomas Rivera Schatz identificación electoral voto proyecto Senado",
+        "search: María de Lourdes Santiago Código Electoral identificación electoral voto adelantado",
+        "search: Denis Márquez Código Electoral tarjeta electoral identificación votantes",
+        "search: Joanne Rodríguez Veve proyecto identificación votar elecciones",
+        "search: Comisión Estatal de Elecciones identificación con foto votantes sin tarjeta electoral legislatura 2025",
+        "search: SAVE America Act Puerto Rico voters citizenship proof Puerto Ricans",
+        "search: Vote411 Puerto Rico candidatos cuestionario Liga de Mujeres Votantes",
+        "search: candidatos gobernador debate identificación electoral fraude electoral Puerto Rico 2024 propuesta",
+        "search: Pablo José Hernández SAVE Act votó Cámara Puerto Rico ciudadanía votantes",
+        "search: Cámara aprueba enmiendas Código Electoral 2026 voto por correo identificación 189,511 electores",
+        "search: Código Electoral 2019 elimina votar con identificación de otra jurisdicción de Estados Unidos Senado Cámara debate",
+        "search: Jenniffer González voter ID Puerto Rico election integrity governor statement",
+        "search: Rodríguez Veve Código Electoral voto ausente identificación foto exigir votar propuesta",
+        "search: proyecto Cámara de Representantes Puerto Rico requisito identificación con foto votante enmienda Código Electoral radica representante",
+        "search: Puerto Rico legislators SAVE Act reaction Puerto Ricans birth certificate vote stateside",
+        "search: Sistema Único de Información Legislativa identificación votar tarjeta electoral proyecto Cámara 2025 2026 vigencia tarjeta",
+        "search: Puerto Rico Cámara aprueba proyecto identificación con foto votar legisladores",
+        "search: Puerto Rico Senado proyecto voto por correo identificación electores Código Electoral enmienda",
+        "search: Puerto Rico voter ID bill legislators photo ID election code",
+        "search: Código Electoral 2020 Puerto Rico identificación electoral con foto verificación Rivera Schatz Méndez",
+        "search: Puerto Rico SAVE Act ciudadanía prueba legisladores Pierluisi Jenniffer González votar",
+        "search: Puerto Rico Código Electoral 2025 reforma electoral identificación votante CEE vista pública",
+        "search: Puerto Rico voto adelantado voto ausente identificación número licencia proyecto Cámara Senado",
+        "search: Puerto Rico Senate Bill voter identification 2020 election code Rivera Schatz Dalmau photo ID news",
+        "search: Rodríguez Veve identificación electoral votar proyecto",
+        "search: María de Lourdes Santiago Código Electoral identificación electores crítica",
+        "search: Denis Márquez Código Electoral identificación con foto votar",
+        "search: sutra.oslpr.org proyecto identificación con foto electoral votar Cámara P. de la C.",
+        "search: Supremo valida voto por correo identificación foto legisladores reacciones",
+        "search: Rivera Schatz PS 717 voto por correo identificación Senado debate minorías",
+        "search: Comisionada Residente / Jenniffer González SAVE America Act Puerto Rico",
+        "search: Cámara aprueba enmiendas Código Electoral febrero 2026 debate representantes",
+        "search: Puerto Rico legisladores voto por correo fraude identificación Código Electoral 2020 Diario de Sesiones",
+        "search: Puerto Rico ley voto ausente copia identificación con foto enmienda proyecto 2021-2023 subsanar",
+        "search: San Juan Daily Star electoral code amendments voter ID lawmakers said",
+        "search: Proyecto Dignidad Código Electoral identificación electoral votar tarjeta electoral",
+        "search: identificación votar Código Electoral 2019 licencia otra jurisdicción debate",
+        "search: CEE contará votos electores identificación no validada JAVAA 2020",
+        "search: Gobernadora objeciones cambios Código Electoral voto adultos mayores",
+        "search: Puerto Rico SAVE America Act acta de nacimiento votantes legislador reacciona",
+        "search: Puerto Rico legisladores identificación con foto votar Código Electoral proyecto",
+        "search: Puerto Rico SAVE Act proof of citizenship voter ID legislator statement",
+        "search: Rivera Schatz identificación electoral voto por correo proyecto Senado",
+        "search: María de Lourdes Santiago voto por correo identificación Código Electoral columna",
+        "search: Denis Márquez identificación electoral votantes Cámara de Representantes",
+        "search: Johnny Méndez reforma electoral tarjeta de identificación electoral voto",
+        "search: Comisión Estatal de Elecciones voto adelantado voto por correo requisito identificación ley 2025",
+        "search: Joanne Rodríguez Veve identificación votar fraude electoral proyecto",
+        "search: Puerto Rico Senate bill voter identification mail ballots Código Electoral amendments 2025",
+        "search: SAVE Act Puerto Rico votantes ciudadanía prueba legislador",
+        "search: Cámara Puerto Rico aprueba medida electoral identificación votante Código Electoral vistas públicas",
+        "search: Eliezer Molina OR Carmelo Ríos OR Javy Hernández identificación electoral voto elecciones",
+        "search: PS 717 Código Electoral copia identificación electoral voto adelantado correo minorías rechazan",
+        "search: Cámara aprueba enmiendas Código Electoral febrero 2026 PS 717 votación",
+        "search: Ley SAVE America Puerto Rico Comisionado Residente electores acta de nacimiento",
+        "search: Metro Puerto Rico identificación votar legislador PNP propone exigir identificación con foto",
+        "search: Senado Puerto Rico votos explicativos Código Electoral PS 717",
+        "search: Puerto Rico voter ID law Electoral Code photo ID requirement legislators",
+        "search: Rafy Santos OR Wilmer Reyes OR Nitza Morán OR Gregorio Matías Código Electoral identificación",
+        "search: noticel extranjeros residentes votar tarjeta electoral proyecto PNP voto adelantado"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Eliezer Molina\" Puerto Rico Senado asilo frontera inmigrantes: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Eliezer Molina\" Puerto Rico state senator armas de fuego Ley de Armas posición candidato: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 9 opened and read, 9 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Eliezer Molina\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"Eliezer Molina\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Eliezer Molina\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 15 pages listed, 8 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Eliezer Molina senador Senado de Puerto Rico elecciones presidenciales 2020 Biden Trump ganó fraude\": finished; 6 pages listed, 5 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:32:54.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eliezer Molina\" Puerto Rico petróleo gas carbón perforación energía: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://senado.pr.gov/document_vault/petitions/622/document/2025-0071.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Eliezer Molina Puerto Rico state senator página oficial propuestas aborto; Eliezer Molina Puerto Rico cuestionario candidato debate aborto; ¿Qué ha dicho Eliezer Molina de Puerto Rico sobre el aborto?); 16 pages listed or crawled, 10 opened, 5 barred by the site's robots file, 1 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Eliezer Molina\" Puerto Rico candidato libros bibliotecas escolares prohibir censura: finished",
+        "8 pages listed, 3 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Eliezer Molina of Puerto Rico state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Eliezer Molina Puerto Rico state senate official website issues health care\": finished",
+        "15 pages listed, 4 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:14:03Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

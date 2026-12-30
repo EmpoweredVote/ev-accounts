@@ -310,7 +310,826 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "22065f81711140fc5647e282f4c751f1551cf025bf2a620888250ee19ddc676b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-03",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-03-03): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "0ee910f9d8505561cd6aa7248ac2b837e6f1fa40780de759faa46ab9dbee6856",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/jeff-hurd-f31c58/our-border-is-not-secure-b9008e/",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "I'm jeff heard, and I'm running for congress because we cannot ignore the dangers of illegal immigration any longer. Our border is not secure. As your representative, I will work tirelessly to secure our borders, protect our communities, and ensure that the rule of law is upheld.",
+      "note": "Transcript of his 2024 campaign video (automated, name misspelled in the transcript). He says the border is not secure and promises to secure it; nothing on who may ask for asylum or on what terms. Saved only because no closer statement was found.",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:51.639Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/13925a50b007db67bffaec569eca037a5f531c008d828914a05e00c6367d3688",
+          "sha256": "13925a50b007db67bffaec569eca037a5f531c008d828914a05e00c6367d3688"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "6cd62d777f8873593cade48b7cb7f0cd5f5879c9ab895c5d13a08339ff486377",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3421",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3421-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-05-15",
+      "note": "prime sponsor of US-HR-3421-2025 (introduced 2025-05-15): HR 3421 (119th Congress): Gunnison Outdoor Resources Protection Act of 2025.",
+      "subjects": [
+        "Withdraws mapped federal land in the North Fork Valley from oil and gas leasing",
+        "Bars surface occupancy for oil and gas on other mapped land",
+        "Withdraws the special management and wilderness areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:36:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3421-2025.introduced.txt",
+          "sha256": "b98e39df9d1aa50e3463fc90aab2db69468c4963386f787aa67026eb7e716e55"
+        }
+      }
+    },
+    {
+      "id": "c5da639af63b8c15d1b045d7dfe70335e3730a2238f4455b0d915ff7cc909a6e",
+      "kind": "own-words",
+      "url": "https://hurd.house.gov/media/press-releases/hurd-introduced-productive-public-lands-act",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "“This bill would force the Bureau of Land Management to reissue nine Biden-era Resource Management Plans (RMPs) which locked up access to viable lands throughout Colorado and the West. A reissuance of these RMPs will put us on a path to energy dominance allowing for a more secure and prosperous United States.”",
+      "note": "In his office's release introducing H.R. 1997, Hurd says the bill would make the Bureau of Land Management reissue nine earlier land-use plans that he says closed off access to usable land, and ties that to more energy production. The release also quotes the Western Caucus chair saying the bill will open land to drilling and mining; those words are not Hurd's.",
+      "subjects": [
+        "reopening public land to drilling and mining",
+        "energy production on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:48.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4717fb33928ffb9d3975387035783f5e51ef9e24da515078f5ccffe8d974e32d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1997",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1997-2025",
+      "act": "sponsor",
+      "note": "Hurd introduced H.R. 1997, the Productive Public Lands Act. It directs the Bureau of Land Management to reissue nine earlier resource management plans for Colorado and other Western states, replacing the 2024 and 2025 plans with the earlier ones. His release describes the aim as unlocking resource development on public land.",
+      "subjects": [
+        "reopening public land to drilling and mining",
+        "energy production on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:48.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "23f6843aee6cf73b064d6ec3ce91554bfbc7fbd6a4448276ed604cd3ead96a34",
+      "kind": "own-words",
+      "url": "https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859",
+      "date": "2024-04-06",
+      "date_precision": "day",
+      "passage": "I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election.",
+      "note": "Interview answer as a candidate for CO-3, published by Real Vail (Erik Maulbetsch). Asked 'Do you think that Trump won the election in 2020?' he answered 'I do not.' and then 'So you don't think he won?' 'No. I do not.' Quoted in the same article; he adds he has seen no fraud on a scale to change the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c49499d4e561fbf16e78273b78b0136b236512411401320ff70ef9c8f3a371cd",
+          "sha256": "c49499d4e561fbf16e78273b78b0136b236512411401320ff70ef9c8f3a371cd"
+        }
+      }
+    },
+    {
+      "id": "091668a1b3b281ecdfaebfe96def2f00ed83f03896707aeb88e5b4462f432593",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/",
+      "date": "2024-04-05",
+      "date_precision": "day",
+      "passage": "I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election.",
+      "note": "Hurd's answer at a Collbran campaign event, reported by the Colorado Times Recorder (Erik Maulbetsch). Asked whether Trump won in 2020, he answered \"I do not.\" and, asked again, \"No. I do not.\" The outlet corrected an earlier transcript from \"maybe change\" to \"in my view change\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/12de08aed795d054682f2219be12e3d1c4168861ff94bd66e09fb64c157493ed",
+          "sha256": "12de08aed795d054682f2219be12e3d1c4168861ff94bd66e09fb64c157493ed"
+        }
+      }
+    },
+    {
+      "id": "ab00a2db106ae5adc53e6782db2e3cfc8e60c70b7b327060791ad628f2b41aa7",
+      "kind": "own-words",
+      "url": "https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859",
+      "date": "2024-04-06",
+      "date_precision": "day",
+      "passage": "Do you think that Trump won the election in 2020? Hurd: I do not. I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election. Event attendee: So you don’t think he won? Hurd: No. I do not.",
+      "note": "An attendee asks; the answers are his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c49499d4e561fbf16e78273b78b0136b236512411401320ff70ef9c8f3a371cd",
+          "sha256": "c49499d4e561fbf16e78273b78b0136b236512411401320ff70ef9c8f3a371cd"
+        }
+      }
+    },
+    {
+      "id": "f6def972bc717528c01c10e4187647535e31668cbd7b372b9211b600be336ac9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6035",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6035-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-18",
+      "note": "co sponsor of US-HR-6035-2025 (cosponsor 2025-11-18): HR 6035 (119th Congress): Second Amendment Restoration Act of 2025.",
+      "subjects": [
+        "repeal of the gun parts of the 2022 Bipartisan Safer Communities Act, including the extra check on buyers under 21"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-6035-2025.introduced.txt",
+          "sha256": "d1ab000ee64a463fc43a41125e75bfe1b561b5bc8129612ce4802625dbcad438"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f08c16ea12b4bec5ab993ce1dc0bc1cb8c20f02f8d502dade149744fe1c5f0d",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/jeff-hurd-f31c58/im-pro-life-with-exceptions-8786a3/",
+      "date": "2024-09-30",
+      "date_precision": "day",
+      "passage": "No, I would not. I'm pro life with exceptions. But I do believe there are federal issues and there are state issues, and this is an issue that should be left to the states.",
+      "note": "Transcript of a debate in Pueblo in 2024, as a candidate for the U.S. House. The question was: \"Jeff, would you vote in favor of a bill to ban abortion at the federal level?\"",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:05:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e6bb3e14e2873dda04d2f2e7f0cef96d4c048b776b9fa994df64142069d91513",
+          "sha256": "e6bb3e14e2873dda04d2f2e7f0cef96d4c048b776b9fa994df64142069d91513"
+        }
+      }
+    },
+    {
+      "id": "0c2c25698e9443666d85f62e30c066d58427bf1eae1e7d0c93c8ac349877b8f8",
+      "kind": "own-words",
+      "url": "https://coloradosun.com/2024/07/16/adam-frisch-abortion-jeff-hurd-colorado-2024-election/",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "As a constitutional conservative, I believe abortion is an issue that should generally be left to the states",
+      "note": "Said to a newspaper as a candidate for Congress, July 2024. The story also reports, in the words of the reporter, that Hurd said abortion should be allowed in cases of rape and incest and when a mother’s life is at risk, that Hurd would not vote for a bill codifying Roe v. Wade, and that Hurd called the 22 weeks of a 2020 Colorado ballot measure \"pragmatic\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3",
+          "sha256": "99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3"
+        }
+      }
+    },
+    {
+      "id": "4087e30778735317b507f3e58fce1aba2ae6f874c0037dee114eb93e1b1f2033",
+      "kind": "own-words",
+      "url": "https://coloradosun.com/2024/07/16/adam-frisch-abortion-jeff-hurd-colorado-2024-election/",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "and I would not vote for a federal abortion ban.",
+      "note": "Said to a newspaper as a candidate for Congress, July 2024. The story also reports, in the words of the reporter, that Hurd said abortion should be allowed in cases of rape and incest and when a mother’s life is at risk, that Hurd would not vote for a bill codifying Roe v. Wade, and that Hurd called the 22 weeks of a 2020 Colorado ballot measure \"pragmatic\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3",
+          "sha256": "99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3"
+        }
+      }
+    },
+    {
+      "id": "cf23079c6e1d7d110fb570a8c8c7fd3c9d58a7d4b6987dc9e317c1df2d6fd4a8",
+      "kind": "own-words",
+      "url": "https://coloradosun.com/2024/07/16/adam-frisch-abortion-jeff-hurd-colorado-2024-election/",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "If you were to press me on where I would see this issue on the state level, I think I would advocate for a more mainstream approach",
+      "note": "Said to a newspaper as a candidate for Congress, July 2024. The story also reports, in the words of the reporter, that Hurd said abortion should be allowed in cases of rape and incest and when a mother’s life is at risk, that Hurd would not vote for a bill codifying Roe v. Wade, and that Hurd called the 22 weeks of a 2020 Colorado ballot measure \"pragmatic\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3",
+          "sha256": "99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3"
+        }
+      }
+    },
+    {
+      "id": "0e8d25af9ca2b46bfbd7669222800af4cf8f6c741ba1e1ca7a467f9ec80d0497",
+      "kind": "own-words",
+      "url": "https://coloradosun.com/2024/07/16/adam-frisch-abortion-jeff-hurd-colorado-2024-election/",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "I’m not sure I’d have a specific week number in mind.",
+      "note": "Said to a newspaper as a candidate for Congress, July 2024. The story also reports, in the words of the reporter, that Hurd said abortion should be allowed in cases of rape and incest and when a mother’s life is at risk, that Hurd would not vote for a bill codifying Roe v. Wade, and that Hurd called the 22 weeks of a 2020 Colorado ballot measure \"pragmatic\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 31 (pages opened with Chris present)",
+        "fetched_at": "2026-12-27T03:29:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3",
+          "sha256": "99af3ea3f68551ba93bc0a23a5f06d841555cb1cc081bf14613eb80ef466c9f3"
+        }
+      }
+    },
+    {
+      "id": "a014beeab29794cea4bb39d57530c304806e611d3f14caaeba5033e6062f3212",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/jeff-hurd-f31c58/i-have-serious-concerns-about-ranked-choice-voting-8786c5/",
+      "date": "2024-09-30",
+      "date_precision": "day",
+      "passage": "I have serious concerns about ranked choice voting, and I think it confuses people.",
+      "note": "Answer in a televised candidate debate in Pueblo when asked about Colorado Proposition 131; machine transcript with a link to the video. The date is the day the video was published.",
+      "subjects": [
+        "ranked-choice voting in general elections",
+        "Colorado Proposition 131"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "saved_pages.py (ranked-choice-voting closing check)",
+        "fetched_at": "2026-12-28T08:21:48.461Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ranked-choice-voting/a74815855880080b.2026-12-28.html",
+          "sha256": "485e8f37fc29f8528e4f28103edddf2cea7266d8e3727393cf2e7ca547faa217"
+        }
+      }
+    },
+    {
+      "id": "f6d97bb6674f06a11a0c7024f66b029a61e9a659533f459f0346c622ac50f0b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6501",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6501-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6501 (2025): Bipartisan Health Insurance Affordability Act",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums, with changes"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9a1fcd4346683b62aad06d5bbef5ffd35c43e6401fc89d5f55894c352241dcd4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7817",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7817-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7817 (2026): No Federal Tax Dollars for Illegal Aliens Health Insurance Act of 2026",
+      "subjects": [
+        "bar states from using certain federal insurance money for people who are not lawfully in the country"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1185444e4498972002b85c688cbbd18b971b78a72ce1860d152a29fcbfa1d6c2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5145",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5145-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 5145 (2025): Bipartisan Premium Tax Credit Extension Act",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84342662ae10368f6d35fb03ee6c178c5ec0e473f2cd8fd655566d6c63127ad9",
+      "kind": "record",
+      "url": "https://kean.house.gov/sites/evo-subsites/kean.house.gov/files/evo-media-document/letter-to-speaker-johnson-on-healthcare-priorities-final.pdf",
+      "date": "2025-10-21",
+      "date_precision": "day",
+      "passage": "Allowing these tax credits to lapse without a clear path forward would risk real harm to those we represent. Nevertheless, we must chart a conservative path that protects working families in our districts across the country who rely on these credits. Let us be clear: significant reforms are needed to make these credits more fiscally responsible and ensure they are going to the Americans who need them most.",
+      "act": "signed",
+      "motion": "Letter of 13 members of the House to the Speaker on the enhanced premium tax credits",
+      "note": "Signed as a member of the House, one of 13. \"These credits\" are the larger tax credits that help people pay for health insurance under the Affordable Care Act, due to end on 2025-12-31. The letter asks to act on them, with changes that cost less and aim them at those most in need.",
+      "subjects": [
+        "health insurance: a letter or court brief signed with others"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 letters",
+        "fetched_at": "2026-12-29T19:41:52.842Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/48cfedd593425283e93aece40c615d3378a5244cbd9eb001be07aba148e66adc",
+          "sha256": "48cfedd593425283e93aece40c615d3378a5244cbd9eb001be07aba148e66adc"
+        }
+      }
+    },
+    {
+      "id": "01b3172f19b0801d7f993d60ebee42c04f6506a50f724dc3034c19758e87b9e0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "border bills",
+        "border security",
+        "illegal crossing"
+      ],
+      "places": [
+        "search 1 \"Jeff Hurd\" asylum: returned only a former Texas member with a similar name and an immigration judge; nothing on this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general program pages and hearings, none naming this person",
+        "search 3 Title 42 border: pages about a former Texas member and other legislators; nothing on this person",
+        "search 4 border bill asylum 2024: general 2024 bill coverage, none naming this person",
+        "search 5 immigration issues border: found a 2024 campaign video quote (via a transcript site) on the border; the rest were about the Texas namesake",
+        "search 6 site search of their official site for asylum border: search tool returned no pages from the site; nothing on the subject",
+        "On the Record (3 meetings, 2026-07-16, 2026-11-17, 2026-12-03): no mention of asylum, border or immigration in any",
+        "official site issues page https://hurd.house.gov/issues: lists energy, natural resources, science, transportation, water, healthcare; no border or immigration page",
+        "blocked: https://hurd.house.gov/news/documentquery.aspx?DocumentTypeID=27 (403)",
+        "official site search page https://hurd.house.gov/search?q=asylum: nothing returned",
+        "not reviewed: https://ballotpedia.org/Jeff_Hurd (page returned empty)",
+        "not reviewed: https://www.youtube.com/watch?v=Ri9pSMcvXdk (video; read the transcript page instead)",
+        "congress.gov sponsorship: H.R. 551 cosponsorship already on file; no other asylum bill found by searches"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:25:51.639Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "reopening public land to drilling and mining",
+        "energy production on public land",
+        "permitting reform",
+        "all-of-the-above energy",
+        "natural gas heating rules",
+        "pipelines"
+      ],
+      "places": [
+        "status check: won the 2026-06-30 primary for Colorado's 3rd District (news results from CBS Colorado and the Colorado Sun); still a sitting member",
+        "On the Record (3 House floor meetings, 2026-07-16, 2026-11-17, 2026-12-03): nothing on the subject",
+        "search 1 'Jeff Hurd oil gas drilling': returned mostly unrelated operators named Hurd; one trade-press item on his public-lands bill",
+        "search 2 'Jeff Hurd offshore drilling OR public lands leasing': nothing by him; listed him only as a committee attendee at a 2026 budget hearing",
+        "search 3 'Jeff Hurd fracking OR coal mining': nothing on him",
+        "search 4 'Jeff Hurd energy issues': found his official-site op-ed on home heating, a Denver energy roundtable story, an advocacy-group Q&A and profile",
+        "search 5 'Jeff Hurd statement drilling permits OR lease sale OR Arctic refuge': nothing by him",
+        "search 6 site search of his official site for drilling oil gas energy: the index returned no pages from his site; found his Productive Public Lands Act press release through a separate search and read it",
+        "his official site (https://hurd.house.gov): read the Productive Public Lands Act press release and the home-heating op-ed (op-ed left out: about gas heating rules, no date confirmed)",
+        "https://kiowacountypress.net/content/representative-hurd-emphasizes-need-consistent-predictable-energy-policies-denver: read; his quotes are about regulatory predictability, nothing on drilling or mining itself",
+        "bill text of H.R. 3421 from our saved copy: already on file as a sponsorship; it withdraws a Delta County area from oil and gas leasing",
+        "blocked: https://cresenergy.com/?p=361597",
+        "blocked: https://thebusinessdownload.com/rep-jeff-hurd-paints-picture-of-colorados-role-in-american-energy-dominance",
+        "https://www.newsfromthestates.com/article/rep-hurd-emphasizes-need-consistent-predictable-energy-policies-denver-roundtable: blocked (403); read the same story at the Kiowa County Press address",
+        "Ballotpedia: page fetched but returned no usable text on the subject",
+        "https://www.coloradopolitics.com/2024/05/21/jeff-hurd-for-congress-fight-for-american-energy-independence/: page held only a headline and a caption, no text"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:02:48.972Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Hurd \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Hurd January 6 2021 electoral votes statement (nothing found; not in Congress then)",
+        "opened: https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859 (twice)",
+        "search: Jeff Hurd 2020 election Biden legitimately won candidate questionnaire debate",
+        "search: Jeff Hurd Colorado 3rd District 2020 election Biden won Hurd says Trump lost",
+        "search: Jeff Hurd congressman January 6 anniversary OR certification OR Trump lost 2020",
+        "opened: https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/ (Hurd not in it)",
+        "opened: https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Hurd \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Hurd January 6 2021 electoral votes statement (nothing found; not in Congress then)",
+        "opened: https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859 (twice)",
+        "search: Jeff Hurd 2020 election Biden legitimately won candidate questionnaire debate",
+        "search: Jeff Hurd Colorado 3rd District 2020 election Biden won Hurd says Trump lost",
+        "search: Jeff Hurd congressman January 6 anniversary OR certification OR Trump lost 2020",
+        "opened: https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/ (Hurd not in it)",
+        "opened: https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.079Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jeff Hurd\" Colorado Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

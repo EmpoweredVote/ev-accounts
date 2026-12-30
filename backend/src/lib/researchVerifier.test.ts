@@ -197,6 +197,44 @@ describe('checkNameProximity', () => {
 // ("Jennifer Hernandez"). Neither name test then fires: the full name is absent, and the surname is
 // on COMMON_LAST_NAMES, which demands a title the article has no reason to use for a candidate.
 // `aliases` carries the other names the record knows, each treated as a full name.
+describe('checkNameProximity when the record holds a middle initial', () => {
+  // Library books, 2026-12-24: the record says "Anthony G. Brown", every page prints "Anthony Brown".
+  const snippet = 'should not be kept from learning about the realities of our world because a small vocal few disagree with who an author is';
+  const check = (fullName: string, lastName: string, page: string) => checkNameProximity({
+    fullName, lastName, pageText: page, matchOffsetInNormalized: normalizeText(page).indexOf(normalizeText(snippet)),
+  }).verdict;
+
+  it('verified when the page prints the first and last name without the initial', () => {
+    expect(check('Anthony G. Brown', 'Brown', `Anthony Brown responded with this statement. ${snippet}`)).toBe('verified');
+    expect(check('Khrystian E. King', 'King', `Answers from Khrystian King ${snippet}`)).toBe('verified');
+  });
+  it('verified when the page prints a middle initial or name the record shortens or leaves out', () => {
+    expect(check('Anthony Brown', 'Brown', `Anthony G. Brown responded with this statement. ${snippet}`)).toBe('verified');
+    expect(check('Anthony G. Brown', 'Brown', `Petition of Anthony Gerald Brown relative to books. ${snippet}`)).toBe('verified');
+    expect(check('Anthony Gerald Brown', 'Brown', `Anthony G Brown responded with this statement. ${snippet}`)).toBe('verified');
+  });
+  it('verified when a bill sets the first name in brackets after the surname, and only for that first name', () => {
+    // South Dakota SB 186 of 2019: "Representatives Saba, Bordeaux, Healy, Smith (Jamie), and Sullivan".
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Smith (Jamie), and Sullivan. ${snippet}`)).toBe('verified');
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Smith (Jordan), and Sullivan. ${snippet}`)).toBe('name_not_present');
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Smith, and Jamie Sullivan. ${snippet}`)).toBe('name_not_present');
+    expect(check('Jamie Smith', 'Smith', `Representatives Healy, Goldsmith (Jamie), and Sullivan. ${snippet}`)).toBe('name_not_present');
+  });
+  it('still refuses another middle name, or a full middle name the record says nothing about', () => {
+    expect(check('Anthony G. Brown', 'Brown', `Petition of Anthony Robert Brown relative to books. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony Gerald Brown', 'Brown', `Anthony R. Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony Brown', 'Brown', `Anthony Gerald Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony Brown', 'Brown', `Anthony and Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony A. Brown', 'Brown', `Anthony and Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+  });
+  it('still refuses a bare common surname, another first name, or a longer name that only starts the same', () => {
+    expect(check('Anthony G. Brown', 'Brown', `Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony G. Brown', 'Brown', `Michael Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony G. Brown', 'Brown', `Anthony Brownlee responded with this statement. ${snippet}`)).toBe('name_not_present');
+    expect(check('Anthony G. Brown', 'Brown', `Anthony B. Brown responded with this statement. ${snippet}`)).toBe('name_not_present');
+  });
+});
+
 describe('checkNameProximity with aliases', () => {
   const longSnippet = 'We need a mix of housing options that support both current and future residents, encouraging smaller homes like cottages, townhomes, or starter homes designed to fit the character of this town.';
   const at = (page: string) => normalizeText(page).indexOf(normalizeText(longSnippet));
@@ -317,7 +355,25 @@ describe('aliasesFrom', () => {
   });
 });
 
-import { createPageFetcher } from './researchVerifier.js';
+import { createPageFetcher, warmCongressPages } from './researchVerifier.js';
+
+describe('warmCongressPages', () => {
+  it('loads each congress.gov bill page once, several at a time, and leaves other pages for the verifier', async () => {
+    const seen: string[] = []; let open = 0; let most = 0;
+    const fetcher = createPageFetcher(async (u) => {
+      seen.push(u); open++; most = Math.max(most, open); await new Promise((r) => setTimeout(r, 5)); open--;
+      if (u.endsWith('/3')) throw new Error('timeout');
+      return `text of ${u}`;
+    });
+    const bill = (n: number) => `https://www.congress.gov/bill/119th-congress/house-bill/${n}`;
+    const n = await warmCongressPages([1, 2, 3, 4, 5, 1].map(bill).concat('https://a.gov/x', 'https://www.congress.gov.example.com/bill/1'), fetcher, 3);
+    expect(n).toBe(5); expect(seen).toHaveLength(5); expect(most).toBe(3);
+    // the verifier reads the same results from the cache: a page that failed is still a failed page
+    expect(await fetcher(bill(1))).toEqual({ ok: true, text: `text of ${bill(1)}` });
+    expect((await fetcher(bill(3))).ok).toBe(false);
+    expect(seen).toHaveLength(5);
+  });
+});
 
 describe('createPageFetcher', () => {
   it('caches results per URL within a batch', async () => {
@@ -660,5 +716,29 @@ describe('checkNameProximity — municipal and county titles', () => {
       matchOffsetInNormalized: page.toLowerCase().indexOf('there is a place'),
     });
     expect(v.verdict).toBe('name_not_present');
+  });
+});
+
+describe('checkNameProximity: a web or email address is not a title', () => {
+  // Signature block of an attorneys general letter: ".gov" of an email stood just before the surname "Brown".
+  const words = 'exclude all portions of the Atlantic and Pacific planning areas from the next program for offshore leasing';
+  const verdict = (before: string) => {
+    const page = `${before} ${words}`;
+    return checkNameProximity({ fullName: 'Nick Brown', lastName: 'Brown', pageText: page, matchOffsetInNormalized: page.toLowerCase().indexOf('exclude all') }).verdict;
+  };
+  for (const s of ['jane.doe@atg.wa.gov Brown', 'www.atg.wa.gov Brown', 'https://www.oag.state.md.us/gov/ Brown', 'mayor@example.org Brown', 'governor.example.org Brown', 'a.very.long.address@environment.atg.wa.gov Brown'])
+    it(`refuses "${s}"`, () => expect(verdict(s)).toBe('name_not_present'));
+  for (const s of ['Gov. Brown', 'Lt. Gov. Brown', 'Lt.Gov. Brown', 'Gov.Brown', 'Sen.Brown', 'mail x@wa.gov or Gov. Brown', 'Gov.Jerry Brown'])
+    it(`accepts "${s}"`, () => expect(verdict(s)).toBe('verified'));
+});
+
+describe('checkNameProximity: congress.gov cosponsor lists', () => {
+  const at = (page: string, fullName: string, lastName: string) =>
+    checkNameProximity({ fullName, lastName, pageText: page, matchOffsetInNormalized: 0 }).verdict;
+  it('"Rescom." is the title of the Resident Commissioner (2026-12-23)', () => {
+    expect(at('Rep. Ivey, Glenn [MD-4], Rescom. Hernández, Pablo Jose [PR-At Large], Rep. Goldman, Daniel S.', 'Pablo José Hernández', 'Hernández')).toBe('verified');
+  });
+  it('the common surname with no title is still refused', () => {
+    expect(at('Ivey, Glenn [MD-4], Hernández, Pablo Jose [PR-At Large]', 'Pablo José Hernández', 'Hernández')).toBe('name_not_present');
   });
 });

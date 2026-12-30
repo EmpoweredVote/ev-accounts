@@ -22,7 +22,15 @@ if len(sys.argv) < 4:
     sys.exit("usage: extract.py <dump> <state> <work dir>   (the local folder that holds id_registry.json)")
 out = os.path.join(os.path.abspath(sys.argv[3]), "extracts", month, st)
 os.makedirs(out, exist_ok=True)
-JUR = f"ocd-jurisdiction/country:us/state:{st}/government"
+
+
+def jurisdiction(code):
+    """Open States' own id. Puerto Rico is a territory and DC a district, not a state."""
+    kind = {"pr": "territory", "dc": "district"}.get(code, "state")
+    return f"ocd-jurisdiction/country:us/{kind}:{code}/government"
+
+
+JUR = jurisdiction(st)
 
 
 def stream(table):
@@ -64,6 +72,8 @@ def run(table, keep, collect=None):
 S, B, V, P, VER, ORG = set(), set(), set(), set(), set(), set()
 add = lambda s, k: (lambda r: r[k] != "\\N" and s.add(r[k]))
 run("opencivicdata_legislativesession", lambda r: r["jurisdiction_id"] == JUR, add(S, "id"))
+if not S:  # an empty extract once passed for "Puerto Rico has no data" (2026-11)
+    sys.exit(f"no session in the dump for {JUR}: the id is wrong, or Open States does not cover it. Nothing usable was written.")
 run("opencivicdata_organization", lambda r: r["jurisdiction_id"] == JUR, add(ORG, "id"))
 run("opencivicdata_post", lambda r: r["organization_id"] in ORG)
 run("opencivicdata_membership", lambda r: r["organization_id"] in ORG, add(P, "person_id"))
@@ -84,3 +94,8 @@ json.dump({"dump": os.path.basename(dump), "month": month, "state": st, "jurisdi
            "extracted_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
            "rows": counts}, open(os.path.join(out, "extract.json"), "w"), indent=1)
 print("wrote", out)
+cache = os.path.dirname(os.path.realpath(sys.argv[3]))
+if os.path.basename(cache) == "legiscan-cache" and os.path.basename(os.path.realpath(sys.argv[3])) == "openstates":   # our shared folder: store it at once
+    tool = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "legiscan", "cache_copies.py")
+    if subprocess.run([sys.executable, "-W", "ignore", tool, "save", "--only", f"extracts-{month}-{st}", "--cache", cache]).returncode:
+        sys.exit("🔴 the rows are only on this computer: the save above failed. Run it again before you delete anything.")

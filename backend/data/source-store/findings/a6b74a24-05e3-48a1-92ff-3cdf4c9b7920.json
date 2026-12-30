@@ -602,6 +602,236 @@
         "fetched_at": "2026-11-12T21:23:45.824Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2ad6bda1eee85530c14a60a3679f5c99ca0391072272a89b14e2de8fcc6f723f",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HJR94/id/1167340",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-94-2022",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Missouri House Bill 1878 on March 10, 2022. The bill requires photo ID to vote. A voter who has none may sign a sworn statement on a provisional ballot envelope, and that ballot can count if the signature matches the one on file, even if no ID is ever shown. The bill says: \"by presenting a form of personal photo identification to election officials ... No person shall be entitled to receive a provisional ballot until such person has completed a provisional ballot affidavit on the provisional ballot envelope. ... The election authority verifies the identity of the individual by compar",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20f4264ccea5525a59a01143b9ea3a81464c466959bfe7c09be8ce96db635bfd",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HR3737&year=2022&code=R",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HR-3737-2022",
+      "act": "yea",
+      "motion": "House: HR 3737 HOUSE RESOLUTIONS",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "MO House, House: HR 3737 HOUSE RESOLUTIONS, 2022-03-30: yea (tally 93–42); census gate: multi-subject.",
+      "subjects": [
+        "Urges the president to rescind all drilling bans, which the recitals say include the Arctic National Wildlife Refuge ban",
+        "Urges an end to the cancellation of oil lease sales, including the Gulf of Mexico sale in the recitals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HR-3737-2022.introduced.txt",
+          "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
+        }
+      }
+    },
+    {
+      "id": "7aba3ff23f4a6b041b81bdce891317422e6fd09ddf638accd0f6009d21f5ac23",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "adopt SS SCS HB 126 (Senate substitute) (108-46-1)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, adopt SS SCS HB 126 (Senate substitute) (108-46-1), 2019-05-17: yea (tally 108–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca4961ba566c5e53f2898f50fd7686f48312b20bbf8241eb2274fddaf0a4d2b5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: yea (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "b21585ec0f53c384850fb54d42b17e009e14fd0c48d33590132c47541d18b383",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB339&year=2019&code=R",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-339-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-339-2019 (LegiScan sponsor list): Establishes the \"Pain Capable Unborn Child Protection Act.\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-339-2019/MO-HB-339-2019.introduced.txt",
+          "sha256": "870873212f1d2c1f8dd9f5f625a47eb7d30bc31e41387fd784250f60bc347431"
+        }
+      }
+    },
+    {
+      "id": "df52af915922366780df6aa936401da2b40a4d8bf598124ae83ff062763f370a",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=186",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SJR-33-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SJR-33-2025 (LegiScan sponsor list): Establishes provisions relating to reproductive health care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-33-2025/MO-SJR-33-2025.comm-sub.txt",
+          "sha256": "6a221959f23adac59378b17e02c58a2b728623a8842647a611fc291d70888c93"
+        }
+      }
+    },
+    {
+      "id": "bbd17344b596f39ea858306e0bf5a2279348ce5cb491045e06e1cab241a7c441",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259740",
+      "date": "2022-05-12",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-775-2022",
+      "act": "yea",
+      "motion": "House: SB 775 BILLS IN CONFERENCE",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MO House, House: SB 775 BILLS IN CONFERENCE, 2022-05-12: yea (tally 141–0); census gate: near-unanimous.",
+      "subjects": [
+        "explicit sexual material given to students, in a wide law on courts and crime"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81ef2f37c1fd64a311b741ee61a9e9f3146c2fb9538c93a20fd2e23654fe90bf",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "HB 349 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO House, HB 349 HBs FOR THIRD READING, 2021-02-25: yea (tally 82–71).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7830aad9ecc6ffefedd98aed7632bfeb46a3ddedf59bd296a1056e7b71d9fce7",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1911&year=2024&code=R&style=new",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1911-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1911 (2024): Establishes the \"Missouri Parental Choice Tax Credit Act\" relating to a tax credit for certain educational expenses",
+      "subjects": [
+        "give parents a tax credit for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -685,6 +915,83 @@
       "found": 4,
       "at": "2026-11-12T21:23:45.824Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adam Schnelting\" Missouri state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Adam Schnelting Senator Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:47:13.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Schnelting\" Missouri state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adam Schnelting\" Missouri state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 3 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/47348/race/11944/election/690 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47348/race/12068/election/977 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47348/race/20534/election/1245 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47348/race/20534/election/1110 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47348/race/11944/election/800 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Adam Schnelting of Missouri state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Adam Schnelting Missouri state senate official website issues health care\": finished",
+        "15 pages listed, 7 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:07:37Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1,0 +1,131 @@
+{
+  "politician_id": "77520046-7db1-4b94-bc9f-219b020b589a",
+  "findings": [
+    {
+      "id": "563307ea5d1700494909c9c92d6a5f6d3b3ebd581264197e18102c254e09a82e",
+      "kind": "own-words",
+      "url": "https://www.electlaurennelson.com/blank-2",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am Pro-Life. All life is valuable and those most vulnerable need support and protection.",
+      "note": "Issues page of her campaign site.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a157ef2969e2411c98c0ec3c00a2e0a4d66106b71cb771a789e751d4f97d1a05",
+          "sha256": "a157ef2969e2411c98c0ec3c00a2e0a4d66106b71cb771a789e751d4f97d1a05"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: El Paso County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Schleiker OR sheriff Roybal"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lauren Nelson\" El Paso County Colorado asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Lauren Nelson\" El Paso County Colorado guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lauren Nelson\" El Paso County Commissioner Colorado campaign website issues abortion life reproductive rights; \"Lauren Nelson\" El Paso County Commissioner Colorado candidate questionnaire voter guide answers abortion exceptions weeks; \"Lauren Nelson\" El Paso County Commissioner Colorado abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 13 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lauren Nelson\" El Paso County Colorado oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lauren Nelson\" El Paso County Colorado candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Lauren Nelson El Paso County Colorado commissioner candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 10 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:44:28Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

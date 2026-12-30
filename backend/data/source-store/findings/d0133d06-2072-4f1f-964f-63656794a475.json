@@ -1,0 +1,236 @@
+{
+  "politician_id": "d0133d06-2072-4f1f-964f-63656794a475",
+  "findings": [
+    {
+      "id": "0366be1f856ef6e471508c10cf6fabbfd753ec26ace877e8797f6c033f2ff73f",
+      "kind": "own-words",
+      "url": "https://wusf.org/text/politics-issues/2026-09-24/candidates-to-replace-vern-buchanan-in-congress-spar-in-an-online-forum",
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "passage": "When you're letting people who come in here who are violent criminals, murderers, it affects all of us. And so I think we need to be more outrage on the victims of illegal immigration and those that are coming in here unlawfully",
+      "note": "Online candidate forum remarks on illegal immigration",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ad875cb6138576f03bd6003023adf468a78a545e429186707a9b26c297189aea",
+          "sha256": "ad875cb6138576f03bd6003023adf468a78a545e429186707a9b26c297189aea"
+        }
+      }
+    },
+    {
+      "id": "5bab1692d848e2985d8659678ca2a0a1d3fd516f80687beca3db235068a3ee92",
+      "kind": "own-words",
+      "url": "https://wusf.org/text/politics-issues/2026-09-24/candidates-to-replace-vern-buchanan-in-congress-spar-in-an-online-forum",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "I do not want the government taking over my healthcare,",
+      "note": "Online candidate forum reported by WUSF, September 2026, on nationalized health care.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sydney Gruters\" Florida Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 4 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sydney Gruters\" Florida Congress campaign website issues abortion life reproductive rights; \"Sydney Gruters\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Sydney Gruters\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 2 opened, 7 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 7 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sydney Gruters\" Florida Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sydney Gruters\" Florida Congress official campaign website issues priorities",
+        "search: \"Sydney Gruters\" Florida Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Sydney Gruters\" Florida Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sarasotamagazine.com/news-and-profiles/2026/04/sydney-gruters-officially-launches-congressional-campaign",
+        "https://www.tampabay.com/news/florida-politics/elections/2026/09/26/florida-congress-district-16-gruters-kirschner-data-centers-st-pete/",
+        "https://www.localcandidates.org/politicians/sydney-gruters",
+        "https://ballotpedia.org/Sydney_Gruters",
+        "https://flvoicenews.com/?p=136095",
+        "https://www.aol.com/articles/trump-endorsed-candidate-sarasota-files-143542854.html",
+        "https://www.washingtonexaminer.com/?p=4513395",
+        "https://floridaphoenix.com/?p=244246"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Sydney Gruters Florida U.S. representative campaign website issues abortion; Sydney Gruters Florida candidate questionnaire forum abortion Roe v. Wade; What has U.S. representative Sydney Gruters of Florida said about abortion?); 18 pages listed or crawled, 4 opened, 10 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.853Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sydney Gruters\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.133Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Sydney Gruters of Florida Congress said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Sydney Gruters Florida Congress official website issues health care\": finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:23:48Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

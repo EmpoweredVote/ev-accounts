@@ -763,6 +763,407 @@
         "fetched_at": "2026-12-03T23:51:57.423Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e371e595c4df5bec10ed5a005c72e2aa30ae839c21cbfaf7593077fc6d0125d4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: yea (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5ec4d1a3faf026159ede03d042920e4f453392c8a6612f762b53847c29c7729",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "yea",
+      "motion": "Repassage, as amended by the Senate",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Repassage, as amended by the Senate, 2023-04-26: yea (tally 70–58); census gate: none.",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-259-2021 (Open States sponsor list): Reproductive health rights established..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-259-2021/MN-HF-259-2021.introduced.txt",
+          "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
+        }
+      }
+    },
+    {
+      "id": "8309c8598a53c40e7b464f110d62201c4b243704806b09ce17fc2d30ace99a7c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-366-2023 (Open States sponsor list): Reproductive health care; health records release limited, health-related licensing board acts prohibited, background study disqualification prohibited, judgement enforcement prevented, subpoena enforcement restricted, lawsuit cause of action created, and extradition of persons charged in another state prohibited..",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4da443885f1892cb2e806a993f102d7d5e9cc6b4434adbb6a7f34b067f1b6ba0",
+      "kind": "record",
+      "url": "https://content.govdelivery.com/attachments/MNHOUSEDFL/2021/01/07/file_attachments/1641963/Pursuant%20to%20Article%20IV.pdf",
+      "date": "2021-01",
+      "date_precision": "month",
+      "passage": "we the undersigned members of the Minnesota House of Representatives register our protest and dissent against eight members of the Minnesota House of Representatives for their endorsement of a seditious, unfounded, and divisive lawsuit brought by the State of Texas in a vain attempt to nullify the fair, lawful, and appropriate election of President-elect Joseph Biden and Vice-President-elect Kamala Harris.",
+      "act": "signed",
+      "motion": "Signed: protest and dissent of Minnesota House members, January 2021",
+      "note": "Written protest of members of the Minnesota House against eight other members. The file is linked from the January 7, 2021 update of one of the signers. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.006Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/15600dba2c3eaf15adb1460e0f1f8fcf9d7ca1326a92086599d79123199491e7",
+          "sha256": "15600dba2c3eaf15adb1460e0f1f8fcf9d7ca1326a92086599d79123199491e7"
+        }
+      }
+    },
+    {
+      "id": "e7501e9ca257ba5753dd5df0508cb86d3dc30b856b50ee159c345a668ee0b857",
+      "kind": "own-words",
+      "url": "https://www.sydneyjordan.org/vision",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Climate change is the existential threat of our time and we must take immediate action across all sectors to both dramatically reduce our carbon output and achieve 100% renewable energy by 2030.",
+      "note": "Candidate site sydneyjordan.org, Vision page, environment.",
+      "subjects": [
+        "renewable energy",
+        "carbon output"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/24c1610e3bb5477931a34a69f10bdcf388f396712cb145799e836a935b70f4b4",
+          "sha256": "24c1610e3bb5477931a34a69f10bdcf388f396712cb145799e836a935b70f4b4"
+        }
+      }
+    },
+    {
+      "id": "aa3c02848791d99c4319e786c6f048f703820e5ec23e9d54bded79e2219bfdfe",
+      "kind": "own-words",
+      "url": "https://www.sydneyjordan.org/vision",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We have made progress, such as retrofitting Xcel’s Riverside coal plant along the river, but Northeast and Como still contain multiple superfund sites that impact our health and quality of life.",
+      "note": "Candidate site sydneyjordan.org, Vision page, on a coal plant and heavy industry.",
+      "subjects": [
+        "coal plant"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/24c1610e3bb5477931a34a69f10bdcf388f396712cb145799e836a935b70f4b4",
+          "sha256": "24c1610e3bb5477931a34a69f10bdcf388f396712cb145799e836a935b70f4b4"
+        }
+      }
+    },
+    {
+      "id": "d55dd5676eeeb011e6fd61528f39660edf6ff3111668132226df69c06e85492c",
+      "kind": "record",
+      "url": "https://www.foodandwaterwatch.org/wp-content/uploads/2021/04/Elected-Officials-Against-Fracking-4.13.21-formatted-letter.pdf",
+      "date": "2021-04-13",
+      "date_precision": "day",
+      "passage": "Ban the practice of fracking nationwide, effective no later than 2025.",
+      "act": "signed",
+      "motion": "Letter of state and local elected officials to the President and Congress on fracking",
+      "note": "Signed as an elected official, named with the office held then. It asks for a national ban on fracking by 2025, no new fracking permits on federal land, and an end to wells within 2,500 feet of homes and schools.",
+      "subjects": [
+        "ban fracking",
+        "no wells near homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda",
+          "sha256": "677a43a98fe08c365d68cea44b8dba9a260a3809162813fd50f25f5d23c04dda"
+        }
+      }
+    },
+    {
+      "id": "228e13963866da951e197593a1b4e2db1388b0af22aea1d3a27bece079ac2870",
+      "kind": "own-words",
+      "url": "https://www.edmnvotes.org/wp-content/uploads/2026/07/60A-Sydney-Jordan.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Maintain our ban on book bans. Continue to protect tenure and educators who teach the truth.",
+      "note": "Answer to Q16 on freedom to read, Education Minnesota legislative screening questionnaire, as candidate for House District 60A.",
+      "subjects": [
+        "book bans",
+        "freedom to read"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:10:55.022Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70f529142b4cd103a0c0c77de29f97d753f1a15531b121a872f6cb4d7bd365ba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "yea",
+      "motion": "Repassage, as amended by Conference,",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN House, Repassage, as amended by Conference,, 2024-05-15: yea (tally 68–59); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "245d5ebee30343a5fbdae745a693639c51f184b8731b8c0870758ef99a645622",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2990&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2990-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 2990 (2023): Transitional cost-sharing reduction, premium subsidy, small employer public option, and transitional health care credit established; MinnesotaCare eligibility e",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into it, and add temporary help with insurance costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c9d08aadf0fcfa0a4526fc24ee70f1c54cc25da5acfa7d645802eb8f17153748",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2265&ssn=0&y=2023",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2265-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN House, Passage, 2023-03-30: yea (tally 82–44).",
+      "subjects": [
+        "waive premiums for MinnesotaCare, a public health program, through mid-2024, and set rules for the end of the federal COVID-19 emergency"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a595bd8e82b97619ed297576c7678b54d08086eba2b401f7c3aed7782365dee0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2798&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2798-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 2798 (2023): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "54dcac65fcaf4d37401ed0e7df552a1a11cd706799547ac909289952fcf0b966",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/3057?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3057-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 3057 (2025): MinnesotaCare public option established, premium scale for public option enrollees established, commissioner of commerce required to seek a section 1332 waiver,",
+      "subjects": [
+        "let people with incomes too high for MinnesotaCare buy into that public health program, up to an enrollment limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f88f0f9407c11fd57a8ce9ad2f60cb3fd798f9e941968904b29f2e278d29803",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1812?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1812-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1812 (2025): Health care guaranteed to be available and affordable for every Minnesotan; Minnesota Health Plan, Minnesota Health Board, Minnesota Health Fund, Office of Heal",
+      "subjects": [
+        "create a state health plan meant to guarantee available and affordable health care for every Minnesotan, and seek federal approval for it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6657a733d92275b91f3e703c70067e3ae0c82802270ca0612d2822b2c8eedb5c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4335&ssn=0&y=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4335-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 4335 (2020): Affordable Care Act provisions codified.",
+      "subjects": [
+        "write some Affordable Care Act rules for health plans into state law, such as limits on waiting periods, free preventive care and a grace pe"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2027467b406017c2fd3bfb05983ccc71d498d79c3a781d5cbc71f6cffb882637",
+      "kind": "own-words",
+      "url": "https://www.sydneyjordan.org/vision",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Our fight for full equality and inclusion did not end when we defeated the anti marriage amendment in 2012",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -791,6 +1192,141 @@
       "found": 1,
       "at": "2026-12-03T23:51:57.423Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sydney Jordan\" Minnesota state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://content.govdelivery.com/attachments/MNHOUSEDFL/2021/01/07/file_attachments/1641963/Pursuant%20to%20Article%20IV.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.006Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sydney Jordan\" Minnesota state representative campaign website issues abortion life reproductive rights; \"Sydney Jordan\" Minnesota state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Sydney Jordan\" Minnesota state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 12 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sydney Jordan\" Minnesota state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/54823/race/12346/election/981"
+      ],
+      "found": 2,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sydney Jordan\" Minnesota state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54823/race/12346/election/1249 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54823/race/12346/election/981 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

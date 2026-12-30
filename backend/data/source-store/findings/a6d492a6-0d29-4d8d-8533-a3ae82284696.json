@@ -73,6 +73,218 @@
           "sha256": "45ea8e85fbc2a7e034e07d63f5e80f3b848ccbcefd65120293e76ac59569fecf"
         }
       }
+    },
+    {
+      "id": "50c547ba8011f6d5bd44ddfbf74c0ed55fed5d5383a7ea09c27d3d8d4b09b428",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "1f2d75bbac7aed317d682268dbe34e1a358689963efe4b5067c73a4001d02104",
+      "kind": "own-words",
+      "url": "https://www.jpost.com/american-politics/article-690140",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Arizona desperately needs a comprehensive immigration program that includes a guest worker visa program. I can’t do that as the governor, as the governor, I want a secure border. I want to know who comes across it safely and securely. But the big work needs to be done in Washington, D.C.",
+      "note": "Interview quoted in a news article, on immigration and border security during a governor run.",
+      "subjects": [
+        "secure border",
+        "who may cross"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dd58b11fdcf697d1f4b43a43fe4c5dbc55b8b2a58fa914385bcf60b9728cbe06",
+          "sha256": "dd58b11fdcf697d1f4b43a43fe4c5dbc55b8b2a58fa914385bcf60b9728cbe06"
+        }
+      }
+    },
+    {
+      "id": "661219e337ad74fb5c9f24a10bda3b2336dec6e7258b7ebec5e9e810f2abb9ce",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/1r/laws/0286.htm",
+      "date": "2021-04-22",
+      "date_precision": "day",
+      "passage": "Except in a medical emergency, a person who knowingly does any of the following is guilty of a class 6 felony: [...] Performs an abortion knowing that the abortion is sought solely because of a genetic abnormality of the child.",
+      "act": "nay",
+      "motion": "Voted no on the final passage of Senate Bill 1457 in the House, 31 to 29",
+      "note": "Voted no on Senate Bill 1457 in the House on 2021-04-22 (31 to 29), which bans abortion sought only because of a genetic abnormality, except in a medical emergency.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f6325f643dfaa2e866cb15865067f910d51ee8143dd632f14e1a972018f2c6d4",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/1r/laws/scr1009.htm",
+      "date": "2021-03-18",
+      "date_precision": "day",
+      "passage": "Supporting the enactment of the born-alive abortion survivors protection act",
+      "act": "nay",
+      "motion": "Voted no on the final passage of Senate Concurrent Resolution 1009 in the House, 31 to 29",
+      "note": "Voted no on Senate Concurrent Resolution 1009 in the House on 2021-03-18 (31 to 29), which supports an act to protect infants who survive an abortion.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4012e8767425d134cadf441f6455becbdc8cef4a3cf4cb65b7f1a9393a1afbbf",
+      "kind": "own-words",
+      "url": "https://brennancenter.org/es/node/9607",
+      "date": "2021-09",
+      "date_precision": "month",
+      "passage": "The election was free, fair, and was executed with integrity. There was no significant voter fraud and President Biden was the clear winner.",
+      "note": "Statement of the campaign for governor, as a former state representative, on the review of the 2020 ballots of Maricopa County. Quoted by the Brennan Center.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.857Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260",
+          "sha256": "91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260"
+        }
+      }
+    },
+    {
+      "id": "a83cfb9984944aa09089db0f1f6f4b88bdcf09ba7511c879253888f1fde71127",
+      "kind": "own-words",
+      "url": "https://brennancenter.org/es/node/9607",
+      "date": "2021-09",
+      "date_precision": "month",
+      "passage": "Challenging the outcome of elections without real evidence must not become our new normal.",
+      "note": "Same statement on the review of the 2020 ballots of Maricopa County. Quoted by the Brennan Center.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.857Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260",
+          "sha256": "91502495d873591c0b6b35250c2eb256133bc228b384c63438fd83eb48601260"
+        }
+      }
+    },
+    {
+      "id": "11648a5a1130141b41d475e40e37c28a5dc1e831cf9ad1479550391c9a45deb4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74727",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2269-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2269 (2021): Insurance; preexisting conditions; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, and require plans to cover basic benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae4907757f9915133e29782b51cd8419fa64dccb1315878cb2e861d295f03c74",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75461",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1425-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1425 (2021): Antidiscrimination; housing; employment; public accommodations",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "705456e8e36012366efc9d59285c8a58f865aa9072cb350f8b7b579819da66bd",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71859",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2546-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2546 (2019): Antidiscrimination; employment; housing; public accommodations.",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -113,6 +325,136 @@
       ],
       "found": 0,
       "at": "2026-11-11T04:04:41.710Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Aaron Lieberman\" Arizona state senator campaign website issues abortion life reproductive rights; \"Aaron Lieberman\" Arizona state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Aaron Lieberman\" Arizona state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 2 pages listed, 2 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 9 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Aaron Lieberman\" Arizona state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Aaron Lieberman\" Arizona state senate official campaign website issues priorities",
+        "search: \"Aaron Lieberman\" Arizona state senate candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Aaron Lieberman\" Arizona state senate \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://aaron4az.com/",
+        "https://www.aaron4az.com/about-aaron",
+        "https://humanevotersaz.org/wp-content/uploads/2018/10/Lieberman.pdf",
+        "https://humanevotersaz.org/2018-legislative-candidate-questionnaire-responses/",
+        "https://ballotpedia.org/Aaron_Lieberman",
+        "https://bluevoterguide.org/AZ/candidate_Aaron_Lieberman/302147",
+        "https://goodparty.org/candidate/aaron-lieberman/arizona-state-senate-district-4",
+        "https://www.newpolitics.org/candidates/aaron-lieberman",
+        "https://www.azvoterguide.com/candidate/lieberman-aaron/",
+        "https://www.aaron4az.com/",
+        "https://www.aaron4az.com/press"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.857Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Aaron Lieberman\" Arizona state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/49312/race/9823/election/794 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.207Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.129Z",
       "by": "source-collector"
     }
   ]

@@ -1,0 +1,78 @@
+{
+  "politician_id": "f1907eef-b4b7-46bd-aeb3-c41edb51fa06",
+  "findings": [
+    {
+      "id": "2ef7edaf76ce2a82f6d4f8ffd8e880bfcf5f97bd0d4495df1f9e927c823daa3f",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140522",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "passage": "Increasing protections for library and course materials increases the opportunities for all students. At David Douglas School District, we already have policies in place mirroring the language in this bill for that reason.",
+      "note": "Althea Ender, written testimony in support of SB 1098 (bars removing school library or course materials on discriminatory grounds). She says she speaks for herself, not the board. Source type: other.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:13.383Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-t-ender1.txt",
+          "sha256": "ab55660542b608754ba5bc1b2ee50697a9fdd8b737c96030fee18f7a54901b1a"
+        }
+      }
+    },
+    {
+      "id": "e28a8d7578005214cb66bea50090e1c9cbee36b8e9b51eb6f7b2bec4e45e41b3",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140522",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "passage": "When government bodies entertain race and gender-based content challenges it sends a message to students that the histories and perspectives of racialized and stereotyped groups are not valid and are open for attack.",
+      "note": "Althea Ender, written testimony in support of SB 1098 (bars removing school library or course materials on discriminatory grounds). She says she speaks for herself, not the board. Source type: other.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:13.383Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-t-ender1.txt",
+          "sha256": "ab55660542b608754ba5bc1b2ee50697a9fdd8b737c96030fee18f7a54901b1a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140522",
+        "search: county voters' pamphlets May 2021, 2023, 2025 (keyword search: librar, book, ban, censor, curriculum, parent)",
+        "search: web searches for candidate questionnaires and board members on library books",
+        "search: \"David Douglas OR Parkrose OR Reynolds OR Centennial school board candidates 2025 library books challenge\"",
+        "search: Multnomah County voters pamphlet May 2023 and May 2025 (keyword search)",
+        "search: Oregon Legislature testimony lists for SB 1583 (2024) and SB 1098 (2025), matched against roster names"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:31:21.878Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

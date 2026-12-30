@@ -147,6 +147,197 @@
         "fetched_at": "2026-11-21T17:07:27.176Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "88e01bbeaf48018c743122ff1a5871dacd4b103547503828a6c9af1490efac5d",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/oregon-vote-whether-send-gop-093020306.html",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "He had \"no comment\" in May 2021 when asked who he believed won the election.",
+      "note": "Alek Skarlatos, reply to a question and statement to HuffPost. Direct statement on who won in 2020",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2419e4d93b2cdbaeee6974ef328587b2c82d0c0d170d143fde37ceba04c0b53f",
+          "sha256": "2419e4d93b2cdbaeee6974ef328587b2c82d0c0d170d143fde37ceba04c0b53f"
+        }
+      }
+    },
+    {
+      "id": "8fe257277a7a6d7d35498c4376496111b6fde6a6fc9ae3dcc31819978a775ced",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/oregon-vote-whether-send-gop-093020306.html",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "\"Let me be clear: Joe Biden won the 2020 election,\" Skarlatos said in a statement. \"And like Barack Obama, if he offered me a meeting in the Oval Office, I would accept that invitation to discuss solutions to help our country.\"\"I also oppose all violent protests,\" he added, \"including Black Lives Matter and January 6th.\"",
+      "note": "Alek Skarlatos, reply to a question and statement to HuffPost. Direct statement on who won in 2020",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2419e4d93b2cdbaeee6974ef328587b2c82d0c0d170d143fde37ceba04c0b53f",
+          "sha256": "2419e4d93b2cdbaeee6974ef328587b2c82d0c0d170d143fde37ceba04c0b53f"
+        }
+      }
+    },
+    {
+      "id": "46d075b112e38297bdc783de4b33f430fa52d63d4c9f5ac5456c94c9a29c5b9b",
+      "kind": "own-words",
+      "url": "https://oregoncatalyst.com/?p=85380",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "An Executive Order requiring all states to implement voter ID and citizenship verification",
+      "note": "Voter ID and citizenship verification, no kind of proof named The page prints the text of a letter to the President and names this person among the seven state representatives who signed it.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/255e90a59e80bda2383b03e274b05fcd6697580ebf02ef881b800ed4cebae485",
+          "sha256": "255e90a59e80bda2383b03e274b05fcd6697580ebf02ef881b800ed4cebae485"
+        }
+      }
+    },
+    {
+      "id": "eb56431398c5989497e2e12d032e5d844ddc92e417a87525d0bf1630bd503a06",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3248",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3248-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3248-2025 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3248-2025/OR-HB-3248-2025.introduced.txt",
+          "sha256": "cf8df919ad798cdfc4f7a14eaf02795a9c04b09a3a190bd49174c8d478908189"
+        }
+      }
+    },
+    {
+      "id": "838a88e6b800f8ebe4151709b18049131ca4a89699edd4e34171dcd26fbfd1c2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4087",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4087-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4087-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e9620c489fc652d863b7a27c075b0119c5251634c5c03ab2f28c4f4c6de269a3",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2586",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Oregon House Bill 2586 (2025), a bill to let asylum seekers who have not lived in another state avoid the higher tuition that public universities charge nonresidents",
+      "note": "ACT: voted No in the House on Oregon House Bill 2586 (2025), passed 36 to 18. The text (https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2586/Enrolled): \"A student who is a refugee, asylum seeker or special immigrant visa holder and who has not previously established residence in any state or territory of the United States or the District of Columbia other than Oregon shall qualify for exemption from nonresident tuition\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf0f41602de5d26500d718cd9f823acf3fe4e0bbe9c90cc5cfb2cd80c4a3645a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "nay",
+      "motion": "Carried by Nelson. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR House, Carried by Nelson. Passed., 2025-06-09: nay (tally 34–21); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "62b11ca23ba64f164651d58054dfe5e6c27480b0d0c391eb18cc4c7e6bb08c6a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2010",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2025",
+      "act": "nay",
+      "motion": "Third reading. Carried by Pham H. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Pham H. Passed., 2025-02-27: nay (tally 40–15).",
+      "subjects": [
+        "extend state charges on health plans and hospitals, and a fund paying part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -176,6 +367,160 @@
       "found": 4,
       "at": "2026-11-21T17:07:27.176Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://news.yahoo.com/oregon-vote-whether-send-gop-093020306.html"
+      ],
+      "found": 2,
+      "at": "2026-12-23T21:25:15.929Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Oregon Vote411 voter guide candidate legislature voter ID question",
+        "search: Oregon legislator voter ID photo ID polls statement Republican",
+        "search: Oregon SAVE Act proof of citizenship legislators statement",
+        "search: Oregon voter ID initiative petition Kevin Mannix Christine Drazan",
+        "search: Oregon mail ballot signature verification ID number legislators Senate Republicans",
+        "search: Oregon candidate questionnaire election integrity voter ID state representative 2024",
+        "search: Oregon Capital Chronicle voter ID bill hearing lawmakers",
+        "search: OPB voter ID Oregon lawmakers say",
+        "search: Oregon DMV motor voter noncitizens registered legislators response proof of citizenship",
+        "search: Oregon Republican caucus newsletter voter ID election integrity",
+        "search: Oregon congressional candidate Alek Skarlatos voter ID",
+        "search: Oregon governor debate 2026 voter ID Drazan Kotek",
+        "search: Oregon lawmakers raise alarms SAVE Act mail-in ballots registration KLCC",
+        "search: Oregon House Bill 3872 2025 in-person voting government ID Drazan",
+        "search: Oregon Senate Bill 210 end vote by mail David Brock Smith testimony voter ID",
+        "search: Oregon Catalyst lawmakers urge Trump action voter ID letter signers",
+        "search: Oregon officials clash voter registration reforms SAVE Act debate KATU",
+        "search: particularly horrendous Oregon leaders slam SAVE Act",
+        "search: Oregon motor voter legislature 2026 session bill citizenship verification",
+        "search: Oregon Republican lawmakers call for voter roll audit motor voter error",
+        "search: oregoncatalyst.com Oregon Lawmakers urge Trump action on Voter ID",
+        "search: Oregon 2024 voters pamphlet candidate statement state representative voter ID election integrity",
+        "search: Oregon Senate Republicans press release voter ID proof of citizenship Bonham Thatcher Linthicum",
+        "search: Oregon legislators voter ID bill hearing testimony Republican Democrat",
+        "search: Oregon Initiative Petition voter ID IP 2026 ballot measure legislators say",
+        "search: Oregon Capital Chronicle voter ID Republicans Drazan Bonham Mannix",
+        "search: Oregon SAVE Act proof of citizenship legislators statement Oregon Senate Republicans",
+        "search: Oregon Legislature voter ID bill House Rules Committee Senate Rules testimony olis",
+        "search: Oregon vote by mail signature verification ID number bill Skarlatos Reschke Breese-Iverson voter ID",
+        "search: Oregon Senate floor debate voter ID bill Thatcher Linthicum Girod Hayden",
+        "search: Oregon Democrats Fahey Prozanski Lieber elections bill proof of citizenship voter ID quote",
+        "search: Oregon Journal Senate House voter identification bill SB HB 2025 session",
+        "search: Oregon Republican caucus press release voter ID",
+        "search: Oregon OPB voter ID ballot measure signatures Republicans lawmakers",
+        "search: Oregon lawmakers voter ID Trump executive order mail ballots respond",
+        "search: Oregon SB 210 Brock Smith end vote by mail voter ID Senate Rules hearing lawmakers quoted",
+        "search: Oregon lawmakers rally to defend voting by mail Trump",
+        "search: Oregon HB 3470 Drazan citizenship verification automatic voter registration hearing",
+        "search: Oregon 1,600 noncitizens registered motor voter legislators hearing proof of citizenship",
+        "search: Oregon 2026 session voter ID bill SB 1508 SB 1592 elections Rules committee",
+        "search: Oregon legislators SAVE Act proof of citizenship vote statement Republican Oregon",
+        "search: Oregon voter ID initiative legislators Republican caucus press release",
+        "search: Oregon Rep. Christine Drazan voter ID op-ed",
+        "search: Oregon Senate Republicans voter ID photo ID bill Linthicum Hayden Thatcher",
+        "search: Oregon vote by mail signature verification ID number legislators letter Secretary of State Read",
+        "search: Oregon Democrats oppose SAVE America Act statement Wyden Merkley Bynum Dexter Hoyle Salinas",
+        "search: Oregon DMV motor voter noncitizens registered legislators Republicans call for proof of citizenship",
+        "search: Oregon Trump executive order elections proof of citizenship lawsuit Rayfield legislators",
+        "search: Oregon voter ID ballot measure 2026 initiative petition Mannix OR Reschke OR Breese-Iverson",
+        "search: Oregon House Republicans newsletter election integrity voter ID Diehl Boice Helfrich Wright",
+        "search: Oregon legislator quoted voter ID Salem hearing testimony Senate Rules committee",
+        "search: Oregon Capital Chronicle voter ID legislators say",
+        "search: Oregon Republicans ask governor Kotek protect voter rolls letter signed legislators Drazan Anderson",
+        "search: Oregon Senate Republicans Brock Smith Linthicum end vote by mail SB 210 voter ID in person press release",
+        "search: Oregon legislators Democrats respond Republican letter Trump voter ID Motor Voter Fahey Lieber Golden",
+        "search: oregonlegislature.gov houserepublicans voter ID citizenship automatic voter registration press release",
+        "search: Oregon Republican candidate legislature voter ID campaign photo ID voter guide 2026",
+        "search: SB 1075 Oregon proof of citizenship register to vote chief sponsors Senators",
+        "https://oregoncatalyst.com/?p=85380",
+        "https://katu.com/news/politics/oregon-house-republicans-urge-trump-voter-id-executive-order-elections-politics-president-integrity-disenfranchise",
+        "https://komonews.com/news/nation-world/oregon-republicans-urge-trump-to-mandate-voter-id-citizenship-checks",
+        "https://oregonvotes.gov/voters-guide/english/alekskarlatos.html",
+        "https://www.opb.org/article/2025/02/05/after-registration-errors-republicans-take-on-oregon-motor-voter-law/",
+        "https://olis.oregonlegislature.gov/liz/2025R1/Committees/HRULES/2025-03-12-08-00/HB3470/PUB",
+        "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3470",
+        "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2442",
+        "https://katu.com/news/local/oregon-officials-clash-over-voter-registration-reforms-amid-save-act-debate"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alek Skarlatos\" Oregon state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alek Skarlatos\" Oregon state representative oil gas drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/51750/race/2201/election/861"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alek Skarlatos\" Oregon state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/51750/race/2201/election/769 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51750/race/2201/election/699 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/51750/race/2201/election/861 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

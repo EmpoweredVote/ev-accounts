@@ -1,0 +1,54 @@
+{
+  "politician_id": "26dcd6b0-dc3a-55e5-a360-7bc26a56ce67",
+  "findings": [
+    {
+      "id": "2caf72b064bbcedf36838e298c4161b1431b7726ffb2fabf62ef94f87d91a14c",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1pt6XMHv8di6KY6aVlFQO4j0Bm-019WsBvJg94tpushk/export?format=txt",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Shipley says that he will “support a balanced, common-sense approach to library content”",
+      "note": "2026 candidate position on library content. Source type: voter guide. Date approximate (2026 campaign).",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:24:00.663Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guide26doc.txt",
+          "sha256": "06f4bad6a05d76b1f5318c86d223ecd9951a34833766aacb9650180dabe8f1e6"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://docs.google.com/document/d/1pt6XMHv8di6KY6aVlFQO4j0Bm-019WsBvJg94tpushk/export?format=txt",
+        "search: Katy ISD July 31 2023 EFB (LOCAL) minutes",
+        "search: Katy ISD EFB(LOCAL) policy text",
+        "search: Katy ISD July 31 2023 trustee vote",
+        "search: Katy ISD trustees 2025 2026 library books vote SB 13",
+        "search: Katy ISD board 2025 2026 trustee library books said vote policy",
+        "search: Katy ISD March 2026 library titles pulled for review",
+        "search: Katy ISD trustee Taylor OR Davidson OR Shipley OR Cross library books 2026"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:28:59.321Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

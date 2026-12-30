@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:12:04.354Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6d53fe6ee0642e49f1a9d832f6596f083785dd2c677d67fb171688e5ca16273c",
+          "sha256": "6d53fe6ee0642e49f1a9d832f6596f083785dd2c677d67fb171688e5ca16273c"
+        }
       }
     },
     {
@@ -41,7 +45,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:12:04.354Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6d53fe6ee0642e49f1a9d832f6596f083785dd2c677d67fb171688e5ca16273c",
+          "sha256": "6d53fe6ee0642e49f1a9d832f6596f083785dd2c677d67fb171688e5ca16273c"
+        }
       }
     },
     {
@@ -62,7 +70,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:12:04.354Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/81f548234d9482a5f55f30b09f15aa26ce8eb1dd1cd727fab1fa0b7d9f3bea70",
+          "sha256": "81f548234d9482a5f55f30b09f15aa26ce8eb1dd1cd727fab1fa0b7d9f3bea70"
+        }
       }
     },
     {
@@ -84,7 +96,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T22:12:04.354Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3f1a73e069ca9293a3a72c057b340b6981f23c0f95e50e3e60dd3d4d6592ae5b",
+          "sha256": "3f1a73e069ca9293a3a72c057b340b6981f23c0f95e50e3e60dd3d4d6592ae5b"
+        }
       }
     },
     {
@@ -483,7 +499,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:54:12.458Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eaf127e8ba9ecf8106c398d46394a09517028ef2f95e08621d9b11cbfd948790",
+          "sha256": "eaf127e8ba9ecf8106c398d46394a09517028ef2f95e08621d9b11cbfd948790"
+        }
       }
     },
     {
@@ -503,7 +523,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:54:12.458Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eaf127e8ba9ecf8106c398d46394a09517028ef2f95e08621d9b11cbfd948790",
+          "sha256": "eaf127e8ba9ecf8106c398d46394a09517028ef2f95e08621d9b11cbfd948790"
+        }
       }
     },
     {
@@ -524,6 +548,898 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T23:54:12.458Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c805c38736c99a78d59ab45fce0f58b39f2eaabff1124c6d5e7332903dceba3",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1277",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-1277-2022",
+      "act": "nay",
+      "motion": "Floor: SB 1277 PN 1832, Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "PA Senate, Floor: SB 1277 PN 1832, Final Passage, 2022-06-29: nay (tally 30–20); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. 1832); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-1277-2022.txt",
+          "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
+        }
+      }
+    },
+    {
+      "id": "1accd3b21957868b829a765444efab608b99aa5f72b6367e727f11f52ac15550",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163603/20201211152108731_Senate%20D%20Caucus%20Amicus%2012.11.20%20final_Texas%20v.%20Pennsylvania%20et%20al.pdf",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "Now, at the last possible moment, comes the State of Texas with a claim that outstrips the usual and customary false bravado of that state—to wit—undoing the lawful election and certification of the vote of four states of this Union— Pennsylvania, Georgia, Michigan and Wisconsin.",
+      "act": "signed",
+      "motion": "Signed: Motion and Amicus Brief of Members of the Caucus of the Senate of Pennsylvania in Support of Defendants",
+      "note": "Signed paper, dated 2020-12-11; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.248Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e53732dc69ef8b3e57715e244ac3fc6bd6c2ba835864cdd8e4667ffe9f119af4",
+          "sha256": "e53732dc69ef8b3e57715e244ac3fc6bd6c2ba835864cdd8e4667ffe9f119af4"
+        }
+      }
+    },
+    {
+      "id": "565eb5db071f18deedde1c036384e4a9dab62b44a07f790e3606fed943f84714",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=3",
+      "date": "2017-02-08",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-3-2017",
+      "act": "nay",
+      "motion": "Senate Floor: SB 3 PN 283, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 3 PN 283, FINAL PASSAGE, 2017-02-08: nay (tally 32–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-3-2017.txt",
+          "sha256": "a8e8a9c5d9e3ef6da3b16da42dae8b523026f1d9e301ee33afe28d5db568d167"
+        }
+      }
+    },
+    {
+      "id": "328c6366101ce2ac67f12a0c5809fa969a12520137d49723dcf514209946a8dd",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-11-20",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "nay",
+      "motion": "Senate Floor: HB 321 PN 1404, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA Senate, Senate Floor: HB 321 PN 1404, FINAL PASSAGE, 2019-11-20: nay (tally 27–22); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f311cfad9a83d12e74b1ea3aaf15ba4dc0cc64246f24ff642bb2f986c188bd45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb837",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-837-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-837-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-SB-837-2025/PA-SB-837-2025.introduced.txt",
+          "sha256": "d772bc87784ec8d956ef61daac3cfb4e95d9241822f6e7bf654d0bbdd7c38f6e"
+        }
+      }
+    },
+    {
+      "id": "6d6e8369b13e75531848166b7acbe48f6fad9f5f3313dd971986ea51ac36c98c",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=S&type=B&bn=279",
+      "date": "2015-02-18",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-279-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 279 PN 444, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 279 PN 444, FINAL PASSAGE, 2015-02-18: yea (tally 48–0); census gate: near-unanimous.",
+      "subjects": [
+        "cancels the 2016 well-site standards for conventional oil and gas wells",
+        "council must plan to increase Pennsylvania grade crude oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:57:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-279-2015.amended.txt",
+          "sha256": "fe9b72c1fc1b3c0e2392af0280c54bba630247004403147239652587523d3300"
+        }
+      }
+    },
+    {
+      "id": "1c4f861f1a2b5129b9045f9914cb4e5c536d89a5fd82485961758a59a6b06735",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=S&type=B&bn=279",
+      "date": "2016-06-15",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-279-2015",
+      "act": "nay",
+      "motion": "Senate Floor: SB 279 PN 1903, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 279 PN 1903, CONCUR IN HOUSE AMENDMENTS, 2016-06-15: nay (tally 37–12); census gate: none.",
+      "subjects": [
+        "cancels the 2016 well-site standards for conventional oil and gas wells",
+        "council must plan to increase Pennsylvania grade crude oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:57:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-279-2015.amended.txt",
+          "sha256": "fe9b72c1fc1b3c0e2392af0280c54bba630247004403147239652587523d3300"
+        }
+      }
+    },
+    {
+      "id": "8b553e47474b5abb949d67e55d2aaf7978c150aada319bd5c72200ce5e991830",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=624",
+      "date": "2017-06-06",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-624-2017",
+      "act": "nay",
+      "motion": "Senate Floor: SB 624 PN 697, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 624 PN 697, FINAL PASSAGE, 2017-06-06: nay (tally 32–17); census gate: none.",
+      "subjects": [
+        "stops planned subsidence from counting as presumptive evidence of potential pollution for coal mines with approved mitigation plans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:10:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-624-2017.amended.txt",
+          "sha256": "8f42595babecdd65334e622e01309d8d9079658128afcb76d87759f1bef374fb"
+        }
+      }
+    },
+    {
+      "id": "8ba003774f135528e51cb7044f149515d2a9f7ba6206396112f2e8ddb2ad9718",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=624",
+      "date": "2017-07-10",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-624-2017",
+      "act": "nay",
+      "motion": "Senate Floor: SB 624 PN 1000, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 624 PN 1000, CONCUR IN HOUSE AMENDMENTS, 2017-07-10: nay (tally 28–21); census gate: none.",
+      "subjects": [
+        "stops planned subsidence from counting as presumptive evidence of potential pollution for coal mines with approved mitigation plans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:10:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-624-2017.amended.txt",
+          "sha256": "8f42595babecdd65334e622e01309d8d9079658128afcb76d87759f1bef374fb"
+        }
+      }
+    },
+    {
+      "id": "7dd3cae53232f9caf12e2efe5ac0acceaf5801e4dbbc0832bbc2b1410349906f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1557",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1557-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 1557 PN 2193, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: HB 1557 PN 2193, FINAL PASSAGE, 2019-09-25: yea (tally 46–3); census gate: near-unanimous.",
+      "subjects": [
+        "removes the one-year cap on extensions that delay covering idle coal refuse areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1557-2019.introduced.txt",
+          "sha256": "4d696b8fc597f7d9174cf1098935f9885ae410ddf749f7e18efa9b174e7c9a59"
+        }
+      }
+    },
+    {
+      "id": "ecd4f79a47e80d253fcd6f097372d56035eb0761e50f5212676ef6132756d400",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1191, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1191, FINAL PASSAGE, 2019-09-25: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b0e419ac6e558ae191e0ad6d8ea0ea8c2571c2965f38f943a4f7b77d55b416e7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS, 2019-10-29: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b6eafee1adebedbcd00f260fb42cfb9c7486aba43a5a26ed29231901cb18ebcf",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2019-10-21",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "Senate Floor: SB 790 PN 1051, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1051, FINAL PASSAGE, 2019-10-21: nay (tally 26–23); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "2f064b39ef763a0e6bd63cbbcd94a1da819e8dc22eb390505967bbbad62083ea",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS, 2020-11-17: nay (tally 29–19); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "a984a68859fb335e149aa3f414f46fac51ef6c6eea4311431dee4dd9ab328e12",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=S&type=B&bn=1359",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1359-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1359-2013 (LegiScan sponsor list): Further providing for well permits, for well location restrictions, for protection of water supplies, for notification to public drinking water systems, for well reporting requirements, for hydraulic fracturing chemical disclosure, for bonding and for penalties; providing for local ordinances and moratorium; repealing provisions relating to local ordinances relating to oil and gas operations; further providing for declaration of policy and for prohibition; and providing for a natural gas severance tax..",
+      "subjects": [
+        "Changes well location restrictions, apparently to tighten them, though the operative text is not shown",
+        "Adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:53:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1359-2013.introduced.txt",
+          "sha256": "c60d03ad70261c7809c5b97371e8265a2a60809e2ccd08bf630f8afcc6f52f16"
+        }
+      }
+    },
+    {
+      "id": "bedb8858164361feb542d2595500fd60f021284ec6db5d54eaf73afd229a94f8",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=S&type=B&bn=540",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-540-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-540-2013 (LegiScan sponsor list): Providing for a moratorium on leasing State forest lands for the purposes of natural gas exploration, drilling or production; imposing duties on the Department of Conservation and Natural Resources; and providing for report contents and for Legislative Budget and Finance Committee study..",
+      "subjects": [
+        "Three-year pause on new natural gas leases in State forests, paired with an impact review",
+        "After the pause, leasing is allowed only if the department finds the forest can be sustained"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-540-2013.introduced.txt",
+          "sha256": "023de0e54db01f133b4e54d6c494ae7f1cbd47bc1151481966a1b09ed609d102"
+        }
+      }
+    },
+    {
+      "id": "a4a74b37c2f2f9ee43da0ffafbf61cd6c084e28bb7d00e7323dbba23bda0f50b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=650",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-650-2021 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-650-2021.introduced.txt",
+          "sha256": "de4840dfe4fbc5b28370a629e2da39df02d1c2727cc745061ee866a48a45d068"
+        }
+      }
+    },
+    {
+      "id": "ab2a0cc8c4a78c8455de96a4c10086b32e980a0000cb2fd113bd0dcbc8a67e3e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=581",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-581-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-581-2023 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-581-2023.introduced.txt",
+          "sha256": "d129d41ccd9a49adf399b4870a2c1c3d8f7849d962672a58198c918d1fd4fe12"
+        }
+      }
+    },
+    {
+      "id": "0b264fdf519e1df6fc256ac85003a83364758f8bb0091a0fe34d384c7df105d8",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb1083",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1083-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1083-2025 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:51:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1083-2025.introduced.txt",
+          "sha256": "f0c6d65375430ec81bee7e65a808e203ea522b0fefbab8aee922a4f3aae017bc"
+        }
+      }
+    },
+    {
+      "id": "de7d2e3bab778fdfde8c4abf374a8775547d656b45e25ce57a39f5059a3a454d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb1000",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1000-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1000-2017 (LegiScan sponsor list): Providing for volumetric severance tax and for multi-well permitting; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas from unconventional wells",
+        "one permit for several wells on a site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 16)",
+        "fetched_at": "2026-12-27T02:32:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-16/pa-tax/texts/PA-SB-1000-2017.introduced.txt",
+          "sha256": "f3ea0ad90d030df9f2d2f8988e1e8a3d96f04030f8230ff8e319d2087bd8f609"
+        }
+      }
+    },
+    {
+      "id": "4b788875537bbbdf756123d35d2529df42086fda258d035a453f6f9566ed8db3",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/sb1276",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1276-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-1276-2017 (LegiScan sponsor list): Providing for education reinvestment, for severance tax, for public school building renovation and rehabilitation, for public school building renovation and rehabilitation bonds, for public school building renovation and rehabilitation grant program and for comprehensive public school safety program; and making a related repeal..",
+      "subjects": [
+        "adds a severance tax on natural gas",
+        "school building bonds and grants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 16)",
+        "fetched_at": "2026-12-27T02:32:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/recode-16/pa-tax/texts/PA-SB-1276-2017.introduced.txt",
+          "sha256": "787d7011184b04ae2b6078dddc87a63fd224f253e8927758701264c7f6dd391a"
+        }
+      }
+    },
+    {
+      "id": "72786737d061d10850e2a47dde3b70131c735c4b4509beefa08af485e54c9e7c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2017/0/SR0405/PN1921",
+      "date": "2018-06-22",
+      "date_precision": "day",
+      "passage": "urge Congress to enact Federal legislation pending in the United […] States Senate to prevent the separation of children from their parents at the border and keep immigrant families together",
+      "act": "sponsor",
+      "motion": "Pennsylvania Senate Resolution 405 (2018), which urged Congress \"to prevent the separation of children from their parents at the border\"",
+      "note": "ACT: sponsor of Pennsylvania Senate Resolution 405 (2018), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e0348b608098d4764b9f64b52ccc852dbd855059fead8b94bbcf944fa1ca232",
+      "kind": "own-words",
+      "url": "https://www.senatorhughes.com/tag/marcellus-shale-tax/",
+      "date": "2014-03-27",
+      "date_precision": "day",
+      "passage": "At a news conference today, Senator Hughes announced his support for new legislation that would impose a severance tax on natural gas drilling in the Marcellus Shale region of Pennsylvania at a 5 percent rate.",
+      "note": "Their Senate office site, news release on a severance tax on Marcellus Shale gas drilling, as state senator.",
+      "subjects": [
+        "severance tax",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/162f4ee4ccca1a7bb863d502a8695907f8260e57ebe2e5faeca158967246dad1",
+          "sha256": "162f4ee4ccca1a7bb863d502a8695907f8260e57ebe2e5faeca158967246dad1"
+        }
+      }
+    },
+    {
+      "id": "ab4bda7e7726278819d644097ceaa07148417419f84cfbb7b8e05d537d7b4e80",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb910",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-910-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-910-2025 (LegiScan sponsor list): Providing for natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees..",
+      "subjects": [
+        "adds a severance tax on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 34)",
+        "fetched_at": "2026-12-27T12:56:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step34/texts/PA-SB-910-2025.introduced.txt",
+          "sha256": "34d34f6c7f65bdbad836d068fa5cc1258afdcbb919f001eafd19cf07acb314cf"
+        }
+      }
+    },
+    {
+      "id": "594a51f586fbe9f97a70eb81c62ab1ca6bc589c987d9a33ab769352b3a6977d0",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/sb321",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-321-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 321 (2013): In health and accident insurance, providing for pregnancy as a preexisting condition and for coverage for maternity care; and, in health care insurance individu",
+      "subjects": [
+        "bar health insurers from excluding pregnancy as a preexisting condition and require their policies to cover maternity care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66c8e095d65bbbd92fe6bf5ae58358e72b90ef94ae1eb0b04bca89dadb07b38b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-02-23",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "nay",
+      "motion": "Senate Floor: SB 293 PN 304, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 304, FINAL PASSAGE, 2015-02-23: nay (tally 30–19).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b701e62c6860cb9af00c839f78ec208594fbd6bea723d2fae115c8329fec564",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/sb293",
+      "date": "2015-06-09",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-293-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 293 PN 988, CONCUR IN HOUSE AMENDMENTS, 2015-06-09: yea (tally 49–0).",
+      "subjects": [
+        "require people and groups who help others use the health insurance marketplace to register with the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3688d59948cc0e5fa81d1868bb4ef7f36d92ab7451ef78558838d2be1ab3fdc",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb51",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-51-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 51 (2025): Providing for individual and group health care insurance coverage protections and for core health benefits; imposing penalties; and providing for applicability ",
+      "subjects": [
+        "require health plans for individuals and groups to cover basic benefits such as hospital care, maternity care and prescription drugs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e03dbd7503450be40001d8d3f2cbab38718a1ebc4b5ea7676802a5efe798485a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb150",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-150-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 150 (2025): Further providing for title of the act, for findings and declaration of policy, for right to freedom from discrimination in employment, housing and public accom",
+      "subjects": [
+        "a bill to ban discrimination in Pennsylvania based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6274115ee499c7c1e158ae155d35c87ffc45279a4dc0b8261442d95c9e44670b",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/sb719",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-719-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 719 (2013): Further providing for definitions; providing for same-sex marriages; and making a repeal.",
+      "subjects": [
+        "a bill to let same-sex couples marry in Pennsylvania"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32cf94bb0907015c2b5088583f0c7e375954833e93ecb30aeb8ab297e5639216",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=800",
+      "date": "2019-06-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-800-2019",
+      "act": "nay",
+      "motion": "Floor: HB 800 PN 1676, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: HB 800 PN 1676, FINAL PASSAGE, 2019-06-11: nay (tally 28–21).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, and raise the family income limit for them from $85"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "269703643c4f281c86de4fce25d50a5ce110ca5b608fd34118d406bb78abfe15",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=1216",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1216-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1216 (2020): In preliminary provisions, further providing for Keystone Exams and graduation requirements, for special provisions applicable to the Keystone Exams, graduation It passed the Senate 50 to 0.",
+      "subjects": [
+        "change the state's high school tests and graduation rules, along with other school laws"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9f94df0d5181160d47f8b4da4bdc9eadf0881e71db7cf75d4dd92e1c59a5407f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=931",
+      "date": "2021-12-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-931-2021",
+      "act": "yea",
+      "motion": "Floor: SB 931 PN 1196, Final Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: SB 931 PN 1196, Final Passage, 2021-12-14: yea (tally 41–8).",
+      "subjects": [
+        "stop counting pandemic aid as income for private school scholarships paid by donors who receive a state tax credit, which are for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9d4e74098eb3059fcea0aaef93b256914f5dd6b327912a809c9a08d32b26c45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb479",
+      "date": "2023-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-479-2023",
+      "act": "nay",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, FINAL PASSAGE, 2023-06-29: nay (tally 29–21).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school and whose family earn"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -603,6 +1519,77 @@
       "found": 6,
       "at": "2026-10-30T23:54:12.458Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.248Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vincent Hughes\" Pennsylvania state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Vincent Hughes\" Pennsylvania state senator oil gas coal drilling energy production: finished",
+        "3 pages listed, 1 opened, 2 would not open",
+        "blocked: https://app.legiplex.com/profile/vincent-hughes-13881/legislation?page=9",
+        "blocked: https://marcelluscoalition.org/?p=19278"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vincent Hughes\" Pennsylvania state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

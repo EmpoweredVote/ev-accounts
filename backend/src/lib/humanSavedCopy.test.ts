@@ -38,3 +38,15 @@ describe('a saved copy is never machine verification', () => {
     expect(entry.snippets[0].matched_span).toBeUndefined();
   });
 });
+
+describe('a hand-opened old source on the review row', () => {
+  it('is recorded with its date and hash, and carries nothing approval could publish', async () => {
+    const row = (await verify()).needsReResearch[0];
+    const base = { row, politicianId: 'p', topicId: 't', batchId: 'b', threshold: 1, reResearchAttempted: false };
+    const plain = buildReviewRowForInsert(base);
+    const marked = buildReviewRowForInsert({ ...base, handOpened: [{ url: 'https://old.example/x', opened_on: '2026-12-23', sha256: 'h' }] });
+    expect((marked.evidence as any[]).at(-1)).toEqual({ url: 'https://old.example/x', hand_opened: { opened_on: '2026-12-23', sha256: 'h' }, snippets: [] });
+    expect((marked.evidence as any[]).slice(0, -1)).toEqual(plain.evidence);
+    expect(marked.verified_source_count).toBe(plain.verified_source_count);
+  });
+});

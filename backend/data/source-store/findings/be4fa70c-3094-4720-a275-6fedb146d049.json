@@ -146,7 +146,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T17:55:47.616Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/aa6a013b0e93c20a9b7c3f6bb7797da20b2550ed66cc9e9754db7391a4c6bae8",
+          "sha256": "aa6a013b0e93c20a9b7c3f6bb7797da20b2550ed66cc9e9754db7391a4c6bae8"
+        }
       }
     },
     {
@@ -168,6 +172,267 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-14T17:55:47.616Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "c5c692d83f9b6bb40cc3128e5c41dd47f00288889b1a6ce4e3abe212f735bd2d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/cgi-bin/web_bh10.exe?bill1=1192&session=118",
+      "date": "2009",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1192-2009",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1192-2009 (LegiScan sponsor list): A Concurrent Resolution Memorializing Congress To Enact Legislation Expanding The Outer Continental Shelf (ocs) Oil And Gas Leasing Program To Allow Exploration And Production Of Domestic Supplies Of Natural Gas Off The Coast Of South Carolina And To Allow South Carolina To Receive 37.5 Percent Of Funds Due To The United States From Ocs Natural Gas Leases To Be Expended By The State For Such Purposes The State May Determine..",
+      "subjects": [
+        "Urges Congress to expand offshore leasing to federal waters off South Carolina"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:48:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-1192-2009.adopted.txt",
+          "sha256": "f4a8e17d7fe0b391c3b4a53fd2d6bb1e86da0f01c13ffc0073f485bf155843be"
+        }
+      }
+    },
+    {
+      "id": "71ed1eb990cf840922e7cab276a75fb217bd923f93b5ca416e4eb7f030361268",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3114&session=121&summary=B",
+      "date": "2016-03-08",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3114-2016",
+      "act": "yea",
+      "motion": "Senate: To Adopt The Conference Report",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC Senate, Senate: To Adopt The Conference Report, 2016-03-08: yea (tally 36–9); census gate: none.",
+      "subjects": [
+        "gestational limit at 20 weeks post-fertilization"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f45ceef3e77947c3065581589f5d6358f90140471f3b8123f7537eab4fd75f3e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-03-08",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2012",
+      "act": "yea",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2012-03-08: yea (tally 38–1); census gate: near-unanimous.",
+      "subjects": [
+        "insurance coverage ban for abortion in exchange plans"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea56b2194fd1c858bbf46e19f909249155e3a3c42ec802bda76debd9a9fdc98c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0618&session=120&summary=B",
+      "date": "2013-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-S-618-2014",
+      "act": "yea",
+      "motion": "Senate: 2nd Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SC Senate, Senate: 2nd Reading, 2013-04-25: yea (tally 41–0); census gate: near-unanimous.",
+      "subjects": [
+        "public funding ban: state employee health plan"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e17083a01b1dfc2e31c862274f762c9648531b0a4f99bd4f8d96eeb75f9d8a70",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0783&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-S-783-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of SC-S-783-2025 (LegiScan sponsor list): South Carolina Prenatal Equal Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-S-783-2025/SC-S-783-2025.introduced.txt",
+          "sha256": "b741927454d93b105480540dd32baeedee4b0484de517aaa7059c471eb624333"
+        }
+      }
+    },
+    {
+      "id": "67e2b54817250430a3ac5db33d59607de24a0df35a29ddb6d94339be2589afbe",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0618&session=120&summary=B",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "SC-S-618-2014",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of SC-S-618-2014 (LegiScan sponsor list): Abortion.",
+      "subjects": [
+        "public funding ban: state employee health plan"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "300d8bb14635cf5dcb239b6bc88dbccb825e0f3515ffa42b6f9a1d8b29aee4e4",
+      "kind": "own-words",
+      "url": "https://www.scstatehouse.gov/amendments.php?KEY=34486",
+      "date": "2026-04-22",
+      "date_precision": "day",
+      "passage": "Amend the bill, as and if amended, Part IB, Section 117, GENERAL PROVISIONS, pages 555-556, proviso 117.129, by striking the proviso in its entirety.",
+      "note": "Senate amendment to H. 5126 in their name, labeled offshore oil, on South Carolina Legislature site, as state senator. Signed paper.",
+      "subjects": [
+        "offshore oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0d4d36e9cf6d7f5184df70a2d3c239bd3fe78fd47b917405a809005628074fcc",
+          "sha256": "0d4d36e9cf6d7f5184df70a2d3c239bd3fe78fd47b917405a809005628074fcc"
+        }
+      }
+    },
+    {
+      "id": "f3d356082e25951016c6eb0eff1cb9827c784de3fc545ae8601b06ab1075b961",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0508&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-S-508-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 508 (2011): Federal Patient Protection and Affordable Health Care Act",
+      "subjects": [
+        "bar state officials from enforcing the Affordable Care Act unless the U.S. Supreme Court finds it constitutional"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "124204063fa62f247846d25cf55e036625eb975a60b7b7fa7e31797b2e9db0b1",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=120&summary=B",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "SC-S-102-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 102 (2013): Freedom of Choice in Health Care Act",
+      "subjects": [
+        "declare the Affordable Care Act void in South Carolina and have lawmakers prevent its enforcement there"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4eab9ddf829f7e8e70d6a9d984f421b934c00d32551a9428ea42dca8ff12efe3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1164&session=120&summary=B",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1164-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 1164 (2014): ACA Anti-Commandeering Act; Navigator Background Check Act; Transparency in ACA Grants and Program Acts",
+      "subjects": [
+        "bar public officials from helping run a health insurance marketplace, bar expansion of Medicaid under the Affordable Care Act, and make mark"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7144d797a240a6686bd61fa980b37b4e0ecf19daa356b7f7a28e8488522e7a79",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0279&session=120&summary=B",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "SC-S-279-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 279 (2013): Income tax deduction for tuition",
+      "subjects": [
+        "let parents deduct part of the cost of private school tuition from their state taxable income, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -238,6 +503,66 @@
       "found": 2,
       "at": "2026-11-14T17:55:47.616Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lee Bright\" South Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Lee Bright Senator South Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 1 opened, 5 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:53:20.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lee Bright\" South Carolina state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lee Bright\" South Carolina state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 1 opened and read, 12 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/19685/race/22053/election/1220 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19685/race/21233/election/1175 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19685/race/23514/election/1337 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/19685/race/6907/election/599 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

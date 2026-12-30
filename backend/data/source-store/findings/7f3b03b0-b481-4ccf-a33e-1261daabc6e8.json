@@ -911,6 +911,426 @@
           "sha256": "536f00f29c569f2bf3f9968f5b207a4d88b38d35650fce4b857f868ce76cf5b9"
         }
       }
+    },
+    {
+      "id": "4370db5a568461b27f1f6a1cbac4ec808332a6d2eb2e5f61c46f3766000293b9",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/AB1116/id/1728796",
+      "date": "2026-10-19",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1116-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (28-10).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "140734ca5d2b023b80451947aee46eb26f57dc79c2080f169439a58a112a77d4",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez, 2026-08-25: nay (tally 29–10); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "015dcb8e9d9f47aeecd9b41fa70d8cab4fe3258e54f89fad207e49f87e4ea4fc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "nay",
+      "motion": "SB 245 Gonzalez Senate Third Reading By Akilah Weber",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 245 Gonzalez Senate Third Reading By Akilah Weber, 2022-03-17: nay (tally 52–17); census gate: none.",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f71d280bb464c3bb42e40df2b6559991d050c740a85ba27ed8ed29bbfcf9ebe2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "yea",
+      "motion": "SCA 10 Atkins Senate Third Reading By RENDON",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SCA 10 Atkins Senate Third Reading By RENDON, 2022-06-27: yea (tally 58–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c21f78f71832f6c511327d8f1735ab9d15ec1d9a1c8aa043d7a2d59e488850e2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2257",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2257-2021",
+      "act": "nay",
+      "motion": "AB 2257 Boerner Horvath Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 2257 Boerner Horvath Concurrence in Senate Amendments, 2022-08-25: nay (tally 56–14); census gate: none.",
+      "subjects": [
+        "Orders a cost study of voluntarily giving up producing offshore leases, with recommendations to advance the end of offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2257-2021.chaptered.txt",
+          "sha256": "e4860f0d4084ae011fda1b24816afab6f49674f63da48b85e62799ca04872b89"
+        }
+      }
+    },
+    {
+      "id": "9b99ee8cf28a2509fdd10d0163f508e37325270c71ce247fd8858bf530afcd6c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "nay",
+      "motion": "SB 1137 Gonzalez Senate Third Reading By BRYAN",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1137 Gonzalez Senate Third Reading By BRYAN, 2022-08-30: nay (tally 46–24); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "fcaf27c1c7e30aec0c3c5361608f3d701c52d436f5f3349446f47f3355307591",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "nay",
+      "motion": "SB 1314 Limón Senate Third Reading By Cristina Garcia",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1314 Limón Senate Third Reading By Cristina Garcia, 2022-08-30: nay (tally 47–23); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "c7b316fc8ed499143ea5611f7c320aeaac22f222def6012cd94c0f6754a88435",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1448",
+      "date": "2026-08-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1448-2025",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB1448 Hart et al. By Blakespear",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1448 Hart et al. By Blakespear, 2026-08-26: nay (tally 29–10); census gate: none.",
+      "subjects": [
+        "Bars state oil and gas leases in marine protected areas and national marine sanctuaries",
+        "Bars new state-water leases for infrastructure that supports newer federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1448-2025.chaptered.txt",
+          "sha256": "c38d6c267ffd381e7df1021e579592e6e0ad6d1903a7ab885411fb73ae9bed47"
+        }
+      }
+    },
+    {
+      "id": "4b2a31c671f7301e6a4223b7dd65aa3fe53ab9108d01be105851f2053242625a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "yea",
+      "motion": "Consent Calendar 2nd SB237 Grayson",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar 2nd SB237 Grayson, 2025-05-15: yea (tally 34–0); census gate: near-unanimous.",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "8d0f9c90f04ab42d622415db958c5a7dcfe680fd1df07e6ac5d31a2a99c9f899",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2026-04-23",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading SJR12 Laird et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SJR12 Laird et al, 2026-04-23: nay (tally 27–8); census gate: none.",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
+    },
+    {
+      "id": "26f50f449962167856f5ac71a2012b20615c4e13a1f779c0f0779ddc246756ac",
+      "kind": "own-words",
+      "url": "https://www.trnindivisible.org/blog/2021/9/12/eaq5ls39eqqufzylkoac5l8iub385a",
+      "date": "2021-09",
+      "date_precision": "month",
+      "passage": "recent elections have made it clear the need to protect California’s elections from interference",
+      "note": "From a letter to voters about an own bill on foreign money in campaigns, as quoted by a local group.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-24T10:29:53.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0da95121f75cfa687dcf579ff5a6861fe88a6eec58e40d6c80d3ca0a2ced6108",
+          "sha256": "0da95121f75cfa687dcf579ff5a6861fe88a6eec58e40d6c80d3ca0a2ced6108"
+        }
+      }
+    },
+    {
+      "id": "aa51c1c5aef5af934f8f5b8af5be060f057f59a23b799e9a9d0b9eb799257db1",
+      "kind": "own-words",
+      "url": "https://sr23.senate.ca.gov/content/sen-valladares-open-borders-sanctuary-city-laws-led-immigration-crisis",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "passage": "Sen Valladares: Open Borders & Sanctuary City Laws Led to Immigration Crisis",
+      "note": "Headline on her state Senate office site about her floor amendments to SJR 9",
+      "subjects": [
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/07c0612515879b8aceb5bf41f1953d71688167fc8e8cad52a017793fa8500a21",
+          "sha256": "07c0612515879b8aceb5bf41f1953d71688167fc8e8cad52a017793fa8500a21"
+        }
+      }
+    },
+    {
+      "id": "176545f79f3202c8b08ccb6d5afd1977637c595a1422da8bf42dc66ec53611aa",
+      "kind": "own-words",
+      "url": "https://sr23.senate.ca.gov/content/sen-valladares-open-borders-sanctuary-city-laws-led-immigration-crisis",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "passage": "“We can’t condemn immigration enforcement actions without first addressing the flawed policies that got us here,” said Valladares. “During the Biden Administration, over 10 million individuals entered this country illegally.",
+      "note": "Said on the Senate floor about SJR 9.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/07c0612515879b8aceb5bf41f1953d71688167fc8e8cad52a017793fa8500a21",
+          "sha256": "07c0612515879b8aceb5bf41f1953d71688167fc8e8cad52a017793fa8500a21"
+        }
+      }
+    },
+    {
+      "id": "fe71466acaf09a77f61b18d0c708ef4f463c46ea4b783872fb00db5d5291f866",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "nay",
+      "motion": "AB 2530 Wood Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2530 Wood Assembly Third Reading, 2022-05-23: nay (tally 53–15).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "310470da96b8d1c61d0929f3ce5269c33ee53186dcdd37ba6dc83c360b9e234d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "nay",
+      "motion": "AB 2530 Wood Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2530 Wood Concurrence in Senate Amendments, 2022-08-25: nay (tally 56–16).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "64e8532e472d379819b08e7a8aeed19c0e69eb36179d07198558ad9c66f28074",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB644",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-644-2021",
+      "act": "yea",
+      "motion": "SB 644 Leyva Senate Third Reading By Luz Rivas",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CA House, SB 644 Leyva Senate Third Reading By Luz Rivas, 2022-08-31: yea (tally 68–7).",
+      "subjects": [
+        "require the state health insurance marketplace to get information on people applying for unemployment, disability or family leave pay and te"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -966,6 +1386,144 @@
       "found": 0,
       "at": "2026-11-13T01:27:26.642Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: California voter ID Huntington Beach Assembly member statement Proposition",
+        "search: California legislators SAVE Act proof of citizenship statement Assembly Senate Democrats oppose",
+        "search: Vote411 California legislature candidate voter ID answer",
+        "search: Assemblymember Gail Pellerin SAVE Act voter ID statement",
+        "search: Kelly Seyarto OR Suzette Valladares OR Rosilicie Ochoa Bogh voter ID bill California",
+        "search: Assemblymember Tangipa OR Hadwick OR Sanchez OR Chen voter ID photo ID California press release",
+        "search: California Republican legislators voter ID initiative Carl DeMaio Reform California signatures statement",
+        "search: Senator Steve Padilla OR Scott Wiener OR Monique Limón SAVE America Act statement voter ID California",
+        "search: California candidate questionnaire voter ID Assembly District 2024 voter guide",
+        "search: California lawmakers bill banning local voter ID requirements SB 1174 Pellerin statement",
+        "search: California Assembly Republican Caucus voter ID proof of citizenship Assemblymember op-ed",
+        "search: California 2026 voter ID ballot measure lawmakers debate interview Assemblymember",
+        "search: Prop 39 voter ID California voter guide arguments for against signed Assemblymember Senator",
+        "search: Tangipa pushing for voter ID ballot measure",
+        "search: Newsom signs SB 1174 voter ID Min Pellerin Hadwick Seyarto floor debate quotes",
+        "search: California Democrats legislators respond Prop 39 voter ID oppose campaign Rivas Limón Pellerin Wicks",
+        "search: Assemblymember Leticia Castillo OR Heath Flora OR Joe Patterson OR Alexandra Duarte voter ID Proposition 39",
+        "search: California Huntington Beach voter ID Measure A legislators Assembly Senate statement",
+        "search: California AB 1 voter ID ban bill Pellerin Berman statement Huntington Beach voter ID",
+        "search: California SB 1174 voter ID prohibit local Pellerin Senate floor debate Republicans",
+        "search: SAVE Act California legislators Wiener Padilla Pellerin proof of citizenship statement",
+        "search: California voter ID initiative Carl DeMaio Reform California legislators Republicans Tangipa Sanchez voter ID",
+        "search: California bill ban voter ID requirements local governments 2025 Assembly vote Dahle Seyarto Strickland quoted",
+        "search: California Legislature SAVE America Act resolution oppose Assembly Joint Resolution proof of citizenship",
+        "search: Gail Pellerin voter ID Huntington Beach bill voter ID quote",
+        "search: CalMatters voter ID California bill Legislature Republicans Democrats debate mail ballot ID",
+        "search: Prop 50 redistricting California voter ID Trump executive order proof of citizenship California legislators respond",
+        "search: Assembly Elections Committee hearing voter ID bill California AB 2023 2024 2025 testimony",
+        "search: leginfo.legislature.ca.gov SB 1174 voter ID bill analysis floor",
+        "search: Joe Patterson AB 1214 voter ID Assembly Elections Committee",
+        "search: Proposition 39 California voter ID legislators Democrats Republicans arguments ballot pamphlet signed",
+        "search: California lawmakers SAVE America Act state legislators letter Rivas Limón Weber proof of citizenship",
+        "search: Courthouse News California lawmakers knock down voter ID bill in committee Pellerin Patterson Hadwick Tangipa",
+        "search: Republican lawmakers California voter ID press conference Sacramento Assembly Republican Caucus voter ID bill",
+        "search: California legislators SAVE Act proof of citizenship statement Democrats oppose",
+        "search: California Republican legislators voter ID initiative DeMaio Huntington Beach statement",
+        "search: Gail Pellerin voter ID statement SAVE Act",
+        "search: California Senate Republican Caucus press release voter ID photo ID elections",
+        "search: Assembly Republican Caucus voter ID bill Tangipa Sanchez Alanis",
+        "search: Huntington Beach voter ID Measure A legislators amicus brief",
+        "search: California legislative leaders letter Trump executive order elections proof of citizenship Rivas Limón",
+        "search: Seyarto Niello voter ID op-ed California",
+        "search: California SB 1174 local voter ID ban Pellerin Newsom",
+        "search: Assembly member newsletter SAVE America Act married women California",
+        "search: California voter ID ballot measure 2026 legislators support oppose",
+        "search: Legislative caucus statement SAVE Act voter suppression California",
+        "search: Akilah Weber Pierson voter ID bill placeholder statement",
+        "search: Senate Elections Committee Voter Identification in California hearing",
+        "search: Prop 39 voter ID California legislators quoted",
+        "search: Tangipa voter ID ballot measure statement Mother Lode",
+        "search: California lawmakers knock down voter ID bill committee Pellerin",
+        "search: Ochoa Bogh Valladares Alanis Sanchez Hadwick voter ID letter",
+        "search: Poison Pill voter ID Assembly Republican Caucus competing measure",
+        "https://www.courthousenews.com/california-bill-targeting-voter-id-heads-to-senate-floor/",
+        "https://calmatters.digitaldemocracy.org/bills/ca_202320240sb1174"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Suzette Martinez Valladares\" California state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Suzette Martinez Valladares\" California state senator campaign website issues abortion life reproductive rights; \"Suzette Martinez Valladares\" California state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Suzette Martinez Valladares\" California state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 12 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Suzette Martinez Valladares\" California state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Suzette Martinez Valladares\" California state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 6 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

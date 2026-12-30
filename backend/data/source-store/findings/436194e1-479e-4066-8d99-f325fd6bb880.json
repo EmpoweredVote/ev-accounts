@@ -1358,7 +1358,550 @@
           "sha256": "83cf1fd8da1b2d8a4aa73d600fb251e73c76ee8a22a3bfa5e14e4fb11286f52d"
         }
       }
+    },
+    {
+      "id": "8c2368cdb970b7e0a694f869c9b6180acf35c0303c30da8046370f8a5329c41a",
+      "kind": "own-words",
+      "url": "https://www.twinanobles.com/issues",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "T’wina is proud to have supported the Climate Commitment Act which ensures equitable climate action, a nation-leading model on emissions reduction, and accountability for large emitters in Washington State.",
+      "note": "Campaign issues page (undated). Says she supported the Climate Commitment Act and wants a transition to green energy without overburdening families. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "emissions limits on large emitters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:27.709Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c1d85dc50af919adb87e87308f991e1eba40eb0c8690f12794197500cb9a54e",
+      "kind": "own-words",
+      "url": "https://www.theurbanist.org/twina-nobles-2020-endorsement-questionnaire-state-senate-district-28.md",
+      "date": "2020-07-01",
+      "date_precision": "day",
+      "passage": "Equity, justice, and creating pathways for workers should be the major components of a climate package. As we transition to blue/green industries, we need to create opportunities for just transitions. This includes advocating for funding for apprenticeship programs for workers in carbon intensive industries.",
+      "note": "2020 candidate questionnaire answer on a climate package; about a worker transition, nothing on drilling or mining.",
+      "subjects": [
+        "moving to clean energy",
+        "worker transition from carbon-intensive industries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:27.709Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42c197e7daf4cf68b61815cb6b2b44cdf5d3cff524ac9ca46aaae620db60dfd6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=8008&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SJM-8008-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-SJM-8008-2021 (Open States sponsor list): SJM8008 (2021-2022 Regular): Asking the United States Government to enter into a fossil fuel nonproliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:11:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-SJM-8008-2021.introduced.txt",
+          "sha256": "a78498c4e150d9a6a30c5910457d955967899bda8c8880f3b35b9dbb64649e6b"
+        }
+      }
+    },
+    {
+      "id": "7da444e3e326e89cb57776e7a67381a0533c56d366e633f07aa6c0522c0d7aeb",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6208&year=2023",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6208-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-12, sponsor list on file",
+      "note": "prime sponsor of WA-SB-6208-2024 (introduced 2024-01-12, sponsor list on file): SB 6208 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental instructional materials.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Bill); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/WA-SB-6208-2024.txt",
+          "sha256": "2df347ae84f9192db6fd49c024dabccad73a3a0fd89a2dac4bfab14ac87d5f62"
+        }
+      }
+    },
+    {
+      "id": "445c7279281c3e4732a999fb9008f953505ed6d4b80e1307017bc52dd76fb38b",
+      "kind": "record",
+      "url": "http://lawfilesext.leg.wa.gov/Biennium/2021-22/Pdf/Bills/Senate%20Bills/5843.pdf",
+      "date": "2022-01-13",
+      "date_precision": "day",
+      "passage": "Unfortunately, during the 2020 election, false statements and claims regarding the validity of the 2020 election results were made by individuals who were attempting to undermine the election results because their preferred candidate or candidates were not successful in the 2020 general election.",
+      "act": "sponsor",
+      "motion": "Sponsor of WA SB5843 (2022): Making it unlawful for public officials and candidates to knowingly make false statements and claims regarding the election process or results of elections conducted within the state.",
+      "note": "The measure they sponsored, dated 2022-01-13; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.273Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "baf619c72583f818968fb0a48aa2efdd8d3c7dba72151cbcc9adb9077ca4a39b",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5f723b68c0c11a82df27d99fe2809e67468e6ac90fc1e05bb0e4e06ce56e8abb",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-10: yea (tally 32–17); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a66554b4961cdaa3ea81e216be110f0ae36b357c18063431fb0ed09b28136e19",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5321&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5321-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WA-SB-5321-2025 (LegiScan sponsor list): Concerning access at public postsecondary educational institutions to medication abortion..",
+      "subjects": [
+        "medication abortion at public college health centers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0627ad05dcaea08fafb57544c0a382ec63b1f149a4c1f233686ed804bbae04e",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5826&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5826-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WA-SB-5826-2025 (LegiScan sponsor list): Concerning access at public postsecondary educational institutions to medication abortion..",
+      "subjects": [
+        "medication abortion at public college health centers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c6f59f77d0dce0e8bb710daae13268e8846dd800c4cd4ec5054671ef9a40c78",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of WA-SB-5917-2025 (LegiScan sponsor list): Improving access to abortion medications..",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "83f4fd8db984d3d4c8c075e1d1d324da462fff42ac895d2023fe82b288d71894",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of WA-SB-6182-2025 (LegiScan sponsor list): Establishing an abortion savings program..",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b1a15f67be0d776d7ccf020439c5605f970336eb2fef1d07aaf250cb1ef71c40",
+      "kind": "record",
+      "url": "http://lawfilesext.leg.wa.gov/Biennium/2021-22/Pdf/Bills/Senate%20Bills/5843.pdf",
+      "date": "2022-01-13",
+      "date_precision": "day",
+      "passage": "false claims regarding the validity of the 2020 election results were made by individuals who were attempting to undermine the election results because their preferred candidate or candidates were not successful in the 2020 general election",
+      "act": "sponsor",
+      "motion": "WA SB 5843 (2022): penalties for officials who knowingly make false claims about election results",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ec0062cb7edd19b0cd9cff5e392cf9c80408829fbc1aeb3d377478ef919ee30e",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/19/19-1392/193088/20210920185252363_19-1392%20BRIEF%20OF%20AMICI%20CURIAE%20896%20STATE%20LEGISLATORS%20IN%20SUPPORT%20OF%20RESPONDENTS.pdf",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "For this reason too, this Court should reaffirm the right to pre-viability abortion established in Roe and repeatedly reaffirmed in Casey, Whole Woman’s Health, and June Medical.",
+      "act": "signed",
+      "motion": "Brief of 896 State Legislators supporting respondents, Dobbs v. Jackson Women's Health Organization, U.S. Supreme Court No. 19-1392",
+      "note": "Listed by name in the appendix of the brief. It asks the Court to affirm the judgment against Mississippi's 15-week ban.",
+      "subjects": [
+        "abortion allowed until viability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 signed papers",
+        "fetched_at": "2026-12-24T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec401941fecf2084bbb78161a9e64477eea88662cd06105b4a9dd3f825febaca",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SJM 8004 (2025): Concerning Universal Health Care.",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c0f8c84e649877f125fbb8d2ed9dcee088d9ce2a44ca6fb96bae567e498c321",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2025-02-12: yea (tally 30–19).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67195d4c3d6ff654c5499e41d031aa8aace2f8690c9ea593733279831b84b570",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-03-02",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#16)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#16), 2021-03-02: yea (tally 30–18).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "649cd5d2c7f19e7df8258877f04cd635c70b96768a9cd135fcd1865babb2daf1",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-04-19",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#11)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#11), 2021-04-19: yea (tally 28–21).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "climate commitment act",
+        "clean fuels standard",
+        "no direct statement on drilling or mining found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only Texas lease pages, nothing about this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned general offshore drilling news, nothing naming this person",
+        "search 3 fracking or coal mining: returned unrelated foreign pages, nothing on this person",
+        "search 4 energy issues: returned general tribal energy pages, nothing on this person; the campaign issues page was found by a later search",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: returned general Washington fossil fuel stories, nothing naming this person",
+        "search 6 official site drilling oil gas energy: site operator not honored, off-target results; the official Senate page and its own site search for energy returned nothing on the subject",
+        "official Senate page https://senatedemocrats.wa.gov/nobles/ confirms a sitting state senator for the 28th district; no drilling or mining content",
+        "campaign site https://www.twinanobles.com/issues read: climate and clean-energy transition only",
+        "The Urbanist 2020 endorsement questionnaire read: clean fuels answer",
+        "blocked: https://ballotpedia.org/T%27wina_Nobles (403)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:03:27.709Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.273Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Washington legislature candidate voter guide voter ID question Vote411 2024",
+        "search: Washington state legislator voter ID bill photo ID at polls testimony",
+        "search: Washington state Republican legislators SAVE Act proof of citizenship vote statement",
+        "search: Washington mail ballot ID number driver's license signature verification legislator bill",
+        "search: Washington Secretary of State candidate Q&A voter ID Hobbs Whitaker",
+        "search: Jim Walsh voter ID bill Washington House Republican",
+        "search: Washington State Standard voter ID proof of citizenship legislators 2025",
+        "search: Washington senator newsletter election integrity voter ID Republican caucus",
+        "search: Washington legislative candidate questionnaire election security voter identification Spokesman-Review",
+        "search: Washington legislative district debate voter ID candidates",
+        "search: Washington Democrats oppose voter ID SAVE America Act state senator statement",
+        "search: Washington initiative voter ID citizenship verification 2026 legislators Heywood",
+        "search: Washington House Democrats package bills voting rights election integrity 2026 Ferguson signs",
+        "search: voter ID Washington state representative Republican Dufault Dye Stokesbary Low Abbarno",
+        "search: Washington state senators Republicans Braun Fortunato McCune citizenship verification",
+        "search: Washington State Legislature hearing HB 1585 SB 5409 voter citizenship bill testimony",
+        "search: housedemocrats.wa.gov Ferguson signs election bills into law proof of citizenship",
+        "search: Washington legislators voter ID bill hearing senators quoted",
+        "search: Washington state SAVE Act proof of citizenship Washington legislators statement",
+        "search: Washington Senate State Government Elections Committee voter ID bill Republicans Braun Gildon Walsh",
+        "search: Washington mail ballot ID number driver's license signature bill legislature",
+        "search: Washington initiative voter ID Let's Go Washington Heywood legislature",
+        "search: Washington State Standard voter ID proof of citizenship lawmakers",
+        "search: Washington House State Government & Tribal Relations voter ID bill testimony",
+        "search: Washington Republicans introduce photo ID to vote bill 2025 press release",
+        "search: Trump executive order proof of citizenship Washington vote-by-mail lawmakers react",
+        "search: Washington legislature floor debate voter ID amendment senate journal",
+        "search: Washington Senate Republicans voter ID SB Short Wagoner Holy MacEwen",
+        "search: Washington Democrats oppose SAVE America Act Washington lawmakers",
+        "search: Washington HB 1585 proof of citizenship Rep. Marshall hearing",
+        "search: Washington Initiative IL26-126 proof of citizenship Walsh legislature",
+        "search: Washington Republican lawmakers voter ID Walsh bill introduced House",
+        "search: Spokesman-Review SAVE America Act Washington Republican lawmakers",
+        "search: Washington state legislators voter ID bill Republican senator statement",
+        "search: Washington House Republicans voter ID proof of citizenship press release",
+        "search: SAVE Act Washington state lawmakers letter Congress vote by mail",
+        "search: Washington Senate Republicans voter ID mail ballots driver's license number signature op-ed",
+        "search: Washington secretary of state Hobbs Republican legislators photo ID ballot initiative voter ID",
+        "search: Jeff Wilson OR Drew Stokesbary OR Jim Walsh voter ID Washington",
+        "search: Washington Democrats legislators oppose SAVE America Act statement",
+        "search: Washington legislature hearing voter ID bill testimony State Government Elections committee",
+        "search: Washington Republican caucus newsletter election integrity voter ID Schoesler Braun Short",
+        "search: Washington state Trump executive order elections proof of citizenship lawsuit legislators",
+        "search: Washington voter ID 2026 session bill Abbarno Dufault Low Dye Orcutt",
+        "search: Washington legislators voter ID Spokane Yakima Tri-Cities lawmaker says ID to vote",
+        "search: Dufault amendment voting rights act voters don't have to show ID Center Square",
+        "search: Washington legislator op-ed voter ID or proof of citizenship 2025",
+        "search: Washington Senate bill voter registration citizenship verification Republican amendment floor debate 2026",
+        "search: Sharlett Mena Riccelli Hobbs no gaps voting system SAVE Act response",
+        "search: Walsh initiative IL26-126 signatures Republican legislators quoted",
+        "search: Washington House passes election bills floor debate Republicans voter ID Stokesbary Couture Ybarra Schmick"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"T'wina Nobles\" Washington state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://lawfilesext.leg.wa.gov/Biennium/2021-22/Pdf/Bills/Senate%20Bills/5843.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.218Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"T'wina Nobles\" Washington state senator candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/54499/race/20741/election/1247 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/54499/race/9901/election/802 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
 }

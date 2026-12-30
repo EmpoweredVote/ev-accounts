@@ -21,7 +21,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:16:13.690Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c5f34c41892ac055d83124f604a9f89170e0a010b2433c94a859a95e7e2fac4f",
+          "sha256": "c5f34c41892ac055d83124f604a9f89170e0a010b2433c94a859a95e7e2fac4f"
+        }
       }
     },
     {
@@ -436,6 +440,598 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "c41ddd960dbe183f95d0b74bcfc960b288357d63d8ef6e59ac00d036d0451f6f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4198",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4198-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-10, sponsor list on file",
+      "note": "co sponsor of TX-HB-4198-2025 (introduced 2025-03-10, sponsor list on file): HB 4198 (2025-2026 Texas Regular Session): Relating to the standards for a school district's library collection development policies; providing a civil penalty.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:42.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4198-2025",
+          "sha256": "eda8e15c12bbba1b192241389412549f1bebfe932f62c324b8a05d4e2bfb78e4"
+        }
+      }
+    },
+    {
+      "id": "10e6284721616aaf23bc1a16b490c08e7cf869588963849be4195ea2eb27dae8",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5021",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-5021-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-03-13, sponsor list on file",
+      "note": "prime sponsor of TX-HB-5021-2025 (introduced 2025-03-13, sponsor list on file): HB 5021 (2025-2026 Texas Regular Session): Relating to the standards for public school library materials.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB5021-2025",
+          "sha256": "316d04457c2f18e68a6df451f265b8eb88cc50dbcf7760fadcde9a27577e26b9"
+        }
+      }
+    },
+    {
+      "id": "b06f54722d214da02ee33816b87156ca810ad055c14db84177eff664ee42f83a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "nay",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: nay (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0af60b97e7c228cf5271edca49c592ae2f9bcafbe4d184ecb07496ae1b87a1d6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB144",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-144-S1-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-144-S1-2025 (LegiScan sponsor list): Relating to the protection of an unborn child’s rights and criminal liability and justification for prohibited conduct..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-144-2025ss/TX-HB-144-2025.introduced.txt",
+          "sha256": "54cbed5c369544d629a406d0068069db85cb25a020d8d1a680953f80fa0c7ca3"
+        }
+      }
+    },
+    {
+      "id": "ae73c58da6d9b57fe2816fffc6d0ab6ba8abe84f768c6aebd952c6fa7ab638df",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=891&Bill=HB163",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-163-S1-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-163-S1-2025 (LegiScan sponsor list): Relating to the protection of an unborn child's rights and criminal liability and justification for prohibited conduct..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-163-2025ss/TX-HB-163-2025.introduced.txt",
+          "sha256": "69b2dc04aa938dac7b6d094f034783fcfddef8e2a0426f241f8539cd1b0a4032"
+        }
+      }
+    },
+    {
+      "id": "c0ebb24f26fba5d40e052e450641c8e48ee3114aad4c0492f5c528fdf4957b09",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2197",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2197-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-2197-2025 (LegiScan sponsor list): Relating to the protection of an unborn child's rights and criminal liability and justification for prohibited conduct..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/TX-HB-2197-2025/TX-HB-2197-2025.introduced.txt",
+          "sha256": "7796479f7b30892d71b14dfb5b5a3298649e680ed4659425cda207d0e65a9787"
+        }
+      }
+    },
+    {
+      "id": "3c2523a89d814ab9d8d098c87fbadb0a013c9883f06dfdda3883b5388f70e6ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB7",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-7-S1-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-HB-7-S1-2025 (LegiScan sponsor list): Relating to prohibitions on the manufacture and provision of abortion-inducing drugs, including the jurisdiction of and effect of certain judgments by courts within and outside this state with respect to the manufacture and provision of those drugs, and to protections from certain counteractions under the laws of other states and jurisdictions; authorizing qui tam actions..",
+      "subjects": [
+        "abortion-pill manufacture and distribution ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0c4c450fff9781dad28480aa611f102abd927ea2a6f04cbf4184d86a070f8f7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TX-SB-33-2025 (LegiScan sponsor list): Relating to certain prohibited transactions and logistical support between a governmental entity and an abortion assistance entity or abortion provider for the procurement of an abortion or related services..",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "b9198282a5ef43aa748d49dd46469305b18e161d1e49d1237b80a302a7fac31c",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/platform/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The grid must be secured and made reliable. No more subsidies for failed wind and solar. Texas has the natural gas to power our state affordably and independently.",
+      "note": "Platform page on the person's own site about the Texas grid and natural gas.",
+      "subjects": [
+        "moving away from fossil fuels",
+        "energy mix",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
+        "fetched_at": "2026-10-29T21:49:58Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c5f34c41892ac055d83124f604a9f89170e0a010b2433c94a859a95e7e2fac4f",
+          "sha256": "c5f34c41892ac055d83124f604a9f89170e0a010b2433c94a859a95e7e2fac4f"
+        }
+      }
+    },
+    {
+      "id": "fdb7e5f88d2f2aec2f2379c4ab41482db6080cce61bd3d39257187596ddf22f7",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news/combating-human-trafficking-and-securing-the-border-in-texas/",
+      "date": "2023-07-29",
+      "date_precision": "day",
+      "passage": "Although I wish that Texas had done even more over the past two years to stop the millions that have already crossed, I applaud the specific measures of repelling illegals and installing additional barriers and physical deterrents he has taken in recent weeks (with the caveat that these measures have the effect of forcing a higher percentage into the open corridors that route them into the arms of US Customs and Border Protection, who transport the illegals deeper into America).",
+      "note": "Campaign site article on human trafficking and the border (date from site news list); on state measures to repel crossers",
+      "subjects": [
+        "state border enforcement",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/beca5956ea5583a36f8da327adbdaeb1d052e41bd99d7941e797092edaa7eec6",
+          "sha256": "beca5956ea5583a36f8da327adbdaeb1d052e41bd99d7941e797092edaa7eec6"
+        }
+      }
+    },
+    {
+      "id": "907571c19235b97d9ca8b128eea92ddd2312532c5fa046d2dec8addaeea738e2",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/platform/border-security/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The border of Texas was bought by the blood of Texian patriots and it is ultimately the responsibility of Texas to ensure that the border is secured. Texas must achieve autonomy over our own borders. Texas should never ask for permission from the federal government to secure its own border.",
+      "note": "Campaign site platform page on border security; on state control of the border",
+      "subjects": [
+        "state border enforcement",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eb4ca27d886d785f011ce7f7d7953ce3980c81a584697022e185c9971d71e277",
+          "sha256": "eb4ca27d886d785f011ce7f7d7953ce3980c81a584697022e185c9971d71e277"
+        }
+      }
+    },
+    {
+      "id": "5f5636b61e2233aca400adcb7e13505f43bd0ecd1a07f274d5c209cf308ffc34",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Andy_Hopper",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Additionally, the border crisis is being facilitated by the federal government. Texas Military Forces must change to meet the demands of protecting an extensive border with Mexico. The Texas Legislature must meet the challenge of establishing a much larger and more capable state force which can stop the flow of illegal aliens, drugs, and human slaves. Most importantly - we MUST stop the invasion by using Article 1 Section 10 of the U.S. Constitution.",
+      "note": "Ballotpedia candidate questionnaire answer; on a state force to stop crossings",
+      "subjects": [
+        "state border enforcement",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f22babeedd6fe7bdbea8128a3d0f5559b31e19edcf46b03cdb70532d95d3a815",
+          "sha256": "f22babeedd6fe7bdbea8128a3d0f5559b31e19edcf46b03cdb70532d95d3a815"
+        }
+      }
+    },
+    {
+      "id": "90922177c3fbd65315ecc7eaef43b6a5857f6c638d2840f71a785de426a9d533",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Andy_Hopper",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We are in the midst of an outright invasion of the southern border of Texas, in every way facilitated by our own federal government. Texas must secure its entire southern border.",
+      "note": "Ballotpedia candidate questionnaire, key campaign messages",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f22babeedd6fe7bdbea8128a3d0f5559b31e19edcf46b03cdb70532d95d3a815",
+          "sha256": "f22babeedd6fe7bdbea8128a3d0f5559b31e19edcf46b03cdb70532d95d3a815"
+        }
+      }
+    },
+    {
+      "id": "8b9bad825568e657ef873f6ad505879cc6cc4caddc68696361c1fa48e97e427c",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news/combating-human-trafficking-and-securing-the-border-in-texas/",
+      "date": "2023-07-29",
+      "date_precision": "day",
+      "passage": "The southern border of Texas is virtually an open border. There is no real penalty for crossing it illegally, and currently, our federal government is in every way facilitating the invasion of humans with the help of the drug cartels.",
+      "note": "Campaign site article on human trafficking and the border (date from site news list)",
+      "subjects": [
+        "open border",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/beca5956ea5583a36f8da327adbdaeb1d052e41bd99d7941e797092edaa7eec6",
+          "sha256": "beca5956ea5583a36f8da327adbdaeb1d052e41bd99d7941e797092edaa7eec6"
+        }
+      }
+    },
+    {
+      "id": "f5740398039afdda70d36c40d006e19fd4710992ae656ab25afe6f938ab214f3",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news/",
+      "date": "2026-12-09",
+      "date_precision": "day",
+      "passage": "Texas has always been the last line of defense for America. When former President Joe Biden refused to defend America from tens of millions invading its southern border, Texas stood ready to defend the entire country, even at its own expense.",
+      "note": "Quote to The Center Square reposted on campaign site; on Texas border security costs",
+      "subjects": [
+        "state border enforcement",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ee48b4f8978ac84a1614364ac9897399b8c22ad8b74c75a75a5992bf86ea436a",
+          "sha256": "ee48b4f8978ac84a1614364ac9897399b8c22ad8b74c75a75a5992bf86ea436a"
+        }
+      }
+    },
+    {
+      "id": "28feb03deaa34314cb440cba2619656aabc300c8a2fbe8e0041a677a5ba5a663",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news/",
+      "date": "2026-11-05",
+      "date_precision": "day",
+      "passage": "This session, I expect an all-out assault on our gun rights and our Christian values, and I expect the democrats to try to open the border and ram through massive new taxes and spending. I will stand in their way at every turn.",
+      "note": "Quote after reelection, reposted on campaign site; on the coming legislative session",
+      "subjects": [
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ee48b4f8978ac84a1614364ac9897399b8c22ad8b74c75a75a5992bf86ea436a",
+          "sha256": "ee48b4f8978ac84a1614364ac9897399b8c22ad8b74c75a75a5992bf86ea436a"
+        }
+      }
+    },
+    {
+      "id": "3a4f3c4e64f6a1f05a0bcd92db4438d15eb948ffcf08259af52eb2acd79f0ab4",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news?topic=border",
+      "date": "2026-07-21",
+      "date_precision": "day",
+      "passage": "In response, Texas Rep. Andy Hopper, R-Decatur, replied in a three-page letter, questioning the timing, pointing out “selective omissions” and correcting terminology.",
+      "note": "ACT: wrote a letter replying to a Mexican official's letter on border security, per campaign site news item",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 1 (step 28)",
+        "fetched_at": "2026-12-27T04:05:30.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ed4f12e47f2755d03c311eafde7af779e070190bc5e595dc874bf2d3cbb5f694",
+          "sha256": "ed4f12e47f2755d03c311eafde7af779e070190bc5e595dc874bf2d3cbb5f694"
+        }
+      }
+    },
+    {
+      "id": "8fff68a7efa59a422c2048ab8e420562946f0d65799b643aa5fb46475d413105",
+      "kind": "own-words",
+      "url": "https://hopper4texas.com/news/",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "passage": "New Legislation Would Block School Library Books Deemed Too Explicit for Prisons March 14, 2025 According to the recently drafted proposal, those books deemed to explicit for Texas prisons would also be inaccessible to children in public schools.",
+      "note": "News item on hopper4texas.com, state representative's campaign site; about a proposal on school library books.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-28T08:27:47.002Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0da58f9a51c8334cb3791060a71faa18feecc0b2f29de4de5a913bb3ee3c2d1c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/57083/race/23673/election/1343",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-03-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -479,6 +1075,98 @@
       "found": 3,
       "at": "2026-10-28T15:55:41.513Z",
       "by": "identity-step-sponsors"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andy Hopper\" Texas state representative asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Andy Hopper Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 2 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:38:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 32 pages listed, 18 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); 8 passages kept"
+      ],
+      "found": 8,
+      "at": "2026-12-27T04:05:30.000Z",
+      "by": "border-security more searches, state officials of five states, part 1 (step 28)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andy Hopper\" Texas state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/57083/race/23673/election/1343"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Andy Hopper\" Texas state representative candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/21556/election/1192 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/6655/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/23673/election/1343 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/6655/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/57083/race/6655/election/871 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Andy Hopper of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Andy Hopper Texas house of representatives official website issues health care\": finished",
+        "15 pages listed, 6 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:07:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

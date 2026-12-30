@@ -1,0 +1,110 @@
+{
+  "politician_id": "5a99a63c-88f8-4c68-8028-6bc254730134",
+  "findings": [
+    {
+      "id": "cbe927dd1a4cafc284bc20795e6929936563b70867d618675b33252a2f44ffaf",
+      "kind": "own-words",
+      "url": "https://thehayride.com/2024/01/skrmetta-obviously-im-for-trump-heres-why-you-should-be-too/",
+      "date": "2024-01-25",
+      "date_precision": "day",
+      "passage": "As President of the Louisiana electoral college in 2020, I was thrilled to be able to publicly declare my vote for Donald Trump for President.",
+      "note": "Own opinion piece. Trump had won Louisiana.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-24T07:06:42.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/89265bfe3e244ce92e2236f41ef10d0fa0e8f880dd7a8d39ba9ff8684e663d07",
+          "sha256": "89265bfe3e244ce92e2236f41ef10d0fa0e8f880dd7a8d39ba9ff8684e663d07"
+        }
+      }
+    },
+    {
+      "id": "bd9daa500b9ccc5e9536542f002b775442217c3d2a6859658f943dd402df07cc",
+      "kind": "own-words",
+      "url": "https://thehayride.com/2025/12/skrmetta-time-to-end-obamacare-once-and-for-all/",
+      "date": "2025-12-08",
+      "date_precision": "day",
+      "passage": "Time to End Obamacare Once and For All",
+      "note": "Title of his December 2025 column under his name, on the ACA.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Eric Skrmetta Louisiana Public Service Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Eric Skrmetta\" Louisiana Public Service Commissioner, District 1 asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Eric Skrmetta\" Louisiana Public Service Commissioner oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Eric Skrmetta of Louisiana Public Service Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Eric Skrmetta Louisiana Public Service Commissioner official website issues health care\": finished",
+        "6 pages listed, 5 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:07:41Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

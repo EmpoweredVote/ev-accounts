@@ -11,13 +11,16 @@ whole states in bulk. Same key = LegiScan sees one customer.
 Rules this tool enforces:
   1. One shared cache for every research topic: <cache>/<ST>-<session_id>/, with a
      .legiscan.json marker holding the dataset_hash it was downloaded at.
-  2. A cached session is never downloaded again. If LegiScan's hash changed, it is still
+  2. A cached session is never downloaded again. One we hold but that is not on this computer is not "new": it comes back
+     from our storage (sessions.py), or the run stops. If LegiScan's hash changed, it is still
      skipped unless --refresh-changed is given.
   3. Production's saved copy (bucket legiscan-datasets) is used first, with no LegiScan call.
      If production holds the SAME version but saved no copy (anything it loaded before
-     2026-11-13), the download is refused unless
-     --allow-prod-repeat is given (consider reading production's essentials.legislative_*
-     tables instead).
+     2026-11-13), the download is refused. There is no override: --allow-prod-repeat was removed on 2026-12-17,
+     after a repeat was refused by LegiScan's suspension. Read production's essentials.legislative_* tables, a Mac
+     copy, or ask LegiScan in writing.
+  3b. Every download claims its session_id + dataset_hash in ops.legiscan_dataset_served first (CA_0753,
+     legiscan_counted.dataset): a version LegiScan has ever sent our key, to any caller, is refused.
   4. getDatasetList is reused for 24 h per state (cached in <cache>/_lists/).
   5. At most --max (default 3) dataset downloads per run, at most 10 per UTC day across
      all runs (logged in <cache>/_downloads.log), 20 s apart.
@@ -29,7 +32,7 @@ Rules this tool enforces:
      45 MiB is not sent (only the job repacks it); a failed save is printed and never stops the run.
 
 usage: fetch.py <ST> [--from YEAR] [--to YEAR] [--sessions ID,ID] [--go]
-                [--max N] [--refresh-changed] [--allow-prod-repeat] [--relist]
+                [--max N] [--refresh-changed] [--relist]
 Prints one line per session: "<ST>-<id> <status> <path>". Never prints the key.
 
 Where it lives (2026-12-07): here in the repo, so every machine (Mac and Windows) runs the same copy. It used to
@@ -115,6 +118,25 @@ def api(key, **q):
         sys.exit(str(e)[:300])
 
 
+def download(key, st, d):
+    """One dataset from LegiScan through legiscan_counted.dataset, which claims the version in
+    ops.legiscan_dataset_served first and refuses a repeat (CA_0753). Returns the ZIP, or None when refused."""
+    sys.path.insert(0, str(HERE.parent / 'lib'))
+    import legiscan_counted
+    os.environ['LEGISCAN_API_KEY'] = key
+    os.environ.setdefault('DATABASE_URL', env_value('DATABASE_URL') or '')
+    sid = d['session_id']
+    try:
+        return legiscan_counted.dataset(sid, d['dataset_hash'], d['access_key'], state=st, caller='fetch.py')
+    except legiscan_counted.DatasetRefused as e:
+        print(f'{st}-{sid} refused-{e.kind}({str(e)[:200]}) -')
+        if e.kind == 'legiscan':
+            sys.exit('LegiScan refused a dataset download: stop, and tell Chris. No further downloads this run.')
+        return None
+    except legiscan_counted.LegiscanRefused as e:
+        sys.exit(f'{e} ({queries_this_month()}/{MONTHLY_CAP} overall this month)')
+
+
 def from_production_archive(st, sid, h):
     """Production's copy (bucket legiscan-datasets, written by ev-accounts src/lib/legiscan/archive.ts).
     Returns the ZIP bytes, or None if production never saved this exact version. No LegiScan call."""
@@ -134,28 +156,73 @@ def from_production_archive(st, sid, h):
             continue
         if data[:len(magic)] == magic:  # a 200 can still be an error page
             return data
-    return None
+    return from_mac_copy(st, sid, h, base, key)
+
+
+def from_mac_copy(st, sid, h, base, key):
+    """The last place to look: a session folder of one Mac, packed again (mac_copies.py, 2026-12-27). Same version, by
+    LegiScan's own hash.md5 inside it; not LegiScan's ZIP. Checked against the sha256 in mac-copies.tsv, or None."""
+    import csv, hashlib
+    try:
+        with open(HERE / 'mac-copies.tsv', encoding='utf-8', newline='') as f:
+            row = next((r for r in csv.DictReader(f, delimiter='\t')
+                        if (r['state'], r['session_id'], r['version']) == (st, str(sid), h)), None)
+    except OSError:
+        return None
+    if not row:
+        return None
+    req = urllib.request.Request(f"{base.rstrip('/')}/storage/v1/object/legiscan-datasets/{row['path']}",
+                                 headers={'apikey': key, 'Authorization': f'Bearer {key}'})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            data = r.read()
+    except Exception:
+        return None
+    return data if hashlib.sha256(data).hexdigest() == row['packed_sha256'] else None
 
 
 ZSTD_MAGIC = b'\x28\xb5\x2f\xfd'
 # Same as ev-accounts src/lib/legiscan/compactArchive.ts: a bigger ZIP must be repacked as tar.zst before Storage's
-# 50 MB limit accepts it, and only the weekly job does that.
+# 50 MB limit accepts it (fit_for_storage).
 COMPACT_ABOVE_BYTES = 45 * 1_048_576
+
+
+def fit_for_storage(zip_bytes, limit=COMPACT_ABOVE_BYTES):
+    """('zip' or 'tar.zst', bytes). A bigger ZIP becomes a tar.zst of the same files, read back and compared first."""
+    if len(zip_bytes) <= limit:
+        return 'zip', zip_bytes
+    from compression import zstd  # Python 3.14+
+    with zipfile.ZipFile(io.BytesIO(zip_bytes)) as z:
+        files = {i.filename: z.read(i) for i in z.infolist() if not i.is_dir()}  # read() checks each CRC
+    buf = io.BytesIO()
+    with zstd.ZstdFile(buf, 'w', level=15) as c, tarfile.open(fileobj=c, mode='w|', format=tarfile.PAX_FORMAT) as t:
+        for n, x in files.items():
+            i = tarfile.TarInfo(n)
+            i.size = len(x)
+            t.addfile(i, io.BytesIO(x))
+    with tarfile.open(fileobj=io.BytesIO(unzstd(buf.getvalue())), mode='r:') as t:
+        if {i.name: t.extractfile(i).read() for i in t} != files:
+            raise ValueError('the repacked copy does not hold the same files')
+    if len(buf.getvalue()) > COMPACT_ABOVE_BYTES:
+        raise ValueError('still too big after repacking')
+    return 'tar.zst', buf.getvalue()
 
 
 def to_production_archive(st, sid, h, zip_bytes):
     """Save a dataset research downloaded from LegiScan to the bucket legiscan-datasets, at the path the weekly job
     uses, so nobody (research or production) downloads this version again. Returns 'saved', 'already-saved',
-    'too-big' (over 45 MiB: only the job repacks), 'no-key' or 'failed'. Never raises: the download already
+    'too-big' (over 45 MiB and it could not be repacked), 'no-key' or 'failed'. Never raises: the download already
     succeeded."""
     base, key = env_value('SUPABASE_URL'), env_value('SUPABASE_SERVICE_ROLE_KEY')
     if not base or not key:
         return 'no-key'
-    if len(zip_bytes) > COMPACT_ABOVE_BYTES:
+    try:
+        ext, body = fit_for_storage(zip_bytes)
+    except Exception:
         return 'too-big'
-    url = f"{base.rstrip('/')}/storage/v1/object/legiscan-datasets/{st}/{sid}/{h}.zip"
-    req = urllib.request.Request(url, data=zip_bytes, method='POST', headers={
-        'apikey': key, 'Authorization': f'Bearer {key}', 'Content-Type': 'application/zip', 'x-upsert': 'false'})
+    url = f"{base.rstrip('/')}/storage/v1/object/legiscan-datasets/{st}/{sid}/{h}.{ext}"
+    req = urllib.request.Request(url, data=body, method='POST', headers={
+        'apikey': key, 'Authorization': f'Bearer {key}', 'Content-Type': 'application/zip' if ext == 'zip' else 'application/zstd', 'x-upsert': 'false'})
     try:
         with urllib.request.urlopen(req, timeout=600) as r:
             r.read()
@@ -173,7 +240,10 @@ def to_production_archive(st, sid, h, zip_bytes):
 def unzstd(data):
     try:
         from compression import zstd  # Python 3.14+
-        return zstd.decompress(data)
+        out = io.BytesIO()   # in pieces: zstd.decompress(data) never gives its memory back (Python 3.15.3, 2026-12-29: 400 MB more for each session of Congress)
+        with zstd.ZstdFile(io.BytesIO(data)) as z:
+            while piece := z.read(2**22): out.write(piece)
+        return out.getvalue()
     except ImportError:
         pass
     try:
@@ -230,9 +300,21 @@ def save(path, st, d, zip_bytes, source):
         json.dump({'session_id': d['session_id'], 'state': st, 'dataset_hash': d['dataset_hash'],
                    'year_start': d['year_start'], 'year_end': d['year_end'], 'source': source,
                    'downloaded_at': datetime.now(timezone.utc).isoformat()}, f, indent=1)
-    if os.path.isdir(path):
+    try:
         os.rename(path, f'{path}.old-{int(time.time())}')
+    except FileNotFoundError:
+        pass  # new, or held only as a packed copy (packed.py shows that one as a folder)
     os.rename(tmp, path)
+
+
+def keep(path):
+    """Store the session, read it back and list it (sessions.py keep). A failure is printed and never stops the run."""
+    if os.environ.get('LEGISCAN_CACHE'):
+        return print(f'{path}: a cache folder of your own, so it is not in our list', file=sys.stderr)
+    r = subprocess.run([sys.executable, '-W', 'ignore', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sessions.py'), 'keep', path],
+                       stdout=sys.stderr)
+    if r.returncode:
+        print(f'🔴 {path} is only on this computer. Keep the folder and run: sessions.py keep {path}', file=sys.stderr)
 
 
 def main():
@@ -244,7 +326,6 @@ def main():
     p.add_argument('--go', action='store_true', help='actually download (default: plan only)')
     p.add_argument('--max', type=int, default=3)
     p.add_argument('--refresh-changed', action='store_true')
-    p.add_argument('--allow-prod-repeat', action='store_true')
     p.add_argument('--relist', action='store_true', help='refetch getDatasetList even if <24 h old')
     a = p.parse_args()
     st = a.state.upper()
@@ -268,11 +349,17 @@ def main():
                    f"where legiscan_session_id in ({','.join(str(d['session_id']) for d in want)})")
         prod = {int(r.split('|')[0]): r.split('|')[1] for r in rows}
 
+    import sessions  # here, not at the top: sessions.py reads this module
     budget = min(a.max, DAILY_DOWNLOAD_CAP - downloads_today())
     done = 0
     for d in sorted(want, key=lambda x: -x['year_start']):
         sid, h = d['session_id'], d['dataset_hash']
         path = f'{CACHE}/{st}-{sid}'
+        if not os.path.isdir(path) and f'{st}-{sid}' in sessions.listed():
+            if not a.go:
+                print(f'{st}-{sid} stored(ours; comes back from our storage, no download) {path}')
+                continue
+            path = str(sessions.session(f'{st}-{sid}', CACHE))
         m = read_marker(path) if os.path.isdir(path) else None
         if os.path.isdir(path) and (m is None or m.get('dataset_hash') == h or not a.refresh_changed):
             status = 'cached' if (m is None or m.get('dataset_hash') == h) else 'cached-but-changed-upstream(skip; --refresh-changed to update)'
@@ -285,20 +372,24 @@ def main():
         archived = from_production_archive(st, sid, h)
         if archived is not None:
             save(path, st, d, archived, 'production-archive')
+            keep(path)
             print(f'{st}-{sid} copied-from-production {path}')
             continue
-        if prod.get(sid) == h and not a.allow_prod_repeat:
-            print(f'{st}-{sid} refused-production-already-has-this-version(--allow-prod-repeat to override) -')
+        if prod.get(sid) == h:
+            print(f'{st}-{sid} refused-production-already-has-this-version(no copy in the bucket; no override, CA_0753) -')
             continue
         if done >= budget:
             print(f'{st}-{sid} deferred(run/day download cap reached) -')
             continue
         if done:
             time.sleep(GAP_S)
-        zip_bytes = base64.b64decode(api(key, op='getDataset', id=sid, access_key=d['access_key'])['dataset']['zip'])
+        zip_bytes = download(key, st, d)
+        if zip_bytes is None:
+            continue
         save(path, st, d, zip_bytes, 'legiscan-api')
         # Keep a copy in the bucket, so this version is never downloaded again by anyone (rule 8).
         print(f'{st}-{sid} bucket-copy:{to_production_archive(st, sid, h, zip_bytes)}', file=sys.stderr)
+        keep(path)
         with open(f'{CACHE}/_downloads.log', 'a', encoding='utf-8') as log:
             log.write(f"{datetime.now(timezone.utc).isoformat()} {st}-{sid} {h}\n")
         done += 1

@@ -131,6 +131,20 @@ describe('helpers', () => {
   });
 });
 
+describe('a stored bill that keeps its change marks', () => {
+  // Maryland, Kentucky and Utah texts carry {+added+} and [-struck-] marks on every line, so an exact quote of the bill
+  // as passed was refused for 160 of 230 people (education-library-books, 2026-12-23).
+  const marked = '{+(3) MATERIALS MAY NOT BE EXCLUDED OR REMOVED FROM THE+}\n {+CATALOGUE OF A SCHOOL LIBRARY+} [-may be removed at once-] for students{+, unless+} asked.';
+  it('finds a quote that runs across the marks', () => {
+    expect(unsourcedQuotes('It says "MATERIALS MAY NOT BE EXCLUDED OR REMOVED FROM THE CATALOGUE OF A SCHOOL LIBRARY".', [marked], [])).toEqual([]);
+    expect(unsourcedQuotes('It says "A SCHOOL LIBRARY for students, unless asked".', [marked], [])).toEqual([]);
+  });
+  it('still refuses words the bill does not hold, and still finds struck words only as stored', () => {
+    expect(unsourcedQuotes('It says "MATERIALS MAY BE REMOVED FROM THE CATALOGUE".', [marked], [])).toHaveLength(1);
+    expect(unsourcedQuotes('It says "A SCHOOL LIBRARY may be removed at once for students".', [marked], [])).toHaveLength(1);
+  });
+});
+
 describe('unseenFindings', () => {
   const code = (extra: Record<string, unknown>) => ({ ...finalizeCode({ politician_id: PID, outcome: 'seated', value: 5, reasoning: 'x', finding_ids: [vote.id] }, header, pf, new Date('2026-11-12T10:00:00Z')), ...extra });
   const late = { ...words, id: 'd'.repeat(64), provenance: { ...prov, fetched_at: '2026-11-20T00:00:00Z' } };

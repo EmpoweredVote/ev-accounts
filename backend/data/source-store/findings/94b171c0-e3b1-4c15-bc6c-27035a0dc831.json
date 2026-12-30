@@ -545,7 +545,455 @@
           "sha256": "80ace63448f67130d0d9f0b16eb78086b9189170d5c7c26fd3a501f3cdfe64c0"
         }
       }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f91d95fdbaf7d9f198be89f5cf79064382ba069e67ccb32cdf9e595f5094ada5",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "afcec0623144dc8c5333175d19938adc4432ee818307ea1242478c789fb26c65",
+      "kind": "own-words",
+      "url": "https://www.nicolecannizzaro.com/womens-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As Attorney General, Nicole will use every tool at her disposal to protect Nevadans’ reproductive rights, including abortion rights, birth control, and the right to IVF.",
+      "note": "Campaign site for Attorney General, issues page on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2d751c48f43b1d373fdaebc7fefc6e4473a1f7ab5720f03d8d8f5f7d9b9ced36",
+          "sha256": "2d751c48f43b1d373fdaebc7fefc6e4473a1f7ab5720f03d8d8f5f7d9b9ced36"
+        }
+      }
+    },
+    {
+      "id": "a7aff8b4355429be26d45258343d0e3988b365346eeeea7159e2647cf2566a87",
+      "kind": "record",
+      "url": "https://www.nicolecannizzaro.com/womens-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "campaign site describing her work in the Nevada Legislature; no bill number printed.",
+      "note": "campaign site describing her work in the Nevada Legislature; no bill number printed. The page says: She led the fight to pass a state constitutional amendment protecting abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56024fe85c07542563e7c2a39f5d7b035a343efb40e9512f9bf6db3ce06e3430",
+      "kind": "record",
+      "url": "https://www.nicolecannizzaro.com/womens-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "campaign site describing bills she passed in the Nevada Legislature; no bill numbers printed.",
+      "note": "campaign site describing bills she passed in the Nevada Legislature; no bill numbers printed. The page says: She’s passed bills to expand access to birth control and to remove outdated criminal penalties for abortion from Nevada law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e79d0ead7a0a938a2a4ebc54e6bd43d3099e1840a2a658d58792a5577c187080",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2026/jun/25/nevada-abortion-rights-advocates-say-question-6-is/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "We will not let the MAGA agenda roll back decades of progress, and here we will continue to fight to ensure that Nevadans have access to abortion, to birth control, to fertility treatments, and to all of the reproductive health care that they need.",
+      "note": "Spoken at a news conference as Senate Majority Leader, on Question 6 abortion rights measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7de0fd3c02deec1b7e3b2f34707dca98ede8f4259fbab3a6b09683e9e61c3b74",
+          "sha256": "7de0fd3c02deec1b7e3b2f34707dca98ede8f4259fbab3a6b09683e9e61c3b74"
+        }
+      }
+    },
+    {
+      "id": "a0ee4770f87dbe39a78745ee19f412393a56c6514c6175e692aad4a53221b512",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2026/jun/25/nevada-abortion-rights-advocates-say-question-6-is/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "We know that attacks on reproductive rights don’t stop at abortion,",
+      "note": "Spoken at a news conference on Question 6, the abortion rights ballot measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7de0fd3c02deec1b7e3b2f34707dca98ede8f4259fbab3a6b09683e9e61c3b74",
+          "sha256": "7de0fd3c02deec1b7e3b2f34707dca98ede8f4259fbab3a6b09683e9e61c3b74"
+        }
+      }
+    },
+    {
+      "id": "9e498dc328bdf946898f6b166721c8bb78e632ff24c38ac44f9d508e82fddc33",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10471/Overview",
+      "date": "2023-05-31",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-443-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (13-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b865375489f15786f0c2504ad50a373ae5ceec527650302afcbc2a00fb4e64f3",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10391/Overview",
+      "date": "2023-06-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 400 (2023), Nevada: Senate vote",
+      "note": "Passed 13 to 8. The bill pays for programs to address homelessness, including emergency and supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b78d01c70ae503feca9d10c97bac057d338d811645395de831b306823c14ab07",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Senate Final Passage, 2017-06-02: yea (tally 12–9).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "353616400e1e9f1ede611bca07dcbcdc860a25adf32711229906a7c6bdfcbaaf",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-05-17",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Senate Final Passage, 2017-05-17: yea (tally 12–9).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "8cf66baeb4c141dde98195f007e202cebbe5bac2f61e01b144d148fcc27e099e",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Overview",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 420 (2021): Revises provisions relating to health insurance. (BDR 57-251)",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "65faea4dc8ee0566782b069ad030db5e1112c71862e4519937bc8b9df9e57c35",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "yea",
+      "motion": "Final Passage, 1st Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Senate, Final Passage, 1st Reprint (Final Passage), 2021-05-24: yea (tally 12–9).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Nicole Cannizzaro\" Nevada attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 7 opened, 1 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 12 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nicole Cannizzaro\" Nevada Attorney General oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Nicole Cannizzaro\" Nevada Attorney General of Nevada official campaign website issues priorities",
+        "search: \"Nicole Cannizzaro\" Nevada Attorney General of Nevada candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Nicole Cannizzaro\" Nevada Attorney General of Nevada \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Nicole_Cannizzaro",
+        "https://thenevadaindependent.com/article/2026-nevada-election-guide",
+        "https://thenevadaindependent.com/article/where-do-nevada-attorney-general-candidates-stand-on-the-issues",
+        "https://www.fox5vegas.com/2026/10/13/got-minute-nicole-cannizzaro-talks-public-safety-voting-rights-affordability-attorney-general-race/",
+        "https://emilyslist.org/candidate/nicole-cannizzaro/",
+        "https://news.ballotpedia.org/2026/09/14/nevada-attorney-generals-role-in-suing-the-federal-government-a-major-theme-in-election-between-nicole-cannizzaro-d-and-adriana-guzman-fralick-r/",
+        "https://ballotpedia.org/Nevada_Attorney_General_election,_2026",
+        "https://thenevadaindependent.com/article/democratic-attorney-general-primary-is-a-battle-over-rich-donors-and-resumes",
+        "https://lasvegassun.com/news/2026/jun/25/nevada-abortion-rights-advocates-say-question-6-is/",
+        "https://thenevadaindependent.com/article/to-sue-or-not-to-sue-legal-fights-against-feds-a-major-theme-in-attorney-general-race",
+        "https://dems.ag/?p=7756",
+        "https://lasvegassun.com/news/2025/jul/15/cannizzaro-announces-bid-for-nevada-attorney-gener/",
+        "https://www.2news.com/news/looking-at-the-two-democratic-candidates-for-nevada-attorney-general/article_afcaeb72-2909-47d0-b231-56081e1f6d8c.html",
+        "https://giffords.org/candidates/nicole-cannizzaro/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.860Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nicole Cannizzaro\" Nevada Attorney General candidate questionnaire library book bans: finished",
+        "6 pages listed, 2 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.120Z",
+      "by": "source-collector"
+    }
+  ]
 }

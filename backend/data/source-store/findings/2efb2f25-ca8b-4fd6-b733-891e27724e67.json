@@ -1,0 +1,158 @@
+{
+  "politician_id": "2efb2f25-ca8b-4fd6-b733-891e27724e67",
+  "findings": [
+    {
+      "id": "34d025a5bb9cd3622d812726aa3ace707f80c35e1485fe13fedb63ad589c86c8",
+      "kind": "own-words",
+      "url": "https://thephiladelphiacitizen.org/how-lisa-deeley-saved-democracy/",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "It’s how the chips fell",
+      "note": "As chair of the city commissioners who ran the count in Philadelphia, about the days in which its votes were counted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-23T22:56:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/08a35f9e121a1aad029471e5ba0cd90515d3e9744a477f0d8ca773b54892afd4",
+          "sha256": "08a35f9e121a1aad029471e5ba0cd90515d3e9744a477f0d8ca773b54892afd4"
+        }
+      }
+    },
+    {
+      "id": "351dbd234a201461a102414c31f8243c825618a63b21422b37c3efa5574b57d8",
+      "kind": "own-words",
+      "url": "https://thephiladelphiacitizen.org/how-lisa-deeley-saved-democracy/",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "We were just churning it out, and we turned the votes in and how they come out, they come out.",
+      "note": "As chair of the city commissioners who ran the count in Philadelphia, about the days in which its votes were counted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "voter guides and debates (2020-election step 56)",
+        "fetched_at": "2026-12-23T22:56:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/08a35f9e121a1aad029471e5ba0cd90515d3e9744a477f0d8ca773b54892afd4",
+          "sha256": "08a35f9e121a1aad029471e5ba0cd90515d3e9744a477f0d8ca773b54892afd4"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Philadelphia \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Parker commissioners",
+        "search: Philadelphia City Commissioners Bluestein Deeley Sabir SAVE America Act voter ID statement",
+        "search: Philadelphia City Council resolution SAVE Act OR \"voter ID\" Krasner OR Parker OR Brooks OR Landau",
+        "https://6abc.com/post/pennsylvania-officials-rejecting-president-trumps-call-nationalize-elections/18555171/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Lisa Deeley\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Lisa Deeley\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Lisa Deeley\" Philadelphia City Commissioner Pennsylvania campaign website issues abortion life reproductive rights; \"Lisa Deeley\" Philadelphia City Commissioner Pennsylvania candidate questionnaire voter guide answers abortion exceptions weeks; \"Lisa Deeley\" Philadelphia City Commissioner Pennsylvania abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 5 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Lisa Deeley\" Philadelphia Pennsylvania oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Lisa Deeley\" Philadelphia Pennsylvania candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Lisa M. Deeley Philadelphia Pennsylvania city commissioner candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 16 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:10:43Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

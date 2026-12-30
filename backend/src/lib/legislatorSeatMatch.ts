@@ -31,7 +31,11 @@ export interface Holder {
   fullName: string;
 }
 
-export interface OsPerson { ocdId: string; chamber: Chamber; district: string; name: string; links: string }
+export interface OsPerson {
+  ocdId: string; chamber: Chamber; district: string; name: string; links: string;
+  /** The record's email, when it has one. Its local part can carry a name the record no longer shows. */
+  email?: string;
+}
 
 export interface IdRow {
   politicianId: string;
@@ -86,12 +90,23 @@ export function familyAgrees(ourFullName: string, theirName: string): boolean {
   return (ours.length >= 3 && theirs.has(ours.slice(-2).join(''))) || (ourGlued.length > 4 && glued.endsWith(ourGlued));
 }
 
+/**
+ * True when Open States lists someone of this family name anywhere in the file: in a record's name, or in the local
+ * part of its email ("caroline.fairly@house.texas.gov" on the record named "Caroline Dunmoyer": a surname change).
+ * Used by the member-id health check to tell "Open States has not published them yet" from "we did not link them";
+ * never to link anyone (that is matchState, by seat).
+ */
+export function openStatesListsName(ourFullName: string, people: OsPerson[]): boolean {
+  return people.some((p) => familyAgrees(ourFullName, p.name)
+    || (!!p.email && familyAgrees(ourFullName, p.email.split('@')[0].replace(/[._-]+/g, ' '))));
+}
+
 export function parseOpenStatesCsv(rows: Record<string, string>[]): OsPerson[] {
   return rows
     .filter((r) => r.current_chamber === 'upper' || r.current_chamber === 'lower')
     .map((r) => ({
       ocdId: r.id, chamber: r.current_chamber as Chamber, district: r.current_district ?? '',
-      name: r.name ?? '', links: `${r.links ?? ''};${r.sources ?? ''}`,
+      name: r.name ?? '', links: `${r.links ?? ''};${r.sources ?? ''}`, email: r.email ?? '',
     }));
 }
 

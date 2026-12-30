@@ -199,6 +199,156 @@
         "fetched_at": "2026-11-01T01:41:00.273Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "89d0e01b6fb033e82c6f7a14d76317bb6f6d654cb4b9c62e786b282debf1e3f1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: yea (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "663923d774355b66a31397856bd014117fbbb778666397604dcf27e6ab8c2d5e",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Engrossment (Yea and Nay No. 236)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Engrossment (Yea and Nay No. 236), 2026-07-22: yea (tally 119–33); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b769b850f89d9f977dabe4c860bd11f46d82554a193efcc5decd8a1109a12a48",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H5595",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5595-2025",
+      "act": "yea",
+      "motion": "H.5595 On Enactment (Yea and Nay No. 262)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5595 On Enactment (Yea and Nay No. 262), 2026-07-31: yea (tally 121–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 22 (Massachusetts law of 2026)",
+        "fetched_at": "2026-12-26T22:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "130d2f3959b226f19d4057279af4b408bafc78ec947e1f092af5081da45f93d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House S. 2726 On passing to be engrossed, as amended",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House S. 2726 On passing to be engrossed, as amended, 2026-06-10: yea (tally 153–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "444612ee264e1aef8d8bdf238d752e195a10279e882a43d3ed37e33a3f597fa7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2726-2025",
+      "act": "yea",
+      "motion": "House Enacted - 156 YEAS to 1 NAYS",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA House, House Enacted - 156 YEAS to 1 NAYS, 2026-07-31: yea (tally 151–1); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "efa5c0aca6ae2fa1406da46f0a2c043185e4b8665e6d447e792b90aecb83c647",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H5123",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5123-2022",
+      "act": "yea",
+      "motion": "House  Passage: further amendment, which replaces the whole bill (H. 5169), adopted - 126 YEAS to 27 NAYS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MA House, House  Passage: further amendment, which replaces the whole bill (H. 5169), adopted - 126 YEAS to 27 NAYS, 2022-07-29: yea (tally 126–27).",
+      "subjects": [
+        "let people with incomes up to five times the poverty line get state help with health insurance costs, for two years"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -273,6 +423,145 @@
       "found": 1,
       "at": "2026-11-01T01:41:00.273Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Massachusetts voter ID ballot question 2026 legislators statement",
+        "search: Massachusetts state representative candidate questionnaire voter ID Vote411",
+        "search: Massachusetts Legislature Election Laws Committee hearing voter ID bill testimony",
+        "search: Massachusetts state senator SAVE Act proof of citizenship statement Spilka OR Finegold OR Edwards",
+        "search: Massachusetts Republican legislators voter ID Tarr Ayers Tarsky Kilcoyne Donaghue",
+        "search: Massachusetts House Speaker Mariano voter ID comments",
+        "search: Massachusetts voter ID initiative petition 2026 Republicans signatures legislators",
+        "search: Massachusetts mail-in voting ID number Legislature VOTES Act Galvin legislators",
+        "search: Massachusetts House debate amendment voter ID roll call Republicans",
+        "search: Massachusetts lawmakers SAVE America Act oppose state legislators letter",
+        "search: Massachusetts candidate debate voter ID photo ID polls state senate race",
+        "search: Massachusetts League of Women Voters voter guide state representative voter ID answer",
+        "search: Ternullo condemns Michael Day vote against voter ID amendment 1587",
+        "search: Massachusetts politicians decry SAVE America Act voter ID February 2026",
+        "search: Jeff Roy Franklin Observer debate in print voter ID Question",
+        "search: House rejects voter ID amendment Lombardo budget 27-131 State House News",
+        "search: voter ID Massachusetts state rep op-ed OR newsletter OR my position Democrat representative",
+        "search: GOP push to require voter ID fizzles out Massachusetts",
+        "search: Massachusetts Senate budget amendment voter ID Senate vote Dooner OR Cronin OR Rodrigues OR Moore",
+        "search: Massachusetts Republican candidate state rep 2024 campaign website election integrity voter ID Question 5",
+        "search: Massachusetts voter ID ballot question 2026 legislators say",
+        "search: Massachusetts Joint Committee on Election Laws hearing voter ID bill testimony",
+        "search: Massachusetts House debate voter ID amendment Mariano Michlewitz",
+        "search: Massachusetts SAVE Act proof of citizenship Galvin Spilka Mariano statement",
+        "search: Massachusetts Senate Republicans voter ID Tarr Tarsky Dooner bill",
+        "search: Massachusetts voter ID initiative petition 2026 ballot Legislature Democrats respond",
+        "search: Massachusetts mail-in ballot ID number bill legislators",
+        "search: State House News Service voter ID Massachusetts Republicans amendment rejected",
+        "search: malegislature.gov voter identification bill H. S. photo ID polls",
+        "search: Massachusetts lawmakers SAVE America Act oppose Trump executive order elections citizenship",
+        "search: Massachusetts voter ID Question 2026 Keenan Cronin Rodrigues Michlewitz op-ed",
+        "search: Massachusetts voter ID poll lawmakers Ayers Cahill Ouellette Hamilton Reid",
+        "search: Massachusetts House rejects photo ID amendment FY2027 budget Lombardo Thurber",
+        "search: Massachusetts politicians decry SAVE America Act voter ID Boston Globe February 2026",
+        "search: GOP push to require voter ID fizzles out Massachusetts signatures",
+        "search: Massachusetts Senate budget amendment voter ID Fattman Dooner rejected roll call",
+        "search: Massachusetts House Democrats voter ID ballot question 2026 statement Mariano",
+        "search: Massachusetts legislators SAVE Act letter oppose state legislators sign",
+        "search: Massachusetts Republican legislators voter ID bill Tarr Ayers Cahill press release",
+        "search: Massachusetts voter ID ballot question 2026 Spilka Mariano op-ed",
+        "search: Massachusetts Senate Democrats statement Trump executive order elections proof of citizenship mail ballots",
+        "search: Massachusetts lawmakers testimony voter ID hearing Joint Committee on Election Laws",
+        "search: Massachusetts state representative op-ed voter ID photo ID polls",
+        "search: Massachusetts Senate Republican Caucus voter ID initiative petition legislature",
+        "search: Massachusetts Galvin SAVE Act voter rolls DOJ lawsuit legislators statement",
+        "search: Massachusetts legislators amicus brief mail ballot ID proof of citizenship executive order",
+        "search: Massachusetts voter ID question November 2026 ballot lawmakers quoted",
+        "search: Massachusetts state senator newsletter voter ID SAVE America Act",
+        "search: Massachusetts politicians decry SAVE America Act voter ID boston.com",
+        "search: Massachusetts House Republican Leader Brad Jones voter ID OR Andrew Tarr voter ID",
+        "search: Massachusetts legislature Election Laws committee voter ID hearing July 2025 Republicans testify Cataldo Cronin",
+        "search: Massachusetts lawmakers react Trump executive order mail-in voting state Rep Sen statement Election Laws",
+        "search: Massachusetts Democratic lawmakers letter Congress delegation SAVE Act state legislators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mark Cusack\" Massachusetts state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Mark J. Cusack Representative Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:30:41.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Cusack\" Massachusetts state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mark Cusack\" Massachusetts state representative candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Mark J. Cusack of Massachusetts house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Mark J. Cusack Massachusetts house of representatives official website issues health care\": finished",
+        "12 pages listed, 12 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:07:41Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

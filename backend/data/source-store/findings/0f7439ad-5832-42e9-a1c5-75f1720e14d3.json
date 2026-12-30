@@ -170,7 +170,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:43.636Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fa6877e8e7512aa608b51d907a613f98d97fec391d7c8a535928ba8c5761a2f6",
+          "sha256": "fa6877e8e7512aa608b51d907a613f98d97fec391d7c8a535928ba8c5761a2f6"
+        }
       }
     },
     {
@@ -190,7 +194,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:43.636Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fa6877e8e7512aa608b51d907a613f98d97fec391d7c8a535928ba8c5761a2f6",
+          "sha256": "fa6877e8e7512aa608b51d907a613f98d97fec391d7c8a535928ba8c5761a2f6"
+        }
       }
     },
     {
@@ -211,7 +219,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:43.636Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/fa6877e8e7512aa608b51d907a613f98d97fec391d7c8a535928ba8c5761a2f6",
+          "sha256": "fa6877e8e7512aa608b51d907a613f98d97fec391d7c8a535928ba8c5761a2f6"
+        }
       }
     },
     {
@@ -232,6 +244,355 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T17:22:43.636Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "5240a1dfb3a4fce9a64680528b41405429bf800b954a629c15f5b55835214061",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1583",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1583-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-02-05, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of OR-SB-1583-2024 (introduced 2024-02-05, sponsor list on file, which does not name a lead sponsor): SB 1583 (2024 Oregon Regular Session): Relating to access to materials; declaring an emergency.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/OR-SB1583-2024",
+          "sha256": "e73c71c5715f5bdb8c5cc3a18fb3f2558cbc78cbe7696b5f9751f6749cfd969d"
+        }
+      }
+    },
+    {
+      "id": "9c72021bacee1418a4b3b91fcbadffb4d7bcf7acaf2dcbd4ff77196d17489039",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2107",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2107-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (34-25).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a2e3a2e5958c9e3afda76d455264be970aa7d28cf0f71bf3ca1139b00df1c54",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/housedemocrats/Documents/Oregon%20House%20Democrats%20Prioritize%20Community%20and%20School%20Safety,%20Pass%20Gun%20Violence%20Prevention%20Bill.pdf",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "I have seen the devastating effects of this violence firsthand when treating gun violence victims in the Emergency Department,” said Representative Travis Nelson (D-N & NE Portland), a registered nurse. “It’s time to break this cycle of violence. This will help move our state to one in which our children and communities do not fear for their lives.",
+      "note": "Quote in a House majority press release on House passage of HB 2005. [Same words as finding abdcd87b00, with the spaces in the address written as %20.]",
+      "subjects": [
+        "gun violence prevention bill"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 19 (2026-12-23)",
+        "fetched_at": "2026-12-23T22:49:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "43c2340531bd55ca3bc26c2fb60d3f3148ff5c3fa52917e1993e0b8481a8a956",
+      "kind": "record",
+      "url": "https://apps.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/80252",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Testimony in support of HB 2002 before an Oregon legislative committee (2023 session per page address).",
+      "note": "Testimony in support of HB 2002 before an Oregon legislative committee (2023 session per page address). The page says: I am here today in support of House Bill 2002. This bill would strengthen and expand access to our state’s protections around abortion and other reproductive health services, as well as gender- affirming care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd83f99f278a125dca77b0c4dc37f46e5ec184e071ccfd27d81e04f9c60cc6ed",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/80252",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We must protect providers who provide reproductive healthcare – such as birth control, family planning, and abortion – from disingenuous civil and criminal liability and recrimination, especially from out-of-state parties and governments.",
+      "note": "In testimony on HB 2002, about shielding abortion providers from liability.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/af2fde8b50a726e5fdf395fc7214ff362ab33c89eeb826f02e8e4815d022b94a",
+          "sha256": "af2fde8b50a726e5fdf395fc7214ff362ab33c89eeb826f02e8e4815d022b94a"
+        }
+      }
+    },
+    {
+      "id": "1a68977f550416ae5c2b73c336b7c48c492d82b943f760285ccc9c80ce322d87",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3193a09",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I believe in protecting every person’s right to make their own reproductive choices, which includes ensuring that everyone has access to contraception and abortion.",
+      "note": "In a legislative newsletter after the leaked Supreme Court memo on Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/85e1c4c43995ea0a3e9d2e268334a17e34b6f0369c485c5746573e870f536a57",
+          "sha256": "85e1c4c43995ea0a3e9d2e268334a17e34b6f0369c485c5746573e870f536a57"
+        }
+      }
+    },
+    {
+      "id": "0ca5d9cf4538fee66fbdcf8b9bb01aae6fb7e76021d62bc5e1f078def9f0bd8b",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/ORLEG/bulletins/3193a09",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oregon needs to continue our history of protecting the right to abortion.",
+      "note": "In the same newsletter, about Oregon law, Measure 106 and the Reproductive Health Equity Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/85e1c4c43995ea0a3e9d2e268334a17e34b6f0369c485c5746573e870f536a57",
+          "sha256": "85e1c4c43995ea0a3e9d2e268334a17e34b6f0369c485c5746573e870f536a57"
+        }
+      }
+    },
+    {
+      "id": "65ceaf94ae4d4a99e815141441e7332e72e64b743f091b63c69242b3ecf9e182",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2023R1/Downloads/PublicTestimonyDocument/80252",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oregon has done much to protect the right to choose, and in the wake of Roe v Wade being overturned, it is essential that we strengthen those protections even more.",
+      "note": "In testimony on HB 2002.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/af2fde8b50a726e5fdf395fc7214ff362ab33c89eeb826f02e8e4815d022b94a",
+          "sha256": "af2fde8b50a726e5fdf395fc7214ff362ab33c89eeb826f02e8e4815d022b94a"
+        }
+      }
+    },
+    {
+      "id": "82047573f1cc826c1684af544a80b381bf9a4b8e4df65f9da96b6099c44b46c8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2586",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Oregon House Bill 2586 (2025), a bill to let asylum seekers who have not lived in another state avoid the higher tuition that public universities charge nonresidents",
+      "note": "ACT: voted Yes in the House on Oregon House Bill 2586 (2025), passed 36 to 18. The text (https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2586/Enrolled): \"A student who is a refugee, asylum seeker or special immigrant visa holder and who has not previously established residence in any state or territory of the United States or the District of Columbia other than Oregon shall qualify for exemption from nonresident tuition\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8d8cd01af714869257a1888be355f746209497568fd2d7d78ab9a9655eeea438",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a86392e3b4d6c7c004c65a56c46227bd86841d9e073587eaec5ea7895a2126d",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "yea",
+      "motion": "Carried by Nelson. Passed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "OR House, Carried by Nelson. Passed., 2025-06-09: yea (tally 34–21); census gate: none.",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "188a3b0b0dc90fe0fb4503c0a45f92b694469a3158e944dbef6f8a77427f0471",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1089-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1089 (2023): Relating to the Universal Health Plan Governance Board; and declaring an emergency.",
+      "subjects": [
+        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "116e4daac472a52a36d7ecbbb2328c8433ca81934f46b3d9c1dbf59aab36d76f",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB1089",
+      "date": "2023-06-23",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1089-2023",
+      "act": "yea",
+      "motion": "Third reading. Carried by Nelson, Gamba. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Nelson, Gamba. Passed., 2023-06-23: yea (tally 34–21).",
+      "subjects": [
+        "create a board to draw up a plan for how the state would pay for and run a universal health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4357404fdce4eaad965d66a5da34b032f9082bbac2554b57618db8257d18d1a9",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2010",
+      "date": "2025-02-27",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2010-2025",
+      "act": "yea",
+      "motion": "Third reading. Carried by Pham H. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading. Carried by Pham H. Passed., 2025-02-27: yea (tally 40–15).",
+      "subjects": [
+        "extend state charges on health plans and hospitals, and a fund paying part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07372ebe2dd781dc0c509af8e749994a13ba719b32a2704a5058373b35f3f8cd",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SJR33",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SJR-33-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SJR 33 (2023): Proposing amendment to Oregon Constitution relating to an enumeration of equal rights.",
+      "subjects": [
+        "a proposed amendment to end the ban on same-sex marriage in the Oregon constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -259,6 +620,148 @@
       "found": 4,
       "at": "2026-11-21T17:22:43.636Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Oregon Vote411 voter guide candidate legislature voter ID question",
+        "search: Oregon legislator voter ID photo ID polls statement Republican",
+        "search: Oregon SAVE Act proof of citizenship legislators statement",
+        "search: Oregon voter ID initiative petition Kevin Mannix Christine Drazan",
+        "search: Oregon mail ballot signature verification ID number legislators Senate Republicans",
+        "search: Oregon candidate questionnaire election integrity voter ID state representative 2024",
+        "search: Oregon Capital Chronicle voter ID bill hearing lawmakers",
+        "search: OPB voter ID Oregon lawmakers say",
+        "search: Oregon DMV motor voter noncitizens registered legislators response proof of citizenship",
+        "search: Oregon Republican caucus newsletter voter ID election integrity",
+        "search: Oregon congressional candidate Alek Skarlatos voter ID",
+        "search: Oregon governor debate 2026 voter ID Drazan Kotek",
+        "search: Oregon lawmakers raise alarms SAVE Act mail-in ballots registration KLCC",
+        "search: Oregon House Bill 3872 2025 in-person voting government ID Drazan",
+        "search: Oregon Senate Bill 210 end vote by mail David Brock Smith testimony voter ID",
+        "search: Oregon Catalyst lawmakers urge Trump action voter ID letter signers",
+        "search: Oregon officials clash voter registration reforms SAVE Act debate KATU",
+        "search: particularly horrendous Oregon leaders slam SAVE Act",
+        "search: Oregon motor voter legislature 2026 session bill citizenship verification",
+        "search: Oregon Republican lawmakers call for voter roll audit motor voter error",
+        "search: oregoncatalyst.com Oregon Lawmakers urge Trump action on Voter ID",
+        "search: Oregon 2024 voters pamphlet candidate statement state representative voter ID election integrity",
+        "search: Oregon Senate Republicans press release voter ID proof of citizenship Bonham Thatcher Linthicum",
+        "search: Oregon legislators voter ID bill hearing testimony Republican Democrat",
+        "search: Oregon Initiative Petition voter ID IP 2026 ballot measure legislators say",
+        "search: Oregon Capital Chronicle voter ID Republicans Drazan Bonham Mannix",
+        "search: Oregon SAVE Act proof of citizenship legislators statement Oregon Senate Republicans",
+        "search: Oregon Legislature voter ID bill House Rules Committee Senate Rules testimony olis",
+        "search: Oregon vote by mail signature verification ID number bill Skarlatos Reschke Breese-Iverson voter ID",
+        "search: Oregon Senate floor debate voter ID bill Thatcher Linthicum Girod Hayden",
+        "search: Oregon Democrats Fahey Prozanski Lieber elections bill proof of citizenship voter ID quote",
+        "search: Oregon Journal Senate House voter identification bill SB HB 2025 session",
+        "search: Oregon Republican caucus press release voter ID",
+        "search: Oregon OPB voter ID ballot measure signatures Republicans lawmakers",
+        "search: Oregon lawmakers voter ID Trump executive order mail ballots respond",
+        "search: Oregon SB 210 Brock Smith end vote by mail voter ID Senate Rules hearing lawmakers quoted",
+        "search: Oregon lawmakers rally to defend voting by mail Trump",
+        "search: Oregon HB 3470 Drazan citizenship verification automatic voter registration hearing",
+        "search: Oregon 1,600 noncitizens registered motor voter legislators hearing proof of citizenship",
+        "search: Oregon 2026 session voter ID bill SB 1508 SB 1592 elections Rules committee",
+        "search: Oregon legislators SAVE Act proof of citizenship vote statement Republican Oregon",
+        "search: Oregon voter ID initiative legislators Republican caucus press release",
+        "search: Oregon Rep. Christine Drazan voter ID op-ed",
+        "search: Oregon Senate Republicans voter ID photo ID bill Linthicum Hayden Thatcher",
+        "search: Oregon vote by mail signature verification ID number legislators letter Secretary of State Read",
+        "search: Oregon Democrats oppose SAVE America Act statement Wyden Merkley Bynum Dexter Hoyle Salinas",
+        "search: Oregon DMV motor voter noncitizens registered legislators Republicans call for proof of citizenship",
+        "search: Oregon Trump executive order elections proof of citizenship lawsuit Rayfield legislators",
+        "search: Oregon voter ID ballot measure 2026 initiative petition Mannix OR Reschke OR Breese-Iverson",
+        "search: Oregon House Republicans newsletter election integrity voter ID Diehl Boice Helfrich Wright",
+        "search: Oregon legislator quoted voter ID Salem hearing testimony Senate Rules committee",
+        "search: Oregon Capital Chronicle voter ID legislators say",
+        "search: Oregon Republicans ask governor Kotek protect voter rolls letter signed legislators Drazan Anderson",
+        "search: Oregon Senate Republicans Brock Smith Linthicum end vote by mail SB 210 voter ID in person press release",
+        "search: Oregon legislators Democrats respond Republican letter Trump voter ID Motor Voter Fahey Lieber Golden",
+        "search: oregonlegislature.gov houserepublicans voter ID citizenship automatic voter registration press release",
+        "search: Oregon Republican candidate legislature voter ID campaign photo ID voter guide 2026",
+        "search: SB 1075 Oregon proof of citizenship register to vote chief sponsors Senators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Travis Nelson\" Oregon state representative asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Travis Nelson\" Oregon state representative campaign website issues abortion life reproductive rights; \"Travis Nelson\" Oregon state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Travis Nelson\" Oregon state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Travis Nelson\" Oregon state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Travis Nelson\" Oregon state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.salemreporter.com/2025/06/10/oregon-freedom-to-read-library-bill-heads-to-governors-desk/ (NOT OPENED bars Claude by name)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

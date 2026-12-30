@@ -1,0 +1,419 @@
+{
+  "politician_id": "252d2e2f-95aa-4f01-9c62-c2090cbe4f7f",
+  "findings": [
+    {
+      "id": "edaff24decfce54e306b9e04b304137352e047005a82f8ca1449d5ca81546367",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/SB0303/id/1110086",
+      "date": "2021-10-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-303-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (56-51).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1c501014e313733b788576fdc80840cef6a9a1509d78c9cda52a1eb7fa770eed",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2021-2022/concurrentresolutionintroduced/House/pdf/2021-HICR-0010.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "duly assembled for the purpose of counting the electoral ballots cast in the 2020 presidential election",
+      "act": "sponsor",
+      "motion": "MI HCR 10 (2021): asks for a committee on the part Michigan residents had in the January 6 attack",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e9e92446cc752080a6f9076fa0974763b29c63f16236f79bb6ded8c718008ef5",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-HB-5187",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5187-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 104",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 104, 2022-03-10: yea (tally 61–40); census gate: none.",
+      "subjects": [
+        "no emergency orders restricting gun possession, sale or carry",
+        "no emergency seizure or registration of firearms",
+        "gun stores and ranges may not be closed in an emergency",
+        "lawsuits with attorney fees for violations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-05T19:47:07.650422Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MI-HB-5187-2021.engrossed.html",
+          "sha256": "a42b962726c7fec52708d285fa495132545408fa2fcc3beb9cd02c25327ff651"
+        }
+      }
+    },
+    {
+      "id": "4b98f17c2a78373c1211fea5d9f3d3451e082d58555240787b2269ad08e1dfd4",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-HB-4030",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4030-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 243",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 243, 2021-05-26: yea (tally 66–43); census gate: none.",
+      "subjects": [
+        "concealed pistol license fee lowered from $100 to not more than $45",
+        "fee split among county and state changed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-05T19:47:07.650422Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MI-HB-4030-2021.engrossed.html",
+          "sha256": "5ecf434c7560ccae9820e4a526f65edea6bef55174690c2a5d7f048eb19ccc65"
+        }
+      }
+    },
+    {
+      "id": "d64453e76fee58a412a82b5804be722c469b3326002eaea23ea994a66b317511",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-SB-0011",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-11-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 102",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 102, 2022-03-10: yea (tally 58–43); census gate: none.",
+      "subjects": [
+        "concealed pistol licenses must still be issued during declared emergencies",
+        "renewal licensing and fingerprinting continue in emergencies"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-05T19:47:07.650422Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MI-SB-11-2021.enrolled.html",
+          "sha256": "35114fe1f622a657d2fac12d795729fb7df0287b3c6e7631c429413cc7ae28e6"
+        }
+      }
+    },
+    {
+      "id": "de9d5ee27be509092cddc12aa232c6157a1d1db9670f8b06c2be72554854f2ba",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-HB-5179",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5179-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-5179-2019 (LegiScan sponsor list): Health: abortion; reproductive health act; create. Creates new act. TIE BAR WITH: SB 0623'19, HB 5180'19, SB 0624'19, HB 5181'19, SB 0625'19, HB 5182'19, SB 0626'19, HB 5183'19, SB 0627'19, HB 5184'19, SB 0628'19, HB 5185'19.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-HB-5179-2019/MI-HB-5179-2019.introduced.txt",
+          "sha256": "0c73eef9b94f5d5db8d18c18193a2fee2b3adaf0f1dea82159a7ed64a304a6ea"
+        }
+      }
+    },
+    {
+      "id": "f0b4f03e6efacf0da5474d85ae192518d898a62153247aac9a83e2a4c9fc5eb4",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-HB-4169",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4169-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-4169-2021 (LegiScan sponsor list): Natural resources: gas and oil; hydraulic fracturing; require notice and an opportunity for a public hearing prior to authorizing. Amends secs. 1301 & 61525 of 1994 PA 451 (MCL 324.1301 & 324.61525)..",
+      "subjects": [
+        "requires a public hearing on request before a well is approved for fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:07:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4169-2021.introduced.txt",
+          "sha256": "9b63747be0024e8026c78b30b5adbd83ea6b716befa29f28692b0bf93aa0bfd9"
+        }
+      }
+    },
+    {
+      "id": "1b28c3b1380afc2eaa7b93bf555211669d3b08a53023a633bf1460d4174ee192",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-HB-4474",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4474-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-4474-2019 (LegiScan sponsor list): Natural resources; gas and oil; hydraulic fracturing; require notice and an opportunity for a public hearing prior to authorizing. Amends secs. 1301 & 61525 of 1994 PA 451 (MCL 324.1301 & 324.61525)..",
+      "subjects": [
+        "Requires a local public hearing on request before a fracking permit or authorization is issued",
+        "Requires disclosure of whether a proposed well will be used for fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:24:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4474-2019.introduced.txt",
+          "sha256": "43d8014154e4c1e528f45831553f765a04ac06b544f8673092d1094f49c12b7b"
+        }
+      }
+    },
+    {
+      "id": "d17498140d721d4495e976938c548b19457459bcad242ea6fa630d5c50637dca",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2022-HR-0250",
+      "date": "2022-03-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-250-2021",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 101",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 101, 2022-03-09: nay (tally 62–40); census gate: none.",
+      "subjects": [
+        "calls for policies that increase domestic oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HR-250-2021.enrolled.txt",
+          "sha256": "283b13843c4b5b46c46d7f0ddbab032d4efa8dde4a078192d61553e0081f3ba8"
+        }
+      }
+    },
+    {
+      "id": "9e57926356abee8fed3220ed2c1cf3bcf06f6dd37aa533fd8295ca863da4fc8e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2019-HR-0078",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HR-78-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HR 78 (2019): A resolution to urge the United States Department of Justice to reverse its position affirming the federal court decision to strike down the entire Affordable C",
+      "subjects": [
+        "urge the US Justice Department to reverse its support for a court ruling that struck down the entire Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46e58278eb16911279c5c991c01201d1a57bebfaf77c9ef35c764f965b8e555d",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2021-HJR-J",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-HJRJ-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR J (2021): Civil rights: sexual orientation discrimination; certain references to marriage; make gender neutral. Amends sec. 1, art. X & repeals sec. 25, art. I of the sta",
+      "subjects": [
+        "a proposed amendment to end the ban on same-sex marriage in the Michigan constitution and to make its words on property rights gender-neutra"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8cdedb0f240139961f16f7d7f143c7f8ade74a9db5dd7bebcdb38b52a32296e2",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2022-HB-5824",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5824-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 5824 (2022): Public employees and officers: compensation and benefits; public employee domestic partner benefit restriction act; repeal. Repeals 2011 PA 297 (MCL 15.581 - 15",
+      "subjects": [
+        "a bill to repeal a Michigan law that restricts benefits for domestic partners of public employees"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Wayne County Michigan \"proof of citizenship\" OR \"SAVE Act\" OR \"voter ID\" commission clerk Garrett Evans",
+        "search: Wayne County Commission resolution oppose proof of citizenship \"Michigan SAVE Act\" commissioners vote Kinloch Baydoun"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alex Garza\" Wayne County Michigan asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Alex Garza\" Wayne County Michigan guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.legislature.mi.gov/documents/2021-2022/concurrentresolutionintroduced/House/pdf/2021-HICR-0010.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.259Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 3,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alex Garza\" Wayne County Michigan oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alex Garza\" Wayne County Michigan candidate questionnaire library book bans: finished",
+        "12 pages listed, 3 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48983/race/8548/election/799 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48983/race/8532/election/976 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
+}

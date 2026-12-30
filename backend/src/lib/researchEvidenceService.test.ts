@@ -136,11 +136,47 @@ describe('accumulateEvidence', () => {
     warn.mockRestore();
   });
 
+  // DE-256 (2026-12-26): 1,011 draft passages were a page's title and menu, cut there because the name is there.
+  it('skips a snippet that is only a website menu, and names the way to publish the quote', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 'He voted for the bill.', snippet_index: 0, batch_id: 'b' };
+    mockQuery.mockResolvedValueOnce({ rows: [], rowCount: 1 });
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    const n = await accumulateEvidence([r, { ...r, snippet: 'Congressman Dan Newhouse Skip to main content ABOUT About Dan on the Issues Committees and Caucuses CONTACT Email Dan', snippet_index: 1 }]);
+    expect(n).toBe(1);
+    expect(mockQuery.mock.calls.filter((c: any[]) => /INSERT INTO inform\.politician_context_evidence/.test(String(c[0])))).toHaveLength(1);
+    expect(warn).toHaveBeenCalledWith(expect.stringMatching(/menu.*--hand-quote/));
+    warn.mockRestore();
+  });
+
   it('returns the number of rows actually inserted (sum of rowCount), not the number attempted', async () => {
     const { accumulateEvidence } = await import('./researchEvidenceService.js');
     const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 's', snippet_index: 0, batch_id: 'b' };
     mockQuery.mockResolvedValueOnce({ rows: [], rowCount: 1 }).mockResolvedValueOnce({ rows: [], rowCount: 0 });
     expect(await accumulateEvidence([r, { ...r, snippet_index: 1 }])).toBe(1);
+  });
+
+  // DE-326 (2026-12-28): the unique index had no season, so a Season 3 quote was dropped without a word when Season 1 or 2
+  // cited the same page. The insert names no index: it must run on the old index and on the one with a season.
+  it('names no season-less index in ON CONFLICT, for the open season and for a draft', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'u', snippet: 's', snippet_index: 0, batch_id: 'b' };
+    await accumulateEvidence([r]);
+    await accumulateEvidence([r], undefined, { seasonId: 'draft-id' });
+    const sqls = mockQuery.mock.calls.map((c: any[]) => String(c[0])).filter((q) => /INSERT INTO inform\.politician_context_evidence/.test(q));
+    expect(sqls).toHaveLength(2);
+    for (const q of sqls) expect(q).toMatch(/ON CONFLICT DO NOTHING/);
+  });
+
+  it('says so when the database stores nothing for a quote', async () => {
+    const { accumulateEvidence } = await import('./researchEvidenceService.js');
+    const r = { politician_id: 'p', topic_id: 't', source_url: 'https://a.example', snippet: 's', snippet_index: 0, batch_id: 'b' };
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    mockQuery.mockResolvedValueOnce({ rows: [], rowCount: 1 }).mockResolvedValueOnce({ rows: [], rowCount: 0 });
+    expect(await accumulateEvidence([r, { ...r, snippet_index: 1 }])).toBe(1);
+    expect(warn).toHaveBeenCalledTimes(1);
+    expect(warn).toHaveBeenCalledWith(expect.stringMatching(/NOT stored.*https:\/\/a\.example #1/));
+    warn.mockRestore();
   });
 
   it('writes on the caller\'s transaction client when given one, not on the pool', async () => {
@@ -664,7 +700,50 @@ describe('resolveResearchReview — citations written on approval, not at queue 
       ['', '   ', 'not-a-url', 'javascript:alert(1)', '  https://b.example  ']);
     const evidenceCalls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
     expect(evidenceCalls).toHaveLength(1);
-    expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Human verified during review]', 'human-review-rev-1']);
+    expect(evidenceCalls[0][1]).toEqual(['p1', 't1', 'https://b.example', '[Quote checked]', 'quote-checked-rev-1']);
+  });
+  // 2026-12-26: 60 draft placements showed "[Human verified during review]" where the quote belongs.
+  describe('humanQuotes', () => {
+    const handRow = { ...reviewRow, evidence: [{ url: 'https://a.example', snippets: [
+      { snippet_index: 0, snippet: 'queued words', verdict: 'name_not_present' },
+    ] }] };
+    const run = async (quotes: { url: string; snippet: string }[]) => {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      mockQuery.mockResolvedValueOnce({ rows: [handRow] });
+      return resolveResearchReview('rev-1', 'editor-1', ['https://a.example'], undefined, undefined, undefined, { humanQuotes: quotes });
+    };
+    it('stores the words the person saw instead of the note', async () => {
+      await run([{ url: 'https://a.example', snippet: '  We had a free and fair election  ' }]);
+      const calls = mockClientQuery.mock.calls.filter((c) => String(c[0]).includes('politician_context_evidence'));
+      expect(calls.map((c) => c[1])).toEqual([['p1', 't1', 'https://a.example', 'We had a free and fair election', 'quote-checked-rev-1']]);
+    });
+    // DE-326: a hand-checked page went the same way as accumulateEvidence, on both the open and the draft branch.
+    it.each([
+      ['the open season', {}],
+      ['a draft season', { season_id: 'draft-id', target_season_status: 'draft' }],
+    ])('names no season-less index for %s, and says so when nothing is stored', async (_n, extra) => {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+      mockQuery.mockReset().mockResolvedValue({ rows: [] });
+      mockQuery.mockResolvedValueOnce({ rows: [{ ...reviewRow, ...extra }] });
+      mockClientQuery.mockImplementation(async (q: unknown) => (
+        String(q).includes('INSERT INTO inform.politician_context_evidence') ? { rows: [], rowCount: 0 } : { rows: [{ number: 3 }], rowCount: 1 }));
+      await resolveResearchReview('rev-1', 'editor-1', ['https://a.example']);
+      const sqls = mockClientQuery.mock.calls.map((c) => String(c[0])).filter((q) => q.includes('INSERT INTO inform.politician_context_evidence'));
+      expect(sqls.length).toBeGreaterThan(0);
+      for (const q of sqls) expect(q).toMatch(/ON CONFLICT DO NOTHING/);
+      expect(warn).toHaveBeenCalledWith(expect.stringMatching(/NOT stored.*https:\/\/a\.example/));
+      warn.mockRestore();
+      mockClientQuery.mockReset().mockResolvedValue({ rows: [], rowCount: 1 });
+    });
+    it.each([
+      ['a party label', { url: 'https://a.example', snippet: 'Republicans continued their attack' }, /party label/],
+      ['no words', { url: 'https://a.example', snippet: '  ' }, /empty/],
+      ['a page nobody checked', { url: 'https://other.example', snippet: 'words' }, /not hand-checked/],
+    ])('refuses %s before writing', async (_n, quote, message) => {
+      await expect(run([quote])).rejects.toMatchObject({ code: 'INCOMPLETE', message: expect.stringMatching(message) });
+      expect(mockConnect).not.toHaveBeenCalled();
+    });
   });
   it.each([7, 2.5])('refuses (INCOMPLETE) a valueOverride of %j that is not an integer 1-5', async (bad) => {
     const { resolveResearchReview } = await import('./researchEvidenceService.js');
@@ -822,6 +901,24 @@ describe('validStoredSpan (I6)', () => {
     expect(validStoredSpan('Jane Doe voted', 'Jane Doe voted', ROLL_URL)).toBeNull();
   });
 
+  it('accepts an official-record line only with an official URL, as the whole snippet', async () => {
+    // officialRecordEvidence.ts. The first ranked-choice approval (rcv-md-01, 2026-12-22) was refused without this case.
+    const { validStoredSpan } = await import('./researchEvidenceService.js');
+    const url = 'https://mgaleg.maryland.gov/2024RS/bills/sb/sb0493f.pdf';
+    const sponsor = 'Official record MD 2024 Regular Session SB493 (Senate): "Doe" (Jane Doe, District 17) is listed as a sponsor.';
+    const vote = 'Official record MD 2024 Regular Session SB493 (Senate, 2024-03-01): "Doe" (Jane Doe, District 17) voted Yea.';
+    // Governor Little's approval (id-s92, 2026-12-24) was refused: the verifier knew the signature line and this rule did not.
+    const signed = 'Official record MD 2024 Regular Session SB493: Signed by the Governor on 2024-04-25.';
+    for (const line of [sponsor, vote, signed]) {
+      expect(validStoredSpan(line, line, url)).toBe(line);
+      expect(validStoredSpan(line, line)).toBeNull();                                // no URL
+      expect(validStoredSpan(line, line, 'https://a.example/sb0493f.pdf')).toBeNull(); // not an official site
+      expect(validStoredSpan(`Note: ${line}`, line, url)).toBeNull();                // not the whole snippet
+    }
+    const bad = sponsor.replace('is listed as a sponsor', 'supports it');
+    expect(validStoredSpan(bad, bad, url)).toBeNull();                               // not a canonical line
+  });
+
   it('accepts a LegiScan line only with a LegiScan bill or roll-call URL, as the whole snippet', async () => {
     const { validStoredSpan } = await import('./researchEvidenceService.js');
     const url = 'https://legiscan.com/TX/bill/HB5337/2025';
@@ -843,6 +940,40 @@ describe('validStoredSpan (I6)', () => {
     const raw = `Councilmember Jane Doe said &ldquo;this is the plan&rdquo; &mdash; and the city&rsquo;s budget ${FULL_SNIPPET}`;
     const decoded = `Councilmember Jane Doe said “this is the plan” — and the city’s budget ${FULL_SNIPPET}`;
     expect(validStoredSpan(raw, decoded)).toBe(decoded);
+  });
+});
+
+describe('resolveResearchReview — quoted words that the approval drops (DE-338)', () => {
+  // The verifier found the quoted words on the page, but no name beside them: only the header row is published.
+  const QUOTE = 'a photo ID should be shown by every voter at every election';
+  const reviewRow = (over: Record<string, unknown> = {}) => ({
+    id: 'rev-w', batch_id: 'batch-w', politician_id: 'p1', full_name_raw: 'Jane Doe', topic_id: 't1', topic_key: 'voting-rights',
+    proposed_value: 3, proposed_reasoning: `Jane Doe wrote: "${QUOTE}".`, evidence_type: 'statement',
+    evidence: [{ url: 'https://a.example', snippets: [
+      { snippet_index: 0, snippet: FULL_SNIPPET, verdict: 'verified', matched_span: SPAN },
+      { snippet_index: 1, snippet: `I think ${QUOTE}, and I said so.`, verdict: 'name_not_present' },
+    ] }],
+    verified_source_count: 1, threshold: 1, status: 'pending', re_research_attempted: false, created_at: '2026-12-28T00:00:00Z', ...over,
+  });
+  const run = async (over: Record<string, unknown> = {}) => {
+    mockQuery.mockClear(); mockClientQuery.mockClear();
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
+    try {
+      const { resolveResearchReview } = await import('./researchEvidenceService.js');
+      mockQuery.mockResolvedValueOnce({ rows: [reviewRow(over)] });
+      await resolveResearchReview('rev-w', 'editor-1');
+      return warn.mock.calls.map((c) => String(c[0])).filter((l) => l.includes('WORDS NOT STORED'));
+    } finally { warn.mockRestore(); }
+  };
+  it('names the person, the page and the reason', async () => {
+    const said = await run();
+    expect(said).toHaveLength(1);
+    expect(said[0]).toMatch(/Jane Doe.*voting-rights.*https:\/\/a\.example \(name_not_present\)/s);
+  });
+  it('is silent when the words are published, for a vote, and for a blank', async () => {
+    expect(await run({ proposed_reasoning: `Jane Doe: "${SPAN}".` })).toEqual([]);
+    expect(await run({ evidence_type: 'record' })).toEqual([]);
+    expect(await run({ proposed_value: 0, proposed_blank_reason: 'no-evidence' })).toEqual([]);
   });
 });
 

@@ -106,7 +106,7 @@ export const springfieldMoConfig: LocaleConfig = {
     { name: 'Abe McGull', role: 'Council Member – Zone 2', termEnd: '2027-04-30T00:00:00Z' },
     { name: 'Brandon Jenson', role: 'Council Member – Zone 3', termEnd: '2027-04-30T00:00:00Z' },
     { name: 'Bruce Adib-Yazdi', role: 'Council Member – Zone 4', termEnd: '2027-04-30T00:00:00Z' },
-    { name: 'Eric Burlison', role: 'U.S. Representative – District 7', termEnd: '2027-01-03T00:00:00Z' },
+    { name: 'Eric Burlison', role: 'U.S. Representative – District 7', termEnd: '2029-01-03T00:00:00Z' },
   ],
 
   sourceUrls: [

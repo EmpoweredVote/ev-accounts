@@ -769,7 +769,371 @@
           "sha256": "1251b7134f4f6b6679a4746d23271fa95fe0cc5479d50d9dff064e78de01cb0b"
         }
       }
+    },
+    {
+      "id": "81e1611c9c68d04c9d2fc348b088ad880bb78fde48911f5a78b020102d53b710",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Vote/83932",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-175-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (28-6).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "898289dbf3ffbc2bab892a40682be0aa58b6c49e572f387a9564624560e397d2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22149",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1110-2021",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass, 2021-03-03: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "reason-based ban (Down syndrome)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c5b7ab6516d1558855c9e6409a316532dd048e06d23733f774ded170e88553f",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2021-03-03: yea (tally 34–1); census gate: near-unanimous.",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f9660385b460b3a6b29cd674495689a908d3fd0b74435e2cd3ed678f6834cd8a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/24248",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1220-2023",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2023-03-06: yea (tally 33–1); census gate: near-unanimous.",
+      "subjects": [
+        "no criminal liability for the patient"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24b7707ba803f378742fb071a0fe199e7f7ae96c43f2f630588c8ab13d404c19",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22486",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6010-2021",
+      "act": "nay",
+      "motion": "Concurred in Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "SD Senate, Concurred in Resolution, 2021-03-03: nay (tally 32–3); census gate: near-unanimous.",
+      "subjects": [
+        "Urges the president to revoke the order halting new oil and gas development on federal lands and waters",
+        "Encourages development of domestic fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-HCR-6010-2021.enrolled.txt",
+          "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
+        }
+      }
+    },
+    {
+      "id": "8e6c79cb9abafb14f17aa1cf560249f088dcdd0b0e133f40b426a063e9d94fa4",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/24817",
+      "date": "2024-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1197-2024",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass, 2024-02-23: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "HB 1197 (2024 South Dakota Regular Session): require the publication of measures taken to restrict the access of obscene"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "406f767b6d3e7fa5206e4c9e2e657ab0cec96f2e8ee708bdeb10863092d4ae55",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/212299.pdf",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-87-2021",
+      "act": "nay",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2021-02-03: nay (tally 19–15).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health plans that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "50a5275ea949a622d46c9760597c67b14647d007eb1d49229cc30102897e480a",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/215715.pdf",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-175-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2021-02-22: yea (tally 30–5).",
+      "subjects": [
+        "let more students get private school scholarships paid by donors who receive a state tax credit, for families earning up to one and a half t"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8fe05cef9948874bdf43d66c425c4d73f0d9def9063533c81e156a4743c7205",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26123",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-190-2025",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-02-13: nay (tally 11–24).",
+      "subjects": [
+        "give property owners a tax credit for private school or homeschool costs that they pay, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: South Dakota legislature voter ID bill 2025 2026 legislators vote proof of citizenship",
+        "search: Vote411 South Dakota 2024 legislative candidates voter ID questionnaire",
+        "search: South Dakota Searchlight candidate questionnaire voter ID legislature",
+        "search: SD Public Broadcasting candidate debate voter ID proof of citizenship legislature",
+        "search: South Dakota SAVE Act legislators statement Dusty Johnson Rounds Thune SAVE America Act",
+        "search: South Dakota absentee ballot ID number bill Mortenson Taffy Howard Liz Larson",
+        "search: South Dakota personal identification affidavit voting bill Jamie Smith Democrats voter ID",
+        "search: South Dakota News Watch candidate voter guide 2024 legislative candidates election integrity",
+        "search: South Dakota legislature proof of citizenship to register to vote bill 2025 hearing testimony",
+        "search: South Dakota Native voters ID Peri Pourier Red Dawn Foster voter ID tribal ID",
+        "search: South Dakota 2026 legislative session election bills citizenship verification voter rolls Searchlight",
+        "search: South Dakota candidate forum 2024 legislative district voter ID Argus Leader Rapid City Journal",
+        "search: South Dakota House vote SB 175 proof of citizenship lawmakers say floor debate Democrats",
+        "search: South Dakota lawmakers voter ID confusion new rules legislator says auditors 2026",
+        "search: South Dakota legislator op-ed voter ID election integrity citizenship column 2025",
+        "search: South Dakota Republican legislative candidate campaign website election integrity voter ID citizens only voting",
+        "search: South Dakota Searchlight 2025 election bills legislature voter ID Carley Mortenson Hansen committee hearing",
+        "search: South Dakota Searchlight 2026 voter ID guidance secretary of state legislators react",
+        "search: South Dakota Freedom Caucus legislators election bills citizenship voter ID statement",
+        "search: South Dakota legislature voter ID bill hearing lawmakers said",
+        "search: South Dakota proof of citizenship to vote bill House committee legislators",
+        "search: South Dakota absentee ballot ID number bill Senate State Affairs testimony",
+        "search: South Dakota Searchlight voter ID personal identification affidavit bill Soye",
+        "search: South Dakota Searchlight citizenship verification voter registration bill 2025 Mortenson OR Hansen OR Howard",
+        "search: South Dakota SAVE Act legislators resolution support proof of citizenship",
+        "search: sdlegislature.gov voter identification bill 2026 session",
+        "search: South Dakota photo ID polls bill Democrats Republicans debate Jamie Smith Liz Larson",
+        "search: South Dakota Public Broadcasting voter ID bill legislators",
+        "search: South Dakota constitutional amendment citizenship voting only citizens ballot measure legislators",
+        "search: South Dakota affidavit instead of ID voting bill repeal legislature",
+        "search: South Dakota Standard OR Dakota News Now legislators election bill voter ID citizenship 2026",
+        "search: SB 175 South Dakota Carley proof of citizenship Senate floor debate Larson Duhamel testimony",
+        "search: South Dakota SJR 503 citizenship amendment House debate Muckey Howard",
+        "search: South Dakota tribal ID voter registration amendment House rejected Pourier Foster",
+        "search: South Dakota SB 75 citizenship driver's license Larson Senate vote lawmakers quoted",
+        "search: South Dakota legislators voter ID proof of citizenship bill press release",
+        "search: South Dakota SAVE Act legislators letter Congress proof of citizenship voting",
+        "search: South Dakota photo ID absentee ballot bill legislator quoted",
+        "search: South Dakota personal affidavit instead of photo ID voting legislator op-ed",
+        "search: South Dakota Searchlight proof of citizenship register to vote bill 2026 lawmakers",
+        "search: South Dakota Searchlight voter ID mail ballot ID number bill Rep. Sen.",
+        "search: Taffy Howard election integrity voter ID citizenship",
+        "search: Liz Larson OR Jamie Smith OR Red Dawn Foster voter ID SAVE Act South Dakota",
+        "search: South Dakota Legislature citizenship verification voter rolls bill Mortenson OR Mehlhaff OR Schoenfish",
+        "search: South Dakota Republican caucus election bill voter ID citizenship newsletter legislative update",
+        "search: South Dakota Democrats legislators oppose proof of citizenship voting SAVE America Act statement",
+        "search: Peri Pourier OR Red Dawn Foster tribal ID voting South Dakota photo ID",
+        "search: Carley SB 175 South Dakota SAVE Act senator said hearing testimony",
+        "search: South Dakota lawmakers House committee proof of citizenship SB 175 vote Rep. said",
+        "search: South Dakota Freedom Caucus election bills voter ID citizenship lawmakers 2026",
+        "search: South Dakota legislator lawsuit SB 175 voter registration League of Women Voters Democratic lawmakers react",
+        "search: South Dakota SB 30 challenge voter citizenship Larson voted against lawmakers said",
+        "search: dakotascout.com voter ID citizenship bill legislators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Red Dawn Foster\" South Dakota state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Red Dawn Foster\" South Dakota state senator campaign website issues abortion life reproductive rights; \"Red Dawn Foster\" South Dakota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Red Dawn Foster\" South Dakota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Red Dawn Foster Senator South Dakota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 4 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:46:29.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Red Dawn Foster\" South Dakota state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Red Dawn Foster\" South Dakota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 2 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ]
 }

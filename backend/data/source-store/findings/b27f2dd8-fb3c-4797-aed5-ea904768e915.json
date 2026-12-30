@@ -49,7 +49,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T15:12:05.808Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/745f6037afdb6774fceddb50e949577cd0f45f26da9e02a70a97865276b29fe3",
+          "sha256": "745f6037afdb6774fceddb50e949577cd0f45f26da9e02a70a97865276b29fe3"
+        }
       }
     },
     {
@@ -428,7 +432,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:35:14.203Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f856919af217410c441476e4fa491b0b5f650f887b61a1d9604a391ea8bf9b8",
+          "sha256": "4f856919af217410c441476e4fa491b0b5f650f887b61a1d9604a391ea8bf9b8"
+        }
       }
     },
     {
@@ -449,6 +457,253 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-31T20:35:14.203Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "d0d2232c166a9d9477c3fb9b8a60087d1bf47f46a4f94aab28aa615f2334d721",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/236/details",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-236-2026",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2026-01-27: yea (tally 35–10); census gate: none.",
+      "subjects": [
+        "civil liability for abortion drug providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7df6ce885f76ec4aa2a95a91e09d4bc1f8f274af4f3ddc820aa8f66c4ae6c574",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/183/details",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-183-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 183 (2026): Income tax deduction for health insurance premiums.",
+      "subjects": [
+        "let people deduct the health insurance premiums they pay from their income for state tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d6caf10d69c7dc87b25bd533bded6ae7a1aa16a397882e41391f43842daf567b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2024-03-05: yea (tally 38–10).",
+      "subjects": [
+        "change several education rules, including letting brothers and sisters of students with disabilities have state education accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "afc68f1fe100cee58ec5ab0f746a486d6ab84dbdaa414c998c0adab0266f22a7",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2024-03-08: yea (tally 39–8).",
+      "subjects": [
+        "change several education rules, including letting brothers and sisters of students with disabilities have state education accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "defde89028129c34b971529e422b3197d1507d08a5143e1184b96947167aeff1",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2025-04-15: yea (tally 32–16).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f5af96082ba3104ed49ddd5e1ad3df2741f4f6abf827741509e9dcf327da45e",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2025-04-24: yea (tally 28–22).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ff3149fcb8fa95c49d9ad67f94960272c54627d852dbb9d968d09221f7768aa0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/358/details",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-358-2025",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2025-02-20: yea (tally 39–10).",
+      "subjects": [
+        "change several education rules, including approved teaching materials and which private schools can take vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b916725f9a5de3a5d0299be7c6711698a18b57047b1e37ef0cfbf5f47cb58232",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/358/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-358-2025",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2025-04-24: yea (tally 37–12).",
+      "subjects": [
+        "change several education rules, including approved teaching materials and which private schools can take vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d239ba3e6a6ad27d1d004787e6282d438b6c7ed052b5dcf6fb96e48402851303",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/373/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-373-2025",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2025-04-24: yea (tally 31–19).",
+      "subjects": [
+        "change several education rules, including when a group can lose the right to give tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "26a44c7d590b42135a746e90e276657d56f232e26998ef2eee51f82fd875986d",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1266/details",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1266-2026",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2026-02-27: yea (tally 28–19).",
+      "subjects": [
+        "change many education rules, including how the state corrects private school voucher payments"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -528,6 +783,77 @@
       "found": 2,
       "at": "2026-10-31T20:35:14.203Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Greg Goode\" Indiana state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Greg Goode\" Indiana state senator campaign website issues abortion life reproductive rights; \"Greg Goode\" Indiana state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Greg Goode\" Indiana state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Greg Goode Senator Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:35:18.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Greg Goode\" Indiana state senator oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Greg Goode\" Indiana state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 9 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/90390/race/30637/election/1456 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/90390/race/24180/election/1357 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

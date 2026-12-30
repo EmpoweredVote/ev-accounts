@@ -1,6 +1,123 @@
 {
   "politician_id": "e5aa41c9-af47-4c55-8f98-32232c682748",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c9e4a69b0508b9196223450e4e73ec86f6a2e295c9db99035cd21c8a37a36d3d",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Passionate about 2nd Amendment rights, the Pro-Life movement, and Securing the Border",
+      "note": "Answer to Ballotpedia's 2024 Candidate Connection survey as candidate for Lieutenant Governor, on policy areas of personal interest",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8",
+          "sha256": "6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8"
+        }
+      }
+    },
+    {
+      "id": "d2c6cd0c87dff20182fff246be2968d2046e49e84cbf86c7b1561863922769dd",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Dave has stood with President Donald Trump from Day One and will be unyielding in his commitment to limiting government, cutting bureaucracy, defending the rights of the unborn, upholding the Second Amendment, and safeguarding Missouri values from the encroachment of big government and the DC liberals.",
+      "note": "Text of the campaign website for the 2024 Lieutenant Governor race, as shown on Ballotpedia; the same sentence is in the 2024 survey",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8",
+          "sha256": "6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8"
+        }
+      }
+    },
+    {
+      "id": "0fa9caabd71cd8782dddf8b92ebc92609b31ed1c50013d07776363fbdc3ee733",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Passionate about 2nd Amendment rights, the Pro-Life movement, and Securing the Border",
+      "note": "His own answer to a candidate profile question on policy passions",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8",
+          "sha256": "6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8"
+        }
+      }
+    },
+    {
+      "id": "caf77ce74a408ef88c57d059ff66dde93677aaf1eac786d1c178bd27d519c741",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "defending the rights of the unborn",
+      "note": "Campaign biography text on his candidacy",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8",
+          "sha256": "6d9ceee806e2300dea3529a382fccf29122e4e439ab27b4fd105dd6d00adfea8"
+        }
+      }
+    },
+    {
+      "id": "3a90ca1d71010c9ec9e288048dcbe9f1ece6c5fd01371268ec95f4f61eaa80eb",
+      "kind": "own-words",
+      "url": "https://ltgov.mo.gov/?p=328",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "protecting the unborn",
+      "note": "Lieutenant Governor's office biography page, about his upbringing and values",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -55,6 +172,128 @@
       "found": 0,
       "at": "2026-11-12T21:23:45.865Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: David Wasinger Missouri \"2020 election\" Biden won OR stolen OR fraud",
+        "search: David Wasinger \"2020 election\" interview OR debate OR statement Missouri lieutenant governor",
+        "search: Wasinger Missouri attorney general OR \"lieutenant governor\" 2020 election stolen Trump Biden answer",
+        "no result in any search mentioned him on the 2020 result; no page opened"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: David Wasinger \"voter ID\" OR \"photo ID\"",
+        "search: David Wasinger \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: David Wasinger Missouri lieutenant governor voter ID would support sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Wasinger\" Missouri Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches with no topic word (own site; questionnaires; interviews and opinion pieces): finished; robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T16:47:28Z",
+      "by": "person-pages test, three searches with no topic word (step 3)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David Wasinger\" Missouri Lieutenant Governor campaign website issues abortion life reproductive rights; \"David Wasinger\" Missouri Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"David Wasinger\" Missouri Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 7 opened, 7 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Wasinger\" Missouri Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Wasinger\" Missouri Lieutenant Governor candidate questionnaire library book bans: finished",
+        "8 pages listed, 1 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/41542/race/8660/election/1110 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/41542/race/6846/election/565 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/41542/race/8660/election/1245 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has David Wasinger of Missouri Lieutenant Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"David Wasinger Missouri Lieutenant Governor official website issues health care\": finished",
+        "17 pages listed, 15 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:20:08Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

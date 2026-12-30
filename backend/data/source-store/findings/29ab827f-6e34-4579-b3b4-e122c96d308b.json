@@ -1,6 +1,32 @@
 {
   "politician_id": "29ab827f-6e34-4579-b3b4-e122c96d308b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "461072350ce7030bad70dc7776276a4055fd28838e4a31b660c01a9df4e59511",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2007/bills/PDF/Srollcal/0086.PDF.pdf",
+      "date": "2007-02-12",
+      "date_precision": "day",
+      "instrument_id": "IN-SJR-7-2007",
+      "act": "yea",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "IN Senate, Third reading passed, 2007-02-12: yea (tally 39–10).",
+      "subjects": [
+        "a proposed amendment to the Indiana constitution to recognize only marriage between one man and one woman and to say that no law requires th"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -68,6 +94,152 @@
       "found": 0,
       "at": "2026-10-31T20:37:02.690Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Bob Deig Indiana Utility Regulatory Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Bob Deig Indiana Senate voter ID vote",
+        "https://indianacapitalchronicle.com/2025/04/08/senate-sends-vote-center-study-student-id-voting-ban-income-tax-cuts-to-governor/",
+        "https://www.ibj.com/articles/indiana-senate-backs-gop-bill-tightening-mail-voter-rules"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bob Deig\" Indiana Utility Regulatory Commissioner asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bob Deig\" Indiana Utility Regulatory Commissioner guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 4 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bob Deig\" Indiana Utility Regulatory Commissioner campaign website issues abortion life reproductive rights; \"Bob Deig\" Indiana Utility Regulatory Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Bob Deig\" Indiana Utility Regulatory Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Bob Deig Utility Regulatory Commissioner Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 0 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:35:31.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bob Deig\" Indiana Utility Regulatory Commissioner oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Bob Deig Indiana Utility Regulatory Commissioner campaign website issues abortion; Bob Deig Indiana candidate questionnaire forum abortion Roe v. Wade; What has Utility Regulatory Commissioner Bob Deig of Indiana said about abortion?); 20 pages listed or crawled, 9 opened, 7 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bob Deig\" Indiana Utility Regulatory Commissioner candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Bob Deig of Indiana Utility Regulatory Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Bob Deig Indiana Utility Regulatory Commissioner official website issues health care\": finished",
+        "14 pages listed, 7 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:05:09Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -141,7 +141,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:10:33.003Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/87872c37756e652defccec99d7f1434b4d4c0ff3884b89d674d0b01ae3bb0c90",
+          "sha256": "87872c37756e652defccec99d7f1434b4d4c0ff3884b89d674d0b01ae3bb0c90"
+        }
       }
     },
     {
@@ -162,7 +166,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:10:33.003Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/87872c37756e652defccec99d7f1434b4d4c0ff3884b89d674d0b01ae3bb0c90",
+          "sha256": "87872c37756e652defccec99d7f1434b4d4c0ff3884b89d674d0b01ae3bb0c90"
+        }
       }
     },
     {
@@ -183,7 +191,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T21:10:33.003Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/87872c37756e652defccec99d7f1434b4d4c0ff3884b89d674d0b01ae3bb0c90",
+          "sha256": "87872c37756e652defccec99d7f1434b4d4c0ff3884b89d674d0b01ae3bb0c90"
+        }
       }
     },
     {
@@ -686,6 +698,766 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "569e788468818097fb3099e2aa2657d39c68341429a992d2f8a6e6d597ed3806",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6068",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6068-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-6068-2025 (cosponsor 2025-11-17): HR 6068 (119th Congress): PROTECT Florida Act.",
+      "subjects": [
+        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
+        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6068-2025.introduced.txt",
+          "sha256": "361bd168726374e77dfcfcbfdc424253b432b0011fb9c342642fd291c73f8b52"
+        }
+      }
+    },
+    {
+      "id": "ab9f27f9454826629d9820527c19613de19011d4eac2f908598363a3f9d2fc1e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/57",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-57-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-03",
+      "note": "co sponsor of US-HJRES-57-2025 (cosponsor 2025-03-03): HJRES 57 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of the Interior relating to \"Oil and Gas and Sulfur Operations in the Outer Continental Shelf-High Pressure High Temperature Updates\".",
+      "subjects": [
+        "Cancels an Interior rule on high pressure, high temperature offshore oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-57-2025.introduced.txt",
+          "sha256": "be3644d42058115505503826955fa5778a639fa4da9712856d75ac9708a8d959"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ed2f727e859908cf9f7410b9c3bdb5e902b99282d1ce3e8115d77884da8318be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-03",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-03): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "b53149feb21fbb9835806baa18b3be9147703f9c42b2b02a4aca897857e22e33",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On passage of H.R. 2, Secure the Border Act",
+      "note": "Voted yes on passage (219-213). Title I of the bill raises the credible fear screening standard to 'more likely than not', sets an asylum application fee of at least $50, delays and limits work permits for applicants (including those who entered between ports of entry), narrows particular-social-group claims, and makes transit through another country a factor against a favorable decision. Title III covers regional cooperation on asylum.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1b490c9d9929089d7ec5812b11b39554a2b70eeae3429012e5b61cb9aaa35e0",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/media/press-releases/rep-laurel-lee-administrations-border-policies-have-led-national-security-and",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "House Republicans know that border security is national security—that is why we must pass the Secure the Border Act. This legislation will increase the number of Border Patrol agents, strengthen current law to protect unaccompanied children, and bolster our border’s infrastructure.",
+      "note": "Prepared floor remarks in support of H.R. 2, naming more Border Patrol agents, child protections and infrastructure as its aims. She does not mention the asylum provisions in the remarks.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9865580f3159869e4101bba47fb0e240407bf30a04f250de1be05e1c2a3aa679",
+          "sha256": "9865580f3159869e4101bba47fb0e240407bf30a04f250de1be05e1c2a3aa679"
+        }
+      }
+    },
+    {
+      "id": "16812e71fc2e102a5faccf39f95457b0d9dd3b36f18d2c56ee00d99102d1ad5b",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/media/press-releases/rep-laurel-lee-administrations-border-policies-have-led-national-security-and",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Allowing an open, lawless border is not humanitarian. When we fail to control our borders, the drug cartels win.",
+      "note": "From the same floor remarks: she says an open border is not humanitarian and ties lack of border control to cartel gains.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9865580f3159869e4101bba47fb0e240407bf30a04f250de1be05e1c2a3aa679",
+          "sha256": "9865580f3159869e4101bba47fb0e240407bf30a04f250de1be05e1c2a3aa679"
+        }
+      }
+    },
+    {
+      "id": "916d912ccb72c0b31dfd9446efa069ce3e9196925f94abc28636ca3d9891ff18",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/media/press-releases/rep-laurel-lees-statement-president-bidens-border-executive-order",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Only now, as the crisis he created starts to impact his re-election campaign, is President Biden willing to act, but it’s too little, too late. Unfortunately, this weak executive order doesn’t repair the damage that has been done.",
+      "note": "Statement on the June 2024 executive order limiting asylum at the border: she calls it too little, too late and weak, and asks for passage of the Secure the Border Act instead. It does not say what rule on asylum she wants.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "80ce56c63915ecbb605008f0eff5d7087b7709a2f0246b8ae0676e34d0418440",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/issues/energy",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I support oil exploration, but we need to do so without threatening Florida’s natural resources, such as our beaches and nearshore coastal waters, which draws millions of tourists each year.",
+      "note": "From her official energy issues page (page itself is undated; wording refers to the last two years of federal policy). She backs oil exploration but not where it would threaten Florida's beaches and nearshore waters. The page also says she wants to remove policies burdening the energy industry and to increase domestic production while promoting conservation and renewables.",
+      "subjects": [
+        "oil exploration with limits on coast",
+        "keep Florida coast closed to leasing",
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:46.164Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/8be096b93eace9cfacb56283583054534fd5af0d3dcd2c642d55a9bc88c5b40c",
+          "sha256": "8be096b93eace9cfacb56283583054534fd5af0d3dcd2c642d55a9bc88c5b40c"
+        }
+      }
+    },
+    {
+      "id": "2d0ffa9021f9eae83c1b771422fec0d7453af52cf2ff7c32e12fc632cc507a69",
+      "kind": "record",
+      "url": "https://bilirakis.house.gov/sites/evo-subsites/bilirakis.house.gov/files/evo-media-document/florida-delegation-letter-opposing-offshore-drilling-2025.pdf",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Florida delegation letter to the President urging him to keep the offshore oil and gas leasing moratorium off Florida's coasts",
+      "note": "Letter from Florida's congressional delegation opposing any expansion of offshore oil and gas drilling off Florida's coasts and urging the President to uphold the 2020 moratorium through 2032, in response to the Interior Department's proposed five-year leasing plan. A colleague's release lists her among the signers; the PDF text copy read did not show the signature pages.",
+      "subjects": [
+        "keep Florida coast closed to leasing",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:46.164Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "56898a6db752358e66976da57c71ddc92b6e946d7f3c2a327e4d5cdb399c617e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-10",
+      "note": "co sponsor of US-HR-8364-2024 (cosponsor 2024-05-10): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b53e5a63dc3aa33308452903fb3d489b4062437a8b017470779d5d73f485a23",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/555430-alan-cohn-pushes-laurel-lee-for-answer-on-whether-shed-back-a-federal-abortion-ban",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-life. I do support exceptions for rape, incest and the life of the mother,",
+      "note": "Said in a July 31 TV interview during a congressional primary (year not printed on the passage; after Roe was overturned).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d13d13202fe3530b961a55ba4502393f6068c4e2ed3b27ec3f5c738697c3c626",
+          "sha256": "d13d13202fe3530b961a55ba4502393f6068c4e2ed3b27ec3f5c738697c3c626"
+        }
+      }
+    },
+    {
+      "id": "7cccd7dec908f595decc492a871cad5090fe74887f8a6b19f559de4f2b963367",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/565536-alan-cohn-laurel-lee-spar-on-abortion-immigration-as-accusations-fly",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The original Roe decision was the court engaging in policymaking and it goes back to a basic question of separation of powers,",
+      "note": "Said in a 2022 candidate debate about Roe v. Wade being overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d78c2c7df4e4b9d8de6fcbd51423f1a76d5e1853d32fa72cdcee5c05b473e1fa",
+          "sha256": "d78c2c7df4e4b9d8de6fcbd51423f1a76d5e1853d32fa72cdcee5c05b473e1fa"
+        }
+      }
+    },
+    {
+      "id": "140d7bad9e081cd1226f54f5802a48b3c080ee0d98dcaff8be5c42ed47e6ebdd",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2021-10-22/florida-election-supervisors-call-political-rhetoric-fueled-by-2020-election-a-threat-to-democracy",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "Florida Secretary of State Laurel Lee said this month that an already completed audit of totals in Florida’s 67 counties showed “an exceedingly high level of election integrity and, again, demonstrated that our results were accurate, reliable.",
+      "note": "Quoted by a public radio station, as Florida secretary of state, on an audit of the state's 2020 totals. Only the words in quotation marks are Lee's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (2020-election step 47)",
+        "fetched_at": "2026-12-23T21:12:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f7ce82a6af543d52408bc032e6a3d708f76f9a7805bf43f3a64ff40ce56f2e6b",
+          "sha256": "f7ce82a6af543d52408bc032e6a3d708f76f9a7805bf43f3a64ff40ce56f2e6b"
+        }
+      }
+    },
+    {
+      "id": "981a8ea7cbea506b209cf153bec33cfab64cbb3466c7a2a5482d698937d8ee90",
+      "kind": "record",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "we urge you to uphold your existing moratorium and keep Florida’s coasts off the table for oil and gas leasing",
+      "act": "signed",
+      "motion": "Letter of the Florida members of Congress to the President on offshore drilling",
+      "note": "Signed as a member of Congress from Florida; the whole Florida delegation signed. It asks the President to keep the waters off Florida closed to oil and gas leasing.",
+      "subjects": [
+        "keep the Florida coast closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469",
+          "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
+        }
+      }
+    },
+    {
+      "id": "632292bcb3b3888c1720efe34a45baaa30d7c7d0967ea466b804451e41a04ccd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81bddd6adcd6a20747fcbfb5ba46969d238a2bac03d2f389f6d64db886fb7e37",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/976",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-976-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 976 (2023): TCJA Permanency Act",
+      "subjects": [
+        "make parts of the 2017 tax law permanent, and let college savings accounts pay for more school costs, including private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fb56717c44e812cc54f1f4c497af6d03a3d5053ba9e4b23fe2d61f3c604b3b6c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/531",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-531-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 531 (2023): Educational Choice for Children Act",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c8b22a8b5c28d5d0287e3de425ff2c06758987d6a3edb62ec1373beb397716c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -732,6 +1504,107 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "search 1, name + asylum: returned only unrelated results about old mental hospitals; nothing on the subject",
+        "search 2, name + Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers, none naming this person; nothing on the subject",
+        "search 3, name + Title 42 border: returned results about other people with the same surname; nothing on the subject",
+        "search 4, name + border bill asylum 2024: no bill of hers on asylum found; led to the H.R. 2 vote, checked on the House Clerk roll call page",
+        "search 5, name + immigration issues border: found her official press releases (June 2023, May 2023, Sept 2023, June 2024) and a news story; opened the official ones",
+        "search 6, her official site with asylum border: site filter returned nothing from her site; the site's own search is blocked: https://laurellee.house.gov/search?keys=asylum",
+        "her official site: read four border press releases and her issues page; her only issue area on the subject is law enforcement and community safety; no statement on who may ask for asylum or on what terms",
+        "bill text: H.R. 2 (118th) read from the saved copy via the bill-text command",
+        "H.R. 2 House vote: the Clerk's page, read through the fetch tool's summary (direct download refused)",
+        "blocked: https://www.congress.gov/member/laurel-lee/L000597 (bot check, sponsorship list not read)",
+        "blocked: https://www.mediaite.com/media/tv/congresswoman-rages-that-border-agents-who-want-to-fight-are-instead-passing-out-blankets-to-migrants/ (bot check, TV interview quote not read)",
+        "blocked: https://ballotpedia.org/Laurel_Lee (page returned no text)",
+        "a 2025-2026 news search found nothing from her on asylum; a July 2026 committee bill draft found was introduced by another member, not saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.656Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil exploration with limits on coast",
+        "offshore drilling off Florida",
+        "keep Florida coast closed to leasing",
+        "domestic energy production",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): returned only well and lease listings, nothing about this person",
+        "search 2 (offshore drilling OR public lands leasing): general leasing-program pages, nothing naming her",
+        "search 3 (fracking OR coal mining): nothing about this person",
+        "search 4 (energy issues): her own House press releases on energy hearings and an energy emergency bill; read two hearing releases, neither says anything on drilling itself",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing naming her",
+        "search 6 (site: her official site): no pages from her site returned; read her official energy issues page directly at https://laurellee.house.gov/issues/energy",
+        "extra search: Florida delegation letter on offshore drilling; read the letter PDF and a Florida colleague's release listing signers, and a colleague's release on H.R. 6068 (already on file)",
+        "Ballotpedia and congress.gov: not reviewed, allowance used on her own pages and the delegation letter"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:02:46.164Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laurel Lee \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Laurel Lee secretary of state Florida 2020 election smooth OR secure statement",
+        "search: Laurel Lee congresswoman \"2020 election\" interview OR debate certify Biden legitimate",
+        "blocked: https://dos.fl.gov/communications/press-releases/2020/ (HTTP 403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Laurel Lee\" Florida Congress campaign website issues abortion life reproductive rights; \"Laurel Lee\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Laurel Lee\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Laurel Lee\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

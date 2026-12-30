@@ -1,0 +1,149 @@
+{
+  "politician_id": "fa00dc6f-1f5e-41ca-8f34-4710f8d46a9d",
+  "findings": [
+    {
+      "id": "51570e29ed13473ef934cac2d493070be172ace1376ba54e99109a0adc4aa561",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Allen_Long_(Alabama)#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As a strong pro-life advocate, he is a proud member of Alabama Physicians for Life.",
+      "note": "Answer in a Ballotpedia candidate survey, written in the third person.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T04:44:04Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/df1fc0f1172101c4ead7773ba983c48e48571ece0d38a9ccedafe425675522d3",
+          "sha256": "df1fc0f1172101c4ead7773ba983c48e48571ece0d38a9ccedafe425675522d3"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Allen Long Alabama State Board of Education District 7 \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.ballotready.org/people/allen-long-708fe5f8-651e-423c-8e17-eb63a61c9f74"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Allen Long\" Alabama State Board of Education Member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Allen Long\" Alabama State Board of Education Member, District 7 guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 5 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Allen Long\" Alabama State Board of Education Member campaign website issues abortion life reproductive rights; \"Allen Long\" Alabama State Board of Education Member candidate questionnaire voter guide answers abortion exceptions weeks; \"Allen Long\" Alabama State Board of Education Member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 3 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Allen Long State Board of Education Member Alabama 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:35:56.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Allen Long\" Alabama State Board of Education Member candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/78913/race/20375/election/1086 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Allen Long of Alabama State Board of Education Member said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Allen Long Alabama State Board of Education Member official website issues health care\": finished",
+        "11 pages listed, 10 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:03:56Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

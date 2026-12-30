@@ -94,7 +94,12 @@ export function verifyRollCallLine(line: string, url: string, xml: string, lastN
   if (rollGiven) {
     const first = normalizeText(fullName ?? '').split(' ')[0] ?? '';
     const given = rollGiven.replace(/\.$/, '');
-    if (!first || !(first === given || (given.length === 1 && first.startsWith(given)))) return { verdict: 'name_not_present' };
+    // "Franklin, C. Scott": a leading initial before the name the member goes by. That name must be the politician's
+    // first name, whole; the surname, the state and the vote were already matched above.
+    const known = /^\p{L}\.? (\p{L}{2,})$/u.exec(given)?.[1];
+    // "Boyle, Brendan F.": the first name whole, then a middle initial (the final period is already off).
+    const plain = /^(\p{L}{2,}) \p{L}$/u.exec(given)?.[1];
+    if (!first || !(first === given || first === known || first === plain || (given.length === 1 && first.startsWith(given)))) return { verdict: 'name_not_present' };
   }
   return { verdict: 'verified', matchOffset: 0 };
 }
@@ -109,6 +114,19 @@ export function houseRollCallIsFor(xml: string, billNumber: string, rollNum: num
   const squash = (s: string) => decode(s).replace(/\s+/g, '').toUpperCase();
   return legisNum !== null && squash(legisNum) !== '' && squash(legisNum) === squash(billNumber)
     && Number(tag(xml, 'rollcall-num')) === rollNum;
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** The roll call's own date and whole-House yea and nay totals. Null when the XML lacks any of them. */
+export function houseRollCallTotals(xml: string): { date: string; yes: number; no: number } | null {
+  const d = /^(\d{1,2})-([A-Z][a-z]{2})-(\d{4})$/.exec(tag(xml, 'action-date') ?? '');
+  const all = /<totals-by-vote>([\s\S]*?)<\/totals-by-vote>/.exec(xml)?.[1] ?? '';
+  const yes = tag(all, 'yea-total');
+  const no = tag(all, 'nay-total');
+  const month = d ? MONTHS.indexOf(d[2]) + 1 : 0;
+  if (!d || !month || !yes || !no) return null;
+  return { date: `${d[3]}-${String(month).padStart(2, '0')}-${d[1].padStart(2, '0')}`, yes: Number(yes), no: Number(no) };
 }
 
 /**

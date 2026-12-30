@@ -40,7 +40,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-30T15:17:42.415Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6c4184d26c9b40e5b0287123c1fe558b220f692ad02fff0bf7654e092e591c1b",
+          "sha256": "6c4184d26c9b40e5b0287123c1fe558b220f692ad02fff0bf7654e092e591c1b"
+        }
       }
     },
     {
@@ -134,6 +138,203 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "241fda109f3638ac1d4edbc698c1cebc362b259644642e1eb7e8fc9955a2b115",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB31",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-31-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3194",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "TX House, Read 3rd time RV#3194, 2025-05-22: yea (tally 134–4); census gate: near-unanimous.",
+      "subjects": [
+        "clarifying the medical-emergency exception to a ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37d80df44c1c5dc80df18cca2f5c278448da7670e6cbb878cb0c2c6a1cc9cd3c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB33",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-33-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#3195",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TX House, Read 3rd time RV#3195, 2025-05-22: yea (tally 87–58); census gate: none.",
+      "subjects": [
+        "public funding ban for abortion travel and support"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "136dd482c53890fd587c52b8616d0fc7f004ad53f4f791afb38111e3b3172442",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3159",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3159-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#2656",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#2656, 2025-05-15: yea (tally 115–23); census gate: none.",
+      "subjects": [
+        "Exempts oil and gas from restimulated inactive wells from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-3159-2025.enrolled.txt",
+          "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
+        }
+      }
+    },
+    {
+      "id": "88d4a9b14a2f7d9cb17575305e8597d95bafe13646bff888e095cdab0469c632",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/89R/pdf/89RDAY57FINAL.PDF",
+      "date": "2025-05-06",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax",
+      "note": "ACT: voted Yes in the state House on Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax, 134 to 13. The text: \"\"Border security infrastructure\" means a wall, barrier, fence, road, trench, apparatus, or other improvement designed or adapted to surveil or impede the movement of persons or objects crossing the Texas-Mexico border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e8ea537bb920bcec654c47a9d21a21b517564ba2fc75041325c505531ebfd995",
+      "kind": "own-words",
+      "url": "https://amarillopioneer.com/2024-general-election-guide/fairly",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protecting our children from inappropriate messaging in schools on gender and sexuality, and put an end to pornography in public school libraries. I will fight to protect our children from pornography, harmful materials and ideologies in schools.",
+      "note": "Amarillo Pioneer News voter guide, Fairly's answer as Republican candidate for State Representative, District 87, on an overlooked issue.",
+      "subjects": [
+        "school library books",
+        "sexually explicit material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 17 search",
+        "fetched_at": "2026-12-25T02:54:22.868Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -190,6 +391,195 @@
       "found": 1,
       "at": "2026-10-30T15:17:42.415Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Texas League of Women Voters candidate questionnaire voter ID House",
+        "search: Texas House Democrats SAVE Act proof of citizenship statement",
+        "search: Texas Senate Bill 16 proof of citizenship register to vote House debate Democrats",
+        "search: Texas Tribune voter guide candidates voter ID photo ID position",
+        "search: Taylor Rehmet voter ID SB 8 senate campaign",
+        "search: Molly Cook senator voter ID proof of citizenship statement",
+        "search: Texas mail ballot ID number SB 1 2021 Rafael Anchia Senfronia Thompson voter ID statement",
+        "search: Brett Ligon voter ID election integrity district attorney statement",
+        "search: Texas candidate debate voter ID Republican House candidates Brad Buckley Matt Morgan Mike Olcott",
+        "search: Texas Democratic legislators letter SAVE America Act Texas voters",
+        "search: Texas lawmakers op-ed voter ID mail ballot driver license number Texas Legislature",
+        "search: Texas Legislature 2025 proof of citizenship voter registration bill hearing testimony House Elections Committee",
+        "search: Texas Democrats credit cards hospital bracelets voter ID bill SB 102 senator",
+        "search: Texas Democrats voter ID bill filed 2026 prefiled representative alternative ID student ID",
+        "search: John Bucy III proof of citizenship HB 5337 Elections Committee quote",
+        "search: Texas Tribune voter ID Democrat state representative photo ID reasonable impediment declaration quoted",
+        "search: Rehmet Senate District 9 special election voter ID election position",
+        "search: Texas House candidate issues page voter ID Democrat state representative campaign website elections",
+        "search: Texas Democrats quorum break 2025 voter ID SAVE Act Gene Wu Chris Turner statement elections",
+        "search: Texas legislature Democratic Caucus press release SB 1 mail ballot ID number Jolanda Jones Ann Johnson Penny Morales Shaw",
+        "search: Texas Senate Bill 1 2021 voter ID mail ballot Democrats quoted House debate",
+        "search: Texas SB 16 proof of citizenship voter registration 2025 House Democrats testimony",
+        "search: Texas SB 1 2021 mail ballot ID number Anchia Martinez Fischer Turner voter ID",
+        "search: Texas SB 14 2011 voter ID House debate Thompson Davis Dutton",
+        "search: Texas SAVE Act Democrats legislators statement proof of citizenship Wu Jones",
+        "search: Texas Tribune voter ID mail ballot SB 1 Ligon Moody Johnson Cain",
+        "search: Texas Prop 16 2025 SJR 37 citizenship voting",
+        "search: Texas House Journal SB 1 2021 voter ID mail ballot record vote statement",
+        "search: Texas HB 1 SB 7 2021 quorum break voter ID Hinojosa Collier",
+        "search: Texas voter ID mail ballot ID Rehmet Cook proof of citizenship",
+        "search: Texas Legislature 2025 election bills Buckley Morgan Schoolcraft Olcott",
+        "search: Texas 2017 SB 5 voter ID reasonable impediment House debate",
+        "search: Texas SB 16 House Democrat quoted Elections Committee",
+        "search: Texas Prop 16 House Democrats floor debate 2025",
+        "search: Texas SB 1 2021 House debate Jones Johnson Thompson Walle",
+        "search: Texas SB 1 2021 Senate floor Ligon Alvarado West transcript",
+        "search: Texas 2023 2025 mail ballot ID fix Rehmet Ligon special session",
+        "search: Texas Democrats Collier Hinojosa Anchia SAVE America Act statement",
+        "search: Texas House Democrats statement SAVE Act proof of citizenship voter ID",
+        "search: Texas SB 16 proof of citizenship voter registration House Democrats testimony",
+        "search: Chris Turner Texas House Democratic Caucus press release voter ID",
+        "search: Rafael Anchia SAVE Act op-ed Texas voters",
+        "search: Senfronia Thompson voter ID statement",
+        "search: Trey Martinez Fischer proof of citizenship voting bill statement",
+        "search: Texas mail ballot ID number SB 1 2021 Democrats quoted Gene Wu",
+        "search: Texas Legislative Black Caucus SAVE America Act statement",
+        "search: Mexican American Legislative Caucus proof of citizenship statement",
+        "search: Molly Cook senator voter ID proof of citizenship Texas Senate",
+        "search: Brad Buckley OR Brett Ligon OR Matt Morgan election integrity proof of citizenship voter ID",
+        "search: Texas lawmakers letter SAVE Act Congress signed legislators",
+        "search: Texas Democrats SB 102 voter ID Menendez Cook House companion",
+        "search: Texas Tribune April 2025 House hearing proof of citizenship HB 5337 Democrat said",
+        "search: Texas Democrats warn SAVE Act new barriers state representative quoted",
+        "search: Texas House Democrat lawsuit SB 1 voter ID mail ballot plaintiff",
+        "search: Jolanda Jones OR Ann Johnson OR Gene Wu voter ID proof of citizenship SAVE Act",
+        "search: Texas state representative newsletter voter ID SB 16 constituents Democrat",
+        "search: Taylor Rehmet OR Gina Hinojosa voter ID proof of citizenship",
+        "search: Texas voter ID 2011 SB 14 House debate Democrats quoted"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Caroline Fairly\" Texas state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Caroline Fairly\" Texas state representative campaign website issues abortion life reproductive rights; \"Caroline Fairly\" Texas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Caroline Fairly\" Texas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 4 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Caroline Fairly Representative Texas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:36:55.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 4 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Caroline Fairly\" Texas state representative oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open",
+        "blocked: https://open.pluralpolicy.com/person/caroline-fairly-2o4tA3aohdr1OeuxSVioMY"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Texas House Bill 247 (2025), a bill to exempt walls and other border security structures from property tax"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Caroline Fairly\" Texas state representative candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/78037/race/265/election/1079 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78037/race/265/election/1214 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/78037/race/32462/election/1471 (closed to us)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Caroline Fairly of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Caroline Fairly Texas house of representatives official website issues health care\": finished",
+        "18 pages listed, 9 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:08:49Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

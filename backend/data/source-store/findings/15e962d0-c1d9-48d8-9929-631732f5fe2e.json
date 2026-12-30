@@ -62,7 +62,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T17:07:11.827Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0315c205a6247e1c1b8656b674c9ab2d28c2f0190b870108c039fd1731393e8a",
+          "sha256": "0315c205a6247e1c1b8656b674c9ab2d28c2f0190b870108c039fd1731393e8a"
+        }
       }
     },
     {
@@ -619,6 +623,351 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "2e45ffe4aa7259266ffdded8c05d7c58e0b0de4b875cd79730e645732c0d30d1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H676",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-676-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-676-2023 (LegiScan sponsor list): Hydraulic Fracturing/Statewide Ban.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-676-2023.introduced.txt",
+          "sha256": "3b6db804845dd356e4f808a3884b5a8c44534c097ed835521a45da207dffa621"
+        }
+      }
+    },
+    {
+      "id": "4c2b341a219e806d83489bd7743ed2c830780f496126aa1d36f28434c9839731",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: nay (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a038981a2f495fdc554dbbc4f012ae24b4c119690d3225ed3ad845c94f78eac",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H509",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-509-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-509-2025 (LegiScan sponsor list): Right to Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-509-2025/NC-H-509-2025.amended.txt",
+          "sha256": "a220939eba1862827f2f5dc08f16213a66ca51d84954eeb1fc8fbb3340c77b8f"
+        }
+      }
+    },
+    {
+      "id": "c22e59a4a52d230f3da535814a1c55f96e21a8b075e14f366a5fe82c8dc43b49",
+      "kind": "record",
+      "url": "https://www.ncelenviro.org/app/uploads/2025/06/2025-Offshore-Oil-RFI-Letter-NCEL-Final.pdf",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We therefore respectfully request that no new lease sales in the 27 OCS Planning Areas are included in the 11th National OCS Program.",
+      "act": "signed",
+      "motion": "Letter of state legislators to the Bureau of Ocean Energy Management on the 11th offshore oil and gas leasing program",
+      "note": "Signed as a state legislator, one of 107 named in the letter. It asks that the next federal offshore program hold no new oil and gas lease sales.",
+      "subjects": [
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f",
+          "sha256": "98c2ada75b0b8cb3156e79db3be087e0f10a754cd511a6a9783a9c7c8d8e898f"
+        }
+      }
+    },
+    {
+      "id": "47049af6911b03f2a16f34a713ab62445f88cc841ccca0e09b525a6c9bf101d5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H902",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-902-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-04-10, sponsor list on file",
+      "note": "co sponsor of NC-H-902-2025 (introduced 2025-04-10, sponsor list on file): H 902 (2025-2026 North Carolina Regular Session): Free to Learn - Library Bill of Rights Act.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 13, free checks)",
+        "fetched_at": "2026-12-28T04:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/NC-H902-2025",
+          "sha256": "a59a8cbd55e1bcd600d6b3c0136910ee8e93caa144a5a740214b0602bb12d84b"
+        }
+      }
+    },
+    {
+      "id": "4a219fcaa4899156fa385dfafd7e3b4acb91398fdd4f1b41b8c182b13b9f6c2b",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: nay (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc954d56579736018be122c93cd8db3620662a4a685868a65d6627cadfe59bf8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: nay (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae7e34b6acbf5b98bdedecac235264d988556e5cd8692ad5d2b9e5422023155a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: nay (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0f3c0ee5853dd3f6509b71340fbaaf4adcd2a155b38de93ab20c2cdde8583dfe",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H714",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-714-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 714 (2025): Universal Healthcare",
+      "subjects": [
+        "create a state-run universal health coverage plan for residents, with premiums based on household income"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "748943da62baf75dffc02cd541501a857ccb235f8529968430f07de390413b42",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H1175",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1175-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1175 (2026): Affordability in Healthcare Act",
+      "subjects": [
+        "create a state-run lower-cost health plan option on the federal insurance marketplace, with premiums below other comparable plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "767c3ef8d1e3c232eb9eaf4284b48c407cb6f3298bee98292807babe2419fc63",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H174",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-174-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 174 (2025): Marriage Equality Act.",
+      "subjects": [
+        "a bill to write into North Carolina law the right to marry regardless of sex, gender or sexual orientation"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a9f5e96249abc1c3db6d286b9288954d3a60a6043fefb54d2885d766be0e2a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2023-05-17: nay (tally 65–45).",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4dd1cbe1ca8e5c3e53a4c80e89d2c3b4fff980c8b7a935db1e6a85cf25740a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-07-30: nay (tally 69–47).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49e8bb0fca14ce82bc789c3a65ebbad7de223d4feaee053f8537a2ac4848adab",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: nay (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -703,6 +1052,63 @@
       "found": 1,
       "at": "2026-11-06T00:02:29.576Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Renée Price\" North Carolina state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Renée A. Price Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:49:04.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Renée Price\" North Carolina state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Renée Price\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 8 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/71272/race/17502/election/946 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

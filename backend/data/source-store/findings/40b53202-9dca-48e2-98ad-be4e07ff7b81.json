@@ -1,0 +1,55 @@
+{
+  "politician_id": "40b53202-9dca-48e2-98ad-be4e07ff7b81",
+  "findings": [
+    {
+      "id": "6d49e405b218b6b878e32e6c2211aaa9b2281b421822eaf14bd95211f8068068",
+      "kind": "record",
+      "url": "https://www.cedarcityutah.com/news/business/washington-county-school-district-removes-14-more-books-from-libraries/article_3cc5d64c-f1f7-503a-b56a-ca2d1de3b42f.html",
+      "date": "2022-11-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Filed a parent's list of 22 books into the district's review of sensitive materials",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Board member Seegmiller took a parent's list of 22 books and excerpts and filed them into the district's sensitive material review; 14 of 23 reviewed titles were later removed (by committee, not a board vote). Tally: not given. Text on the page: Board member Craig Seegmiller met with Hodges after the meeting and took her list of 22 books and excerpts, filing them into the sensitive library materials review process. Known from a news report; not checked against the minutes. Census gate: none.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:18:31.265Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/wash-14.txt",
+          "sha256": "4a06a87d763d1d3de81488a6c21064a7483bf1b60d59220eac9714f89045464a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.cedarcityutah.com/news/business/washington-county-school-district-removes-14-more-books-from-libraries/article_3cc5d64c-f1f7-503a-b56a-ca2d1de3b42f.html",
+        "search: Washington County School District board vote appeal library book; candidate search"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:25:25.343Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

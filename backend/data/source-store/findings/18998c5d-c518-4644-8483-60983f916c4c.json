@@ -21,6 +21,179 @@
       "found": 0,
       "at": "2026-10-30T14:58:43.549Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "status: held an economics advisory post (acting chair of the Council of Economic Advisers, Sept 16 2025 to mid-2026); per https://en.wikipedia.org/wiki/Pierre_Yared he stepped down and was succeeded; the current official council page https://www.whitehouse.gov/cea/ lists a different chair; not a candidate, and the post has no vote or bill role on asylum",
+        "On the Record (0 meetings)",
+        "search 1 '\"Pierre Yared\" asylum': returned only general asylum pages, nothing naming him",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned only policy background, nothing naming him",
+        "search 3 '\"Title 42\" border': returned only general Title 42 pages, nothing naming him",
+        "search 4 'border bill asylum 2024': returned only coverage of the 2024 Senate border bill, nothing naming him",
+        "search 5 'immigration issues border': returned only general border pages and hearings, nothing naming him",
+        "search 6 official site (site:whitehouse.gov Yared asylum border): returned only archived presidential statements, nothing naming him",
+        "official council page https://www.whitehouse.gov/cea/ read: no asylum content, only navigation menu items about the border",
+        "https://en.wikipedia.org/wiki/Pierre_Yared read: no statements on asylum, immigration or border; covers fiscal policy, debt, inflation",
+        "extra search on name plus council chair plus immigration border: only role and profile pages, nothing on asylum",
+        "congress.gov and Ballotpedia: nothing applicable, not a legislator; not reviewed separately"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.143Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling and mining",
+        "opening closed public land or waters",
+        "pipelines, methane, severance taxes, clean energy, all of the above energy"
+      ],
+      "places": [
+        "status: no longer in the office; the Council of Economic Advisers page at https://www.whitehouse.gov/cea/ names Christopher Phelan as Chairman (Yared was acting chair, set to return to Columbia Business School); not a candidate in the 2026 general election",
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): nothing on the subject, results about other people",
+        "search 2 (name + offshore drilling OR public lands leasing): nothing on the subject, general offshore leasing news that never names him",
+        "search 3 (name + fracking OR coal mining): nothing on the subject",
+        "search 4 (name + energy issues): nothing on the subject, results about Lebanon energy",
+        "search 5 (name + drilling permits OR lease sale OR Arctic refuge): nothing on the subject, news on the refuge lease sale that never names him",
+        "search 6 (official site, whitehouse.gov, drilling oil gas energy): nothing naming him on the subject",
+        "extra search on his name with the Council of Economic Advisers and energy prices: only a Hudson Institute event listing about electricity and data centers, not drilling or mining; not opened"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:39:41.915Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pierre Yared \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pierre Yared January 6 2021 electoral votes statement objection",
+        "search: Pierre Yared \"2020 election\" interview OR debate",
+        "no page opened: no result named him"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Pierre Yared \"voter ID\" OR \"photo ID\"",
+        "search: Pierre Yared \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Pierre Yared voter ID would support instead sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 8 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pierre Yared\" Chair of the Council of Economic Advisers campaign website issues abortion life reproductive rights; \"Pierre Yared\" Chair of the Council of Economic Advisers candidate questionnaire voter guide answers abortion exceptions weeks; \"Pierre Yared\" Chair of the Council of Economic Advisers abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 9 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics"
+      ],
+      "found": 0,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Pierre Yared Chair of the Council of Economic Advisers campaign website issues abortion; Pierre Yared candidate questionnaire forum abortion Roe v. Wade; What has Chair of the Council of Economic Advisers Pierre Yared said about abortion?); 21 pages listed or crawled, 9 opened, 8 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pierre Yared\" Chair of the Council of Economic Advisers school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Pierre Yared of U.S. Chair of the Council of Economic Advisers said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Pierre Yared U.S. Chair of the Council of Economic Advisers official website issues health care\": finished",
+        "18 pages listed, 12 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:26:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

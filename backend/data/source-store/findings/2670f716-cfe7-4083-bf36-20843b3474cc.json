@@ -20,13 +20,39 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:04:15.927Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1f052d845a0a75d80daf62afcc2c201ab0c6f0d2557bc10e25ca6d8e8e10f799",
+          "sha256": "1f052d845a0a75d80daf62afcc2c201ab0c6f0d2557bc10e25ca6d8e8e10f799"
+        }
       }
     },
     {
       "id": "a48e6651cf06b0b5374034a94e17c3d5b710225aa5e3c65539321ff9a534cb01",
       "kind": "own-words",
       "url": "https://barbregnitzforcongress.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ensure 100% election integrity through transparency, accountability, and secure voting procedures. Support same-day, in-person voting using verifiable, watermarked paper ballots. Limit mail-in ballots to rare, verified exceptions to protect against fraud and maintain confidence in election results.",
+      "note": "Three bullet points under the heading \"Make Americans' Votes Count Again\" on her campaign issues list. The page is undated; the date is the year of the 2026 campaign. Ballotpedia reproduces the same text. Says nothing about ID at the polls or proof of citizenship.",
+      "subjects": [
+        "election integrity",
+        "mail-in ballot limits",
+        "in-person voting with paper ballots"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-rerun",
+        "fetched_at": "2026-10-27T18:34:42.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5f0629e8b19b5fa79c977300c060bbe46e22e54294e921dd14ba7eed4603372d",
+      "kind": "own-words",
+      "url": "https://barbregnitzforcongress.com/#:~:text=Ensure%20100%25%20election%20integrity%20through%20transparency%2C%20accountability",
       "date": "2026",
       "date_precision": "year",
       "passage": "Ensure 100% election integrity through transparency, accountability, and secure voting procedures. Support same-day, in-person voting using verifiable, watermarked paper ballots. Limit mail-in ballots to rare, verified exceptions to protect against fraud and maintain confidence in election results.",
@@ -96,6 +122,122 @@
       "found": 1,
       "at": "2026-10-27T18:34:42.789Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Porter County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Barb Regnitz\" Porter County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Barb Regnitz\" Porter County Indiana guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Barb Regnitz\" Porter County Commission - Indiana campaign website issues abortion life reproductive rights; \"Barb Regnitz\" Porter County Commission - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Barb Regnitz\" Porter County Commission - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 0 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Barb Regnitz Commission - Porter County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T15:12:30.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Barb Regnitz\" Porter County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Barb Regnitz\" Porter County Indiana candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/90389/race/30584/election/1456 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/90389/race/24129/election/1357 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Barb Regnitz Porter County Indiana commission candidate questionnaire health care insurance\": finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:59:04Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

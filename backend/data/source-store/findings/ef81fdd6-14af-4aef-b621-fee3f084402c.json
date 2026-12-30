@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T20:40:31.992Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f35d08bf8f5eecb7d622e401534ae97b46016c0ba256693ac6184a41479b60e0",
+          "sha256": "f35d08bf8f5eecb7d622e401534ae97b46016c0ba256693ac6184a41479b60e0"
+        }
       }
     },
     {
@@ -38,7 +42,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T20:40:31.992Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f35d08bf8f5eecb7d622e401534ae97b46016c0ba256693ac6184a41479b60e0",
+          "sha256": "f35d08bf8f5eecb7d622e401534ae97b46016c0ba256693ac6184a41479b60e0"
+        }
       }
     },
     {
@@ -498,6 +506,272 @@
           "sha256": "224d785ad79f4e8da2380928614cc4e2eb49e1e5d71270e023b7f39c48148f4b"
         }
       }
+    },
+    {
+      "id": "1f7ee60d3e1af2b41432f15d40594bfbe964f88176078d5f978399939e50df39",
+      "kind": "own-words",
+      "url": "https://www.ajc.com/opinion/2026/02/save-act-threatens-georgians-right-to-vote-who-will-save-the-peach-state/",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "SAVE Act threatens Georgians’ right to vote",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Co-written signed opinion piece against the SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4b0ed97b343f0c503fdd91bab71ca80b55a2feb4fbd5d82114d796c653f5be1c",
+          "sha256": "4b0ed97b343f0c503fdd91bab71ca80b55a2feb4fbd5d82114d796c653f5be1c"
+        }
+      }
+    },
+    {
+      "id": "2e519b2a5f91ba4172ed8b1706c36074ae30b7a6290c9724f01ff899684d587f",
+      "kind": "own-words",
+      "url": "https://sairadraper.com/news/draper-paper-20240904",
+      "date": "2024-09-04",
+      "date_precision": "day",
+      "passage": "Georgia would not be in this position– with MAGA taking over the SEB and driving us toward chaos– if “mainstream” Republicans hadn’t rolled with the Big Lie when it was politically expedient for them to do so. The GOP pointed to the lack of confidence in our elections as justification for multiple major election overhauls since 2020",
+      "note": "Own newsletter. SEB is the State Election Board.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.302Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f05b0c60b9eefccc30e65351db57bb6d626189b083c7797643dede5c6a1c9bbe",
+          "sha256": "f05b0c60b9eefccc30e65351db57bb6d626189b083c7797643dede5c6a1c9bbe"
+        }
+      }
+    },
+    {
+      "id": "4ae0d93b96c1238beffab93a1a7d168994b6a694ec7203c6c989b4404e5f82d3",
+      "kind": "record",
+      "url": "https://s3.documentcloud.org/documents/23808781/final_-call-for-special-legislative-session-to-consider-gun-safety-legislation-284-1.pdf",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "We request a special legislative session to consider the following bills: 1) HB 44 - Universal Background Check Act - Requires that everyone who acquires a gun, including through private gun sales and transfers, undergoes a background check. 2) HB 135 and 161 - Safe Storage - HB 135 establishes that failure to secure a firearm that is subsequently accessed by a minor and publicly displayed or used for a threat of violence, or accessed by anyone and used for a crime, or to cause injury or death shall be a misdemeanor. HB 161 requires that any firearm that might be accessed by a minor be safely secured. 3) HB 584 - Georgia Red Flag Protective Order Act - Permits state courts to order the temporary removal of firearms from a person they believe may present an imminent danger to themselves or others. ... These common sense measures are proven policy solutions to curb gun violence.",
+      "act": "signed",
+      "motion": "Signed: letter of 71 Georgia House members to the governor, the House speaker and the lieutenant governor, May 10, 2023, \"Call for special legislative session to address gun safety legislation\"",
+      "note": "Letter printed in full with the names of 71 House members on page 4; this person is listed there as \"Rep. Saira Draper, HD 90\". The letter asks for a special session and a special committee that would hear testimony \"and vote on these proposals\"; the three dots in the passage stand for footnotes between two pages. The same letter is stored for every signer on file. Opened by Claude in a browser with a person present on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "background checks for every gun buyer, private sales included",
+        "safe storage of guns",
+        "red flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 54",
+        "fetched_at": "2026-12-26T22:52:22Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/03-georgia-letter.pdf",
+          "sha256": "7038394b35c25b7f667774ae24cb51feb70130c22b18424120d554011dc36a44"
+        }
+      }
+    },
+    {
+      "id": "8c2e828809dc3652ea5bdf6d0c07bc9a4063dc5528888e7ccfae715059c49dfe",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/234322",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-658-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 658 (2025): Insurance; certain consumer protections contingent upon repeal of Patient Protection and Affordable Care Act; provide",
+      "subjects": [
+        "require insurers to accept people already sick at no higher price and cover preventive care free, but only if the federal health law is repe"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "790947c92671be65d88ecdb88c29fba013945d459db8545fc7cfe55df28bdbb2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Passage: House Vote #369",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #369, 2023-03-29: nay (tally 85–89).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29a5b136da6b84617f76665e3bde1bda1ff0c6a47d3e971f1ec91656b7becbe5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Passage: House Vote #697",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #697, 2024-03-14: nay (tally 91–82).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a08d202c0fa499c0c7b629f0e6710aad90c702e8b7cc7b6dbbd1e720c7895285",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70295",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-436-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 436 (2025): Education; repeal Chapter 2B, relating to promise scholarship accounts; provisions",
+      "subjects": [
+        "end the state's Promise Scholarship accounts, which pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b2968e58ab28efb5defc2d1483ced9c61fc3701e36d9e974077c213e2371b47",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72910",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-1220-2025",
+      "act": "nay",
+      "motion": "House Vote #616",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #616, 2026-03-04: nay (tally 106–63).",
+      "subjects": [
+        "let more military families and students with disabilities get private school scholarships that are paid by donors who receive a state tax cr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aca23691897687358bfe7859984ed0ad792096ff5564ecfbb807a7b1d53623eb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #267",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #267, 2025-03-06: nay (tally 98–75).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e38987028146b91b83242cd2ee7b779c26c2358e61589964b0158e9f39e7e00",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #831",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #831, 2026-03-31: nay (tally 99–67).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd1e31587bc5f6590f9eff8d91af1a874f79f5392d4fa5341d6b89a85610cf90",
+      "kind": "own-words",
+      "url": "https://georgiaequalitypac.org/2026-election-endorsements/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will stand up for our rights at the State Capitol, working overtime to extend our paltry legal protections for LGBTQ people",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -569,6 +843,133 @@
       "found": 8,
       "at": "2026-11-12T01:42:02.205Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats",
+        "https://www.ajc.com/opinion/2026/02/save-act-threatens-georgians-right-to-vote-who-will-save-the-peach-state/",
+        "https://ajc.com/politics/georgia-legislature-votes-to-strengthen-ability-to-challenge-voters-eligibility/K2ISGWVA5BF2ZCKFINRN72OGSQ",
+        "https://www.npr.org/2024/03/29/1241573064/georgia-lawmakers-pass-new-election-rules-that-could-impact-2024-presidential-co"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://sairadraper.com/news/draper-paper-20240904"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.302Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Saira Draper\" Georgia state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Saira Draper\" Georgia state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/73184/race/12605/election/961"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Saira Draper\" Georgia state representative candidate questionnaire library book bans: finished",
+        "11 pages listed, 6 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/73184/race/12605/election/961 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

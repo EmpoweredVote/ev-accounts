@@ -198,6 +198,25 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - It changed coding results, so the codebook went to 0.5, with a small gold round on E2 cases.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3 of `docs/superpowers/specs/2026-10-07-season3-design.md`; in the codebook from 0.5.
 - **Scope:** every topic and level.
+### Whole life, newest first
+- **Ruling:** evidence comes from a person's whole life: every office at any level of government, every campaign, every
+  job. Read the newest first. When two acts or statements conflict (the newer acts on the same thing in the other
+  direction, takes the older back, or the person says their view changed), the newer one governs. Newer evidence that
+  names no rung does not erase older evidence that does. A newer, milder act does not cancel a stronger one, also when
+  it sits on the middle rung: the furthest-act rule decides (a rung 5 act and a newer rung 3 act give rung 5). Acts on
+  both sides of the middle, with no conflict, stay BLANK `adjacent-chairs`. A topic ruling that names a pair of acts
+  still applies. Never leave a person
+  blank, and never drop an act, because it comes from another office or level. All other tests still apply. The
+  reasoning gives the year, and the office held then when it is not the current one. A judge's lower-court record keeps
+  its own rule (codebook V5, 2026-10-01).
+- **Date and source:** 2026-12-24, Chris Andrews, abortion check-in: "our searches should include evidence from their
+  entire career/life not just their current elected position", and "earlier positions is fine but we prioritize their
+  most recent actions/words. the point of this research is to find evidence of their actions/opinions on these topics
+  across their life, but prioritize the most recent that likely show how they currently are on that topic." (typing
+  slips corrected). Same day, on which act wins: "sometimes strictest makes more sense. for example, gun policy a
+  representative might have voted on a bill we consider rung 3 most recently but also have voted on a bill that was
+  rung 5. i would take the rung 5 as their position."
+- **Scope:** every topic, except a judge's record on a lower court.
 ## Census and test-set rulings
 
 ### Census
@@ -369,6 +388,111 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-12-11, Chris Andrews (`docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md`
   §2, §5.3; the project 1 design §1).
 - **Scope:** every topic.
+### A "local" topic still places officials at every level
+- **Ruling:** No. "Local" says where most evidence is expected, not who is placed. Every topic researches and places
+  officials at every level, with the standing exceptions (judges, school boards, and a question that reads only for
+  "your community").
+- **How:** `compass_topic_roles` holds one setting for all seasons, so do not add a level there before the draft
+  season opens: it would put the open season's question to those voters. When the draft question reads at every
+  level, list the topic in `DRAFT_EXTRA_LEVELS` (`backend/src/lib/topicApplicability.ts`). When the season opens, a
+  migration adds the levels to the table and the entry is removed.
+- **When:** settle a topic's levels at Stage 4, not at the write step. On homelessness-response, 251 finished
+  placements were refused at the last step.
+- **Date and source:** 2026-12-22, Chris Andrews, homelessness-response Stage 5
+  (`.planning/research/s3-prep-homelessness-response/TRAIL.md` T45).
+- **Scope:** every topic.
+### Nineteen library-books batches may be written before two roll calls are compared
+- **Ruling:** these nineteen batches may be written to the hidden draft with fewer than two roll calls compared with the
+  state's own record: `education-library-books/va-01`, `education-library-books/pa-01`, `education-library-books/tn-01`,
+  `education-library-books/ma-01`, `education-library-books/sc-01`, `education-library-books/mn-01`,
+  `education-library-books/in-01`, `education-library-books/nc-01`, `education-library-books/wi-01`,
+  `education-library-books/or-01`, `education-library-books/hi-01`, `education-library-books/az-01`,
+  `education-library-books/me-01`, `education-library-books/wa-01`, `education-library-books/mo-01`,
+  `education-library-books/mi-01`, `education-library-books/sd-01`, `education-library-books/ms-01`,
+  `education-library-books/oh-01`. No other batch, state or topic is covered.
+- **What it does not lift:** every other condition of the check set, and a difference or an odd line in the comparison
+  that was made. What can be compared is compared. `desk-check.json` gives the true counts, names this ruling in
+  `uncompared_ruling`, and says in `not_compared` which votes were not compared; `auto_yes.py` refuses it otherwise.
+- **Before the season opens:** the votes that were never compared are listed in the topic's
+  `stage5/write/unverified-votes.md` and must be settled. Tennessee and Pennsylvania votes come from LegiScan's copy
+  only, because both legislatures' sites refused our tools.
+- **Date and source:** 2026-12-23, Chris Andrews: "yes to all, you have blanket permission on almost anything except
+  changes to rung wording which needs my input".
+- **Scope:** the nineteen batches above.
+### Healthcare batches that rest on signatures alone may be written when every signature is on the official bill
+- **Ruling:** a healthcare batch whose results rest only on signatures (sponsors and cosponsors of bills) may be written
+  to the hidden draft without two compared roll calls, when every signature was found on the official bill. Batches
+  whose signatures were all found: `healthcare/ma-01`, `healthcare/hi-01`, `healthcare/sd-01`,
+  `healthcare/us-10`.
+- **Adding a batch:** list it here only after `desk-check.json` shows every signature found. If one is not found, hold
+  that person and run the comparison again without them. A batch with votes compares two roll calls as before.
+- **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in
+  `uncompared_ruling`, says in `not_compared` what was not compared, and gives `cosponsorships_compared` and
+  `cosponsor_names_not_found`. `auto_yes.py` refuses the batch when a signature is missing, or when the results cite
+  anything but the signatures compared.
+- **Date and source:** 2026-12-29, Chris Andrews, asked "May we save the Massachusetts results to the hidden draft, and
+  do the same for other healthcare states where every signature matches the official bill?": "yes, save Massachusetts
+  and do the same for other states".
+- **Scope:** healthcare, Season 3 draft, the batches listed above.
+### Same-sex-marriage batches may be written when every sponsorship is on the official sponsor list
+- **Ruling:** a same-sex-marriage batch whose people rest mostly or only on sponsorships may be written to the hidden
+  draft with fewer than two compared roll calls, when every sponsorship it cites was found on the official sponsor
+  list. Votes it cites are still compared, every one of them. Batches where all of this held:
+  `same-sex-marriage/tx-01`, `same-sex-marriage/az-01`, `same-sex-marriage/sc-01`,
+  `same-sex-marriage/ky-01`, `same-sex-marriage/ky-02`, `same-sex-marriage/ky-03`, `same-sex-marriage/ks-02`,
+  `same-sex-marriage/fl-01`, `same-sex-marriage/hi-01`, `same-sex-marriage/ms-01`,
+  `same-sex-marriage/sd-01`, `same-sex-marriage/tn-01`, `same-sex-marriage/lf-01`,
+  `same-sex-marriage/fl-loc`, `same-sex-marriage/hi-loc`, `same-sex-marriage/mi-loc`,
+  `same-sex-marriage/mn-loc`, `same-sex-marriage/mo-loc`, `same-sex-marriage/oh-loc`,
+  `same-sex-marriage/pa-loc`, `same-sex-marriage/tx-loc`, `same-sex-marriage/wi-loc`,
+  `same-sex-marriage/ga-01`, `same-sex-marriage/mo-01`, `same-sex-marriage/az-loc`.
+- **A sponsorship missing from the printed list** (Georgia prints five names "and others", Missouri the lead sponsor
+  only) counts only when LegiScan and Open States both list the person on that bill. `desk-check.json` gives each one
+  under `found_in_both_collections`, with the reason it is not printed. A name in one collection only is held.
+- **Near-unanimous bills stay gated:** this ruling says how a sponsorship is confirmed, not that it can place anyone.
+  `stage5.sponsorship-near-unanimous` still applies, so people who rest only on such a bill are held.
+- **Adding a batch:** the ruling covers later batches of this topic in the same position. List one here only after its
+  `desk-check.json` shows every sponsorship found and every cited vote compared. If a sponsorship is not found, hold
+  that person and run the comparison again without them.
+- **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in
+  `uncompared_ruling`, says in `not_compared` what was not compared, and gives `cosponsorships_compared` and
+  `cosponsor_names_not_found`. `auto_yes.py` refuses the batch when a name is missing, or when the results cite an act
+  that was not compared. Results that rest on own words or a signed paper have
+  their own ruling, `process.same-sex-marriage-own-words`. A batch that cites votes and no sponsorship is not covered.
+- **Date and source:** 2026-12-30, Chris Andrews.
+- **Scope:** same-sex-marriage, Season 3 draft, the batches listed above.
+### Same-sex-marriage batches that rest on own words or a signed paper may be written, and stay in review
+- **Ruling:** a same-sex-marriage batch whose people rest only on their own words or on a paper they signed may be
+  written to the hidden draft without compared roll calls. The checks of the quotes, the signatures and the readers take
+  their place. This covers every batch of this topic that meets the conditions below, later ones too; no batch needs to
+  be listed. First batches: `ow-us`, `ow-st`, `ow-lo`, `sp-us`. `desk-check.json` names this ruling in
+  `uncompared_ruling` and says in `not_compared` that no vote is cited.
+- **They stay in review.** Everybody placed is named in `approve-skip.txt`, and nobody is approved before the topic's
+  own-words blind check has passed.
+- **What it does not lift:** every other condition of the check set. `auto_yes.py` reads what each cited act is from the
+  source store and refuses the batch when one is a vote or a sponsorship, or when a placed person is missing from
+  `approve-skip.txt`, at the write and at the approval.
+- **Date and source:** 2026-12-30, Chris Andrews.
+- **Scope:** same-sex-marriage, Season 3 draft, every batch that rests only on own words or signed papers.
+### Three same-sex-marriage batches that rest on one vote may be written with that one roll call compared
+- **Ruling:** three same-sex-marriage batches whose people each rest on one vote and no sponsorship may be written to the
+  hidden draft with their one official roll call compared: `same-sex-marriage/ut-01`, `same-sex-marriage/co-loc`,
+  `same-sex-marriage/wa-loc`. No other batch is covered; a later one needs its own yes.
+- **What it does not lift:** every other condition of the check set. Every vote the results cite was compared with no
+  difference, and `auto_yes.py` refuses the batch when they cite anything else.
+- **Date and source:** 2026-12-30, Chris Andrews.
+- **Scope:** same-sex-marriage, Season 3 draft, the batches listed above.
+### School-vouchers batches may be written when every signature is on the official bill
+- **Ruling:** a school-vouchers batch whose people rest only on bills they sponsored or co-sponsored may be written to
+  the hidden draft without compared roll calls, when every signature it cites was found on the official bill. This
+  covers every batch of this topic that meets the conditions below, later states too; no batch needs to be listed.
+- **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in
+  `uncompared_ruling`, says in `not_compared` what was not compared, and gives `cosponsorships_compared` and
+  `cosponsor_names_not_found`. `auto_yes.py` refuses the batch when a name is missing, when it has votes, or when the
+  results cite an act that was not compared. If a signature is not found, hold that person and compare again.
+- **Near-unanimous bills stay gated:** `stage5.sponsorship-near-unanimous` still applies.
+- **Date and source:** 2026-12-30, Chris Andrews.
+- **Scope:** school-vouchers, Season 3 draft, every batch that rests only on bill signatures.
 ## Stage 5 rulings
 
 ### A sponsorship of a near-unanimous bill is gated like the vote
@@ -414,8 +538,71 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   own-words seats (every one in the codes: 20 written and pending review, 4 held or moved); the pass mark (23 of 24)
   was set before the draw. Six blind Opus coders used the Stage 5 coder brief (revision 5) with their output sent
   elsewhere. Two blind codes reached the same rung on a joint basis (a vote as support); agreement counts the rung.
-  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`. Other topics keep the hold.
-
+  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`.
+- **Retired for `ranked-choice-voting`** (2026-12-22, Chris Andrews: "go ahead and lift the hold"): blind check run 1
+  agreed on 66 of 67 seats that rest on own words, alone or with an act; the pass mark (64 of 67) was set before the
+  reading. 22 blanks were mixed in and none was given a rung. One fresh Opus reader. The one miss is held until the
+  state's own record shows who requested the bill. The reader was told that a law covering every office and every kind
+  of election is rung 1, so the four D.C. seats test that rule's use, not the rule. A seat that also names a vote, bill
+  or signature still needs the official record of it. Record: the local planning folder
+  `s3-prep-ranked-choice-voting/stage5/blind-check/`. Other topics keep the hold.
+- **Retired for `homelessness-response`** (2026-12-22, under Chris Andrews' standing yes for this topic: "go with your
+  recommendations, don't involve me unless its about a change to the rung wording"): blind check run 1 agreed on 68 of
+  70 own-words seats; the pass mark (67 of 70) was set before the reading. 25 blanks were mixed in and none was given
+  a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
+  repeatability on clear cases. The two misses are held. Record: the local planning folder
+  `s3-prep-homelessness-response/stage5/blind-check/`.
+- **Retired for `border-security`** (2026-12-23, under Chris Andrews' standing yes for this topic: "blanket permission
+  on everything except rung wording changes"): blind check run 3 agreed on 34 of 34 own-words seats; the pass mark (33
+  of 34) was set before the reading. 21 blanks were mixed in and none was given a rung. Three fresh Opus readers, each
+  with part of the list. Runs 1 (30 of 33) and 2 (33 of 35) failed; their misses led to five coder readings in the
+  annex, the last on how plainly words must state, or oppose, a refusal of asylum. The seats are nearly the same in
+  all three runs, so run 3 confirms repeatability rather than testing new ones. No rung wording changed. Record: the
+  local planning folder `s3-prep-border-security/stage5/blind-check/`.
+- **Retired for `education-library-books`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to
+  have blanket permission on everything except when we need to decide on rung wording changes"): blind check run 1
+  agreed on 64 of 65 seats and on 89 of 90 people. The marks (62 of 65, 86 of 90, at most 1 blank given a rung) were
+  set by a rule fixed before the school board members were coded. 25 blanks were mixed in and none was given a rung.
+  Four fresh Opus readers read the bill texts and minutes themselves, with no bill table. The 65 are every school board
+  seat (33, of which 12 rest on a vote alone), the 2 federal seats on spoken words, and 30 drawn from the 142 federal
+  seats that rest on sponsored bills; the other 112 were not read again. The one miss is held. Record: the local
+  planning folder `s3-prep-education-library-books/stage5/blind-check/`.
+- **Retired for `2020-election`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to have
+  blanket permission on everything except when we need to decide on rung wording changes, otherwise try not to involve
+  me"): blind check run 4 agreed on 38 of 38 seats that rest on own words alone (mark 37) and gave a rung to 3 of 75
+  own-words blanks (limit 6); 60 of 60 seats that rest on a paper or measure agreed too (mark 57), and none of 25 such
+  blanks was given a rung. The marks were set before the reading. Runs 1 to 3 met the 95% mark on seats (162 of 165, 163
+  of 165, 34 of 34) but each gave a rung to one blank more than its limit (4 of 35, 8 of 92, 5 of 53), so none of them
+  released anything. Run 4 read other people: everyone coded who was in no earlier run and rests on own words, and a
+  random part of the rest. Its one change of setup, fixed before the people were found, is that the reader also gets the
+  coder's rulings sheet. 16 of the 38 seats came from newsroom lists that asked every candidate about 2020, so they are
+  clearer than average. One fresh Opus reader per packet. One of the 3 misses was read once more and moved to a rung.
+  Record: the local planning folder `s3-prep-2020-presidential-election/stage5/blind-check/`.
+- **Retired for `abortion`** (2026-12-24, under Chris Andrews' standing yes for this topic: "I want you to have blanket
+  permission on everything except when we need to decide on rung wording changes, otherwise try not to involve me"): blind
+  check run 1 agreed on 35 of 35 waiting seats (mark 34), of which 15 rest on own words alone (mark 15 of 15) and 20 are
+  local seats that rest on votes, bills or a signed court brief. 27 blanks with own words on file were mixed in and none
+  was given a rung (limit 1). The marks were set before the reading. Three fresh Opus readers, each with part of the list
+  and the bill texts, but no bill table. 13 of the 15 seats had already been agreed by two readers, so the check shows
+  repeatability on clear cases, and six local seats rest on the same brief. Record: the local planning folder
+  `s3-prep-abortion/stage5/blind-check/`.
+- **Retired for `fossil-fuels`** (2026-12-27, under Chris Andrews' standing yes for this topic: "you have a blanket yes for
+  basically everything except rung wording changes"): blind check run 6 agreed on 65 of 66 seats (mark 63), of which 44 of
+  45 rest on own words (mark 43) and 21 of 21 on signed papers, ordinances or a filed bill (mark 20); 13 of 13 people were in
+  no earlier run (mark 13), and 1 of 30 blanks was given a rung (limit 1). The marks were set before the reading. Two fresh
+  Opus readers, each with part of the list and the bill texts, but no bill table. Runs 1 to 5 failed; their misses led to
+  coder notes and corrected codes, not to a change of rung wording. No own-words seat was new to the checks, so run 6
+  shows repeatability after the corrections; the new people are letter signers. The one seat that missed is held.
+  Record: the local planning folder `s3-prep-fossil-fuel-policy/stage5/blind-check/run6/`.
+- **Retired for `healthcare`** (2026-12-29, under Chris Andrews' standing rule for this topic that only rung wording and
+  what voters see go to him, and "yes, you have blanket permission for merges"): blind check run 2 agreed on 60 of 61
+  own-words seats (mark 58), and none of 26 blanks was given a rung (limit 1). The marks were set before each reading. Run 1
+  agreed on 61 of 62 seats (mark 59) but gave a rung to 3 of 25 blanks (limit 1), so it released nothing. Two of those 3
+  have votes on file that a words-only pack does not show; the third led to one coder note (words against more help, and
+  help sent another way, are blank). In run 2 every blank is a person without a counted vote or bill, and 10 of the 26
+  were in no earlier run. The seats are the same in both runs, so the check shows repeatability on seats two first
+  readers had already agreed on. One fresh Opus reader per packet. The two misses, one in each run, are held. Record: the
+  local planning folder `s3-prep-healthcare/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
@@ -466,6 +653,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   committee chairs) counts as each signer's own words (codebook V1). A statement from a whole party or caucus, or a
   letter signed by dozens of members, is a group statement: it is not any one signer's own words. When such a quote
   is shown blinded, "we" becomes "I" (and "our" becomes "my" where it means the signers).
+- **Not own words, but still an act** (added 2026-12-26, to match codebook Q8): signing an official letter or a court
+  brief is a `record` for each signer, on what the paper asks for. Do not drop it because it is not own words.
 - **Date and source:** 2026-10-29, Chris Andrews, voting-rights W3-R13 ("Joint statements are ok when it's a small
   group of individuals, but not when it's the entire party"; line drawn the same day: a caucus letter is "too
   large"). `.planning/research/s3-prep-voting-rights/stage5/wave3/rulings.md`.
@@ -565,6 +754,10 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Ruling 2, no direction marker, no compass effect:** no label, badge or half-filled spoke shows a direction; the
   summary's words carry it: "We haven't built a way to show a direction and I don't think we want to right now."
   A person with no rung keeps an empty spoke, and a summary never counts in a voter's match.
+  - **Amended 2026-12-22 (Chris Andrews):** a blank with evidence says "what evidence we have and that it fits no rung
+    or is a direction only or something like that and give a brief explanation and sources". So a `doesnt-fit` summary
+    ends with one plain sentence on why the evidence does not place the person. A blank with no evidence only says we
+    looked. Before this the writer was told not to explain a missing position.
 - **Ruling 3, a second opinion until the runner retires it:** no blind check and no human review ("No time to do a
   blind check"). Instead every summary the Claude check passes is also checked by one GPT and one Gemini model
   through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
@@ -659,7 +852,22 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   that fix".
 - **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
   passed summaries were refused for having no context row.
-
+- **Ruling 10, more than one rewrite, with a good reason:** "we can have more than one rewrite, we just need a good
+  reason for it". A second or later rewrite is allowed when the reason is written down: what was wrong, and what
+  changed. A new try with no change of cause is not a reason. Both checks still run on the new text, and the bar
+  does not move. Before this a person had one rewrite.
+- **Date and source:** 2026-12-22, Chris Andrews, in conversation, after ranked-choice batch `rcv-bills-01`, where a
+  script read the "V" in "Sam C. Mims, V" as the surname and a near-unanimous reason was given to the one No voter.
+- **Ruling 11, a placed person's summary names the evidence for another rung:** 2026-12-23, Chris Andrews, approving
+  three governors on the asylum topic: "make sure we indicate the evidence that might push them to another rung (like
+  DeSantis) as part of the summary." So a seated person's summary names the act or statement that could point to
+  another position, on either side, with its citation, and says in the same sentence why it weighed less. No rung is
+  named. It replaces "nothing may point to the other side" (rule 3 of the writer and checker templates). A mention
+  with no reason, or with a reason the findings do not show, still fails; the opening line stays true of the whole
+  record; a seated record is not called mixed. Tested 2026-12-23 on 14 summaries, two checks each: the one good
+  summary passed, and all five bad ones about direction failed (no reason, a false reason, a one-sided opening line,
+  a seated record called mixed, a flipped side). A later opposite vote named in the same sentence was accepted as the
+  reason, which is right.
 ### A vote to concur in the other chamber's passage is a vote on the bill
 - **Ruling:** a floor vote "to Concur" counts as a vote on the bill only when the record says what it concurs in is
   the other chamber's passage to be engrossed (as amended or not). A concurrence in anything else (an indefinite
@@ -674,6 +882,38 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Question:** Can a federal simple or concurrent resolution (H.Res., S.Res., H.Con.Res., S.Con.Res.) seat a chair?
 - **Ruling:** B (2026-12-11, in chat: "I'm leaning towards B", then "yes" to recording B as the answer). Yes, when it states an act on the ladder (as a statement resolution can for own words). Add them to billName and the gate (a small follow-up to PR #1724).
 - **Date and source:** 2026-12-11, Chris Andrews, proposal record-kind.federal-resolutions.
+### A site the person runs is their own words, even in the third person
+- **Ruling:** text on a site the person runs (their campaign site, their official office page, or a press release put
+  out by their own office) counts as their own words, even when it is written in the third person ("Jane will fight
+  for..."). They put their name to it. It must still state a position that fits an answer; praise or a job history does
+  not.
+- **Does not count:** a voter-guide profile, a party or caucus page, a group's page, a list, an encyclopedia, or a
+  reporter's account. The person's own answers to a questionnaire still count.
+- **Date and source:** 2026-12-23, Chris Andrews, answer "yes" to: "Should a campaign or official site written in the
+  third person count as the person's own words? ... I would not count voter-guide profiles." It follows Chris's words of
+  2026-12-22: evidence is a person's "own words or words they have signed their name to (press releases, campaign sites,
+  etc.) or an actual action they took".
+- **Scope:** every topic, for coding done from this date. Nobody already coded changes until they are coded again.
+### A voter guide counts only where the person answered its questionnaire
+- **Ruling:** an answer the person gave to a voter guide's questionnaire is their own words, whoever runs the guide. It
+  is dated by the election the page is for, not by the day we read it. A tick ("Agree", "Strongly Disagree", "Yes")
+  counts only together with the full statement or question it answers.
+- **Never counts:** the guide's own rating, panel view, scorecard, summary, staff note or list of endorsements. Staff
+  notes can stand inside the questionnaire, under the answer ("iVoterGuide Notes:"), and may quote the campaign site:
+  cite the campaign site itself. "Did not answer" is evidence of nothing.
+- **Proof:** the saved page text shows the question and the exact answer. Wording that only a fetch tool returned is not
+  proof. Where a note says the answer was corrected at the candidate's request, use the corrected answer.
+- **A guide that bars our tools** (its robots.txt names ClaudeBot, Claude-User, Claude-Web or anthropic-ai; iVoterGuide
+  does): no unattended session, script or fetch tool opens it. Look for the same position elsewhere first: the person's
+  own site, another questionnaire, an interview, a vote. What is left goes on the topic's list (STAGE5.md section 9). With
+  the runner present the session opens those pages one at a time in the visible browser and saves the whole page; the
+  finding gets the method `hand-saved`, and its note says who was present and when. The store refuses any other new finding
+  on such a site.
+- **Date and source:** 2026-12-24, Chris Andrews: "I also worry that ivoterguide is not their own words. if its a
+  questionnaire that they filled out then its ok to use it". 2026-12-26, Chris Andrews, on opening the site together: "I
+  thought we could open ivoterguide, we just have to make sure the data is their own words, not just the site's rating on
+  a topic".
+- **Scope:** every topic.
 ## Local rulings
 
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
@@ -875,7 +1115,8 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
 - **Reading:** S4 — a carry widening that keeps the permit does not conflict with a rung 3 act on who may have a gun or
   how guns are bought or made, or with a rung 3 ban on carrying in named places (polling places, ballot-counting
   places, the Capitol); the record sits at rung 3. It still conflicts with a type ban (rungs 1-2), and a permit repeal
-  conflicts with every rung 1-3 act. S5 — a part that creates or changes a gun crime, or only changes a word or
+  conflicts with every rung 1-2 act (narrowed 2026-12-24: beside a rung 3 act the record sits at rung 5,
+  `gun-policy.s5-rung5-beside-rung3`). S5 — a part that creates or changes a gun crime, or only changes a word or
   cross-reference in another law, does not make a firearms bill multi-subject (narrows census Q1 kind 2).
 - **Date and source:** 2026-11-03, Chris Andrews, Stage 5 Session C (Season 3 annex S1-S8; CA_0356). **Narrowed
   2026-11-05**, Chris Andrews, Michigan Stage 5 ("Seat them at rung 3"): the 2026-11-03 text said a place ban still
@@ -988,31 +1229,37 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
   the strict test is visible.
 
 ### voting-rights — D3, C-Q4, DC1 (rung 3/4 line)
-- **Note (2026-10-22):** D3 is now a general rule ("Furthest act — an escape open to everyone", above). C-Q4 and DC1
-  stay topic-scoped.
-- **Reading:** D3 — a sworn-statement path open to any voter with a reasonable impediment keeps a law at rung 3 even
-  when it also states a cure; sworn statements only for named exemptions leave it at rung 4. C-Q4 — on the mail
-  branch, a statement limited to people never issued any listed ID number is a named exemption. DC1 — a mail-ballot
-  request-ID rule whose failure still lets the ballot be sent and counted on documents that are not the requested
-  ID does not meet rung 4.
-- **Date and source:** D3, C-Q4, DC1, 2026-10-21, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage3/disputes.md`,
-  `.planning/research/s3-prep-voting-rights/stage3/disputes-C.md`); written into the codebook "Clarified 2026-10-21" header line and the Season 3 annex
-  (`docs/codebook/annex/season3/voting-rights.md`, EmpoweredVote/ev-accounts#1096).
-- **Scope:** the Season 3 revisions 4 and 5 of `voting-rights` only (CA_0318; CA_0334, which keeps every act of
-  revision 4).
-- **Contrast:** the standing furthest-act rule (above). A record that states both a rung 3 and a rung 4 act sits at
-  rung 4.
-
+- **Ruling:** **Photo ID with a sworn statement (D3, DF1, C-Q4, DC1):** a photo-ID law that lets any voter without ID vote, or have the ballot counted, on a sworn statement sits on rung 3, with or without a cure. "Any voter" includes a reasonable-impediment path, a list of everyday impediments, and a statement signed at the county office after election day (SC H 3003 of 2011; KY SB 2 of 2020). A sworn statement open only to named groups is no such path: the law sits on 4 if its text states that the ballot is not counted without ID, otherwise on 3. By mail, a statement open only to people who were never issued a listed ID number leaves the ID-number rule on 4. A mail ID-number rule whose failure still lets the ballot count on other documents does not meet 4. A sworn statement on the provisional envelope that any voter may sign is a sworn way even when officials must also match the signature before the ballot counts. A statement open only for printed reasons such as disability, cost, religion or a birth date is for named groups, not every voter. A cap on how often a voter may use the sworn way leaves the law on 3.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **Note (2026-10-22):** D3 is now a general rule ("Furthest act — an escape open to everyone", above). C-Q4 and DC1
+    stay topic-scoped.
+  - **Reading:** D3 — a sworn-statement path open to any voter with a reasonable impediment keeps a law at rung 3 even
+    when it also states a cure; sworn statements only for named exemptions leave it at rung 4. C-Q4 — on the mail
+    branch, a statement limited to people never issued any listed ID number is a named exemption. DC1 — a mail-ballot
+    request-ID rule whose failure still lets the ballot be sent and counted on documents that are not the requested
+    ID does not meet rung 4.
+  - **Date and source:** D3, C-Q4, DC1, 2026-10-21, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage3/disputes.md`,
+    `.planning/research/s3-prep-voting-rights/stage3/disputes-C.md`); written into the codebook "Clarified 2026-10-21" header line and the Season 3 annex
+    (`docs/codebook/annex/season3/voting-rights.md`, EmpoweredVote/ev-accounts#1096).
+  - **Scope:** the Season 3 revisions 4 and 5 of `voting-rights` only (CA_0318; CA_0334, which keeps every act of
+    revision 4).
+  - **Contrast:** the standing furthest-act rule (above). A record that states both a rung 3 and a rung 4 act sits at
+    rung 4.
 ### voting-rights — F-Q2 (citizenship documents beside a ballot rule)
-- **Reading:** a record that requires a document proving citizenship to register sits on rung 5 whatever ballot rule
-  it also states, an exception to the `adjacent-chairs` line ("acts from both sides of the middle") for this topic.
-  So a voter's "proved it once, at registration" view and the coder's reading of such a law land on the same rung.
-- **Date and source:** F-Q2, 2026-10-26, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage2/drafts-fg.md`
-  §7); written into the Season 3 annex (`docs/codebook/annex/season3/voting-rights.md`, CA_0334).
-- **Scope:** the Season 3 revision 5 of `voting-rights` only (CA_0334).
-- **Contrast:** the standing furthest-act rule, under which acts from both sides of the middle in one record are BLANK
-  `adjacent-chairs`.
-
+- **Ruling:** **Citizenship proof outranks ballot ID (F-Q2, W2-R2):** a record that requires proof of citizenship to register or to vote, by papers or by a government record that shows it, sits on rung 5 whatever ballot rule it also states, and a person with such a record sits on 5 whatever their ballot-ID records. This is an exception to the `adjacent-chairs` line for this topic.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **Reading:** a record that requires a document proving citizenship to register sits on rung 5 whatever ballot rule
+    it also states, an exception to the `adjacent-chairs` line ("acts from both sides of the middle") for this topic.
+    So a voter's "proved it once, at registration" view and the coder's reading of such a law land on the same rung.
+  - **Date and source:** F-Q2, 2026-10-26, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage2/drafts-fg.md`
+    §7); written into the Season 3 annex (`docs/codebook/annex/season3/voting-rights.md`, CA_0334).
+  - **Scope:** the Season 3 revision 5 of `voting-rights` only (CA_0334).
+  - **Contrast:** the standing furthest-act rule, under which acts from both sides of the middle in one record are BLANK
+    `adjacent-chairs`.
 ### voting-rights — H-P1, H-Q3, H-Q4 (fallback not stated → rung 4)
 - **Reading:** a photo-ID requirement whose own text states no sworn-statement path open to any voter sits at rung 4,
   with or without a stated cure. Exceptions left to later law with none named ("which may include exceptions") are no
@@ -1048,6 +1295,14 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
 - **Scope:** the Season 3 revision 4 of `gun-policy` only (CA_0338).
 - **Contrast:** the strict single-subject test (codebook V4.1).
 
+### May the 2020-election ladder have four rungs?
+- **Question:** May the 2020-election ladder have four rungs?
+- **Ruling:** I approve both, but I'm not sure about skipping 4 on the positions. Id almost rather spread them out equally even though it will look a little odd.
+- **Date and source:** 2026-12-22, Chris Andrews, proposal 2020-four-rungs.
+### May the 2020-election topic ask for a belief, and what counts as evidence?
+- **Question:** May the 2020-election topic ask for a belief, and what counts as evidence?
+- **Ruling:** yes, but also some people voted on laws working to overturn the election or took other actions, so there were actions associated with it
+- **Date and source:** 2026-12-22, Chris Andrews, proposal 2020-belief-topic.
 ## Stage 5 topic coder rulings (from coder sheets)
 
 Rulings Chris Andrews made in one topic's hand-written Stage 5 coder sheet, converted 2026-12-11. Each applies to
@@ -1093,7 +1348,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
   mail part only sets how a missing ID is cured, so rung 4 branch (b) is not met. Newest-record-wins applies; any
   rung-5 record still governs (F-Q2).
 ### gun-policy — only third-person findings
-- If the only on-topic findings are not the person's own words (third-person text, a summary), the outcome is `doesnt-fit` (not `no-stance`): name the attribution problem in the open_note, blank_class `wording`.
+- If the only on-topic findings are not the person's own words (someone else's account of them, a summary; a site the person runs counts as their own words, see stage5.person-run-sites), the outcome is `doesnt-fit` (not `no-stance`): name the attribution problem in the open_note, blank_class `wording`.
 ### voting-rights — W3-R23: newer own words backing a named bill
 - **Newer own words backing a named bill (W3-R23):** newer own words that back a named bill are read on that bill's
   text and govern over an older vote on another rung (an exception to "a chair-shaped record wins over a conflicting
@@ -1137,19 +1392,39 @@ brief does not point here. Rulings that name a person are kept in the local stor
 ### gun-policy — a ban on manufacturing a type
 - A ban on MANUFACTURING a type of firearm or magazine (e.g. MA-H-1650-2025) is a rung 2 act, like a ban on its sale or possession (runner, 2026-11-03).
 ### voting-rights — W4-R7: newer stated remedy
-- **Newer stated remedy (W4-R7, 2026-11-06):** when a newer record states a different remedy for voters without ID than an older record, the newer record governs (tag superseded-by-later); H-P1 applies only when the newer photo-ID record is silent on voters without ID.
+- **Ruling:** **Newer stated remedy (W4-R7):** when a newer record states a different remedy for voters without ID than an older record, the newer record governs (tag superseded-by-later). A newer photo-ID record that says nothing about voters without ID states no remedy and does not replace an older one that does.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **Newer stated remedy (W4-R7, 2026-11-06):** when a newer record states a different remedy for voters without ID than an older record, the newer record governs (tag superseded-by-later); H-P1 applies only when the newer photo-ID record is silent on voters without ID.
 ### gun-policy — a voluntary do-not-sell list
 - A voluntary do-not-sell list (a person enrols themselves and is then barred; MA-H-2695-2025, MA-H-2399-2023, MA-H-3846-2021) is NOT rung 3: rung 3 limits people who did not choose it. Direction-only, restriction side (runner, 2026-11-03).
 ### voting-rights — W5-R1: ID number or copy on the absentee application
-- **ID number or copy on the absentee application (W5-R1, 2026-11-10):** an ID number or a copy of an ID on the absentee application meets rung 4(b) when the law makes it a condition of being allowed to vote by mail (officials verify identity from it before the voter is found eligible) and states no sworn fallback ("correct the problem" is a cure, not a sworn path). South Carolina H 4162 (2021) is this shape.
+- **Ruling:** **ID number or copy on the mail-ballot application (W5-R1):** an ID number or a copy of an ID on the mail-ballot application meets rung 4 when the law makes it a condition of voting by mail for every mail voter (without it no ballot is sent) and gives no sworn way round it. "Correct the problem" is a cure, not a sworn way (SC H 4162 of 2021). An ID number asked on one optional channel only, such as an online application beside a paper form that asks for none, meets no rung. A number asked on the application is no condition when the applicant may state that they have none, even if officials reject a number that is invalid.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **ID number or copy on the absentee application (W5-R1, 2026-11-10):** an ID number or a copy of an ID on the absentee application meets rung 4(b) when the law makes it a condition of being allowed to vote by mail (officials verify identity from it before the voter is found eligible) and states no sworn fallback ("correct the problem" is a cure, not a sworn path). South Carolina H 4162 (2021) is this shape.
 ### voting-rights — W5-R2: proof of citizenship that a bare licence or ID-card number satisfies
-- **Proof of citizenship that a bare licence or ID-card number satisfies (W5-R2, 2026-11-10):** when a bill's list of "satisfactory proof of United States citizenship" accepts the number of a driver's licence or other photo ID, a records match can satisfy it (W3-R2): it meets no citizenship rung and the person sits on their other records. Not this shape: a bill that asks the registrant to provide the licence or ID card itself among documents of every registrant (birth certificate, passport and the like), which stays 5 (W3-R4).
+- **Ruling:** **A licence or ID number accepted as proof of citizenship (W5-R2, reversed):** when a bill requires every registrant or voter to give proof of citizenship and its list accepts the number of a licence or ID that shows or confirms citizenship, it meets rung 5, as papers do (UT HB 209 of 2026). The licence or SSN digits that federal law already asks of every registrant are not proof of citizenship and meet no rung.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **Proof of citizenship that a bare licence or ID-card number satisfies (W5-R2, 2026-11-10):** when a bill's list of "satisfactory proof of United States citizenship" accepts the number of a driver's licence or other photo ID, a records match can satisfy it (W3-R2): it meets no citizenship rung and the person sits on their other records. Not this shape: a bill that asks the registrant to provide the licence or ID card itself among documents of every registrant (birth certificate, passport and the like), which stays 5 (W3-R4).
 ### voting-rights — T2: ID on one optional way to vote
-- **ID on one optional way to vote (ruling T2, 2026-11-12):** unlike W4-R5 (registration channels), a bill that requires photo ID (or a copy) for one optional way to VOTE, such as no-excuse mail voting or a first-time registrant's absentee application, is on this question: ID for a mail ballot or its application. Read it on its text.
+- **Ruling:** **ID on one optional way to vote (T2, T7):** a bill that asks for photo ID, a copy or an ID number on only one optional way to vote, while a voter can use another way without it, is on this question and shows a side, but meets no rung (an ID copy only for no-excuse mail applicants, TN HB 553 and SB 1210 of 2015). If every mail voter must give it, read rung 4. The same holds when proof of citizenship is a condition only of getting a mail ballot, while a voter can still register and vote in person without it (AZ SCR 1001 and SCR 1030 of 2026).
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **ID on one optional way to vote (ruling T2, 2026-11-12):** unlike W4-R5 (registration channels), a bill that requires photo ID (or a copy) for one optional way to VOTE, such as no-excuse mail voting or a first-time registrant's absentee application, is on this question: ID for a mail ballot or its application. Read it on its text.
 ### gun-policy — the main-subject ruling
 - Main-subject ruling (runner, 2026-11-03; gun-policy only; narrows census Q1 kind 2): a part that creates or changes a crime whose act is using, firing, carrying, possessing or trafficking a gun (a gun crime), or a part that only changes a word or cross-reference in another law, does NOT make a firearms bill multi-subject. Parts that change bail, detention or sentencing for crimes in general or for non-gun crimes still do. The store now reads these as single-subject: MA-H-4885-2024 and MA-ACTS-C135-2024 (the 2024 law: a Yea is its furthest act, rung 2), MA-H-3980-2023 (sponsorship can seat at 2), MA-H-639-2011, MA-H-3236-2013, MA-H-1656-2025, MA-H-2618-2025, MA-S-1671-2025, MA-H-4135-AMDT-4-2023, MA-H-4135-AMDT-22-2023, MA-S-2572-AMDT-63-2024, US-HR-7910-2022, MD-SB-281-2013, NC-S-50-2025, SC-H-3594-2024, TN-SB-765-2021. Still multi-subject: MA-H-4139-2023, MA-H-4376-2013, MA-S-2572-AMDT-6-2024, PA-HB-1587-2021 and the others whose store verdict says multi. Words praising Chapter 135 as a whole still show a direction only. A gun crime alone (e.g. MA-H-1656-2025) is sentencing, adjacent, not a rung act.
 ### voting-rights — T9: photo ID issued on proof of citizenship
-- **Photo ID issued on proof of citizenship (ruling T9, 2026-11-12):** a bill that requires a photo ID that was itself issued on proof of citizenship is photo ID at the polls (rung 4 branch (a) when its text states no sworn path), not rung 5: the citizenship papers go to the ID office, not to election officials.
+- **Ruling:** **Photo ID issued on proof of citizenship (T9):** a bill that requires a photo ID that was issued on proof of citizenship, but does not say the ID must show citizenship, is a photo-ID rule: rung 3, or 4 when its text states the hold. The citizenship papers go to the ID office, not to election officials. If the bill says the ID must itself show that the holder is a citizen, it is proof of citizenship: rung 5 (ruled 2026-12-22; TN HB 934 and SB 732 of 2025).
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+- **Before 2026-12-22 (revision 6 and earlier), for the record:**
+  - **Photo ID issued on proof of citizenship (ruling T9, 2026-11-12):** a bill that requires a photo ID that was itself issued on proof of citizenship is photo ID at the polls (rung 4 branch (a) when its text states no sworn path), not rung 5: the citizenship papers go to the ID office, not to election officials.
 ### gun-policy — loosening acts that keep the permit (annex Q4)
 - SUPERSEDED IN PART 2026-11-21 (Rung review 2 rulings, B, at the end of this file): lowering the carry-licence age for adults in general (MA-HD-4389-2025) is now a rung 4 act; the rest of this line stands. Loosening acts that keep the permit stay direction-only under annex Q4: lowering the carry-licence age (MA-HD-4389-2025) and repealing Ch.135 s.44 so the ID card covers semi-automatic long guns again (MA-H-2711-2025, MA-S-1677-2025) (runner, 2026-11-03).
 ### gun-policy — rung 3 acts under revision 5
@@ -1161,7 +1436,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 ### gun-policy — the sponsorship gate
 - Sponsorship gate (runner, 2026-11-03): a sponsorship of a bill whose every counted final floor vote is near-unanimous (10% No or less) is gated like the vote: it cannot seat anyone and does not make a record two-sided (e.g. VA-HB-101-2026, 99-0 and 39-0). Code it as a gated act (blank_class gate when it is the person's only usable act; nay-only when every other counted act is a No). A sponsorship of a bill with no floor vote on file is not gated.
 ### gun-policy — the licence rule
-- Licence rule: a rung 4 act that keeps the permit (honoring other states' permits, carry in more places for licence holders, lifting a carry ban during a declared emergency, tenant or hotel carry, an easier permit) does NOT conflict with a rung 3 act that limits who may have a gun or how guns are bought or made (checks, red-flag orders, minimum ages, licences to buy, waiting periods, purchase limits, serial-number and unserialised-gun rules). A record that holds both sits at rung 3; say so in the reasoning. It DOES conflict with a type ban (rungs 1-2): those records stay two-sided (doesnt-fit, adjacent-chairs, blank_class wording). [Ruling 2026-11-05, runner, Michigan] It does NOT conflict with a ban on carrying in named places (polling places, ballot-counting places, the Capitol): a record that holds a place ban and a permit-keeping easing (a fee cut, an any-county application, a free re-application, a narrow carry widening such as a pistol while bow hunting) sits at rung 3; say so in the reasoning. A rung 5 act (repealing the permit) conflicts with every rung 1-3 act.
+- Licence rule: a rung 4 act that keeps the permit (honoring other states' permits, carry in more places for licence holders, lifting a carry ban during a declared emergency, tenant or hotel carry, an easier permit) does NOT conflict with a rung 3 act that limits who may have a gun or how guns are bought or made (checks, red-flag orders, minimum ages, licences to buy, waiting periods, purchase limits, serial-number and unserialised-gun rules). A record that holds both sits at rung 3; say so in the reasoning. It DOES conflict with a type ban (rungs 1-2): those records stay two-sided (doesnt-fit, adjacent-chairs, blank_class wording). [Ruling 2026-11-05, runner, Michigan] It does NOT conflict with a ban on carrying in named places (polling places, ballot-counting places, the Capitol): a record that holds a place ban and a permit-keeping easing (a fee cut, an any-county application, a free re-application, a narrow carry widening such as a pistol while bow hunting) sits at rung 3; say so in the reasoning. [Narrowed 2026-12-24, gun-policy.s5-rung5-beside-rung3] A rung 5 act (repealing the permit) conflicts with a rung 1 or 2 act; beside a rung 3 act the record sits at rung 5.
 ### gun-policy — named officials at the state capitol
 - Named officials at the state capitol are out of scope (adjacent): a bill that only lets state officers, lawmakers or their staff carry at the capitol lets one named group carry for its work. It neither seats anyone nor makes a record two-sided (like the 2026-11-06 named-group ruling). E.g. IN-SB-43-2017; the capitol part of IN-HB-1084-2024.
 ### gun-policy — "easier to get" means pay, prove or do less
@@ -1177,7 +1452,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 ### gun-policy — rate-of-fire accessory bans
 - A ban on a rate-of-fire accessory (bump stocks, burst triggers, trigger cranks, binary or forced-reset triggers; "multiburst trigger activators") is direction only (restriction side). A Yes or sponsorship shows the restricting side but seats no one and does not make a record two-sided. This clarifies annex S3 ("not rung 2"): it is a real restriction, but it does not say which chair a person holds, and people who otherwise ease gun laws have backed such bans. Runner's answer: "Direction only". E.g. CA-SB-1346-2018, MO-SB-1561-2026, WI-AB-717-2023, US-HR-396-2023. A ban on auto sears or other parts that convert a gun to automatic fire still copies the federal ban: no rung and no direction (S3); in a bill with both parts (VA-HB-22-2024, VA-SB-210-2024) the trigger-activator part shows the restricting side.
 ### gun-policy — rung review 2, A: a local option to ban guns in named places
-- **A. A local option to ban guns in named places is rung 3.** A bill that lets a named local body switch on a state-defined ban on carrying in named places is a rung 3 act, like a place ban an owner opts into (NV-SB-452-2021). A repeal of state pre-emption that names no rule stays direction only (Washington Q1, Colorado SB 256). This replaces the Oregon stop 1 line that put OR-SB-243-2025 at "direction only, restricting"; Tennessee Q1 (a county bringing back the carry permit) is a different act and stands. Bill-table rows changed 2026-11-21: OR-SB-243-2025, OR-HB-2007-2023, OR-SB-686-2023, OR-SB-698-2025, OR-SB-1538-2020, OR-HB-2968-2023 and MN-SF-2825-2023, all rung 3. WA-HB-1319-2019 and WA-SB-5568-2021 are NOT changed: there the city writes its own ordinance under an exception to state pre-emption, and the runner's Washington Q1 answer named them; a question for the runner. Rung 2 and rung 3 seats that voted Yes do not move.
+- **A. A local option to ban guns in named places is rung 3.** A bill that lets a named local body switch on a state-defined ban on carrying in named places is a rung 3 act, like a place ban an owner opts into (NV-SB-452-2021). A repeal of state pre-emption that names no rule stays direction only (Washington Q1, Colorado SB 256). This replaces the Oregon stop 1 line that put OR-SB-243-2025 at "direction only, restricting"; Tennessee Q1 (a county bringing back the carry permit) is a different act and stands. Bill-table rows changed 2026-11-21: OR-SB-243-2025, OR-HB-2007-2023, OR-SB-686-2023, OR-SB-698-2025, OR-SB-1538-2020 and MN-SF-2825-2023, all rung 3. (OR-HB-2968-2023 was on this list until 2026-12-23: the text read then left out its section 1, which ends the crime of carrying a concealed gun without a license. Read the whole bill.) WA-HB-1319-2019 and WA-SB-5568-2021 are NOT changed: there the city writes its own ordinance under an exception to state pre-emption, and the runner's Washington Q1 answer named them; a question for the runner. Rung 2 and rung 3 seats that voted Yes do not move.
 ### gun-policy — rung review 2, B: a lower carry-licence age for adults
 - **B. A lower carry-licence age for adults in general is rung 4.** Lowering the age for a carry licence for adults in general is a rung 4 act. A lower age for one named group (military only, NV-AB-118-2017) stays direction only. This narrows annex Q4, which read every such bill as direction only because the licence stays. Bill-table rows changed 2026-11-21, all rung 4: KY-HB-312-2026, UT-HB-198-2017, MN-SF-590-2025, MN-HF-2827-2021, MN-HF-416-2025, MN-HF-660-2023, MN-SF-2688-2021, MN-SF-92-2023, TN-HB-1332-2025, TN-SB-1318-2025, MO-HB-2135-2026. MA-HD-4389-2025 is the same kind (Massachusetts has no bill table: read it as rung 4). Not changed: MO-SB-908-2026 (its stored text shows a lower age for carrying in a car without a permit, not the permit age), and the named-group bills CO-SB-6-2017, NV-AB-118-2017, WA-HB-2519-2018 and WA-HB-2845-2019. Owed: a re-code of the 47 blanks that hold the act (Kentucky 42, Utah 4, Minnesota 1; 45 have no rung 1 to 3 act).
 ### gun-policy — rung review 2, D: a fee cut or court-forced rewrite beside a type ban
@@ -1187,7 +1462,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 ### gun-policy — suppressors and short-barrel guns show a side only
 - **Suppressors and short-barrel guns (runner, 2026-11-21, word for word: "Shows a side only (Recommended)").** A bill that takes suppressors or short-barrel guns off a state ban, or ends the state crime of having one, is direction only, loosening side, like the accessory ruling of 2026-11-13. It is NOT a rung 5 act, even where the ban's only exception was federal registration: it repeals no permit or registration a gun owner must hold, and people who back red-flag laws and type bans have voted for these bills. This reverses R5-AZ (2026-11-11), the Texas reading (TX-SB-1596-2025), and every line above that put such a bill at rung 5. Bills: KS-HB-2501-2025, MO-HB-548-2025, MO-SB-273-2025, MO-HB-1730-2026, MO-SB-1055-2026, MS-HB-912-2023, MS-SB-2246-2023, MS-HB-656-2023, OH-HB-331-2025, OH-SB-214-2025, SD-SB-2-2026, TN-HB-11-2017, TN-HB-2509-2021, TN-SB-921-2017, TN-SB-2628-2022 (bill-table rows changed 2026-11-21), and in states with no bill table TX-SB-1596-2025, GA-SB-499-2025, GA-HB-1324-2025 and the Arizona suppressor bills. A person whose only rung 5 act was such a bill is no longer at rung 5: the record sits at rung 4 if it holds a rung 4 act, and otherwise shows the loosening side only. Because the act has no rung, it no longer makes a record two-sided.
 ### gun-policy — rung review 2, other answers (city rules, one place ban beside rung 5, storage)
-- **Other answers, same day (runner, word for word).** Washington HB 1319 (2019) and SB 5568 (2021): "Keep: side only (Recommended)"; the city writes its own rule, so they are not a state-defined ban. A rung 5 record plus one Yes on a ban on guns in a named place: "Keep the blank (Recommended)". Storage: "No, out of scope (Recommended)"; a duty to lock up a gun regulates how a gun is kept, not who may buy, have or carry one, so it is out of scope (adjacent).
+- **Other answers, same day (runner, word for word).** Washington HB 1319 (2019) and SB 5568 (2021): "Keep: side only (Recommended)"; the city writes its own rule, so they are not a state-defined ban. A rung 5 record plus one Yes on a ban on guns in a named place: "Keep the blank (Recommended)". [Replaced 2026-12-24, gun-policy.s5-rung5-beside-rung3: rung 5.] Storage: "No, out of scope (Recommended)"; a duty to lock up a gun regulates how a gun is kept, not who may buy, have or carry one, so it is out of scope (adjacent).
 ### gun-policy — short-barrel guns under the reworded rung 4
 - **Short-barrel guns under the reworded rung 4 (runner, 2026-11-22, word for word: "I do think ending a state ban on short-barrel guns counts as rung 4").** In force since revision 6 (CA_0412, applied 2026-11-22), which applied the rung 4 rewording ("Make buying, having or carrying a gun easier, ...") as a ladder revision. A bill that takes short-barrel rifles or shotguns off a state ban, or ends the state crime of having one, is a rung 4 act (a cut-back of a type ban), whether or not it also covers suppressors: KS-HB-2501-2025, OH-SB-214-2025, TN-HB-2509-2021, TN-SB-2628-2022, TX-SB-1596-2025. A suppressor-only bill stays direction only, loosening side (2026-11-21).
 ### gun-policy — suppressor-only bills under the reworded rung 4
@@ -1246,10 +1521,13 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a longer permit term or a cheaper renewal a rung 4 act?
 - **Ruling:** Lets go with your recs
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-longer-term-cheaper-renewal-rung4.
+- **Corrected 2026-12-20 (lessons review):** in coder_line, the example TN-SB-2280-2019 is dropped: with Tennessee's prior law on file it adds a renewal fee that prior law did not set (state fiscal note: "to pay a $50 fee"), so the answer key and the bill table now read it as rung 3, not a cheaper renewal. The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — cross-state review R4
 - **Question:** On gun-policy, is barring public bodies from banning licence holders' carry on their property a rung 4 act?
 - **Ruling:** Lets go with your recs
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-public-property-licence-holders-rung4.
+- **Corrected 2026-12-20 (lessons review):** in coder_line, the example MS-HB-1418-2022 is dropped: the answer key (W2 verification, 2026-12-19) and the bill table now read it as no rung, since it restates the existing pre-emption rule rather than opening new places to licence holders. The proposal's reading A keeps the words as ruled. The decision is unchanged.
+- **Corrected 2026-12-21 (D64 follow-up):** in coder_line, the example MS-HB-1418-2022 is restored, so coder_line again matches the words as ruled. The 2026-12-20 correction dropped it only because the answer key then read it as no rung. On the official Mississippi text (as passed by the House), its Section 2(2) bars any "county, city, town, village, municipality, bureau, other legal entity or other political subdivision of this state" from adopting "any order, ordinance, rule, policy or regulation that attempts to ban, delay, deny or impose additional entry requirements for concealed firearms or otherwise impede or "shadow" a license holder with a concealed firearm"; the 45-9-53(4) it brings forward unchanged bars only use of "the written notice provisions of Section 45-9-101(13) to prohibit concealed firearms on property under their control". So licence holders carry in more places, and the answer key reads it as rung 4 again (head D64, 2026-12-21). The decision is unchanged.
 ### gun-policy — cross-state review R5
 - **Question:** On gun-policy, is a dealer hold past the federal 3-day default a rung 3 act?
 - **Ruling:** Lets go with your recs
@@ -1298,6 +1576,8 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, how is a bill read when its parts move both ways?
 - **Ruling:** Go with your recs, apply two-way
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
+- **Corrected 2026-12-18 (lessons review):** in coder_line part (1), the example TN-SB-2289-2019 ("a lifetime permit with a $10 higher one-time fee is cheaper to keep") is dropped: Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021): "Current law does not necessitate a renewal fee"), so the lifetime term ended no fee. Part (1) now reads "a longer term beside a smaller fee rise is cheaper to keep where it ends or spaces out a renewal fee that prior law set, rung 4 (MS-SB-2781-2018)". The proposal's reading A keeps the words as ruled. The decision is unchanged; the reading of TN-SB-2289-2019 and TN-HB-2103-2019 goes to an answer-key re-read.
+- **Corrected 2026-12-20 (lessons review):** in coder_line part (2), the examples SD-HB-1041-2019 and HI-HB-2342-2024 are dropped. The answer key now reads SD-HB-1041-2019 as rung 5 (a permit requirement repealed) and HI-HB-2342-2024 as rung 4 (its other part is a gun crime, which this ruling does not count, so the bill is one-way; its bill-table row is held for a ladder question). The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — practice run 1 Q2
 - **Question:** On gun-policy, is a gun registration that ends unless renewed a rung act?
 - **Ruling:** lets go with the recommendations
@@ -1314,6 +1594,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, are parts that change different measures of one permit (money, length, training) netted?
 - **Ruling:** lets go with the recommendations
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-measures.
+- **Corrected 2026-12-18 (lessons review):** in coder_line, "since the lifetime term ends the renewal fee (TN-SB-2289-2019)" is replaced by "where the lifetime term ends a renewal fee that prior law set": Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021)). The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — practice run 1 Q6
 - **Question:** On gun-policy, is a limit, check or permit on buying ammunition a rung act?
 - **Ruling:** lets go with the recommendations
@@ -1378,6 +1659,155 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a place ban extended from licence holders to every person carrying rung 3?
 - **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-place-ban-new-carriers.
+### On gun-policy, when a state bar copies a federal one but reaches some people fed
+- **Question:** On gun-policy, when a state bar copies a federal one but reaches some people federal law does not, is it rung 3?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-copy-wider-reach-own-words.
+### On gun-policy, which date decides whether a carry permit is optional (gun-policy
+- **Question:** On gun-policy, which date decides whether a carry permit is optional (gun-policy.s5-optional-permit)?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-optional-permit-act-date.
+### On gun-policy, when does a limit on something other than the gun count as a limi
+- **Question:** On gun-policy, when does a limit on something other than the gun count as a limit on buying, having or carrying a gun (rung 3)?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-person-not-item.
+### On gun-policy, when is a change to what local bodies may do about guns a rung ac
+- **Question:** On gun-policy, when is a change to what local bodies may do about guns a rung act?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-local-power-who-writes.
+- **Corrected 2026-12-21 (D64 follow-up):** in coder_line, the example MS-HB-1502-2024 ("unless its 'additional entry requirements' clause ends a practice the old law allowed: check first") is dropped. The check comes out yes on the official Mississippi text: its new Section 2(2) bars any "order, ordinance, rule, policy or regulation that attempts to ban, delay, deny or impose additional entry requirements for concealed firearms or otherwise impede or "shadow" a license holder with a concealed firearm", while the 45-9-53(4) it brings forward unchanged bars only use of "the written notice provisions of Section 45-9-101(13)". So the bill ends a local limit the old law allowed, and the answer key reads it as rung 4 (head D64, 2026-12-21). No bill in the answer key whose row is firm at no rung only restates pre-emption, so this branch keeps no example. The proposal's reading A keeps the words as ruled. The decision is unchanged.
+### On gun-policy, how narrow is 'one narrow situation' for carry, and is a permit a
+- **Question:** On gun-policy, how narrow is 'one narrow situation' for carry, and is a permit an official must now grant (shall-issue) easier to get?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-narrow-carry-and-shall-issue.
+### When the stored text cannot show what a bill changes (no added/struck marks, or 
+- **Question:** When the stored text cannot show what a bill changes (no added/struck marks, or the replaced section absent), what decides the answer?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-unshown-change-prior-law.
+- **Corrected 2026-12-18 (lessons review):** in coder_line, MS-SB-2105-2019 is dropped from the examples: only the bill store's operative_text lost its marks; the saved official text (stage5/legiscan/texts/MS-SB-2105-2019.introduced.htm) keeps them and shows the change. The proposal's reading A keeps the words as ruled. The decision is unchanged.
+### Does a reference answer older than a ruling that reaches its bill still count as
+- **Question:** Does a reference answer older than a ruling that reaches its bill still count as the truth in a measurement?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-reference-older-than-ruling.
+### gun-policy — a limit on having ammunition
+- **Question:** On gun-policy, is a limit or permit on having ammunition a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-ammunition-having-rung3.
+### gun-policy — records of who bought a gun
+- **Question:** On gun-policy, is a duty to keep or send records of gun buyers a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-buyer-records.
+### gun-policy — rules only on firing a gun
+- **Question:** On gun-policy, is a rule only on firing a gun counted?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-discharge-rules.
+### gun-policy — a carry permit made harder to keep (GAP-01)
+- **Question:** On gun-policy, is a shorter permit term or a new renewal duty a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-harder-to-keep-rung3.
+### gun-policy — a ban on one kind of ammunition
+- **Question:** On gun-policy, is a ban on one kind of ammunition a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-one-ammunition-kind.
+### gun-policy — a one-time extension of permits
+- **Question:** On gun-policy, is a one-time extension of permits in an emergency a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-one-time-extension.
+### gun-policy — accessories that are not a gun or magazine (GAP-04)
+- **Question:** On gun-policy, how is a ban on another gun accessory read?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-other-accessories.
+### gun-policy — steps for refusing or ending a permit
+- **Question:** On gun-policy, is a change to how a permit is refused, appealed or revoked a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-permit-refusal-and-revocation-steps.
+### gun-policy — penalties for breaking state pre-emption
+- **Question:** On gun-policy, how is a penalty or right to sue for breaking state gun pre-emption read?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-preemption-remedies.
+### gun-policy — who may ask for a red-flag order
+- **Question:** On gun-policy, is widening who may ask a court for an existing red-flag order a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-red-flag-petitioners.
+### gun-policy — rules on how a seller runs the business
+- **Question:** On gun-policy, how is a rule on how a gun or ammunition seller runs the business read?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-seller-business-rules.
+### gun-policy — federal bills that end registration of short-barrel guns are rung 5
+- **Question:** does a federal bill that ends National Firearms Act registration of short-barrel rifles or shotguns meet rung 5?
+- **Ruling:** yes, rung 5.
+- **Reasons:** the bills end a registration duty for a gun, which is rung 5's own wording. Rung 4 covers cutting back a ban or a limit; federal law does not ban these guns, it makes the owner register them.
+- **How it fits the two rulings beside it:** [gun-policy.s5-short-barrel-rung4-revision6] covers a state ban on having such a gun (rung 4). [gun-policy.s5-federal-suppressor-bills] covers a suppressor, which is an accessory and not a gun (a side only). A bill that covers both suppressors and short-barrel guns is read by its short-barrel part.
+- **Precedent:** rung review 2, round rr6 (2026-11-22, `RUNG-REVIEW-2-2026-11-21.md`): a member of Congress stayed on rung 5 for taking short-barrel guns out of federal registration, "a registration for a gun, not an accessory", in the same round that moved a suppressor-only record off rung 5.
+- **Bills:** US-HR-151-2023, US-HR-173-2023, US-HR-646-2023, US-S-163-2023, US-HR-2395-2025, US-HR-3034-2025, US-S-1162-2025. A withdrawn sponsorship does not count.
+- **Who ruled:** the head session (Claude) on 2026-12-23, not Chris Andrews, so this file has no `ruled` block. Chris may overrule it. Source: the review of the 55 people placed on rung 5 only by these bills, `.planning/todos/gun-policy-NEXT.md` and `.planning/season3-ladders-DECISION-TRAIL.md`.
+### gun-policy — a rung 5 act beside a rung 3 act gives rung 5
+- **A counted rung 5 act beside a counted rung 3 act gives rung 5 (Chris Andrews, 2026-12-24: "i would take the rung 5 as their position").** It does not matter which act is newer, or what kind of rung 3 act it is (a check, a red-flag order, a new bar, a ban on guns in a named place). The one exception is a real conflict: when the newer act puts back the same thing the older one took away (a carry permit brought back after a vote to end it), the newer act governs. Name both acts and their years. Unchanged: rung 5 beside a type ban (rungs 1-2) stays a blank, and the licence rule still decides rung 3 beside rung 4.
+- **Replaces:** the last sentence of the licence rule ("a rung 5 act conflicts with every rung 1-3 act"), the same words in S4, and the 2026-11-21 answer that kept a blank for a rung 5 record beside one Yes on a place ban. Those three stay in force for rungs 1 and 2 only.
+### voting-rights — Every ID rule ends (rung 1)
+- **Ruling:** **Every ID rule ends (rung 1):** a law that ends every ID rule for voters, or says a voter need not show any proof, sits on rung 1, whether or not it mentions signatures. A law that ends a photo-ID rule and says nothing about what is accepted instead meets no rung.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — A non-photo document accepted alone (rung 2)
+- **Ruling:** **A non-photo document accepted alone (rung 2):** a law that sets a list of accepted ID with at least one named document without a photo, accepted on its own, sits on rung 2, even if photo ID is listed first and even with a provisional cure. So does a repeal of a photo-ID rule that keeps other proof. Non-photo papers that only cure a provisional ballot later are not on the list. "Any ID a government issues", with no photo condition and no named non-photo document, meets no rung. A title that says "photo" does not add a photo condition the list lacks: the printed list governs. Two or more non-photo papers asked for together count as one non-photo document.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — A signed statement in place of ID (rung 2)
+- **Ruling:** **A signed statement in place of ID (rung 2):** a law that lets any voter vote on a signed statement instead of any document, without requiring photo ID, sits on rung 2: the statement is proof the voter was asked for (VA HB 19 of 2020).
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Proof of residence at election-day registration (rung 2)
+- **Ruling:** **Proof of residence at election-day registration (rung 2):** a law that sets what a person must show to register on election day, and accepts a non-photo document or a voucher alone, sits on rung 2. A bill that only adds to the list is a list-widener. A law that strikes such a list and has officials check the registration instead ends one proof rule, not every one: it meets no rung, not rung 1, and moves both ways when the ballot becomes provisional.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — What counts as photo ID (rungs 3 and 4)
+- **Ruling:** **What counts as photo ID (rungs 3 and 4):** a list that takes only named cards that normally carry a photo (a driver's licence, a state or tribal ID card, a passport, a military ID) is a photo-ID list even when the bill never prints the word "photo" (ruled 2026-12-22; ND HB 1369 of 2017). An open entry such as "any other identification issued by" a government is not such a card: see the rung 2 rule above.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Photo ID, nothing said about voters without it (rung 3)
+- **Ruling:** **Photo ID, nothing said about voters without it (rung 3):** a law that requires photo ID to vote and does not say what happens to a voter who has none sits on rung 3. Exceptions left to later law are silence too. A record that says "all voters" and names no channel is about the polls: infer nothing about mail.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — The hold must be stated (rung 4)
+- **Ruling:** **The hold must be stated (rung 4):** photo ID sits on rung 4 only when the text itself says the voter may not vote without it, or that the ballot counts only if ID is shown later, and prints no sworn way open to any voter. "May not vote unless" and "shall be counted if the voter returns with ID" both state the hold (TN SB 16 and HB 7 of 2011). "Shall show photo ID" alone does not, and neither does a provisional ballot when the bill does not say what happens if ID is never shown: rung 3 (MA S.510 of 2025). Never infer the hold from silence. A ballot "subject to verification", or set aside with nothing on when it counts, states no hold. "At the polls" in such a rule is enough: silence about mail voting does not take the bill off rung 4. "Must show photo ID in order to vote", "before being allowed to vote" and "no others shall be allowed to vote" also state the hold (WI SJR 2 of 2025; MS HB 951 of 2009). "Prior to receiving a ballot" or "prior to casting a ballot", with nothing on a voter who has no ID, does not.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Only the printed text counts
+- **Ruling:** **Only the printed text counts:** a sworn way, a hold or an accepted list counts only if the bill prints it. Do not read in a section the bill does not print or restate. An affidavit that is only named, with no text that lets a voter sign one and vote, is no sworn way. A bill that sets or narrows the accepted list is read on the list it prints. A bill that only changes the backup papers shown beside a sworn statement, and does not print a photo condition for the main ID, meets no rung and shows a side. When a bill prints a photo list and a non-photo list and does not print how the two work together, it meets no rung and shows a side.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — ID number or copy with a mail ballot (rung 4)
+- **Ruling:** **ID number or copy with a mail ballot (rung 4):** a law under which each mail ballot counts only with an ID number or a copy of an ID sits on rung 4. If any mail voter may sign a statement instead, or the rule covers first-time voters only, it shows a side and meets no rung. An ID number accepted at the polls in place of photo ID is not photo ID. A mail rule that asks for "proof of identification" and prints no ID number and no copy of a photo ID is not this rule: read the bill on its list for the polls. A statement that must itself carry an ID number or Social Security digits is an ID number, not a way round it.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Proof of citizenship of every registrant or voter (rung 5)
+- **Ruling:** **Proof of citizenship of every registrant or voter (rung 5):** a law that requires every new registrant or every voter to prove citizenship sits on rung 5, whether by papers, by an ID or number that shows it, or by a government record that confirms it, and even when a records match alone can satisfy it (AZ HB 2492 of 2022; TX SB 16 of 2025). It stays on 5 if state rules pick the documents, if a sworn hardship path is added, or if a voter without proof gets a ballot for federal races only.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Checks only officials run
+- **Ruling:** **Checks only officials run:** signature checks, comparing the roll with other databases, and removing or questioning flagged people meet no rung, even when flagged people must then show papers. When officials must check the citizenship of every new applicant and ask the applicant for nothing, the bill sits on rung 5 only if its text says the registration may not be accepted until a record confirms citizenship. If the text does not say so, it meets no rung (ruled 2026-12-22; TN HB 1897 and SB 2124 of 2025).
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Two rungs in one record
+- **Ruling:** **Two rungs in one record:** a sworn way at the polls beside a required ID number by mail sits on 4. Non-photo ID required at the polls beside a required mail ID number fits 2 and 4 and meets no rung. Photo ID at the polls, with a licence or Social Security number as the other way there, beside a required ID number or ID copy by mail, sits on 4 (OH HB 159 of 2011; SB 320 of 2022). A polls rule that asks for ID with no photo condition and names no non-photo document, beside a required mail ID number, also sits on 4.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — On or near the question, but no rung
+- **Ruling:** **On or near the question, but no rung:** a sworn citizenship statement alone; the licence or SSN digits federal law asks of registrants; repeal of a citizenship-proof rule; free ID cards; citizen-only voting amendments with no proof rule; vote-by-mail, deadline and drop-box rules; and a law that stops another level from setting ID rules. So are: a bill that only sets a penalty; and an ID that must be shown to register (not to vote) with no proof of citizenship, which shows a side. So is a licence or ID-card bill whose only voting part says a new kind of card may not be used to register or vote: no rung, and no side shown. So are: a constitutional amendment or bill that only lets a later law require ID ("may be required by general law"), which shows a side (MO HJR 64 of 2010; HJR 53 of 2016; SJR 2 of 2011); a proof rule for one group of voters only, such as military and overseas voters, which shows a side; and a bill that only loosens an existing ID or citizenship-proof rule or exempts a group from it, which shows the looser side. But when a bill itself reprints the voter-ID list with a kind of card taken off it, it narrows the list and is read on the list it prints, even if the rest of the bill is about licences and even if the card is one issued to noncitizens (GA HB 228 of 2021; SC S 872 of 2026). This is about the list for voting only. A licence bill that takes a card off the proof-of-residence list for election-day registration sets no proof rule: no rung, and no side. A bill that prints only the phrase about the card stays off every rung. Also no rung: an ID rule that binds only voters who choose it for themselves, a notarized signature, a cap on vouching that leaves the list as it is, and a form that asks for citizenship papers only where federal law does. A bill that never mentions voting or registration, or that only repeats ID words unchanged while changing something else, is off the question and shows no side.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Broad election bills (direction only)
+- **Ruling:** **Broad election bills (direction only):** a bill in which ID or citizenship proof is a small part of a wide election law shows a side at most and meets no rung (TX SB 1 of 2021; GA SB 202 of 2021). It can place someone only through a separate vote on the ID part or the person's own words about that part. A bill mostly about voter ID or citizenship proof is not broad. Test for broad: the title or first purpose of the bill is not voter ID or citizenship proof, AND most of its changes would stand unchanged if the ID and citizenship parts were taken out. Both must be true. Early voting or list upkeep beside a main ID rule does not make a bill broad.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Which text
+- **Ruling:** **Which text:** a sponsor is read on the bill as filed, a voter on the version voted on, an amendment vote on the amendment. A version with no ID or citizenship text has no reading here. Within one text, read the lasting rule, not a start-up exception that ends on a printed date.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
+### voting-rights — Own words on ID
+- **Ruling:** **Own words on ID:** rejecting voter ID in general, or saying a signature is enough, is 1. Rejecting only photo ID, or speaking about a photo-ID bill or law, is 2. "Require photo ID", with nothing about people who have none, is 3; if the words name a bill, read that bill. Words that state the hold ("no photo ID, no vote") are 4. "Proof of citizenship to register" is 5. "Require voter ID" or "no ID, no vote" with no kind named, "don't require proof of citizenship" and "today's rules are fine" meet no rung.
+- **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.
+- **Scope:** Season 3 revision 7 of `voting-rights` (CA_0782).
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from

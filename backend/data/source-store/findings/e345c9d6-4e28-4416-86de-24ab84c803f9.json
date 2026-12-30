@@ -149,6 +149,262 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "365dc48fbe2d00dc50599abfa22363e1d5ca406e27373ceab10720081d795e34",
+      "kind": "own-words",
+      "url": "https://www.pencefordelegate.com/#:~:text=Relying%20on%20renewables%20for%20power%20generation",
+      "date": "2025-09-17",
+      "date_precision": "day",
+      "passage": "Relying on renewables for power generation will raise electricity prices and stifle our economy. I will support energy policies that ensure Virginians always have reliable and affordable energy.",
+      "note": "Campaign site energy section for the 2025 House District 33 race. Says nothing directly about drilling or mining; it is about renewable power and reliable, affordable energy. Date is when a voter guide noted the page content; the page itself is undated.",
+      "subjects": [
+        "moving to clean energy",
+        "reliable and affordable energy",
+        "nothing closer on drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:08.508Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9d72d0d565ba6a1646c3f5fd98cbaee94302ed3f812556e3c559e078b1bf6a44",
+          "sha256": "9d72d0d565ba6a1646c3f5fd98cbaee94302ed3f812556e3c559e078b1bf6a44"
+        }
+      }
+    },
+    {
+      "id": "060fe24d036c7e873d10e74e1500659d926d079030f451d611d9fde80ebd489b",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB972/id/1635626",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-972-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (62-35).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4dac0644d6dff99dc5e88ffbf2996d2172d07a7394c8ea0f766cac32728cada4",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Read third time and passed House (64-Y 35-N 0-A), 2026-01-29: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "dd0ec400e888ec00da4ee21b8d0af0d16ac4f5342aab43743479a45f76be8485",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "nay",
+      "motion": "Passed House (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House (64-Y 35-N 0-A), 2026-02-02: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "095bc05ec282a67b831eea879beb5d980e5c15e0db8b666eeeae44fab119cf09",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "nay",
+      "motion": "Passed House with substitute (64-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA House, Passed House with substitute (64-Y 35-N 0-A), 2026-03-04: nay (tally 64–35); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2fcdf700cb778109780232f2ad2269b78db06e09c439bb323efca4e3114bd267",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1499",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1499-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (62-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Read third time and passed House (62-Y 35-N 0-A), 2026-02-10: nay (tally 62–35); census gate: none.",
+      "subjects": [
+        "HB 1499 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explici"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c49d9269f7ba2bd43958d5de465a3aa76438a9ed22fb6cf833c5d93b722409c3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB19",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-19-2026",
+      "act": "nay",
+      "motion": "Passed House (62-Y 34-N 0-A)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, Passed House (62-Y 34-N 0-A), 2026-02-23: nay (tally 62–34); census gate: none.",
+      "subjects": [
+        "SB 19 (2026 Virginia Regular Session): DOE; policies relating to instructional material that contains sexually explicit "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84f4c301117e0bfdfa7a9db2f05493332294e4b13388d98f0e074a4134f22bf2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB327",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-327-2026",
+      "act": "yea",
+      "motion": "Passed House (98-Y 0-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "VA House, Passed House (98-Y 0-N 0-A), 2026-02-04: yea (tally 98–0).",
+      "subjects": [
+        "extend a state program that lowers premiums by covering part of insurers' highest costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7f884ed798d1095018c266a80bbbc54a29bb3766f29034e42dd9dcdcc405e47a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (72-Y 25-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, Read third time and passed House (72-Y 25-N 0-A), 2026-02-17: yea (tally 72–25).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6d983b75e191ab102c946d676a2b70f80c859071afbd4dedb921a751cd42a53f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "nay",
+      "motion": "Senate substitute agreed to by House (68-Y 30-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, Senate substitute agreed to by House (68-Y 30-N 0-A), 2026-03-12: nay (tally 68–30).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -193,6 +449,167 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "energy policy",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Justin Pence\" oil gas drilling: returned only other people named Pence; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore news, nothing naming him",
+        "search 3 fracking or coal mining: nothing naming him",
+        "search 4 energy issues: returned his Ballotpedia, House member page, campaign finance and voter-guide pages; led to the campaign site energy line",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing naming him",
+        "search 6 site search of the campaign site for drilling, oil, gas, energy: nothing indexed from that site; read the campaign site home page directly instead",
+        "campaign site https://www.pencefordelegate.com/ read: one energy line, about renewables and reliable energy",
+        "Ballotpedia https://ballotpedia.org/Justin_Pence: fetch returned an empty page; search results confirm he won the November 2025 District 33 general election",
+        "https://house.vga.virginia.gov/members/H0398: member page, no issue statements on the subject",
+        "iVoterGuide candidate page: did not answer the fracking question",
+        "Branch voter guide page: energy summary matches the campaign site",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:53:08.508Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Virginia League of Women Voters candidate questionnaire voter ID House of Delegates 2025",
+        "search: Virginia delegate candidate voter ID photo ID polls says interview 2025 election",
+        "search: Virginia General Assembly Republicans voter ID bill 2026 delegate statement",
+        "search: Virginia legislators SAVE Act proof of citizenship statement Democrats Republicans General Assembly",
+        "search: Virginia Mercury voter ID bill committee Senate Privileges and Elections 2026",
+        "search: Virginia Public Media voter guide candidates House of Delegates election integrity voter ID",
+        "search: Virginia state senate candidate debate voter ID 2023 election integrity",
+        "search: Wren Williams delegate voter ID election integrity",
+        "search: Tara Durant OR Timmy French OR Luther Cifers senator voter ID",
+        "search: Virginia Democrats delegate op-ed voter ID suppression proof of citizenship SAVE America Act",
+        "search: Virginia Beacon OR Cardinal News candidate Q&A voter ID House of Delegates 2025",
+        "search: Virginia Republican Caucus voter ID photo identification Delegate Phillip Scott OR Chris Runion OR Delores Oates",
+        "search: ivoterguide Virginia House of Delegates 2025 candidate photo ID questionnaire",
+        "search: Virginia House Privileges and Elections subcommittee photo ID bill delegate patron 2026 affirmation statement in lieu of identification",
+        "search: Karen Keys-Gamarra candidate questionnaire voter ID",
+        "search: Virginia Senate Republicans SB544 photo ID free voter ID cards senator floor speech 2026 Peake",
+        "search: Virginia redistricting referendum 2026 delegate statement voter ID mail ballot ID number",
+        "search: WHRO 2025 House of Delegates candidate responses voter ID election security Hampton Roads",
+        "search: Delegate Wren Williams OR Tammy Mulchi OR Tim Griffin Republican caucus election integrity voter ID Virginia 2026 session",
+        "search: Virginia delegates newsletter voter ID Richmond roundup 2026",
+        "search: Virginia General Assembly voter ID bill delegates debate 2026 House floor photo ID",
+        "search: Virginia Senate voter ID bill committee vote senators quoted Elections Privileges",
+        "search: Virginia Mercury voter ID bill Republicans Democrats Wren Williams Tara Durant",
+        "search: Virginia proof of citizenship voter registration bill General Assembly delegate said",
+        "search: Virginia SAVE Act Virginia legislators react Democrats Republicans General Assembly",
+        "search: Virginia absentee ballot ID number bill House Privileges and Elections subcommittee testimony",
+        "search: Virginia constitutional amendment voting rights 2026 voter ID Republicans amendment photo ID delegate",
+        "search: Virginia Public Access Project OR Cardinal News voter ID bill killed subcommittee delegates",
+        "search: Virginia voters without ID sign statement affirmation bill Youngkin Spanberger voter ID",
+        "search: lis.virginia.gov voter identification HB 2026 session photo identification polling place",
+        "search: Virginia Republican caucus press release voter ID election integrity bills delegates senators",
+        "search: Virginia Scope OR Richmond Times-Dispatch voter ID bill senators voter ID Virginia 2025 2026",
+        "search: Virginia Senate Privileges and Elections SB 544 photo ID January 2026 senator said",
+        "search: Subcommittee rejects proposed photo ID overhaul after public opposition Virginia Griffin",
+        "search: Virginia delegate statement SAVE America Act citizenship voter registration",
+        "search: Virginia Mercury January 2026 voting access bills Democrats block GOP early voting limits photo ID",
+        "search: Virginia 2026 session HB 1213 SB 526 Social Security last four digits affirmation statement Republican sponsor",
+        "search: Virginia Republican delegates senators voter ID bill statement 2026 General Assembly",
+        "search: Virginia Senate Democrats photo ID voting press release Bennett-Parker OR Rouse OR Pekarsky",
+        "search: Virginia House Republican Caucus voter ID press release Wren Williams OR Durant OR French",
+        "search: SAVE Act proof of citizenship Virginia state legislators letter oppose OR support",
+        "search: Virginia affidavit instead of photo ID voters bill 2026 delegate quoted",
+        "search: Virginia Mercury voter ID bill Democrats Republicans delegate said photo ID",
+        "search: Virginia legislator op-ed voter ID election integrity citizenship verification",
+        "search: Virginia mail ballot ID number driver's license last four social security bill delegate",
+        "search: Virginia Senate Republican Caucus voter ID Diggs OR Craig OR Cifers OR Downey",
+        "search: Virginia Democrats voting rights act photo ID delegate newsletter Hernandez OR Srinivasan OR Jones",
+        "search: Virginia redistricting referendum voter ID Republicans statement Walker OR Runion OR Oates",
+        "search: Virginia Senate vote voter ID repeal 2025 2026 subcommittee quoted senator",
+        "search: House GOP pushes strict proof of citizenship requirement Virginia 2026 delegate",
+        "search: Virginia lawmakers assert state elections are safe and secure July 2026",
+        "search: Virginia voter ID constitutional amendment OR bill 2027 session prefile",
+        "search: Virginia Spanberger veto OR sign election bills voter ID Republicans react",
+        "search: Delegate Wren Williams voter ID OR citizenship voting bill",
+        "search: Virginia Freedom Caucus proof of citizenship voter registration 2026 Hackworth OR Durant OR Cifers",
+        "search: Virginia Senate Privileges and Elections 2026 photo ID bill Republican senator quoted",
+        "search: Durant OR Hackworth OR Cifers Virginia senator voter ID proof of citizenship 2026",
+        "search: Virginia House Privileges and Elections January 2026 photo ID bill delegate said committee vote",
+        "search: Virginia delegate newsletter election integrity voter ID Anderson OR Ballard OR Cherry OR Wachsmann OR Zehr",
+        "search: Virginia Republican caucus statement SAVE America Act state legislators letter",
+        "https://www.whro.org/2026-03-04/valley-republicans-hold-virtual-town-hall-opposing-redistricting"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Justin Pence\" Virginia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Justin Pence\" Virginia state delegate campaign website issues abortion life reproductive rights; \"Justin Pence\" Virginia state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Justin Pence\" Virginia state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Justin L. Pence Delegate Virginia 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:45:30.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Justin Pence\" Virginia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/88684/race/18960/election/1312 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

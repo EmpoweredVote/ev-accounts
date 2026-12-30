@@ -286,7 +286,883 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "950da5f5cfe839fa2932739c1cdd61189062741b7a6f326da4050a7eed66b9b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-116-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-28",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2026-09-28): HR 116 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "4bc6a8ba87058e4fc384b1f1f335d2ff864e5b18736c885ad6c91b69c6af147a",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB16&year=2020&code=S1",
+      "date": "2020-09-02",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-16-SP1-2020",
+      "act": "yea",
+      "motion": "Third Read and Passed with Amendments (S) - SA 3, SA 5, SA 6 adopted AYES: 25 NOES: 3 PRESENT: 0 (Senate: Third Reading)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, Third Read and Passed with Amendments (S) - SA 3, SA 5, SA 6 adopted AYES: 25 NOES: 3 PRESENT: 0 (Senate: Third Reading), 2020-09-02: yea (tally 25–3); census gate: none.",
+      "subjects": [
+        "new felony for giving a firearm to a minor to evade arrest",
+        "unlawful firearm transfer wording and penalties revised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-HB-16-SP1-2020.comm-sub.pdf",
+          "sha256": "3a49fbdc8dd3ccfba23a9b8a172a0a95260c8a990cfff818363dfd35e462fb18"
+        }
+      }
+    },
+    {
+      "id": "daa7c4cae47200f8db586ce4e798e8a6c50692b94e5c9d42cd2ecab6986a4778",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-05",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-06-05): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "2a68264dcdd3b2b1729391a30e3c90da35efb7b68fc1763b6d5961a013fff5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-13",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2025-05-13): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
+    },
+    {
+      "id": "5333274c2d4fd79445a67e0182427b0e2ccb91f0e529dd9dc84c1553d3fdd451",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=54238713",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-225-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-225-2021 (LegiScan sponsor list): SB225 (2021 Regular Session): Allows the concealed carry of firearms on public transportation systems and the transporting of non-functioning or unloaded firearms on public buses.",
+      "subjects": [
+        "concealed carry allowed on public transportation",
+        "unloaded firearm transport exempt from bus weapon bans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-225-2021.introduced.pdf",
+          "sha256": "fe7f8a9e4e2403ec75e1edc1daff3a62acde33ea3a26edc0eb6b7034c44cc589"
+        }
+      }
+    },
+    {
+      "id": "14f471c1cca750b5f3b73558f7fffa3065f856034c64998b07cc10f76d4a2e78",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/20info/BTS_Web/Bill.aspx?SessionType=R&BillID=26838001",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-758-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-758-2020 (LegiScan sponsor list): SB758 (2020 Regular Session): Modifies provisions relating to the offense of unlawful possession of a firearm for certain persons.",
+      "subjects": [
+        "penalty for prohibited person possessing a firearm raised"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-758-2020.introduced.pdf",
+          "sha256": "e21c66b9868311462d6309788584a129e6e16a7ae5b51aecc7b012f747f8f306"
+        }
+      }
+    },
+    {
+      "id": "05e365210874bc4a9f023cd80d63f6bba698cd08bb82782169c7223f6d9c6904",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/20info/BTS_Web/Bill.aspx?SessionType=R&BillID=26838161",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-759-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-759-2020 (LegiScan sponsor list): SB759 (2020 Regular Session): Increases the penalties for the offenses of unlawful transfer of weapons and fraudulent purchase of firearms.",
+      "subjects": [
+        "felony penalties raised for unlawful firearm transfers",
+        "felony penalty raised for fraudulent firearm purchase"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official house.mo.gov or senate.mo.gov PDF of the version named in note (via LegiScan getBillText)",
+        "fetched_at": "2026-11-12T20:46:00.851643Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MO-SB-759-2020.introduced.pdf",
+          "sha256": "0325751207ef1ec0a3c2db92fdfd095cf589ed4bfd8ddc4447e6724ce49bf08b"
+        }
+      }
+    },
+    {
+      "id": "6de0a5ce2b337939de9c6d134cf209025d13f0d258f23be508e4a3044d9be0a2",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10, 2019-05-15: yea (tally 24–10); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88d81159565ba3a93cc672b631413d6fd36ce886a646a63c8f0a48ef5464ac43",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bda5e37068600ec3ab1bf1fc5310153f8637d5fbe95326404479c02dda204101",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB6&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-6-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "abortion clinic licensing and inspection standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f32406c934a127fa95a94b842ca7e2f47e8a69887f836104b53c44dc94555797",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB7&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-7-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "fetal tissue pathology reporting and tracking"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6d8c4d10f2204741d8e8b0c417af86b27c719504fd588963af382c555860e1c9",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=1926664",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-279-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-279-2019 (LegiScan sponsor list): Modifies several provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-SB-279-2019.txt",
+          "sha256": "d1057b5d6ab46963fb15a76780c41ef6d31516d0d13c7866d5229356a347cb45"
+        }
+      }
+    },
+    {
+      "id": "0cbee58aa8186866a9cd4e89b923dc1fa39081892ff58228e8fba1e39d45cd14",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=2950013",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-345-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MO-SB-345-2019 (LegiScan sponsor list): Makes the performance or inducement of an abortion, except in a medical emergency, a criminal offense.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-SB-345-2019.txt",
+          "sha256": "cac131796287f931760124f600c985c1276fe689cfe361e8c6c8833f9f1394dc"
+        }
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ffa6de62b056c220c3abbba85efc2465c2631988fb467696d3716328aaeb8a5b",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=59490285",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "MO-SCR-16-2021",
+      "act": "yea",
+      "motion": "Senate: Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO Senate, Senate: Adoption, 2021-04-20: yea (tally 23–9); census gate: none.",
+      "subjects": [
+        "Asks the president to support and ease permitting for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T03:42:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/MO-SCR-16-2021.introduced.txt",
+          "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
+        }
+      }
+    },
+    {
+      "id": "5fd01cf48f71114876ce3528e693a0cb2eb2e32d8bfc0efac787699e80358adf",
+      "kind": "own-words",
+      "url": "https://democracychronicles.org/paper-ballots-in-missouri/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "2020 saw some of the worst violations of election integrity in our history,” Sen. Onder said. “I believe it is abundantly clear that judicial and executive branch officials in four swing states violated the constitutional standards for presidential elections.",
+      "note": "As a state senator, in a press release of the Missouri Senate on a bill of Onder to require paper ballots, printed in full on this page. The page shows no date; the bill came after the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "second look at people with nothing found (2020-election step 57)",
+        "fetched_at": "2026-12-27T00:17:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f3869add995f3338d2c756969f7b6410ecbf653ad054cc4c7758769abebea355",
+          "sha256": "f3869add995f3338d2c756969f7b6410ecbf653ad054cc4c7758769abebea355"
+        }
+      }
+    },
+    {
+      "id": "728b896bb56932cdcc60af3cbfde04c6a585e8a27dcde24efeb38226c08ee6c5",
+      "kind": "own-words",
+      "url": "https://democracychronicles.org/paper-ballots-in-missouri/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "After 2020, we in Missouri need to ensure we do everything in our power to bolster the integrity of our electoral system,” Sen. Onder said. “The bill I introduce today is one of many reforms that are needed to ensure election integrity and restore citizens’ confidence in the legitimacy and fairness of our elections.",
+      "note": "As a state senator, in a press release of the Missouri Senate on a bill of Onder to require paper ballots, printed in full on this page. The page shows no date; the bill came after the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "second look at people with nothing found (2020-election step 57)",
+        "fetched_at": "2026-12-27T00:17:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f3869add995f3338d2c756969f7b6410ecbf653ad054cc4c7758769abebea355",
+          "sha256": "f3869add995f3338d2c756969f7b6410ecbf653ad054cc4c7758769abebea355"
+        }
+      }
+    },
+    {
+      "id": "d4ea44a6683b18fdc756e482a8110beb52fa26cd9c6d273c086adba9ed70798c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "More and more illegal aliens are presenting themselves to immigration authorities and claiming asylum. Most of these asylum cases are bogus. The Biden administration has not detained these aliens but, rather, released them into the country with some far-off asylum hearing date to which they never show.",
+      "note": "House floor special-order speech on illegal immigration, in time yielded by Mike Haridopolos.",
+      "subjects": [
+        "detention instead of release for asylum seekers",
+        "bogus asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/499294babd6d92b86228fe35aea8ddb3cbbdbf2f21e4f8c2119a6c774b465adb",
+          "sha256": "499294babd6d92b86228fe35aea8ddb3cbbdbf2f21e4f8c2119a6c774b465adb"
+        }
+      }
+    },
+    {
+      "id": "d1d88c7d51b68a9b3de5842c35825ab0fa017e96b6c751850ea5545369aa2d49",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "In Congress, we will assist with legislation like the Laken Riley Act, and we will provide funding for the border wall, border guards, and the legal resources to clean out the many bogus asylum claims.",
+      "note": "House floor special-order speech on illegal immigration, in time yielded by Mike Haridopolos.",
+      "subjects": [
+        "bogus asylum claims",
+        "border wall, agents or troops",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/499294babd6d92b86228fe35aea8ddb3cbbdbf2f21e4f8c2119a6c774b465adb",
+          "sha256": "499294babd6d92b86228fe35aea8ddb3cbbdbf2f21e4f8c2119a6c774b465adb"
+        }
+      }
+    },
+    {
+      "id": "e95c884ba3da8e9ec86e80baf3e509e62dfe57f2bceca1f854af6bc6d9716b7d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "Under this law, overstayers who overstay would be unable to obtain lawful immigration status for at least 4 years, and they would be unable to submit an asylum claim or withholding of removal claim after their scheduled departure date.",
+      "note": "House floor special-order speech on illegal immigration, in time yielded by Mike Haridopolos. On the Timely Departure Act.",
+      "subjects": [
+        "asylum bar for visa overstays"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/499294babd6d92b86228fe35aea8ddb3cbbdbf2f21e4f8c2119a6c774b465adb",
+          "sha256": "499294babd6d92b86228fe35aea8ddb3cbbdbf2f21e4f8c2119a6c774b465adb"
+        }
+      }
+    },
+    {
+      "id": "3ae70c1a8b81516dcf0bb011dcbc9c40282e8feb94e3ea6c59f23dbf644aa8da",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2528",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2528-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2528 (2025): Association Health Plans Act",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b00ab823bc4d22c55bd4eb5f166645ef20d09333a204d4cb419c64a9d5c425a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d0be38b032d7f86dc24250a3d29e7a4a60fd25ff671f67ae7b9178638392b1c8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd1b260377b4cace376b35a21cafcfd044a34c5695aa96b65725f5bf75cb50df",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=54244183",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-251-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 251 (2021): Establishes the Missouri Empowerment Scholarship Accounts Program",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ef727d1b6d8c139b6f97268d335ed5a538c108df21b3027d51b2dcc2378648a",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "Third Reading (HCS for HB 349)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading (HCS for HB 349), 2021-05-06: yea (tally 20–13).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert Onder \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Robert Onder January 6 2021 electoral votes statement objection",
+        "search: Bob Onder Missouri congressional candidate 2020 election stolen OR legitimate OR Biden",
+        "search: Bob Onder paper ballots bill 2020 election irregularities",
+        "search: Bob Onder Congress 2020 election Biden interview OR debate 2024",
+        "search: Onder \"2020 saw some of the worst violations of election integrity\"",
+        "search: Bob Onder Schaefer primary 2024 asked Biden won 2020",
+        "blocked/404: https://www.senate.mo.gov/21web/?p=60611 (could not open; search snippet only, not saved)",
+        "opened: https://abc17news.com/news/2024/07/24/missouri-third-congressional-district-candidate-dr-bob-onder/ (nothing on 2020)",
+        "blocked: https://missouriindependent.com/2021/09/20/the-big-lie-remains-a-big-part-of-missouri-u-s-senate-race/ (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Robert Onder\" Missouri Congress oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/29633/embed"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Robert Onder\" Missouri Congress school library books book ban: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

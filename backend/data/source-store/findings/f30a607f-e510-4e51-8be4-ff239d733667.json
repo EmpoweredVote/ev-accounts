@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-16T03:45:03.434Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/26781136205f8a1a8dcb24c29aa4eb6d947f48176406bdff3975f99930ad982c",
+          "sha256": "26781136205f8a1a8dcb24c29aa4eb6d947f48176406bdff3975f99930ad982c"
+        }
       }
     },
     {
@@ -42,7 +46,148 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-16T03:45:03.434Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/26781136205f8a1a8dcb24c29aa4eb6d947f48176406bdff3975f99930ad982c",
+          "sha256": "26781136205f8a1a8dcb24c29aa4eb6d947f48176406bdff3975f99930ad982c"
+        }
+      }
+    },
+    {
+      "id": "b3b749f606a2eb3312bdb12fbb2983e5dd70331f3fa898660503153f97b17786",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/where-ohios-candidates-for-governor-stand-on-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I do believe in choice.",
+      "note": "Interview answer on whether abortion should be restricted more in Ohio.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/baab4b5ee512d734995c878e846ff755c98315e200e64169db58351d5b1bf2e1",
+          "sha256": "baab4b5ee512d734995c878e846ff755c98315e200e64169db58351d5b1bf2e1"
+        }
+      }
+    },
+    {
+      "id": "d6ae3f781a6f8bd8507c804e9cae782b93b5061c515a4277cc9adb025cf4c009",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/where-ohios-candidates-for-governor-stand-on-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The voters also weighed in on this overwhelmingly,",
+      "note": "Interview answer on whether abortion should be restricted more, referring to Issue 1 of 2023.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/baab4b5ee512d734995c878e846ff755c98315e200e64169db58351d5b1bf2e1",
+          "sha256": "baab4b5ee512d734995c878e846ff755c98315e200e64169db58351d5b1bf2e1"
+        }
+      }
+    },
+    {
+      "id": "dff718208a44f6c1c22c61c0bfd39d25addacf9819da330982f5b1c1812ebd3e",
+      "kind": "own-words",
+      "url": "https://www.thecooldown.com/green-tech/ohio-gubernatorial-candidate-acton-fracking-moratorium/",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "Today, I am telling you that I am committing to a moratorium on wells in this county, in Washington County,",
+      "note": "Said at a news conference in Marietta, as a candidate for governor of Ohio. The wells are injection wells that take fracking wastewater, not wells that produce oil or gas. The page calls it a three-year halt, while officials find out whether the wastewater moves underground.",
+      "subjects": [
+        "wastewater injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "page saved by all topics, read again (fossil-fuels step 29)",
+        "fetched_at": "2026-12-24T05:04:29Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bffe4f34e7ab8ae2768322ab1cdca6656e8fde9d24ec732894aafa74a3230943",
+          "sha256": "bffe4f34e7ab8ae2768322ab1cdca6656e8fde9d24ec732894aafa74a3230943"
+        }
+      }
+    },
+    {
+      "id": "5a84fbff5599d88d6b994da72926b4a9d4467f8155d7d5a865150a84e8524ced",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Yeah, I believe that we have to have a way to have voter ID, so I will support this",
+      "instrument_id": "OH-SJR-10-2026",
+      "note": "Asked by a reporter \"Do you support having a photo ID to vote?\", about Issue 3 (Senate Joint Resolution 10), as a candidate for governor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T06:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/66b5477e602bb1ed6d7f45b2fec603c7968c5771a3dd47fb4eb0b79c6babc5e6",
+          "sha256": "66b5477e602bb1ed6d7f45b2fec603c7968c5771a3dd47fb4eb0b79c6babc5e6"
+        }
+      }
+    },
+    {
+      "id": "54554c3fb33685ef4aa18ba0853f73dbc873f51f7aab282c93d9f84a0f90e2ce",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/acton-wants-to-expand-ohio-medicaid-coverage-republicans-are-trying-to-take-away-her-power-to-do-so",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We had more people in Ohio not enroll in health insurance with the Affordable Care Act than any other state, so we want to make sure we keep people on the rolls.",
+      "note": "Interview as governor candidate, on Medicaid cuts and coverage",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "241e1df18dd155f20c086479f2e5bd07c0d3fcd18932f4df8688c697c5410693",
+      "kind": "own-words",
+      "url": "https://thebuckeyeflame.com/2026/07/16/amy-acton-adds-lgbtq-equality-language-to-campaign-platform/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will push for anti-discrimination laws so Ohioans aren’t unjustly fired from their job or denied housing, other public accommodations, or equal pay because of their race, gender, sexual orientation, or religion",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
       }
     }
   ],
@@ -73,6 +218,159 @@
       "found": 2,
       "at": "2026-11-16T03:45:03.434Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amy Acton\" Ohio governor oil gas drilling permits statement: finished",
+        "search 2 \"Amy Acton\" public lands drilling fracking governor said: finished",
+        "4 pages listed, 2 opened, 2 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Amy Acton\" Ohio candidate for governor abortion position ban weeks exceptions Roe viability: finished; 8 pages listed, 4 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 11 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amy Acton\" Ohio Governor official campaign website issues priorities",
+        "search: \"Amy Acton\" Ohio Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amy Acton\" Ohio Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ohiocitizen.org/team/amy-acton/",
+        "https://ohiocitizen.org/?p=6577",
+        "https://www.fox19.com/2026/08/05/acton-lands-ohio-firefighters-endorsement-pitches-affordability-agenda-governors-race/",
+        "https://www.wvxu.org/2026-04-06/ohio-governor-race-acton-releases-lots-of-affordability-ideas-but-few-specifics-on-funding-them",
+        "https://www.cleveland19.com/2026/10/20/acton-outlines-affordability-plan-defends-refusal-debate-ramaswamy/?outputType=amp",
+        "https://www.ballotready.org/people/amy-acton",
+        "https://goodparty.org/candidate/amy-acton/ohio-governor",
+        "https://secure.actblue.com/donate/duforacton26/",
+        "https://www.acluohio.org/app/uploads/2026/06/OhioGovernor-CandidateProfile_260519w1.pdf",
+        "https://www.dailysignal.com/2026/08/12/ohio-democrats-disarray-voter-id/",
+        "https://www.dailysignal.com/2026/09/08/amy-acton-at-odds-own-party/",
+        "https://www.wcpo.com/news/state/state-ohio/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+        "https://www.news5cleveland.com/news/politics/ohio-politics/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+        "https://signalohio.org/amy-acton-ohio-medicaid-voter-id-transgender-athletes-positions-november-election-2026/",
+        "https://www.ibtimes.sg/A000Nxc",
+        "https://www.nationalreview.com/news/democratic-ohio-governor-candidate-amy-acton-vows-to-cooperate-with-ice/amp/",
+        "https://ground.news/article/democrat-amy-acton-breaks-with-party-to-support-issue-3",
+        "https://www.bizpacreview.com/2026/11/04/ohio-enshrines-voter-id-into-state-constitution-and-elects-a-democrat-who-opposes-it-1666132/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.841Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Acton\" Ohio Governor candidate questionnaire library book bans: finished",
+        "6 pages listed, 1 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.191Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.117Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Amy Acton of Ohio Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Amy Acton Ohio Governor official website issues health care\": finished",
+        "18 pages listed, 6 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:16:56Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

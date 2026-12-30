@@ -1,0 +1,305 @@
+{
+  "politician_id": "95bef9b4-fecc-5bcd-94e0-6a2988364458",
+  "findings": [
+    {
+      "id": "1eaa74678d4f85c6bf3a2ba2346e304aa21e2f630c3ea12aaaf037b4fd78c0cb",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1071/",
+      "date": "2017-04-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1071-2017",
+      "act": "yea",
+      "motion": "floor vote, IN House: conference committee report, 74-26",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Indiana House: yea on IN-HB-1071-2017, 2017-04-21 (final vote, conference committee report, 74-26). IN-HB-1071-2017 lets a person protected by a civil protection order carry a handgun without a license for up to 60 days, and tells the state police to speed up that person's license application. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bd265456e6f6d7bf5965592299f5ecd9585b5f5b16c6e4457d1c68ad3f4a935",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "yea",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: yea (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "dd42a6dacf93b9c6338846dfd70256535233bca16de55a0f38df4416fdbc4a68",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/HRESF/HR0047.html",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HR-47-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HR-47-2013 (LegiScan sponsor list): Urging national policy makers to increase U.S. energy security..",
+      "subjects": [
+        "urges federal tax, regulatory and access policies that support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T00:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-47-2013.introduced.txt",
+          "sha256": "069fb6b602bd35b31aaf75b44aaedd8d8d0b1d7c5937eef2832bec13bee0e75d"
+        }
+      }
+    },
+    {
+      "id": "05c8e8d02772d4aee684d293c2151965a5ead42d23f68017c46392fb6ed1cff4",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0378.PDF.pdf",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2011-03-30: yea (tally 72–23); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4bed9663423a1f59778c71be7c6e377efa5a45e955f0e080be6479701196d96",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0684.PDF.pdf",
+      "date": "2011-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1210-2011",
+      "act": "yea",
+      "motion": "House concurred in Senate amendments",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House concurred in Senate amendments, 2011-04-27: yea (tally 66–32); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c484d4b6f40fed697634f89601fecc854cd044c6659438920c4e8c4a706906ad",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2019-02-21: yea (tally 71–25); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce62b481b4e7fbd2f2fb254ee5c56ff4d76bbcf93067ad9afd668b5c66fd158c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2020/bills/senate/299/",
+      "date": "2020-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-299-2020",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2020-02-27: yea (tally 78–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 4 (step 20)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Kosciusko County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission clerk sheriff"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins\" Kosciusko County Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins\" Kosciusko County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Dave Wolkins\" Kosciusko County Council - Indiana campaign website issues abortion life reproductive rights; \"Dave Wolkins\" Kosciusko County Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Dave Wolkins\" Kosciusko County Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 7 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Dave Wolkins Council - Kosciusko County Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T14:47:38.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins\" Kosciusko County Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins\" Kosciusko County Indiana candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/29546/race/4897/election/392 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29546/race/4897/election/594 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29546/race/4897/election/557 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/29546/race/4897/election/480 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Dave Wolkins Kosciusko County Indiana council candidate questionnaire health care insurance\": finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:30:06Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

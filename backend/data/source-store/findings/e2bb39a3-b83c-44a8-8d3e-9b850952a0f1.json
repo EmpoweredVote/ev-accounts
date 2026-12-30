@@ -40,7 +40,11 @@
       "provenance": {
         "fetched_by": "search-mo-2026-11-04",
         "fetched_at": "2026-11-04T04:58:13.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ac01f65890ae7f4baa763c9e3c019dcfea366e5403ee349b19c5a74b664eab4a",
+          "sha256": "ac01f65890ae7f4baa763c9e3c019dcfea366e5403ee349b19c5a74b664eab4a"
+        }
       }
     },
     {
@@ -61,7 +65,11 @@
       "provenance": {
         "fetched_by": "search-mo-2026-11-04",
         "fetched_at": "2026-11-04T04:58:13.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/92085c3ca0c575211575b8873c196b3d46f3ecba1ada936ff90fb9a2ee19fcfb",
+          "sha256": "92085c3ca0c575211575b8873c196b3d46f3ecba1ada936ff90fb9a2ee19fcfb"
+        }
       }
     },
     {
@@ -81,7 +89,11 @@
       "provenance": {
         "fetched_by": "search-mo-2026-11-04",
         "fetched_at": "2026-11-04T04:58:13.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2533bed99a1914d19c53fc530bfdf711429bf77368bc1fdf2e65611b90865bfb",
+          "sha256": "2533bed99a1914d19c53fc530bfdf711429bf77368bc1fdf2e65611b90865bfb"
+        }
       }
     },
     {
@@ -102,7 +114,11 @@
       "provenance": {
         "fetched_by": "search-mo-2026-11-04",
         "fetched_at": "2026-11-04T04:58:13.156Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2533bed99a1914d19c53fc530bfdf711429bf77368bc1fdf2e65611b90865bfb",
+          "sha256": "2533bed99a1914d19c53fc530bfdf711429bf77368bc1fdf2e65611b90865bfb"
+        }
       }
     },
     {
@@ -169,6 +185,190 @@
         "fetched_at": "2026-11-12T21:23:45.848Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3d4a6f04dfb82de18d2ef234f4f61c205dbbfb692f28427a921e204b2b710565",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-239/425352/20260923131820261_Final%20-%20Mullin%20v.%20Refugee%20and%20Immigrant%20Center%20for%20Education%20Amicus.pdf",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "passage": "Whether Presidential Proclamation No. 10,888, 90 Fed. Reg. 8333 (Jan. 29, 2025), and its implementing guidance—which suspended the entry of certain aliens and precluded their access to statutory provisions that would enable their continued presence in the country, including asylum—are lawful.",
+      "act": "signed",
+      "motion": "Brief of Iowa and 21 other states supporting review, Mullin v. RAICES, U.S. Supreme Court No. 26-239",
+      "note": "Listed by name as an attorney general on the brief. The states support the January 2025 proclamation and object that a person who crosses in defiance of it still gains protections that delay removal. The brief never says asylum claims at official crossings should stop.",
+      "subjects": [
+        "ending asylum for people who cross the southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/09ac1b323a8c1640ad15b2f57f4093717abd3b482a2823516d120656ab9616f5",
+          "sha256": "09ac1b323a8c1640ad15b2f57f4093717abd3b482a2823516d120656ab9616f5"
+        }
+      }
+    },
+    {
+      "id": "868acf7b280832df1978d9c0ba99896f638f6cc2c26da009288560c1ea5d71e6",
+      "kind": "own-words",
+      "url": "https://ago.mo.gov/missouri-attorney-general-hanaway-leads-multi-state-effort-to-protect-election-integrity-laws/",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "“We will stand against any effort seeking to undermine the integrity and security of American elections. Requiring government-issued photo ID is a commonsense safeguard that strengthens confidence in our elections and ensures votes are lawfully cast",
+      "note": "Said on June 24, 2026: \"Requiring government-issued photo ID is a commonsense safeguard that strengthens confidence in our elections and ensures votes are lawfully cast\". The statement does not say what should happen to voters who have no photo ID.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/92085c3ca0c575211575b8873c196b3d46f3ecba1ada936ff90fb9a2ee19fcfb",
+          "sha256": "92085c3ca0c575211575b8873c196b3d46f3ecba1ada936ff90fb9a2ee19fcfb"
+        }
+      }
+    },
+    {
+      "id": "7e3a294f9d597a14b7b94647db5dc2e99da599829a6c0c9350af4f52532dfddd",
+      "kind": "record",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-supports-challenge-to-biden-era-abortion-drug/",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "joined a 21-state attorneys general brief in Louisiana's suit against the FDA's 2023 abortion-drug rule (office press release).",
+      "note": "joined a 21-state attorneys general brief in Louisiana's suit against the FDA's 2023 abortion-drug rule (office press release). The page says: Missouri Attorney General Catherine Hanaway joined a coalition of 21 state attorneys general in filing a brief in support of Louisiana’s lawsuit challenging a Biden-era overreaching rule that expanded access to abortion drugs through mail and telehealth, despite contrary state laws.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c8dd0aa9a5fe051d6722a5654b88f984e6e5e5cded760a452633a8ff3dfa74d",
+      "kind": "own-words",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-supports-challenge-to-biden-era-abortion-drug/",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "I am proud to stand with other attorneys general to fight back against a Biden Administration rule that completely ignored the Constitution and imposed a nationwide abortion standard that would allow out-of-state physicians to ignore state laws,",
+      "note": "Her statement in an office press release about the brief on the abortion-drug rule.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b61dc6f5db0079e3add4fb859958b5f1ef1f976fd4680b67fc86db8060e91d01",
+          "sha256": "b61dc6f5db0079e3add4fb859958b5f1ef1f976fd4680b67fc86db8060e91d01"
+        }
+      }
+    },
+    {
+      "id": "9f87e4d1c2716486448fae5815de57ca1cf160fd98b6ad8256185aecede4d086",
+      "kind": "own-words",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-supports-challenge-to-biden-era-abortion-drug/",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "We will continue to defend the rule of law, ensure every unborn child has a voice, and protect women’s health and safety.",
+      "note": "Her statement in the same press release.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b61dc6f5db0079e3add4fb859958b5f1ef1f976fd4680b67fc86db8060e91d01",
+          "sha256": "b61dc6f5db0079e3add4fb859958b5f1ef1f976fd4680b67fc86db8060e91d01"
+        }
+      }
+    },
+    {
+      "id": "3c58c52a569a918ef779f4a1af6437a0e9463e33389d488154f29f827b4b0f5e",
+      "kind": "record",
+      "url": "https://ago.mo.gov/attorney-general-hanaway-joins-23-state-coalition-asking-supreme-court-to-uphold-mifepristone-stay/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "title of office press release; Missouri joined a 23-state attorneys general brief to the Supreme Court on a mifepristone stay (year not printed in the passage).",
+      "note": "title of office press release; Missouri joined a 23-state attorneys general brief to the Supreme Court on a mifepristone stay (year not printed in the passage). The page says: Attorney General Hanaway Joins 23-State Coalition Asking Supreme Court to Uphold Mifepristone Stay",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1092d4573a1dbcef50614e0c49d8bfd65f36caefc40216abd95e3e8c7e25e404",
+      "kind": "own-words",
+      "url": "https://www.kcur.org/politics-elections-and-government/2025-10-20/missouri-attorney-general-hanaway-abortion-redistricting-crime",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "Did Amendment 3 legalize abortion and repeal every single restriction ever passed by the Missouri General Assembly? Or did it legalize abortion but some of those restrictions stayed on the books?",
+      "note": "Said in an interview about how far the 2024 abortion-rights amendment (Amendment 3) reaches over existing state restrictions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/315b38cbc02448ea1f6e8a0a5fed0149f8c200728cef59abee3aaed37f373e41",
+          "sha256": "315b38cbc02448ea1f6e8a0a5fed0149f8c200728cef59abee3aaed37f373e41"
+        }
+      }
+    },
+    {
+      "id": "26111ced074ad8fba7e0b9213f0e0ca89203fafac7f64f56e3b18a66dc5c06b5",
+      "kind": "own-words",
+      "url": "https://www.alabamaag.gov/wp-content/uploads/2025/12/2025.12.18-Amicus-Br.-Penguin-Random-House-v.-Gibson-File-Stamped-Version.pdf",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "The Free Speech Clause has no application when States and their political subdivisions make editorial choices about what materials to include and what materials to omit from public-school libraries.",
+      "note": "Court brief of 21 state attorneys general for a Florida law that bars school libraries from having books that describe sex acts. The brief argues what the First Amendment allows. Signed paper, as attorney general. Signed paper.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-28T05:09:39.734Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -218,6 +418,93 @@
       "found": 3,
       "at": "2026-11-12T21:23:45.848Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Catherine Hanaway \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Catherine Hanaway Missouri 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Catherine Hanaway \"2020 election\" interview OR debate",
+        "search: Catherine Hanaway Missouri attorney general Trump election fraud claims 2020 statement \"Hanaway\" (results were only AG-office press releases on other topics; none opened)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Catherine Hanaway\" Missouri attorney general asylum seekers border immigration: finished, no date limit"
+      ],
+      "found": 0,
+      "at": "2026-12-24T18:00:00Z",
+      "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Catherine Hanaway\" Missouri attorney general abortion position ban weeks exceptions viability statement: finished; 7 pages listed, 4 opened, 3 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Catherine Hanaway\" Missouri Attorney General oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Catherine Hanaway\" Missouri Attorney General candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Catherine Hanaway of Missouri Attorney General said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Catherine Hanaway Missouri Attorney General official website issues health care\": finished",
+        "22 pages listed, 16 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:09:32Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1,6 +1,51 @@
 {
   "politician_id": "591924fa-120b-4221-9fee-ebe48159494e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0d191eb0f200514ea8ff4d20166973e2d99bd1f962692ad6388857f372110684",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/politics/ben-brist-ad61-wi-legislative-race/",
+      "date": "2026-10-26",
+      "date_precision": "day",
+      "passage": "We should all be able to agree that decisions about abortion should not belong to a legislator in Madison,",
+      "note": "Quoted by a news site as a candidate for the Wisconsin Assembly in 2026.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)",
+        "fetched_at": "2026-12-27T20:56:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6103490be75162233894ae22f7c357cc0e8b647cc1d881a5b6f0f94290adc33b",
+          "sha256": "6103490be75162233894ae22f7c357cc0e8b647cc1d881a5b6f0f94290adc33b"
+        }
+      }
+    },
+    {
+      "id": "a132b4076b51d40de135fb52f018039a068a3c6f89b0db5fd9cb3598d6fffa45",
+      "kind": "own-words",
+      "url": "https://www.bristforassembly.com/news/news-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "the state legislature has slashed funding for schools, gutted the DNR, and closed Veterans Homeless Shelters in Green Bay and Eau Claire.",
+      "note": "Campaign website, announcement as a candidate for the state assembly, on what the legislature has done. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.114Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +69,174 @@
       "found": 0,
       "at": "2026-11-10T22:15:40.198Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ben Brist\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Ben Brist\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ben Brist\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 0 pages listed, 0 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 10 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ben Brist\" Wisconsin state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ben Brist\" Wisconsin assembly official campaign website issues priorities",
+        "search: \"Ben Brist\" Wisconsin assembly candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Ben Brist\" Wisconsin assembly \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.wispolitics.com/2026/brist-campaign-army-veteran-ben-brist-announces-campaign-for-wisconsins-61st-assembly-district/?pdf=409027",
+        "https://bluevoterguide.org/fr/WI/candidate_Ben_Brist/764542",
+        "https://www.newpolitics.org/candidates/ben-brist",
+        "https://www.ballotready.org/people/ben-brist",
+        "https://goodparty.org/candidate/ben-brist/wisconsin-state-assembly-district-61",
+        "https://www.dlcc.org/?p=20673"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Ben Brist Wisconsin assembly member campaign website issues abortion; Ben Brist Wisconsin candidate questionnaire forum abortion Roe v. Wade; What has assembly member Ben Brist of Wisconsin said about abortion?); 17 pages listed or crawled, 10 opened, 4 barred by the site's robots file, 3 would not open; words or acts of the person on abortion found"
+      ],
+      "found": 1,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.851Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.186Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ben Brist\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.114Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Ben Brist of Wisconsin assembly said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Ben Brist Wisconsin assembly official website issues health care\": finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:14:21Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

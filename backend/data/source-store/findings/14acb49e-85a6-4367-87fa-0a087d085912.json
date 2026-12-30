@@ -426,6 +426,500 @@
           "sha256": "063c1b93679690b29aba6a65f8bfff7d1f1076ac71d1430f8778af1ff1f6c3cf"
         }
       }
+    },
+    {
+      "id": "6e130de43ad26730e8b3af4d1a47d41532dd2301a6a438af86ac4b6773c6fd66",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #177",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #177, 2021-03-08: yea (tally 35–16); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "ae4c4e4cacf779f95794d9af2ac4470b34c66730130afb789c7765d166f4e2b4",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2021-02-22, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of GA-SB-226-2021 (introduced 2021-02-22, sponsor list on file, which does not name a lead sponsor): SB 226 (2021-2022 Georgia Regular Session): Sale or Distribution of Harmful Materials to Minors; provisions of Code Section 16-12-103 shall be applicable to libraries operated by schools; provide.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "8bea5902c6c1b5eada500e2bdb3650aa747cb2a5f757e2365f0a1fb812704490",
+      "kind": "record",
+      "url": "https://www.justsecurity.org/wp-content/uploads/2022/06/january-6-clearinghouse-nara-records-regarding-invalid-alternate-slate-elector-21-0174-FOIA.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "STATE OF GEORGIA COUNTY OF FULTON CERTIFICATE OF THE VOTES OF THE 2020 ELECTORS FROM GEORGIA WE, THE UNDERSIGNED, being the duly elected and qualified Electors for President and Vice President of the United States of America from the State of Georgia, do hereby certify the following:",
+      "act": "signed",
+      "motion": "Signed: Certificate of the Votes of the 2020 Electors from Georgia (Trump-Pence electors)",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.221Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/af68659334a97ec4e497f7fa29cf679f0ca3aae05d9d7bb9cd2264fb6b68d1d6",
+          "sha256": "af68659334a97ec4e497f7fa29cf679f0ca3aae05d9d7bb9cd2264fb6b68d1d6"
+        }
+      }
+    },
+    {
+      "id": "f39c612e8b81097f228a1d8523e7e1bcac63995826ed55cd48adb4dbf3f0d8dc",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163469/20201210202722129_22O155%20Amici%20Brief%20GA%20State%20Sem%20%20Willian%20Ligon%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "These unapproved modifications of the Election Code likely resulted in irregularities sufficient to change the outcome of Georgia's recent Presidential Election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Amici Curiae Brief of William Ligon, Greg Dolezal, Brandon Beach, Burt Jones, et al. (Georgia legislators)",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: The unauthorized modifications of Georgia law, coupled with the lax enforcement of the Georgia Election Code, likely resulted in tens of thousands of illegal votes, which probably altered the Presidential Election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.221Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f534fdcf13bf31b77fd7c5d6984826a03e529fb78f4bb5a9dad926d8c1da5df6",
+          "sha256": "f534fdcf13bf31b77fd7c5d6984826a03e529fb78f4bb5a9dad926d8c1da5df6"
+        }
+      }
+    },
+    {
+      "id": "de30ed6ab36aa4ad916e5de62a47fc2608a36dd36527ab2f53ca79f1a4545b59",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/georgia-republican-burt-jones-uses-153022638.html",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "In announcing the Ethics Committee meeting, Jones said Fulton County admitted that \"315,000 ballots were not properly signed by poll workers.\"",
+      "note": "Burt Jones, announcement of Ethics Committee meeting. Jones's words about Fulton County 2020 ballots, quoted in a Yahoo-hosted news report of 22 Jan 2026. Shows he raises 2020 election problems; he does not say here who won. Report says Georgia ballots are not signed and it was a tabulator-tape issue. Fragment only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "927c5f81aa41caf0717bb4bb473e0baac88d33d49116c7367ccca35e31cb76ea",
+      "kind": "record",
+      "url": "https://www.yahoo.com/news/articles/georgia-republican-burt-jones-uses-153022638.html",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Jones was one of 16 Georgia Republicans who declared themselves electors in 2020 even though Biden had won the state. He also backed a call for a special session to declare Trump the winner.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: He was one of 16 people who declared themselves Georgia's electors in 2020 although Biden had won the state, and he backed a call for a special session to declare Trump the winner; the page prints no reason from him.",
+      "note": "What the page reports they did: He was one of 16 people who declared themselves Georgia's electors in 2020 although Biden had won the state, and he backed a call for a special session to declare Trump the winner; the page prints no reason from him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ebcd520dcae3563475b217a33e9a4c3adfdf02b9afad4e25106d38d1adab056c",
+          "sha256": "ebcd520dcae3563475b217a33e9a4c3adfdf02b9afad4e25106d38d1adab056c"
+        }
+      }
+    },
+    {
+      "id": "34cb684898f5f2b5a798186becd09ff6aac15948a4df9d183714a4838a351a83",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "Final Senate vote listed as Senate Vote #227 (substitute passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Final Senate vote listed as Senate Vote #227 (substitute passage), 2019-03-22: yea (tally 34–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9334166ceff0afbe3ecd6c3c32d23604da595a4d029681b679be2d6bfe151d0e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07885b9d301032c3de662c6ebc1f8006c117d132dff6a461e5267016f8d130ce",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/49959",
+      "date": "2018-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2017",
+      "act": "yea",
+      "motion": "Senate Vote #496",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Senate Vote #496, 2018-02-23: yea (tally 32–17); census gate: none.",
+      "subjects": [
+        "judicial bypass standard of proof for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fba730228beaebf637a32d5a18f5125277b27711cfe4ea3610108c358322f402",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "yea",
+      "motion": "Agree to House substitute: Senate Vote #677",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Agree to House substitute: Senate Vote #677, 2014-03-18: yea (tally 36–18); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2730ee341c976fd86f148248bf999e32b9e3975b957f4976a6aa2007ddc7a14e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-456-2021 (LegiScan sponsor list): Health; requirements relating to the use of abortion-inducing drugs; provide.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99593e020565f69266a8f8ce430a5fa3f3790a5225ab830b796216cbfa40d8cb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/180750",
+      "date": "2019-02-07",
+      "date_precision": "day",
+      "passage": "urge Congress to pass funding legislation that will make the security of the southern border of the United States a reality",
+      "act": "sponsor",
+      "motion": "Georgia Senate Resolution 114 (2019), which urged Congress \"to pass funding legislation\" to secure the southern border",
+      "note": "ACT: sponsor of Georgia Senate Resolution 114 (2019), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ef68ad3f0666306ca4d615c19532575eff65a0a336752282feae5f7d2bf1d6c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/132773",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-236-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 236 (2013): Insurance; require insurers; indicate amount of the premium increase; Patient Protection and Affordable Care Act",
+      "subjects": [
+        "require insurers to tell customers how much of a premium increase comes from the federal Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76095f3ac21a48b7094e4597b1b9b2b56d93250f429e1d0d145694046e96c401",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #293",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #293, 2017-03-28: yea (tally 34–18).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2cd04f7a424b90a397945746da96627661cb36a2bb90af3d2c1e26e408e913a4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/57348",
+      "date": "2020-03-10",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-386-2019",
+      "act": "yea",
+      "motion": "Vote #563",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #563, 2020-03-10: yea (tally 33–22).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "01478b22d07ed037d0038a62798da8144b3af5a04cb8e23f47de8431a299c97c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2021-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #387",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #387, 2021-03-31: yea (tally 30–18).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b42d066203513e4a5be2c58809834a789658799c514b8e4edaad69273d6efd4a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Adopt Conference Committee Report: Senate Vote #865",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Adopt Conference Committee Report: Senate Vote #865, 2022-04-04: yea (tally 30–21).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "554b4ef3fec4c42c7b2d3c3a04de6c1d2bad7793e5e7fcf0e3f59a1ff6850a0b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #114",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #114, 2021-03-03: nay (tally 30–23).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "708025f1c48c0043a1a7b4d33a85a56d13789f7ddb0e97805d70daedf77eb62d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "nay",
+      "motion": "Agree To House Substitute: Senate Vote #307",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #307, 2021-03-29: nay (tally 30–18).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d58d61b2b19d5defa544923be1e4a7eeab763b93e71ecf1168641454350fd27",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #764",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #764, 2018-03-29: yea (tally 34–20).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -458,6 +952,67 @@
       "found": 4,
       "at": "2026-10-28T20:51:14.412Z",
       "by": "identity-ga-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.221Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Burt Jones \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Burt Jones \"2020 election\" interview OR debate \"Trump won\" OR \"rigged\" OR \"stolen\"",
+        "opened: https://abcnews.go.com/US/wireStory/georgias-lieutenant-governor-wont-charged-2020-election-interference-113674973 (404 after redirect)",
+        "opened: https://www.ajc.com/politics/georgia-lieutenant-governor-wont-be-charged-in-trump-election-interference-case/RMUUQFKCVZHCHJYQ4P23B33ISY (reporter paraphrase only, no direct quote)",
+        "opened: https://www.yahoo.com/news/articles/georgia-republican-burt-jones-uses-153022638.html",
+        "blocked: https://www.wabe.org/a-fake-elector-for-trump-burt-jones-could-be-georgias-next-lieutenant-governor/",
+        "blocked: https://www.wabe.org/?p=830558",
+        "blocked: https://www.mediaite.com/politics/georgias-lt-gov-whos-being-investigated-as-a-fake-elector-defends-role-in-2020-election-not-going-to-apologize"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Burt Jones\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"claim asylum\" OR \"asylum seekers\": finished"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
     }
   ]
 }

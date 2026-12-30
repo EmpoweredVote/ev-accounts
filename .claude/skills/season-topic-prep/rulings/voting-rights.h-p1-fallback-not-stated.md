@@ -14,7 +14,8 @@ names_instruments: true
 names_people: false
 coder_line: Voting-rights revision 5 only. A photo-ID requirement whose own text states no sworn-statement path open to any voter sits at rung 4, with or without a cure. Exceptions left to later law with none named are no escape. A person with a stated-escape record (3) and a silent photo-ID record (4) sits at 3; a stated polls escape beside a mail-ballot ID record sits at 4.
 coder_line_hash: 25cf8a6883288be5283c06c4a9e2579f633f6da255936604fc063d30525eb7f9
-status: active
+status: replaced
+replaced_by: voting-rights.r7-photo-id-fallback-not-stated
 ruled:
   date: 2026-10-27
   by: Chris Andrews

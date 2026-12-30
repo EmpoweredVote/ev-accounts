@@ -81,6 +81,190 @@
       "found": 0,
       "at": "2026-11-24T16:21:07.462Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new drilling permits and leases",
+        "public land leasing",
+        "clean energy transition"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "confirmed in scope: a news voter-guide story (https://www.sltrib.com/news/politics/2026/10/12/steve-eliason-faces-ofa-matagi/) names her as a challenger in Utah House District 43 for the November 2026 general election; she did not take part in that guide's survey",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were about an unrelated Nigerian oil field and industry news",
+        "search 2 (name + offshore drilling / oil and gas leasing Utah): nothing on the subject; only federal land lease-sale notices that do not name her",
+        "search 3 (name + fracking OR coal mining): nothing on the subject; unrelated foreign coal and gas stories",
+        "search 4 (name + energy issues Utah): nothing on the subject; general state energy pages only",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Utah): nothing on the subject",
+        "search 6 (official site): no campaign or official site found; guessed addresses did not load; not reviewed: campaign site",
+        "voter-guide pages (https://www.ballotready.org/people/ofa-matagi, https://ivoterguide.com/candidate/95041/race/33775/election/1486): fetched, no fossil-fuel content; the voter guide profile shows insufficient information",
+        "news story (https://www.newsfromthestates.com/node/437459): fetched, nothing on drilling or mining",
+        "extra search on her energy and air quality views: nothing on drilling or mining; a 2022 news story quotes her on west-side pollution in a clean-energy nonprofit role, not on drilling or mining",
+        "sponsor list: covered by bulk bill data (she holds no legislative seat)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:50:14.051Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 1 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ofa Matagi\" Utah state representative campaign website issues abortion life reproductive rights; \"Ofa Matagi\" Utah state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ofa Matagi\" Utah state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 0 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 8 pages listed, 2 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ofa Matagi\" Utah house of representatives official campaign website issues priorities",
+        "search: \"Ofa Matagi\" Utah house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Ofa Matagi\" Utah house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sltrib.com/news/politics/2026/10/12/steve-eliason-faces-ofa-matagi/",
+        "https://www.ballotready.org/people/ofa-matagi",
+        "https://bluevoterguide.org/es/UT/candidate_Ofa_Matagi/326885",
+        "https://bluevoterguide.org/fr/UT/candidate_Ofa_Matagi/326885",
+        "https://bluevoterguide.org/district/UT/Utah_House_of_Representatives_District_43/48946/806",
+        "https://ballotpedia.org/Utah_House_of_Representatives_elections,_2026"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Ofa Matagi Utah state representative campaign website issues abortion; Ofa Matagi Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative Ofa Matagi of Utah said about abortion?); 15 pages listed or crawled, 6 opened, 8 barred by the site's robots file, 1 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.192Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ofa Matagi\" Utah state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 0 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95041/race/33775/election/1486 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.119Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Ofa Matagi of Utah house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Ofa Matagi Utah house of representatives official website issues health care\": finished",
+        "10 pages listed, 7 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:20:05Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

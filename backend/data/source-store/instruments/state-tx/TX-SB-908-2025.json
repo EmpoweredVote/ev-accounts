@@ -1,0 +1,37 @@
+{
+  "id": "TX-SB-908-2025",
+  "scope": "state:tx",
+  "title": "SB 908 (2025): private firearm transfers, unlawful possession, reports of lost or stolen firearms",
+  "urls": [
+    "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00908I.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "{+A person may not sell or otherwise transfer a firearm to another person unless:+}\n{+the person is a licensed firearms dealer;+}\n{+the person sells or transfers the firearm to a licensed firearms dealer; or+}\n{+before the firearm is delivered to the person to whom the firearm is being sold or transferred, the person selling or transferring the firearm delivers the firearm to a licensed firearms dealer to retain possession of the firearm until the dealer conducts a national instant criminal background check+}",
+  "sponsors": [
+    {
+      "name": "César Blanco",
+      "politician_id": "32608fd7-5038-4474-bfa9-7392b5e0eb80",
+      "role": "author",
+      "version": "as filed, printed on the bill"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "gun-policy Stage 5 step 55",
+    "fetched_at": "2026-12-26T23:18:14.000Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s114/bills/TX-SB-908-2025.introduced.txt",
+      "sha256": "145118dcb163d246046dd5c36364ed0f6dd9a571315eb79c2d120420ff231892"
+    }
+  }
+}

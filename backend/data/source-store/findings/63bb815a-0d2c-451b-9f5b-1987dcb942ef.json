@@ -397,6 +397,824 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "1cf0f123257ddcba29bcc42d8ec22d28c43a92b36b1fa46015a0cc3cd1772d02",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/scr1623/",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1623-2021",
+      "act": "yea",
+      "motion": "Senate Final Action - Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS Senate, Senate Final Action - Adopted, 2022-03-15: yea (tally 37–0); census gate: near-unanimous.",
+      "subjects": [
+        "urges the President to rethink policies that curtailed domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1623-2021.introduced.txt",
+          "sha256": "10908e151f509b0cb18e8ef1493ea4cd19a5ddb14232e51b01883dde2ab25c12"
+        }
+      }
+    },
+    {
+      "id": "637b9557a0be4a5c7cd6d2df6d2f5519ae7145c5faa10276ba77eb3b58e37f62",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023-02-09",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "yea",
+      "motion": "Senate Emergency Final Action - Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KS Senate, Senate Emergency Final Action - Adopted, 2023-02-09: yea (tally 28–10); census gate: none.",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "d7f92af7e45488f40aca3caa85eb6c8d696d23e1a8e0bd8bbcffbb08dc86922c",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "yea",
+      "motion": "Senate Concurred with amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KS Senate, Senate Concurred with amendments, 2023-04-04: yea (tally 29–10); census gate: none.",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "08e4097c3d387c7f9ff8daaa1bb8e8b40f686f3d730896674af276f0c4669a48",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2440/",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2440-2025",
+      "act": "yea",
+      "motion": "Senate Final Action - Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS Senate, Senate Final Action - Passed, 2026-03-19: yea (tally 40–0); census gate: near-unanimous.",
+      "subjects": [
+        "Spares owners of tax-exempt oil leases from filing an exemption request"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-HB-2440-2025.enrolled.txt",
+          "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
+        }
+      }
+    },
+    {
+      "id": "87b52d8aa46cbb8b9102799cfe6bcff517b336aaf4c3516ba5164122dd2f2e6d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/scr1623/",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "KS-SCR-1623-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-SCR-1623-2021 (Open States sponsor list): Urging the President of the United States to stop importing oil and gas from Russia..",
+      "subjects": [
+        "urges the President to rethink policies that curtailed domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1623-2021.introduced.txt",
+          "sha256": "10908e151f509b0cb18e8ef1493ea4cd19a5ddb14232e51b01883dde2ab25c12"
+        }
+      }
+    },
+    {
+      "id": "be4aa3f14b3e90794990492a2f06d0bdb1acb5f38d0ef8e90872072cdc328bc3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/resolutions/SCR1603/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KS-SCR-1603-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-SCR-1603-2023 (Open States sponsor list): Urging the President of the United States to restore energy independence in the United States..",
+      "subjects": [
+        "urges the President to expand domestic production and rethink policies that curtailed it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:34:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-SCR-1603-2023.enrolled.txt",
+          "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
+        }
+      }
+    },
+    {
+      "id": "ad559005f0428fe84230b386a1239be9c415f98ae476a769f35444ae75b23fc7",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2023-04-27: yea (tally 29–11); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "24f0d3889819f449d0d3d2f2d22906dfb54b2e5431b3dea3a659b956ffdbf31a",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/hb2274/",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2274-2019",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed as amended;, 2019-03-26: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8706dbf43d505c93739a1df06905e09f6563e02ba63ff325a341470294df73b8",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/hb2319/",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2319-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2017-03-30: yea (tally 87–37); census gate: none.",
+      "subjects": [
+        "informed consent: physician information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "12d4301d8b9ccf85ab5497522412b2d767622cbf5cc467aa1e5cbce54b5cf2f6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Override, 2026-03-27: yea (tally 30–9); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fdfa7f500f0f8263adcd7f6cb86e2018c7977c7a6ff787b86934421bd19b3b9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/sb83/",
+      "date": "2017-04-04",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-83-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "KS House, Final Action - Passed as amended;, 2017-04-04: yea (tally 125–0); census gate: near-unanimous.",
+      "subjects": [
+        "informed consent: physician information disclosure"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d677b9f80cba01542b08862e0e001372ea27a48483e18be0f6eb8917963841d3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/scr1613/",
+      "date": "2020-02-07",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1613-2019",
+      "act": "yea",
+      "motion": "Final Action - Not adopted by required 2/3 majority;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Not adopted by required 2/3 majority;, 2020-02-07: yea (tally 80–43); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f38872b8aa50746aa401573008f4dea793aeec4e2648fa8c7dc6331a4410f6f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/hb2274/",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2274-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of KS-HB-2274-2019 (Open States sponsor list): Requiring notification to patients that the effects of a medication abortion may be reversible..",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f59283f6dbdef45504ca5159be99ddcdc1343fe491766083aab2c4048c39d50",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/vote/?apn=b2023_24/year1/senate/legislative_days/day028_20230216/vote_records/vote_54_SB116.odt",
+      "date": "2023-02-16",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-116-2023",
+      "act": "yea",
+      "motion": "Senate Emergency Final Action - Passed",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "KS Senate, Senate Emergency Final Action - Passed, 2023-02-16: yea (tally 30–8); census gate: none.",
+      "subjects": [
+        "no state license or renewal fee for a concealed handgun license",
+        "sheriff fingerprint fee of $32.50 kept"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Kansas) (gun-policy Stage 5, Kansas); operative text read by a Sonnet fill agent from the official Kansas text (Enrolled; official copy, https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/sb_116/sb116_enrolled.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-18T21:20:59.861206Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KS-SB-116-2023.enrolled.pdf",
+          "sha256": "1958ab190a42268bf3a7d10b420e74974a9f56afb37d983b6cfee58b492ee8b9"
+        }
+      }
+    },
+    {
+      "id": "e17fabd18865496f7686960e299a9935b1d6631f5a16b6aa7401de6a59d6cea2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/vote_view/je_20170223105823_807219/",
+      "date": "2017-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2278-2017",
+      "act": "yea",
+      "motion": "House Final Action - Passed",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "KS House, House Final Action - Passed, 2017-02-23: yea (tally 125–0); census gate: near-unanimous.",
+      "subjects": [
+        "concealed handguns in public buildings",
+        "hospitals, mental health centers and campuses removed from the carry exemption",
+        "public employers' liability for employee carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Kansas) (gun-policy Stage 5, Kansas); operative text read by a Sonnet fill agent from the official Kansas text (Enrolled; official copy, https://www.kslegislature.gov/li_2018/b2017_18/measures/documents/hb2278_enrolled.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-18T21:20:59.861206Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KS-HB-2278-2017.enrolled.pdf",
+          "sha256": "359530c01b5c7908d31ea22eeb5f578a24f771cfce7428c52da715076a271927"
+        }
+      }
+    },
+    {
+      "id": "2422969d7791f778559ed1868d69e7a6827b4b25d50414fdc668d963d13bf8c7",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/vote/?apn=b2025_26/year2/senate/legislative_days/day046_20260319/vote_records/vote_213_HB2501.odt",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2501-2025",
+      "act": "yea",
+      "motion": "Senate Final Action - Substitute passed",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "KS Senate, Senate Final Action - Substitute passed, 2026-03-19: yea (tally 37–3); census gate: near-unanimous.",
+      "subjects": [
+        "civil immunity for dealers holding guns under storage agreements",
+        "local rules on gun storage agreements preempted",
+        "suppressors and short-barrel shotguns no longer crimes",
+        "longer sentence if felony committed with suppressor or short shotgun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Kansas) (gun-policy Stage 5, Kansas); operative text read by a Sonnet fill agent from the official Kansas text (Enrolled; official copy, https://www.kslegislature.gov/b2025_26/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2501/hb2501_enrolled.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-18T21:20:59.861206Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KS-HB-2501-2025.enrolled.pdf",
+          "sha256": "5671904d81be103302e3ea8c655047a95793b91683e0c8cf75236938fd0d4aa0"
+        }
+      }
+    },
+    {
+      "id": "2744ec95d1b8e03109abe378d63002b60b103fbe7ca032176e6b392c9df6651d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/vote_view/je_20180202092754_203800/",
+      "date": "2018-02-02",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2145-2017",
+      "act": "yea",
+      "motion": "House Final Action - Passed as amended",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "KS House, House Final Action - Passed as amended, 2018-02-02: yea (tally 120–0); census gate: near-unanimous.",
+      "subjects": [
+        "firearm ban for fugitives and unlawful aliens",
+        "firearm ban under domestic-abuse protective orders",
+        "five-year firearm ban after domestic violence misdemeanor",
+        "Kansas-made suppressors exempted"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Kansas) (gun-policy Stage 5, Kansas); operative text read by a Sonnet fill agent from the official Kansas text (Enrolled; official copy, https://www.kslegislature.gov/li_2018/b2017_18/measures/documents/hb2145_enrolled.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-18T21:20:59.861206Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KS-HB-2145-2017.enrolled.pdf",
+          "sha256": "356c28e57d31153b6a946a97a462f272c02fc759d5b75bd4f825a05099f6c6ec"
+        }
+      }
+    },
+    {
+      "id": "66faf056ef423326d194751f9bd15fb503fa4fe5507f8b88c1ae7390af5ffd47",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/vote_view/je_20210408110357_900561/",
+      "date": "2021-04-08",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2058-2021",
+      "act": "yea",
+      "motion": "Senate Final Action - Passed as amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "KS Senate, Senate Final Action - Passed as amended, 2021-04-08: yea (tally 30–8); census gate: none.",
+      "subjects": [
+        "concealed carry licence for ages 18 to 20 (provisional)",
+        "out-of-state carry licences recognized for non-residents",
+        "felon-in-possession narrowed to person felonies and recent releases",
+        "firearm rights restored on expungement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Kansas) (gun-policy Stage 5, Kansas); operative text read by a Sonnet fill agent from the official Kansas text (Enrolled; official copy, https://www.kslegislature.gov/li_2022/b2021_22/measures/documents/hb2058_enrolled.pdf); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-18T21:20:59.861206Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/KS-HB-2058-2021.enrolled.pdf",
+          "sha256": "ff5398d5601f58b36eeebca7ceee08e8d1f269cfd8dda03dd927dd9e419e797e"
+        }
+      }
+    },
+    {
+      "id": "7a724028f0074d87c0167b827e6b4dd86974e49dfb9d749e8c366e52aabad48b",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/download/?apn=b2023_24/year2/ready_for_publication/permanent_journal_senate_2024.pdf",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Amendment to Kansas Senate Resolution 1737 (2024), to replace support for Texas with support for the border deal in the United States Senate",
+      "note": "ACT: voted No in the state Senate on Amendment to Kansas Senate Resolution 1737 (2024), to replace support for Texas with support for the border deal in the United States Senate, 11 to 29. The text: \"That such agreement will make our asylum process more fair and efficient while still protecting the most vulnerable […] That we support the United States Senate's efforts to compromise and work together to strengthen security along the southern border\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security stored votes on border resolutions (step 39)",
+        "fetched_at": "2026-12-27T17:18:50Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "747566224e180c8e0f23f65e58b6db05479081a42ef7066766ebd96d09475fc6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb496/",
+      "date": "2022-03-22",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-496-2022",
+      "act": "nay",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS Senate, Final Action - Passed as amended;, 2022-03-22: nay (tally 24–15); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6e94f0b899bb1cce6e6f2215f76e4ed8430f984bedf4318e1aac3530a49cb723",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "nay",
+      "motion": "Conference Committee Report was adopted;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS Senate, Conference Committee Report was adopted;, 2022-04-01: nay (tally 23–15); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eebe8f5a0b5d9a2b92c6b978583a06796b9c4872ce9603039fb11404e92ce33c",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "nay",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2022-04-26: nay (tally 27–12); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61d03ab91164d0b8fc6cdbc320f1278d3cd5b5e378f0bb41939df1835976acba",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb199/",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-199-2021",
+      "act": "yea",
+      "motion": "Concurred with amendments;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Concurred with amendments;, 2022-03-29: yea (tally 28–11).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "011a9ec91844c6d163a75d198e14517415dc503d04a4f4279b9c5ced18438c78",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb199/",
+      "date": "2022-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-199-2021",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2022-04-26: yea (tally 28–9).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8dca953ff64e9a71488774fd5b9391be940fa4676e03db9cc873404630843ebd",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb29/",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-29-2021",
+      "act": "yea",
+      "motion": "Emergency Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KS Senate, Emergency Final Action - Passed as amended;, 2021-02-01: yea (tally 39–0).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "782ab46ea42e7b037a4aa4abcfa3da8b358d0bbc2dc8e98967a98e64b15a49cc",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb29/",
+      "date": "2021-05-07",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-29-2021",
+      "act": "yea",
+      "motion": "Conference Committee Report was adopted;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Conference Committee Report was adopted;, 2021-05-07: yea (tally 29–11).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9145f1f6fa453d0dfb0ef4b6bbfe9e7d9c2f125d008245d17deb68af27ab1547",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb29/",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-29-2021",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2021-05-26: yea (tally 28–11).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for up to three years in total"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2c70762e684d1397a0e6fc473d16267b580e2f3c5681d3539d8cd838717e3e2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb61/",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-61-2021",
+      "act": "nay",
+      "motion": "Emergency Final Action - Passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Emergency Final Action - Passed, 2021-02-11: nay (tally 23–14).",
+      "subjects": [
+        "let more low-income students get private school scholarships that are paid by donors who receive a state tax credit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9d8ac2693608489d09db5a3fcc604eea8677fadbfeae52297c59bba54d3722ef",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB83/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-83-2023",
+      "act": "nay",
+      "motion": "Emergency Final Action - Passed as amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Emergency Final Action - Passed as amended, 2023-02-23: nay (tally 22–16).",
+      "subjects": [
+        "open private school scholarships, paid by donors who receive a state tax credit, to families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc65d8f4c8e10c78d0ed3ce1a6d6067e26fbb07a6ce7d99b0dc914432c1a649b",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Adopt CCR",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Adopt CCR, 2026-03-27: yea (tally 29–10).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fed5df5a82c8b8a66f35688cd140cc7805ac76c632d0e6ffed31724b77e9133",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Override, 2026-04-09: yea (tally 29–10).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -490,6 +1308,181 @@
       "found": 0,
       "at": "2026-11-18T21:46:25.799Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Kansas voter guide 2024 candidate questionnaire voter ID Vote411 legislature",
+        "search: Kansas legislator candidate photo ID voting proof of citizenship questionnaire 2022",
+        "search: Kansas Senate candidates forum voter ID mail ballot signature 2024",
+        "search: Kansas legislature proof of citizenship voter registration bill Kansas Reflector lawmakers say",
+        "search: Kansas mail ballot ID number requirement bill 2025 2026 Senate Rep. said",
+        "search: Kansas SAVE Act Kansas legislators statement Congress Schmidt Rahjes Proctor",
+        "search: Kansas Representative campaign website election integrity voter ID priorities",
+        "search: Kansas Voter Guide Kansas City Star candidates voter ID survey legislature 2024",
+        "search: Kansas Reflector voter ID legislative hearing testimony Kansas House Elections Committee",
+        "search: Kansas Capital-Journal candidate Q&A voter ID House district",
+        "search: Kansas Democrats legislators oppose voter ID proof of citizenship constitutional amendment press release",
+        "search: Kansas Republican legislators newsletter election integrity voter ID citizenship",
+        "search: Kansas HCR 5021 voter ID constitutional amendment House vote Senate vote lawmakers",
+        "search: Kansas secretary of state candidates Proctor Rahjes voter ID debate forum 2026",
+        "search: Kansas Reflector Senate Ethics Elections committee proof of citizenship driver's license Kansas senators",
+        "search: Kansas Reflector Democrats Kirk Haskins Brandon Woodard Cindy Holscher election bills voter suppression",
+        "search: Kansas legislature 2026 shell bills documentary proof of citizenship registration Rep. said Senate vote",
+        "search: Lawrence Kansas Times candidate questionnaire legislature voter ID 2024 2026 meet the candidates",
+        "search: Kansas Reflector Mail Ballot Election Act repeal HB 2503 House debate",
+        "search: Kansas Wichita Eagle voter guide 2026 Kansas House candidates answers voter ID",
+        "search: Kansas legislature SB 209 mail ballot voter ID signature legislators said",
+        "search: Kansas proof of citizenship constitutional amendment voters legislators debate Senate Concurrent Resolution",
+        "search: Kansas House vote voter ID bill 2025 Republican Democrat said floor debate",
+        "search: Kansas Reflector voter ID mail ballot bill hearing testimony senators",
+        "search: Kansas 2011 SAFE Act photo ID proof of citizenship Kobach legislators debate Shallenburger",
+        "search: Kansas legislature SAVE Act resolution proof of citizenship Kansas lawmakers quoted",
+        "search: kslegislature.gov testimony voter ID proof of citizenship election bill committee",
+        "search: Kansas advance ballot ID number driver's license mail ballot bill Holscher Corson Awerkamp",
+        "search: Kansas Senate Ethics and Elections committee voter ID bill Kloos Erickson Hill",
+        "search: Kansas Democrats oppose voter ID proof of citizenship Kansas City Star legislators",
+        "search: Kansas Capital-Journal voter ID bill House Elections committee Rep. Pat Proctor Rep. Blex",
+        "search: Kansas 2026 election bill citizenship verification voter rolls legislature 2026 session",
+        "search: Kansas HCR 5021 voter ID constitutional amendment House vote result",
+        "search: Kansas 2021 HB 2332 SB 153 election bills voter ID signature mail ballots legislators said",
+        "search: Kansas House Journal HCR 5004 debate citizen voting amendment remarks",
+        "search: Kansas voter ID 2011 House Senate vote photo ID Kansas legislators said ljworld",
+        "search: Kansas HB 2448 citizenship driver's license House floor debate Haskins Proctor quoted",
+        "search: Kansas SAVE Kansas Act HB 2437 veto override Senate House debate lawmakers said",
+        "search: Vote Smart Kansas legislator voter ID proof of citizenship position",
+        "search: Kansas Senate vote HCR 5004 citizenship amendment senators opposed Holscher Corson statement",
+        "search: Kansas legislators SAVE Act proof of citizenship voting statement",
+        "search: Kansas Legislature voter ID mail ballots bill 2025 senator quoted",
+        "search: Kansas representative op-ed voter ID photo ID election integrity",
+        "search: Kansas proof of citizenship to vote bill House Republicans press release",
+        "search: Kansas Democrats oppose SAVE Act voter registration Kansas legislators letter",
+        "search: Kansas Reflector voter ID mail ballot driver's license number bill Thompson Bowser Holscher",
+        "search: Kansas Reflector Proctor Bergkamp Blake Carpenter elections bill citizenship proof",
+        "search: Kansas constitutional amendment citizenship voting ballot Rep. Senator statement",
+        "search: Kansas Secretary of State Schwab proof of citizenship legislators testimony Kansas voter ID",
+        "search: Kansas legislator newsletter voter ID election bill update constituents",
+        "search: Kansas Senate Corson Sykes Pettey voter ID suppress voters statement",
+        "search: Kansas Legislature 2026 elections bill voter ID advance mail ballot ID number Kansas Reflector",
+        "search: HCR 5021 Kansas photo ID constitutional amendment House vote Proctor Haskins",
+        "search: Kansas veto override HB 2437 SAVE Kansas Act Senate debate Holscher Corson Haskins",
+        "search: Pat Proctor secretary of state candidate voter ID proof of citizenship campaign",
+        "search: Kansas Senate rejects sweeping election changes Holscher Corson Hill Thompson quoted",
+        "search: Kansas lawmakers letter Congress SAVE America Act state legislators sign on",
+        "search: Kansas Democratic caucus statement elections bills voter suppression Haskins Woodard Ousley",
+        "search: Kansas Legislature passes package elections bills alter voting processes quotes lawmakers",
+        "search: Kansas Reflector driver's license citizenship status HB 2448 Senate Proctor said",
+        "https://www.aol.com/brenda-dietrich-candace-ayars-kansas-094621772.html"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brenda Dietrich\" Kansas state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 5,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brenda Dietrich\" Kansas state senator campaign website issues abortion life reproductive rights; \"Brenda Dietrich\" Kansas state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Brenda Dietrich\" Kansas state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Brenda Dietrich Senator Kansas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 4 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:56:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brenda Dietrich\" Kansas state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "official roll call: Amendment to Kansas Senate Resolution 1737 (2024), to replace support for Texas with support for the border deal in the United States Senate"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:18:50Z",
+      "by": "border-security stored votes on border resolutions (step 39)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brenda Dietrich\" Kansas state senator candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48562/race/11639/election/1246 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48562/race/11639/election/1121 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/48562/race/11639/election/797 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

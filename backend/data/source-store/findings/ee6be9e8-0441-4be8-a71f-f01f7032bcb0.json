@@ -1266,6 +1266,400 @@
           "sha256": "79bdb2ee2f95fb6c3ac856865a3b62fb7e376714207ac22bc81fde0c8269c780"
         }
       }
+    },
+    {
+      "id": "72f0b67989d84aa6de8e44a0368ad49bfedd08c39c77d77b80cc5b1d31c55d6c",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2360.html",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2360-2023",
+      "act": "nay",
+      "motion": "Second reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND House, Second reading, 2023-04-20: nay (tally 54–38); census gate: none.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 08); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:43.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2360-08.pdf",
+          "sha256": "4fc1dce6effd7a022c7fe0c3c81479702b1259b88e0202270accd21f6c5a4770"
+        }
+      }
+    },
+    {
+      "id": "acbc3dd62bb597f220b2e5a030e7d0ecf9c7c3d44619e69789f1e9d6d9bc320e",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2360.html",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2360-2023",
+      "act": "nay",
+      "motion": "Veto sustained, yeas 53 nays 41",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND House, Veto sustained, yeas 53 nays 41, 2023-04-27: nay (tally 53–41); census gate: none.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 08); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:43.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2360-08.pdf",
+          "sha256": "4fc1dce6effd7a022c7fe0c3c81479702b1259b88e0202270accd21f6c5a4770"
+        }
+      }
+    },
+    {
+      "id": "65f380917d00c87a0ad4dd8872a3145aa0492e35e99be1aa124b316a370cc2f3",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-actions/ba1431.html",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1431-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (91-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4c3806dd49a6894a7a25535cb8dd4cf1489137062c48a7fcdf34f41bcdd7a861",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1286.html",
+      "date": "2023-02-16",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1286-2023",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 72 nays 21",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND House, House Second reading, passed, yeas 72 nays 21, 2023-02-16: yea (tally 72–21); census gate: none.",
+      "subjects": [
+        "Ends the higher oil extraction tax rate triggered by high prices for wells outside reservations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1286-2023.introduced.txt",
+          "sha256": "30a4e5d5c71c925f099d8bfe2ff0135e4149b09000e49f4f980ca165379719fb"
+        }
+      }
+    },
+    {
+      "id": "ba31e6c8b17e6d024413671c9c469c2bb59883052eb7030cc96c0ab7382c85ef",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1427.html",
+      "date": "2023-02-17",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1427-2023",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 90 nays 0",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 90 nays 0, 2023-02-17: yea (tally 90–0); census gate: near-unanimous.",
+      "subjects": [
+        "cuts the oil extraction tax rate for restimulated wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1427-2023.introduced.txt",
+          "sha256": "fa344f3e18147832e4c0bef80ef54e400f4efb853cc55e383e9e993ce22b026b"
+        }
+      }
+    },
+    {
+      "id": "cccefd862ec3c7bcbaae93599379488f835a304495c7f9f5fd03a30edc6b5eb4",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1427.html",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1427-2023",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 90 nays 0",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 90 nays 0, 2023-04-03: yea (tally 90–0); census gate: near-unanimous.",
+      "subjects": [
+        "cuts the oil extraction tax rate for restimulated wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1427-2023.introduced.txt",
+          "sha256": "fa344f3e18147832e4c0bef80ef54e400f4efb853cc55e383e9e993ce22b026b"
+        }
+      }
+    },
+    {
+      "id": "0d9dfbf859f617a4523541112c8f844444d253d1b3ac2ae0dc28d7e2c1264ee1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1511.html",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1511-2023",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 89 nays 5",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 89 nays 5, 2023-02-21: yea (tally 89–5); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts coal used as a processing feedstock from severance tax, up to one million tons a year"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1511-2023.introduced.txt",
+          "sha256": "001469df766cc501df7434e3eeebb8791c84f8fdd3436fc77bc1c2647e529190"
+        }
+      }
+    },
+    {
+      "id": "edc022ecdd44f2d9f5bc007181f662c29a4d75bcfa8be65a773c4b8caee83cd2",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1511.html",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1511-2023",
+      "act": "yea",
+      "motion": "House Second reading, passed, yeas 87 nays 4",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, passed, yeas 87 nays 4, 2023-04-04: yea (tally 87–4); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts coal used as a processing feedstock from severance tax, up to one million tons a year"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1511-2023.introduced.txt",
+          "sha256": "001469df766cc501df7434e3eeebb8791c84f8fdd3436fc77bc1c2647e529190"
+        }
+      }
+    },
+    {
+      "id": "f2c56411912dfe9ea927e04f0346e6e71ca806e1d514092c2ffaff78b4852a2b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2150-2023",
+      "act": "yea",
+      "motion": "Final passage SB 2150 as amended (23.0137.07000), emergency clause carried",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND House, Final passage SB 2150 as amended (23.0137.07000), emergency clause carried, 2023-04-17: yea (tally 76–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "36f1995f8d67697eb034854f4dc075e91c94bde013cca05fd501299a573481f4",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2349.html",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2349-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on SB 2349",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ND House, Motion for Final Passage on SB 2349, 2023-03-22: yea (tally 76–16).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health coverage that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4cf35d737875f6fea4bd457e9c8f211d511a07d93c37db3aced7c05f7d222d60",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1369.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1369-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1369 (2021): Relating to the establishment of an education empowerment program; and to provide an appropriation.",
+      "subjects": [
+        "give children in kindergarten through grade five state money for private school or other learning costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a54115e8af0cfea0d254a06b855fb66d9c5325e80d9f0f8f752660bc2abfffb1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1306.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1306-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1306 (2023): A BILL for an Act to create and enact a new section to chapter 15.1-32 of the North Dakota Century Code, relating to establishing a dyslexia voucher program; to",
+      "subjects": [
+        "give students with dyslexia vouchers for tutoring, audio books and other help"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c73e69e4a6289f54228656959f105af04110dc291c766408f5180b3435ed336",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1532 (2023): AN ACT to create and enact chapter 15.1-39 of the North Dakota Century Code, relating to the establishment of an educational reimbursement program; to provide f",
+      "subjects": [
+        "have the state pay part of private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "63635a4b03a9b86b9389da3fa64424c2c51e27b86d331b7c03628b0874706261",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on HB 1532",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1532, 2023-02-21: yea (tally 54–40).",
+      "subjects": [
+        "have the state pay part of private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed08eaed8dcc200130dc3667efb2a901a6ac0cb3ef26c42d221192e665e7f3b0",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1532.html",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1532-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on HB 1532",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1532, 2023-04-13: yea (tally 51–41).",
+      "subjects": [
+        "have the state pay part of private school tuition for families earning less than five times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1293,6 +1687,80 @@
       "found": 0,
       "at": "2026-11-19T16:07:19.141Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michelle Strinden \"2020 election\" North Dakota",
+        "search: Strinden North Dakota legislator 2020 presidential election Biden Trump fraud statement",
+        "no pages opened; nothing by her on the 2020 result found. Not run: the interview/debate search was covered only by the two above."
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Michelle Strinden\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Michelle Strinden\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Michelle Strinden\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michelle Strinden\" North Dakota Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michelle Strinden\" North Dakota Lieutenant Governor oil gas coal drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michelle Strinden\" North Dakota Lieutenant Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

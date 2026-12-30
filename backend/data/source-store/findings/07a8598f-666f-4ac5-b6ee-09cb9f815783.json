@@ -56,7 +56,110 @@
           "sha256": "4acf37a05faec236e4e82624f7d466ddeaf494738a40d642697b94afc5c932db"
         }
       }
+    },
+    {
+      "id": "33eb7b081f7583ded57f9a4f952334a83a32760c798e5489a353945544cfe8a8",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "nay",
+      "motion": "Assembly: Final Passage, 3rd Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly: Final Passage, 3rd Reprint (Final Passage), 2021-05-30: nay (tally 26–15).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andy Matthews Nevada Controller \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Andy Matthews Nevada assemblyman 2020 election Biden legitimate interview OR debate controller",
+        "opened: https://thenevadaindependent.com/article/on-the-record-republican-state-controller-candidate-andy-matthews (he did not respond to interview requests; nothing on the 2020 presidential result; describes bills he sponsored on mail voting, not a statement on the 2020 result)",
+        "search: Andy Matthews \"2020 election\" Biden won OR stolen OR fraud Nevada",
+        "search: Andy Matthews Nevada 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Andy Matthews Nevada \"2020 election\" interview OR debate",
+        "search: Andy Matthews Nevada Assemblyman 2020 election integrity fraud voter ID statement",
+        "search: Andy Matthews Nevada controller 2020 election stolen OR rigged OR legitimate",
+        "blocked/not found: https://thenevadaglobe.com/articles/the-globe-interviews-controller-elect-andy-matthews/amp (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.050Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Andy Matthews\" Nevada Controller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andy Matthews\" Nevada Controller asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Andy Matthews\" Nevada Controller official campaign website issues priorities",
+        "search: \"Andy Matthews\" Nevada Controller candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Andy Matthews\" Nevada Controller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://controller.nv.gov/",
+        "https://thenevadaindependent.com/article/on-the-record-republican-state-controller-candidate-andy-matthews",
+        "https://www.2news.com/andy-matthews/article_96707dfe-39e5-11ed-80f1-7f55a8095217.html",
+        "https://ballotpedia.org/Andy_Matthews",
+        "https://www.ballotready.org/people/andy-matthews",
+        "https://thenevadaindependent.com/article/freshman-orientation-assemblyman-andy-matthews",
+        "https://www.reviewjournal.com/news/politics-and-government/nevada/nevada-controller-announces-re-election-bid-for-2026-3394900/amp",
+        "https://ballotpedia.org/Nevada_Controller_election,_2026",
+        "https://thenevadaindependent.com/article/race-for-nevadas-chief-fiscal-officer-focuses-on-collecting-debt-government-transparency",
+        "https://www.reviewjournal.com/news/politics-and-government/nevada/nevada-controller-announces-re-election-bid-for-2026-3394900"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    }
+  ]
 }

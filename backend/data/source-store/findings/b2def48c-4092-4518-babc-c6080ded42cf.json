@@ -565,7 +565,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:04:31.555Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/911fffe1f4b42530aff449703575fb0c4d2bf7b576a171a30d37e1aa852e3c0a",
+          "sha256": "911fffe1f4b42530aff449703575fb0c4d2bf7b576a171a30d37e1aa852e3c0a"
+        }
       }
     },
     {
@@ -586,7 +590,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:04:31.555Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/911fffe1f4b42530aff449703575fb0c4d2bf7b576a171a30d37e1aa852e3c0a",
+          "sha256": "911fffe1f4b42530aff449703575fb0c4d2bf7b576a171a30d37e1aa852e3c0a"
+        }
       }
     },
     {
@@ -606,7 +614,394 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:04:31.555Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9d928f8b6ec5ce0b7b434c5dbebdda7b134bfa9468b030cc2b363df67765e05e",
+          "sha256": "9d928f8b6ec5ce0b7b434c5dbebdda7b134bfa9468b030cc2b363df67765e05e"
+        }
+      }
+    },
+    {
+      "id": "2eb9e019aad45efa7f2afc7c9a2fa7d5166d2ce4cf5ce48b5cc73ab4eb407993",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75305",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2650-2021 (LegiScan sponsor list): Abortion prohibition; licensure repealed.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2650-2021/AZ-HB-2650-2021.introduced.txt",
+          "sha256": "5226a104d131467a6bb6d4aa671cbaa2709333b5a07c2ac8643e311796dead21"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "da8423a5c9187d543477e888a14850a5174d2ef95a8d526dd5dafc8317e12c08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2024-02-28: yea (tally 31–28); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "45ea60241f3e8b276faf34cf8160d149db1ef4edddbe14e3cb1e61787ce72201",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2018-03-05: yea (tally 33–22); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "a3cb59ee1ed0de0669df8b1fcc578a82ec0448b7e1566bd2ad93d9c014da16a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: yea (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "ff9727a023756a5a89272bad542bb386391693b9b2704df309c3381acdc1e9d1",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/news/2024-07-02/this-republican-lawmaker-is-concerned-gop-border-ballot-question-violates-az-constitution",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "passage": "I hope it does make it to the ballot box, but I have serious concerns on the legality of it based on our Constitution.",
+      "note": "On the state ballot measure HCR 2060 letting state police arrest people who cross the border illegally; he wanted it split into three bills.",
+      "subjects": [
+        "state arrest of border crossers",
+        "HCR 2060"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7f6ab8eadedb1e254a27865fc3db1aae6a5726165249990273772bd6547fdcc6",
+          "sha256": "7f6ab8eadedb1e254a27865fc3db1aae6a5726165249990273772bd6547fdcc6"
+        }
+      }
+    },
+    {
+      "id": "9feebb2aaa5f26914204778cd3853eba30a9e020e51e6383104d96af2b05b3c0",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/20/20A115/165483/20210106111344769_Gohmert%20v%20Pence%20Stay%20Appl%20App%20final%202d.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "WHEREAS, that election was marred by irregularities so significant as to render it highly doubtful whether the certified results accurately represent the will of the voters;",
+      "act": "signed",
+      "motion": "Signed: A Joint Resolution of the 54th Legislature, State of Arizona, to the 116th Congress, Office of the President of the Senate, Presiding",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "8b9f730b607ec4ffd8d6947ce53d0ae90023c18775970f5688337e7f34227095",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/news/2024-07-02/sen-wendy-rogers-republican-opponent-says-2020-election-wasnt-stolen",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "passage": "What is not giving confidence to the people in my district are these people with these blanket statements that have no facts to back anything up…these things have been litigated,",
+      "note": "Said at a forum of the Clean Elections Commission as a member of the Arizona House running for the state Senate, on claims that the 2020 election was stolen. Quoted by KJZZ.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.862Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/134b59b85bb66c0b1699f3e0a52429b3f3c565a883ccef2625964fdea388308b",
+          "sha256": "134b59b85bb66c0b1699f3e0a52429b3f3c565a883ccef2625964fdea388308b"
+        }
+      }
+    },
+    {
+      "id": "7df2cb8908467b321e3b6363e0d8802f1f79fad96180ba7ab46632cac1fdf97b",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/news/2024-07-02/sen-wendy-rogers-republican-opponent-says-2020-election-wasnt-stolen",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "passage": "There have been evidentiary hearings, no court system has ever upheld any legitimacy.",
+      "note": "Same forum, on claims that the 2020 election was stolen. Quoted by KJZZ.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.862Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/134b59b85bb66c0b1699f3e0a52429b3f3c565a883ccef2625964fdea388308b",
+          "sha256": "134b59b85bb66c0b1699f3e0a52429b3f3c565a883ccef2625964fdea388308b"
+        }
+      }
+    },
+    {
+      "id": "a79db94466485429490345820a4d27edb84101991b5e127a0c2ca51637e7fdf3",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/news/2024-07-02/sen-wendy-rogers-republican-opponent-says-2020-election-wasnt-stolen",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "passage": "What about all the Republicans that won? Are you telling me that someone's gonna steal an election for one or two seats, but they're not going to take over the state Legislature?",
+      "note": "Same forum, on claims that the 2020 and 2022 elections were stolen. Quoted by KJZZ.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.862Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/134b59b85bb66c0b1699f3e0a52429b3f3c565a883ccef2625964fdea388308b",
+          "sha256": "134b59b85bb66c0b1699f3e0a52429b3f3c565a883ccef2625964fdea388308b"
+        }
+      }
+    },
+    {
+      "id": "bd592ec0f514a471d9200008b0fbd05e1883bda1a3f71e9bdf54a507e127e135",
+      "kind": "own-words",
+      "url": "https://en.minghui.org/html/articles/2020/12/15/188799p.html",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "I heard the woman say on Wednesday morning, they thought they were done counting the votes, and then a truck showed up with a bunch of ballots… If the democrat got 130% of the vote, shouldn’t we have someone look into that?",
+      "note": "Said at a rally of Arizona legislators about the 2020 count, as a member of the Arizona House. Quoted by Minghui.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.862Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6f05e333a678b8b787358ca906d16665f1bd97b78070d36077d8fec0e1dfcf5e",
+          "sha256": "6f05e333a678b8b787358ca906d16665f1bd97b78070d36077d8fec0e1dfcf5e"
+        }
+      }
+    },
+    {
+      "id": "1c1ea921744872d3bbd7c55153ccc667fd540be12ef5a5ddfb95975dd285bda1",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81397",
+      "date": "2024-03-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 2782 (2024), Arizona: House passage",
+      "note": "Passed 31 to 28. The bill limits state homeless service grants to drug-free zones and tracks what happens to each homeless person who gets those services.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.536Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2bfc96eab10c9e3c3c47943ecfc100d43702ea420e77fea1c4b04aa441d0203a",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2024/04/04/homeless-id-project-aims-to-end-homelessness/",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "These people are trying to get … into jobs and on with a productive life",
+      "note": "Said as a state representative and main sponsor of a bill to waive the fee for an identity card for people who have no address or live in a shelter.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5856e055a0e67c659826717d6e3b61efff0af2e02981af4cd3c6602c8b727ab1",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2R/bills/HB2143P.pdf",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House Bill 2143 (2024), Arizona",
+      "note": "First sponsor, as a state representative. The bill waives fees for a license or identity card for people who have no address or whose address is a homeless shelter.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.125Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bcbd2cb865d39061de929e4336be97cc8f7588db2826c12d64e01abf943ceedf",
+      "kind": "own-words",
+      "url": "https://arizonadailyindependent.com/?p=254944",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "Arizona State Representative David Cook’s bill to hold health insurance companies accountable for honoring their contractual obligations, is winning bipartisan support.",
+      "note": "ACT: Sponsored HB2035 on insurer claim denials and appeals, Arizona House.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:20:45Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83911d8f5f937eba84c12074b8df2c73898639725a5fc39b48618fa3aabebd5c",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/49232/race/9830/election/1113",
+      "date": "2024-07-30",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2024-07-30); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -650,6 +1045,173 @@
       "found": 3,
       "at": "2026-11-11T04:04:31.555Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 7 opened and read, 12 not (refused, barred by robots.txt, gone or no answer); 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Cook\" Arizona state representative oil gas drilling energy production: finished",
+        "2 pages listed, 0 opened, 2 would not open",
+        "blocked: https://thestarnewsnetwork.com/2022/03/15/arizona-lawmakers-call-on-colleagues-to-support-increased-domestic-energy-production",
+        "blocked: https://ivoterguide.com/candidate/49232/race/9800/election/904"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"David Cook\" Arizona house of representatives official campaign website issues priorities",
+        "search: \"David Cook\" Arizona house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"David Cook\" Arizona house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://CookArizona.com",
+        "https://humanevotersaz.org/2018-legislative-candidate-questionnaire-responses/",
+        "https://arizonatrucking.com/wp-content/uploads/2018/08/2018_8_David-Cook_House_R.pdf.pdf",
+        "https://ballotpedia.org/Arizona_House_of_Representatives_District_7_candidate_surveys,_2022",
+        "https://www.yourvalley.net/apache-junction-independent/stories/meet-your-candidate-david-cook-seeks-district-8-house-seat,169409",
+        "https://ballotpedia.org/David_Cook_(Arizona)",
+        "https://www.azvoterguide.com/candidate/state-house/cook-david/",
+        "https://justfacts.votesmart.org/candidate/biography/171705",
+        "https://coppercourier.com/?p=23213",
+        "https://open.pluralpolicy.com/az/bills/56th-2nd-regular/HB2194",
+        "https://open.pluralpolicy.com/az/bills/56th-2nd-regular/HB2751",
+        "https://fastdemocracy.com/bill-search/az/legislators/AZL000176",
+        "https://cookarizona.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 4,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Cook\" Arizona state representative candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/49232/race/30482/election/1455 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/49232/race/9800/election/980 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/49232/race/9801/election/794 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.201Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.536Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 2,
+      "at": "2026-12-28T17:20:16.125Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has David Cook of Arizona house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"David Cook Arizona house of representatives official website issues health care\": finished",
+        "14 pages listed, 6 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:25:37Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

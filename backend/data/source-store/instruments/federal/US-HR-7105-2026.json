@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-7105-2026",
+  "scope": "federal",
+  "title": "HR 7105 (119th Congress): Guaranteeing the States Protection Against Invasion Act of 2026",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/7105",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr7105ih/xml/BILLS-119hr7105ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Guaranteeing the States Protection Against Invasion Act of 2026 .\n2.\nDeclaration of invasion at southern border\nChapter 2 of title II of the Immigration and Nationality Act ( 8 U.S.C. 1181 et seq. ) is amended by inserting after section 212 the following:\n212A.\nDeclaration of invasion at southern border\n(a)\nAuthority\nThe President may determine and proclaim that an invasion exists at the southern border of the United States for purposes of article IV, section 4 of the Constitution.\n(b)\nSouthern border defined\nIn this section, the term southern border means the international land border between the United States and Mexico.\n(c)\nNotification\nNot later than 7 days after issuing or terminating a proclamation under subsection (a), the President shall transmit notice of such action to the Congress.\n.\n3.\nSuspension of entry during declared invasion\nSection 212(f) of the Immigration and Nationality Act ( 8 U.S.C. 1182(f) ) is amended—\n(1)\nby striking Whenever the President finds and inserting (1) Whenever the President finds ; and\n(2)\nby adding at the end the following:\n(2)\nNotwithstanding any other provision of law, during a period in which the President has proclaimed the existence of an invasion under section 212A, the President shall suspend the entry, including the physical entry, of any alien who unlawfully enters or attempts to enter the United States across the southern border.\n.\n4.\nIneligibility for immigration relief during invasion\nChapter 4 of title II of the Immigration and Nationality Act ( 8 U.S.C. 1151 et seq. ) is amended by inserting after section 208 the following:\n208A.\nIneligibility for relief during declared invasion\n(a)\nIneligibility\nNotwithstanding any other provision of this Act, an alien who unlawfully enters or attempts to enter the United States across the southern border during a period in which an invasion is proclaimed under section 212A shall be ineligible for any relief, protection, or benefit under this Act that would permit the alien to remain in the United States.\n(b)\nCovered relief\nSubsection (a) applies to relief or protection under—\n(1)\nsection 208;\n(2)\nsection 241(b)(3);\n(3)\nsection 212(d)(5); and\n(4)\nany other provision specified by the Secretary of Homeland Security.\n(c)\nNo jurisdiction\nNo court shall have jurisdiction to review any determination, action, or claim arising under this section, except for a claim that the alien is a national of the United States.\n.\n5.\nPublic health and security information requirement\n(a)\nRequirement\nSection 212(a) of the Immigration and Nationality Act ( 8 U.S.C. 1182(a) ) is amended by adding at the end the following:\n(10)\nFailure to provide required information during invasion\nAny alien who, during a period in which an invasion is proclaimed under section 212A, fails prior to entry to provide information sufficient to permit a determination under paragraphs (1), (2), and (3) shall be inadmissible.\n.\n(b)\nConsequence\nAn alien described in section 212(a)(10) shall be subject to immediate removal, repatriation, or transfer.\n6.\nAuthority to repel and remove\n(a)\nIn general\nDuring a period in which an invasion is proclaimed under section 212A, the Secretary of Homeland Security, in coordination with the Secretary of State and the Attorney General, shall take such actions as are necessary to—\n(1)\nrepel the invasion;\n(2)\ndetain, expel, or remove aliens involved in the invasion; and\n(3)\nprevent the further entry of such persons into the United States.\n(b)\nUse of resources\nThe President may direct the use of Federal personnel and assets to carry out subsection (a).\n7.\nTermination\nThe authorities under sections 212A, 212(f)(2), and 208A of the Immigration and Nationality Act shall cease to apply upon a presidential proclamation that the invasion has ended.",
+  "sponsors": [
+    {
+      "name": "Wesley Hunt",
+      "politician_id": "0248c3ba-caea-4421-9be3-ceaa6e0df69e",
+      "role": "prime",
+      "version": "introduced 2026-01-15"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:28:12.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr7105ih.xml",
+      "sha256": "aa61cf04ca02e3ed0a503405b1062bd3ab5e98f2afcae0f015c49227fd597ab8"
+    }
+  }
+}

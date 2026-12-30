@@ -1,0 +1,234 @@
+{
+  "politician_id": "dd01af15-0cf8-4209-b78c-4f7a22603378",
+  "findings": [
+    {
+      "id": "f9c2ddd574b01ee596fb7cd49e7fa8794495f28c1cf124fefe1f860a2130ba9b",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Sherry_Jones_(Nebraska)#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-life believing life begins at conception.",
+      "note": "Candidate survey self-description, Nebraska State Board of Education race.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T04:48:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/979e17d9e5bb10be913f70b6efafb0a38f1ec09d4bbe2696da53d4ff9e824923",
+          "sha256": "979e17d9e5bb10be913f70b6efafb0a38f1ec09d4bbe2696da53d4ff9e824923"
+        }
+      }
+    },
+    {
+      "id": "b42bcdf5b983e4d8129d5bf66781980343a3ef69b29f9c2b5a711fb9f9ddced4",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/64835/race/26045/election/1395",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexual grooming including drag shows, explicit materials in schools and libraries, and other public venues. Strongly Agree",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the statement, then the answer marked, then any comment the person wrote. The words of the statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "270306585b46999c259cc95c5212d7d3f33b4537cbcf48cf8ff0eade3cf047f9",
+      "kind": "own-words",
+      "url": "https://www.newsfromthestates.com/node/233346",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "“Porn doesn’t disappear if you read the whole book,” Jones said.",
+      "note": "Quoted in a Nebraska Examiner report on the state board meeting of March 8, 2024. The report says the proposed rule would define and ban sexually explicit books and materials from school libraries. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "8c35b48bdb16961438431892327c21ac443c2bfe30c54d61f5933614be8fbde3",
+      "kind": "record",
+      "url": "https://www.education.ne.gov/wp-content/uploads/2024/03/Draft-Minutes-March-7-8-2024.pdf",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "instrument_id": "NE-SBE-RULE10-2024",
+      "act": "yea",
+      "motion": "State Board of Education: direct the Commissioner to propose revisions to Rule 10 on the content of library, media, and technology resources",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Nebraska State Board of Education, 2024-03-08: yea (tally 3–5, motion lost). The motion does not say what the revisions would be.",
+      "subjects": [
+        "rules on school library resources"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "minutes on the state education department's own site (education-library-books step 26)",
+        "fetched_at": "2026-12-29T01:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8f698ed6e6c4faa23e6d5ad0f9ec988aaa7a5e5335e6ad5d4a1bd6649a17121e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/64835/race/26045/election/1395",
+      "date": "2026-05-12",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-05-12); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Sherry Jones Nebraska State Board of Education \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://bluevoterguide.org/NE/candidate_Sherry_Jones/348557"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sherry Jones\" Nebraska Nebraska State Board of Education Member asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sherry Jones\" Nebraska Nebraska State Board of Education Member, District 6 guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 5 opened and read, 8 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sherry Jones\" Nebraska State Board of Education Member campaign website issues abortion life reproductive rights; \"Sherry Jones\" Nebraska State Board of Education Member candidate questionnaire voter guide answers abortion exceptions weeks; \"Sherry Jones\" Nebraska State Board of Education Member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 3 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sherry Jones Nebraska State Board of Education Member Nebraska 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 3 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:35:56.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sherry Jones\" Nebraska State Board of Education Member candidate questionnaire library book bans: finished",
+        "5 pages listed, 1 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/64835/race/26045/election/1395 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Sherry Jones of Nebraska Nebraska State Board of Education Member said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Sherry Jones Nebraska Nebraska State Board of Education Member official website issues health care\": finished",
+        "13 pages listed, 12 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:07:34Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -1,6 +1,31 @@
 {
   "politician_id": "350bc307-ab77-4eff-8632-e7fedb11b195",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2d94696c061d7468fb3195bc1c3cb330eee190e59a8315fe451ac82e0401f703",
+      "kind": "own-words",
+      "url": "https://electdemocraticwomen.org/elect-democratic-women-endorses-pia-dandiya-for-floridas-21st-congressional-district/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Congress, I’ll fight to put people first by championing job creation, universal pre-K, reproductive freedom, and accountability for those who put politics ahead of progress,",
+      "note": "Own words or label, as the page prints them.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7ff41438134f0692e8c721acd3e0885c8b6ac07fa391abd10e70e2409d09a4ed",
+          "sha256": "7ff41438134f0692e8c721acd3e0885c8b6ac07fa391abd10e70e2409d09a4ed"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +53,190 @@
       "found": 0,
       "at": "2026-10-30T20:41:57.070Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 10 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Pia Dandiya\" Florida Congress campaign website issues abortion life reproductive rights; \"Pia Dandiya\" Florida Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Pia Dandiya\" Florida Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 21 pages listed, 18 opened and read, 3 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pia Dandiya\" Florida Congress oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Pia Dandiya\" Florida Congress official campaign website issues priorities",
+        "search: \"Pia Dandiya\" Florida Congress candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Pia Dandiya\" Florida Congress \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://piaforcongress.com",
+        "https://www.localcandidates.org/politicians/pia-dandiya/positions",
+        "https://www.localcandidates.org/politicians/pia-dandiya/about",
+        "https://www.wptv.com/news/political/elections-local/florida-district-22-candidates-casey-askar-pia-dandiya-clash-over-affordability",
+        "https://www.wlrn.org/government-politics/2026-08-31/battle-lines-drawn-in-floridas-22nd-congressional-district-race-over-affordable-care-act",
+        "https://floridapolitics.com/archives/740914-floridians-deserve-better-pia-dandiya-launches-campaign-to-flip-brian-masts-seat-in-cd-21",
+        "https://emilyslist.org/candidate/pia-dandiya/",
+        "https://www.ballotready.org/people/pia-dandiya",
+        "https://bluewaterhealthyliving.com/news/national-news/florida/palm-beach-post-voter-guide-for-us-house-district-22-primary/",
+        "https://www.sparkers-soapbox.com/florida-22nd-congressional-district-general-election-2026/",
+        "https://piaforcongress.com/",
+        "https://piaforcongress.com/about",
+        "https://piaforcongress.com/priorities",
+        "https://piaforcongress.com/vote",
+        "https://piaforcongress.com/updates/democratic-candidate-pia-dandiya-lays-out-priorities-in",
+        "https://piaforcongress.com/updates/heavily-altered-house-district-22-has-no-incumbent",
+        "https://piaforcongress.com/updates/pia-dandiya-posts-strongest-cd-22-fundraising-quarter-as",
+        "https://piaforcongress.com/updates",
+        "https://piaforcongress.com/updates/just-plain-wrong-pia-dandiya-blasts-congressional-stock",
+        "https://piaforcongress.com/updates/former-educator-will-face-off-against-republican",
+        "https://piaforcongress.com/updates/u-s-house-district-22-askar-wins-republican-primary-dandiya"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics"
+      ],
+      "found": 0,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.858Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pia Dandiya\" Florida Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.190Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.117Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Pia Dandiya of Florida Congress said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Pia Dandiya Florida Congress official website issues health care\": finished",
+        "23 pages listed, 19 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:01:34Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

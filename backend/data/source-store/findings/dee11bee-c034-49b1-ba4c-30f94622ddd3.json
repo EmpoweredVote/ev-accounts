@@ -1,0 +1,145 @@
+{
+  "politician_id": "dee11bee-c034-49b1-ba4c-30f94622ddd3",
+  "findings": [
+    {
+      "id": "a7a9fd4b7fdeb2d1f8612474c395b339890eb7a465447e91c96295ced0d27b13",
+      "kind": "own-words",
+      "url": "https://www.charmfornewton.org/endorsements",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I am proud that my campaign has been awarded the Moms Demand Action Gun Sense Candidate distinction based on my positions around gun violence prevention. Massachusetts has the lowest rate of gun violence in the country, thanks in large part to our position as a national leader in common-sense gun laws (see rankings). Communities like ours with strong gun laws are safer, and I will do my part to keep ours that way.",
+      "note": "Own campaign site for city council.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T12:22:36Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0d23d4620048eba3678edc8b660f8f0c82a68a30e063838fbb8901b982280a7f",
+          "sha256": "0d23d4620048eba3678edc8b660f8f0c82a68a30e063838fbb8901b982280a7f"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Newton Massachusetts \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brittany Hume Charm\" Newton Massachusetts asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brittany Hume Charm\" Newton Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Brittany Hume Charm\" Newton City Councilor Massachusetts campaign website issues abortion life reproductive rights; \"Brittany Hume Charm\" Newton City Councilor Massachusetts candidate questionnaire voter guide answers abortion exceptions weeks; \"Brittany Hume Charm\" Newton City Councilor Massachusetts abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 11 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Brittany Hume Charm City Councilor City of Newton Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:22:05.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brittany Hume Charm\" Newton Massachusetts oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Brittany Hume Charm\" Newton Massachusetts candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Brittany Hume Charm Newton Massachusetts city councilor candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 9 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:32:47Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

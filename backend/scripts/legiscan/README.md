@@ -17,6 +17,15 @@ nothing), `LEGISCAN_FORCE=1` (ignore the unchanged-hash skip; use after the legi
 roster grows), `LEGISCAN_SESSIONS=current`.
 
 ## Rules
+- 🔴 **Our own data first, always (Chris, 2026-12-17).** LegiScan suspended dataset access three times for repeat
+  downloads; one more after 2026-12-24 revokes it for good.
+  - A dataset comes only through `getDatasetZip` (TS, `src/lib/legiscan/datasetSource.ts`) or
+    `legiscan_counted.dataset()` (Python). Both read the `legiscan-datasets` bucket first and refuse any version in
+    `ops.legiscan_dataset_served` (CA_0753, CA_0754). There is no override.
+  - `getBill`, `getRollCall`, `getSessionPeople` and `getMasterListRaw` are answered from the datasets we hold (the
+    Mac cache, `LEGISCAN_CACHE` or `<workspace>/.planning/research/legiscan-cache/datasets`) before any query; a bill
+    is found through our database. `LEGISCAN_LIVE=1` asks LegiScan anyway, for a change newer than our copy.
+  - The weekly jobs read each session's people from the dataset they hold, not `getSessionPeople`.
 - One LegiScan key only: `LEGISCAN_API_KEY`. Never register a second key or account.
 - Free tier: 10,000 queries a month, about 2 requests a second. The job spaces calls
   0.6 s apart and counts every call in `essentials.legiscan_query_counter`. It stops 100
@@ -38,6 +47,25 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   (`src/lib/legiscan/compactArchive.ts`, migration CA_0573): Storage's project-wide 50 MB upload
   limit refused the US Congress ZIP (≥ 63.5 MiB), which repacks to about 6 MiB. Unpack with
   `zstd -d -c <file> | tar -x`; research's `fetch.py` reads both forms.
+- 🔴 **Sessions that existed only on one Mac are in the same bucket under `mac-copies/`** (2026-12-27): downloaded before
+  the bucket existed, their ZIPs thrown away. `scripts/legiscan/mac_copies.py` packs, checks and unpacks them;
+  `mac-copies.tsv` beside it lists every copy. They are unpacked files packed again, not LegiScan's ZIPs, so `getDatasetZip`
+  and job-health rule (k) never read them; `fetch.py` does, after the originals. The folders on the Mac stay where they are.
+- **The id registry, the name overrides and the journal votes (`openstates/supplements`) are there too** (2026-12-27), under
+  `mac-copies/openstates/`: `cache_copies.py save | check | get`, list in `cache-copies.tsv`. Run `save` again after either file changes.
+  So is each converted Open States session (`session-<ST>-<id>`), as it was on the Mac: a rebuild may differ. After a new conversion:
+  `cache_copies.py save --only session-<ST>`; `restore session-<ST>-<id>` puts one back where the tools read it.
+- 🟢 **Python reads sessions packed, in memory** (2026-12-29, `packed.py`): the paths are the same, no folder is put on the disk, and each pack is compared with the
+  list when it is opened. `BILL_SESSIONS_PACKED=0` turns it off; `BILL_SESSIONS_MEMORY_MB` (300) is the room for unpacked sessions. Another program (`grep`, `ls`) cannot
+  see them; Python stops if it hands one over. TypeScript: `src/lib/legiscan/packedSession.ts`, used by
+  `datasetQuery.ts`. The command line below, `diskHistory.ts` and the scripts that call `sessionPath` or `sessionFolders` still get a real folder; `tidy --go` takes unused ones away again. Tests: `test_packed.py`.
+- 🟢 **To open a session, ask the door, never the folder** (2026-12-27): `npm run session --silent --prefix backend -- session <ST>-<id>`
+  prints its path and brings our stored copy back if it is gone; `sessions <ST>` lists all we hold; `all <ST> --in <topic ds folder>` brings
+  back what that folder names. Exit 3 = STOP: never read it as "no votes", never download instead. Code: `sessions.py`, TypeScript
+  `src/lib/legiscan/sessionDoor.ts`, list `sessions.tsv` (`fetch.py` and `convert.py` fill it: `sessions.py keep <folder>` stores a session, reads it back and lists it, also when it changed). Every
+  reader uses it: Python `sessions.files(<ds>, 'XX', '*', '*', 'bill', '*.json')` (stage5: `_door.files`) in the place of a glob, TypeScript
+  `sessionFolders`; `scripts/lib/billSessionOneDoor.test.ts` fails a script that looks at the folders itself. `rollcalls.gz` names the session of
+  each roll call number; `LEGISCAN_CACHE=none` turns our copy off, and a folder that is not there stops. Tests: `python3 -I scripts/legiscan/test_sessions.py`.
 - 🔴 **A refused save is never retried by downloading again** (that is the repeat download that got
   the key paused). Instead (migration CA_0576, `src/lib/legiscan/archive.ts`): the upload is tried up
   to 3 times for a brief failure (network, 5xx, 429); a ZIP still refused is kept in
@@ -74,3 +102,10 @@ dataset over 45 MiB), and it refuses repeat downloads. Every API call is counted
 - New legislators get old votes only after a `LEGISCAN_FORCE=1` run.
 - Sponsors and committees are written for new bills only; existing bills get status and
   roll-call refreshes.
+
+## Where the copies are since 2026-12-28
+
+The session folders in `sessions.tsv` left the Mac (all but the 13 small partial ones in `winners21/ds21`), each after its stored copy was read back and was equal to the folder. The door
+(`sessions.py`) reads the packed copy (since 2026-12-29), or brings the folder back for the command line and TypeScript. Our bucket holds the packed copies. A second copy of the 280 packed LegiScan files
+(0.35 GB), and since 2026-12-29 of the 430 Open States ones (0.29 GB, folder `openstates`), is on Chris Andrews's Mac in `.planning/research/legiscan-cache/packed-copies`, with a `MANIFEST.tsv` of their sha256.
+A LegiScan session is never downloaded again.

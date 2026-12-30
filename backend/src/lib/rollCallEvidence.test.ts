@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatRollCallLine, houseRollCallIsFor, houseRollCallLineFor, isRollCallXmlUrl, parseRollCallLine, verifyRollCallLine } from './rollCallEvidence.js';
+import { formatRollCallLine, houseRollCallIsFor, houseRollCallTotals, houseRollCallLineFor, isRollCallXmlUrl, parseRollCallLine, verifyRollCallLine } from './rollCallEvidence.js';
 import { lastNameOf } from './researchVerifier.js';
 import { verifyEvidence, type EvidenceRow, type StanceRow } from './researchVerifier.js';
 
@@ -51,6 +51,21 @@ describe('rollCallEvidence', () => {
     const t = 'House roll call 345 (2024), H R 8281, On Passage: Gonzalez, T. (TX) voted No.';
     expect(verifyRollCallLine(t, URL, xml, 'Gonzalez', 'Tony Gonzalez').verdict).toBe('verified');
     expect(verifyRollCallLine(t, URL, xml, 'Gonzalez', 'Vicente Gonzalez').verdict).toBe('name_not_present');
+  });
+  it('matches a roll name with an initial before the first name the member goes by', () => {
+    const xml = XML.replace('</vote-data>', '<recorded-vote> <legislator name-id="F000472" sort-field="Franklin, C. Scott" unaccented-name="Franklin, C. Scott" party="R" state="FL" role="legislator">Franklin, C. Scott</legislator> <vote>Aye</vote> </recorded-vote> </vote-data>');
+    const l = 'House roll call 345 (2024), H R 8281, On Passage: Franklin, C. Scott (FL) voted Aye.';
+    expect(verifyRollCallLine(l, URL, xml, 'Franklin', 'Scott Franklin').verdict).toBe('verified');
+    expect(verifyRollCallLine(l, URL, xml, 'Franklin', 'Lois Franklin').verdict).toBe('name_not_present');
+    expect(verifyRollCallLine(l, URL, xml, 'Franklin', 'Scottie Franklin').verdict).toBe('name_not_present');
+    expect(verifyRollCallLine(l.replace('Aye', 'No'), URL, xml, 'Franklin', 'Scott Franklin').verdict).toBe('snippet_not_found');
+  });
+  it('matches a roll name with the first name and a middle initial', () => {
+    const xml = XML.replace('</vote-data>', '<recorded-vote> <legislator name-id="B001296" sort-field="Boyle, Brendan F." unaccented-name="Boyle, Brendan F." party="D" state="PA" role="legislator">Boyle, Brendan F.</legislator> <vote>No</vote> </recorded-vote> </vote-data>');
+    const l = 'House roll call 345 (2024), H R 8281, On Passage: Boyle, Brendan F. (PA) voted No.';
+    expect(verifyRollCallLine(l, URL, xml, 'Boyle', 'Brendan F. Boyle').verdict).toBe('verified');
+    expect(verifyRollCallLine(l, URL, xml, 'Boyle', 'Brenda Boyle').verdict).toBe('name_not_present');
+    expect(verifyRollCallLine(l.replace('No.', 'Aye.'), URL, xml, 'Boyle', 'Brendan F. Boyle').verdict).toBe('snippet_not_found');
   });
   it('matches a two-word surname the clerk prints whole', () => {
     const xml = XML.replace('</vote-data>', '<recorded-vote> <legislator name-id="L000273" sort-field="Leger Fernandez" unaccented-name="Leger Fernandez" party="D" state="NM" role="legislator">Leger Fernandez</legislator> <vote>No</vote> </recorded-vote> </vote-data>');
@@ -130,5 +145,19 @@ describe('houseRollCallIsFor', () => {
   it('refuses an XML with no bill or no roll number', () => {
     expect(houseRollCallIsFor(XML.replace('<legis-num>H R 8281</legis-num>', ''), 'HR 8281', 345)).toBe(false);
     expect(houseRollCallIsFor(XML.replace('<rollcall-num>345</rollcall-num>', ''), 'HR 8281', 345)).toBe(false);
+  });
+});
+
+describe('houseRollCallTotals', () => {
+  const xml = `<rollcall-vote><vote-metadata><rollcall-num>525</rollcall-num><action-date>11-Sep-2019</action-date><vote-totals>
+    <totals-by-party><party>X</party><yea-total>12</yea-total><nay-total>183</nay-total></totals-by-party>
+    <totals-by-vote><total-stub>Totals</total-stub><yea-total>238</yea-total><nay-total>189</nay-total><present-total>0</present-total></totals-by-vote>
+    </vote-totals></vote-metadata></rollcall-vote>`;
+  it('reads the date and the whole House totals, never one group\'s', () => {
+    expect(houseRollCallTotals(xml)).toEqual({ date: '2019-09-11', yes: 238, no: 189 });
+  });
+  it('is null when the date or the totals are missing', () => {
+    expect(houseRollCallTotals(xml.replace('11-Sep-2019', ''))).toBeNull();
+    expect(houseRollCallTotals(xml.replace(/<totals-by-vote>[\s\S]*<\/totals-by-vote>/, ''))).toBeNull();
   });
 });

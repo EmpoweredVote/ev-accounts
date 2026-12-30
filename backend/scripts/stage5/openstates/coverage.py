@@ -39,7 +39,7 @@ def args():
 
 def rows(d, table):
     p = os.path.join(d, f'{table}.tsv')
-    if not os.path.exists(p): print(f'coverage: NO VERDICT. {p} is missing'); sys.exit(2)
+    if not os.path.exists(p): print(f'coverage: NO VERDICT. {p} is missing. Our private copy may hold it: python3 scripts/legiscan/cache_copies.py restore extracts-<YYYY-MM>-<st>'); sys.exit(2)
     with open(p, newline='') as fh:
         yield from csv.DictReader(fh, delimiter='\t', quoting=csv.QUOTE_NONE)
 

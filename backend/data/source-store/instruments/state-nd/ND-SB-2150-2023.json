@@ -5,7 +5,8 @@
   "urls": [
     "https://ndlegis.gov/assembly/68-2023/regular/bill-actions/ba2150.html",
     "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
-    "https://ndlegis.gov/assembly/68-2023/regular/documents/23-0137-08000.pdf"
+    "https://ndlegis.gov/assembly/68-2023/regular/documents/23-0137-08000.pdf",
+    "https://ndlegis.gov/assembly/68-2023/regular/documents/23-0137-07000.pdf"
   ],
   "version": "enrolled",
   "operative_text": "Sec 1 new ch 12.1: abortion prohibited, penalty: It is a class C felony for a person, other than the pregnant female upon whom the abortion was performed, to perform an abortion.\nSec 1 exceptions: An abortion deemed necessary based on reasonable medical judgment which was intended to prevent the death or a serious health risk to the pregnant female.\nSec 1 exceptions, rape/incest: if the probable gestational age of the unborn child is six weeks or less.\nSec 1 exceptions, assistants: An individual assisting in performing an abortion if the individual was acting within the scope of that individual's regulated profession\nSec 1 definition: serious health risk: not including any psychological or emotional condition.\nSec 1 definition: abortion (non-abortions): Treat a woman for an ectopic pregnancy;\nSec 2 14-02.1-01 purpose: This chapter reaffirms the tradition of the state of North Dakota to protect every human life whether unborn or aged, healthy or sick.\nSec 3 14-02.1-02 definitions: text not quoted (markup)\nSec 4 14-02.1-02.1 printed information: The department of health and human services shall publish in English, and in every other language\nSec 5 abortion report form: The department of health and human services shall prepare an abortion compliance report form\nSec 6 consent/notification: Notification by the attending physician is not required if the minor elects not to allow\nSec 7 parental consent minors: The legislative assembly intends to encourage unmarried pregnant minors to seek the advice\nSec 8 14-02.1-04 limitations: Any physician who performs an abortion without complying with the provisions of this section is guilty of a class A misdemeanor.\nSec 9 14-02.1-07 records: All abortion facilities and hospitals in which abortions are performed shall keep records\nSec 10 43-17-31 physician discipline: The performance of an abortion on a pregnant woman prior to determining if the unborn child\nSec 11 repeal: Sections 12.1-31-12, 14-02.1-04.1, 14-02.1-04.2, 14-02.1-05.1, 14-02.1-05.2, and 14-02.1-05.3 of the North Dakota Century Code are repealed.\nSec 12 emergency: This Act is declared to be an emergency measure.",
@@ -39,6 +40,42 @@
       "name": "Rep. M. Ruby",
       "role": "co",
       "version": "introduced"
+    },
+    {
+      "name": "Janne Myrdal",
+      "politician_id": "070953d8-cc4a-449f-b6e7-7c5861c9f260",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Keith Boehm",
+      "politician_id": "3b1f437f-f5f7-48af-8df2-3aa87306ec55",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Larry Luick",
+      "politician_id": "6dd24c19-e89b-43a3-b487-b642693ef701",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Todd Porter",
+      "politician_id": "e02408d5-94a9-483b-97bc-56841afa3b36",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Karen Rohr",
+      "politician_id": "f980db05-e77d-475f-a16c-eea72fa46113",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Matt Ruby",
+      "politician_id": "d5729332-6e6b-4efc-9ff6-a4e11a18dfe1",
+      "role": "co",
+      "version": "Open States sponsor list"
     }
   ],
   "single_subject": [
@@ -258,11 +295,11 @@
       "kind": "roll-call",
       "yes": 76,
       "no": 14,
-      "body_size": 94,
-      "note": "names from: page text (curl of the official bill-actions page, vote lists printed on page; ND prints absent/excused and not voting as one list); linked voters from dataset roll call 90233068 (https://ndlegis.gov/assembly/68-2023/regular/bill-actions/ba2150.html) by the Stage 5 ID maps",
+      "absent": 4,
+      "note": "Open States bulk data, roll call 90233068",
       "members": [
         {
-          "name": "Karen A. Anderson",
+          "name": "Karen Anderson",
           "politician_id": "1a18451b-496f-4ee8-a2c8-eea839299c6d",
           "vote": "yea"
         },
@@ -292,6 +329,10 @@
           "vote": "yea"
         },
         {
+          "name": "Josh Christy",
+          "vote": "yea"
+        },
+        {
           "name": "Claire Cory",
           "politician_id": "55e0dd09-f493-4ba1-b22a-68ea0f2aab08",
           "vote": "yea"
@@ -299,6 +340,10 @@
         {
           "name": "Jason Dockter",
           "politician_id": "478592de-9cfd-4a7a-9d72-1c1421ff51c9",
+          "vote": "yea"
+        },
+        {
+          "name": "Scott Dyk",
           "vote": "yea"
         },
         {
@@ -322,7 +367,11 @@
           "vote": "yea"
         },
         {
-          "name": "Patrick R. Hatlestad",
+          "name": "Jared Hagert",
+          "vote": "yea"
+        },
+        {
+          "name": "Patrick Hatlestad",
           "politician_id": "86cc5bea-73ac-4a86-9a0e-7206328d61a7",
           "vote": "yea"
         },
@@ -337,12 +386,12 @@
           "vote": "yea"
         },
         {
-          "name": "Matthew Heilman",
+          "name": "Matt Heilman",
           "politician_id": "9358a317-c7da-43a9-8c45-1a4fc66c02ab",
           "vote": "yea"
         },
         {
-          "name": "Pat D. Heinert",
+          "name": "Pat Heinert",
           "politician_id": "3f212c6d-5576-4038-b017-31921c659043",
           "vote": "yea"
         },
@@ -364,6 +413,10 @@
         {
           "name": "Jorin Johnson",
           "politician_id": "1c10f03d-4954-4abc-b82e-423c27a64a19",
+          "vote": "yea"
+        },
+        {
+          "name": "Dennis Johnson",
           "vote": "yea"
         },
         {
@@ -392,7 +445,7 @@
           "vote": "yea"
         },
         {
-          "name": "Lawrence R. Klemin",
+          "name": "Larry Klemin",
           "politician_id": "ecf68fbf-2bff-494b-a119-e05d22dc874e",
           "vote": "yea"
         },
@@ -402,12 +455,16 @@
           "vote": "yea"
         },
         {
+          "name": "Gary Kreidt",
+          "vote": "yea"
+        },
+        {
           "name": "Mike Lefor",
           "politician_id": "09834609-b681-45f1-b1da-5021a7570cdf",
           "vote": "yea"
         },
         {
-          "name": "Donald W. Longmuir",
+          "name": "Donald Longmuir",
           "politician_id": "1974a2aa-134a-435f-9c4b-2be5b6dd7b12",
           "vote": "yea"
         },
@@ -437,7 +494,7 @@
           "vote": "yea"
         },
         {
-          "name": "David Monson",
+          "name": "Dave Monson",
           "politician_id": "488983e4-688a-4fd5-952a-be7ab38ea01d",
           "vote": "yea"
         },
@@ -452,18 +509,26 @@
           "vote": "yea"
         },
         {
-          "name": "Jon O. Nelson",
+          "name": "Jon Nelson",
           "politician_id": "b47086f1-3612-43de-9a22-62392b3cdc6e",
           "vote": "yea"
         },
         {
-          "name": "Anna S. Novak",
+          "name": "Anna Novak",
           "politician_id": "ef3429cd-58f1-4a08-95dc-f54b04970060",
+          "vote": "yea"
+        },
+        {
+          "name": "Emily O'Brien",
           "vote": "yea"
         },
         {
           "name": "SuAnn Olson",
           "politician_id": "317f1edd-43a6-433e-b210-a2f78fa85e1f",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeremy Olson",
           "vote": "yea"
         },
         {
@@ -477,7 +542,11 @@
           "vote": "yea"
         },
         {
-          "name": "Brandy L. Pyle",
+          "name": "Brandon Prichard",
+          "vote": "yea"
+        },
+        {
+          "name": "Brandy Pyle",
           "politician_id": "a50b3764-2df5-43d8-a67c-15bbffc23d69",
           "vote": "yea"
         },
@@ -492,12 +561,12 @@
           "vote": "yea"
         },
         {
-          "name": "Karen M. Rohr",
+          "name": "Karen Rohr",
           "politician_id": "f980db05-e77d-475f-a16c-eea72fa46113",
           "vote": "yea"
         },
         {
-          "name": "Matthew Ruby",
+          "name": "Matt Ruby",
           "politician_id": "d5729332-6e6b-4efc-9ff6-a4e11a18dfe1",
           "vote": "yea"
         },
@@ -527,17 +596,30 @@
           "vote": "yea"
         },
         {
+          "name": "Randy Schobinger",
+          "vote": "yea"
+        },
+        {
+          "name": "Cindy Schreiber-Beck",
+          "vote": "yea"
+        },
+        {
           "name": "Vicky Steiner",
           "politician_id": "fc69d6d7-68fb-46ea-8ea4-726a8fe5580f",
           "vote": "yea"
         },
         {
-          "name": "Gregory Stemen",
+          "name": "Greg Stemen",
           "politician_id": "fe5c7fca-e1c9-4b05-984e-f4b4433589e7",
           "vote": "yea"
         },
         {
-          "name": "Paul J. Thomas",
+          "name": "Michelle Strinden",
+          "politician_id": "ee6be9e8-0441-4be8-a71f-f01f7032bcb0",
+          "vote": "yea"
+        },
+        {
+          "name": "Paul Thomas",
           "politician_id": "5107af8b-ce33-42a8-946d-fcd16135349c",
           "vote": "yea"
         },
@@ -587,6 +669,18 @@
           "vote": "yea"
         },
         {
+          "name": "Josh Boschee",
+          "vote": "nay"
+        },
+        {
+          "name": "Liz Conmy",
+          "vote": "nay"
+        },
+        {
+          "name": "Hamida Dakane",
+          "vote": "nay"
+        },
+        {
           "name": "Jayme Davis",
           "politician_id": "1112a57d-99c7-45cf-8976-45f67f96d1a2",
           "vote": "nay"
@@ -612,13 +706,21 @@
           "vote": "nay"
         },
         {
-          "name": "Zachary Ista",
+          "name": "Zac Ista",
           "politician_id": "d40a4086-a3a8-463c-8fa5-83d0def86d44",
           "vote": "nay"
         },
         {
-          "name": "Eric J. Murphy",
+          "name": "Corey Mock",
+          "vote": "nay"
+        },
+        {
+          "name": "Eric Murphy",
           "politician_id": "d2691890-ddc6-487c-86a9-1b7ddceb2359",
+          "vote": "nay"
+        },
+        {
+          "name": "Shannon Roers Jones",
           "vote": "nay"
         },
         {
@@ -637,6 +739,14 @@
           "vote": "absent"
         },
         {
+          "name": "Larry Bellew",
+          "vote": "absent"
+        },
+        {
+          "name": "Cole Christensen",
+          "vote": "absent"
+        },
+        {
           "name": "Andrew Marschall",
           "politician_id": "cb62dd21-a2f1-4e63-bfd4-aab0ecb8b18c",
           "vote": "absent"
@@ -650,8 +760,8 @@
       "kind": "roll-call",
       "yes": 42,
       "no": 5,
-      "body_size": 47,
-      "note": "names from: page text (curl of the official bill-actions page, vote lists printed on page; ND prints absent/excused and not voting as one list); linked voters from dataset roll call 90233069 (https://ndlegis.gov/assembly/68-2023/regular/bill-actions/ba2150.html) by the Stage 5 ID maps",
+      "absent": 0,
+      "note": "Open States bulk data, roll call 90233069",
       "members": [
         {
           "name": "Michelle Axtman",
@@ -679,7 +789,7 @@
           "vote": "yea"
         },
         {
-          "name": "Randy A. Burckhard",
+          "name": "Randy Burckhard",
           "politician_id": "bdda4ce8-9bf9-41ad-a2fc-6440f05fe31c",
           "vote": "yea"
         },
@@ -689,7 +799,7 @@
           "vote": "yea"
         },
         {
-          "name": "David A. Clemens",
+          "name": "David Clemens",
           "politician_id": "5220cad5-2991-4a73-89cb-68c854d700eb",
           "vote": "yea"
         },
@@ -709,8 +819,12 @@
           "vote": "yea"
         },
         {
-          "name": "Michael Dwyer",
+          "name": "Mike Dwyer",
           "politician_id": "f36f8fa9-11d5-4647-9d85-69c8a113ddcf",
+          "vote": "yea"
+        },
+        {
+          "name": "Jay Elkin",
           "vote": "yea"
         },
         {
@@ -719,8 +833,16 @@
           "vote": "yea"
         },
         {
+          "name": "Judy Estenson",
+          "vote": "yea"
+        },
+        {
           "name": "David Hogue",
           "politician_id": "428c61e6-9b2f-4cfb-af39-a4060c1f13f1",
+          "vote": "yea"
+        },
+        {
+          "name": "Jordan Kannianen",
           "vote": "yea"
         },
         {
@@ -734,12 +856,20 @@
           "vote": "yea"
         },
         {
+          "name": "Curt Kreun",
+          "vote": "yea"
+        },
+        {
+          "name": "Doug Larsen",
+          "vote": "yea"
+        },
+        {
           "name": "Diane Larson",
           "politician_id": "ad6ab7cf-a53c-4fb8-8fa9-f52e449bc318",
           "vote": "yea"
         },
         {
-          "name": "Randy D. Lemm",
+          "name": "Randy Lemm",
           "politician_id": "78d0c120-523e-4da7-ae27-044914283464",
           "vote": "yea"
         },
@@ -749,7 +879,7 @@
           "vote": "yea"
         },
         {
-          "name": "Jeffery J. Magrum",
+          "name": "Jeff Magrum",
           "politician_id": "507424fa-e790-4f7e-8149-44e04a2f0496",
           "vote": "yea"
         },
@@ -784,12 +914,20 @@
           "vote": "yea"
         },
         {
+          "name": "Jim Roers",
+          "vote": "yea"
+        },
+        {
           "name": "Dean Rummel",
           "politician_id": "3a549914-7d6c-4752-90af-cebbf05fe459",
           "vote": "yea"
         },
         {
-          "name": "Donald Schaible",
+          "name": "David Rust",
+          "vote": "yea"
+        },
+        {
+          "name": "Don Schaible",
           "politician_id": "d464ccad-ef49-4c08-8ae6-e15fc49a80d7",
           "vote": "yea"
         },
@@ -799,17 +937,21 @@
           "vote": "yea"
         },
         {
-          "name": "Ronald Sorvaag",
+          "name": "Ron Sorvaag",
           "politician_id": "bb95ddd0-16c5-4d92-b821-9cced7b4a835",
           "vote": "yea"
         },
         {
-          "name": "Terry M. Wanzek",
+          "name": "Shawn Vedaa",
+          "vote": "yea"
+        },
+        {
+          "name": "Terry Wanzek",
           "politician_id": "cf367c3d-f926-4354-8534-94f15f74f0fb",
           "vote": "yea"
         },
         {
-          "name": "Mark F. Weber",
+          "name": "Mark Weber",
           "politician_id": "9edca973-ef71-4f2c-a919-9c2a28dcd6ee",
           "vote": "yea"
         },
@@ -834,16 +976,24 @@
           "vote": "nay"
         },
         {
+          "name": "Karen Krebsbach",
+          "vote": "nay"
+        },
+        {
           "name": "Judy Lee",
           "politician_id": "d6c31d37-8da8-45f7-adcd-89be2d60f346",
+          "vote": "nay"
+        },
+        {
+          "name": "Merrill Piepkorn",
           "vote": "nay"
         }
       ]
     }
   ],
   "provenance": {
-    "fetched_by": "collector-D.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

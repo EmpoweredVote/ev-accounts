@@ -72,7 +72,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:06:59.727Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0552a3e64166be52076ae5dd8eb25df1e5a1263423a6e638f00f7d3676c7c308",
+          "sha256": "0552a3e64166be52076ae5dd8eb25df1e5a1263423a6e638f00f7d3676c7c308"
+        }
       }
     },
     {
@@ -94,7 +98,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:06:59.727Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0552a3e64166be52076ae5dd8eb25df1e5a1263423a6e638f00f7d3676c7c308",
+          "sha256": "0552a3e64166be52076ae5dd8eb25df1e5a1263423a6e638f00f7d3676c7c308"
+        }
       }
     },
     {
@@ -377,6 +385,829 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "87036f240c739d51fe696635d60960ac82dc223e36446eb31b7c755508aad045",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/26",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-26-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-05",
+      "note": "co sponsor of US-HR-26-2025 (cosponsor 2025-02-05): HR 26 (119th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-26-2025.introduced.txt",
+          "sha256": "c7075b6e386282e6c3d20480652aa8b516865e2a23368c36f63b49cbcf4ce96f"
+        }
+      }
+    },
+    {
+      "id": "c5457c96ffd6da69b36a8b5bef2339d5b781b8200cb35a7a925a4a9aaa99467a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/280",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-280-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-08",
+      "note": "co sponsor of US-HR-280-2025 (cosponsor 2025-09-08): HR 280 (119th Congress): COAL Act of 2025.",
+      "subjects": [
+        "Requires Interior to finish steps for and grant pending federal coal lease applications",
+        "Requires remaining approvals so mining can start on coal leases already awarded",
+        "Cancels the order tied to the federal coal leasing program review"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-280-2025.introduced.txt",
+          "sha256": "e5c914e135a08a5df3ddc79835e75a2ee2d05d60fda8e8fb0e778fcff3de5c3f"
+        }
+      }
+    },
+    {
+      "id": "448ff597da65703af91ba02f12d35f27e5c2b12a7f2a61e5fc16714f0966a3cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2556",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2556-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-25",
+      "note": "co sponsor of US-HR-2556-2025 (cosponsor 2025-06-25): HR 2556 (119th Congress): CORE Act of 2025.",
+      "subjects": [
+        "Requires studies of offshore oil and gas resources, with recommendations to maximize joint production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2556-2025.introduced.txt",
+          "sha256": "dfac1de1c2609ddf2e22779443e0c24e87458f22141888cf4e80b90ce781d6cf"
+        }
+      }
+    },
+    {
+      "id": "13fe6f6f21b5ee76e15a86d83df33939e017869a3b3cf327c6eb916dba6ca155",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4068",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4068-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-08",
+      "note": "co sponsor of US-HR-4068-2025 (cosponsor 2025-09-08): HR 4068 (119th Congress): Streamlining NEPA for Coal Act.",
+      "subjects": [
+        "has Interior identify environmental review shortcuts that could increase coal production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:39.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4068-2025.introduced.txt",
+          "sha256": "5d0590068df54ea439880a8ffa15180904a4a2db298d9b2521a515f987cd6ff0"
+        }
+      }
+    },
+    {
+      "id": "6a26a181962963b6f89d83207d2536b6970c64175e7bf4895bc5a67005397cc8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/124",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-124-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-09-18",
+      "note": "prime sponsor of US-HJRES-124-2025 (introduced 2025-09-18): HJRES 124 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"National Petroleum Reserve in Alaska Integrated Activity Plan Record of Decision\".",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:45:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-124-2025.introduced.txt",
+          "sha256": "27ef30649879128d4b0abc104efcb938ec3d4b0672fb683a2c849f56f554a3fe"
+        }
+      }
+    },
+    {
+      "id": "712555108151d6ac5f6a12284a1418f30b0e0acdee10c1cf915402042d5df52f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-10-10",
+      "note": "prime sponsor of US-HJRES-131-2025 (introduced 2025-10-10): HJRES 131 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "913996f088301c566f10bd33c21702d18b19451eec5cb30b3eeafdf285fd2899",
+      "kind": "own-words",
+      "url": "https://begich.house.gov/media/press-releases/congressman-begich-statement-laken-riley-act-1",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "Today, I proudly voted in favor of the Laken Riley Act, legislation that unwinds years of failed immigration policies.  Laken and many others have paid the ultimate price for these failures. Our vote today gives law enforcement the tools needed to apprehend and detain illegal immigrants who have proven to be a danger to our communities.",
+      "note": "Statement in his name on voting for the Laken Riley Act; about detaining and apprehending illegal immigrants, not about asylum terms.",
+      "subjects": [
+        "detention of illegal immigrants",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:23.110Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "405467a32010188ace182b1c27b06c1fb88501e07e0677776ab2e20b4b7e613d",
+      "kind": "own-words",
+      "url": "https://begich.house.gov/media/press-releases/congressman-begich-votes-restore-dhs-funding-and-support-homeland-security",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "Congress must prioritize the safety and security of the American people, and this legislation restores critical funding and ensures DHS can carry out its mission without disruption.",
+      "note": "His quote on voting for H.R. 8029, the Pay Our Homeland Defenders Act; the release's background says the bill supports staffing and detention capacity for immigration enforcement. Nothing on asylum terms.",
+      "subjects": [
+        "border security funding",
+        "detention capacity"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:23.110Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8d2b701660b3ee14263d262cde0589c4e7ec0b51161ea09fc0cb976d8072d0bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025-01-09",
+      "date_precision": "day",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "note": "Cosponsor of H.R. 273, Return Excessive Migrants and Asylees to International Neighbors in Mexico Act of 2025, which concerns making asylum seekers wait in Mexico. Already on file; named in the introduced text's sponsor list.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:23.110Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f69be0f3b1d5fe1cf1f4bd6922d15e2f790a3fd73f0f4ac0ec6e69cd56b55dcb",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2026/roll214",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-2-2026",
+      "act": "yea",
+      "motion": "On Passage, S. 2, Secure America Act",
+      "note": "Voted Aye on passage of the Secure America Act (214-212), a bill funding ICE and CBP; an asylum-limiting bill was discussed around it but was not part of this vote.",
+      "subjects": [
+        "border security funding",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:23.110Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6865d4361e04a3ba0ea31bede0c9d315c7794b650ee8085b188f8ab170109faa",
+      "kind": "record",
+      "url": "https://begich.house.gov/media/press-releases/congressman-begich-statement-laken-riley-act-1",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Laken Riley Act, passage vote",
+      "note": "His release says he voted in favor of the Laken Riley Act, which provides for detaining certain illegal immigrants and gives states standing to sue over immigration enforcement.",
+      "subjects": [
+        "detention of illegal immigrants",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:23.110Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "96785aa2797fa25cb6f8f2dc9cbf8701962ca51d416a6c11558369c0cb17a68f",
+      "kind": "record",
+      "url": "https://begich.house.gov/media/press-releases/congressman-begich-votes-restore-dhs-funding-and-support-homeland-security",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8029-2026",
+      "act": "yea",
+      "note": "Voted for H.R. 8029, Pay Our Homeland Defenders Act, $64.4 billion for DHS including immigration enforcement staffing and detention capacity.",
+      "subjects": [
+        "border security funding",
+        "detention capacity"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:23.110Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d229d64b7af5cb7fc2e17394cfe467350cc0e6cbb9b86d614a2b8389a0ea2d9e",
+      "kind": "own-words",
+      "url": "https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "passage": "It’s clear that we have a crisis of confidence in our election system and there needs to be more transparency",
+      "note": "Same 2022 candidate answer as quoted on Dermot Cole's blog (a writer's site).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/97aa7a488bf3df4bfd82acfe7e197d65ed0c9443d75d2f5c92c0624ae64e8b86",
+          "sha256": "97aa7a488bf3df4bfd82acfe7e197d65ed0c9443d75d2f5c92c0624ae64e8b86"
+        }
+      }
+    },
+    {
+      "id": "4de29b13df86655de51f76fd75e6cfb8a1b96a425bb1c6ec4c44e401e8181d92",
+      "kind": "own-words",
+      "url": "https://www.juneauempire.com/news/debate-peltola-declines-to-endorse-harris-begich-questions-2020-election-legitimacy",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "“He was elected president. The techniques that were used in order to get him elected, I don’t think they’re legitimate,” Begich said.",
+      "note": "Begich in a televised debate on whether Biden legitimately won. Juneau Empire (Alaska Beacon copy) report. He also cited last-minute election changes under the COVID emergency.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d538de2b944a9d984bdebd5c8ea322f9b7ffd29bf1306a326e347ec3c6cb830a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4676",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4676-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-03",
+      "note": "co sponsor of US-HR-4676-2025 (cosponsor 2025-09-03): HR 4676 (119th Congress): Modern Firearm Safety Act.",
+      "subjects": [
+        "end of state handgun safety-feature and cartridge-marking rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4676-2025.introduced.txt",
+          "sha256": "274c45dfafa291e99ac0b8956c9e01261f7e10c4539f601e9bdd78b7c06e2460"
+        }
+      }
+    },
+    {
+      "id": "ccfad56cfb3e6daa15a3d5361f19baa6f0be562be8a63b807bf80c24a59bbfcb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-24",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-09-24): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a41d5473557c6843c7516a9fb57e62c1aab945d367f5a97ecd73d86c8353b3a5",
+      "kind": "own-words",
+      "url": "https://akvoter.com/wp-content/uploads/2024/08/US-House-Survey-Responses-with-Comments.pdf",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "AGREE Would you support establishing a federal prohibition on abortion after the point at which the baby can feel pain (approximately between 12 and 15 weeks)?",
+      "note": "Own answer to the candidate survey of Alaska Family Action, filled in on 2024-07-16 from the address of the campaign, as a candidate for the U.S. House. First the printed question, then the answer.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/786b16146e7e73c4c09bc655c4ff0f126a03233fd1b7256242fd6dfe053b0990",
+          "sha256": "786b16146e7e73c4c09bc655c4ff0f126a03233fd1b7256242fd6dfe053b0990"
+        }
+      }
+    },
+    {
+      "id": "77d4e4c4275fa7842150f3ac23995131e1437a2086c19cbdc3ddde18046e8988",
+      "kind": "own-words",
+      "url": "https://alaskabeacon.com/2024/09/11/in-alaskas-u-s-house-race-begich-supports-nationwide-abortion-limit-peltola-and-howe-oppose/",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "passage": "While I strongly support efforts that defend the rights of those not yet born, the courts have made it clear, abortion is a state issue and not an issue for the federal government to decide.",
+      "note": "A statement emailed to a newspaper by the campaign, September 2024.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 32 (originals on open sites)",
+        "fetched_at": "2026-12-27T04:10:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e7b0ecee76fe9319588085fb8a10733a67540e6d94db6e48bc35a81a2c929ea5",
+          "sha256": "e7b0ecee76fe9319588085fb8a10733a67540e6d94db6e48bc35a81a2c929ea5"
+        }
+      }
+    },
+    {
+      "id": "872594ec8a5726f31f1aec8d2706923a4d5c5bebdd0389cc99d22a1a9d283b59",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/economy/energy/2025-08-27/the-time-is-now-rep-begich-tells-alaskas-oil-and-gas-industry",
+      "date": "2025-08-27",
+      "date_precision": "day",
+      "passage": "So let's keep drilling. Let's keep building. Let's keep investing.",
+      "note": "Spoken at the Alaska Oil and Gas Association conference, reported by Alaska Public Media, as Representative.",
+      "subjects": [
+        "drilling",
+        "Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5120c864b20c7332ec8ac61fad85793022fdce649a884ee181e26e2c4e6edc8b",
+          "sha256": "5120c864b20c7332ec8ac61fad85793022fdce649a884ee181e26e2c4e6edc8b"
+        }
+      }
+    },
+    {
+      "id": "831c11a2c85fbcb16f71d4e4279a93c0641a5cb35746b051256c23506118da49",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/economy/energy/2025-08-27/the-time-is-now-rep-begich-tells-alaskas-oil-and-gas-industry",
+      "date": "2025-08-27",
+      "date_precision": "day",
+      "passage": "Bid high. Bid often. We want that developed.",
+      "note": "Spoken to oil and gas industry leaders at the Alaska Oil and Gas Association conference about ANWR, Cook Inlet and NPR-A lease sales.",
+      "subjects": [
+        "lease sales",
+        "Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5120c864b20c7332ec8ac61fad85793022fdce649a884ee181e26e2c4e6edc8b",
+          "sha256": "5120c864b20c7332ec8ac61fad85793022fdce649a884ee181e26e2c4e6edc8b"
+        }
+      }
+    },
+    {
+      "id": "ce8d6e7e21c283507e2829b578e94e03045c5b90d88e38b1efb7ad627af7640d",
+      "kind": "own-words",
+      "url": "https://begich.house.gov/media/press-releases/congressman-nick-begich-applauds-house-passage-alaska-resource-measures",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "H.J. Res. 131 and S.J. Res. 80 are crucial steps toward restoring America’s energy security and unlock Alaska’s resources for the benefit of the American people.",
+      "note": "Begich House press release on resolutions reversing limits on the 1002 Area and NPR-A, as Representative.",
+      "subjects": [
+        "ANWR",
+        "NPR-A"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/902c7da3aee85b6160f3abfe4efc0aacdea222c5f8d70c594394f2c5a1901f6e",
+          "sha256": "902c7da3aee85b6160f3abfe4efc0aacdea222c5f8d70c594394f2c5a1901f6e"
+        }
+      }
+    },
+    {
+      "id": "537779ec61f6419d3518914f48d1728a62f05d4a890275d07fd1db424a5e014b",
+      "kind": "own-words",
+      "url": "https://begich.house.gov/media/press-releases/congressman-nick-begich-applauds-house-passage-alaska-resource-measures",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "By reversing these harmful Biden-era restrictions, we are unleashing American energy dominance and ensuring that our nation has the reliable, affordable energy it needs to power homes, our communities, and a growing economy.",
+      "note": "Begich House press release on resolutions reversing limits on North Slope oil and gas development, as Representative.",
+      "subjects": [
+        "North Slope",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/902c7da3aee85b6160f3abfe4efc0aacdea222c5f8d70c594394f2c5a1901f6e",
+          "sha256": "902c7da3aee85b6160f3abfe4efc0aacdea222c5f8d70c594394f2c5a1901f6e"
+        }
+      }
+    },
+    {
+      "id": "34e6167673ce8b473eb5574dc94a4f5315ee6d0869478314371eb3802da1b94d",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/2022-07-07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "passage": "Unfortunately, Biden is the President. It's clear that we have a crisis of confidence in our election system and there needs to be more transparency.",
+      "note": "Begich's whole written answer to Alaska Public Media's candidate question whether Biden won the 2020 election fair and square. Other candidates' answers stand above and below it.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "quote-speaker-check step 3",
+        "fetched_at": "2026-12-28T19:22:41.736Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/823dba6871e2447ceb96a3366c755499bd9f76c07b0fd833804f59c2283deda6",
+          "sha256": "823dba6871e2447ceb96a3366c755499bd9f76c07b0fd833804f59c2283deda6"
+        }
+      }
+    },
+    {
+      "id": "d637236dda02259cc1b046248a0f70b74acff29eb420f4663b720517f97f9247",
+      "kind": "own-words",
+      "url": "https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "“The election was adjudicated through a constitutional process, and we have the result that we have,” Begich said",
+      "note": "Cole's page quotes an Associated Press report from the start of Begich's campaign (Oct 2021), when Begich was asked about Trump's claims. The AP original was not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "quote-speaker-check step 3",
+        "fetched_at": "2026-12-28T19:22:41.736Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/97aa7a488bf3df4bfd82acfe7e197d65ed0c9443d75d2f5c92c0624ae64e8b86",
+          "sha256": "97aa7a488bf3df4bfd82acfe7e197d65ed0c9443d75d2f5c92c0624ae64e8b86"
+        }
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -409,6 +1240,154 @@
       "found": 3,
       "at": "2026-10-22T22:06:59.727Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "border bill",
+        "immigration enforcement",
+        "detention and removal",
+        "border security funding"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Nicholas Begich\" asylum: returned a freshman profile page, Ballotpedia and Russian-asylum stories not about him; the profile's asylum line could not be confirmed from the page's own text, so not saved",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing on him",
+        "search 3 Title 42 border: nothing on him",
+        "search 4 border bill asylum 2024: nothing on him (he was not yet in Congress)",
+        "search 5 immigration issues border: mostly other people with the same surname; a House press list led to his releases",
+        "search 6 site:begich.house.gov asylum border: no pages from his site returned; his press releases were found through a separate search and read directly",
+        "official House site: read press releases on the Laken Riley Act and H.R. 8029; the issues/immigration page returned 404; nothing on asylum terms",
+        "House Clerk roll call 214 (xml): read",
+        "bill text US-HR-273-2025 from the saved store: read; he is a listed cosponsor",
+        "Ballotpedia: fetch returned no usable text, not reviewed: https://ballotpedia.org/Nick_Begich",
+        "congress.gov: not opened; sponsorship taken from the bill text's sponsor list",
+        "not reviewed: https://meetthefreshmen.marathonstrategies.com/meet-the-freshmen/816/nick-begich/ (asylum claim could not be verified from page text)"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:29:23.110Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nicholas Begich \"2020 election\" Biden won OR stolen OR fraud",
+        "blocked: https://alaskabeacon.com/2024/10/10/peltola-declines-to-endorse-harris-begich-questions-2020-election-legitimacy/ (403)",
+        "opened: https://www.juneauempire.com/news/debate-peltola-declines-to-endorse-harris-begich-questions-2020-election-legitimacy",
+        "opened: https://alaskapublic.org/news/2022-07-07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+        "opened: https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+        "no January 2021 statement sought (not in Congress then); only the first search group run for him"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nicholas Begich\" Alaska Congress campaign website issues abortion life reproductive rights; \"Nicholas Begich\" Alaska Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Nicholas Begich\" Alaska Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 2 opened, 13 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Nicholas Begich\" Alaska Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nicholas Begich\" Alaska Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "a54c4d9047ee4bc6b61c5339d141e0ade1ec2ef2362b3846620d8f430b95001c",
+        "kind": "own-words",
+        "url": "https://alaskapublic.org/news/2022-07-07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+        "date": "2022-07-07",
+        "date_precision": "day",
+        "passage": "We need more information from various investigations of the voting processes used in that election.”Nick Begich III (R): “Unfortunately, Biden is the President.",
+        "note": "Begich's written answer to Alaska Public Media's candidate question whether Biden won 2020 fair and square. He added a 'crisis of confidence' and a call for more transparency. Only says Biden is president.",
+        "subjects": [
+          "the result of the 2020 presidential election"
+        ],
+        "topic_keys": [
+          "2020-election"
+        ],
+        "provenance": {
+          "fetched_by": "claude-sonnet-search",
+          "fetched_at": "2026-12-22T23:50:45.207Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/823dba6871e2447ceb96a3366c755499bd9f76c07b0fd833804f59c2283deda6",
+            "sha256": "823dba6871e2447ceb96a3366c755499bd9f76c07b0fd833804f59c2283deda6"
+          }
+        }
+      },
+      "reason": "The passage opened with the end of Sarah Palin's answer, printed just above. This person's own answer is filed again by itself.",
+      "at": "2026-12-28T19:22:41.736Z"
+    },
+    {
+      "finding": {
+        "id": "4a82975218bb85af47ae6aec8e79658c8976c870ba31774dfb65e9cf744cfe52",
+        "kind": "own-words",
+        "url": "https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+        "date": "2021-10",
+        "date_precision": "month",
+        "passage": "Last October, according to the Associated Press, Begich refused to say whether he believes Trump’s lies.“The election was adjudicated through a constitutional process, and we have the result that we have,” Begich said at the start of his campaign.Eight months later, Begich remains unable to answer the simple question with a direct reply.",
+        "note": "Cole's page quotes an Associated Press report from the start of Begich's campaign (Oct 2021). The AP original was not opened.",
+        "subjects": [
+          "the result of the 2020 presidential election"
+        ],
+        "topic_keys": [
+          "2020-election"
+        ],
+        "provenance": {
+          "fetched_by": "claude-sonnet-search",
+          "fetched_at": "2026-12-22T23:50:45.207Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/97aa7a488bf3df4bfd82acfe7e197d65ed0c9443d75d2f5c92c0624ae64e8b86",
+            "sha256": "97aa7a488bf3df4bfd82acfe7e197d65ed0c9443d75d2f5c92c0624ae64e8b86"
+          }
+        }
+      },
+      "reason": "The passage held the sentences of the writer of the page before and after the quote. The quoted words are filed again by themselves.",
+      "at": "2026-12-28T19:22:41.736Z"
     }
   ]
 }

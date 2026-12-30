@@ -1,0 +1,202 @@
+{
+  "id": "FL-H-1047-2014",
+  "scope": "state:fl",
+  "title": "HB 1047 (2014): Termination of pregnancies, limit at viability",
+  "urls": [
+    "https://www.flsenate.gov/Session/Bill/2014/1047",
+    "https://www.flsenate.gov/Session/Bill/2014/1047/BillText/er/PDF"
+  ],
+  "version": "enrolled",
+  "operative_text": "No termination of pregnancy shall be performed on any human being if the physician determines that, in reasonable medical judgment, the fetus has achieved viability, unless: (a) Two physicians certify in writing that, in reasonable medical judgment, the termination of the pregnancy is necessary to save the pregnant woman's life or avert a serious risk of substantial and irreversible physical impairment of a major bodily function of the pregnant woman",
+  "sponsors": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2014-04-25",
+      "body": "FL Senate",
+      "motion": "final passage",
+      "kind": "roll-call",
+      "yes": 24,
+      "no": 15,
+      "absent": 0,
+      "url": "https://www.flsenate.gov/Session/Bill/2014/1047/Vote/SenateVote_h1047c1020.PDF",
+      "note": "Names as the official page prints them; politician_id is set only for people placed from this vote.",
+      "members": [
+        {
+          "name": "Abruzzo",
+          "vote": "nay"
+        },
+        {
+          "name": "Galvano",
+          "vote": "yea"
+        },
+        {
+          "name": "Richter",
+          "vote": "yea"
+        },
+        {
+          "name": "Altman",
+          "vote": "yea"
+        },
+        {
+          "name": "Garcia",
+          "vote": "yea",
+          "politician_id": "385f0162-a7ac-445a-9522-abe0491b65dd"
+        },
+        {
+          "name": "Ring",
+          "vote": "nay"
+        },
+        {
+          "name": "Bean",
+          "vote": "yea"
+        },
+        {
+          "name": "Gardiner",
+          "vote": "yea"
+        },
+        {
+          "name": "Sachs",
+          "vote": "nay"
+        },
+        {
+          "name": "Benacquisto",
+          "vote": "yea"
+        },
+        {
+          "name": "Gibson",
+          "vote": "nay"
+        },
+        {
+          "name": "Simmons",
+          "vote": "yea"
+        },
+        {
+          "name": "Bradley",
+          "vote": "yea"
+        },
+        {
+          "name": "Grimsley",
+          "vote": "yea"
+        },
+        {
+          "name": "Simpson",
+          "vote": "yea"
+        },
+        {
+          "name": "Brandes",
+          "vote": "yea"
+        },
+        {
+          "name": "Hays",
+          "vote": "yea"
+        },
+        {
+          "name": "Smith",
+          "vote": "nay"
+        },
+        {
+          "name": "Braynon",
+          "vote": "nay"
+        },
+        {
+          "name": "Hukill",
+          "vote": "yea"
+        },
+        {
+          "name": "Sobel",
+          "vote": "nay"
+        },
+        {
+          "name": "Bullard",
+          "vote": "nay"
+        },
+        {
+          "name": "Joyner",
+          "vote": "nay"
+        },
+        {
+          "name": "Soto",
+          "vote": "nay"
+        },
+        {
+          "name": "Clemens",
+          "vote": "nay"
+        },
+        {
+          "name": "Latvala",
+          "vote": "yea"
+        },
+        {
+          "name": "Stargel",
+          "vote": "yea"
+        },
+        {
+          "name": "Dean",
+          "vote": "yea"
+        },
+        {
+          "name": "Lee",
+          "vote": "yea"
+        },
+        {
+          "name": "Thompson",
+          "vote": "nay"
+        },
+        {
+          "name": "Detert",
+          "vote": "nay"
+        },
+        {
+          "name": "Legg",
+          "vote": "yea"
+        },
+        {
+          "name": "Thrasher",
+          "vote": "yea"
+        },
+        {
+          "name": "Diaz de la Portilla",
+          "vote": "yea"
+        },
+        {
+          "name": "Margolis",
+          "vote": "nay"
+        },
+        {
+          "name": "Evers",
+          "vote": "yea"
+        },
+        {
+          "name": "Montford",
+          "vote": "nay"
+        },
+        {
+          "name": "Flores",
+          "vote": "yea"
+        },
+        {
+          "name": "Negron",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "abortion Stage 5 step 25 (older state laws, official pages)",
+    "fetched_at": "2026-12-26T23:55:00Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": "src/fl1047.pdf",
+      "sha256": "b861a1eaf148e6b7a8861412e05997739d08d5e26a441b94f2d85de38799e7b4"
+    }
+  }
+}

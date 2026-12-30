@@ -1,0 +1,74 @@
+{
+  "id": "US-HR-1830-2023",
+  "scope": "federal",
+  "title": "HR 1830 (118th Congress): Closing the Loophole on Interstate Firearm Sales Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/1830",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr1830ih/xml/BILLS-118hr1830ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To prohibit a Federal firearms licensee from transferring a long gun to a person who the licensee knows or has reasonable cause to believe does not reside in (or if the person is a corporation or other business entity, does not maintain a place of business in) the State in which the licensee’s place of business is located.\n2. Extension to long guns of ban on licensee transfer of firearm to out-of-State person Section 922(b)(3) of title 18, United States Code, is amended by striking (A) and all that follows through (B).",
+  "sponsors": [
+    {
+      "name": "Jason Crow",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "141a93cb-773a-416e-bb60-05334bd08852"
+    },
+    {
+      "name": "Jamie Raskin",
+      "role": "co",
+      "version": "cosponsor 2023-03-28",
+      "politician_id": "731c674f-8f44-4df3-8b04-3b70be39a1bd"
+    },
+    {
+      "name": "Eleanor Holmes Norton",
+      "role": "co",
+      "version": "cosponsor 2023-03-28",
+      "politician_id": "4dbc8de1-9984-42a5-b2aa-5445bf0619b9"
+    },
+    {
+      "name": "Joe Neguse",
+      "role": "co",
+      "version": "cosponsor 2023-03-28",
+      "politician_id": "2c71d91b-7ad8-4984-b9a6-81587c41ea0d"
+    },
+    {
+      "name": "Rashida Tlaib",
+      "role": "co",
+      "version": "cosponsor 2023-03-28",
+      "politician_id": "aa1d94a3-6336-405d-89da-c43146cf0421"
+    },
+    {
+      "name": "Diana DeGette",
+      "role": "co",
+      "version": "cosponsor 2023-04-17",
+      "politician_id": "610bb358-bae9-4ce8-beaf-a33a27d5ba49"
+    },
+    {
+      "name": "Daniel S. Goldman",
+      "role": "co",
+      "version": "cosponsor 2023-08-08",
+      "politician_id": "c7f357ce-2fa0-4760-921b-905ff6a63944"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-1830-2023.introduced.txt",
+      "sha256": "ed97505a0d29a18f2781c8c5db6125a81a109f1b5ae144a347bc0d5584fbb672"
+    }
+  }
+}

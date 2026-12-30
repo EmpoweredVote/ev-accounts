@@ -1,0 +1,286 @@
+{
+  "politician_id": "0f129b47-3ef0-405f-89c4-70b3c697b079",
+  "findings": [
+    {
+      "id": "6c18cd52fbc098d421357c4718040d6798bb55014355d8c23ba8e6248b884f19",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Helena_Foulkes",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "protect a woman’s right to choose",
+      "note": "Own answer as a candidate for governor of Rhode Island in 2022 to a survey of Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b2251ebcd30eb24d5586495a8423caffb2754e67ab280b6b78bf4831641cb040",
+          "sha256": "b2251ebcd30eb24d5586495a8423caffb2754e67ab280b6b78bf4831641cb040"
+        }
+      }
+    },
+    {
+      "id": "155182bcdb23a77f154495992bdc2e1934ae01f61720adef0e2064d1b6523dc1",
+      "kind": "own-words",
+      "url": "https://steveahlquist.substack.com/p/governor-elect-foulkes-names-leadership",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "passage": "And providing compassionate services to our neighbors in need, including a real solution to homelessness, hunger, and the economic instability that too many families face.",
+      "note": "Press conference as governor-elect, from the transcript, on the work of the transition committee.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.128Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d39198f74d108ddd09ca7e71f45e69e9fe17168897975947a75c3ca3c027045",
+      "kind": "own-words",
+      "url": "https://steveahlquist.substack.com/p/governor-elect-foulkes-names-leadership",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "passage": "In particular, I’m thinking about whether we have enough warming shelters and whether we can lean on the faith-based community to do more there.",
+      "note": "Press conference as governor-elect, from the transcript, on the first step on homelessness.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.128Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f03133c2640a5cabcea014eeb1f1de5fbfd8e35123396da6bbc6afd01acb940e",
+      "kind": "own-words",
+      "url": "https://steveahlquist.substack.com/p/governor-elect-foulkes-names-leadership",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "passage": "Operation NOD is a fantastic organization. I love the work that they’re doing, and it’s something we’ll incorporate into our thinking.",
+      "note": "Press conference as governor-elect, from the transcript, on a program that opens churches on cold nights.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.128Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "425dea5315b1b171393ad153804930ef4b58446474909c6b60f70dca516d192d",
+      "kind": "own-words",
+      "url": "https://steveahlquist.substack.com/p/governor-elect-foulkes-names-leadership",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "passage": "It’s a leadership issue of bringing people together. Right now, many nonprofits feel they’re competing with each other, and they would like to come together to identify what each does, set collective goals, and agree on each role.",
+      "note": "Press conference as governor-elect, from the transcript, on whether homelessness is a question of money.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.128Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Helena Foulkes\" Rhode Island Governor guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 17 pages listed, 7 opened and read, 10 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Helena Foulkes\" Rhode Island candidate for governor abortion position ban weeks exceptions Roe viability: finished; 4 pages listed, 1 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 5 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Helena Foulkes\" Rhode Island Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Helena Foulkes\" Rhode Island Governor official campaign website issues priorities",
+        "search: \"Helena Foulkes\" Rhode Island Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Helena Foulkes\" Rhode Island Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.yahoo.com/news/articles/community-focus-gubernatorial-candidate-helena-223319346.html",
+        "https://ballotpedia.org/Helena_Foulkes",
+        "https://www.oceanstatemedia.org/politics/elections/helena-buonanno-foulkes-launches-rhode-island-governor-campaign-says-state-deserves-better-leadership?p=10",
+        "https://www.newsfromthestates.com/article/foulkes-block-share-views-government-efficiency-and-affordability-first-post-primary",
+        "https://www.wbur.org/news/2026/11/04/rhode-island-governor-helena-foulkes-wins",
+        "https://turnto10.com/news/local/helena-foulkes-rhode-island-governor-elect-campaign-election-day-democratic-sweep-voters-providence-november-4-2026",
+        "https://www.yahoo.com/news/articles/helena-foulkes-kick-off-campaign-114324104.html",
+        "https://nhpr.org/2026-11-03/helena-foulkes-projected-to-win-rhode-island-governors-race-defeating-ken-block"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.845Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Helena Foulkes\" Rhode Island Governor candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.206Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://www.yahoo.com/news/us/articles/helena-foulkes-tears-talking-homelessness-213807890.html Helena Foulkes tears up talking homelessness. What she plans to do (the site asks our tools to stay out)",
+        "blocked: https://turnto10.com/news/local/governor-elect-helena-foulkes-to-provide-update-on-transition-plans-nov-10-2026 Foulkes assembles transition team, talks issues, gets emotional about homeless (the site asks our tools to stay out)",
+        "blocked: https://www.bostonglobe.com/2026/12/08/metro/ri-foulkes-morales-rhode-map-pensions-salary-homelessness/ Rhode Map Live: Governor-elect Foulkes, Mayor-elect Morales discuss the future (the site asks our tools to stay out)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T17:20:16.128Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Helena Foulkes of Rhode Island Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Helena Foulkes Rhode Island Governor official website issues health care\": finished",
+        "25 pages listed, 15 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:10:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

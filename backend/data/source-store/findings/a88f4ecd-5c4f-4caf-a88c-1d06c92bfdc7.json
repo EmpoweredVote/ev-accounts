@@ -327,7 +327,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:18:25.440Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/02a5c1a7ccd72a017bb08c3a5f36b5585a2d9f71b4ba03a03936a36cc6b40cc1",
+          "sha256": "02a5c1a7ccd72a017bb08c3a5f36b5585a2d9f71b4ba03a03936a36cc6b40cc1"
+        }
       }
     },
     {
@@ -347,7 +351,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:18:25.440Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ac07d6fe7c56aa935cea62960c96aeb37dbd14b67794d2937fc4a1e82b3d8a18",
+          "sha256": "ac07d6fe7c56aa935cea62960c96aeb37dbd14b67794d2937fc4a1e82b3d8a18"
+        }
       }
     },
     {
@@ -367,7 +375,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:18:25.440Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/16789935077949a6ce8303352bbbe3bb36249038168b555509082dc52f2bbaa6",
+          "sha256": "16789935077949a6ce8303352bbbe3bb36249038168b555509082dc52f2bbaa6"
+        }
       }
     },
     {
@@ -923,69 +935,6 @@
       }
     },
     {
-      "id": "3984a64bed5174610a956dc9c077e19e9c08b5849c371a07ab2f916e7ed129b5",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/49224/race/9798/election/794",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "Restrictions on gun ownership should be placed on violent offenders that have proven that they do not value life. Aggravated assault, murder, aggravated rape are examples. People on illicit drugs, and people with severe, dangerous mental health issues should also be restricted.",
-      "note": "His answer to the voter-guide question \"What restrictions on gun ownership are needed to protect public safety?\" in the 2020 House district 6 race.",
-      "subjects": [
-        "limits on who may have a gun",
-        "violent offenders",
-        "drug use and mental illness"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:20:54.559Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "48d038e4ad48bad2e0ef84c43185cd106dbe5b5b6e13f72d766887efb713ba5e",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/49224/race/9798/election/794",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "I do not believe in the \"Red Flag\" laws being pushed forward",
-      "note": "Same 2020 questionnaire answer; the answer continues that taking away the rights from one group of people creates an unstable government. The page also shows a one-word \"Yes\" to a question on teachers carrying guns at school.",
-      "subjects": [
-        "red-flag or extreme-risk orders",
-        "teachers carrying guns at school"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:20:54.559Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "52792b013bb28db4a023793fc4bca93ae5a6dfe2b4a417165bd93a9d52ecfb22",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/49224/race/9798/election/794",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "I am a fervent advocate of the 2nd Amendment, health care issues, and education funding.",
-      "note": "Self-description in the 2020 voter-guide questionnaire; a general Second Amendment statement.",
-      "subjects": [
-        "general Second Amendment statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:20:54.559Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "839bed14d8e8314e549f03dddaabe3c9738dd73c6ae8eb836f9e777d8eda83f2",
       "kind": "own-words",
       "url": "https://www.ballotready.org/people/walter-blackman",
@@ -1003,6 +952,579 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:20:54.559Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "9feebb2aaa5f26914204778cd3853eba30a9e020e51e6383104d96af2b05b3c0",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/20/20A115/165483/20210106111344769_Gohmert%20v%20Pence%20Stay%20Appl%20App%20final%202d.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "WHEREAS, that election was marred by irregularities so significant as to render it highly doubtful whether the certified results accurately represent the will of the voters;",
+      "act": "signed",
+      "motion": "Signed: A Joint Resolution of the 54th Legislature, State of Arizona, to the 116th Congress, Office of the President of the Senate, Presiding",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a3cb59ee1ed0de0669df8b1fcc578a82ec0448b7e1566bd2ad93d9c014da16a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: yea (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c47dd97a3a80c0049fbb9f77d17d3fd3aedec198fd86cd5263d21dbbab511014",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83623",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2060-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–23); census gate: none.",
+      "subjects": [
+        "ban on abortion and abortion help by public schools"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "383a50b32190499b612e31dcaf7d5aa4f26a6a845139a8ec6c911c128ecf409b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84124",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2364-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-26: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion mail ban with criminal penalties"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ac667914aabfa8b0f02480f562cdb7de14d49afb9591e5641b4ba671ac8ea7e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82377",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2547-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-03: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "public funding ban: family planning contracts with abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e3168c384ca8b51eed5ebab2b244f422dd56d83c91ede0c568b32ed7b276ae82",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-03-04: yea (tally 32–26); census gate: none.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f9c23716ac90ddbb96da1febe4bfb553f3796be20c56bb02254138b0118f877",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77880",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2811-2022",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: yea (tally 28–31); census gate: none.",
+      "subjects": [
+        "ban on abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc5cc9502cf2b2aa5dc9d1a33bc0cda52be182205076dfea80da5377b9724caf",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76987",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2483-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2483-2022 (LegiScan sponsor list): Abortion; fetal heartbeat; civil action...",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2483-2022/AZ-HB-2483-2022.introduced.txt",
+          "sha256": "a8969bdfde2e1bf1040c16e1fb109e794f05d91ab5e98955c55555a8bec18cd2"
+        }
+      }
+    },
+    {
+      "id": "cf43278a4c291a42ec12489ea47f7b4da76dd47e526364886633b16f97e67e11",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75305",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2650-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2650-2021 (LegiScan sponsor list): Abortion prohibition; licensure repealed.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2650-2021/AZ-HB-2650-2021.introduced.txt",
+          "sha256": "5226a104d131467a6bb6d4aa671cbaa2709333b5a07c2ac8643e311796dead21"
+        }
+      }
+    },
+    {
+      "id": "ce6269e97ca38ec87c1b5493e527d712793fcdae107594dd7f82a98c237bf0f0",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76079",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2878-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HB-2878-2021 (LegiScan sponsor list): Abortion; criminal classifications.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2878-2021/AZ-HB-2878-2021.introduced.txt",
+          "sha256": "4b5807edf0221faea0a12ec86a485d51e40f77d55f6b96d87f2b7991d96d5d36"
+        }
+      }
+    },
+    {
+      "id": "75e93435f94ff3f642bf0553f5e6cd3ce9a664e506ffefe701051c979d02e026",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82612",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2681-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2681-2025 (LegiScan sponsor list): Abortion-inducing drugs; requirements.",
+      "subjects": [
+        "medication abortion in-person exam and follow-up rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2cd4727c34a49a2206818d50c2cd7fb817dd0043fabb316bf189c62df75424a8",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240717111110/https://www.azvoterguide.com/candidate/state-house/blackman-walter/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "3. Amending the Arizona State Constitution to grant a fundamental right to every individual to an abortion. O* It is my fundamental belief that the act of abortion should be avoided, with exceptions made only in situations where the pregnancy is a result of rape or incest or when the health of the mother is at risk.",
+      "note": "Own answer as a candidate for state representative in 2024 to the questionnaire of the Arizona Voter Guide. The guide prints each question and the candidate's own mark (S = supports, O = opposes, * = the candidate added a comment). A position the publisher filled in itself carries another mark, and this one does not.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 28 (originals behind the tracker page)",
+        "fetched_at": "2026-12-27T05:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/70ca5f105898794e90b19b8c958cc5b08a6c74a93e3ec3e53e04f354f55dac1e",
+          "sha256": "70ca5f105898794e90b19b8c958cc5b08a6c74a93e3ec3e53e04f354f55dac1e"
+        }
+      }
+    },
+    {
+      "id": "2d6fd782a48841dbdd955a666a2bde5e7a2ad82fa10f5dbb53eeb7ae0b770c52",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Walter_Blackman",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "4. Border Security and Immigration: Arizona's proximity to the U.S.-Mexico border presents unique challenges related to border security, immigration enforcement, and humanitarian concerns. Balancing border security measures with respect for human rights and addressing the root causes of migration will be important for promoting safety and stability in border communities.",
+      "note": "Ballotpedia candidate survey answer on the state's border and migration challenges",
+      "subjects": [
+        "border security",
+        "root causes of migration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/801edafc706116f590dc34962e5a939598c694f539fe175bbb6f324babdee75b",
+          "sha256": "801edafc706116f590dc34962e5a939598c694f539fe175bbb6f324babdee75b"
+        }
+      }
+    },
+    {
+      "id": "129dbe57ae3a157414479fec2d71a42fd4600e38e61b3364ae94b3c7cbe0c47a",
+      "kind": "own-words",
+      "url": "https://www.votewaltb.com/projects-6",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protecting Arizona Starts at the Border—and Starts Now. In Arizona’s LD7—and across the state—the effects of open borders are real and immediate: strained law enforcement, vulnerable tribal communities, and families left without protection. That ends with bold, decisive leadership. We will secure our border through smart infrastructure—advanced surveillance, modernized checkpoints, and multi-agency hubs that unite tribal, local, and federal enforcement.",
+      "note": "Campaign site border security page, on open borders and plans to secure the border",
+      "subjects": [
+        "open borders",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1e04cffe6335885d7fbb7a3ed0b8f6f482d9e0d5e9b37c67475b0536bf0952f",
+          "sha256": "c1e04cffe6335885d7fbb7a3ed0b8f6f482d9e0d5e9b37c67475b0536bf0952f"
+        }
+      }
+    },
+    {
+      "id": "b88fccb93352f8f4b95e9a66fe7be3a244e7e8be24e13ce49d1619cea55d5f67",
+      "kind": "own-words",
+      "url": "https://www.votewaltb.com/projects-6",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Arizona’s LD7—and across the entire state—the consequences of open borders demand more than rhetoric; they demand bold leadership and immediate action. This strategy delivers real solutions: advanced infrastructure like smart barriers and surveillance tech, upgraded patrol roads and checkpoints, and fully equipped operations hubs to coordinate local and federal forces.",
+      "note": "Campaign site border security strategy, on barriers and checkpoints",
+      "subjects": [
+        "open borders",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1e04cffe6335885d7fbb7a3ed0b8f6f482d9e0d5e9b37c67475b0536bf0952f",
+          "sha256": "c1e04cffe6335885d7fbb7a3ed0b8f6f482d9e0d5e9b37c67475b0536bf0952f"
+        }
+      }
+    },
+    {
+      "id": "d3a115b467bbe0f85102de6409e1b47b5c683be1f48dca73be73e1ee804853c5",
+      "kind": "own-words",
+      "url": "https://www.votewaltb.com/walt-s-policy",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "INCREASED BORDER SECURITY I prioritize bolstering border security to address illegal immigration and ensure the safety of Arizona's borders.",
+      "note": "Campaign site policies page, border security priority",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/16789935077949a6ce8303352bbbe3bb36249038168b555509082dc52f2bbaa6",
+          "sha256": "16789935077949a6ce8303352bbbe3bb36249038168b555509082dc52f2bbaa6"
+        }
+      }
+    },
+    {
+      "id": "d6cf084ff35ab58de39b2c20080f9c8a347eb7bc005ed115d1d0c9c7932ef30b",
+      "kind": "own-words",
+      "url": "https://votewaltb.com/#:~:text=He%20supports%20parental%20rights%2C%20strong%20borders%2C",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He supports parental rights, strong borders, a thriving economy, and secure elections to ensure freedom, safety, and opportunities for all Arizonans.",
+      "note": "Campaign site home page vision statement",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ac07d6fe7c56aa935cea62960c96aeb37dbd14b67794d2937fc4a1e82b3d8a18",
+          "sha256": "ac07d6fe7c56aa935cea62960c96aeb37dbd14b67794d2937fc4a1e82b3d8a18"
+        }
+      }
+    },
+    {
+      "id": "2979c58a4b89be008abe8925e461ae5a83a2e223508aeb2b25118a0e5ffe5b2e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240717111110/https://www.azvoterguide.com/candidate/state-house/blackman-walter/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m determined to tackle critical issues confronting our state, such as border security, election integrity, and the pressing need for effective leadership in our government.",
+      "note": "Candidate statement in Arizona Voter Guide (archived 2024 capture)",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security more searches, state officials of five states, part 2 (step 29)",
+        "fetched_at": "2026-12-27T05:06:02Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/70ca5f105898794e90b19b8c958cc5b08a6c74a93e3ec3e53e04f354f55dac1e",
+          "sha256": "70ca5f105898794e90b19b8c958cc5b08a6c74a93e3ec3e53e04f354f55dac1e"
+        }
+      }
+    },
+    {
+      "id": "6e1497a2f4703ed62784a38ce6fc6c2cc1dd0ea7f58e25d96403df8384623431",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85017?SessionId=130",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1435-2026",
+      "act": "yea",
+      "motion": "House Government Committee Action (DP)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House Government Committee Action (DP), 2026-03-11: yea (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "sexually explicit material in schools and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9590be02eea68af805c95a66bbb7c103a59457f80828e4da773e6d0c40da997",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85184?SessionId=130",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1567-2026",
+      "act": "yea",
+      "motion": "House Government Committee Action (DP)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House Government Committee Action (DP), 2026-03-11: yea (tally 4–3); census gate: none. A committee vote, not a vote of the full chamber.",
+      "subjects": [
+        "sexually explicit material and government bodies"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call in the legislature data on file (education-library-books step 25)",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbf2c240813238f36d9f71fd507e57b162bdae18f6bdf07e5431be2fe385aab5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71257",
+      "date": "2019-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1085-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-05-01: yea (tally 38–21).",
+      "subjects": [
+        "let more business associations offer health plans to their members, including to people who work for themselves"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0458dc1cee053f819aed9ecc02f423676dcef6b9049ac86f6822c02d6054243c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74347",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1048-2021",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-04-26: yea (tally 31–28).",
+      "subjects": [
+        "change which groups whose members share beliefs and medical bills are exempt from state insurance rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1117,6 +1639,153 @@
       "found": 4,
       "at": "2026-11-11T04:20:54.559Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.216Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Walt Blackman\" Arizona state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 24 pages listed, 15 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); 6 passages kept"
+      ],
+      "found": 6,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Walt Blackman\" Arizona state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Walt Blackman\" Arizona state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/49224/race/28201/election/1426 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "3984a64bed5174610a956dc9c077e19e9c08b5849c371a07ab2f916e7ed129b5",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/49224/race/9798/election/794",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "Restrictions on gun ownership should be placed on violent offenders that have proven that they do not value life. Aggravated assault, murder, aggravated rape are examples. People on illicit drugs, and people with severe, dangerous mental health issues should also be restricted.",
+        "note": "His answer to the voter-guide question \"What restrictions on gun ownership are needed to protect public safety?\" in the 2020 House district 6 race.",
+        "subjects": [
+          "limits on who may have a gun",
+          "violent offenders",
+          "drug use and mental illness"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:20:54.559Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "48d038e4ad48bad2e0ef84c43185cd106dbe5b5b6e13f72d766887efb713ba5e",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/49224/race/9798/election/794",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "I do not believe in the \"Red Flag\" laws being pushed forward",
+        "note": "Same 2020 questionnaire answer; the answer continues that taking away the rights from one group of people creates an unstable government. The page also shows a one-word \"Yes\" to a question on teachers carrying guns at school.",
+        "subjects": [
+          "red-flag or extreme-risk orders",
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:20:54.559Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "52792b013bb28db4a023793fc4bca93ae5a6dfe2b4a417165bd93a9d52ecfb22",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/49224/race/9798/election/794",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "I am a fervent advocate of the 2nd Amendment, health care issues, and education funding.",
+        "note": "Self-description in the 2020 voter-guide questionnaire; a general Second Amendment statement.",
+        "subjects": [
+          "general Second Amendment statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:20:54.559Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

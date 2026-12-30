@@ -611,6 +611,251 @@
           "sha256": "c32ac96b0ac6b4fe70a4a9285ba10ec243712535ef060b279b75e396e66ca86b"
         }
       }
+    },
+    {
+      "id": "2a87be96a987b03e0b867419c459457f21c6f700831e2f272f303867d61f11af",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Michigan House Bill 4765 on April 14, 2026. Every new applicant's citizenship must be confirmed by a government record or by papers such as a birth certificate or passport. Until then the person is not a registered state voter and may vote only in federal races. The bill says: \"The applicant is not a registered elector under this act or under section 4 of article II of the state constitution of 1963 until the applicant's United States citizenship is verified.\" Voted for Michigan HJR B on May 1, 2025. Sponsored Michigan HJR B (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0b7589e888b44c55bbe32e0e697b9e5c9369cf754fd8026b7b02e56acd81885e",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "nay",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "270694f029cd1fd6ea74402e4cd61a650ebe6574d72768e6ff20943f71feaca5",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "830108f98bbe5ffbf47ad35412ede75889e2a92450aafd46d471e9d96dd985ef",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 58",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 58, 2023-04-13: nay (tally 56–51); census gate: none.",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5b4fb9a29942987eef11417fe51f0c97ce7ac00440cbf46ede9db1cbebc40f8",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "nay",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe97d9cd597a7b47167a39e0cb592353d74e4f06d6d67880dc9deda8ac27f034",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: nay (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e431c64a840171f97cf04a3543b0068bffe79c9d9b81a3c37b45e6da085adba",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-5012",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5012-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-5012-2023 (LegiScan sponsor list): Health: abortion; abortion care after fetal viability; modify. Creates new act..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-HB-5012-2023/MI-HB-5012-2023.introduced.txt",
+          "sha256": "6621766a1d8a9194e0a84faa1aa109d9dfe353de5d726a87c437b4dd1b7e709e"
+        }
+      }
+    },
+    {
+      "id": "907b35207a07a5bc9ff6e4c32533b1d751d3b5415b2faa47c6d2ed0aa31b2ea6",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0237.pdf",
+      "date": "2024-04-30",
+      "date_precision": "day",
+      "passage": "we urge the Governor to send members of the Michigan National Guard to the Texan southern border, where their support is desperately needed",
+      "act": "sponsor",
+      "motion": "Michigan House Resolution 237 (2024), which urged the governor to send members of the Michigan National Guard to the southern border in Texas",
+      "note": "ACT: sponsor of Michigan House Resolution 237 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ccf4ef7dcba337bb8c5543a32b5cdaf0d20845f122ed9288412fb892839c9665",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-06-28",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 254",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 254, 2023-06-28: yea (tally 84–24).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "302c64907906e115037632741d1d8b42395799bc614bda263d173b5f8f5131cf",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4620",
+      "date": "2023-10-12",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4620-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 348",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 348, 2023-10-12: yea (tally 84–26).",
+      "subjects": [
+        "bar health insurers from limiting or denying coverage because a person has a preexisting condition"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -676,6 +921,80 @@
       "found": 0,
       "at": "2026-11-05T22:07:10.574Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jerry Neyer\" Michigan state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Jerry Neyer Representative Michigan 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 5 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T00:35:02.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jerry Neyer\" Michigan state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/69915/race/8603/election/898"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Jerry Neyer\" Michigan state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 2 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/69915/race/8603/election/1244 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/69915/race/8603/election/976 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/69915/race/8603/election/898 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

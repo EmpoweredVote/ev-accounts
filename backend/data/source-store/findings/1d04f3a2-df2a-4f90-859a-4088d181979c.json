@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "search-oh-2026-11-06",
         "fetched_at": "2026-11-06T15:11:18.089Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/86df30535ebf8f227d27959245a560a46837e3e9f7bcbb3fc921fb35c645e7f4",
+          "sha256": "86df30535ebf8f227d27959245a560a46837e3e9f7bcbb3fc921fb35c645e7f4"
+        }
       }
     },
     {
@@ -467,6 +471,233 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "8259ca203b48d0fb717d613a5c9894d131616f3a5ed84abdad9496e933b29c5f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb556",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-556-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-05-15, sponsor list on file",
+      "note": "prime sponsor of OH-HB-556-2024 (introduced 2024-05-15, sponsor list on file): HB 556 (2023-2024 Ohio Regular Session): Create criminal liability for teachers for pandering obscenity.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (As Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/OH-HB-556-2024.txt",
+          "sha256": "073f45521d2a9332993fad7f61dff45b4317626705d319910c98262ecc5bd92c"
+        }
+      }
+    },
+    {
+      "id": "524fabac097d3462a3d0cf5bcc88baef45c8897620abc9cb29406aa63df666f1",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: yea (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "eb549ed60a318dce00c58d32c3f4ff999fb43f2dcec661493c599cbb82b40c28",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: yea (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74ed474c36aae5369eb30571886c5620d1dda3669e2829e4f38179ed12c4ddb3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-347-2025 (Open States sponsor list): Enact SHE WINS Act.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea896d8dd3d31758253dc47f5ca57a1ee00a089a2bf8a66ad5eac38fa31beac6",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/hcr12/00_IN/pdf/",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "support the State of Texas's efforts to secure the southern border and prevent unlawful entry to the United States",
+      "act": "sponsor",
+      "motion": "Ohio House Concurrent Resolution 12 (2024), which supported the efforts of Texas \"to secure the southern border and prevent unlawful entry to the United States\"",
+      "note": "ACT: sponsor of Ohio House Concurrent Resolution 12 (2024), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5b2331dde2b75256511930c9ec47151538f19d089aebe423a836f8251fb2559d",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/republican/reps-mathews-moore-urge-epa-to-revise-federal-methane-rule-to-protect-ohios-small-oil-and-gas-producers-strengthen-energy-security-146399",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "“Ohio’s small conventional operators have kept American energy flowing for generations, and it’s time D.C. regulations stopped heaping burdens on them,” Rep. Mathews said.",
+      "note": "Ohio House Republican newsroom release on a resolution urging EPA to revise the federal methane rule for small oil and gas producers, as state representative.",
+      "subjects": [
+        "methane rule",
+        "conventional oil and gas",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/130a9d7e5e0b3678e695327166aef3261804f8d12fd11cfce179291df6217bd2",
+          "sha256": "130a9d7e5e0b3678e695327166aef3261804f8d12fd11cfce179291df6217bd2"
+        }
+      }
+    },
+    {
+      "id": "6b0b870c07234e91e604ef515bd5046fd96e7ddd202ee436e4812bbda00627bb",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/news/republican/reps-mathews-moore-urge-epa-to-revise-federal-methane-rule-to-protect-ohios-small-oil-and-gas-producers-strengthen-energy-security-146399",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "“This resolution simply asks the EPA to give our marginal wells a fair, workable path forward instead of regulating them out of existence.”",
+      "note": "Ohio House Republican newsroom release on the methane rule resolution, as state representative.",
+      "subjects": [
+        "methane rule",
+        "marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/130a9d7e5e0b3678e695327166aef3261804f8d12fd11cfce179291df6217bd2",
+          "sha256": "130a9d7e5e0b3678e695327166aef3261804f8d12fd11cfce179291df6217bd2"
+        }
+      }
+    },
+    {
+      "id": "50db03c721e924b6f504bd5a1a6a76ded6fe969736f9e63ea587896ff4c3c8fb",
+      "kind": "own-words",
+      "url": "https://www.mariettatimes.com/news/2024/09/open-for-business-state-rep-visits-marietta-to-talk-about-effort-to-phase-out-certain-taxes/",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "\"there's state lands that have access to the natural gas and so drilling or having access, that's one access point, so using one piece of state land would do that and there's numerous (ones) throughout Ohio.\"",
+      "note": "Marietta Times report of a visit on phasing out taxes; they spoke of drilling for natural gas on state land, as candidate or official per page.",
+      "subjects": [
+        "natural gas drilling",
+        "state lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/973e86535ac0d3ede6af03dd5a72bfee77011dfcb2e1bb783968073b7cc320a0",
+          "sha256": "973e86535ac0d3ede6af03dd5a72bfee77011dfcb2e1bb783968073b7cc320a0"
+        }
+      }
+    },
+    {
+      "id": "e3e1ec7ff80cc7995574d3188eaf5899af25e8288e8cf04e8e90cfa383b2caaf",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb21",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-21-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OH House, House Passed, 2025-11-12: yea (tally 65–31).",
+      "subjects": [
+        "exempt groups whose members share beliefs and medical bills from insurance laws, and have state colleges accept membership as health coverag"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -588,6 +819,94 @@
       "found": 0,
       "at": "2026-11-16T03:49:05.255Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adam Mathews\" Ohio state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adam Mathews\" Ohio state representative campaign website issues abortion life reproductive rights; \"Adam Mathews\" Ohio state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Adam Mathews\" Ohio state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 10 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Adam Mathews Representative Ohio 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:21:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adam Mathews\" Ohio state representative oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adam Mathews\" Ohio state representative candidate questionnaire library book bans: finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.daytondailynews.com/ideas-voices/voices-obscenity-has-no-place-in-our-schools-the-case-for-house-bill-556/KX3I3KPEYVHT3LWFFARYLCJZ2A (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/64485/race/18000/election/1201 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/64485/race/18000/election/978 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/64485/race/18000/election/937 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/64485/race/18000/election/1130 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

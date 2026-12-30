@@ -625,7 +625,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:47:15.754Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4546c5645d2a7c55de280dabfd4ddc4bb339af42eeeb7735e7eed149d1bf7415",
+          "sha256": "4546c5645d2a7c55de280dabfd4ddc4bb339af42eeeb7735e7eed149d1bf7415"
+        }
       }
     },
     {
@@ -646,7 +650,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:47:15.754Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4546c5645d2a7c55de280dabfd4ddc4bb339af42eeeb7735e7eed149d1bf7415",
+          "sha256": "4546c5645d2a7c55de280dabfd4ddc4bb339af42eeeb7735e7eed149d1bf7415"
+        }
       }
     },
     {
@@ -668,7 +676,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-13T20:47:15.754Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4546c5645d2a7c55de280dabfd4ddc4bb339af42eeeb7735e7eed149d1bf7415",
+          "sha256": "4546c5645d2a7c55de280dabfd4ddc4bb339af42eeeb7735e7eed149d1bf7415"
+        }
       }
     },
     {
@@ -695,25 +707,434 @@
       }
     },
     {
-      "id": "08e4e053b07cba4cb6a1dfc900d7ccbdf9647f0c0193a800c6909b14ae7695be",
+      "id": "ae2882f488d2142ca5f998d21099d19afb90e26b4bc0dca65070d51a10261924",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (27-18).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bec80491f4b4590621763bace6fd8900e3d757690441254f55405b9aa632e060",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-10: nay (tally 32–17); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30d05add70780eb31ac49647a9cdef13ae44d70a546c162af497627824903fb9",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2026-02-28: nay (tally 29–19); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1700c6d2e046a3c24ce63d1f459a1f55b3430ad3d990261c6f874d322ff47eb2",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "I strongly support the Second Amendment and the constitutional rights of law-abiding citizens to own and responsibly use firearms. We should holding violent criminals accountable, and not put additional burdens on the rights of responsible gun owners.",
-      "note": "Voter-guide answer under '2nd Amendment' to the question on what restrictions on gun ownership are needed. The identical text also appears on her earlier-race profile, so the exact date is uncertain; it is her stated answer on a voter guide.",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Human life deserves legal protection from conception until natural death.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
       "subjects": [
-        "Second Amendment",
-        "gun rights",
+        "legal protection from conception"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "cec9adebce8e50e02f0cb10fb57f4f727d9af746a985dc3712a01637d6b699ce",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The lives of human embryos created through artificial methods ought to be protected from purposeful destruction.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "protection of embryos"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "0066833a0c7e200ae19e70f3fb6e9ce9c8382aa4daa35683a8e3c8e08813b52f",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "The Comstock Act, which bans interstate transportation of abortion-inducing drugs, should be enforced.\nAgree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"RIGHT TO LIFE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "abortion drugs by mail"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "ddc2f17d62ca6ea986530a4e609d5b11b9380b514f662d6a8f32c687cb73c490",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "List your top 3-5 priorities to eliminate government waste.\nMy top priorities to eliminate government waste are:\n• Strengthening oversight and accountability across state agencies\n• Prioritizing core services like public safety, education, and infrastructure\n• Fighting for responsible budgeting that protects taxpayers\n• Increasing transparency so Washington families know how their tax dollars are being spent\n• Reviewing programs regularly to ensure they are effective and delivering results",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"ECONOMY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "cutting government waste"
+      ],
+      "topic_keys": [
+        "taxes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "d5c9c723d4422c9dd0d3cc92016d27d1832ad99e3fa1fbfc3ab47a59702d2b4b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What does \"separation of church and state\" mean to you?\nTo me, separation of church and state means government should not establish or favor a religion, while also protecting every person’s right to freely practice their faith. We can uphold religious freedom, respect individual beliefs, and ensure government serves everyone fairly and equally under the law.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "separation of church and state"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "5e0df0734cced3b530a8e33a38ee2073be27b3785e59e093c8cca93907a4fce6",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Individuals and businesses should be required to provide services even if it would violate their moral and/or religious beliefs.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"RELIGIOUS LIBERTY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "services against religious beliefs"
+      ],
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "459c1a959267f0abd91291ec2a5878d65e47f91a1054f65688941944ae31e5d5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare:\nA) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.)\nB) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options.\nC) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.\nD) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded.\nOption C.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "health care for all, Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare",
+        "medicare/aid"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "f651af9f0d71731fdbaac533ae09f256e1f2996c16b338839b836a2dd0f542a2",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "I support the existence of sanctuary cities to protect undocumented persons.\nStrongly Disagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"IMMIGRATION\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "funds for sanctuary cities"
+      ],
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "e08cfd8ca8186ed23512e91cc5b6c2db46104750c54ea432ad33715872d9fb86",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "People should be able to vote without photo identification.\nDisagree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"ELECTIONS AND VOTING\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "d002427ce881845b842955e49b5aadf796f8693ae3eda1ff1ee7bbc7243694e2",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Biological males should not be allowed to participate in women's sports or occupy biological women's spaces whether it be bathrooms, locker rooms, sorority houses, women's shelters, or prison.\nStrongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"EQUALITY\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "transgender athletes in women's sports"
+      ],
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "a643a9f8c9e6a3935535c85f49c96cd15925dc060a3780ec9678af5c8931db5e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What do you believe is the most reliable energy source that will supply the growing demand for electricity?\nHydropower is one of the most reliable energy sources to meet growing electricity demand. Protecting our dams is critical to maintaining affordable, dependable energy, supporting agriculture, and keeping Washington’s grid strong for the future.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"ENERGY & ENVIRONMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "energy sources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "0fe6454231174d9f39425f8acfa992594747441162ed506ed681543a065e77f2",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "What restrictions on gun ownership are needed to protect public safety?\nI strongly support the Second Amendment and the constitutional rights of law-abiding citizens to own and responsibly use firearms. We should holding violent criminals accountable, and not put additional burdens on the rights of responsible gun owners.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 general election, Washington Senate District 8, section \"2ND AMENDMENT\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with Chris present, 2026-12-26.",
+      "subjects": [
         "limits on gun ownership"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:47:15.754Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T00:00:13Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/ivg18-70237.html",
+          "sha256": "3603e58aa3f86250ec13f29e9cca6b1a75285bd8e7115e689283a4687c5c0500"
+        }
+      }
+    },
+    {
+      "id": "eca7232c945aaa45a6e089bd3523a50b164d07331edae9a6a4b48bfbf3c2efa2",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2331&year=2023",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2331-2024",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate, 2024-02-22: nay (tally 29–20); census gate: none.",
+      "subjects": [
+        "HB 2331 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental "
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a8cbee86be4b473e80fc5dc47dd2e9bbd5143e293ad06e0ee7270c0d6c05ef6",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8004&Year=2025&Initiative=false",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "WA-SJM-8004-2025",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage, 2025-02-12: nay (tally 30–19).",
+      "subjects": [
+        "urge the federal government to create a universal health care program, or help Washington set up its own to replace the system of many insur"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf8d25ddf5658077d41a264712afa29a69973face0e04f8ae902dd6817db61fc",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "What most closely matches your view on healthcare: A) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.) B) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options. C) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary. D) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded. Option C.",
+      "note": "The person's own answer to a voter guide questionnaire: the printed question, its four options, then the answer. Page opened and saved with Chris Andrews present, 2026-12-26 or 2026-12-27",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -744,6 +1165,216 @@
       "found": 5,
       "at": "2026-11-13T20:47:15.754Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "natural gas",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 meetings",
+        "search 1 oil gas drilling: returned only other people named Torres; nothing on her",
+        "search 2 offshore drilling or oil and gas leasing Washington: general federal leasing-plan coverage, no mention of her",
+        "search 3 fracking or coal mining: nothing on her",
+        "search 4 energy issues: her legislative pages, a candidate questionnaire summary on hydropower, a clean energy video post; nothing on drilling or mining",
+        "search 5 fossil fuels or natural gas or coal mine statement: one state news story names her, but the page returned 403 to the fetch tool and to curl",
+        "blocked: https://washingtonstatestandard.com/2025/10/04/attacking-the-science-wa-ecology-director-slams-trumps-climate-policies/",
+        "search 6 her official site only: no pages on the subject indexed",
+        "her official senate site https://nikkitorres.src.wastateleg.org/ home and about pages read: nothing on drilling or mining",
+        "https://src.wastateleg.org/blog/video-sen-torres-wsu-tri-cities-chancellor-sandra-haynes-discuss-washingtons-clean-energy-future: fetched, nothing on drilling or mining",
+        "https://ballotpedia.org/Nikki_Torres: page returned empty to the fetch tool; not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:03:21.710Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Washington legislature candidate voter guide voter ID question Vote411 2024",
+        "search: Washington state legislator voter ID bill photo ID at polls testimony",
+        "search: Washington state Republican legislators SAVE Act proof of citizenship vote statement",
+        "search: Washington mail ballot ID number driver's license signature verification legislator bill",
+        "search: Washington Secretary of State candidate Q&A voter ID Hobbs Whitaker",
+        "search: Jim Walsh voter ID bill Washington House Republican",
+        "search: Washington State Standard voter ID proof of citizenship legislators 2025",
+        "search: Washington senator newsletter election integrity voter ID Republican caucus",
+        "search: Washington legislative candidate questionnaire election security voter identification Spokesman-Review",
+        "search: Washington legislative district debate voter ID candidates",
+        "search: Washington Democrats oppose voter ID SAVE America Act state senator statement",
+        "search: Washington initiative voter ID citizenship verification 2026 legislators Heywood",
+        "search: Washington House Democrats package bills voting rights election integrity 2026 Ferguson signs",
+        "search: voter ID Washington state representative Republican Dufault Dye Stokesbary Low Abbarno",
+        "search: Washington state senators Republicans Braun Fortunato McCune citizenship verification",
+        "search: Washington State Legislature hearing HB 1585 SB 5409 voter citizenship bill testimony",
+        "search: housedemocrats.wa.gov Ferguson signs election bills into law proof of citizenship",
+        "search: Washington legislators voter ID bill hearing senators quoted",
+        "search: Washington state SAVE Act proof of citizenship Washington legislators statement",
+        "search: Washington Senate State Government Elections Committee voter ID bill Republicans Braun Gildon Walsh",
+        "search: Washington mail ballot ID number driver's license signature bill legislature",
+        "search: Washington initiative voter ID Let's Go Washington Heywood legislature",
+        "search: Washington State Standard voter ID proof of citizenship lawmakers",
+        "search: Washington House State Government & Tribal Relations voter ID bill testimony",
+        "search: Washington Republicans introduce photo ID to vote bill 2025 press release",
+        "search: Trump executive order proof of citizenship Washington vote-by-mail lawmakers react",
+        "search: Washington legislature floor debate voter ID amendment senate journal",
+        "search: Washington Senate Republicans voter ID SB Short Wagoner Holy MacEwen",
+        "search: Washington Democrats oppose SAVE America Act Washington lawmakers",
+        "search: Washington HB 1585 proof of citizenship Rep. Marshall hearing",
+        "search: Washington Initiative IL26-126 proof of citizenship Walsh legislature",
+        "search: Washington Republican lawmakers voter ID Walsh bill introduced House",
+        "search: Spokesman-Review SAVE America Act Washington Republican lawmakers",
+        "search: Washington state legislators voter ID bill Republican senator statement",
+        "search: Washington House Republicans voter ID proof of citizenship press release",
+        "search: SAVE Act Washington state lawmakers letter Congress vote by mail",
+        "search: Washington Senate Republicans voter ID mail ballots driver's license number signature op-ed",
+        "search: Washington secretary of state Hobbs Republican legislators photo ID ballot initiative voter ID",
+        "search: Jeff Wilson OR Drew Stokesbary OR Jim Walsh voter ID Washington",
+        "search: Washington Democrats legislators oppose SAVE America Act statement",
+        "search: Washington legislature hearing voter ID bill testimony State Government Elections committee",
+        "search: Washington Republican caucus newsletter election integrity voter ID Schoesler Braun Short",
+        "search: Washington state Trump executive order elections proof of citizenship lawsuit legislators",
+        "search: Washington voter ID 2026 session bill Abbarno Dufault Low Dye Orcutt",
+        "search: Washington legislators voter ID Spokane Yakima Tri-Cities lawmaker says ID to vote",
+        "search: Dufault amendment voting rights act voters don't have to show ID Center Square",
+        "search: Washington legislator op-ed voter ID or proof of citizenship 2025",
+        "search: Washington Senate bill voter registration citizenship verification Republican amendment floor debate 2026",
+        "search: Sharlett Mena Riccelli Hobbs no gaps voting system SAVE Act response",
+        "search: Walsh initiative IL26-126 signatures Republican legislators quoted",
+        "search: Washington House passes election bills floor debate Republicans voter ID Stokesbary Couture Ybarra Schmick"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nikki Torres\" Washington state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Nikki Torres\" Washington state senator campaign website issues abortion life reproductive rights; \"Nikki Torres\" Washington state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Nikki Torres\" Washington state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 18 pages listed, 14 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Nikki Torres State Senator Washington 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 0 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:53:18.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights"
+      ],
+      "places": [
+        "one answered voter guide questionnaire on a page opened with a person present; no web search in this step"
+      ],
+      "found": 1,
+      "at": "2026-12-27T00:00:13Z",
+      "by": "gun-policy Stage 5 step 59, from a page opened and saved in a visible browser with Chris Andrews present"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Nikki Torres\" Washington state senator candidate questionnaire library book bans: finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/70237/race/28878/election/1435 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70237/race/34889/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70237/race/18092/election/984 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/70237/race/18092/election/899 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "08e4e053b07cba4cb6a1dfc900d7ccbdf9647f0c0193a800c6909b14ae7695be",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I strongly support the Second Amendment and the constitutional rights of law-abiding citizens to own and responsibly use firearms. We should holding violent criminals accountable, and not put additional burdens on the rights of responsible gun owners.",
+        "note": "Voter-guide answer under '2nd Amendment' to the question on what restrictions on gun ownership are needed. The identical text also appears on her earlier-race profile, so the exact date is uncertain; it is her stated answer on a voter guide.",
+        "subjects": [
+          "Second Amendment",
+          "gun rights",
+          "limits on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:47:15.754Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

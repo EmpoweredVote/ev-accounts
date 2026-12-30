@@ -1,0 +1,65 @@
+{
+  "id": "FL-HB-1139-2025",
+  "scope": "state:fl",
+  "title": "Termination of Pregnancies",
+  "urls": [
+    "https://www.flsenate.gov/Session/Bill/2025/1139",
+    "https://www.flsenate.gov/Session/Bill/2025/1139/BillText/Filed/PDF"
+  ],
+  "version": "as-filed",
+  "operative_text": "F L O R I D A H O U S E O F R E P R E S E N T A T I V E S HB 1139 2025 A bill to be entitled An act relating to termination of pregnancies; amending s. 390.0111, F.S.; prohibiting physicians from knowingly performing or inducing a termination of pregnancy after determining that the fetus is sustainable outside the womb through standard medical measures, with exceptions; revising exceptions; providing an effective date. Be It Enacted by the Legislature of the State of Florida: Section 1. Subsection (1) of section 390.0111, Florida Statutes, is amended to read: 390.0111 Termination of pregnancies.— (1) TERMINATION {+DURING VIABILITY+} [-AFTER GESTATIONAL AGE OF-] [-6 WEEKS-]; WHEN ALLOWED.—A physician may not knowingly perform or induce a termination of pregnancy if the physician determines {+that the fetus is sustainable outside the womb through standard+} {+medical measures,+} [-the gestational age of the fetus is more than-] [-6 weeks-] unless one of the following conditions is met: (a) Two physicians certify in writing that, in reasonable medical judgment, the termination of the pregnancy is necessary to save the pregnant woman's life or avert a serious risk of substantial and irreversible physical impairment of a major bodily function of the pregnant woman other than a psychological Page 1 of 3 CODING: Words [-stricken-] are deletions; words {+underlined+} are additions. hb1139-00 F L O R I D A H O U S E O F R E P R E S E N T A T I V E S HB 1139 2025 condition. (b) The physician certifies in writing that, in reasonable medical judgment, there is a medical necessity for legitimate emergency medical procedures for termination of the pregnancy to save the pregnant woman's life or avert a serious risk of imminent substantial and irreversible physical impairment of a major bodily function of the pregnant woman other than a psychological condition, and another physician is not available for consultation. (c) [-The pregnancy has not progressed to the third-] [-trimester and-] Two physicians certify in writing that, in reasonable medical judgment, the fetus has a fatal fetal abnormality. [-(d) The pregnancy is the result of rape, incest, or human-] [-trafficking and the gestational age of the fetus is not more-] [-than 15 weeks as determined by the physician. At the time the-] [-woman schedules or arrives for her appointment to obtain the-] [-abortion, she must provide a copy of a restraining order, police-] [-report, medical record, or other court order or documentation-] [-providing evidence that she is obtaining the termination of-] [-pregnancy because she is a victim of rape, incest, or human-] [-trafficking. If the woman is 18 years of age or older, the-] [-physician must report any known or suspected human trafficking-] [-to a local law enforcement agency. If the woman is a minor, the-] [-physician must report the incident of rape, incest, or human-] Page 2 of 3 CODING: Words [-stricken-] are deletions; words {+underlined+} are additions. hb1139-00 F L O R I D A H O U S E O F R E P R E S E N T A T I V E S HB 1139 2025 [-trafficking to the central abuse hotline as required by s.-] [-39.201.-] Section 2. This act shall take effect July 1, 2025. Page 3 of 3 CODING: Words [-stricken-] are deletions; words {+underlined+} are additions. hb1139-00",
+  "sponsors": [
+    {
+      "name": "Fentrice Driskell",
+      "politician_id": "c1e25722-c32b-4e01-a158-d3ac78533deb",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Jennifer Harris",
+      "politician_id": "2e78ebeb-6d16-476d-9429-5b712c0b9942",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Robin Bartleman",
+      "politician_id": "bcbf9dd3-377d-4a72-8417-ab06d6d23ddb",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Lindsay Cross",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Anna Eskamani",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Dianne Hart",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-1139-2025/FL-HB-1139-2025.introduced.txt",
+      "sha256": "26feb2e9e36cd90d6a021654bc35bac9994e61e79d3afd687874dcd42701941d"
+    }
+  }
+}

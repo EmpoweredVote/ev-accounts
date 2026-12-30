@@ -347,6 +347,196 @@
         "fetched_at": "2026-11-01T01:42:41.539Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "851d4f0cd1f067a2dc362f2cf1b4d1d31a650c6287cad743ee1dd18ab0e555e7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2328-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2025-01-08, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2328-2025 (filed 2025-01-08, petitioner list printed on the bill): S 2328 (2025-2026 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:25.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-S2328-2025",
+          "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
+        }
+      }
+    },
+    {
+      "id": "3aa12a20878a9b2bf97de114b6cd7c6649ade0673b669137d4d50a35086a7b31",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1671",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1671-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-S-1671-2025, An Act relative to firearm laws: repeals chapter 135 of the Acts of 2024. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "repeal of the 2024 firearms law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c5c1ef0d10be3845dd80cd11cc9e57660fa5e029f4a931443679a7e5881ba426",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/HD5245",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-5245-2021",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-HD-5245-2021, An Act relative to restoring civil rights: rewrites the gun licensing law. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "license to carry",
+        "firearm identification card"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "adf0ca2435cbf8d181f260a464ed499f99b82196bc132bab9cc10179821ca195",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: nay (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "333e488ebcb029c049b5a78ad3e5ecaba899e5ca1c3cd62de8f88657518918ab",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/blue-state-leader-sounds-alarm-about-perfect-storm-dem-immigration-policies-decimating-public-safety-driving-up-cost",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "Ninety-nine percent of political asylum cases in our immigration courts get rejected,\" he said. \"So, the premise that these individuals will come to the commonwealth, and many of whom are good people, and that they might be able to work here, make lives here, it's not true. So, we have spent $3 billion on 99% of people who are never going to be legal residents of the Commonwealth of Massachusetts. We have lit the money on fire, and that is wrong.",
+      "note": "To a news channel, on state spending for shelter.",
+      "subjects": [
+        "asylum cases",
+        "state spending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e0472b9acf62d2021b2a8b593e0ce37fdce0f57fb22b5502d398054f711f1052",
+          "sha256": "e0472b9acf62d2021b2a8b593e0ce37fdce0f57fb22b5502d398054f711f1052"
+        }
+      }
+    },
+    {
+      "id": "a4050b23515653c57f2c127887f52344dd758108a21d5c66ab03c570c57a550f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3594",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-H-3594-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a31e862574458ef01ddd2c447e9e3e199c5994825d86374a924d9632cd81e5d3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "nay",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: nay (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "661b2c1829a5b32ecbed63935bade07feca794ad1d7f0cc712a8c2daa0274a87",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/H1000.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1000-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1000 (2013): Relative to affordable health insurance",
+      "subjects": [
+        "let insurers sell plans that leave out some benefits the state requires"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -427,6 +617,75 @@
       "found": 3,
       "at": "2026-11-01T01:42:41.539Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Fattman\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ryan Fattman\" Massachusetts state senator campaign website issues abortion life reproductive rights; \"Ryan Fattman\" Massachusetts state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Ryan Fattman\" Massachusetts state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Ryan C. Fattman Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 1 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:31:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ryan Fattman\" Massachusetts state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ryan Fattman\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

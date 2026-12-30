@@ -1,0 +1,145 @@
+{
+  "politician_id": "f9863d2d-7ec3-4f4b-8eff-723d2729971f",
+  "findings": [
+    {
+      "id": "d1ddb98d65d1590124de041897a0a016be7cb51ac7c55609eda7c303954c8da3",
+      "kind": "own-words",
+      "url": "https://illinoiscomptroller.gov/newsroom/press-releases/comptroller-mendoza-launches-new-online-portal-to-track-state-spending-on-asylum-seekers",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "passage": "While the state is incurring expenses that, frankly, should be paid by the federal government, I want to make sure that taxpayers know exactly what the state is spending money on when it comes to the arrival and care of asylum seekers,",
+      "note": "Press release launching a portal on state spending for asylum seekers",
+      "subjects": [
+        "asylum seekers",
+        "federal responsibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ffdb66589b5dd8eae37ac1403a309a2975eeeaadb993785e6bf3d54b5f9a64f5",
+          "sha256": "ffdb66589b5dd8eae37ac1403a309a2975eeeaadb993785e6bf3d54b5f9a64f5"
+        }
+      }
+    },
+    {
+      "id": "8040256369e42e8394d80ae8b7d88e3f717bcb4db83c995dc4d53b7c31181205",
+      "kind": "own-words",
+      "url": "https://illinoiscomptroller.gov/press-releases/comptroller-mendoza-endorses-override-of-governor-rauner-s-veto-of-mco-bill",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Illinois waits to see what President Trump’s attempts to dismantle the Affordable Care Act will do to our health system.",
+      "note": "Her comptroller press release on the governor's Medicaid managed care veto",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Susana Mendoza \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Susana Mendoza Illinois comptroller Trump election fraud claims Biden 2020 statement",
+        "search: \"Susana Mendoza\" Trump election 2020 Biden comptroller said legitimate OR peaceful transfer OR insurrection",
+        "search: Mike Frerichs OR \"Susana Mendoza\" Trump refuses concede election 2020 tweet Biden"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.042Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Susana Mendoza Illinois Comptroller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Susana Mendoza voter ID Illinois comptroller statement voting"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Susana Mendoza\" Illinois Comptroller asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Susana Mendoza\" Illinois Comptroller official campaign website issues priorities",
+        "search: \"Susana Mendoza\" Illinois Comptroller candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Susana Mendoza\" Illinois Comptroller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://susanamendoza.com/issues/",
+        "https://susanamendoza.com/priorities/",
+        "https://illinoiscomptroller.gov/about/susana-a-mendoza",
+        "https://news.wttw.com/elections/voters-guide/2022/Susana-A-Mendoza",
+        "https://news.wttw.com/2018/10/03/susana-mendoza-candidate-illinois-comptroller",
+        "https://www.yahoo.com/news/articles/illinois-comptroller-race-2026-democratic-110000152.html",
+        "https://news.wttw.com/node/54994",
+        "https://chicago.suntimes.com/politics/susana-mendoza-illinois-comptroller-democratic-candidate-2018-general-election/",
+        "https://patch.com/illinois/across-il/susana-mendoza-state-comptroller-candidate-questionnaire",
+        "https://news.wttw.com/2016/10/07/susana-mendoza-candidate-illinois-comptroller",
+        "https://www.dailyherald.com/?p=10016",
+        "https://ballotpedia.org/Susana_Mendoza",
+        "https://www.ballotready.org/people/susana-a-mendoza",
+        "https://susanamendoza.com/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Susana A. Mendoza of Illinois Comptroller said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Susana A. Mendoza Illinois Comptroller official website issues health care\": finished",
+        "30 pages listed, 24 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:15:05Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

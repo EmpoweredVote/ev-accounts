@@ -10,7 +10,7 @@ import type { LocaleConfig } from './bloomington-in.js';
  *   - Use Big Blue Bus (city transit), NOT LA Metro / LACMTA
  *   - SM city council is at-large -- NOT LA City Council districts
  * - Mayor is elected annually by City Council members, NOT directly by voters
- * - City Attorney and City Clerk are separately elected positions (notable civic fact)
+ * - City Attorney is appointed by the City Council, not elected
  * - Route 66 western terminus: Santa Monica -- the pier sign is the cultural endpoint
  * - Questions must reflect governance and civic identity, NOT tourist beach trivia
  * - LA appears only as geographic context ("in LA County"); do not attribute county government to city
@@ -19,13 +19,15 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - Verify state legislators (AD-51 / SD-26) district coverage before activation
  *
  * CURRENT OFFICEHOLDERS:
- * - Mayor: Caroline Torosis (term ends 2026-12-01)
- * - Mayor Pro Tem / Council: Jesse Zwick (term ends 2026-12-01)
- * - Council Member: Lana Negrete (term ends 2026-12-01)
- * - Council Member: Ellis Raskin (term ends 2028-12-01)
- * - City Attorney: Douglas Sloan (term ends 2026-12-01 -- VERIFY on smgov.net during curation)
- * - CA Assembly AD-51: Rick Chavez Zbur (term ends 2026-12-07)
- * - CA Senate SD-26: Maria Elena Durazo (term ends 2026-12-07)
+ * (updated 2026-12-30; council seated December 8, 2026. The council picks the mayor and
+ * mayor pro tem each December, so both of those end 2027-12-01.)
+ * - Mayor: Dan Hall
+ * - Mayor Pro Tem / Council: Ellis Raskin (council term ends December 2028)
+ * - Council Members to December 2030: Caroline Torosis, Lana Negrete, Ashley Oelsen
+ * - Council Members to December 2028: Barry Snell, Natalya Zernitskaya
+ * - City Attorney: Heidi von Tongeln (appointed by the council in March 2026; no fixed term)
+ * - CA Assembly AD-51: Rick Chavez Zbur (term ends 2028-12-04)
+ * - CA Senate SD-24: Brian Goldsmith (term ends 2030-12-02)
  */
 export const santaMonicaCaConfig: LocaleConfig = {
   locale: 'santa-monica-ca',
@@ -41,7 +43,7 @@ export const santaMonicaCaConfig: LocaleConfig = {
       slug: 'city-government',
       name: 'City Government',
       description:
-        "Santa Monica council-manager government. 7-member at-large City Council, staggered 4-year terms. Mayor elected annually by council (NOT directly by voters). City Manager appointed by council. City Attorney and City Clerk are separately elected positions. ALL officeholder questions MUST have expiresAt. Current officeholders listed in officeholders array above. Mix of structure questions (durable) and current-officeholder questions (expiring).",
+        "Santa Monica council-manager government. 7-member at-large City Council, staggered 4-year terms. Mayor elected annually by council (NOT directly by voters). City Manager and City Attorney appointed by council. ALL officeholder questions MUST have expiresAt. Current officeholders listed in officeholders array above. Mix of structure questions (durable) and current-officeholder questions (expiring).",
     },
     {
       slug: 'civic-history',
@@ -86,13 +88,16 @@ export const santaMonicaCaConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Caroline Torosis', role: 'Mayor', termEnd: '2026-12-01T00:00:00Z' },
-    { name: 'Jesse Zwick', role: 'City Council Member / Mayor Pro Tem', termEnd: '2026-12-01T00:00:00Z' },
-    { name: 'Lana Negrete', role: 'City Council Member', termEnd: '2026-12-01T00:00:00Z' },
-    { name: 'Ellis Raskin', role: 'City Council Member', termEnd: '2028-12-01T00:00:00Z' },
-    { name: 'Douglas Sloan', role: 'City Attorney', termEnd: '2026-12-01T00:00:00Z' },
-    { name: 'Rick Chavez Zbur', role: 'California State Assembly Member', district: 'AD-51', termEnd: '2026-12-07T00:00:00Z' },
-    { name: 'Maria Elena Durazo', role: 'California State Senator', district: 'SD-26', termEnd: '2026-12-07T00:00:00Z' },
+    { name: 'Dan Hall', role: 'Mayor', termEnd: '2027-12-01T00:00:00Z' },
+    { name: 'Ellis Raskin', role: 'City Council Member / Mayor Pro Tem', termEnd: '2027-12-01T00:00:00Z' },
+    { name: 'Caroline Torosis', role: 'City Council Member', termEnd: '2030-12-01T00:00:00Z' },
+    { name: 'Lana Negrete', role: 'City Council Member', termEnd: '2030-12-01T00:00:00Z' },
+    { name: 'Ashley Oelsen', role: 'City Council Member', termEnd: '2030-12-01T00:00:00Z' },
+    { name: 'Barry Snell', role: 'City Council Member', termEnd: '2028-12-01T00:00:00Z' },
+    { name: 'Natalya Zernitskaya', role: 'City Council Member', termEnd: '2028-12-01T00:00:00Z' },
+    { name: 'Heidi von Tongeln', role: 'City Attorney (appointed by the City Council)', termEnd: '2028-01-01T00:00:00Z' },
+    { name: 'Rick Chavez Zbur', role: 'California State Assembly Member', district: 'AD-51', termEnd: '2028-12-04T00:00:00Z' },
+    { name: 'Brian Goldsmith', role: 'California State Senator', district: 'SD-24', termEnd: '2030-12-02T00:00:00Z' },
   ],
 
   // Wikipedia-first source URLs per carry-forward rule (Phase 58-02)

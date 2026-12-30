@@ -13,6 +13,7 @@ export interface OfficeholderEntry {
   name: string;       // Full name as it should appear in questions
   role: string;       // Role label, e.g. "Mayor", "City Council, Ward 3"
   termEnd: string;    // ISO 8601 date string, e.g. "2029-06-01T00:00:00Z"
+  termStart?: string; // Set only for someone who has not taken office yet; the replacement cron skips them until then
   district?: string;  // Optional plain text — prompt context only
 }
 

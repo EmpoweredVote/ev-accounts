@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:00:26.596Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/396a5833d13a75590c0ac8a44ede4442228b038ef680f241a803a02ceccfdaac",
+          "sha256": "396a5833d13a75590c0ac8a44ede4442228b038ef680f241a803a02ceccfdaac"
+        }
       }
     },
     {
@@ -42,7 +46,11 @@
       "provenance": {
         "fetched_by": "source-collector-wave3",
         "fetched_at": "2026-10-28T23:00:26.596Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ee079e0cbbe5138eeae43559ce3ea112af9061e5cacb6369ef7151b9a08193d4",
+          "sha256": "ee079e0cbbe5138eeae43559ce3ea112af9061e5cacb6369ef7151b9a08193d4"
+        }
       }
     },
     {
@@ -322,7 +330,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.192Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7e0f16dd5bb9ee9b160f153f9dacd2d89eb572beaf41c37e362dadf9345510a6",
+          "sha256": "7e0f16dd5bb9ee9b160f153f9dacd2d89eb572beaf41c37e362dadf9345510a6"
+        }
       }
     },
     {
@@ -343,7 +355,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.192Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7e0f16dd5bb9ee9b160f153f9dacd2d89eb572beaf41c37e362dadf9345510a6",
+          "sha256": "7e0f16dd5bb9ee9b160f153f9dacd2d89eb572beaf41c37e362dadf9345510a6"
+        }
       }
     },
     {
@@ -371,6 +387,193 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/WI-AB-324-2025.introduced.pdf",
           "sha256": "d814ae14dfcc4c45223cdbba60030204499773c3386b2eafc65e75acd3f7ac1a"
         }
+      }
+    },
+    {
+      "id": "a8ce2934882c21f9b67fdde793dce11b7354dc8a3131eefc8fbc727945f4bcbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab355",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-355-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-355-2025 (LegiScan sponsor list): Right to bodily autonomy, elimination of certain abortion-related regulations, and coverage of abortion under certain health care coverage plans. (FE).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-AB-355-2025/WI-AB-355-2025.introduced.txt",
+          "sha256": "8e17d84fbb132b242ab555268a9f6966bf4e1857f93b5dba9b6da4eb5c3f3d8d"
+        }
+      }
+    },
+    {
+      "id": "3edf7abbee065d650e345daebfc23a2a0fa8009e9c58a3fbedc33721f51e9825",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb271",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-271-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-271-2025 (LegiScan sponsor list): Right to bodily autonomy, elimination of certain abortion-related regulations, and coverage of abortion under certain health care coverage plans. (FE).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-271-2025/WI-SB-271-2025.introduced.txt",
+          "sha256": "0adcdab5ef371577fbe5ee8aa27264ddbc3ce5617c240b4e0e3f01f04d1493a1"
+        }
+      }
+    },
+    {
+      "id": "7525acac9ed6cfb7f9395b70edc122129453242a47514a19566a089cb0197419",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab1153",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1153-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 1153 (2026): Relating to: BadgerCare purchase option, basic plan, state-based insurance exchange, and granting rule-making authority. (FE)",
+      "subjects": [
+        "seek federal approval to let some people buy BadgerCare coverage, create a basic health plan for lower incomes, and set up a state insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07703abdf1b63f6fe306756b8a189ea30ea3eed9eb921f6749180ae5f584c22a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab1130",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1130-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 1130 (2026): A premium assistance individual income tax credit and making an appropriation. (FE)",
+      "subjects": [
+        "give a state tax credit for marketplace premiums to people who cannot get federal premium help but could have under 2021 to 2025 federal rul"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "27f2a181087e7fb4aa23ff888fcd9930458c9012f6171b2c8b50ade51ebdab96",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab307",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-307-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 307 (2025): The pupil participation limit in the state parental choice program.",
+      "subjects": [
+        "keep a limit on how many students from each school district can use the statewide private school voucher program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77028a4a22e3906ed0e16b26158ac7f8060a9c21c0370aacca4ae47c1bcf1d31",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "nay",
+      "motion": "Assembly PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly PASSAGE, 2025-11-19: nay (tally 54–44).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "09df23c0d648c628bd1c9092ac3c0003d631320cf5ade0162c80d919dd10705c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab314",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-314-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 314 (2025): Relating to: adopting gender-neutral terminology and incorporating gender-neutral marriage and parentage rights. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law, with gender-neutral words for spouses and parents"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd55e4d33510e59cb488c3b60c9104e7927d0a1de83c44b1d57e123f112d534c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb321",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-321-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 321 (2025): Relating to: adopting gender-neutral terminology and incorporating gender-neutral marriage and parentage rights. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law, with gender-neutral words for spouses and parents"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -439,6 +642,77 @@
       "found": 2,
       "at": "2026-11-10T22:15:40.192Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ann Roe\" Wisconsin assembly member asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ann Roe\" Wisconsin state representative campaign website issues abortion life reproductive rights; \"Ann Roe\" Wisconsin state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Ann Roe\" Wisconsin state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 8 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Ann Roe Representative to the Assembly Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:41:08.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Ann Roe\" Wisconsin state representative oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/59215/race/176/election/985"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ann Roe\" Wisconsin state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 2 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/59215/race/176/election/985 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

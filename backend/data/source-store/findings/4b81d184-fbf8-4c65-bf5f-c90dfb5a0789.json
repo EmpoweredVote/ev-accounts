@@ -1,0 +1,168 @@
+{
+  "politician_id": "4b81d184-fbf8-4c65-bf5f-c90dfb5a0789",
+  "findings": [
+    {
+      "id": "dbee06858d6f6100a2475582271bd154c002c466399f2787e728946be5af0572",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "“The time for half-measures has passed. Every day we delay action we risk another tragedy. Inaction tells our residents and our children that we value political convenience over their safety. I’m eager to support my colleagues and to partner with other local partners to keep our communities safe and to pass reasonable and long overdue firearm regulations such as restricting firearms in our parks and libraries and banning assault weapons.”",
+      "note": "Statement in a city release on the proposed St. Paul gun violence prevention ordinance",
+      "subjects": [
+        "assault weapons ban",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/90ac0bcd8f6faf201f6b32ef480e9e87dc3f011d79093cac833bf7bcbfad3df8",
+          "sha256": "90ac0bcd8f6faf201f6b32ef480e9e87dc3f011d79093cac833bf7bcbfad3df8"
+        }
+      }
+    },
+    {
+      "id": "8bf7cbedbb9ab0821f2c14107ab67105f030ee0a2f6300073f71e78f553e58e6",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/STPAUL/bulletins/42f3012?reqfrom=share",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I want to be clear: the real solution is universal healthcare.",
+      "note": "Own Ward 5 city council newsletter, on hospital merger and affording care",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Saint Paul Minnesota \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Her",
+        "search: Kaohly Her voter ID constitutional amendment vote Minnesota House"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"HwaJeong Kim\" Saint Paul Minnesota asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"HwaJeong Kim\" Saint Paul Minnesota guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"HwaJeong Kim\" Saint Paul Councilmember Minnesota campaign website issues abortion life reproductive rights; \"HwaJeong Kim\" Saint Paul Councilmember Minnesota candidate questionnaire voter guide answers abortion exceptions weeks; \"HwaJeong Kim\" Saint Paul Councilmember Minnesota abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 13 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"HwaJeong Kim Councilmember Ward 5 City of Saint Paul Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 1 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:03:29.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"HwaJeong Kim\" Saint Paul Minnesota oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"HwaJeong Kim\" Saint Paul Minnesota candidate questionnaire library book bans: finished",
+        "4 pages listed, 3 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"HwaJeong Kim Saint Paul Minnesota city council candidate questionnaire health care insurance\": finished",
+        "search 2 \"What has HwaJeong Kim of Saint Paul Minnesota city council said about health insurance, Medicare for All or the Affordable Care Act?\": finished",
+        "25 pages listed, 20 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:39:53Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

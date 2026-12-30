@@ -1,6 +1,289 @@
 {
   "politician_id": "049f5243-99f7-4a83-a2e5-fd8a471f1c73",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c62e41c578542b507ef8aa7a0c22588f3ecce2966b2e6aa708942337f793943a",
+      "kind": "record",
+      "url": "https://boe.ca.gov/lieber/about.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "office site bio says she authored law expanding the state assault weapons ban as Assemblymember",
+      "note": "office site bio says she authored law expanding the state assault weapons ban as Assemblymember The page says: Lieber also authored laws that made human trafficking a felony in California; established the Sexual Assault Victim's Bill of Rights; expanded the California Assault Weapons Ban;",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c0b71aecb9c73d7f6747ae4f0f5b4621f6119f502337e46fb6ad96ca72f9da8c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Sally_Lieber",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "A woman’s right to choose, access to education, equal pay and consumer protections benefit families and communities in numerous ways.",
+      "note": "Own campaign website as a candidate for the California Senate in 2012, as reprinted by Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c3e8f574b89f53005f71354898b31e30546bf9e40695d80f9457104b5bb26866",
+          "sha256": "c3e8f574b89f53005f71354898b31e30546bf9e40695d80f9457104b5bb26866"
+        }
+      }
+    },
+    {
+      "id": "ac3c1333f6a65d6e917bc86107259a5cf3f9c915a4438b957eced81090a4f146",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200520060AJR14",
+      "date": "2005-08-22",
+      "date_precision": "day",
+      "passage": "respectfully requests that Congress continue the federal offshore oil and gas leasing moratorium for fiscal year 2006 and beyond",
+      "instrument_id": "CA-AJR-14-2005",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "Coauthor of CA-AJR-14-2005 in the Legislature's own file, as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2006 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2006 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200520060AJR14.94.txt",
+          "sha256": "58c1324563cf2d939ec324b82dba901cf53d8e713c02b35c9a68661e4e2ac051"
+        }
+      }
+    },
+    {
+      "id": "689bc0b98369179ee23ac52a9abd9980b916c37c625c445865722d00df804fd4",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200520060AJR14",
+      "date": "2005-04-28",
+      "date_precision": "day",
+      "passage": "respectfully requests that Congress continue the federal offshore oil and gas leasing moratorium for fiscal year 2006 and beyond",
+      "instrument_id": "CA-AJR-14-2005",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-AJR-14-2005, floor vote, 2005-04-28: yea (tally 58-16), as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2006 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2006 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200520060AJR14.94.txt",
+          "sha256": "58c1324563cf2d939ec324b82dba901cf53d8e713c02b35c9a68661e4e2ac051"
+        }
+      }
+    },
+    {
+      "id": "ded041c07bcc92a0453bcbe5000b0d8f33b617233e7834ff56f910623a29db7f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200520060AJR14",
+      "date": "2005-08-18",
+      "date_precision": "day",
+      "passage": "respectfully requests that Congress continue the federal offshore oil and gas leasing moratorium for fiscal year 2006 and beyond",
+      "instrument_id": "CA-AJR-14-2005",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-AJR-14-2005, floor vote, 2005-08-18: yea (tally 54-14), as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2006 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2006 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200520060AJR14.94.txt",
+          "sha256": "58c1324563cf2d939ec324b82dba901cf53d8e713c02b35c9a68661e4e2ac051"
+        }
+      }
+    },
+    {
+      "id": "e9ff27a0f1dfa315364206e9744f278be34ae53c59a96c522c54079544da230e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200520060AJR55",
+      "date": "2006-09-07",
+      "date_precision": "day",
+      "passage": "respectfully requests that Congress continue the federal offshore oil and gas leasing moratorium for fiscal year 2007 and beyond",
+      "instrument_id": "CA-AJR-55-2006",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "Coauthor of CA-AJR-55-2006 in the Legislature's own file, as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2007 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2007 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200520060AJR55.96.txt",
+          "sha256": "11e8a840a9f1206820fa3394be3d603ab39daac95a434e036847e1daedcf589e"
+        }
+      }
+    },
+    {
+      "id": "f32f9cdd5faea353d5d5c4817dab63a0793fc014c7f0482b606dfcd7c2882e2f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200520060AJR55",
+      "date": "2006-08-10",
+      "date_precision": "day",
+      "passage": "respectfully requests that Congress continue the federal offshore oil and gas leasing moratorium for fiscal year 2007 and beyond",
+      "instrument_id": "CA-AJR-55-2006",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-AJR-55-2006, floor vote, 2006-08-10: yea (tally 54-16), as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2007 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2007 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200520060AJR55.96.txt",
+          "sha256": "11e8a840a9f1206820fa3394be3d603ab39daac95a434e036847e1daedcf589e"
+        }
+      }
+    },
+    {
+      "id": "6977917c8c697c3527b967cf187ab43c84b634511c162af290643a534af0aaef",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720080AJR51",
+      "date": "2008-08-12",
+      "date_precision": "day",
+      "passage": "respectfully requests that the Congress of the United States continue the federal offshore oil and gas leasing moratorium for the 2009 fiscal year and beyond",
+      "instrument_id": "CA-AJR-51-2008",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-AJR-51-2008, floor vote, 2008-08-12: yea (tally 44-30), as Assembly member. The measure asks Congress to keep the federal ban on new offshore oil and gas leases for 2009 and after.",
+      "subjects": [
+        "asks Congress to keep the federal ban on new offshore oil and gas leases for 2009 and after"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200720080AJR51.95.txt",
+          "sha256": "73f7d58aa6cc9904dc8bb65800f0c4291615d514d5afb2dbed40d7adcad9d62c"
+        }
+      }
+    },
+    {
+      "id": "d64a859ca15f9e3af09d531d7918c40a8405036628160b3070ace64134c1ab75",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720083AB9",
+      "date": "2008-03-12",
+      "date_precision": "day",
+      "passage": "there is hereby imposed an oil severance tax upon any producer for the privilege of severing oil from the earth or water in this state",
+      "instrument_id": "CA-ABX3-9-2008",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "Joint author of CA-ABX3-9-2008 in the Legislature's own file, as Assembly member. The measure would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies.",
+      "subjects": [
+        "would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200720083AB9.95.txt",
+          "sha256": "0d6526f8e2cca6affc5c4154b33df675f20daf33f5f2bfa50fe9224a1b203eed"
+        }
+      }
+    },
+    {
+      "id": "8cc24fa9bc6adcfb5eee2071f341ffcbffff8030567486b610578420064d70cd",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720083AB9",
+      "date": "2008-03-12",
+      "date_precision": "day",
+      "passage": "there is hereby imposed an oil severance tax upon any producer for the privilege of severing oil from the earth or water in this state",
+      "instrument_id": "CA-ABX3-9-2008",
+      "act": "yea",
+      "motion": "Assembly floor vote",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Assembly, CA-ABX3-9-2008, floor vote, 2008-03-12: yea (tally 45-30, failed: two thirds were needed), as Assembly member. The measure would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies.",
+      "subjects": [
+        "would put a 6 percent tax on oil taken from the ground and an extra 2 percent tax on large oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 49",
+        "fetched_at": "2026-12-27T23:20:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step49/ca/txt/200720083AB9.95.txt",
+          "sha256": "0d6526f8e2cca6affc5c4154b33df675f20daf33f5f2bfa50fe9224a1b203eed"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -53,6 +336,151 @@
       "found": 0,
       "at": "2026-11-13T01:27:26.488Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Sally Lieber Board of Equalization District 2 California \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sally Lieber\" California Board of Equalization District 2 asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Sally Lieber\" California Board of Equalization oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 8 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Sally Lieber\" California Board of Equalization campaign website issues abortion life reproductive rights; \"Sally Lieber\" California Board of Equalization candidate questionnaire voter guide answers abortion exceptions weeks; \"Sally Lieber\" California Board of Equalization abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Sally J. Lieber Board of Equalization California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 3 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:29:12.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 14 pages listed, 7 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:06:02Z",
+      "by": "border-security more searches, state officials of five states, part 2 (step 29)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Sally Lieber\" California Board of Equalization candidate questionnaire library book bans: finished",
+        "9 pages listed, 1 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/47391/race/30580/election/1454 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/47391/race/25621/election/1385 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Sally J. Lieber of California Board of Equalization District 2 said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Sally J. Lieber California Board of Equalization District 2 official website issues health care\": finished",
+        "18 pages listed, 11 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:08:57Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

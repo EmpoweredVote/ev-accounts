@@ -929,64 +929,451 @@
       }
     },
     {
-      "id": "f6a43689a075fd86c03c775846cb2aa1aeabf9d88297f53ae72ea957ec23ae15",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "The Second Amendment is very clear that the right to keep and bear arms shall not be infringed.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' (page is his 2022 primary profile; answer date not shown).",
+      "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "NC-H-981-2021",
+      "act": "yea",
+      "motion": "R2 For Adoption",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "NC House, R2 For Adoption, 2022-03-10: yea (tally 112–0); census gate: multi-subject.",
       "subjects": [
-        "general statement on gun rights",
-        "restrictions on gun ownership"
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
       ],
       "topic_keys": [
-        "gun-policy"
+        "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:01:42.900Z",
-        "method": "webfetch"
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
       }
     },
     {
-      "id": "8a05b99d6a95988acdc47f4f2a8a40a7899ad05b26e937c4fc89ef58a1a4c1bd",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "As your State Representative, I'm committed to lowering taxes, protecting life, upholding our Second Amendment, and supporting our law enforcement.",
-      "note": "Candidate statement on the same voter-guide profile; names upholding the Second Amendment as a commitment.",
+      "id": "9cd786d916bf0a4983059e6a47eb729c972a935d6b324266e7b1028bd8e20b77",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-981-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-981-2021 (LegiScan sponsor list): Expressing Support for Ukraine.",
       "subjects": [
-        "general statement on gun rights"
+        "Urges the federal government to increase domestic energy production to cut reliance on foreign oil"
       ],
       "topic_keys": [
-        "gun-policy"
+        "fossil-fuels"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:01:42.900Z",
-        "method": "webfetch"
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NC-H-981-2021.amended.txt",
+          "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
+        }
       }
     },
     {
-      "id": "b1c5d6201cdd7e502aaec72f1a757b76bbcd2c1681fd8ea63c954dff92baf47b",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
-      "note": "His rating on the same voter-guide questionnaire of a statement that victims of gun violence should be able to sue gun dealers and makers.",
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
       "subjects": [
-        "lawsuits against gun makers and dealers"
+        "time limits and bans on abortion"
       ],
       "topic_keys": [
-        "gun-policy"
+        "abortion"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:01:42.900Z",
-        "method": "webfetch"
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4dc0bb7c339ddf96e90d4d562ae6e841c13637e2cb814a3c211f7918d3e3d16e",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H28",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-28-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-28-2019 (LegiScan sponsor list): Prohibit Abortions After 13 Weeks.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-28-2019/NC-H-28-2019.amended.txt",
+          "sha256": "ae20e1881eb0ce7cfa89462f608b823b60d7845e67e35312a0b6b7794c413138"
+        }
+      }
+    },
+    {
+      "id": "9a358b0c4adde6cf1265f9c82a50d108a5aeb3a3b936bba3bc9eddbcb815840a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H31",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-31-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-31-2021 (LegiScan sponsor list): Detected Heartbeat/Prohibit Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-31-2021/NC-H-31-2021.amended.txt",
+          "sha256": "54c00d4200a225c3cd61d3e4282d50ad4b3751c7e4db17cc051531cbe69588fb"
+        }
+      }
+    },
+    {
+      "id": "b641eefcdd295acea781a66aec0c063f30daf6891adf5fc95edd1456d0c327ed",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H603",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-603-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-603-2019 (LegiScan sponsor list): Pain Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-603-2019/NC-H-603-2019.amended.txt",
+          "sha256": "27813b280d4f6e8c9b4ca2727c11386e8a1f4bd1998c80ff641879f41d90554a"
+        }
+      }
+    },
+    {
+      "id": "2843a1a0c1cdd99509c82718227cdb70ad38b974688776ac168057653de10854",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kyle_Hall_(North_Carolina)#Campaign_themes",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Property rights must be protected and fracking violates those rights.",
+      "note": "Their campaign statement quoted on Ballotpedia, as candidate, about fracking.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7388e09ecae074004f081772d693a7fe5bc93f4ed7d9874b8f752c2a4fa54c17",
+          "sha256": "7388e09ecae074004f081772d693a7fe5bc93f4ed7d9874b8f752c2a4fa54c17"
+        }
+      }
+    },
+    {
+      "id": "9a90427773aad5bdb0276cfd4f985974a0f60aaedc38e523c54aa8819146d269",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H636",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NC-H-636-2025",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2025-04-16: yea (tally 63–46); census gate: none.",
+      "subjects": [
+        "sexual content and vulgar language in school library media"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aee535e65f1700afd8cd50f0aac4fc75ad2e0c803c493de8ee2a99dc86c09a94",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-06-25: yea (tally 65–43); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8caeed2c0c1aa2b4171c4b0d7478e62468012b166f5c202cba6b56b273c6ff70",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Veto Override, 2025-07-29: yea (tally 72–48); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b363f1953832cb45ada6eb092bed69d02ab0f6831eddbfc5a540614c04432737",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2019-04-03: yea (tally 63–51); census gate: none.",
+      "subjects": [
+        "HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "421254ed9ac76d8eacc1cd5c8f929682639fd7f6efbb09408d3aadf1549a1339",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H464",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-464-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 464 (2019): Small Business Health Care Act",
+      "subjects": [
+        "set standards for health plans that employer associations offer members, including a ban on limits for preexisting conditions"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "26283144063e9d50d3afe1492c07218d52d76529c0a364210df8918bdfdc46c3",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H46",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-46-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 46 (2025): Make Healthcare Affordable",
+      "subjects": [
+        "require any bill adding a health insurance coverage requirement to repeal as many existing ones and fund the state's cost"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "193cfa34650c0c7c060ff8b5cfa8e56ee9e757e07e2b0a7b49517ca958c98a0f",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-823-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 823 (2023): Eliminate School Choice Program Waitlists",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8288f07612b30dc1dc77e4e9cc20847c95f821c56f63fc3de4681418742a602",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2023-05-17: yea (tally 65–45).",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "beeb480f0eea4c88b43b3dca05b533fec0b194ed1a197ce011980aaffa795763",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-07-30: yea (tally 69–47).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c02b054c46ebd1d602ffd6de7e5c5163760f103dd7e7e515b0508a45633d8f1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: yea (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -1040,6 +1427,138 @@
       "found": 3,
       "at": "2026-11-06T00:01:42.900Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kyle Hall\" North Carolina state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Kyle Hall Representative North Carolina 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 1 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:49:22.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kyle Hall\" North Carolina state representative oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kyle Hall\" North Carolina state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 0 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48517/race/8406/election/1206 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f6a43689a075fd86c03c775846cb2aa1aeabf9d88297f53ae72ea957ec23ae15",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "The Second Amendment is very clear that the right to keep and bear arms shall not be infringed.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' (page is his 2022 primary profile; answer date not shown).",
+        "subjects": [
+          "general statement on gun rights",
+          "restrictions on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:01:42.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "8a05b99d6a95988acdc47f4f2a8a40a7899ad05b26e937c4fc89ef58a1a4c1bd",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "As your State Representative, I'm committed to lowering taxes, protecting life, upholding our Second Amendment, and supporting our law enforcement.",
+        "note": "Candidate statement on the same voter-guide profile; names upholding the Second Amendment as a commitment.",
+        "subjects": [
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:01:42.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "b1c5d6201cdd7e502aaec72f1a757b76bbcd2c1681fd8ea63c954dff92baf47b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
+        "note": "His rating on the same voter-guide questionnaire of a statement that victims of gun violence should be able to sue gun dealers and makers.",
+        "subjects": [
+          "lawsuits against gun makers and dealers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:01:42.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

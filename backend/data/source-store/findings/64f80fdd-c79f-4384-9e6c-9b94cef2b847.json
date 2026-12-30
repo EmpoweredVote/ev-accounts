@@ -1,6 +1,105 @@
 {
   "politician_id": "64f80fdd-c79f-4384-9e6c-9b94cef2b847",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9c74e0ce6c52d93f78a38379c900d864fbd2ca40597d07a894568b8da50037e8",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/as-a-member-of-the-corporation-commission-clara-pratte-will-work-to-protect-consumers",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "So one of the commissioners has stated that, you know, he’s really interested in making sure that prices stay low by only focusing on things like oil and natural gas. But you don’t have to be an economist to know that taking out choices and options actually doesn’t lower prices.",
+      "note": "Blog for Arizona, quoted remarks on Corporation Commission and oil and gas, as candidate.",
+      "subjects": [
+        "oil and natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/709835deb59e5ddd0c4de66fe8cb7557950c5190a3992c32510714aeaf4348b6",
+          "sha256": "709835deb59e5ddd0c4de66fe8cb7557950c5190a3992c32510714aeaf4348b6"
+        }
+      }
+    },
+    {
+      "id": "5c1b4e489e0a565ab14b85e2ed890f1d02c6971f5e44c8a0cd058e80f165a7da",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/politics/2026-07-17/how-clara-prattes-childhood-on-the-navajo-nation-inspired-her-run-for-az-corporation-commission",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "What I'm saying is, we should be using cleanest and cheapest first, and then we can backfill as needed.",
+      "note": "KJZZ interview, on energy sources and older technologies, as candidate.",
+      "subjects": [
+        "energy mix",
+        "coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a01043f964987ea0d034f7d4c62bac9dcc5dca0ddc1c64f293f4e2409090a01f",
+          "sha256": "a01043f964987ea0d034f7d4c62bac9dcc5dca0ddc1c64f293f4e2409090a01f"
+        }
+      }
+    },
+    {
+      "id": "43d3bae4a9751610351ffed61d928869c89a3863ab1c9fdb4876427dff667f9f",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/the-show/2026-11-09/clara-pratte-is-the-1st-native-american-elected-to-arizona-statewide-office",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "passage": "And what it really taught me, because I worked both on the tribal side early in my career advocating for these coal assets to continue operation, and then seeing how it shifted so much economically as well as in many other ways, and wanting to make sure that we, as Navajo people, as tribal people, were able to participate in a new economy that could be both beneficial from an economic perspective, but also be better environmentally.",
+      "note": "KJZZ The Show interview, on coal and Navajo Power, as Corporation Commission winner.",
+      "subjects": [
+        "coal",
+        "Navajo Nation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/848c34a0bf6a8cae66b23c45f9cc0ea872e842272b798ede7598c2b40c03a900",
+          "sha256": "848c34a0bf6a8cae66b23c45f9cc0ea872e842272b798ede7598c2b40c03a900"
+        }
+      }
+    },
+    {
+      "id": "931c01bab2a394e09f66fe01ac2421f8c5558c8e014ccfaaef23a279d430aa3a",
+      "kind": "own-words",
+      "url": "https://claraforaz.com/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "For decades she has advocated for investment in small businesses, affordable energy and infrastructure projects in tribal and rural communities and led efforts to save northern Arizona jobs threatened by coal plant closures.",
+      "note": "Campaign site (claraforaz.com), about coal plant closures, as candidate.",
+      "subjects": [
+        "coal plant closures"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d524f967f295e343af3ab9886df6b644b9e8926b7d48df4316090b0ae1cca414",
+          "sha256": "d524f967f295e343af3ab9886df6b644b9e8926b7d48df4316090b0ae1cca414"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +125,194 @@
       "found": 0,
       "at": "2026-11-11T04:14:56.669Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 10 opened and read, 5 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Clara Pratte\" Arizona Commissioner campaign website issues abortion life reproductive rights; \"Clara Pratte\" Arizona Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Clara Pratte\" Arizona Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 7 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 11 opened and read, 8 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Clara Pratte\" Arizona Commissioner oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Clara Pratte\" Arizona Corporation Commission official campaign website issues priorities",
+        "search: \"Clara Pratte\" Arizona Corporation Commission candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Clara Pratte\" Arizona Corporation Commission \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://claraforaz.com",
+        "https://azcleanelections.gov/arizona-elections/voter-education-guide/primary-text-corporation-commissioner",
+        "https://guides.vote/guide/nonpartisan-voters-guide-to-the-2026-arizona-corporation-commission/",
+        "https://guides.vote/wp-content/uploads/2026/08/Arizona-Corporate-Commission-Guide.pdf",
+        "https://ballotpedia.org/Clara_Pratte",
+        "https://www.kold.com/2026/09/29/tucson-now-clara-prattes-plan-arizona-corporation-commission/",
+        "https://www.kjzz.org/politics/2026-07-17/how-clara-prattes-childhood-on-the-navajo-nation-inspired-her-run-for-az-corporation-commission",
+        "https://bluevoterguide.org/AZ/candidate_Clara_Pratte/728804",
+        "https://www.ballotready.org/people/clara-pratte",
+        "https://claraforaz.com/",
+        "https://www.claraforaz.com/media"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Clara Pratte Arizona Commissioner campaign website issues abortion; Clara Pratte Arizona candidate questionnaire forum abortion Roe v. Wade; What has Commissioner Clara Pratte of Arizona said about abortion?); 23 pages listed or crawled, 13 opened, 8 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.856Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Clara Pratte\" Arizona Commissioner candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/95850/race/30437/election/1455 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.192Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.119Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Clara Pratte of Arizona Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Clara Pratte Arizona Commissioner official website issues health care\": finished",
+        "18 pages listed, 12 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:14:48Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

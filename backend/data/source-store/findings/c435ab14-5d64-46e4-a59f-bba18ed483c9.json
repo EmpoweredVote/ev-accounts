@@ -116,6 +116,334 @@
           "sha256": "ef4cb64fc242ae7df425557408dc449e1507668db996e81266a94029eb68522b"
         }
       }
+    },
+    {
+      "id": "424068479e921e5c1b3b262e12d2c30d4c8db67abcb40763857c9faa9f8b427f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3598",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3598-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2025-01-16, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-3598-2025 (filed 2025-01-16, petitioner list printed on the bill): H 3598 (2025-2026 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-H3598-2025",
+          "sha256": "0d3bb75a0d8d984614ab6059f98e96b24dc4fcbfcc27be6c7525f693d781c7d0"
+        }
+      }
+    },
+    {
+      "id": "65d559b3a7f15f45de78ccf5637805c9649afd6b623c8e92f609d7f97f6e6f18",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4005",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4005-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-14, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4005-2023 (filed 2023-06-14, petitioner list printed on the bill): H 4005 (2023-2024 Massachusetts Regular Session): Ensuring freedom to read in the Commonwealth.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4005-2023.introduced.txt",
+          "sha256": "a88ea758e26d43f853063a5094b229175c4121097d6490fe02a23cf1aac90f7e"
+        }
+      }
+    },
+    {
+      "id": "851d4f0cd1f067a2dc362f2cf1b4d1d31a650c6287cad743ee1dd18ab0e555e7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2328-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2025-01-08, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2328-2025 (filed 2025-01-08, petitioner list printed on the bill): S 2328 (2025-2026 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:25.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-S2328-2025",
+          "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
+        }
+      }
+    },
+    {
+      "id": "4f47bce1958c5f1c6d03115bfbfdbe512dc2c3e8c846eaa791943f7ecd49b0ab",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H688/2023",
+      "date": "2023-02-16",
+      "date_precision": "day",
+      "instrument_id": "MA-H-688-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H688 (2023). People may register and vote on the same day by showing proof of where they live. Photo ID is not required: a utility bill or bank statement is accepted alone. The bill says: \"by presenting proof of residence ... a copy of a current utility bill, bank statement, government check, residential lease agreement\". Joined as a sponsor of Massachusetts bill S396 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4e28287e2ecd413d4e0f09b8911c72829e3a0c8110bae161a46758fc3fd9fb51",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S396/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-S-396-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H688 (2023). People may register and vote on the same day by showing proof of where they live. Photo ID is not required: a utility bill or bank statement is accepted alone. The bill says: \"by presenting proof of residence ... a copy of a current utility bill, bank statement, government check, residential lease agreement\". Joined as a sponsor of Massachusetts bill S396 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a4050b23515653c57f2c127887f52344dd758108a21d5c66ab03c570c57a550f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3594",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "MA-H-3594-2025",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "97b25a23672c6220d9defaab62ec5a6d175369afebed22eb28f4042916677935",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2696",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2696-2025",
+      "act": "yea",
+      "motion": "Senate Passed to be engrossed Roll Call #104",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Passed to be engrossed Roll Call #104, 2025-11-13: yea (tally 35–3); census gate: near-unanimous.",
+      "subjects": [
+        "book challenges in school and public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7e1b77efd1e5362f94c20cd8bb18773423d6adab31565c5b6696fab66dde0ac",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S683.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-683-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 683 (2019): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "951844193401a833bc31476bb727ad38c392213a0a31161f24eddcce24eaf9bb",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/S766.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-S-766-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 766 (2021): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "743c737f9c8a341c2591b8cde71e2d41f8d9d6e96f2ae224090a7f61e1e3f93a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H1239.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1239-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1239 (2023): An Act establishing Medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e72bbdb7bd94bb8895827374b4f83f475cd2a8cde39c32215606aaf38d48a859",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S860.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-860-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 860 (2025): An Act establishing medicare for all in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c8979f2f63a95d937ee7e0e8e92ad45c036000a7a052684c70784cc85a80d1ef",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H1405.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1405-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1405 (2025): An Act establishing Medicare for All in Massachusetts",
+      "subjects": [
+        "create one public health plan, the Massachusetts Health Care Trust, to cover every resident of the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f792a0392fec0f1e947b664a9d1d630a8c756cdd6b6230865e02806849e4cec0",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/HD3448.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-HD-3448-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HD 3448 (2019): An Act establishing a special commission to study the implementation of single payer health care in the Commonwealth",
+      "subjects": [
+        "set up a commission to study single-payer health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -195,6 +523,62 @@
       "found": 0,
       "at": "2026-11-01T01:44:08.000Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Paul Feeney\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Paul R. Feeney Senator Massachusetts 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 3 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:30:17.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Feeney\" Massachusetts state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Feeney\" Massachusetts state senator candidate questionnaire library book bans: finished",
+        "2 pages listed, 2 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

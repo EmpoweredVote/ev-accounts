@@ -1,0 +1,211 @@
+{
+  "politician_id": "f0d4ce8b-4ed7-45ec-b08e-439dded83313",
+  "findings": [
+    {
+      "id": "d9d4e565766d152705fe764defb2a06f68477294572d74af307fb135856d95bd",
+      "kind": "own-words",
+      "url": "https://opportunitynowsanjose.squarespace.com/blog/sj-d10-candidates-stake-out-their-positions-on-measure-e-reallocation-question",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "I know we need both more permanent affordable housing and more safe and decent quick build shelters to end the era of street homelessness. But this isn’t an either/or question. We must shift the balance of Measure E funding in order to build the shelter we need now to bring everyone in-doors and away from our creeks and waterways.",
+      "note": "Said the city needs both, but called for moving housing money to shelter now, in a written candidate answer published in May 2024. Their words: \"We must shift the balance of Measure E funding in order to build the shelter we need now\"",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "homelessness-response Stage 5 step 3",
+        "fetched_at": "2026-12-23T08:45:00Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "saved-pages/49c9b29ab8e5d2b60cf31d39fae1661a02f01d959088cbabb118158fe37f2c8f",
+          "sha256": "49c9b29ab8e5d2b60cf31d39fae1661a02f01d959088cbabb118158fe37f2c8f"
+        }
+      }
+    },
+    {
+      "id": "212366f3ba50c13763b0fb3fe95580e8531433352054c29619a7fab724c566d3",
+      "kind": "record",
+      "url": "https://sanjose.legistar.com/View.ashx?GUID=4A901FD9-ACA0-40CD-B1C8-EDED7CE121D6&ID=1411227&M=M",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "San Jose City Council, item 3.3: a charter change to allow ranked-choice voting to fill empty seats, moved to 2028 with more study",
+      "note": "City council minutes, voted No. The page says: 1. Return to the City Council by December 2026 with additional analysis regarding Ranked Choice Voting (RCV) in neighboring and comparable jurisdictions, including San Francisco, Oakland, and any other California municipalities; and 2. The analysis shall encompass, at a minimum, voter turnout, quantified fiscal impact data, voter education expenditures, and any other factors deemed relevant to a comprehensive evaluation. (8-2-1; Noes: Foley, Casey; Absent: Ortiz)",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T20:17:37Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: San Jose city council mayor Mahan \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"George Casey\" San Jose California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"George Casey\" San Jose California guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"George Casey\" San Jose Council Member California campaign website issues abortion life reproductive rights; \"George Casey\" San Jose Council Member California candidate questionnaire voter guide answers abortion exceptions weeks; \"George Casey\" San Jose Council Member California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 9 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"George Casey Council Member City of San Jose California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:54:54.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T01:55:53Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:01:26Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 7 pages listed, 4 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:02:44Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 62)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"George Casey\" San Jose California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"George Casey\" San Jose California candidate questionnaire library book bans: finished",
+        "8 pages listed, 5 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"George Casey San Jose California city council candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 15 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:58:54Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

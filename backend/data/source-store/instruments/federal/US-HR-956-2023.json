@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-956-2023",
+  "scope": "federal",
+  "title": "HR 956 (118th Congress): No Drilling in the North Atlantic Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/956",
+    "https://www.govinfo.gov/bulkdata/BILLS/118/1/hr/BILLS-118hr956ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "118 HR 956 IH: No Drilling in the North Atlantic Act of 2023 U.S. House of Representatives 2023-02-09 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I118th CONGRESS1st SessionH. R. 956IN THE HOUSE OF REPRESENTATIVESFebruary 9, 2023Mr. Smith of New Jersey introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo prohibit oil and gas exploration, development, and production in the North Atlantic Planning Area of the Outer Continental Shelf.1.Short titleThis Act may be cited as the No Drilling in the North Atlantic Act of 2023.2.Prohibition on oil and gas exploration, development, and production in the North Atlantic Planning Area(a)In generalNotwithstanding section 8 of the Outer Continental Shelf Lands Act (43 U.S.C. 1337), the Secretary of the Interior may not lease any area in the North Atlantic Planning Area of the Outer Continental Shelf for oil and gas exploration, development, or production.(b)No effect on existing leasesSubsection (a) shall not affect any oil and gas leases issued before the date of enactment of this section.",
+  "sponsors": [
+    {
+      "name": "Christopher H. Smith",
+      "politician_id": "99022a78-79ea-417c-8a7c-0bc5f773e329",
+      "role": "prime",
+      "version": "introduced 2023-02-09"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:43:20.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-956-2023.introduced.txt",
+      "sha256": "fcc30185992b27705caf98b6e01c03cb7aa88599686fce12b3c2326a4a06fff1"
+    }
+  }
+}

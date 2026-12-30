@@ -12,8 +12,8 @@ roles:
   - coder
 names_instruments: true
 names_people: false
-coder_line: '**Parts that change different measures of one permit (money, length of term, training) are never netted: no rung, no direction** (FL-H-809-2020: a fee cut beside a shorter term and renewal training). This narrows part (1) of `gun-policy.s5-two-way-bills`: only parts in the same measure net, as a lifetime term beside a fee rise does, since the lifetime term ends the renewal fee (TN-SB-2289-2019).'
-coder_line_hash: a5650f764bd1cfddb643241f32b8dd092e2c3a0d046434d1c979a61143d2f095
+coder_line: '**Parts that change different measures of one permit (money, length of term, training) are never netted: no rung, no direction** (FL-H-809-2020: a fee cut beside a shorter term and renewal training). This narrows part (1) of `gun-policy.s5-two-way-bills`: only parts in the same measure net, as a lifetime term beside a fee rise does where the lifetime term ends a renewal fee that prior law set.'
+coder_line_hash: 4dd67a103a7896c50ccec5276960f62d1dbb4f0ff5c92ac2060440fd178b3611
 status: active
 ruled:
   date: '2026-12-16'
@@ -37,3 +37,4 @@ answer:
 - **Question:** On gun-policy, are parts that change different measures of one permit (money, length, training) netted?
 - **Ruling:** lets go with the recommendations
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-measures.
+- **Corrected 2026-12-18 (lessons review):** in coder_line, "since the lifetime term ends the renewal fee (TN-SB-2289-2019)" is replaced by "where the lifetime term ends a renewal fee that prior law set": Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021)). The proposal's reading A keeps the words as ruled. The decision is unchanged.

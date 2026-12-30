@@ -917,6 +917,478 @@
           "sha256": "a85203bc7bb85c73220c7fdc7e332e23a7fdef432ae26301b32aa7fec6a2d3bd"
         }
       }
+    },
+    {
+      "id": "82105a45d3b10bd9814f8fe3899a1224aa97dd39bd4e7af4e344bb86bb6500a2",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#9)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#9), 2019-02-13: yea (tally 29–18); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "2ff029fb78b287134dd2ab38f0954b1f6f8f46f1774fd08122d1a58eb267b5d4",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#33)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#33), 2019-04-22: yea (tally 30–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "7cce3c79ed536d42dfae90d152d9d420a8a19a46eefbe7555dd779b109d58903",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6432&year=2019",
+      "date": "2020-02-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6432-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#11)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#11), 2020-02-17: yea (tally 35–12); census gate: none.",
+      "subjects": [
+        "Keeps and extends the ban on oil and gas leasing in state coastal waters, adding infrastructure that serves federal offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/WA-SB-6432-2019.engrossed.txt",
+          "sha256": "1258475e9ba5cd8eeb29a6941807ef7c32477e79fc24ad2bbea96b4808a6d276"
+        }
+      }
+    },
+    {
+      "id": "d55400704298fbfd770c2b5b40b27dfd029d9fc9f957c6d687048ab55edbc06b",
+      "kind": "own-words",
+      "url": "https://www.govtech.com/security/washington-secretary-of-state-talks-election-threats",
+      "date": "2022-06-22",
+      "date_precision": "day",
+      "passage": "\"As for this misinformation or disinformation, this narrative that elections are somehow rigged is simply not true,\" Hobbs said. \"But we haven't really been talking about it.\"",
+      "note": "Steve Hobbs, quoted in an interview article. Hobbs, quoted from a June 22, 2022 Columbian report and carried on GovTech. General statement that rigged-election claims are untrue; it does not name 2020 or Biden. The page itself does not mention the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.056Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/85d86317c427a36f0fdb85e88b296c307a3d6fa6b9cb2e8d47c7c05de5a7fed8",
+          "sha256": "85d86317c427a36f0fdb85e88b296c307a3d6fa6b9cb2e8d47c7c05de5a7fed8"
+        }
+      }
+    },
+    {
+      "id": "a83884b740d8c80afdfdb1c6282202d39606784bfacc83348f6ef0302a7f9b71",
+      "kind": "own-words",
+      "url": "https://lynnwoodtimes.com/?p=51260",
+      "date": "2026-05-10",
+      "date_precision": "day",
+      "passage": "All it does is cost Americans the ability to access the ballot box",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be50f01bd866069608c0637f4aeabdd3d57d083b4f79f05c4d599e70569fadc0",
+          "sha256": "be50f01bd866069608c0637f4aeabdd3d57d083b4f79f05c4d599e70569fadc0"
+        }
+      }
+    },
+    {
+      "id": "1d89516d50c28430e755506c390ddb203e0eb7e91897a61e765ded4130dd10dd",
+      "kind": "own-words",
+      "url": "https://bencodems.org/?p=29382",
+      "date": "2024-07",
+      "date_precision": "unknown",
+      "passage": "I am proudly and loudly a pro-choice Democrat.",
+      "note": "His campaign post for Secretary of State, July 2024.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e2ccd12791af0495ee7c13646da19032214686b8b304c7a84d1740fbc3793643",
+          "sha256": "e2ccd12791af0495ee7c13646da19032214686b8b304c7a84d1740fbc3793643"
+        }
+      }
+    },
+    {
+      "id": "eee20ca6c197b75c2591890bbdc8cc4b78641f5e3750f838e007faeb0293d6a6",
+      "kind": "record",
+      "url": "https://bencodems.org/?p=29382",
+      "date": "2024-07",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "his own account of sponsoring the Reproductive Parity Act as a state senator (bill number and year not printed).",
+      "note": "his own account of sponsoring the Reproductive Parity Act as a state senator (bill number and year not printed). The page says: I sponsored the Reproductive Parity Act in the State Senate, which required all insurance plans in Washington that cover maternity care also cover abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6e00f772378686b20d7c2fdedd725750772701a34e34fa63d67027316117207f",
+      "kind": "own-words",
+      "url": "https://31stdistrictdemocrats.org/wa-sec-of-state-steve-hobbs/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "10. Do you support women’s unrestricted access to reproductive healthcare? Yes",
+      "note": "His answer on a party endorsement questionnaire.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e138e0ea79514937e584e5e3a77db14eb9e0625dc7d26a8575eace463330629b",
+          "sha256": "e138e0ea79514937e584e5e3a77db14eb9e0625dc7d26a8575eace463330629b"
+        }
+      }
+    },
+    {
+      "id": "2adce36cfa7fbc9cc4203043d5a7dd766abe3e51a0e9a1fd0f2f9cedc1e228a4",
+      "kind": "own-words",
+      "url": "https://www.yakimaherald.com/news/northwest/false-voter-fraud-claims-are-red-meat-for-maga-base-washington-officials-say/article_1f1f7712-f91e-55f7-8305-507944b3c3bb.html",
+      "date": "2026-06-15",
+      "date_precision": "day",
+      "passage": "All the signs are kind of pointing to what Trump did when he lost the election in 2020",
+      "note": "As secretary of state, about claims of fraud made in 2026. Page opened in the browser with Chris Andrews present, 2026-12-26.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "pages opened with Chris Andrews (2020-election step 57)",
+        "fetched_at": "2026-12-27T00:06:03.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/6e63f49a943f67943dc7fe95893f0da3d5365d52f88ac38a8c16aa9c36e8ce05",
+          "sha256": "6e63f49a943f67943dc7fe95893f0da3d5365d52f88ac38a8c16aa9c36e8ce05"
+        }
+      }
+    },
+    {
+      "id": "a802c560adacf27f30588d82f3c4a64be4d776559484b31e86f9e785c8392d83",
+      "kind": "own-words",
+      "url": "https://37dems.org/wp-content/uploads/2024/05/State-Executive-_-Secretary-of-State-_-Steve-Hobbs.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "In the last three legislative sessions, we've made major strides in voter access and ease of registration, cyber- and physical security of election tools and voting centers, security of election workers in a period when we're witnessing historic turnover of seasoned election officials due to threats and harassment, protection of public libraries and the freedom to read, and accessibility of state business services.",
+      "note": "King County Democrats 2024 endorsement questionnaire answer, as candidate for Secretary of State, on public libraries and the freedom to read.",
+      "subjects": [
+        "freedom to read",
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 15 search",
+        "fetched_at": "2026-12-24T23:44:18.729Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1e51f481b5136f901a06776d31d89be8786203be387c87b6f0cbdc5b2e3c27fb",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2408&Year=2017&Initiative=false",
+      "date": "2018-03-07",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2408-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the Senate (#9)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the Senate (#9), 2018-03-07: yea (tally 30–18).",
+      "subjects": [
+        "require some insurers that cover public or school employees to also sell plans on the state marketplace in certain counties"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "160173caa4b70a63270a5b85921ef4171811bf7be5430f339aa242b102eb65ef",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5526 (2019): Increasing the availability of quality, affordable health coverage in the individual market.",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a20f65018e5ff89f0bc01ff83ee97f5da05b3d051f0fb774f34e684c5fbcf93e",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#22)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#22), 2019-03-13: yea (tally 36–13).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ad4e3bb6ce35f09689653ec17a729424abda36059320643deb1bce562536db3c",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5526&Year=2019&Initiative=false",
+      "date": "2019-04-27",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5526-2019",
+      "act": "yea",
+      "motion": "Senate Final Passage as Recommended by Conference Committee (#8)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Recommended by Conference Committee (#8), 2019-04-27: yea (tally 27–21).",
+      "subjects": [
+        "require standard health plans on the state marketplace and a proposal to help people under five times the poverty level pay premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5dd272ab5a4e99360eec11e28e2224560108ce4968badbd3d2f53da39b7115a7",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2338&Year=2019&Initiative=false",
+      "date": "2020-03-06",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2338-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#61)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#61), 2020-03-06: yea (tally 30–18).",
+      "subjects": [
+        "apply rules against discrimination and on mental health coverage to additional kinds of health plans, including short-term and student plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2b8df2e417aa27b1ca84808a7576a037ec37811b8d0ffe00af33ce7c5844f4a",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1870&Year=2019&Initiative=false",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1870-2019",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate (#12)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage as Amended by the Senate (#12), 2019-03-27: yea (tally 28–17).",
+      "subjects": [
+        "bar health insurers from denying or limiting coverage because of health conditions people already have"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67195d4c3d6ff654c5499e41d031aa8aace2f8690c9ea593733279831b84b570",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-03-02",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#16)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#16), 2021-03-02: yea (tally 30–18).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "649cd5d2c7f19e7df8258877f04cd635c70b96768a9cd135fcd1865babb2daf1",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5377&Year=2021&Initiative=false",
+      "date": "2021-04-19",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5377-2021",
+      "act": "yea",
+      "motion": "Senate Final Passage as Amended by the House (#11)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "WA Senate, Senate Final Passage as Amended by the House (#11), 2021-04-19: yea (tally 28–21).",
+      "subjects": [
+        "help some people who buy plans on the state marketplace pay premiums and out-of-pocket costs, if money is provided"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2cab1dda092e89779f0fb029928504edfc9b449757340642abf6ffcd829cb79",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/law/Journals/2012/SJ_12_024.htm",
+      "date": "2012-02-01",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6239-2012",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WA Senate, Final passage, 2012-02-01: yea (tally 28–21).",
+      "subjects": [
+        "a bill to open civil marriage in Washington to same-sex couples, while no church has to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -945,6 +1417,107 @@
       "found": 0,
       "at": "2026-11-13T20:48:07.845Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steve Hobbs Secretary of State Washington \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Steve Hobbs \"2020 election\" interview OR Big Lie OR Jan. 6 (returned Katie Hobbs of Arizona, a namesake, discarded)",
+        "search (extended): Steve Hobbs 2020 Trump lost Biden disinformation interview",
+        "search: Washington Secretary of State Steve Hobbs says 2020 election was secure (returned only Katie Hobbs)",
+        "opened: https://www.newsweek.com/new-washington-secretary-state-creating-plan-counter-disinformation-around-elections-1652206 (no 2020 quote)",
+        "opened: https://www.govtech.com/security/washington-secretary-of-state-talks-election-threats",
+        "opened: https://www.kold.com/2021/02/05/hobbs-other-state-officials-discuss-election-conspiracy-circus/ (Katie Hobbs, discarded)",
+        "blocked: https://www.kxly.com/news/local-news/top-wa-election-official-plans-to-focus-on-fighting-misinformation/article_3d2851df-3257-5cff-985a-d965c2087c8d.html (429)",
+        "blocked: https://www.seattletimes.com/seattle-news/politics/wa-gop-fights-secretary-of-states-effort-to-track-election-misinformation/ (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.056Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Steve Hobbs\" Secretary of State \"voter ID\" OR \"photo ID\"",
+        "search: \"Steve Hobbs\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement",
+        "search: \"Steve Hobbs\" Washington voter ID sworn statement utility bill interview",
+        "https://sos.wa.gov/node/13727",
+        "https://www.knkx.org/government/2026-03-26/washington-secretary-of-state-opposes-republican-bill-to-overhaul-voting",
+        "https://www.spokesman.com/stories/2026/mar/19/save-act-would-cost-wa-millions-to-run-elections-s",
+        "https://lynnwoodtimes.com/2026/02/11/hobbs-save-america-act",
+        "https://www.fox13seattle.com/news/wa-save-america-act-impacts-voters",
+        "https://www.sos.wa.gov/node/13706",
+        "https://www.peninsuladailynews.com/?p=263122",
+        "https://www.cantwell.senate.gov/download/02242026-senate-dems-presser_transcript&download=1"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Hobbs\" Washington Secretary of State asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steve Hobbs\" Washington Secretary of State campaign website issues abortion life reproductive rights; \"Steve Hobbs\" Washington Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Steve Hobbs\" Washington Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 12 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steve Hobbs\" Washington Secretary of State oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steve Hobbs\" Washington Secretary of State candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

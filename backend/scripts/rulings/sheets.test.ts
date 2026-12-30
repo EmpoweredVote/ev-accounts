@@ -160,6 +160,13 @@ describe('writeCoderRulings', () => {
     for (const sn of sentences) expect(flat).toContain(sn);
   });
 
+  it('the standing text does not say a site the person runs is not their own words (stage5.person-run-sites)', () => {
+    // Until 2026-12-23 it still called all third-person text "not own words", against the ruling of that day.
+    const tpl = readFileSync(join(repoGitRoot(), '.claude/skills/season-topic-prep/templates/stage5-coder-rulings-standing.md'), 'utf8').replace(/\s+/g, ' ');
+    expect(tpl).not.toMatch(/third-person text[^.]*not own words/);
+    expect(tpl).toMatch(/A site the person runs [^.]*is own words even in the third person/);
+  });
+
   it('coder sheet leaves local-only rulings off the state and federal sheets', () => {
     const out = coderSheet([mk('a', { scope: { topics: ['t'] } }), mk('loc', { scope: { topics: ['t'], levels: ['local'] } })], 't');
     expect(out).toContain('[a]');

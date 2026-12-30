@@ -1,0 +1,38 @@
+{
+  "id": "US-S-104-2025",
+  "scope": "federal",
+  "title": "S 104 (119th Congress): Overturn Biden’s Offshore Energy Ban Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/104",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/1/s/BILLS-119s104is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "119 S104 IS: Overturn Biden’s Offshore Energy Ban Act U.S. Senate 2025-01-15 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II119th CONGRESS1st SessionS. 104IN THE SENATE OF THE UNITED STATESJanuary 15, 2025Mr. Cruz introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo rescind Presidential memoranda on the withdrawal of certain areas of the outer Continental Shelf from oil or natural gas leasing.1.Short titleThis Act may be cited as the Overturn Biden’s Offshore Energy Ban Act.2.Rescission of Presidential Memoranda on the withdrawal of certain areas of the outer Continental ShelfThe following Presidential memoranda shall have no force or effect:(1)The Presidential memorandum entitled Memorandum on the Withdrawal of Certain Areas of the United States Outer Continental Shelf from Oil or Natural Gas Leasing, and dated January 6, 2025, relating to the Gulf of Mexico, Atlantic, and Pacific areas of the outer Continental Shelf.(2)The Presidential memorandum entitled Memorandum on the Withdrawal of Certain Areas of the United States Outer Continental Shelf from Oil or Natural Gas Leasing, and dated January 6, 2025, relating to the Bering Sea areas of the outer Continental Shelf.",
+  "sponsors": [
+    {
+      "name": "Ted Cruz",
+      "politician_id": "a8bda21a-a5ca-4c15-9612-10fad5d5c9d6",
+      "role": "prime",
+      "version": "introduced 2025-01-15"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:33:24.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-104-2025.introduced.txt",
+      "sha256": "1ab8ffdb5bca6f141d8336567433e8cf65e9869475465be6cce84672356476c7"
+    }
+  }
+}

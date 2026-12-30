@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "search-ks-2026-11-04",
         "fetched_at": "2026-11-04T16:55:45.995Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e57becca51d766de9ba44c9202b018a6781b378ea090d9deff8a6647146dc5e5",
+          "sha256": "e57becca51d766de9ba44c9202b018a6781b378ea090d9deff8a6647146dc5e5"
+        }
       }
     },
     {
@@ -201,6 +205,135 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "fbfb76a8f454b112864e0d28c5c6126ac7c80cfa1126b26ef64ed6d25a1d0485",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2440/",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2440-2025",
+      "act": "yea",
+      "motion": "House Final Action - Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "KS House, House Final Action - Passed, 2026-02-12: yea (tally 119–0); census gate: near-unanimous.",
+      "subjects": [
+        "Spares owners of tax-exempt oil leases from filing an exemption request"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/KS-HB-2440-2025.enrolled.txt",
+          "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
+        }
+      }
+    },
+    {
+      "id": "7d26549656652c0e29d908c892bbc24cf96763906a506b8b8d422ee2695c6ff2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-03-27: yea (tally 87–35); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ac7cd24eec9890e10fe999d05d7048f2d1db332d62db0fdc8784f652f01cbe88",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2703/",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2703-2025",
+      "act": "yea",
+      "motion": "Final Action - Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS House, Final Action - Passed, 2026-02-19: yea (tally 87–35).",
+      "subjects": [
+        "require the insurance department, when a legislator asks, to report how a health insurance bill would affect costs for covered people"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "92474c3dce11a7c29ac88140d2c0c3a5719874aade900d77a6f79fb2d569f34f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Conference Committee Report was adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted, 2026-03-27: yea (tally 87–37).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0ac3f1f034a4fca6ad1e70cc0b1bdb9882cb1417f0599448391c12894a906b7c",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-04-09: yea (tally 85–38).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -242,6 +375,78 @@
       "found": 4,
       "at": "2026-11-04T19:13:24.934Z",
       "by": "identity-ks-2026-11-04"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Shawn Chauncey\" Kansas state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Shawn Chauncey\" Kansas state representative campaign website issues abortion life reproductive rights; \"Shawn Chauncey\" Kansas state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Shawn Chauncey\" Kansas state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Shawn Chauncey Representative Kansas 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 1 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:20:43.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Shawn Chauncey\" Kansas state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Shawn Chauncey\" Kansas state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 3 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/82368/race/28409/election/1429 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82368/race/11633/election/1246 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/82368/race/11633/election/1121 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

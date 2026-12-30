@@ -1,6 +1,248 @@
 {
   "politician_id": "230d1dac-ddbc-472d-9314-89967917eb5a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1843ac89a62bef522068e88465c3b7c126348dc00cee8c115fb788bc0d5626dd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2026-09-14): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "0b38ebfe5b30fa6a9c696469792840676c8e831e11e9d0febbe4e8f07963721d",
+      "kind": "own-words",
+      "url": "https://blair.house.gov/media/press-releases/us-congressman-everton-blair-introduces-the-sun-act-to-transform-highway-corridors-into-clean-energy-and-high-speed-broadband-hubs",
+      "date": "2026-10-13",
+      "date_precision": "day",
+      "passage": "We need innovative, but practical solutions that lower costs for working families while building a cleaner, more resilient future. The SUN Act meets this moment.",
+      "note": "House press release quoting him on his SUN Act, which would allow clean energy, EV charging and grid use of highway medians. It says nothing about drilling or mining for oil, gas or coal; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:08.104Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a96f9d110a3765a4fa7822cfe7b2757602ae842007c9cd7af007aa61bdf82cc9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-11-05",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2026-11-05): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "fdb22ed380012dc1428e6ee0a822a9e983f366136364b97777ba38173356cf2e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2790",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2790-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-11-09",
+      "note": "co sponsor of US-HR-2790-2025 (cosponsor 2026-11-09): HR 2790 (119th Congress): GOSAFE Act.",
+      "subjects": [
+        "ban on listed gas-operated semiautomatic guns",
+        "limits on large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2790-2025.introduced.txt",
+          "sha256": "7b9a9d8074d6539ac08d94649083a6cf478e5a803779512513b14e4adb4c2635"
+        }
+      }
+    },
+    {
+      "id": "3a7e1ee878b45403af0d30ddfd48563ca8be5335e6e0fff67b3cf0a5d132cbf4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor, listed on congress.gov 2026-12-23",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor, listed on congress.gov 2026-12-23): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "ddf95aa7b75907efb3e4fcb0ec11a189253706c83500ddb2b1a67fa0ee903db3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7599",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7599-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-11-09",
+      "note": "co sponsor of US-HR-7599-2026 (cosponsor 2026-11-09): HR 7599 (119th Congress): Federal Extreme Risk Protection Order Act of 2026.",
+      "subjects": [
+        "federal red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-7599-2026.introduced.txt",
+          "sha256": "75c79db92cbee0f7445dcf48c671e5da1dc07d43cdabbcbac68e998194a8314f"
+        }
+      }
+    },
+    {
+      "id": "77e4c696914f5785fc6444281d0a0dfc48291b51a96489abc53c30b74f98ec21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069",
+      "date": "2026-09-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3069-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3069 (2025): Medicare for All Act",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0dc52191053c796fbeb49de030a023bb730ef181c799728ba3c917c0b21896cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10875",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-10875-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 10875 (2026): To amend titles II and XVIII of the Social Security Act to lower the Medicare eligibility age to 50, and for other purposes.",
+      "subjects": [
+        "lower the age for Medicare to 50"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "abc9269a9f13c15896330f0d0277e6cdfdaf2603fe7e3b8e0a3adf1facaaed5a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9289",
+      "date": "2026-11-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9289-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 9289 (2026): Keep Public Funds in Public Schools Act of 2026",
+      "subjects": [
+        "end the federal tax credit for donations to groups that pay school scholarships, including for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e8d528b030b7132c5c11cfc1fa6a65ba11a248b75229675b5585303256a89b44",
+      "kind": "own-words",
+      "url": "https://www.evertonblair.com/news/dr-everton-blair-jr-unveils-because-change-cant-wait-blairs-black-economic-agenda-for-ga-13",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "passage": "Democracy, Civil Rights, DEI, and Equal Protection: Defend voting rights, civil rights, marriage equality, reproductive freedom, and DEI, because we Definitely Earned It.",
+      "note": "Pledges to defend marriage equality",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 39",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +266,100 @@
       "found": 0,
       "at": "2026-12-02T21:52:58.648Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to ask for asylum",
+        "right to asylum"
+      ],
+      "places": [
+        "search 1 (\"Everton Blair\" asylum): returned unrelated pages about historic mental asylums; nothing on this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only; nothing naming this person",
+        "search 3 (Title 42 border): general policy pages only; nothing naming this person",
+        "search 4 (border bill asylum 2024): returned UK Parliament bill pages; nothing on this person",
+        "search 5 (immigration issues border): general border coverage; nothing on this person",
+        "search 6 (official site only, asylum border): search engine returned no pages from the member's site; fetched https://blair.house.gov/ directly, its issues list has no immigration page (https://blair.house.gov/issues/immigration is a 404), and the press release, in-the-news and votes pages had nothing on asylum or the border; the site's own search page returned 403 (blocked: https://blair.house.gov/search?q=asylum)",
+        "On the Record (0 meetings found for this person)",
+        "extra news search (immigration, ICE detention, Georgia): coverage of other Georgia members only; nothing from this person",
+        "bill text US-HR-6397-2025 read from the saved copy: a detention-conditions bill, already on file, so not collected again",
+        "blocked: https://www.congress.gov/member/everton-blair/B001330 (403)",
+        "not reviewed: https://ballotpedia.org/Everton_Blair (returned a 202 challenge page with no content)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.176Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas, coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "moving to clean energy"
+      ],
+      "places": [
+        "In scope: a Wikipedia page and the member's House site name him as the sitting U.S. Representative for Georgia's 13th district since the 2026 special election",
+        "On the Record (0 appearances, extraction script returned no sources)",
+        "search 1 'oil gas drilling': returned only unrelated Blair-named oil leases and companies; nothing on the person",
+        "search 2 'offshore drilling OR public lands leasing': returned general offshore leasing news; nothing naming him",
+        "search 3 'fracking OR coal mining': returned unrelated pages; nothing on the person",
+        "search 4 'energy issues': returned other people named Blair; nothing on the person",
+        "search 5 'statement drilling permits OR lease sale OR Arctic refuge': returned statements by other members; nothing naming him",
+        "search 6 official-site search for drilling oil gas energy: returned other members' sites, no pages from his own site",
+        "official House site, issues/energy page: https://blair.house.gov/issues/energy has no content beyond an invitation to contact the office",
+        "official House site, press release list (119th Congress, read in full): nothing on drilling or mining; one clean-energy bill release (SUN Act) saved as tagged side material",
+        "campaign site https://evertonblair.com/issues lists a Climate section; the climate page itself did not load with content (shows the home page)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Everton_Blair (fetch returned empty)",
+        "congress.gov sponsorships: not reviewed, no drilling or mining bill found through the member site's releases"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:42:08.104Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Everton Blair \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Everton Blair Jr. Georgia 2020 election Trump stolen candidate congress Georgia 13th",
+        "search: Everton Blair Jr. Trump \"2020 election\" interview OR debate OR questionnaire",
+        "No pages opened: no result mentioned him on this topic."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Everton Blair\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Everton Blair\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Everton Blair\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
     }
   ]
 }

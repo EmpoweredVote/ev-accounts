@@ -1,6 +1,57 @@
 {
   "politician_id": "2c8bfdb1-cee3-4138-bdea-e944f9fa7dce",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6b553edd72dd811f377c382b61d0c6e2f78ffa161c84e9fbf0ce9421520b6d29",
+      "kind": "own-words",
+      "url": "https://www.blakeforhouse36.com/policies",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Let’s be clear: Without these protections, we risk these lands now being open to mining logging, and drilling, or otherwise sold off to other private interests.",
+      "note": "On his campaign policies page, in a section on Bears Ears and Grand Staircase-Escalante monument reductions, he warns that the reduced protections leave those lands open to mining and drilling, and says he will work to bring back protections where possible.",
+      "subjects": [
+        "opening closed public land to drilling and mining",
+        "keeping public land protected"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:56.508Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b454071c741c2413f2957d045d76320e416a7da6426fdcb65e697c3649862755",
+          "sha256": "b454071c741c2413f2957d045d76320e416a7da6426fdcb65e697c3649862755"
+        }
+      }
+    },
+    {
+      "id": "4a72caaf16f2ea38a082a1944711a94874148d12293219879a9bbe302af7beef",
+      "kind": "own-words",
+      "url": "https://www.blakeforhouse36.com/policies",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "If elected I will work to bring back any protections we can and ensure these lands remain in the hands of all Utahns.",
+      "note": "Same campaign page section: his stated plan to restore protections on the two monuments.",
+      "subjects": [
+        "keeping public land protected",
+        "opening closed public land to drilling and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:56.508Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b454071c741c2413f2957d045d76320e416a7da6426fdcb65e697c3649862755",
+          "sha256": "b454071c741c2413f2957d045d76320e416a7da6426fdcb65e697c3649862755"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -77,6 +128,197 @@
       "found": 0,
       "at": "2026-11-24T16:20:21.020Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "opening public land to drilling and mining",
+        "protecting public lands from drilling and mining",
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Blake Townsend\" oil gas drilling': only well and lease records for Townsend-named properties, nothing about this person",
+        "search 2 '\"Blake Townsend\" offshore drilling OR oil and gas leasing Utah': only federal land office lease-sale notices, nothing naming him",
+        "search 3 '\"Blake Townsend\" fracking OR coal mining OR fossil fuels OR natural gas Utah House 36': nothing from him on these; found the Salt Lake Tribune Q&A",
+        "search 4 '\"Blake Townsend\" Utah candidate energy issues': candidate guide profile (energy questions unanswered) and the Tribune Q&A",
+        "search 5 fossil fuels / natural gas / coal mine statement Utah: covered by search 3 query, nothing on the subject",
+        "search 6 site:blakeforhouse36.com drilling oil gas energy: search engine returned no pages from the site; site read directly instead",
+        "campaign site https://www.blakeforhouse36.com/ and /policies (read in full; one passage on drilling and mining on public lands)",
+        "https://www.sltrib.com/news/politics/2026/10/12/jim-dunnigan-faces-blake-townsend/ (candidate Q&A; nothing on drilling or mining)",
+        "https://ivoterguide.com/candidate/97388/race/33768/election/1486 (energy questions marked did not answer)",
+        "Ballotpedia: not reviewed, no allowance spent",
+        "sponsor list: covered by bulk bill data; candidate is a challenger for the Utah House District 36 seat in the 3 Nov 2026 general election, not a sitting legislator"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:25:56.508Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 4 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Blake Townsend\" Utah state representative campaign website issues abortion life reproductive rights; \"Blake Townsend\" Utah state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Blake Townsend\" Utah state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 5 pages listed, 4 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 4 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Blake Townsend\" Utah house of representatives official campaign website issues priorities",
+        "search: \"Blake Townsend\" Utah house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Blake Townsend\" Utah house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sltrib.com/news/politics/2026/10/12/jim-dunnigan-faces-blake-townsend/",
+        "https://house.utleg.gov/?p=15436",
+        "https://www.kpcw.org/state-regional/2025-02-26/utah-house-passes-scaled-back-bill-to-require-voter-id-still-allow-voting-by-mail",
+        "https://www.deseret.com/politics/2026/02/05/utah-republicans-push-to-limit-mail-in-ballots-after-trump-called-for-nationalizing-elections",
+        "https://www.yahoo.com/news/utah-legislature-approves-bill-require-024719633.html",
+        "https://kutv.com/news/politics/utah-house-moves-to-overhaul-election-operations-starting-with-universal-mail-in-voting",
+        "https://www.ksl.com/article/51245371/big-utah-election-bills-pass-house-committee-",
+        "https://www.yahoo.com/news/controversial-bill-requiring-mailed-ballots-014842116.html",
+        "https://www.yahoo.com/news/utah-bill-require-voter-id-232707452.html",
+        "https://www.blakeforhouse36.com/",
+        "https://blakeforhouse36.com/",
+        "https://blakeforhouse36.com/about",
+        "https://blakeforhouse36.com/policies"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Blake Townsend Utah state representative campaign website issues abortion; Blake Townsend Utah candidate questionnaire forum abortion Roe v. Wade; What has state representative Blake Townsend of Utah said about abortion?); 19 pages listed or crawled, 9 opened, 6 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.841Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.195Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Blake Townsend\" Utah state representative candidate questionnaire library book bans: finished",
+        "2 pages listed, 0 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/97388/race/33768/election/1486 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.121Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Blake Townsend of Utah house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Blake Townsend Utah house of representatives official website issues health care\": finished",
+        "13 pages listed, 9 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:15:01Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

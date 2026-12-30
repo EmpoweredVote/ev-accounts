@@ -1,6 +1,106 @@
 {
   "politician_id": "91d6f83e-b11d-4acc-929a-fdbddc4cbca4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "eac0c120b3a64b8b4f1dd0e524b5248dc571df3c3ec8cfe09e989b0210f290e2",
+      "kind": "own-words",
+      "url": "https://treasury.ms.gov/2022/06/24/treasurer-mcraes-statement-on-dobbs-decision/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "Our constitution states clearly that all people, no matter how small, are created equal.",
+      "note": "Statement as State Treasurer on the Dobbs decision",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/076e4d865b1c2c2525d04e546647687ba314edd06d1ccb06f24fcfaab291d7aa",
+          "sha256": "076e4d865b1c2c2525d04e546647687ba314edd06d1ccb06f24fcfaab291d7aa"
+        }
+      }
+    },
+    {
+      "id": "754d1b0f7c9d819bcd359584218c924b26e99894caaeb7c0b12493b424776391",
+      "kind": "own-words",
+      "url": "https://treasury.ms.gov/2022/06/24/treasurer-mcraes-statement-on-dobbs-decision/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "I thank the citizens of Mississippi, our legislature, and our leaders for being bold enough to push our nation toward this life-affirming decision.",
+      "note": "Statement as State Treasurer on the Dobbs decision overturning Roe and Casey",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/076e4d865b1c2c2525d04e546647687ba314edd06d1ccb06f24fcfaab291d7aa",
+          "sha256": "076e4d865b1c2c2525d04e546647687ba314edd06d1ccb06f24fcfaab291d7aa"
+        }
+      }
+    },
+    {
+      "id": "4d321a7e08400724b49182e1a100efe2f419193ce5af62f3c62994e8d1b92b39",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_McRae#Campaign_themes",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "privately pressuring U.S. banks and financial institutions to refuse to lend to or invest in coal, oil, and natural gas companies, as part of a misguided strategy to eliminate the fossil fuel industry in our country.",
+      "note": "May 2021 letter to John Kerry co-signed by state treasurers, as Mississippi treasurer, on bank financing of coal, oil and gas. Signed paper.",
+      "subjects": [
+        "coal oil gas financing",
+        "fossil fuel industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cf27ce2c42e8308314007ffb44b92f68cef538c03155b1736a4ca116e5228258",
+          "sha256": "cf27ce2c42e8308314007ffb44b92f68cef538c03155b1736a4ca116e5228258"
+        }
+      }
+    },
+    {
+      "id": "c921a470b3a428373507b6892b6c3312fb8f9bd716ade1194ef399dc3d83ac0a",
+      "kind": "record",
+      "url": "https://treasurer.utah.gov/wp-content/uploads/SFOF-Letter-Declaration-of-Americas-Energy-Independence.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "providing certainty on oil and natural gas leasing by compelling the Department of Interior (DOI) to meet deadlines and honor its obligation to lease on federal lands and waters.",
+      "act": "signed",
+      "motion": "Letter of state financial officers to the President on American energy production, 2022-04-05 (full text)",
+      "note": "Signed as a state financial officer, one of 27. It asks the President to have the Interior Department keep to its deadlines and lease federal land and waters for oil and gas.",
+      "subjects": [
+        "more federal lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02",
+          "sha256": "e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -57,6 +157,156 @@
       "found": 0,
       "at": "2026-11-18T03:06:14.849Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"David McRae\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: David McRae Mississippi treasurer 2020 election Trump Biden fair interview",
+        "search: David McRae treasurer Mississippi January 6 OR \"election results\" OR \"Biden\" statement Trump electoral"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.047Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: David McRae Mississippi Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ivoterguide.com/candidate/44656/race/6969/election/1069"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David McRae\" Mississippi Treasurer asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 17 pages listed, 11 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"David McRae\" Mississippi Treasurer campaign website issues abortion life reproductive rights; \"David McRae\" Mississippi Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"David McRae\" Mississippi Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David McRae\" Mississippi Treasurer oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"David McRae\" Mississippi Treasurer official campaign website issues priorities",
+        "search: \"David McRae\" Mississippi Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"David McRae\" Mississippi Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://treasury.ms.gov/about/meet-treasurer-mcrae/",
+        "https://treasury.ms.gov/?p=5",
+        "https://treasury.ms.gov/2020/01/13/308/",
+        "https://treasury.ms.gov/?p=1773",
+        "https://treasury.ms.gov/?p=1906",
+        "https://ballotpedia.org/David_McRae",
+        "https://mississippitoday.org/2019/11/01/treasurer-candidates-searching-for-first-state-election-victory/",
+        "https://www.starherald.net/mcrae-seeking-third-term-mississippis-state-treasurer-6a69095281e67",
+        "https://www.ballotready.org/people/david-mcrae",
+        "https://www.mpbonline.org/blogs/election/david-mcrae-r/",
+        "https://www.jacksonfreepress.com/news/2015/jul/24/david-mcrae/",
+        "https://ballotpedia.org/Mississippi_Treasurer_election,_2023",
+        "https://treasury.ms.gov/?p=1467",
+        "https://treasury.ms.gov/?p=1130"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David McRae\" Mississippi Treasurer candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/44656/race/6969/election/1069 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/44656/race/6969/election/716 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has David McRae of Mississippi Treasurer said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"David McRae Mississippi Treasurer official website issues health care\": finished",
+        "14 pages listed, 12 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:13:55Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -865,7 +865,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:58:53.643Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c6a12f1cecab8f2ca7f771e045999f0213b383117cba41d6e4d3ea7b976eeed4",
+          "sha256": "c6a12f1cecab8f2ca7f771e045999f0213b383117cba41d6e4d3ea7b976eeed4"
+        }
       }
     },
     {
@@ -887,7 +891,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:58:53.643Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c6a12f1cecab8f2ca7f771e045999f0213b383117cba41d6e4d3ea7b976eeed4",
+          "sha256": "c6a12f1cecab8f2ca7f771e045999f0213b383117cba41d6e4d3ea7b976eeed4"
+        }
       }
     },
     {
@@ -909,7 +917,390 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T23:58:53.643Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader; signed by name.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c",
+          "sha256": "9c739bfeb06e709f6de52816195e9bb019f92863592896fda8708170f862f22c"
+        }
+      }
+    },
+    {
+      "id": "0de304688319b9e2ddad0f6209682db46773dd7e9d419144c13efaff92162001",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4192&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4192-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-4192-2021 (Open States sponsor list): A resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress, including actions that result in the continued operation of existing oil and natural gas pipelines, the construction of new pipelines, and an end to restrictions on developing our nation's onshore and offshore oil and natural gas resources.",
+      "subjects": [
+        "Urges the President to resume federal lease sales and prepare a new offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-SF-4192-2021.introduced.txt",
+          "sha256": "6b8e2d2a53b9d4da3d0c738765a1adc74ba0a1c1c5e189ec149632e2c6e6c2b8"
+        }
+      }
+    },
+    {
+      "id": "1d367ececd75f8c3d7f04bf7488156184961a7b951ec596192426bf5390b1351",
+      "kind": "record",
+      "url": "https://www.mprnews.org/story/2023/01/10/party-lines-hold-as-abortion-bill-moves-through-mn-legislature",
+      "date": "2023-01-10",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "In committee, tried to add restrictions to the 2023 Senate File 1 abortion and reproductive health bill",
+      "note": "In committee, tried to add restrictions to the 2023 Senate File 1 abortion and reproductive health bill The page says: He and other Republicans on the Senate committee tried unsuccessfully to add restrictions into the bill.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "01b1c4a2f1de261012ba3eb4cc81ff413b433a6ca43e707c378a54c38930a7a3",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2023/01/10/party-lines-hold-as-abortion-bill-moves-through-mn-legislature",
+      "date": "2023-01-10",
+      "date_precision": "day",
+      "passage": "open the floodgates",
+      "note": "In committee, on the 2023 bill protecting abortion and reproductive health access",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8c8c59504177397848eb66a669e459b0039076e7a0519586e97198748fd4057b",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2023/01/10/party-lines-hold-as-abortion-bill-moves-through-mn-legislature",
+      "date": "2023-01-10",
+      "date_precision": "day",
+      "passage": "Any time we put something in statute, now we’ve set the bar. Whether that’s the high bar or the low bar, people will refer to ‘This is the law,’",
+      "note": "In committee, on the 2023 bill protecting abortion access",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bcf61aee943ac37800d9112912e6c96be2f86025ba88d77670605aeca1eb6298",
+          "sha256": "bcf61aee943ac37800d9112912e6c96be2f86025ba88d77670605aeca1eb6298"
+        }
+      }
+    },
+    {
+      "id": "511deb8a7be902de226f506915b108be9c1c6f586b6a415f18853d27ecbddbfa",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2023/01/10/party-lines-hold-as-abortion-bill-moves-through-mn-legislature",
+      "date": "2023-01-10",
+      "date_precision": "day",
+      "passage": "It takes out of the equation the doctor, the patient and everybody else involved.",
+      "note": "In committee, on the 2023 bill protecting abortion access",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bcf61aee943ac37800d9112912e6c96be2f86025ba88d77670605aeca1eb6298",
+          "sha256": "bcf61aee943ac37800d9112912e6c96be2f86025ba88d77670605aeca1eb6298"
+        }
+      }
+    },
+    {
+      "id": "f3dd0fbeb4847f07ca67a563890d3ede767b97e67f39fed0735b5f1be6196801",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=house&f=HF1&ssn=0&y=2023",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN Senate, Final passage, 2023-01-27: nay (tally 34–33); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4621683645142ff38b3831828487eb163026ef2d15c533c1c4e8700710fad78c",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2025-2026/20260504068.pdf#Page9705",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4067-AMDT-A50-2025",
+      "act": "yea",
+      "motion": "Senate motion to adopt amendment A50 (delete the parts above from S.F. 4067)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MN Senate, roll call on amendment A50 to S.F. 4067, 2026-05-04: yea (tally 33–34, rejected). A Yes was a vote to delete the ban on sales of assault weapons and large magazines and the other gun rules from the bill; a No was a vote to keep them.",
+      "subjects": [
+        "ban on sales of assault weapons and large-capacity magazines",
+        "certificates for owners",
+        "ghost guns",
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 52: Senate Journal of 2026-05-04, pages 9705 and 9706, and the 2nd Engrossment (PDF, official)",
+        "fetched_at": "2026-12-26T19:53:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s111/mn/j.pdf",
+          "sha256": "861b7b7ff9be1abb6215a8b9a9a99ca123a0c5b5561fe752fbbc9a014d81be04"
+        }
+      }
+    },
+    {
+      "id": "70fde3e0f5443bcf28d73b3de51e92476dab1e5bb2d6d6b9062ebc6871e37432",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3567&ssn=0&y=2023",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3567-2024",
+      "act": "nay",
+      "motion": "Senate: Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MN Senate, Senate: Third reading, 2024-05-13: nay (tally 35–31); census gate: none.",
+      "subjects": [
+        "book bans in public and school libraries, in a wide education law"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 20)",
+        "fetched_at": "2026-12-28T13:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6117b6f85ae617d0b5a120f82574ddd24452effe30d69b12d3eb98f4daf406d8",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3936?body=Senate",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3936-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 3936 (2026): Reinsurance assessment authority extension provision and commissioner of commerce application for a waiver continuation requirement provision",
+      "subjects": [
+        "charge group health insurers a fee each year, not just once, for a state program that pays part of insurers' large claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02abec57682f0931244a9c59d3cd5a8994ccbd745b1bb3fec0a7c73aa9d3143a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/722?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-722-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 722 (2025): Subtraction provision for health insurance premiums",
+      "subjects": [
+        "let people subtract health insurance premiums from their income for state income tax"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be851eed3c9e92b00727053211f70755ad28ba0e1b6f4bff634383e9ce1ac654",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0005&ssn=0&y=2017",
+      "date": "2017-03-15",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-5-2017",
+      "act": "yea",
+      "motion": "Senate Passage of the bill, as amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MN Senate, Senate Passage of the bill, as amended, 2017-03-15: yea (tally 37–29).",
+      "subjects": [
+        "create a state program that pays part of insurers' large claims for people who buy their own insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b578b29518808c7129768947801db4e1b631eee41030afd70bcd80eb9113979",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3984&ssn=0&y=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3984-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 3984 (2020): Minnesota Health Risk Pool Association Act;  health insurance reform; unified personal health premium account creation; federal waiver; repealer",
+      "subjects": [
+        "let insurers delay coverage of existing health conditions for some people, drop some health plan rules and create a high-risk pool"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d5e70710daf5955d41fd2413927d6fb9a0d4e86b1404d883368140701fbed1b1",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/284?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-284-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 284 (2025): MinnesotaCare ineligibility for undocumented noncitizens provision",
+      "subjects": [
+        "bar undocumented immigrants from MinnesotaCare, a public health program"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9f20e5965ed1525268fd90563ac0ac0bb8bbad8e7bfaeaa3e0aa0ada7a4ab2be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/333?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-333-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 333 (2025): Premium security plan account transfer to the commissioner of commerce removal provision; Commerce commissioner requirement to request the continuation of a sta",
+      "subjects": [
+        "seek federal approval to continue a state program paying part of insurers' large claims from 2028, and move $413 million into it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f362a64b9fdf606157ba3de56ab4b2849fc0b32030b29ad8d80d329bf3e75e7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4529&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4529-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 4529 (2024): Education Savings Accounts for Minnesota Students Act",
+      "subjects": [
+        "create state-funded accounts for private school costs for families earning up to four times the income limit for reduced-price school meals"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -937,6 +1328,78 @@
       "found": 3,
       "at": "2026-12-03T23:58:53.643Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Paul Utke\" Minnesota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Paul Utke\" Minnesota state senator campaign website issues abortion life reproductive rights; \"Paul Utke\" Minnesota state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Paul Utke\" Minnesota state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 7 opened, 5 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Paul J. Utke Senator Minnesota 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 0 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:27:18.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Paul Utke\" Minnesota state senator oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Paul Utke\" Minnesota state senator candidate questionnaire library book bans: finished",
+        "10 pages listed, 3 opened and read, 7 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50439/race/11385/election/981 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50439/race/28944/election/1437 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/50439/race/11382/election/801 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

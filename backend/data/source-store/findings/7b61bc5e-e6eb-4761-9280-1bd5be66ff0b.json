@@ -1,6 +1,56 @@
 {
   "politician_id": "7b61bc5e-e6eb-4761-9280-1bd5be66ff0b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fb2fc6473bb13a46815e24f9182099030d99a8f5676a1ea9b6daef66e6440269",
+      "kind": "own-words",
+      "url": "https://www.democracydocket.com/news-alerts/even-election-officials-who-like-voter-id-have-issues-with-the-save-america-act/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "we are unjustifiably going to make voting harder for millions of eligible voters across the country",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opposes SAVE America Act only.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7cfebd0ed44fb9ff81ec4d349ad26f3b47dc729ed9ff7593301199f41ee0bdcc",
+          "sha256": "7cfebd0ed44fb9ff81ec4d349ad26f3b47dc729ed9ff7593301199f41ee0bdcc"
+        }
+      }
+    },
+    {
+      "id": "08dc65f3ed1afcd1c53521f6b1a407fe5e4a8a3db2b6d876d179734eeea61fe7",
+      "kind": "own-words",
+      "url": "http://web.archive.org/web/20240725044058/https://www.commoncause.org/clip/time-backers-of-the-big-lie-are-trying-to-run-local-elections-democrats-are-finally-fighting-back/",
+      "date": "2022-07-27",
+      "date_precision": "day",
+      "passage": "When I’m downtrodden, when something isn’t going the way I thought it would, that is a huge part of my everyday thought,” says Gonzalez, 37. “There is a set of people who will actively try to undermine or destroy our democracy.",
+      "note": "To Time magazine, as a candidate for county clerk, in a story on local elections. The story says that Gonzalez remembers the plot to overturn the 2020 election. Read in an archived copy on web.archive.org, 2026-12-26; the original page is gone.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "pages opened with Chris Andrews (2020-election step 57)",
+        "fetched_at": "2026-12-27T00:11:37.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/3411751d28a35f16a6c8fd4113cef89799425b72ddd190f06a5445686744b301",
+          "sha256": "3411751d28a35f16a6c8fd4113cef89799425b72ddd190f06a5445686744b301"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +76,96 @@
       "found": 0,
       "at": "2026-11-19T03:13:54.598Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Jefferson County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Amanda Gonzalez OR sheriff",
+        "search: Jefferson County commissioners letter Hickenlooper SAVE America Act NDAA Kerr Zenzinger Dahlkemper",
+        "https://www.jeffco.us/CivicAlerts.aspx?AID=2353",
+        "https://www.coloradopolitics.com/2025/04/02/the-real-threat-to-our-elections-is-voter-suppression-opinion-39323585-b35c-4c60-aec2-ae1ae5ffb20b",
+        "https://koacolorado.iheart.com/alternate/amp/2025-04-15-jefferson-county-clerk-and-recorder-amanda-gonzalez-discusses-the-save-act",
+        "https://www.democracydocket.com/news-alerts/even-election-officials-who-like-voter-id-have-issues-with-the-save-america-act/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Amanda Gonzalez\" Jefferson County Colorado asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amanda Gonzalez\" Colorado Secretary of State oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amanda Gonzalez\" Colorado Secretary of State campaign website issues abortion life reproductive rights; \"Amanda Gonzalez\" Colorado Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Amanda Gonzalez\" Colorado Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 7 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amanda Gonzalez\" Colorado Secretary of State candidate questionnaire library book bans: finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Amanda Gonzalez Jefferson County Colorado clerk and recorder candidate questionnaire health care insurance\": finished",
+        "21 pages listed, 14 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:49:46Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

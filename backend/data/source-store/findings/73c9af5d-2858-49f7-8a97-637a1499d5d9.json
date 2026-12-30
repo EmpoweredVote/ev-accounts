@@ -1,0 +1,195 @@
+{
+  "politician_id": "73c9af5d-2858-49f7-8a97-637a1499d5d9",
+  "findings": [
+    {
+      "id": "0e70b0556c97e8d7932d1d6b921a37a338aed0d69d0b4675b683ea4b740f9259",
+      "kind": "own-words",
+      "url": "https://wowo.com/council-removes-language-prohibiting-firearms-city-parks/",
+      "date": "2016-10-18",
+      "date_precision": "day",
+      "passage": "We should do everything we can to make our parks safer places, and we should not be making a statement that we want firearms in our public parks. This is an issue that we as a local government should be making ourselves.",
+      "note": "As council member, on the council vote of 2016-10-18 to remove the city ban on guns in parks, which Paddock voted against (it passed 6 to 3).",
+      "subjects": [
+        "guns in parks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bebbfc419da77250f694dc535ad0206fe38479013f8c581ee7e5d81bdc8e509a",
+          "sha256": "bebbfc419da77250f694dc535ad0206fe38479013f8c581ee7e5d81bdc8e509a"
+        }
+      }
+    },
+    {
+      "id": "3e2be806e3dc3fd2a308545f7c475b3089088ca3936b88b5a5e239c575eb9d27",
+      "kind": "record",
+      "url": "https://wowo.com/council-removes-language-prohibiting-firearms-city-parks/",
+      "date": "2016-10-18",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against removing the city ban on guns in parks in the Fort Wayne City Council (it passed 6 to 3; state law had already made the ban void).",
+      "local_record": true,
+      "note": "voted against removing the city ban on guns in parks in the Fort Wayne City Council (it passed 6 to 3; state law had already made the ban void). The page says: The council voted 6-3 to remove the language prohibiting firearms, with Paddock, Russ Jehl, and Glynn Hines voting against it.",
+      "subjects": [
+        "guns in parks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)",
+        "fetched_at": "2026-12-27T02:55:51Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Fort Wayne Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council OR mayor Tucker"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Geoff Paddock\" Fort Wayne Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Geoff Paddock\" Fort Wayne Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Geoff Paddock\" Fort Wayne Council Member Indiana campaign website issues abortion life reproductive rights; \"Geoff Paddock\" Fort Wayne Council Member Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Geoff Paddock\" Fort Wayne Council Member Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 8 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Geoff Paddock Council Member City of Fort Wayne Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 0 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:49:37.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 8 pages listed, 7 opened and read, 1 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Geoff Paddock\" Fort Wayne Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "official record of a local act that was known only from a news page: none found, or the site refused; votes on file by id and by printed name; pages cited in every season"
+      ],
+      "found": 0,
+      "at": "2026-12-27T14:56:04Z",
+      "by": "gun-policy Stage 5, official records in place of news pages (step 70)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Geoff Paddock\" Fort Wayne Indiana candidate questionnaire library book bans: finished",
+        "2 pages listed, 1 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Geoff Paddock Fort Wayne Indiana city council candidate questionnaire health care insurance\": finished",
+        "15 pages listed, 10 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:49:51Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

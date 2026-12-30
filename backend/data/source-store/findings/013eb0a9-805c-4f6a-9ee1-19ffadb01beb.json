@@ -40,7 +40,129 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T21:23:45.970Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e33c6de4e9457febb5faae9859990715c926df640b40a8bb4eeaaa5476ffec72",
+          "sha256": "e33c6de4e9457febb5faae9859990715c926df640b40a8bb4eeaaa5476ffec72"
+        }
+      }
+    },
+    {
+      "id": "6098f980c8ab8905de5cb1fa6ae9bfe5e560df18709d2c67b871c1cc3bbce118",
+      "kind": "own-words",
+      "url": "https://vivekmalek.com/index.html",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Vivek Malek is a proud member of the NRA and believes strongly that Missourians' Second Amendment rights shall not be infringed upon.",
+      "note": "Campaign site biography statement issued in his name; page is undated, year is approximate (2024 campaign). [Same words as finding bcaad16c1a, cited at the exact page or section.]",
+      "subjects": [
+        "general statement on gun rights and the Second Amendment",
+        "membership in a gun-rights group"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 14 (2026-12-23)",
+        "fetched_at": "2026-12-23T17:33:35.917Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8f50f5258792b1e290913f94b35f1f8de9bb0ff19a94b0afe83ca3788192985",
+      "kind": "own-words",
+      "url": "https://www.missourinet.com/2024/06/28/missouri-treasurer-malek-draws-line-on-immigration/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "It is a slap on the face of people like me who have done it the right way. When you allow people to enter the border illegally into the country and then just give them work cards and then fly them to the destinations, give them an apartment to live, and in five years or less than that time, they become citizens after obtaining their green card through asylum process,",
+      "note": "Missourinet interview on border crossings and the asylum process",
+      "subjects": [
+        "asylum",
+        "who may cross"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/676e658284063bafe12965d153d220be85e2d0eb3bb72c3f0a6e5d81083991e3",
+          "sha256": "676e658284063bafe12965d153d220be85e2d0eb3bb72c3f0a6e5d81083991e3"
+        }
+      }
+    },
+    {
+      "id": "d24c97e3a323386189459aa88550205c46bbb7f0eb0c52fdfe0f9376ac8a901d",
+      "kind": "own-words",
+      "url": "https://vivekmalek.com/viveks-priorities.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Vivek is a firm believer that life begins at conception and is dedicated to defending the unborn. He will advocate for policies that protect the sanctity of life and support measures that provide care and assistance to mothers and families.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fcbe0d32ce51269629eac059b7b8b60a8da6d50b779a13fdd42f6d2ba57c09bf",
+          "sha256": "fcbe0d32ce51269629eac059b7b8b60a8da6d50b779a13fdd42f6d2ba57c09bf"
+        }
+      }
+    },
+    {
+      "id": "9a669e5acbd89edc8db649b4b8a0b42a608e352b1b503af4f3e017208ddb41fb",
+      "kind": "own-words",
+      "url": "https://vivekmalek.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He is also firmly pro-life and will always protect the unborn.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e33c6de4e9457febb5faae9859990715c926df640b40a8bb4eeaaa5476ffec72",
+          "sha256": "e33c6de4e9457febb5faae9859990715c926df640b40a8bb4eeaaa5476ffec72"
+        }
+      }
+    },
+    {
+      "id": "46f9153697e1424c9070ed5f7707f2550921500c060b10d8cecfff71955fa649",
+      "kind": "own-words",
+      "url": "https://vivekmalek.com/#:~:text=He%20is%20also%20firmly%20pro%2Dlife%20and%20will",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He is also firmly pro-life and will always protect the unborn.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 explanations of the last officials (step 23)",
+        "fetched_at": "2026-12-26T18:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e33c6de4e9457febb5faae9859990715c926df640b40a8bb4eeaaa5476ffec72",
+          "sha256": "e33c6de4e9457febb5faae9859990715c926df640b40a8bb4eeaaa5476ffec72"
+        }
       }
     }
   ],
@@ -118,6 +240,132 @@
       "found": 1,
       "at": "2026-11-12T21:23:45.970Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Vivek Malek\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Vivek Malek Missouri treasurer Trump 2020 election statement",
+        "search: Vivek Malek treasurer candidate forum OR interview \"election\" Trump \"2020\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.047Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Vivek Malek Missouri Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Vivek Malek\" Missouri Treasurer asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Vivek Malek\" Missouri Treasurer campaign website issues abortion life reproductive rights; \"Vivek Malek\" Missouri Treasurer candidate questionnaire voter guide answers abortion exceptions weeks; \"Vivek Malek\" Missouri Treasurer abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Vivek Malek\" Missouri Treasurer oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Vivek Malek\" Missouri Treasurer official campaign website issues priorities",
+        "search: \"Vivek Malek\" Missouri Treasurer candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Vivek Malek\" Missouri Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ballotpedia.org/Vivek_Malek",
+        "https://stateside.com/sites/default/files/2024-10/Vivek%20Malek%20Candidate%20Profile_0.pdf",
+        "https://www.kcur.org/kcvoterguide2024/missouri/state-treasurer",
+        "https://www.ballotready.org/people/vivek-malek",
+        "https://treasurer.mo.gov/content/about-the-office/treasurer_vivek_malek",
+        "https://ballotpedia.org/Missouri_Treasurer_election,_2024"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Vivek Malek\" Missouri Treasurer candidate questionnaire library book bans: finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80788/race/9718/election/1245 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80788/race/9718/election/1110 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Vivek Malek of Missouri Treasurer said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Vivek Malek Missouri Treasurer official website issues health care\": finished",
+        "18 pages listed, 10 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:12:04Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

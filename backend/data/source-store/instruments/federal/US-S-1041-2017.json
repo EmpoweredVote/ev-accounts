@@ -1,0 +1,38 @@
+{
+  "id": "US-S-1041-2017",
+  "scope": "federal",
+  "title": "S 1041 (115th Congress): Florida Shores Protection and Fairness Act",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/senate-bill/1041",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/s/BILLS-115s1041is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 S1041 IS: Florida Shores Protection and Fairness Act U.S. Senate 2017-05-04 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II 115th CONGRESS1st Session S. 1041 IN THE SENATE OF THE UNITED STATES May 4, 2017 Mr. Rubio introduced the following bill; which was read twice and referred to the Committee on Energy and Natural Resources A BILL To include the State of Florida in the Gulf of Mexico outer Continental Shelf revenue sharing program, to extend the moratorium on oil and gas leasing in certain areas of the Gulf of Mexico, and for other purposes. 1.Short titleThis Act may be cited as the Florida Shores Protection and Fairness Act. 2.Inclusion of State of Florida in Gulf of Mexico outer Continental Shelf revenue sharing programSection 102 of the Gulf of Mexico Energy Security Act of 2006 (43 U.S.C. 1331 note; Public Law 109–432) is amended by striking paragraph (7) and inserting the following: (7)Gulf producing StateThe term Gulf producing State means each of the States of Alabama, Florida, Louisiana, Mississippi, and Texas.. 3.Moratorium on oil and gas leasing in certain areas of Gulf of MexicoSection 104(a) of the Gulf of Mexico Energy Security Act of 2006 (43 U.S.C. 1331 note; Public Law 109–432) is amended in the matter preceding paragraph (1) by striking June 30, 2022 and inserting June 30, 2027.",
+  "sponsors": [
+    {
+      "name": "Marco Rubio",
+      "politician_id": "7c8e4442-e13e-485a-8993-b05ca110410d",
+      "role": "prime",
+      "version": "introduced 2017-05-04"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:38:21.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1041-2017.introduced.txt",
+      "sha256": "1a134dc6fb78b4f47993004c2a93c2a9d74788d27cd3d4245cd3df348afa4ae5"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "politician_id": "1b1a74c3-a6af-4de5-a026-b9564ac7ed41",
+  "findings": [
+    {
+      "id": "5e852d448a0aaccdb0817026df05f19ca3dd2a7fec33715cae166bb1aa38350c",
+      "kind": "own-words",
+      "url": "https://www.denver7.com/news/politics/a-new-day-in-america-colorado-officials-react-to-inauguration-of-president-biden-vp-harris",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "“America’s treasured democratic republic thrives when the voice of the people is heard and valued. We congratulate President Biden and Vice President Harris on their historic inauguration today and we look forward to working with the Biden administration to unify our country and build back stronger than ever.",
+      "note": "Joint statement of Gov. Jared Polis and Lt. Gov. Dianne Primavera. Joint statement of Polis and Primavera on 20 Jan 2021, as reproduced by Denver7. Only calls Biden the president and congratulates; no words on the count, fairness or fraud. Plain-title-only evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/85b4a99ff1042c553b32d104ed85b42dcc723e61c94cecdd21ea10e02cd13d2c",
+          "sha256": "85b4a99ff1042c553b32d104ed85b42dcc723e61c94cecdd21ea10e02cd13d2c"
+        }
+      }
+    },
+    {
+      "id": "e34d7bcc39a1d95b6d5aac40b07815d23f124d247560018095129ef966395688",
+      "kind": "own-words",
+      "url": "https://acasignups.net/22/07/12/colorado-preliminary-avg-unsubsidized-2023-aca-rate-changes-113-colorado-option-plans-going",
+      "date": "2022-07-12",
+      "date_precision": "day",
+      "passage": "I’m really proud of all the work that the Polis-Primavera administration has been able to accomplish to ensure access to high-quality and affordable health care for all Coloradans, including the Reinsurance Program and Colorado Option",
+      "note": "Statement as Lieutenant Governor on the state reinsurance program and the Colorado Option plans.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1398c324f278278d84229bb773ce137f5e04c76e2879adf983ce1bf3b69df6cc",
+      "kind": "own-words",
+      "url": "https://www.kunc.org/politics/2025-09-10/expiring-subsidy-could-leave-tens-of-thousands-in-colorado-without-health-insurance-polis-warns-congressional-delegation",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "As shown by recent insurance premium filings for 2026, the tax credit’s expiration will force hundreds of thousands of Colorado families, small business owners, and rural Coloradans to pay higher premiums, reduce access to health care, and increase uncompensated care costs for Colorado hospitals and providers",
+      "note": "ACT: Letter written jointly by the Governor and the Lieutenant Governor about the expiring enhanced premium tax credit.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dianne Primavera \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dianne Primavera Colorado 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Dianne Primavera \"2020 election\" interview OR debate OR statement",
+        "search: Primavera lieutenant governor Colorado Capitol attack OR election statement January 2021",
+        "opened: https://www.denver7.com/news/politics/a-new-day-in-america-colorado-officials-react-to-inauguration-of-president-biden-vp-harris",
+        "opened: https://www.kunc.org/news/2021-01-06/latest-updates-colorado-elected-officials-electors-react-to-violence-at-us-capitol (no Primavera words)",
+        "blocked: https://www.colorado.gov/governor/news/4026-governor-polis-lt-governor-primavera-statement-presidential-inauguration (not opened; found via search only)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Dianne Primavera\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Dianne Primavera\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Dianne Primavera\" voter ID would support instead sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dianne Primavera\" Colorado Lieutenant Governor asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dianne Primavera\" Colorado Lieutenant Governor oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    }
+  ]
+}

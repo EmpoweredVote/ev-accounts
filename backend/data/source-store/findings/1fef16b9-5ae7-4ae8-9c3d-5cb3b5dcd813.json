@@ -717,6 +717,558 @@
         "fetched_at": "2026-10-31T20:34:13.938Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3119462b4513781b216cdec7dff313c122cf3b5aae78f54232df92e0805fd4bf",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading: passed (final House vote), 2022-08-05: yea (tally 62–38); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c484d4b6f40fed697634f89601fecc854cd044c6659438920c4e8c4a706906ad",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2019/bills/house/1211/",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1211-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, Third reading, 2019-02-21: yea (tally 71–25); census gate: none.",
+      "subjects": [
+        "method ban: dismemberment (D&E) abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48d5a5e76ee93a4fe81c1b72c9110982068f6b4745b46b62ad630b16d94969c",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1217/",
+      "date": "2022-01-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1217-2022",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2022-01-25: yea (tally 73–18); census gate: none.",
+      "subjects": [
+        "coerced abortion screening, crime and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a695405aaa193c0e5a56060b119e85e0aa92ba2621353e1ce60553e808068439",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/house/1577/",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1577-2021",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN House, House - Third reading, 2021-02-22: yea (tally 67–29); census gate: none.",
+      "subjects": [
+        "package of abortion restrictions incl. medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d5b497175fd9051797ae5380b658aa979016c7cdca4bf73787b4d0f6dd563633",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of IN-HR-21-2014 (LegiScan sponsor list): A HOUSE RESOLUTION urging national policy makers to adopt an energy approach that increases United States energy security, achieves North American energy independence, ensures the availability of needed pipelines and infrastructure, stimulates the United States economy, and creates American jobs..",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "3bd265456e6f6d7bf5965592299f5ecd9585b5f5b16c6e4457d1c68ad3f4a935",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "yea",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: yea (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "dd42a6dacf93b9c6338846dfd70256535233bca16de55a0f38df4416fdbc4a68",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/HRESF/HR0047.html",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HR-47-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HR-47-2013 (LegiScan sponsor list): Urging national policy makers to increase U.S. energy security..",
+      "subjects": [
+        "urges federal tax, regulatory and access policies that support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-47-2013.introduced.txt",
+          "sha256": "069fb6b602bd35b31aaf75b44aaedd8d8d0b1d7c5937eef2832bec13bee0e75d"
+        }
+      }
+    },
+    {
+      "id": "93b9775960d296ca38d7c657c0b88b23682bcd6260e597af8483e0d724a0d711",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Indiana House Bill 1334 on April 11, 2023, as a member of the Indiana House. People asking for a mail ballot must give an identification number that matches the one on file. If no number matches, the application goes back, and the voter gets no mail ballot unless it is corrected. The bill says: \"a statement informing the voter that the voter is not entitled to vote before election day by absentee ballot unless the application complies with all legal requirements\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22ea520d7781202a4f120263cb00842e047f55ab7a0d646dc3df22bda0d9dfa6",
+      "kind": "own-words",
+      "url": "https://www.indianahouserepublicans.com/news/statement/heaton-morrison-respond-to-gov.-holcomb-deploying-indiana-national-guard-for-texas-border-security-mission/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "Deadly drugs, criminals and illegal migrants pouring in through the U.S.-Mexico border present a tremendous threat to Texas and the rest of the nation. This is a crisis that affects us all, with no end in sight as the Biden Administration chooses not to enforce the laws on the books or take any meaningful action. I back our governor's decision to deploy our hardworking guardsmen to Texas, which needs a lifeline right now",
+      "note": "Own quoted statement, as a member of the Indiana House, in a release of the Indiana House caucus on the governor's decision to send 50 members of the Indiana National Guard to the Texas border for ten months.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security closing step, unread leads in saved pages (step 38)",
+        "fetched_at": "2026-12-27T18:16:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a43a6d8d205c3ea0961bf29b4355afeff4552809c875a69bf31f038474a2d67e",
+          "sha256": "a43a6d8d205c3ea0961bf29b4355afeff4552809c875a69bf31f038474a2d67e"
+        }
+      }
+    },
+    {
+      "id": "a8b5c92defd3406781503805d49b8c86ad2476c2325a0b6ae5386ae9a859822f",
+      "kind": "record",
+      "url": "https://www.indianahouserepublicans.com/clientuploads/2024/PDFs/Letter_to_Holcomb_National_Guard.pdf",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "We request you consider deploying soldiers of the Indiana National Guard to assist states on our country's southern border who are having difficulty not only maintaining the integrity of the border but also the resulting human impact on the immigrants, residents, law enforcement, and social services of those states.",
+      "act": "signed",
+      "motion": "Letter of Indiana House members to the governor on the National Guard and the southern border",
+      "note": "ACT: signed. Printed among the signers as a state representative for House District 42. The letter is dated January 2024; the file was made on 2024-02-09. A paper with many signers is an act, not the person's own words.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, pages opened by hand with the runner present (step 41)",
+        "fetched_at": "2026-12-27T18:39:07Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8",
+          "sha256": "9e1274d51913d7377dce1717d50b6769c598a0df6570bf62ef6ff3ddffc503f8"
+        }
+      }
+    },
+    {
+      "id": "f576291a75387421f1fd7eda5d6b65d036150d8f836319f88a77f1e4d2cce54e",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1040",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "instrument_id": "IN-HB-1040-2022",
+      "act": "sponsor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Listed as a sponsor in the legislature data on file.",
+      "subjects": [
+        "HB 1040 (2022 Indiana Regular Session): Education matters"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "165511a5088dbea23ad6c216372b9f7ace9e5c6b32bc23f72078b14fb9d5a3fc",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1447-2023",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2023-04-27: yea (tally 69–28); census gate: none.",
+      "subjects": [
+        "obscene matter and removal requests in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37ab0d80b65144e8750a0123dd01aefacda632e33b5bf1dc4a4dcde362d8e3c1",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN House, Third reading, 2019-02-19: yea (tally 95–0).",
+      "subjects": [
+        "let short-term health plans last up to a year without being renewed, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bc4ffbf38557ce311bde57339622b97a2f5f8aa55daefc5cf545ba3b9fda96b6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1631/details",
+      "date": "2019-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1631-2019",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2019-04-24: yea (tally 68–29).",
+      "subjects": [
+        "let short-term health plans last just under a year and be renewed for three years or longer, and set some basic services they must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bafcc504a8f9f28b79d4c7df89cfe2ba4ee7ca099102cd656956ea3beb987639",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2021/bills/house/1005/",
+      "date": "2021-02-16",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1005-2021",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2021-02-16: yea (tally 61–38).",
+      "subjects": [
+        "open private school vouchers to more families, up to three times the limit for free or reduced-price school lunch, and create education acco"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd6801e41b44bdbfe135fb574491795438845392210dc9847e5e2fb7e8bdb6d0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2022-02-28: yea (tally 75–22).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab64b2e441d0d872ef18732c28874a4654b7e60f4b23c43aa026070d99cd8bd6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1001/details",
+      "date": "2024-01-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1001-2024",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2024-01-23: yea (tally 80–17).",
+      "subjects": [
+        "change several education rules, including rules for the state's career training accounts and education accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "424dab4fd9c303ce9bf99fba9a5be3e92aa3c701cbdca31ffb129994376db3e0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/bills/senate/282/",
+      "date": "2014-02-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-282-2014",
+      "act": "yea",
+      "motion": "Floor -",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, Floor -, 2014-02-24: yea (tally 62–36).",
+      "subjects": [
+        "add special education money to private school vouchers, which have an income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "752730927795424bddceddaa51c08ed032e7a4c8832887e94193ecf6b3818a2a",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2016/bills/house/1005/",
+      "date": "2016-03-09",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1005-2016",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2016-03-09: yea (tally 52–43).",
+      "subjects": [
+        "change several education rules, including letting families under an income limit apply for private school vouchers in the middle of the scho"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "16792ff1333abdfe82d24666cf50282c656845c610147e651370cda94594a9a7",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2023-04-27: yea (tally 66–28).",
+      "subjects": [
+        "change many education rules, including rules for school scholarships that can pay for education or prekindergarten tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aa33a0dd75f1b5579f893fbc833aba20b900a14c5968a2e6b7705473bcb86380",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/resolutions/house/joint/3",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "IN-HJR-3-2014",
+      "act": "yea",
+      "motion": "House Floor -",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "IN House, House Floor -, 2014-01-28: yea (tally 57–40).",
+      "subjects": [
+        "an amendment to the Indiana constitution to recognize only marriage between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -792,6 +1344,129 @@
       "found": 1,
       "at": "2026-10-31T20:34:13.938Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Alan Morrison\" \"2020 election\" Biden won OR stolen OR fraud (no result about this person)",
+        "search: \"Alan Morrison\" Indiana \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Alan Morrison\" Indiana DNR 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Alan Morrison\" Indiana \"2020 election\" interview OR debate",
+        "search: Indiana Rep. Alan Morrison Biden election Trump January 2021 Electoral College statement Indiana House",
+        "no page opened: results were only candidate profiles (state House District 42 incumbent in 2020; iVoterGuide 2020 answers mostly 'did not answer'), appointment news, nothing on the presidential result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.042Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Alan Morrison Indiana Department of Natural Resources director \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Alan Morrison Indiana House Brazil election bill voter ID vote HB 1264 citizenship",
+        "https://indianacitizen.org/election-security-bill-clears-indiana-house-and-heads-to-senate-dismissing-democrats-concerns/",
+        "https://indianacitizen.org/?p=11019"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alan Morrison\" Indiana Director of Natural Resources asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Alan Morrison\" Indiana Director of Natural Resources guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Alan Morrison\" Indiana Director of Natural Resources oil gas coal drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "pages saved for other topics",
+        "press releases of the Indiana House caucus",
+        "the page of each quote"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:16:00Z",
+      "by": "border-security closing step, unread leads in saved pages (step 38)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "nine pages opened with the runner on 2026-12-27"
+      ],
+      "found": 1,
+      "at": "2026-12-27T18:39:07Z",
+      "by": "border-security, pages opened by hand with the runner present (step 41)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Alan Morrison\" Indiana Director of Natural Resources candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

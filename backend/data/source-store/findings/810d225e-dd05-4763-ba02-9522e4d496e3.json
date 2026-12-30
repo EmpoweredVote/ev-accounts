@@ -1,0 +1,345 @@
+{
+  "politician_id": "810d225e-dd05-4763-ba02-9522e4d496e3",
+  "findings": [
+    {
+      "id": "cf45dac62eaad7ac4688ce213e1c8ce113c7a931d9858690b5595d2287962325",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/16info/Journals/VDay0109141-30.pdf",
+      "date": "2016-09-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-656-2016",
+      "act": "yea",
+      "motion": "floor vote, MO Senate: that SB 656 be passed, the objections of the Governor notwithstanding",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MO Senate, veto override, 2016-09-14: yea (tally 24–6). As a member of the Missouri Senate: yea on MO-SB-656-2016, 2016-09-14 (veto override, 24-6). SB 656 lets people carry a hidden gun without a permit. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88d81159565ba3a93cc672b631413d6fd36ce886a646a63c8f0a48ef5464ac43",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bda5e37068600ec3ab1bf1fc5310153f8637d5fbe95326404479c02dda204101",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB6&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-6-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "abortion clinic licensing and inspection standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f32406c934a127fa95a94b842ca7e2f47e8a69887f836104b53c44dc94555797",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB7&year=2017&code=S2",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-7-S1-2017",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2017-04-25: yea (tally 29–4); census gate: none.",
+      "subjects": [
+        "fetal tissue pathology reporting and tracking"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9458bd512359f1972b1d9daf012909741dbfa696b583efd47e7ad71bc3e26ada",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-09",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2016-05-09: yea (tally 30–1); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
+      "id": "3efb6dd3263085c3eb65106963c41d0781d01b339ed5906e8971a215fb274131",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/11info/pdf-jrnl/DAY48.pdf",
+      "date": "2011-04-07",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-65-2011",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, final passage, 2011-04-07: yea (tally 27–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 29 (laws signed by former governors, older bans)",
+        "fetched_at": "2026-12-27T00:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3271f91ed2036efe933f96a393d36fa8b4211790769928383fd31f8f01142dc4",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HB1631/id/541343",
+      "date": "2016-05-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1631-2016",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Missouri House Bill 1631 on May 3, 2016, as a member of the Missouri Senate. Voters must show photo ID at the polls. A voter who has none may sign a sworn statement, show another paper such as a utility bill, and cast a regular ballot. The bill says: \"No form of personal identification other than the forms listed in this section shall be accepted to establish a voter's qualifications to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ffd634f86130c9af4f98182c5c4e31d05d60c82d6ab30c909051a35877880f9e",
+      "kind": "record",
+      "url": "https://house.mo.gov/billtracking/bills041/jrn/jrn070.htm",
+      "date": "2004-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SJR-29-2004",
+      "act": "yea",
+      "motion": "Truly agreed to and finally passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MO House, Truly agreed to and finally passed, 2004-05-14: yea (tally 130–26).",
+      "subjects": [
+        "a proposed amendment to the Missouri constitution to recognize only marriage between a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61b61c14886567a227c6d292ec4bc206546c22a8d4c243f2919fc3ecdd5c4d64",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/18info/BTS_Web/Bill.aspx?SessionType=R&BillID=75951946",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1022-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1022 (2018): Modifies and creates new provisions relating to unlawful discriminatory practices",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Greene County Missouri \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" clerk Schoeller commission",
+        "search: Shane Schoeller Greene County clerk SAVE Act OR \"proof of citizenship\" OR \"voter ID\" said"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bob Dixon\" Greene County Missouri asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bob Dixon\" Greene County Missouri guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bob Dixon\" Greene County Presiding Commissioner Missouri campaign website issues abortion life reproductive rights; \"Bob Dixon\" Greene County Presiding Commissioner Missouri candidate questionnaire voter guide answers abortion exceptions weeks; \"Bob Dixon\" Greene County Presiding Commissioner Missouri abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 13 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Bob Dixon Presiding Commissioner Greene County Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:24:30.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bob Dixon\" Greene County Missouri oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bob Dixon\" Greene County Missouri candidate questionnaire library book bans: finished",
+        "10 pages listed, 5 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Bob Dixon Greene County Missouri presiding commissioner candidate questionnaire health care insurance\": finished",
+        "14 pages listed, 8 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:32:25Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -23,6 +23,8 @@ describe('federalTableVotes', () => {
   it('derives Congress and bill from an instrument id', () => {
     expect(instrumentBill('US-HJRES-44-2023')).toEqual({ congress: '118', bill_number: 'HJRES 44' });
     expect(instrumentBill('US-HR-1-2025')).toEqual({ congress: '119', bill_number: 'HR 1' });
+    // Two House bills are stored with the dots of "H.R." as dashes (abortion fed-01: 291 votes had no roll call).
+    expect(instrumentBill('US-H-R-26-2023')).toEqual({ congress: '118', bill_number: 'HR 26' });
     expect(instrumentBill('IN-SB-10-2025')).toBeNull();
   });
   it('matches the one roll call with the same bill, date and totals within one', () => {

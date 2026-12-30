@@ -1285,6 +1285,137 @@
           "sha256": "40d815ae7b94d5894a9c24cfc4b886a240f156f24849d51cd380be6977fdf8fd"
         }
       }
+    },
+    {
+      "id": "1b0e3150b5eb6c20d874d767f3a3c85237e27d70c1856bcd67a06dd9c2f463fe",
+      "kind": "own-words",
+      "url": "https://robport.libsyn.com/367-sec-of-state-debate-election-integrity-voting-and-transparency",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "passage": "\"We haven't seen any problems with the integrity of our elections\" in North Dakota, Howe said during the debate, though he said that whoever wins this election needs to \"gain the public's trust back.\" \"People get caught up in the cable news cycle. They see things that aren't related to North Dakota,\" Howe added.",
+      "note": "Michael Howe, in a candidate debate. Howe, as candidate for Secretary of State, in the 2022 debate with Jeffrey Powell, as reported by Forum Communications (Plain Talk with Rob Port). The page does not attribute any words about the 2020 result to him; the 2020 link is the article's framing, and he answered the 2020-questioning point by saying others have questioned results in the past. He does not say who won 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/68a03da0cc28d08337fac6a011ffae6f7770746b7be70ce22ecc5caaf9e6b35f",
+          "sha256": "68a03da0cc28d08337fac6a011ffae6f7770746b7be70ce22ecc5caaf9e6b35f"
+        }
+      }
+    },
+    {
+      "id": "1adaa5de9821327878aa47313a9d5296ec7c9cf4ede597b1e9377f2aed1af7bc",
+      "kind": "own-words",
+      "url": "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-strengthen-election-integrity-support-save-act",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I applaud Congresswoman Fedorchak and the House of Representatives for passing the SAVE Act",
+      "note": "As North Dakota's top elections official, praised the U.S. House in 2025 for passing the SAVE Act, which requires proof of citizenship to register to vote. Their words: \"I applaud Congresswoman Fedorchak and the House of Representatives for passing the SAVE Act\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1e70f3cfdd462adf7f6fa12f4d7950a8cf3fb5fcc9328a2495d8d4de7ff4bc3",
+          "sha256": "c1e70f3cfdd462adf7f6fa12f4d7950a8cf3fb5fcc9328a2495d8d4de7ff4bc3"
+        }
+      }
+    },
+    {
+      "id": "9e74692063021d71d773c3aac735941131524f7f4e41b73792df3878e4bfbb67",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo1243.html",
+      "date": "2017-01-27",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1243-2017",
+      "act": "nay",
+      "motion": "House Second reading, failed to pass, yeas 32 nays 56",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 32 nays 56, 2017-01-27: nay (tally 32–56); census gate: none.",
+      "subjects": [
+        "Lets a legislative committee void rules that cost the oil and gas industry more than $500,000",
+        "Requires the commission to specifically approve the estimated cost of expensive oil and gas rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ND-HB-1243-2017.introduced.txt",
+          "sha256": "afd0314b009388e14cf734d2694d4ff16c3f716ae55cb9bdfec2cd63b15e866d"
+        }
+      }
+    },
+    {
+      "id": "3c7ab5d38c1596b659e01c0bdaf6e6ac475c32361a64af5e371694e204d2e327",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo3027.html",
+      "date": "2017-04-04",
+      "date_precision": "day",
+      "instrument_id": "ND-HCR-3027-2017",
+      "act": "yea",
+      "motion": "House Second reading, adopted yeas 92 nays 0",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, adopted yeas 92 nays 0, 2017-04-04: yea (tally 92–0); census gate: near-unanimous.",
+      "subjects": [
+        "asks for a study of the fiscal impact of refracturing and possible tax incentives for it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HCR-3027-2017.introduced.txt",
+          "sha256": "a4d2cc604925280957158aaf85aca48e3efbe66d9a07e594c112002b08509712"
+        }
+      }
+    },
+    {
+      "id": "fab4701119ad9fc05bfd7b48fce6b3bbd3ae975986c88dfdec68a2fda89d4809",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/assembly/69-2025/testimony/HGVA-1297-20250130-32858-F-HOWE_MICH.pdf",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "passage": "The legislature has passed one of the most robust and thorough voter ID laws in the country.",
+      "note": "As secretary of state, written testimony on House Bill 1297.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-22T15:55:55Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3f50793812dc57703cb758ca51816881efb9ba24c27999474ca6de2fc4cdcc07",
+          "sha256": "3f50793812dc57703cb758ca51816881efb9ba24c27999474ca6de2fc4cdcc07"
+        }
+      }
     }
   ],
   "searches": [
@@ -1313,6 +1444,174 @@
       "found": 0,
       "at": "2026-11-19T16:06:53.707Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Howe North Dakota Secretary of State \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Michael Howe North Dakota 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Michael Howe secretary of state candidate \"2020 election\" interview OR debate North Dakota",
+        "search: North Dakota Secretary of State Howe \"2020\" election \"Howe said\" fraud OR secure OR fair 2022 debate Powell",
+        "blocked: https://www.newsfromthestates.com/article/secretary-state-candidates-say-north-dakota-elections-are-secure-fair-and-free (403)",
+        "opened: https://robport.libsyn.com/367-sec-of-state-debate-election-integrity-voting-and-transparency"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Michael Howe North Dakota secretary of state \"voter ID\" OR \"photo ID\"",
+        "search: Michael Howe North Dakota \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Michael Howe North Dakota voter ID would support instead sworn statement utility bill interview",
+        "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-strengthen-election-integrity-support-save-act",
+        "https://www.yahoo.com/news/articles/federal-election-bill-not-expected-220308558.html",
+        "https://news.prairiepublic.org/local-news/2026-04-07/howe-the-state-is-already-doing-much-of-what-is-contained-in-the-executive-order-dealing-with-mail-in-ballots",
+        "https://www.sos.nd.gov/sites/www/files/documents/news/general-election-editorial-howe-sept2024.pdf",
+        "https://ndlegis.gov/assembly/68-2023/testimony/SSLG-1431-20230323-27255-F-HOWE_MICHAEL.pdf",
+        "https://ndlegis.gov/assembly/68-2023/testimony/STRAN-2157-20230119-14348-F-HOWE_MICHAEL.pdf",
+        "https://www.newsfromthestates.com/node/249251",
+        "https://www.newsfromthestates.com/node/418548"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Michael Howe\" North Dakota Secretary of State asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Michael Howe\" North Dakota Secretary of State campaign website issues abortion life reproductive rights; \"Michael Howe\" North Dakota Secretary of State candidate questionnaire voter guide answers abortion exceptions weeks; \"Michael Howe\" North Dakota Secretary of State abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michael Howe\" North Dakota Secretary of State oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Michael Howe\" North Dakota Secretary of State official campaign website issues priorities",
+        "search: \"Michael Howe\" North Dakota Secretary of State candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Michael Howe\" North Dakota Secretary of State \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.sos.nd.gov/about-office",
+        "https://www.sos.nd.gov/sites/default/files/documents/about/michael-howe-bio-a.pdf",
+        "https://www.sos.nd.gov/sites/www/files/documents/about/michael-howe-bio.pdf",
+        "https://www.sos.nd.gov/sites/www/files/documents/news/general-election-editorial-howe-sept2024.pdf",
+        "https://sos.nd.gov/news",
+        "https://www.sos.nd.gov/news?page=1",
+        "https://ballotpedia.org/Michael_Howe",
+        "https://www.wdayradionow.com/news/regional-news/54508-candidate-for-nd-secretary-of-state-michael-howe-im-confident-in-our",
+        "https://kfgo.com/2026/07/22/secretary-of-state-candidates-say-north-dakota-elections-are-secure-fair-and-free/",
+        "https://www.newsfromthestates.com/article/secretary-state-candidates-say-north-dakota-elections-are-secure-fair-and-free",
+        "https://www.sos.nd.gov/news/general-election-editorial-secretary-howe",
+        "https://www.sos.nd.gov/elections/election-security/did-you-know",
+        "https://ndlegis.gov/assembly/69-2025/testimony/HGVA-1297-20250130-32858-F-HOWE_MICH.pdf",
+        "https://ndlegis.gov/assembly/69-2025/testimony/SSLG-1297-20250327-44322-F-HOWE_MIC_L.pdf",
+        "https://sos.nd.gov/node/6541",
+        "https://ndlegis.gov/assembly/68-2023/testimony/SSLG-1431-20230323-27255-F-HOWE_MICHAEL.pdf",
+        "https://ndlegis.gov/assembly/68-2023/testimony/STRAN-2157-20230119-14348-F-HOWE_MICHAEL.pdf",
+        "https://news.prairiepublic.org/local-news/2026-04-07/howe-the-state-is-already-doing-much-of-what-is-contained-in-the-executive-order-dealing-with-mail-in-ballots",
+        "https://www.minotdailynews.com/uncategorized/2026/03/save-act-contains-exemption-for-nd-voters-senate-debate-continues/",
+        "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-strengthen-election-integrity-support-save-act",
+        "https://fedorchak.house.gov/media/press-releases/fedorchak-helps-pass-save-america-act",
+        "https://www.yahoo.com/news/articles/federal-election-bill-not-expected-220308558.html"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Michael Howe North Dakota Secretary of State campaign website issues abortion; Michael Howe North Dakota candidate questionnaire forum abortion Roe v. Wade; What has Secretary of State Michael Howe of North Dakota said about abortion?); 15 pages listed or crawled, 2 opened, 11 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Michael Howe\" North Dakota Secretary of State candidate questionnaire library book bans: finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/66225/race/15692/election/972 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/66225/race/15692/election/880 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Michael Howe of North Dakota Secretary of State said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Michael Howe North Dakota Secretary of State official website issues health care\": finished",
+        "12 pages listed, 9 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:09:04Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

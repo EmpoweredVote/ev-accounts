@@ -485,7 +485,410 @@
           "sha256": "2b02e13fd70730ee0956b3c0219b1afb1bd12790982bd80ab9f7c11d9954f33e"
         }
       }
+    },
+    {
+      "id": "6ae48497a7e53c688ffa0e89590f0014168a68bc2608372dfeae920822f834ac",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12595/Overview",
+      "date": "2025-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-416-2025",
+      "act": "yea",
+      "motion": "(1st Reprint)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NV Senate, (1st Reprint), 2025-06-02: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/NV-AB416-2025",
+          "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
+        }
+      }
+    },
+    {
+      "id": "c962597542c3d6e947dbdc9fe1add345c65b0a1d7310864581b16ba0619ff758",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/GetBillVoteMembers?voteKey=13523&voteResultPanel=All&billKey=12768#AB499",
+      "date": "2025-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-499-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (16-5).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "78b2ee6d5d18126dd13bc1e659224fb668717688b881f3493912739d80b76214",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=314",
+      "date": "2017-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-159-2017",
+      "act": "yea",
+      "motion": "AssemblyAssembly Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NV House, AssemblyAssembly Final Passage, 2017-05-26: yea (tally 26–15); census gate: none.",
+      "subjects": [
+        "Bans fracking statewide, while permits already issued stay valid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/NV-AB-159-2017.introduced.txt",
+          "sha256": "5caf42c134a5858ba12beadc500a21c4511ac5524efaadbc2277112736a74759"
+        }
+      }
+    },
+    {
+      "id": "f91d95fdbaf7d9f198be89f5cf79064382ba069e67ccb32cdf9e595f5094ada5",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.258Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "d2e1cf67774a095277452ea8997028c2555e77820f140f22caa62e842ac527fd",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 374 (2017): Requires the Department of Health and Human Services, if authorized by federal law, to establish a health care plan within Medicaid for purchase by persons who ",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "236e6dc707d01be5160df4f559e097dafd01be916906a27317aa3fd7baa77590",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5393/Votes",
+      "date": "2017-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-374-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-05-30: yea (tally 27–13).",
+      "subjects": [
+        "let people who do not qualify for Medicaid buy coverage through the state's Medicaid program, if federal law allows it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "58072a801214a7367763f64ad8e90541782dc2021da5f3392de41c98432a111c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Overview",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AJR 9 (2017): Urges Congress not to repeal the Patient Protection and Affordable Care Act or its most important provisions. (BDR R-1084)",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "bf2cbdd2ba6207009b0325a684da990f4369b2140aac2aa71d463ee9efb9d62f",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/5213/Votes",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-9-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly Final Passage, 2017-04-25: yea (tally 27–15).",
+      "subjects": [
+        "urge Congress not to repeal the Affordable Care Act or its most important parts"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "41ec852dc4ee110ea83777a4fc006d812049ab980636bdc000eb825149a508f2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "yea",
+      "motion": "Assembly: Final Passage, 3rd Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly: Final Passage, 3rd Reprint (Final Passage), 2021-05-30: yea (tally 26–15).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Nevada Vote411 voter guide candidate Assembly voter ID",
+        "search: Nevada Question 7 voter ID legislators statement Assembly Senate",
+        "search: Nevada Independent candidate questionnaire voter ID Assembly 2024",
+        "search: Nevada Republican legislators SAVE Act proof of citizenship statement",
+        "search: Nevada AB499 voter ID 2025 Assembly testimony Elections Committee",
+        "search: Nevada Current voter ID ballot question lawmakers say",
+        "search: Nevada state senate candidate debate voter ID mail ballots",
+        "search: Jill Dickman voter ID Nevada",
+        "search: Rich DeLong OR Danielle Gallant OR John Ellison voter ID Nevada",
+        "search: Nevada Democrats legislators voter ID petition Question 7 SB 405 ID requirement",
+        "search: Nevada Assembly candidate campaign website election integrity voter ID",
+        "search: Nevada Legislature 2025 voter ID bill Dina Neal OR Ohrenschall OR Scheible OR Daly",
+        "search: Nevada Independent On the Record Assembly district candidates voter ID 2026",
+        "search: Republican Caucus of the Assembly Nevada election integrity op-ed voter ID",
+        "search: Nevada Senate floor AB499 voter ID senators speak",
+        "search: Nevada Independent On the Record Senate district candidates voter ID",
+        "search: Nevada lawmakers react Lombardo veto AB499 statement",
+        "search: Nevada 2023 legislature voter ID bill testimony",
+        "search: Nevada legislators sign letter or pledge voter ID proof of citizenship SAVE America Act",
+        "search: Nevada Question 7 voter ID legislators said Assembly Senate",
+        "search: Nevada AB499 2025 voter ID bill hearing Assembly Legislative Operations Elections testimony",
+        "search: Nevada SB 405 voter ID mail ballot Ellison Gallant Senate",
+        "search: Nevada Independent voter ID bill Lombardo Legislature Democrats Republicans Ohrenschall Daly Scheible",
+        "search: Nevada Legislature voter ID bill 2025 Steinbeck Dickman Hansen Koenig Gurr quoted",
+        "search: Nevada Assembly Bill 499 voter ID Question 7 implementation Legislature 2025 vote",
+        "search: Nevada SAVE Act proof of citizenship legislators statement",
+        "search: Nevada AJR 9 voter ID constitutional amendment 2021 Assembly debate",
+        "search: Nevada voter ID ballot question 2026 Lombardo veto voter ID bill",
+        "search: Nevada voter ID Assembly floor vote Gonzalez Considine Neal",
+        "search: leg.state.nv.us voter identification bill minutes Senate LOE",
+        "search: Nevada Current voter ID legislators mail ballot ID number bill",
+        "search: Nevada AB 499 Senate floor debate voter ID Democrats voted no",
+        "search: Nevada SB 405 2023 Lombardo voter ID hearing Republicans testimony",
+        "search: Nevada AB 147 AB 88 photo ID bill quote",
+        "search: Nevada lawmakers react Question 7 passes second time",
+        "search: Nevada Senate Journal 2025 AB 499 roll call",
+        "search: Nevada 2015 2017 voter ID Assembly debate AB 253 AB 266 SB 100",
+        "search: Nevada voter ID Question 7 legislators Assembly Senate statement",
+        "search: Nevada Legislature voter ID bill 2025 AB 499 Senate testimony",
+        "search: Nevada Senate Republican Caucus press release voter ID Ellison Gallant",
+        "search: Nevada Assembly Republican Caucus voter ID Koenig DeLong Hansen statement",
+        "search: Nevada lawmakers SAVE Act proof of citizenship oppose letter",
+        "search: Nevada Independent voter ID ballot question lawmakers Dina Neal Ohrenschall",
+        "search: Nevada mail ballot ID number driver's license lawmakers Scheible Backus",
+        "search: Nevada Current voter ID legislature quoted Orentlicher Marzola",
+        "search: Nevada Voter ID initiative Repair the Vote legislators support Dickman Gurr",
+        "search: Nevada voter ID Senate Legislative Operations and Elections hearing Daly Taylor",
+        "search: Nevada voter ID 2026 special session Lombardo Yeager Cannizzaro",
+        "search: Nevada candidate questionnaire voter ID Assembly 2024 voter guide",
+        "search: Democrats community leaders challenge SAVE America Act Nevada Orentlicher",
+        "search: Nevada Assembly Republicans op-ed photo ID Gazette-Journal DeLong Dickman Gallant",
+        "search: Nevada Independent On the Record Assembly candidates voter ID Hampton Hatch",
+        "search: Nevada state legislators sign letter oppose SAVE America Act",
+        "search: Nevada Question 7 2026 passes reaction legislators",
+        "search: Nevada Democrat-linked attorneys sue voter ID ballot measure",
+        "search: Nevada Independent Assembly Republican caucus 2020 election reforms voter ID",
+        "search: Nevada Assembly Senate floor debate AB 499 Gonzalez Hafen Ohrenschall Daly",
+        "https://thenevadaindependent.com/article/lombardo-vetoes-voter-id-bill-pitched-as-compromise-with-legislative-democrats",
+        "https://archive.leg.state.nv.us/Session/83rd2025/Minutes/Senate/LOE/Final/764.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Edgar Flores\" Nevada state senator asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.258Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Edgar Flores\" Nevada state senator oil gas drilling energy production: finished",
+        "1 pages listed, 0 opened, 1 would not open",
+        "blocked: https://ivoterguide.com/candidate/50613/race/16079/election/968"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Edgar Flores\" Nevada state senator candidate questionnaire library book bans: finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50613/race/16079/election/968 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
+    }
+  ]
 }

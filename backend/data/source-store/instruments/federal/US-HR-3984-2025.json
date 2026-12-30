@@ -1,0 +1,76 @@
+{
+  "id": "US-HR-3984-2025",
+  "scope": "federal",
+  "title": "HR 3984 (119th Congress): Expedited Removal Expansion Act of 2025",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/3984",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr3984ih/html/BILLS-119hr3984ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Expedited Removal Expansion Act of \n2025''.\nSEC. 2. INSPECTION OF APPLICANTS FOR ADMISSION.\n Section 235(b)(1) of the Immigration and Nationality Act (8 U.S.C. \n1225(b)(1)) is amended in--\n (1) in subparagraph (A)--\n (A) in clause (i)--\n (i) by striking ``(other than an alien \n described in subparagraph (F))''; and\n (ii) by striking ``under section \n 212(a)(6)(C) or 212(a)(7),'' and inserting \n ``under section 212'';\n (B) in clause (ii)--\n (i) by striking ``(other than an alien \n described in subparagraph (F))''; and\n (ii) by striking ``under section \n 212(a)(6)(C) or 212(a)(7)'' and inserting \n ``under section 212''; and\n (C) in clause (iii)(II)--\n (i) by striking ``who is not described in \n subparagraph (F),''; and\n (ii) by striking ``, and who has not \n affirmatively shown, to the satisfaction of an \n immigration officer, that the alien has been \n physically present in the United States \n continuously for the 2-year period immediately \n prior to the date of the determination of \n inadmissibility under this subparagraph'';\n (2) by striking subparagraph (F); and\n (3) by redesignating subparagraph (G) as subparagraph (F).",
+  "sponsors": [
+    {
+      "name": "Nancy Mace",
+      "politician_id": "096ba968-82d5-46ce-86ab-4b387973978d",
+      "role": "prime",
+      "version": "introduced 2025-06-12"
+    },
+    {
+      "name": "Andy Biggs",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad",
+      "role": "co",
+      "version": "cosponsor 2025-06-12"
+    },
+    {
+      "name": "Brandon Gill",
+      "politician_id": "4b7c5474-9a09-4e12-8f74-17d5748909b3",
+      "role": "co",
+      "version": "cosponsor 2025-06-12"
+    },
+    {
+      "name": "Lauren Boebert",
+      "politician_id": "58c25b43-0ed1-4636-8213-b89a90f7f6a2",
+      "role": "co",
+      "version": "cosponsor 2025-06-12"
+    },
+    {
+      "name": "Paul A. Gosar",
+      "politician_id": "efd863c6-df64-4b40-9b49-73ddd003dc5d",
+      "role": "co",
+      "version": "cosponsor 2025-06-12"
+    },
+    {
+      "name": "W. Gregory Steube",
+      "politician_id": "9325e98f-db12-4214-bae0-9898e9438fac",
+      "role": "co",
+      "version": "cosponsor 2025-06-12"
+    },
+    {
+      "name": "Barry Moore",
+      "politician_id": "ea4cb6d8-76aa-47f4-a064-babaac0bc436",
+      "role": "co",
+      "version": "cosponsor 2026-05-21"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "fast-track removal of people already living in the United States for more than two years"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:12.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr3984ih.txt",
+      "sha256": "1c14d96343a425d9dff759f0834097e86490d98cc82040ef262dd93bb4915559"
+    }
+  }
+}

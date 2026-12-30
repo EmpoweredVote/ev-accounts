@@ -50,6 +50,23 @@ describe('NAMES_INSTRUMENT — what each widening admits', () => {
     expect(NAMES_INSTRUMENT.test('Proposal No. 12345, 2026')).toBe(false);
   });
 
+  it('sees a case on the Supreme Court original docket, and only with ", Original" (2020-election)', () => {
+    expect(NAMES_INSTRUMENT.test('Signed the brief in Texas v. Pennsylvania, No. 155, Original')).toBe(true);
+    expect(NAMES_INSTRUMENT.test('Signed the brief in Texas v. Pennsylvania')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('No. 155 on the list')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('original')).toBe(false);
+  });
+
+  it('sees a court or rulemaking paper by the number it prints, never a bare docket number (border-security)', () => {
+    for (const x of ['the brief in Mullin v. RAICES, No. 26-239, U.S. Supreme Court', 'Indiana v. Mayorkas, No. 1:23-cv-00106', 'the proposed rule at 88 Fed. Reg. 11,704']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
+    for (const x of ['No. 26-239', 'signed a brief to the Supreme Court', 'the Federal Register', 'aged 26-239']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
+  });
+
+  it('sees a federal order, docket or rule by the number it prints (fossil-fuels step 30)', () => {
+    for (const x of ['asked the President to withdraw Executive Order 14008', 'Executive Order No. 14153', 'a letter on docket BOEM-2025-0483', 'the rule at 89 Fed. Reg. 38712']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
+    for (const x of ['signed an executive order', 'Executive Order 14', 'docket 2025-0483', 'a letter of 20 governors to BOEM', 'Fed. Reg. 38712']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
+  });
+
   it('sees a county commissioners court (Travis wave)', () => {
     expect(NAMES_INSTRUMENT.test('Travis County Proposition A carried in Nov 2024')).toBe(true);
     expect(NAMES_INSTRUMENT.test('the Commissioners Court approved the budget')).toBe(true);
@@ -135,6 +152,14 @@ describe('NAMES_INSTRUMENT — the eleventh widening (dotted bill numbers, Ohio)
     }
   });
 
+  it('sees a numbered memorial, and refuses one with no number', () => {
+    for (const s of ['HJM 4003', 'SJM8008', 'HCM 2001']) expect(NAMES_INSTRUMENT.test(s), s).toBe(true);
+    for (const s of ['the HJM passed', 'HM 12 pencils', 'a memorial to Congress']) expect(NAMES_INSTRUMENT.test(s), s).toBe(false);
+  });
+  it('sees a numbered Nebraska bill, and refuses one with no number', () => {
+    for (const s of ['LB 574', 'LB574']) expect(NAMES_INSTRUMENT.test(s), s).toBe(true);
+    for (const s of ['the LB passed', 'a 150 lb 5 man', 'ALB 574']) expect(NAMES_INSTRUMENT.test(s), s).toBe(false);
+  });
   it('sees a numbered HJR, HCR or SCR written without dots', () => {
     for (const s of ['HJR 2', 'HCR 18', 'SCR7', 'SJR 10']) expect(NAMES_INSTRUMENT.test(s), s).toBe(true);
   });
@@ -197,6 +222,18 @@ describe('NAMES_INSTRUMENT — what it must keep refusing', () => {
     expect(NAMES_INSTRUMENT.test('voted AYE on the measure')).toBe(true);
     expect(NAMES_INSTRUMENT.test('Voted Yes')).toBe(true);
     expect(NAMES_INSTRUMENT.test('a Roll Call was taken')).toBe(true);
+  });
+
+  it('sees an Assembly joint resolution (nineteenth widening, 2026-12-27, abortion step 40)', () => {
+    expect(NAMES_INSTRUMENT.test('as a Wisconsin state senator, Pfaff sponsored AJR 10, which would ask voters')).toBe(true);
+    expect(NAMES_INSTRUMENT.test('AJR10')).toBe(true); // LegiScan's spelling
+    expect(NAMES_INSTRUMENT.test('the AJR passed')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('ajr 10')).toBe(false);
+  });
+
+  it('sees a California constitutional amendment (twentieth widening, 2026-12-30, same-sex-marriage step 36)', () => {
+    for (const x of ['was a sponsor of ACA 5 (2023), an amendment', 'ACA5', 'SCA 1 (2023)']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
+    for (const x of ['the ACA was repealed', 'ACA 2010', 'aca 5', 'SCA rules']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
   });
 });
 

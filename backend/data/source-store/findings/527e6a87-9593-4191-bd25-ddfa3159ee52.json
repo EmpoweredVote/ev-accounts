@@ -516,7 +516,945 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "b9d211f8f715c48871c442aa270336cd4e92f52e675291864e25ed0d1d0a8044",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-29-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-03-01): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "5d5c2ed84f70b52f533b2961276c97925f0f0f7e7c5a157680ccddd19a51ddf0",
+      "kind": "own-words",
+      "url": "https://northeast.newschannelnebraska.com/story/47214504/after-border-trip-flood-wants-to-revive-remain-in-mexico-and-detain-asylum-seekers",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "“Right now they get a court date and they’re in business in the United States,” he said. “You shouldn’t know that there are no consequences. … Consequences shut down the flow of people.”",
+      "note": "A news story (Sept 2, 2022) quoting him after an Arizona border visit. Its own text, not his words, says he wants the Trump-era policy of returning migrants to Mexico revived, or asylum seekers detained until they see a judge, and that he would fund the detention centers and judges needed. His quoted words oppose release into the country while awaiting a court date.",
+      "subjects": [
+        "waiting in Mexico",
+        "detaining asylum seekers until hearing",
+        "release while awaiting court date"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bcf76ac56510a73c411cac3014e8bd1791057e35602b2345ba5f453e162e467c",
+          "sha256": "bcf76ac56510a73c411cac3014e8bd1791057e35602b2345ba5f453e162e467c"
+        }
+      }
+    },
+    {
+      "id": "48cc97a7e5fb9e9ab8ac81afc17b033d45835f7585edc7be7986182e01d7a464",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-secure-border-stem-humanitarian-crisis",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Over the last few years, Title 42 allowed the federal government to expel migrants more easily, but even so there have been over five million illegal border crossings during Biden’s presidency. With Title 42 ending now, the humanitarian crisis that has been unfolding on America’s southern border will only get worse.",
+      "note": "His statement on the day of the H.R. 2 vote, saying Title 42 expulsions made removal easier and that its ending will worsen the border situation.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c0cd7513d33d6bb35805dcaf4ea2aaeafb9e848ddcd9d7fea8e3113b7f15d64f",
+          "sha256": "c0cd7513d33d6bb35805dcaf4ea2aaeafb9e848ddcd9d7fea8e3113b7f15d64f"
+        }
+      }
+    },
+    {
+      "id": "d02fd615a439cba79ca8fed975885b8af01b15bc3d019cb56089a58a40ecf35d",
+      "kind": "record",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-secure-border-stem-humanitarian-crisis",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His own release says he voted on H.R. 2 and backs it. Title I of the bill text covers a safe-third-country bar, a tougher credible fear interview standard, and asylum fees.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for passing through another country",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8cb89c1bfd2fcd3cd1e0c4dc756d80e2cc6da72c5f0217b911c1a10dc25cd1fe",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-bidens-disastrous-border-mismanagement-continues",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Under his own plan, the President continues the practice of catch-and-release, and he is still allowing hundreds of thousands who come to America illegally to claim asylum.",
+      "note": "His statement on a June 2024 presidential border announcement, objecting that people who enter illegally can still claim asylum and are released, and pointing to H.R. 2 as the policy he wants.",
+      "subjects": [
+        "asylum for people who crossed illegally",
+        "catch and release",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3ac90e2ba4200760343480fe2744a03b90e184a945e3e1075284f8e0900e47f4",
+          "sha256": "3ac90e2ba4200760343480fe2744a03b90e184a945e3e1075284f8e0900e47f4"
+        }
+      }
+    },
+    {
+      "id": "3f569596d9441f1eca834cc488818cc0b88070039f75585215d7b4fb076f657a",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-condemn-president-bidens-border-management",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Strong borders help ensure America remains a free and safe country – one that’s strong and stable enough to welcome hardworking people from other countries who follow the law and our legal immigration system.",
+      "note": "His statement after a vote on H. Res. 957, a resolution condemning the administration's border policies; general statement on welcoming people through legal channels.",
+      "subjects": [
+        "legal immigration",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bf6a8e20fad496e95d8e0b3c8c3851533a24e48466ddcab317a90d1348a05607",
+          "sha256": "bf6a8e20fad496e95d8e0b3c8c3851533a24e48466ddcab317a90d1348a05607"
+        }
+      }
+    },
+    {
+      "id": "0ee1beefea912ef3dc8e24bdf07992a5435e59be8d0ce8689a267ddf3c5f0ec4",
+      "kind": "record",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-condemn-president-bidens-border-management",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-957-2024",
+      "act": "other",
+      "motion": "vote on H. Res. 957, condemning the southwest border crisis; his release says he voted but does not say yea or nay",
+      "note": "Resolution denouncing the administration's border policies and urging it to end them; his own release announces the vote.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a0f033d429b39c795fedac3055d6cc779157bf7c57a10e1aff647bc3832ace55",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-visits-us-mexico-border-briefings-bidens-immigration",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "Joe Biden’s catch and release immigration policy has dramatically escalated the humanitarian crisis on our southern border,” said Congressman Flood.",
+      "note": "His release on an Arizona border visit; also notes briefings from border agents and a visit to the unfinished border wall.",
+      "subjects": [
+        "catch and release",
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b8f2c900c912c48199c5e0fcc49eaf7765963824020174ab4525d8b3f15931a4",
+          "sha256": "b8f2c900c912c48199c5e0fcc49eaf7765963824020174ab4525d8b3f15931a4"
+        }
+      }
+    },
+    {
+      "id": "069868a9a4733ad55d34e3633e650c344256043bb696de776a88115290275bcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-05",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-10-05): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
+    },
+    {
+      "id": "e18de2cd31e954ed649763d6e12fee0834fb7ba81abbccf459338a6dd2e07b90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8296/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8296-2022",
+      "act": "nay",
+      "motion": "On Passage (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage (final House vote), 2022-07-15: nay (tally 219–210); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "862407fc2efa2d849a52991ca41ecae4d6eddd9ece6c8cac5dfc34dbedae5220",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/26/all-info",
+      "date": "2023-01-11",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-26-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2023-01-11: yea (tally 220–210); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1468a5dd0f0c344806c53784789abd527f2245cc4cee6c54509522cd10c8afe0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8297/all-info",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-H-R-8297-2022",
+      "act": "nay",
+      "motion": "On Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage, 2022-07-15: nay (tally 223–205); census gate: none.",
+      "subjects": [
+        "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93dd150ee485e6e64dfe1a561c32ff7e999e9b15c7450a954e64128e87810c21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/431/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-431-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-431-2023 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-431-2023/US-HR-431-2023.introduced.txt",
+          "sha256": "87bc126952d4230b3064e5cc85355a032146c403e7136cc528bfb666820ed747"
+        }
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
+    },
+    {
+      "id": "f94680dca6005a4e85086335d9a90b6555487549c86604d30d34e946a80a36bc",
+      "kind": "own-words",
+      "url": "https://mikefloodfornebraska.com/?p=207",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "Today, the Supreme Court has returned abortion-related policy decisions back to the states and the people, where they belong. I am proudly pro-life, and am proud to have sponsored and passed the nation's first Pain-Capable Unborn Child Protection Act, which banned abortions at 20 weeks, when babies can feel pain. We helped pave the way for this landmark decision.",
+      "note": "Campaign statement on the Dobbs decision; refers to his earlier Nebraska law banning abortion at 20 weeks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9b4bcb8529fc1cd2fd55205962795219947ea27ae693cf3d78fc2617e71c3948",
+          "sha256": "9b4bcb8529fc1cd2fd55205962795219947ea27ae693cf3d78fc2617e71c3948"
+        }
+      }
+    },
+    {
+      "id": "8f8de5953f8a083f99609ba3f0305816b3a0e4c1ab535b0a95b194b3dd3ad670",
+      "kind": "record",
+      "url": "https://mikefloodfornebraska.com/?p=224",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "voted against the Women's Health Protection Act in the U.S. House (July 2022); release on his campaign site.",
+      "note": "voted against the Women's Health Protection Act in the U.S. House (July 2022); release on his campaign site. The page says: Today, Congressman Mike Flood rejected abortion-on-demand extremism by voting against House Democrats' \"Abortion On Demand Until Birth Act.\"",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "24caabf5898826f3918b35fa7f5d37941811e4af5d189a4dc8683c3068b16ca3",
+      "kind": "own-words",
+      "url": "https://mikefloodfornebraska.com/?p=224",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "Late-term abortion bans, parental notification requirements, conscience protections for medical professionals—Pelosi and Patty Pansing Brooks would undo it all.",
+      "note": "Statement in his campaign release about the Women's Health Protection Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/016d66d9b54ed758112309b9f4408901795419f0aee13a364fd4ba27fbbd566b",
+          "sha256": "016d66d9b54ed758112309b9f4408901795419f0aee13a364fd4ba27fbbd566b"
+        }
+      }
+    },
+    {
+      "id": "e338a7bba0d6f661d9688142036d14be354ba8e4c8b0fa44a0b298cc577f2ceb",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-bidens-energy-policy-empowers-foreign-dictators",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "Since Joe Biden took office, he has restricted domestic oil development, canceled the Keystone XL pipeline, and driven up gas prices – all in relentless pursuit of Green New Deal policies that are making life more and more expensive for working Nebraskans",
+      "note": "Congressman Flood's press release on OPEC oil production cuts and domestic oil development.",
+      "subjects": [
+        "domestic oil development",
+        "Keystone XL"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/48bf4ccd1d59a91371f782f00db4298327ac23be1220359ccf95dc38238ac4f4",
+          "sha256": "48bf4ccd1d59a91371f782f00db4298327ac23be1220359ccf95dc38238ac4f4"
+        }
+      }
+    },
+    {
+      "id": "e1a3800475766b298e14b45df21d1f281d22d20ab8c68b4055d999ca05bbf79f",
+      "kind": "record",
+      "url": "https://nebraskalegislature.gov/FloorDocs/107/PDF/Intro/LB933.pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "NE-LB-933-2022",
+      "act": "sponsor",
+      "motion": "introducer",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "Introducer printed on the bill (\"Introduced by Albrecht, 17; Flood, 19.\"). What the bill does: It bans abortion at any stage of pregnancy, from fertilization. The only defense for a doctor is that the abortion was needed to prevent the woman's death or serious lasting harm to a life-sustaining organ. It has no exception for rape or incest. It did not pass.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a326b02ebbd752dbbe257458bc8faad8ac7562923b7f11fc9899add976496ce6",
+      "kind": "own-words",
+      "url": "https://nebraskalegislature.gov/FloorDocs/107/PDF/Transcripts/FloorDebate/r2day54.pdf",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "I'm in favor of LB933.",
+      "note": "In the floor debate on LB 933 (2022), as a Nebraska state senator. It bans abortion at any stage of pregnancy, from fertilization. The only defense for a doctor is that the abortion was needed to prevent the woman's death or serious lasting harm to a life-sustaining organ. It has no exception for rape or incest. It did not pass.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 34 (votes in the states that had no bill table)",
+        "fetched_at": "2026-12-27T13:37:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464",
+          "sha256": "f4a7462427b413e097ff99429abd489aebf696f47d3973bcb31faca809223464"
+        }
+      }
+    },
+    {
+      "id": "632292bcb3b3888c1720efe34a45baaa30d7c7d0967ea466b804451e41a04ccd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11a02adf83092d5788e7507a68992037e21d28ecf4765c607fea3c3641738801",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3799",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3799-2023",
+      "act": "yea",
+      "motion": "On Passage RC# 282",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 282, 2023-06-21: yea (tally 220-209).",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bdf379c2e2141670a828b41d20d1abd9c5e4f615a1011f305cd3c429c5e6cf67",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/531",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-531-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 531 (2023): Educational Choice for Children Act",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or screening first",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "detaining asylum seekers",
+        "asylum bar for illegal crossing or third country",
+        "stopping asylum claims at the border",
+        "catch and release",
+        "border wall",
+        "faster legal immigration"
+      ],
+      "places": [
+        "On the Record: no appearances on file for this person",
+        "search 1 (name + asylum): returned only unrelated pages (psychiatric asylums, other people); nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him directly; hearing transcripts and policy explainers only",
+        "search 3 (Title 42 border): led to three of his own press releases (May 2023 H.R. 2 statement, Jan 2024 H.Res. 957 statement, Mayorkas release); first two read and saved",
+        "search 4 (border bill asylum 2024): led to his June 2024 statement and others on his site; no vote record of his on the April 2024 asylum bill found (his name is not in the bill text page I read)",
+        "search 5 (immigration issues border): led to his own press releases and a 2022 news story quoting him on waiting in Mexico and detention; read and saved",
+        "search 6 (site: his official site, asylum border): returned no pages from his site, only committee and Congressional Record pages",
+        "his official site: read five press releases (Sept 2022, May 2023, Jan 2024, June 2024 x2) and the issues page (no border text in the page HTML)",
+        "https://flood.house.gov/media/press-releases/congressman-flood-visits-us-mexico-border-briefings-bidens-immigration read: border wall and agents only",
+        "the 2023 bill H.R. 2 text read from the saved bill-text store (title I covers safe third country, credible fear interviews, asylum fees)",
+        "not reviewed: https://ballotpedia.org/Mike_Flood (fetch returned empty)",
+        "congress.gov not opened; sponsorship US-HR-29-2023 already on file",
+        "nothing on the subject: https://rivercountry.newschannelnebraska.com/story/50297969/congressman-offers-reaction-to-border-visit-on-fox-business-live (border staffing and drugs only)"
+      ],
+      "found": 7,
+      "at": "2026-12-22T23:30:19.335Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Flood \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Flood Nebraska 2020 election interview OR debate legitimate Biden",
+        "search: Mike Flood congressman 2020 presidential election results Biden legitimately won asked",
+        "search: Mike Flood Nebraska Examiner election fraud 2020 Biden president",
+        "search: Mike Flood Nebraska 1st District special election 2022 debate Biden 2020 election results",
+        "no page opened; nothing found. He was a state senator in 2020, not in Congress on Jan. 6, 2021."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.235Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Flood\" Nebraska Congress campaign website issues abortion life reproductive rights; \"Mike Flood\" Nebraska Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Flood\" Nebraska Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 16 pages listed, 15 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Flood\" Nebraska Congress oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Flood\" Nebraska Congress school library books book ban: finished",
+        "11 pages listed, 9 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

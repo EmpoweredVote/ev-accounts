@@ -1,0 +1,536 @@
+{
+  "politician_id": "3ce6826c-234b-4335-958a-f6c44232c487",
+  "findings": [
+    {
+      "id": "72b0df40fa7f3ba11a06a5cde6b776ae61de3f8d51029c3718aa0e7255a3187a",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Agree To House Substitute: Senate Vote #757",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #757, 2022-03-30: yea (tally 29–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "f39c612e8b81097f228a1d8523e7e1bcac63995826ed55cd48adb4dbf3f0d8dc",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163469/20201210202722129_22O155%20Amici%20Brief%20GA%20State%20Sem%20%20Willian%20Ligon%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "These unapproved modifications of the Election Code likely resulted in irregularities sufficient to change the outcome of Georgia's recent Presidential Election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Amici Curiae Brief of William Ligon, Greg Dolezal, Brandon Beach, Burt Jones, et al. (Georgia legislators)",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: The unauthorized modifications of Georgia law, coupled with the lax enforcement of the Georgia Election Code, likely resulted in tens of thousands of illegal votes, which probably altered the Presidential Election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.224Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f534fdcf13bf31b77fd7c5d6984826a03e529fb78f4bb5a9dad926d8c1da5df6",
+          "sha256": "f534fdcf13bf31b77fd7c5d6984826a03e529fb78f4bb5a9dad926d8c1da5df6"
+        }
+      }
+    },
+    {
+      "id": "5576ada10118f237c95ebbe50885fc93918fd1b1ab21d9081b4cf8e0dbb16296",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SB67/id/1013609",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-67-2021",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Bill 67 on February 23, 2021. To get a mail ballot, a voter must give a driver's license or ID card number, or a copy of an accepted ID, with the application. Only military and overseas voters are exempt, and a voter who leaves it out may fix the problem but has no sworn statement to use instead. The bill says: \"the application shall also provide either: (i) The elector's date of birth and the elector's Georgia driver's license number or the elector's personal identification card number ... A photocopy of one of the forms of identification specified in subsection (a) o",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e171cf6e0fe2c409034b001d03da8354d66b89d51f71c8f0ada32af0b3c44131",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB175/2021",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-175-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Bill 67 on February 23, 2021. To get a mail ballot, a voter must give a driver's license or ID card number, or a copy of an accepted ID, with the application. Only military and overseas voters are exempt, and a voter who leaves it out may fix the problem but has no sworn statement to use instead. The bill says: \"the application shall also provide either: (i) The elector's date of birth and the elector's Georgia driver's license number or the elector's personal identification card number ... A photocopy of one of the forms of identification specified in subsection (a) o",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34cb684898f5f2b5a798186becd09ff6aac15948a4df9d183714a4838a351a83",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "Final Senate vote listed as Senate Vote #227 (substitute passage)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Final Senate vote listed as Senate Vote #227 (substitute passage), 2019-03-22: yea (tally 34–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9334166ceff0afbe3ecd6c3c32d23604da595a4d029681b679be2d6bfe151d0e",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: yea (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "07885b9d301032c3de662c6ebc1f8006c117d132dff6a461e5267016f8d130ce",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/49959",
+      "date": "2018-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-74-2017",
+      "act": "yea",
+      "motion": "Senate Vote #496",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Senate Vote #496, 2018-02-23: yea (tally 32–17); census gate: none.",
+      "subjects": [
+        "judicial bypass standard of proof for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fba730228beaebf637a32d5a18f5125277b27711cfe4ea3610108c358322f402",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "yea",
+      "motion": "Agree to House substitute: Senate Vote #677",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Agree to House substitute: Senate Vote #677, 2014-03-18: yea (tally 36–18); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99593e020565f69266a8f8ce430a5fa3f3790a5225ab830b796216cbfa40d8cb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/180750",
+      "date": "2019-02-07",
+      "date_precision": "day",
+      "passage": "urge Congress to pass funding legislation that will make the security of the southern border of the United States a reality",
+      "act": "sponsor",
+      "motion": "Georgia Senate Resolution 114 (2019), which urged Congress \"to pass funding legislation\" to secure the southern border",
+      "note": "ACT: sponsor of Georgia Senate Resolution 114 (2019), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state resolutions on the border (step 32)",
+        "fetched_at": "2026-12-27T07:22:22.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9b8aba82253b0abe36ff34ae9866369ecc222fe9847763bf0d12cbb0767b36a3",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "yea",
+      "motion": "Senate Vote #65",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate Vote #65, 2019-02-26: yea (tally 32–20).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7ef68ad3f0666306ca4d615c19532575eff65a0a336752282feae5f7d2bf1d6c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/132773",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-236-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 236 (2013): Insurance; require insurers; indicate amount of the premium increase; Patient Protection and Affordable Care Act",
+      "subjects": [
+        "require insurers to tell customers how much of a premium increase comes from the federal Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca9bae4c914a45d1199e3f83e9ab2b09ead10ae8d79140f32d81359eed24b6f1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/132773",
+      "date": "2013-03-07",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-236-2013",
+      "act": "yea",
+      "motion": "Senate PASSAGE AS AMENDED",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA Senate, Senate PASSAGE AS AMENDED, 2013-03-07: yea (tally 36–17).",
+      "subjects": [
+        "require insurers to tell customers how much of a premium increase comes from the federal Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76095f3ac21a48b7094e4597b1b9b2b56d93250f429e1d0d145694046e96c401",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #293",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #293, 2017-03-28: yea (tally 34–18).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2cd04f7a424b90a397945746da96627661cb36a2bb90af3d2c1e26e408e913a4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/57348",
+      "date": "2020-03-10",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-386-2019",
+      "act": "yea",
+      "motion": "Vote #563",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #563, 2020-03-10: yea (tally 33–22).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "01478b22d07ed037d0038a62798da8144b3af5a04cb8e23f47de8431a299c97c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2021-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #387",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #387, 2021-03-31: yea (tally 30–18).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b42d066203513e4a5be2c58809834a789658799c514b8e4edaad69273d6efd4a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "yea",
+      "motion": "Adopt Conference Committee Report: Senate Vote #865",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Adopt Conference Committee Report: Senate Vote #865, 2022-04-04: yea (tally 30–21).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d9b66b2da6de2b8bcf1e72c7f501e525496503232e3ebae72cfcce96e75e8338",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #114",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #114, 2021-03-03: yea (tally 30–23).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35c468aa2c3cd883a1d9001565019850ba2ffcd438304021e5fc004da97cb97a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "yea",
+      "motion": "Agree To House Substitute: Senate Vote #307",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #307, 2021-03-29: yea (tally 30–18).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d58d61b2b19d5defa544923be1e4a7eeab763b93e71ecf1168641454350fd27",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "yea",
+      "motion": "Vote #764",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Vote #764, 2018-03-29: yea (tally 34–20).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.224Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tyler Harper \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tyler Harper Georgia state senator December 2020 special session election letter signed",
+        "search: \"Tyler Harper\" Georgia senator Trump Raffensperger election 2020 Biden",
+        "search: Tyler Harper Ocilla state senator Georgia Senate 2020 election integrity hearing (extended)",
+        "search: Tyler Harper agriculture commissioner candidate asked 2020 election Georgia Biden won Trump lost interview",
+        "opened: https://www.ajc.com/politics/politics-blog/republicans-behind-giulianis-georgia-hearings-mum-on-his-false-statements/JV2PWQCKHVA5ZKX4ZYHRGMEPUY/ (no Harper statement; photo caption only)",
+        "opened: https://webflow.rev.com/transcripts/georgia-senate-election-hearing-transcript-december-3 (first 100000 characters only; Harper named in roll call, no speech seen)",
+        "opened: https://ballotpedia.org/Tyler_Harper (empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tyler Harper\" Georgia Commissioner of Agriculture asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state resolutions on the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T07:22:22.000Z",
+      "by": "border-security state resolutions on the border (step 32)"
+    }
+  ]
+}

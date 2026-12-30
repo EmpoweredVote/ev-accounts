@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T03:14:44.279Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f5cf67195eb2651732d1a1aec051c9201f6e0fa66747d66aa2887891275abfe",
+          "sha256": "4f5cf67195eb2651732d1a1aec051c9201f6e0fa66747d66aa2887891275abfe"
+        }
       }
     },
     {
@@ -40,7 +44,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T03:14:44.279Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f5cf67195eb2651732d1a1aec051c9201f6e0fa66747d66aa2887891275abfe",
+          "sha256": "4f5cf67195eb2651732d1a1aec051c9201f6e0fa66747d66aa2887891275abfe"
+        }
       }
     },
     {
@@ -62,7 +70,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T03:14:44.279Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b73293aeb7df6c7edb411851e95575877bfbc35711cf08c0f0cf89a9f2f92e3b",
+          "sha256": "b73293aeb7df6c7edb411851e95575877bfbc35711cf08c0f0cf89a9f2f92e3b"
+        }
       }
     }
   ],
@@ -91,6 +103,106 @@
       "found": 3,
       "at": "2026-11-19T03:14:44.279Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Elliott Hood University of Colorado Regent at-large \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Elliott Hood\" Colorado University of Colorado Regent, At-Large asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Elliott Hood\" Colorado University of Colorado Regent campaign website issues abortion life reproductive rights; \"Elliott Hood\" Colorado University of Colorado Regent candidate questionnaire voter guide answers abortion exceptions weeks; \"Elliott Hood\" Colorado University of Colorado Regent abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 7 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Elliott Hood University of Colorado Regent Colorado 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:47:19.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Elliott Hood Colorado University of Colorado Regent campaign website issues abortion; Elliott Hood Colorado candidate questionnaire forum abortion Roe v. Wade; What has University of Colorado Regent Elliott Hood of Colorado said about abortion?); 21 pages listed or crawled, 12 opened, 3 barred by the site's robots file, 6 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Elliott Hood\" Colorado University of Regent, At-Large candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/83449/race/17645/election/1232 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Elliott Hood of Colorado University of Colorado Regent said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Elliott Hood Colorado University of Colorado Regent official website issues health care\": finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:13:45Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

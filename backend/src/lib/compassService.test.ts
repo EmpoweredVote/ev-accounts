@@ -12,7 +12,7 @@ import {
   getPromotedTopics, validateTopicIds,
   isNoPromotedTopicsError, NoPromotedTopicsError,
   getPoliticianAnswers, getPoliticianContext, getPoliticianContextAll,
-  compareWithPoliticians, getPoliticianCitations,
+  compareWithPoliticians, getPoliticianCitations, groupCitationRows,
   getResearchStates, getCandidateResearchStates,
 } from './compassService.js';
 import { SEASON_IS_PUBLISHED } from './seasonService.js';
@@ -399,6 +399,16 @@ describe('compareWithPoliticians — a blank is not a position', () => {
     expect(result.alignment_score).toBe(100);
     expect(result.topics).toHaveLength(1);
   });
+
+  it.each([[5, 20], [4, 25], [null, 20]])('divides the distance by the topic\'s own %s rungs', async (rung_count, score) => {
+    const far = rung_count ?? 5;
+    mockQuery
+      .mockResolvedValueOnce({ rows: [{ topic_id: 't1', value: '1' }] })
+      .mockResolvedValueOnce({ rows: [{ topic_id: 't1', value: String(far), full_name: 'A', rung_count }] });
+
+    const [result] = await compareWithPoliticians('u1', ['p1']);
+    expect(result.alignment_score).toBe(score);
+  });
 });
 
 // A blanked answer has no rung, so `cs` finds no stance text and stance_text is
@@ -520,6 +530,27 @@ describe('getPoliticianCitations — the topic set follows the answer’s season
 // "Climate Change" over a Clean Energy ladder. ADR 0006: the revision is the one
 // the ANSWER's season pinned, since an answer is locked to the ladder it was given
 // against; with no answer, the context's season pin.
+// DE-326: once a quote is stored per season, two published seasons can both hold the same words from the same page.
+describe('groupCitationRows — one page quoted in two seasons', () => {
+  const row = {
+    topic_key: 'k', topic_title: 'T', topic_tension_name: 'T', stance_value: 2, stance_text: 'x', reasoning: 'r',
+    source_url: 'https://a.example/p', snippet: 'the same words', verified_at: '2027-01-02', is_primary: true, source_date: null, source_date_precision: null,
+  };
+  it('shows the same words from the same page once, the first (newest) row', () => {
+    const [b] = groupCitationRows([row, { ...row, verified_at: '2026-01-02' }]);
+    expect(b.citations.map((c) => c.verified_at)).toEqual(['2027-01-02']);
+  });
+  it('takes the date from the repeat when the shown row has none', () => {
+    const [b] = groupCitationRows([row, { ...row, source_date: '2025-01-01', source_date_precision: 'year' }]);
+    expect(b.citations).toHaveLength(1);
+    expect(b.citations[0]).toMatchObject({ source_date: '2025-01-01', source_date_precision: 'year' });
+  });
+  it('keeps other words from that page, the same words from another page, and the same words on another topic', () => {
+    const blocks = groupCitationRows([row, { ...row, snippet: 'other words' }, { ...row, source_url: 'https://b.example' }, { ...row, topic_key: 'k2' }]);
+    expect(blocks.map((b) => b.citations.length)).toEqual([3, 1]);
+  });
+});
+
 describe('getPoliticianCitations — wording follows the served revision', () => {
   const citationSql = async () => {
     mockQuery.mockResolvedValue({ rows: [] });

@@ -265,6 +265,55 @@
         "fetched_at": "2026-11-12T21:23:45.826Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "79c1ec13419ad13a23a7a24008bd0f2fd9887742f936145bee93717d266d971f",
+      "kind": "own-words",
+      "url": "https://www.kbia.org/missouri-news-network/2024-11-01/adrian-plank-seeks-second-term-in-house-district-47",
+      "date": "2024-11",
+      "date_precision": "unknown",
+      "passage": "I think the turnout with women’s reproductive health on the ballot is important for the people to have a say in what’s theirs and what’s not,",
+      "note": "Quoted by KBIA on Missouri Amendment 3, which would remove the state abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64b275997aabc2340ea71a2c7bf0a2e98d6e2a4b700d6a0dcaefc550ec0a970e",
+          "sha256": "64b275997aabc2340ea71a2c7bf0a2e98d6e2a4b700d6a0dcaefc550ec0a970e"
+        }
+      }
+    },
+    {
+      "id": "c630b1e876ec6fc2a0d05652ef3140a1d5c0692447691a82cbb5e357fbbf73ac",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB2465&year=2026&code=R&style=new",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2465-2026",
+      "act": "yea",
+      "motion": "House Third Read and Passed (H) - AYES: 149 NOES: 0 PRESENT: 0",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MO House, House Third Read and Passed (H) - AYES: 149 NOES: 0 PRESENT: 0, 2026-04-07: yea (tally 149–0).",
+      "subjects": [
+        "count a business with only one eligible worker as a small employer under the state's rules for small-business health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -350,6 +399,156 @@
       "found": 2,
       "at": "2026-11-12T21:23:45.826Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Missouri voter guide candidate questionnaire photo ID voter ID legislature",
+        "search: Vote411 Missouri League of Women Voters voter ID candidate answers",
+        "search: Missouri photo ID constitutional amendment 2022 lawmaker says voter ID",
+        "search: Missouri Independent voter ID bill Senate Democrats Republicans quoted",
+        "search: Missouri proof of citizenship voting SAVE Act state legislators statement",
+        "search: Missouri Senate Tony Luetkemeyer voter ID photo",
+        "search: Missouri Representative Ashley Aune OR Stephen Webber OR Barbara Washington voter ID",
+        "search: Missouri House debate voter ID photo identification 2025 floor Rep.",
+        "search: Missouri candidate forum voter ID Kansas City Star candidate questionnaire legislature",
+        "search: St. Louis Public Radio Missouri photo voter ID lawmakers say",
+        "search: Missouri Senate Mike Cierpiot OR Sandy Crawford OR Mike Bernskoetter elections voter ID",
+        "search: Missouri Democrats letter voter ID amendment 6 initiative petition Rep. Ingle OR Mosley OR Proudie",
+        "search: Jill Carter Senate Bill 985 election integrity voter ID citizenship Missouri",
+        "search: Missouri SB 983 OR SB 986 proof of citizenship registration Senate debate Democrats filibuster 2026",
+        "search: Missouri Senate Republican column voter ID proof of citizenship Capitol Report 2026",
+        "search: Missouri House Democrat press release photo ID voters disenfranchise 2025 2026 House Democratic Caucus",
+        "search: Missouri Supreme Court voter ID HB 1878 ruling legislators react statement",
+        "search: News Tribune Missouri House candidates voter ID question answers 2024 2022 district",
+        "search: Missouri House resolution HCR 48 SAVE Act House vote Democrats speak",
+        "search: Missouri Independent absentee ballot ID notary mail ballot ID number bill 2025 2026 senator",
+        "search: Missouri Amendment 7 2024 voter ID citizenship legislators said Senate debate",
+        "search: Missouri photo ID bill House debate Democrats Rep. Ashley Aune Betsy Fogle voter ID",
+        "search: Missouri Senate voter ID Sen. Tony Luetkemeyer Sandy Crawford Mike Cierpiot photo ID bill",
+        "search: Missouri HB 1878 voter ID 2022 House vote quotes",
+        "search: Missouri SB 189 photo ID 2021 voter ID law Senate quotes Rep.",
+        "search: Missouri SAVE Act proof of citizenship legislators statement Missouri lawmakers",
+        "search: Missouri Independent voter ID hearing testimony committee Rep. Mark Sharp Del Taylor Stephanie Boykin",
+        "search: Missouri absentee mail ballot ID notary requirement bill lawmakers debate",
+        "search: Missouri 2025 voter ID provisional ballot bill HB 1 Senate Democrats filibuster Doug Beck Patty Lewis",
+        "search: Missouri Senate voter ID 2026 Brian Williams Karla May Barbara Washington Angela Mosley",
+        "search: NOT RUN (rate limit): Missouri voter ID photo ID Rep. Ray Reed Marlene Terry Raychel Proudie Yolonda Fountain Henderson",
+        "search: NOT RUN (rate limit): Missouri voter ID 2024 Rep. Jeff Vernetti Chris Brown Bill Lucas Jonathan Patterson Mike Bernskoetter",
+        "search: Missouri photo ID voting amendment legislators press release Missouri House Democrats voter ID",
+        "search: Missouri senator op-ed voter ID proof of citizenship SAVE Act",
+        "search: Missouri Senate Republicans Hough Bernskoetter Crawford voter ID photo ID press release",
+        "search: Missouri Senate Democrats Webber Nurrenbern Beck voter ID statement",
+        "search: Missouri House Democrats photo ID absentee ballot Ashley Aune Peter Merideth Stephanie Boykin statement",
+        "search: Missouri lawmakers voter ID Vernetti Dean Cierpiot Crawford",
+        "search: Missouri photo ID lawsuit Missouri Supreme Court voter ID ruling legislators",
+        "search: Missouri Independent voter ID bill 2026 lawmakers quoted",
+        "search: Missouri proof of citizenship register to vote bill Missouri House 2026 representative said",
+        "search: Missouri legislator newsletter voter ID constituents photo ID",
+        "search: Missouri Black Caucus voter ID statement Karla May Barbara Washington Marlene Terry",
+        "search: Missouri secretary of state Hoskins voter ID legislators sworn statement no ID",
+        "search: Jill Carter SB 986 proof of citizenship voter registration Missouri Senate",
+        "search: Missouri House resolution SAVE Act federalism April 2026",
+        "search: Missouri Supreme Court photo ID ruling March 2026 lawmakers react",
+        "search: Missouri 2026 election bill signed Kehoe voter ID absentee citizenship sponsor statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Adrian Plank\" Missouri state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Adrian Plank\" Missouri state representative campaign website issues abortion life reproductive rights; \"Adrian Plank\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Adrian Plank\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 2 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Adrian Plank Representative Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 1 opened, 3 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:48:33.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Adrian Plank\" Missouri state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Adrian Plank\" Missouri state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 1 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/56306/race/12024/election/1245 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56306/race/12024/election/977 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/56306/race/12024/election/800 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Adrian Plank of Missouri house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Adrian Plank Missouri house of representatives official website issues health care\": finished",
+        "20 pages listed, 8 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:20:54Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

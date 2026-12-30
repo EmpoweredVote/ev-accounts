@@ -52,7 +52,901 @@
           "sha256": "553385ff6538d8ab33b460cba8f4ce77a6b27ee7f2d5542d5f6810317128aeb4"
         }
       }
+    },
+    {
+      "id": "da2125df227f277db840a4303885eb79db05121d8d5e9eb224b691e97cc9c7b6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3082",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3082-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-10-30",
+      "note": "prime sponsor of US-S-3082-2025 (introduced 2025-10-30): S 3082 (119th Congress): American Shores Protection Act of 2025.",
+      "subjects": [
+        "Bars oil and gas leases and authorizations off Florida, Georgia and South Carolina until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3082-2025.introduced.txt",
+          "sha256": "8944b16c23fe08e2f3e95a8fbe5dd7aee224fd7ac620c7d6b51794b4de1d822c"
+        }
+      }
+    },
+    {
+      "id": "479b49ce27b2a347fe0294cf26edd6c780f5508ee3e694f194fb1a65ec750a94",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5654",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5654-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-30",
+      "note": "co sponsor of US-S-5654-2026 (cosponsor 2026-09-30): S 5654 (119th Congress): Protecting Florida's Offshore Military Readiness Act.",
+      "subjects": [
+        "bars new oil and gas leasing in a military test range in the Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5654-2026.introduced.txt",
+          "sha256": "3701bbd8a5a952727a6043bc831734b62fa2899ece45e87e0d589271a4a17667"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "15ed626b12842ea300e9a877a05e2f7cde069792839793a5e3b3f145cffa7ac6",
+      "kind": "own-words",
+      "url": "https://floridadaily.com/?p=31655",
+      "date": "2022-05-01",
+      "date_precision": "day",
+      "passage": "Joe Biden continues his assault on common-sense immigration policies with this push to eliminate a crucial safeguard in the asylum-seeking process—making it substantially easier for unauthorized, unvetted migrants to enter the country. I’m taking action, with 13 of my fellow attorneys general, to stop this disastrous plan,",
+      "note": "Quoted by Florida Daily as she announced, as Florida attorney general, a multistate suit against the 2022 asylum rule, which moves first decisions on new arrivals' claims from immigration judges to asylum officers. Her office's statement, also quoted there, says federal law requires immigration judges to make the final determinations.",
+      "subjects": [
+        "hearing before an immigration judge",
+        "asylum officer decides asylum claims",
+        "asylum rule lawsuit"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1d9e97ef2ad67b696403685fd3423ffb26a98ad81d863f1cf19c79c6eb8c4bae",
+          "sha256": "1d9e97ef2ad67b696403685fd3423ffb26a98ad81d863f1cf19c79c6eb8c4bae"
+        }
+      }
+    },
+    {
+      "id": "5da82459e73688f1f405a103e017313b3a44231d043eb314c1b5a653c926ec0d",
+      "kind": "own-words",
+      "url": "https://www.moody.senate.gov/?p=6646",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "passage": "This legislation is critical to build upon those early successes and allow for the prompt removal of aliens who have already been ordered removed.",
+      "note": "Her statement in a Senate release on the REMOVE Act, a bill to finish removal proceedings within 15 days; it speaks of removal of people already ordered removed, not of asylum terms.",
+      "subjects": [
+        "faster removal proceedings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ba399a212522d90be9c96044a5682d201bc47b2677144994512bbcadf2d74729",
+          "sha256": "ba399a212522d90be9c96044a5682d201bc47b2677144994512bbcadf2d74729"
+        }
+      }
+    },
+    {
+      "id": "aea02cbd14a23f564e9c5b59cffdc3c10b813aa3ebacf60b96387b10a1114f4a",
+      "kind": "record",
+      "url": "https://www.congress.gov/119/bills/s1977/BILLS-119s1977is.htm",
+      "date": "2025-06-05",
+      "date_precision": "day",
+      "instrument_id": "US-S-1977-2025",
+      "act": "sponsor",
+      "note": "Cosponsor at introduction (lead sponsor Blackburn) of the REMOVE Act, which sets a 15-day limit for concluding removal proceedings. The bill text does not use the word asylum.",
+      "subjects": [
+        "faster removal proceedings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c5845ea340a551e2106d199e94cf9426e463079912c77fffb7f65ce3dca1e70",
+      "kind": "record",
+      "url": "https://www.moody.senate.gov/?p=6580",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Expedited Removal of Criminal Aliens Act, introduced as sponsor",
+      "note": "Introduced the Expedited Removal of Criminal Aliens Act, which would allow expedited removal of people who are gang or terrorist group members or have certain convictions. Her release does not address asylum claims.",
+      "subjects": [
+        "expedited removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0564346a36a5a8e4523def4cda342d438210c36598688c2e1d51564a46bd5223",
+      "kind": "own-words",
+      "url": "https://www.moody.senate.gov/?p=7422",
+      "date": "2025-10-31",
+      "date_precision": "day",
+      "passage": "It is my mission to protect our state’s coastline for the next generation. Florida has made significant efforts to conserve its incredible natural resources, and I will continue this fight at the federal level. I appreciate my colleagues’ support as we work together to ensure oil drilling stays off our beaches and pass the American Shores Protection Act.",
+      "note": "News release from her office announcing her bill to bar oil and gas drilling near Florida's coast and extend the Eastern Gulf moratorium from 2022 to 2032.",
+      "subjects": [
+        "keep Florida coast closed to drilling",
+        "extend offshore drilling moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:50.318Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/70ca499e58dd041aad73772abb9c00477122102cbe81f0cc97c0c7a9c4206811",
+          "sha256": "70ca499e58dd041aad73772abb9c00477122102cbe81f0cc97c0c7a9c4206811"
+        }
+      }
+    },
+    {
+      "id": "a5199ef6ac237f6d85b0407cc464a244cb45d6a30a826ef453e60d15003d479c",
+      "kind": "own-words",
+      "url": "https://www.moody.senate.gov/?p=7502",
+      "date": "2025-12-05",
+      "date_precision": "day",
+      "passage": "We write as members of Florida’s congressional delegation to express our strong opposition to any attempts to expand offshore oil and gas drilling off Florida’s coasts.",
+      "note": "Letter to the President led by her and another Florida senator, issued by her office, opposing the Interior offshore leasing plan's new Gulf area and urging him to keep the existing moratorium.",
+      "subjects": [
+        "keep Florida coast closed to drilling",
+        "oppose new offshore lease plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:50.318Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "22e3df9bb5798de1ac6ba9ea85dd307f6f6d36412c287b62de713198f0892012",
+      "kind": "own-words",
+      "url": "https://www.moody.senate.gov/?p=7502",
+      "date": "2025-12-05",
+      "date_precision": "day",
+      "passage": "The risks posed by new offshore drilling far outweigh any short-term gains.",
+      "note": "From the same delegation letter she co-led, giving the reason for keeping Florida's coasts out of oil and gas leasing.",
+      "subjects": [
+        "keep Florida coast closed to drilling",
+        "oil spill risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:50.318Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3117bf27ee796f45389c2a74e3a778526453ecc045e51abb7fd59041c345571f",
+      "kind": "own-words",
+      "url": "https://www.moody.senate.gov/?p=7561",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "I rise today to move for unanimous consent on the American Shores Protection Act. This would codify President Trump’s 2020 moratorium on drilling off Florida’s Gulf of America and Atlantic Coasts.",
+      "note": "Excerpt of her Senate floor remarks asking for immediate passage of her bill; it did not pass by unanimous consent after an objection, and the committee chair committed to move it in committee.",
+      "subjects": [
+        "keep Florida coast closed to drilling",
+        "extend offshore drilling moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:50.318Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab8ab631581f9bfc4ec92836bb422e3e142ed2ef21fa9258117ecf142e0b7943",
+      "kind": "own-words",
+      "url": "https://www.republicanleader.senate.gov/newsroom/research/republicans-are-restoring-american-energy-dominance-over-democrat-opposition",
+      "date": "2025-04-03",
+      "date_precision": "day",
+      "passage": "Electricity prices increased an astounding 30% during the Biden disaster. Recognizing the pressure on our economic stability and security, President Trump declared a National Emergency on energy. Democrats are trying to undo that bold action as if their destructive policies didn’t hurt us enough. Tonight we stopped those efforts.",
+      "note": "Statement quoted on a Senate leadership research page after a vote against rolling back the President's energy emergency declaration; about energy policy generally, not drilling directly. Page dated April 3, 2025.",
+      "subjects": [
+        "energy emergency",
+        "more domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:50.318Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aaddacb02e24f3ebf3d46589b5a508da700188b25bbfdea01a0d965935f1bdb6",
+      "kind": "record",
+      "url": "https://www.moody.senate.gov/?p=7561",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-3082-2025",
+      "act": "other",
+      "note": "Asked the Senate for unanimous consent to pass her American Shores Protection Act (S. 3082); objection was raised, so it did not pass that day.",
+      "subjects": [
+        "keep Florida coast closed to drilling",
+        "extend offshore drilling moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:50.318Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ed383b19840b7756be37dead3613d8b0d56b7691e0ee02e3418912579304a5a7",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/miami/news/florida-attorney-general-ashley-moody-backs-texas-challenge-to-election-results-in-4-states/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "\"The integrity and resolution of the 2020 election is of paramount importance,\" Moody wrote in a statement as Florida joined a friend-of-the-court brief urging the Supreme Court to allow Texas to move forward with the case.",
+      "note": "Moody's written statement when Florida joined a brief backing Texas's Supreme Court suit against four states; published by CBS Miami / News Service of Florida. Brief joining is also a record (brief itself not opened). Her statement does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/96002f6fd9fb3e03d2f7a3503f13d1bf6386d78e8afec2fa581cd01270aa308a",
+          "sha256": "96002f6fd9fb3e03d2f7a3503f13d1bf6386d78e8afec2fa581cd01270aa308a"
+        }
+      }
+    },
+    {
+      "id": "785f7b739a60e18a3e3673ee148d87cf9b9165e78389a3c4e781eed1dfcd4664",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163215/20201209144840609_2020-12-09%20-%20Texas%20v.%20Pennsylvania%20-%20Amicus%20Brief%20of%20Missouri%20et%20al.%20-%20Final%20with%20Tables.pdf",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "In the numerous cases identified in the Bill of Complaint, non-legislative actors in each Defendant State repeatedly stripped away the statutory safeguards that the \"Legislature thereof\" had enacted to protect against fraud in voting by mail.",
+      "act": "signed",
+      "motion": "Signed: Brief of State of Missouri and 16 Other States as Amici Curiae in Support of Plaintiff's Motion for Leave to File Bill of Complaint",
+      "note": "Signed paper, dated 2020-12-09; the same text was read once for every signer. It also says: [...] CONCLUSION The allegations in the Bill of Complaint raise important constitutional issues under the Electors Clause of Article II, § 1.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.236Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f906ffc6803b94488f95071de0b2dcf99842080f56699738a3e91d1090cf1e6d",
+          "sha256": "f906ffc6803b94488f95071de0b2dcf99842080f56699738a3e91d1090cf1e6d"
+        }
+      }
+    },
+    {
+      "id": "c2f5af5e63fb03a32958c2ad769a7310030dc5cc1bde4b0a9d102f6eeb136e67",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB3752/2025",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-3752-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 1383 (the SAVE America Act) (2026). Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "922c59d269fc266c531eb500cdd801243098954f666ffeb6b363114bd33fc6ba",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB1383/2025",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 1383 (the SAVE America Act) (2026). Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94a3a619af7be6afa5becb2df1c0d2c7481c79c12a790d55c6fe2b41b065584a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB128/2025",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-128-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. Senate Bill 3752 (the SAVE America Act) (2025). Everyone registering to vote in federal elections must show proof of citizenship, such as a passport or birth certificate. The bill also requires photo ID to vote. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United States citizenship with the application\". Joined as a sponsor of U.S. Senate Bill 1383 (the SAVE America Act) (2026). Joined as a sponsor of U.S. Senate Bill 128 (the SAVE Act) (",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0d326f2ce4a50ca159d9fdc4e262f21e760c8df71ed8b8ae3fcbed886a41fc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-6-2025",
+      "act": "yea",
+      "motion": "On Cloture on the Motion to Proceed S. 6 RC# 11",
+      "gate_by_topic": {
+        "abortion": "procedural"
+      },
+      "note": "US Senate, On Cloture on the Motion to Proceed S. 6 RC# 11, 2025-01-22: yea (tally 52–47); census gate: procedural.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2093b60781b29efc9645d26851601f6f159d4e5736f63083c2bb928b796e5e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-6-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-S-6-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a6a539aec7eef7872685ebf3ff3168f2f9c491a3c54025de02c821d66143d70",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/21/21-954/221025/20220414124047921_21-954%20bsac%20Indiana%20and%2018%20Other%20States.pdf",
+      "date": "2022-04-14",
+      "date_precision": "day",
+      "passage": "MPP proved highly successful at staunching the flow of illegal aliens across the border.",
+      "act": "signed",
+      "motion": "Brief of Indiana and 18 other states supporting respondents, Biden v. Texas, U.S. Supreme Court No. 21-954",
+      "note": "Signed as state attorney general. The brief asks the court to affirm a judgment against ending the Migrant Protection Protocols.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a658949e24437aa224b5fe10d3e44a391bf13125958477c4a0691177ada39730",
+          "sha256": "a658949e24437aa224b5fe10d3e44a391bf13125958477c4a0691177ada39730"
+        }
+      }
+    },
+    {
+      "id": "7ad43721850fe11f087125b63442d54013f1128ee8bd60d6568787f9858bdfe6",
+      "kind": "record",
+      "url": "https://law.georgia.gov/document/document/arizona-v-garland-filed-complaintpdf/download",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "passage": "And the policy to do just that, the Migrant Protection Protocols, worked extraordinarily well",
+      "act": "signed",
+      "motion": "Complaint, Arizona v. Garland, U.S. District Court for the Western District of Louisiana",
+      "note": "Named in the signature block as state attorney general. The suit is against the 2022 rule on asylum officers.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum officers deciding claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f5dbd25e2654d1eda293462d7ed74d2f7523c7b3acc10b7c29bb7741351614d1",
+          "sha256": "f5dbd25e2654d1eda293462d7ed74d2f7523c7b3acc10b7c29bb7741351614d1"
+        }
+      }
+    },
+    {
+      "id": "5e22b9ce14dfae9f984a8a9b606a3658407ecee3d8fea8d8adfe3f0eca04b5df",
+      "kind": "record",
+      "url": "https://attorneygeneral.nd.gov/wp-content/uploads/2023/06/Indiana-v-Mayorkas-_-Complaint.pdf",
+      "date": "2023-05-31",
+      "date_precision": "day",
+      "passage": "The rebuttable presumption created by the Circumvention Rule is lawful. However, the exemptions to that rebuttable presumption are not.",
+      "act": "signed",
+      "motion": "Complaint, Indiana v. Mayorkas, U.S. District Court for North Dakota, No. 1:23-cv-00106",
+      "note": "Named as an attorney general bringing the suit. It asks the court to strike the exceptions to the 2023 rule and keep its presumption that people are ineligible.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/42cca5a4eea287c57c3acfdf1bdd1bc0fefc2d537166380a5fcfe1977f24c136",
+          "sha256": "42cca5a4eea287c57c3acfdf1bdd1bc0fefc2d537166380a5fcfe1977f24c136"
+        }
+      }
+    },
+    {
+      "id": "981a8ea7cbea506b209cf153bec33cfab64cbb3466c7a2a5482d698937d8ee90",
+      "kind": "record",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "passage": "we urge you to uphold your existing moratorium and keep Florida’s coasts off the table for oil and gas leasing",
+      "act": "signed",
+      "motion": "Letter of the Florida members of Congress to the President on offshore drilling",
+      "note": "Signed as a member of Congress from Florida; the whole Florida delegation signed. It asks the President to keep the waters off Florida closed to oil and gas leasing.",
+      "subjects": [
+        "keep the Florida coast closed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469",
+          "sha256": "d96e11ccba456b250ef980382024bf217850f653808663766939a0aab9542469"
+        }
+      }
+    },
+    {
+      "id": "860b7d70fd6ed1a9b16e1f384dcc0af104a9edaebabe8861da5cbec6607e666b",
+      "kind": "own-words",
+      "url": "https://truthout.org/articles/fl-ags-legal-brief-claims-libraries-should-only-convey-governments-message/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Florida’s public-school libraries are a forum for government, not private, speech,",
+      "note": "Quoted by Truthout on 2023-12-04 from a court brief that Moody filed as Florida attorney general in a lawsuit over books removed from the school libraries of Escambia County. The report also quotes the brief as saying that \"the government has no constitutional obligation to present educational material with which it disagrees\". Signed paper; only the words in quotation marks are the brief's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 25, page saved in the shared store",
+        "fetched_at": "2026-12-28T20:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3b2d538c78e7e3089e2f7f05fd2454a7788dcedbba0ab67daa52b792d9a83b4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/186",
+      "date": "2025-09-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-186-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 186 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f51652b0865b08a537989ee85c753fbd7c1e45d4ccb920736aaaabc21cf6efd8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1847",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-1847-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 1847 (2025): Association Health Plans Act",
+      "subjects": [
+        "let employers join together in association health plans that may set each employer's price by its own risk"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2873ca459b1e14a467316811a9338b8a2bcb76542b4c52e6d759d323e8bfc828",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/292",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "instrument_id": "US-S-292-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 292 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge versus officer screening",
+        "asylum rule",
+        "waiting in Mexico",
+        "Title 42 pause of claims",
+        "asylum bar at the border",
+        "faster removal proceedings",
+        "border wall and barriers"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (name + asylum): returned her 2022 suit over the asylum rule as state attorney general and a Senate item; no Remain in Mexico or asylum-bar material",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing connecting her to the policy; hearing records and policy explainers only",
+        "search 3 (Title 42): many state attorney general office releases from 2022-2023 on opposing the end of Title 42 and a May 2023 suit over mass release; those pages blocked my fetch (403), a news story on it was not readable by curl",
+        "search 4 (border bill asylum 2024): her office's Feb 2024 release opposing the Senate border bill; page blocked (403), so not saved",
+        "search 5 (immigration issues border): her Senate press releases on expedited removal, 287(g), and removal timelines; read three",
+        "search 6 (site: her Senate site, asylum border): returned no pages from her own site, only other members' and committee records",
+        "her official Senate site: read the May 21 2025 and June 9-10 2025 press releases; nothing on asylum terms found there",
+        "blocked: https://myfloridalegal.com/node/26738",
+        "blocked: https://www.myfloridalegal.com/node/6801",
+        "not reviewed: https://ballotpedia.org/Ashley_Moody",
+        "not reviewed: congress.gov member page (bill text for S. 1977 read from the saved copy; no mention of asylum in it)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:20.013Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling ban off Florida coast",
+        "keep drilling moratorium",
+        "leasing plan opposition",
+        "energy emergency / more domestic production",
+        "pipelines (as attorney general)"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Ashley Moody\" oil gas drilling: returned her Senate office releases on the offshore drilling bill, letter and floor remarks, plus news stories",
+        "search 2 offshore drilling OR public lands leasing: news stories on the Nov 2025 offshore leasing proposal and her reaction; nothing on public lands",
+        "search 3 fracking OR coal mining: nothing on fracking or coal mining by her; only attorney-general-era energy lawsuits and letters (pipeline permit, regulation)",
+        "search 4 energy issues: attorney-general-era items on energy regulation and pipelines; ontheissues.org lead only",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing from her on those; results were advocacy-group releases without her name",
+        "search 6 official site drilling oil gas energy: the site operator returned no results from her site; instead opened three of her Senate office pages found in search 1 (moody.senate.gov)",
+        "https://www.moody.senate.gov/ (own pages read: three news releases)",
+        "Senate leadership research page quoting her on the national energy emergency vote",
+        "blocked: https://ballotpedia.org/Ashley_Moody (fetch returned no text)",
+        "congress.gov bill page not opened; the sponsorship is already on file (US-S-3082-2025)",
+        "sitting member of the Senate from Florida, confirmed by her Senate office pages"
+      ],
+      "found": 6,
+      "at": "2026-12-22T22:04:50.318Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ashley Moody \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.cbsnews.com/miami/news/florida-attorney-general-ashley-moody-backs-texas-challenge-to-election-results-in-4-states/",
+        "opened: https://www.wptv.com/news/election-2020/florida-attorney-general-ashley-moody-backs-texas-challenge-to-election-results-in-4-states",
+        "blocked: https://floridapolitics.com/archives/387895-ashley-moody-files-brief-supporting-texas-suit-seeking-to-invalidate-election-results (402)",
+        "search: Ashley Moody Biden won 2020 legitimate",
+        "search: Sen. Ashley Moody asked whether Trump lost 2020",
+        "search: Moody Senate race 2026 2020 election Biden won",
+        "blocked (402): https://floridapolitics.com/archives/387895-ashley-moody-files-brief-supporting-texas-suit-seeking-to-invalidate-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.236Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Ashley Moody\" Florida U.S. Senate campaign website issues abortion life reproductive rights; \"Ashley Moody\" Florida U.S. Senate candidate questionnaire voter guide answers abortion exceptions weeks; \"Ashley Moody\" Florida U.S. Senate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 20 pages listed, 14 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Ashley Moody\" Florida U.S. Senate school library books book ban: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

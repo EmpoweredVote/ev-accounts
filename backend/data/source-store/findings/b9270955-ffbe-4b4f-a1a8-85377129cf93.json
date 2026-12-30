@@ -135,18 +135,18 @@
       }
     },
     {
-      "id": "51550100f1ee95d378f86c2892b6903c146122d9dda6117535b11f9e110e8dea",
+      "id": "7277e0f5d66aff7857b2303b8bea940569736ba65b41645baf4a917a253c8421",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb22-1168",
       "date": "2022-03-31",
       "date_precision": "day",
       "instrument_id": "CO-HB-1168-2022",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2022-03-31: yea (tally 47–18); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2022-03-31: yea (tally 59–6); census gate: multi-subject.",
       "subjects": [
         "only inert firearms and dummy rounds in school hunter-education courses"
       ],
@@ -164,18 +164,18 @@
       }
     },
     {
-      "id": "82ed9381780ee08eb586a5b8bcd9992c8df37ae427eae9ee5410c588eacc811a",
+      "id": "636d6b615df642428cea958b90cff24b4ecc14299a6611e1d6a11309b53c1a78",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb19-1177",
       "date": "2019-04-01",
       "date_precision": "day",
       "instrument_id": "CO-HB-1177-2019",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2019-04-01: yea (tally 43–20); census gate: none.",
+      "note": "CO House, House Senate Amendments - REPASS, 2019-04-01: yea (tally 38–25); census gate: none.",
       "subjects": [
         "extreme risk protection orders removing guns for 364 days",
         "firearm surrender to dealer or law enforcement",
@@ -227,18 +227,18 @@
       }
     },
     {
-      "id": "de454442dc67e6b917be7a7dc49bacf507585e8721da7f3475d3a69562daa9f1",
+      "id": "f4b2520ff3052d9d224a44a5cca34324ddb5aa86530281d18ed560c6ff336a6d",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb22-1257",
       "date": "2022-03-23",
       "date_precision": "day",
       "instrument_id": "CO-HB-1257-2022",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "multi-subject"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2022-03-23: yea (tally 40–21); census gate: multi-subject.",
+      "note": "CO House, House Senate Amendments - REPASS, 2022-03-23: yea (tally 40–21); census gate: multi-subject.",
       "subjects": [
         "more felonies bar firearm possession",
         "juvenile petition to restore firearm possession",
@@ -258,18 +258,18 @@
       }
     },
     {
-      "id": "df640f1a640ea2280df93becf73f25f47f694e00d19e27bdf7a60e1fc6cc6f2f",
+      "id": "14adc45daa1104e56298affc8f03a41dac3a5fe6f87d5ee9ecf47a2a44e4f48a",
       "kind": "record",
       "url": "https://leg.colorado.gov/bills/hb21-1298",
       "date": "2021-06-07",
       "date_precision": "day",
       "instrument_id": "CO-HB-1298-2021",
       "act": "yea",
-      "motion": "House Senate Amendments - CONCUR",
+      "motion": "House Senate Amendments - REPASS",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "CO House, House Senate Amendments - CONCUR, 2021-06-07: yea (tally 53–11); census gate: none.",
+      "note": "CO House, House Senate Amendments - REPASS, 2021-06-07: yea (tally 41–23); census gate: none.",
       "subjects": [
         "dealer must get state approval before any firearm transfer",
         "misdemeanor convictions in past five years bar a firearm transfer",
@@ -437,6 +437,466 @@
           "sha256": "a987cf579af1bebe0ebcdaef424096a3803911fc57beb3090a9a480bb526c967"
         }
       }
+    },
+    {
+      "id": "d187a4ffa89852681c1ef1997e6b6bd4754dfd37c6f27fd007826436abdd7e9c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1071",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1071-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-02-09: yea (tally 34–30); census gate: none.",
+      "subjects": [
+        "Requires the state commission to regulate oil and gas so as to prevent and mitigate harm to health and the environment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1071-2018.engrossed.txt",
+          "sha256": "9c2c60e51062c60625fee2cb76d3837994e1f96774da62d216d8eb017de8bb92"
+        }
+      }
+    },
+    {
+      "id": "25b87b30b5b0c618ec927b1a9dedf57d8babcf0b42da89d2fa901d3012ec2d01",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: yea (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "2472224721b305ca6ab62fed19a85906a59a4eab878a22bfaf92ab7b980987da",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2022-04-27: yea (tally 39–25); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "04ee4865336c18f54fa6d79ceea03ec76c8f7eee8378da655c062c71914e0fef",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "yea",
+      "motion": "House Senate Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Senate Amendments - REPASS, 2022-05-11: yea (tally 41–24); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "899a36b68a43645552eff8d20eda8e05db13f23279840a6d840dfcb88a8f657c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: yea (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "04c1dc2b560e91eafda4e3b232f8fd2323427cbe5584e7d54897c743e080e898",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2019-03-29: yea (tally 36–28); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
+    },
+    {
+      "id": "93e2ed3c40179d3f4c6cab809566e7010c8345bf02a01bc14fdf9ec57390b4f3",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1279",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "CO-HB22-1279-2022",
+      "act": "yea",
+      "motion": "Third reading, Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, Third reading, Bill, 2022-03-14: yea (tally 40–24); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8b67da32e63e00a3325cd98de0a21d569c0686de150b670e33d5cab8539722d7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-142",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-142-2021",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2021-05-11: yea (tally 39–24); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "66d871ad2235b68f67f7b02e0e13f79df1b7b35d1f679c54ee1347a5bd4e3ac8",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (40-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8af3dc928a314bf6bf069fa1456f2b99f3abb78350942ac9b4c7cf515ace1e12",
+      "kind": "record",
+      "url": "https://content.leg.colorado.gov/sites/default/files/documents/2022A/bills/2022a_hr1004_01.pdf",
+      "date": "2022-01-18",
+      "date_precision": "day",
+      "passage": "( 1) Reassert the validity of the 2020 presidential election results as legitimate and verified;",
+      "act": "sponsor",
+      "motion": "Sponsor of CO HR22-1004 (2022): Urging Congress To Adopt Voting Rights Legislation",
+      "note": "The measure they sponsored, dated 2022-01-18; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later. The page prints line numbers inside the sentence; they are left out here.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e79083e015505e1fbdd35877b65d0d8d70db2a60097de5b6617156b1c553c761",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/13632",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 1071 (2021), Colorado: House repassage",
+      "note": "Passed the House. The bill sets rules for cities and towns that choose instant runoff voting, and lets them hold that election as part of an election the county runs.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eb530fabde380cfd16e818b612eeb1c1cac9733354876775c387241e6518c3fa",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-242",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 21-242 (2021), Colorado: House vote",
+      "note": "Passed 42 to 22. The bill lets a state housing fund pay for rent help, support for tenants, and hotels turned into shelter or housing for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78bc6b83ab835cc9803ca63772551dce836cad7b143fdad2e997435d3f6145a7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1377",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 22-1377 (2022), Colorado: House vote",
+      "note": "Passed 41 to 24. The bill creates grants for homeless services and housing, from emergency shelters to permanent supportive housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e753e5215d344cc30cc28dce221eb73fa2a520067e3a1b034dca094d17e46a9f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1083",
+      "date": "2022-05-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 22-1083 (2022), Colorado: House vote",
+      "note": "Passed 58 to 7. The bill gives a tax credit to people who donate to nonprofits that provide supportive housing, shelter or services for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad1224621d1d94df016a1a2960eea0f1e3afc74071fcab5e7bb3c605a630238c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1292",
+      "date": "2018-04-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "House Bill 18-1292 (2018), Colorado: House vote",
+      "note": "Passed 38 to 23. The bill creates a pilot grant program for groups that help homeless people, with aid such as job programs, housing vouchers and food.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b26a11df1ad972e208e51bde4adff24a73c63fda78b790e686085941eb77a2ae",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/grant-program-for-homeless-youth-services-advances",
+      "date": "2020-01-24",
+      "date_precision": "day",
+      "passage": "With nearly 10,000 vulnerable homeless youth across our state, it’s time for Colorado to put some skin in the game and finally fund the programs that we know will help,",
+      "note": "Statement as a state representative on House Bill 20-1122, a bill of the same person.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c133304335a7e3ba30283fbfc77c7dcaf58ae2044a1c69006b588f24d32542c",
+      "kind": "own-words",
+      "url": "https://www.cohousedems.com/news/grant-program-for-homeless-youth-services-advances",
+      "date": "2020-01-24",
+      "date_precision": "day",
+      "passage": "Our youth deserve access to the critical services, such as supportive housing and emergency shelters that we know can make a real dent in reducing the number of youth experiencing homelessness.",
+      "note": "Statement as a state representative on House Bill 20-1122, a bill of the same person.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e9ae75b39cf92c4690c9bf38a1274596148a949aa633abdc3d43a8bb831ba42a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb20-1122",
+      "date": "2020-01-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "House Bill 20-1122 (2020), Colorado",
+      "note": "Prime sponsor, as a state representative. The bill would set up grants for services to young people who are homeless or at risk. It did not pass.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.133Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ac9adb8df3951dd65b21190036aab203f58a70dfc774296e96863cbb6e817bcd",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-063",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-63-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 63 (2021): Multiple Employer Welfare Arrangements Offer Insurance",
+      "subjects": [
+        "let more groups of employers offer shared health plans, with a waiver from the state insurance commissioner"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -467,6 +927,180 @@
       "found": 2,
       "at": "2026-11-19T03:14:43.130Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Edie Hooton\" Colorado University of Colorado Regent campaign website issues abortion life reproductive rights; \"Edie Hooton\" Colorado University of Colorado Regent candidate questionnaire voter guide answers abortion exceptions weeks; \"Edie Hooton\" Colorado University of Colorado Regent abortion interview OR debate OR statement ban weeks exceptions Roe viability); 6 pages listed, 5 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 12 pages listed, 6 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Edie Hooton\" Colorado University of Colorado Board of Regents official campaign website issues priorities",
+        "search: \"Edie Hooton\" Colorado University of Colorado Board of Regents candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Edie Hooton\" Colorado University of Colorado Board of Regents \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://boulderreportinglab.org/govpack_profiles/edie-hooton/",
+        "https://boulderreportinglab.org/profile/edie-hooton/",
+        "https://boulderreportinglab.org/2026/06/11/who-will-represent-boulder-on-the-cu-board-of-regents-meet-the-three-democratic-candidates/",
+        "https://www.coloradopolitics.com/2026/10/16/board-of-regents-candidates-talk-issues-ahead-of-nov-3-election-3/",
+        "https://www.chalkbeat.org/colorado/2026/10/05/university-of-colorado-cu-board-of-regents-2026-voter-guide/",
+        "https://www.cpr.org/2026/06/30/cu-board-of-regents-primary-election-2026-results/",
+        "https://www.axios.com/local/boulder/2026/06/23/boulder-democrats-seek-cu-regent-seat-cd2",
+        "https://goodparty.org/candidate/edith-hooton/university-of-colorado-board-of-regents-district-2",
+        "https://bluevoterguide.org/CO/candidate_Edie_Hooton/16294",
+        "https://www.axios.com/local/boulder/2026/07/01/edie-hooton-wins-cu-regents-district-2-democratic-primary",
+        "https://www.ballotready.org/people/edith-hooton"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Edie Hooton\" Colorado University of Regent candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50373/race/32774/election/1475 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T06:27:34.048Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.214Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 4,
+      "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T17:20:16.133Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Edie Hooton of Colorado University of Colorado Regent said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Edie Hooton Colorado University of Colorado Regent official website issues health care\": finished",
+        "12 pages listed, 9 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:32:27Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

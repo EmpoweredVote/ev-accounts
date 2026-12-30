@@ -1,0 +1,79 @@
+{
+  "politician_id": "1989c671-5762-5ecc-bdc5-f7ffc866fa86",
+  "findings": [
+    {
+      "id": "646a0084a118cf583c21cd0e1308de92b1a1785f32312e0589063a657fd32fa0",
+      "kind": "own-words",
+      "url": "https://www.wuwf.org/local-news/2023-02-21/escambia-school-board-removes-three-books-from-libraries",
+      "date": "2023-02-20",
+      "date_precision": "day",
+      "passage": "“The issue is the parents who need to be involved. Parents and children need to come together and work together, it won’t always happen,” he said.",
+      "note": "Paul Fetsko, then board chair, at the same meeting. Reporter's words beside the quote: School board chair Paul Fetsko said he believed the books should be read at home with families. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:18:09.508Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/mixed/esc_wuwf_2023_02.txt",
+          "sha256": "61c9ae64acfa5a5caa1981dd12cc5ae5e2d9fc2215922579ed308da4115ad28d"
+        }
+      }
+    },
+    {
+      "id": "dbc04bbd60770d50c0082d0446cfc1bf37e4c1f571419be298840d23e7b20e6d",
+      "kind": "own-words",
+      "url": "https://weartv.com/news/local/escambia-county-school-board-revising-policy-to-let-parents-decide-what-children-can-read",
+      "date": "2022-10-10",
+      "date_precision": "day",
+      "passage": "\"There are currently 128 challenges made to our school libraries, almost all made by one individual, there are 147,000 titles in our libraries, this means these challenges are less than .09% of the books our students have access to,\" Fetsko said. \"I would not allow those books on the shelf of mine, not even in my garbage can. They would go straight to the shredder.\"",
+      "note": "Paul Fetsko at a workshop on parent access levels and the pending challenges (quote and attribution as printed by WEAR; the last two sentences are ambiguous about who is speaking). Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:52.234Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/mixed/esc_wear_revise.txt",
+          "sha256": "d7774a54ff7ca0248e55fdaf0f1443321a697d793e28484550f4cda1f53b8577"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.wuwf.org/local-news/2023-02-21/escambia-school-board-removes-three-books-from-libraries",
+        "https://weartv.com/news/local/escambia-county-school-board-revising-policy-to-let-parents-decide-what-children-can-read",
+        "search: \"Escambia County\" school board vote book removed OR keep 2025 2026 library appeal board member said",
+        "search: Escambia school board candidate 2024 2026 questionnaire library books Williams Fetsko Harrell Adams Bergosh",
+        "search: Escambia school board 2023 2024 book appeal vote Bergosh OR Harrell OR Williams voted to keep OR remove \"board member\" WUWF",
+        "search: Escambia school board October 2025 vote book review committees policy 4.06 final hearing"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:24:20.029Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

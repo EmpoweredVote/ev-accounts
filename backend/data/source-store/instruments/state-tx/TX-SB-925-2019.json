@@ -1,0 +1,43 @@
+{
+  "id": "TX-SB-925-2019",
+  "scope": "state:tx",
+  "title": "Relating to calculation of daily production for purposes of the oil and gas production tax credits for low-producing wells and leases.",
+  "urls": [
+    "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=SB925",
+    "https://capitol.texas.gov/tlodocs/86R/billtext/pdf/SB00925I.PDF"
+  ],
+  "version": "as-filed",
+  "operative_text": "A BILL TO BE ENTITLED AN ACT relating to calculation of daily production for purposes of the oil and gas production tax credits for low-producing wells and leases. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Section 201.059(a)(3), Tax Code, is amended to read as follows: (3) \"Qualifying low-producing well\" means a gas well whose production during a three-month period is no more than 90 mcf per day, excluding gas flared pursuant to the rules of the commission. For purposes of qualifying a gas well, production per well per day is determined by computing the average daily production from the well using the {+greater of the monthly production from the well as reported in the+} monthly well production {+reports+} [[-report-]] made to the commission {+and the monthly production from the well as reported in the producer ’s reports made to the comptroller under Section 201.203, including any amendments to those reports+}. SECTION 2. Section 202.058(b), Tax Code, is amended to read as follows: (b) For purposes of qualifying a lease, production per well per day is determined by computing the average daily per well production from the lease using the {+greater of the monthly production from the well as reported in the+} monthly lease production {+reports+} [[-report-]] made to the commission {+and the monthly production from the well as reported in the producer ’s reports made to the comptroller under Section 202.201, including any amendments to those reports+}. For purposes of qualifying a lease, production per well per day is measured by dividing the sum of lease production during the three-month period by the sum of the number of well-days, where a well-day is one well producing for one day. The operator of a lease that is eligible for a credit under this section only on the basis of Subsection (a)(2)(B) must pay to the comptroller a filing fee of $100 before the comptroller may authorize the credit. SECTION 3. The change in law made by this Act does not affect tax liability accruing before the effective date of this Act. That liability continues in effect as if this Act had not been enacted, and the former law is continued in effect for the collection of taxes due and for civil and criminal enforcement of the liability for those taxes. SECTION 4. This Act takes effect September 1, 2019. 2",
+  "sponsors": [
+    {
+      "name": "Peter Flores",
+      "politician_id": "29fcdf7e-e3e2-4463-b461-ffd7a34a8754",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Ernest Bailes",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "LegiScan copy on disk (sponsors) + shared bill-text store (fossil-fuels Stage 5, step 36)",
+    "fetched_at": "2026-12-27T13:39:29.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/step36/texts/TX-SB-925-2019.introduced.txt",
+      "sha256": "bcb6d3223bb1fa6a68988505ca356c246ffbb6497d0f9ec26b323d97affe4206"
+    }
+  }
+}

@@ -1,6 +1,202 @@
 {
   "politician_id": "03fc5a13-9a66-49b3-a6cc-97bc8696fb18",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ab1e131ca0515196b3e2a6c583f86601b2b3d10f696bf189763cb671c7dc4213",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2025/07/15/energy-secretary-wright-says-wyoming-coal-is-still-americas-energy-future",
+      "date": "2025-07-11",
+      "date_precision": "day",
+      "passage": "And we're going to embrace all energy production in the United States, all mining in the United States.",
+      "note": "Quoted by a Wyoming news outlet at a mine tour in Ranchester, Wyoming. He says the administration will embrace all energy production and all mining.",
+      "subjects": [
+        "more drilling and mining",
+        "all of the above energy",
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/50e1e3569408821a5fcc27d71ca8c8460ac7b00f039c162ed48e8a13cb45c0f9",
+          "sha256": "50e1e3569408821a5fcc27d71ca8c8460ac7b00f039c162ed48e8a13cb45c0f9"
+        }
+      }
+    },
+    {
+      "id": "4499d335429ff21a118c69b788e83beb4fd4c86478e8e1bd2453b285631a10ed",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2025/07/15/energy-secretary-wright-says-wyoming-coal-is-still-americas-energy-future",
+      "date": "2025-07-11",
+      "date_precision": "day",
+      "passage": "Most everything we've done in the name of climate change has not had any meaningful impact on global emissions, but it has had a negative impact on human lives by making energy more expensive,",
+      "note": "Quoted by a Wyoming news outlet, answering a coal-industry group's call to phase out coal. He rejects the call to phase out coal. Closest to a phase-out sentence; the paragraph around it frames this as his answer to that call.",
+      "subjects": [
+        "phase-out of fossil fuels",
+        "coal mining",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/50e1e3569408821a5fcc27d71ca8c8460ac7b00f039c162ed48e8a13cb45c0f9",
+          "sha256": "50e1e3569408821a5fcc27d71ca8c8460ac7b00f039c162ed48e8a13cb45c0f9"
+        }
+      }
+    },
+    {
+      "id": "bf97d996c5a517dc000780fb51bceb8822d77b4cc365fd166ab035ad9cb0e4e8",
+      "kind": "own-words",
+      "url": "https://www.energy.gov/articles/icymi-energy-secretary-wright-epa-administrator-zeldin-and-interior-secretary-burgum-visit",
+      "date": "2025-06-06",
+      "date_precision": "day",
+      "passage": "Unfortunately, the last administration especially and many before them sought to shut down Alaska in the name of climate nonsense. Those days are over.",
+      "note": "Statement in his name in an Energy Department release on his Alaska trip with the Interior and EPA heads, about resource development in Alaska.",
+      "subjects": [
+        "opening Alaska to development",
+        "more drilling and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2c353aa18418b7cc28ee73b08667554564c7ad432d3b223d2a7ee59367e4367b",
+          "sha256": "2c353aa18418b7cc28ee73b08667554564c7ad432d3b223d2a7ee59367e4367b"
+        }
+      }
+    },
+    {
+      "id": "38f768c34762073f4169016e36cf74ab496339a439a99c1c4cde96ca9cb17e89",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/news/nation-world/energy-secretary-fracking-climate-change-chris-wright-20260923.html",
+      "date": "2026-05-01",
+      "date_precision": "month",
+      "passage": "the biggest innovations the rest of my lifetime in energy are almost certainly going to be in oil, gas and coal, because they are what matter.",
+      "note": "Quoted by a newspaper from his May 2026 remarks at a policy-institute event; the quote is about future innovation in oil, gas and coal, not directly about drilling permits. The story is dated 2026-09-23.",
+      "subjects": [
+        "all of the above energy",
+        "more drilling and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/95c4d4933041611364c01ee7b649aa4cfe4e21f8f2d72cf054fbb90ea7ceaf27",
+          "sha256": "95c4d4933041611364c01ee7b649aa4cfe4e21f8f2d72cf054fbb90ea7ceaf27"
+        }
+      }
+    },
+    {
+      "id": "2e437783cc2bd97b21900c941ce6a0f06a05ff4df95cd4fc210b1d99e586415d",
+      "kind": "own-words",
+      "url": "https://www.energy.gov/articles/secretary-energy-chris-wright-delivers-keynote-remarks-ceraweek-2025",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "President Trump immediately ended a pause on LNG export permits.",
+      "note": "Energy Department page with the full text of his CERAWeek speech. He describes the end of the pause on LNG export permits. Saved because nothing closer was on the page; it is about export terminals, not drilling itself.",
+      "subjects": [
+        "pipelines and export terminals",
+        "LNG export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b12bbe8a40b8cd4cbb242fcc795c9f0e95ed42f7c0fb199083f0928cbaff0ac",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/chris-wright-2677244687/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "asked ABC News’ Jonathan Karl, interviewing Wright on ABC News’ “This Week” program.“He was president for four years, clearly so,” Wright admitted.Karl pressed Wright for a more straightforward answer, explicitly asking the energy secretary if Biden “clearly won the election?”“Look, I’m not an election evaluator, but it sure seems to me like he did",
+      "note": "Chris Wright on ABC News' This Week (Jonathan Karl), asked whether Biden won the 2020 election; reported by Raw Story. Newsweek carries the same words. He hedged, saying he is not an election evaluator.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6d83ea07cbb0b1fcd260d193ee4d6637b6674b642f0a08c30b89e943f11959fd",
+          "sha256": "6d83ea07cbb0b1fcd260d193ee4d6637b6674b642f0a08c30b89e943f11959fd"
+        }
+      }
+    },
+    {
+      "id": "399ab29ee3ea98fe2474e356b899910d2d227495699a24213b57138292bb8b04",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/chris-wright-2677244687/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "asked ABC News’ Jonathan Karl, interviewing Wright on ABC News’ “This Week” program.“He was president for four years, clearly so",
+      "note": "Same ABC This Week interview, his first answer to the question; words only call Biden the president, said before the line above. Reported by Raw Story; Newsweek has it as 'Clearly so.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6d83ea07cbb0b1fcd260d193ee4d6637b6674b642f0a08c30b89e943f11959fd",
+          "sha256": "6d83ea07cbb0b1fcd260d193ee4d6637b6674b642f0a08c30b89e943f11959fd"
+        }
+      }
+    },
+    {
+      "id": "67f45be8f576a3e1548d727be512ac26f662bbed3d34ee51afcafa31d368586b",
+      "kind": "own-words",
+      "url": "https://www.rgvbusinessjournal.com/news/04/08/2026/energy-secretary-visas-port-brownsville-refinery/",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "We want to end illegal immigration and the criminality that comes with illegal immigration.",
+      "note": "Said as Secretary of Energy on a visit to Brownsville, Texas, as quoted in a news story.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3bb67e5b0ab0bb13e799fcad6c87bf5bc49d2a576932ea32f936811adec243e9",
+          "sha256": "3bb67e5b0ab0bb13e799fcad6c87bf5bc49d2a576932ea32f936811adec243e9"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -64,6 +260,182 @@
       "found": 0,
       "at": "2026-12-02T21:51:32.078Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Chris Wright\" Secretary of Energy asylum': returned his bio, confirmation and energy-policy pages; nothing on asylum",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned general pages on the policy; none name him",
+        "search 3 'Title 42 border': returned general Title 42 pages and other officials; none name him",
+        "search 4 'border bill asylum 2024': returned pages on the 2024 Senate border bill; none name him",
+        "search 5 'immigration issues border': returned other members' issue pages; nothing for him",
+        "search 6 site:energy.gov asylum border: returned only DOE pages with no asylum or border content",
+        "official site: https://www.energy.gov/person/chris-wright read; no mention of asylum, border or immigration; the office (Secretary of Energy) does not touch the subject",
+        "Ballotpedia: https://ballotpedia.org/Chris_Wright_(secretary_of_energy) not reviewed: fetch returned an empty page",
+        "congress.gov: not applicable, not a legislator"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:18.997Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling and mining",
+        "coal mining",
+        "all of the above energy",
+        "opening Alaska to development",
+        "LNG export terminals",
+        "keeping coal and gas plants running",
+        "phase-out of fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 oil gas drilling: profiles and news on his fracking background, a CERAWeek speech, a 2026 news profile",
+        "search 2 offshore drilling or public lands leasing: mostly Interior leasing-program pages and advocacy pages that name him in passing; no direct quote from him on leasing",
+        "search 3 fracking or coal mining: a Wyoming news story with quotes on coal and mining (saved), nomination-period profiles",
+        "search 4 energy issues: Energy Department pages, speeches and Senate hearing records (2025)",
+        "search 5 statement on drilling permits, lease sale or Arctic refuge: an Energy Department release on his Alaska trip (saved); no standalone statement on permits or lease sales",
+        "search 6 Energy Department site (https://www.energy.gov) drilling oil gas energy: bio page, CERAWeek remarks, Alaska release, LNG approvals",
+        "official site pages read: https://www.energy.gov CERAWeek remarks and Alaska release",
+        "not reviewed: Senate hearing transcripts https://www.govinfo.gov/content/pkg/CHRG-119shrg60065/html/CHRG-119shrg60065.htm and https://www.govinfo.gov/content/pkg/CHRG-119shrg61238/html/CHRG-119shrg61238.htm (allowance used)",
+        "Ballotpedia and the bill-record search: not run; he is an appointed Cabinet official with no legislative votes"
+      ],
+      "found": 5,
+      "at": "2026-12-22T20:37:58.724Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Chris Wright\" Energy Secretary \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Wright Energy Secretary ABC This Week July 2026 Biden won 2020 transcript",
+        "search (leads only): Howard Lutnick asked who won 2020 election Trump cabinet (surfaced Newsweek item on Wright)",
+        "opened: https://www.rawstory.com/chris-wright-2677244687/",
+        "opened: https://www.newsweek.com/chris-wright-jay-clayton-biden-2020-election-12216112",
+        "not searched for: January 6 2021 statement search (Wright held no office then); ABC transcript page itself not opened",
+        "search: Chris Wright Energy Secretary asked Biden won 2020 election"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Chris Wright Secretary of Energy \"voter ID\" OR \"photo ID\"",
+        "search: Chris Wright Secretary of Energy \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement",
+        "search: Chris Wright Secretary of Energy voter ID would support sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 20 pages listed, 17 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Chris Wright\" Secretary of Energy campaign website issues abortion life reproductive rights; \"Chris Wright\" Secretary of Energy candidate questionnaire voter guide answers abortion exceptions weeks; \"Chris Wright\" Secretary of Energy abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 11 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Chris Wright Secretary of Energy campaign website issues abortion; Chris Wright candidate questionnaire forum abortion Roe v. Wade; What has Secretary of Energy Chris Wright said about abortion?); 24 pages listed or crawled, 13 opened, 3 barred by the site's robots file, 8 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Chris Wright\" Secretary of Energy school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Chris Wright of U.S. Secretary of Energy said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Chris Wright U.S. Secretary of Energy official website issues health care\": finished",
+        "20 pages listed, 13 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:34:17Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -26,8 +26,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 1. Read your role's sheet in [sheets/](sheets/) (`census.md`, `drafter.md`, `validator.md`, `desk.md`, `researcher.md`): it is generated from the rulings store. For any other question run `npm run rulings --prefix backend -- find "<question>"`. [RULINGS.md](RULINGS.md) stays the full reference: read the parts your stage needs, not the whole file. A blind drafter never reads it: it reads `sheets/drafter-rulebook.md` (the same page without the rulings that name an instrument). A ruling there is applied, not
    re-argued. When a step cites a ruling by name (RULINGS.md "…"), read that entry. A Stage 5 coder reads only its sheet.
-2. Read the codebook `docs/codebook/stance-and-quote-codebook.md`. It wins over this skill. Record its version in
-   the stage's output file.
+2. Read the codebook `docs/codebook/stance-and-quote-codebook.md`. It wins over this skill. Record its version in the stage's output file.
 3. The rulebook as **ruled** is the tables in `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`
    ("Rulebook rulings" for L1–L10, "Evidence rules, seatability test" for E1, E2 and T1–T6). Read those first.
    `docs/superpowers/specs/2026-10-07-season3-design.md` §2–§4 is the **proposal** they ruled on: where the two
@@ -46,9 +45,21 @@ stage starts, never before, and do not work a stage from this card alone.
 - Never ask the runner to read a whole bill. Ask about one quoted sentence (see "How to ask for a ruling").
 - No party names and no partisan colours.
 - Fetching manners: one item at a time for meeting and bill portals; no scripted bulk requests and no loops;
-  respect robots and terms. One `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
-  strike-through) is fine when the fetch tool returns a binary PDF or an iframe. A blocked portal is a gap, never
+  respect robots and terms.
+- 🔴 **A state or federal bill's text comes from one command, never a page fetch or a `curl`:**
+  `npm run bill-text --prefix backend -- get <bill> --out <abs dir>` ([SOURCE-STORE.md](SOURCE-STORE.md) "Bill texts").
+  It reads our saved copy first and saves what it downloads, so the next topic makes no request.
+- **For any other page or document** (a news story, a campaign page, an ordinance, minutes): `npm run page --prefix backend --
+  save --url "<address>" --topic <key> --people "<ids>"` (or `--nobody`). It asks the robots file, fetches the page once, keeps it
+  with its address and date, sends it to the store every topic reads, and prints the text file to read (`pdftoppm` the kept PDF
+  for strike-through). Never a `curl` of your own: a page saved without its address is lost to everyone else. Rules:
+  [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages". A blocked portal is a gap, never
   "none". Record it in the store's `dead-ends.jsonl`.
+- 🔴 **Bill sessions stay packed; never unpack, copy or download one for a scan.** They are read in memory at the old folder paths
+  (`<stage5>/legiscan/ds/<ST>-<id>`), so an empty path there is normal and never means "no votes". `ls`, `grep`, `find` and `jq` do
+  not see them: use the tools, or Python with the `bill_sessions` line at its top ([SOURCE-STORE.md](SOURCE-STORE.md) "Working files of a closed topic").
+  Only to look at one session by hand: `npm run session -- session <ST>-<id>`, and `npm run session -- tidy --go` when done.
+  Work in a copy of the repo that holds the newest `origin/master`: older tools fill the disk.
 - **Dry mode** (research only, or a test run of this skill) stops at Stage 4 yes #1, before the slot reservation.
   Write the source store as a staging copy (`--root <research folder>/<stage>/store-staging`), merged later with
   `source-store -- merge` (reference/settings-and-commands.md).
@@ -79,12 +90,15 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 
 | Stage | Read | 🛑 Chris's stops (list items; look the rulings up first) |
 |---|---|---|
+| Exploring a subject that is not a topic yet: keep, merge or drop | [reference/new-topic.md](reference/new-topic.md) | keep, merge or drop; the ladder wording; an act that fits two topics |
 | Path decision, 0a audit and diagnose, splitting or merging a topic | [reference/stage0a-audit.md](reference/stage0a-audit.md) | the season decision (keep, change, retire); a path the table does not decide; a split or merge |
 | Source path (instead of Stages 1–4) | [reference/source-path.md](reference/source-path.md) | a wording problem after draft rows exist |
 | 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | an unsettled ruling |
 | 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | an unsettled judgment call; an open question |
+| Before the owner sees a new or changed rung: the wording test on clean readers | [reference/ladder-wording-test.md](reference/ladder-wording-test.md) | the ladder wording |
 | 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | no draft passes every bar; an unsettled ruling or dispute |
 | Before any bill-table rung change (a ruling, a rung review, a reader or desk finding): the impact check, then its learning step after the re-code | [reference/rule-impact.md](reference/rule-impact.md) | each warning sign, before the change is applied |
+| A head session planning work in chunks for subagents (a charter from the owner) | [reference/head-session.md](reference/head-session.md) | the charter's own list only |
 | End of every stage: Monday step, then tracker step. Last: the lessons step and the scorecard row | [reference/monday-and-tracker.md](reference/monday-and-tracker.md), [reference/lessons-and-scorecard.md](reference/lessons-and-scorecard.md) | — |
 
 ## Local topics (city councils and mayors)
@@ -112,9 +126,29 @@ one that does not plainly carry is a one-person case), propose RULINGS.md lines 
 ## Stage 5 — code everyone
 
 After Stage 4, follow [STAGE5.md](STAGE5.md): build the roster of everyone the topic applies to, pre-fill from the
-roll calls on file, search each person once (own words for everyone), code from the saved findings, and stop at the
+roll calls on file, one search round per person (own words for everyone), code from the saved findings, and stop at the
 early check after federal and two or three contrasting states. 🔴 No database write before the early check passes;
 then `desk.py write --auto` writes each batch when its check sets hold.
+
+The last step of every topic is STAGE5.md "Closing a topic": nobody missing, pages stored, then its files off the Mac.
+
+## Who runs the steps: a slim head and one fresh session per step
+
+Chris Andrews, 2026-12-26: "a slim session head that just keeps going until it absolutely needs me, which is usually just
+reserved for rung wording changes … it can start a new sub session for each new step."
+
+- A topic's open steps stand in `.planning/todos/<topic>-NEXT.md` in the workspace root (`N. [ ] **Short plain name.**`).
+- 🔴 Write a step's bold name as if it were public: the Season 3 tracker shows it to the whole organization. It says in
+  short, plain words what the step does, in under 110 characters, with no names of people (officials or staff, Chris
+  too), no rung wording, batch names, step numbers, file names, paths or links; those go after the bold part. If the
+  step's scope changes, update its name. The tracker's filter hides some of these, but it does not catch people's names.
+- 🔴 A head session that is handed such a file does not do the steps in the chat, and never hands the next one back to Chris.
+  It checks that no runner is on the topic (`.planning/runs/<topic>/lock`) and no `STOP` file is there, then starts
+  `.planning/tools/run-topic-steps.py <topic>` detached (its own process session, output to a file). The runner opens a
+  fresh session for each step, changes login at a usage limit, and stops only for a `NEEDS CHRIS:` line or when done.
+- Only a rung wording change, or something voters see, is a question for Chris. Everything else: decide, log, go on.
+- Record what a step taught in the same session: the topic's own facts in its NEXT file and TRAIL, and anything true for
+  every topic here, as a lesson (`npm run lessons -- add`) and as a change to the rule or tool it concerns.
 
 ## The list
 
@@ -122,7 +156,7 @@ What waits on Chris is one list, `npm run waiting --prefix backend`; nothing wai
 `scripts/stage5/waiting.py add` (write and reader tools file their own) and carry on with work that does not
 depend on it. Answers: a proposal, `rulings answer`; a `bill-split`, `bill_table.py settle --answer "<his words>" --by
 "<Chris …>"`; a one-person group, `one_person.py recode` once its ruling is active; `batch-held` or `fault`, fix the
-cause, re-run the step, then `waiting.py close` (the desk closes only a batch's own items, on approval); a hand-check `row-held`, Chris's `--hand-checked` or `--unverifiable-blank`; a `question` or `decision`,
+cause, re-run the step, then `waiting.py close` (the desk closes only a batch's own items, on approval); a hand-check `row-held`, first STAGE5.md section 9 "First, try the page yourself", then `--hand-checked` or Chris's `--unverifiable-blank`; a `question` or `decision`,
 his words, then `waiting.py close`. A topic with a blocking item searches but does not code or write.
 
 ## How to ask for a ruling

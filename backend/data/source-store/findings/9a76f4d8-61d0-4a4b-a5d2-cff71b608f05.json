@@ -618,6 +618,692 @@
         "fetched_at": "2026-12-01T22:37:15.824Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8962090d676932204dcbf582e7cd19c7e3b59683aaa3532f19878cb0d3088a93",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/bill/LD1365/2023",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1365-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Maine LD 1365 (2023). The bill makes proof of citizenship a general requirement for voting: each person must provide documents that show they are a United States citizen, as well as photo ID. The bill says: \"The person must provide documentation demonstrating proof of United States ... citizenship and provide a photograph identification document, as defined in section 671,\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "571638adb47e387ceed13438fdf59151a4e467e7b6e19f6fb06136ee39b04947",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=955&snum=129",
+      "date": "2019-06-03",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-955-2019",
+      "act": "nay",
+      "motion": "ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ME House, ACC MAJ OTP AS AMENDED REP, 2019-06-03: nay (tally 96–45); census gate: none.",
+      "subjects": [
+        "Bans oil and gas exploration, development and production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ME-LD-955-2019.amended.txt",
+          "sha256": "9c6e16dee5a7bad0418f3cd062acaa367b4dd8b3024c3a4f9c629868d3bbb2a9"
+        }
+      }
+    },
+    {
+      "id": "6788579f8ba491d0186a5ea80da75f26234fd8881568e33a980598158635dff3",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1390&item=1&snum=131",
+      "date": "2024-01-23",
+      "date_precision": "day",
+      "instrument_id": "ME-HP-1390-2023",
+      "act": "nay",
+      "motion": "ADOPTION",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ME Senate, ADOPTION, 2024-01-23: nay (tally 23–10); census gate: none.",
+      "subjects": [
+        "Urges the United States to support a treaty that would end new fossil fuel development and phase out existing production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:52:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/ME-HP-1390-2023.introduced.txt",
+          "sha256": "0fea1ac19bd1535316e3469238ad471ad26f3ba8fe2e46bf56bf9ed31e900535"
+        }
+      }
+    },
+    {
+      "id": "589d206cc0723c9d7acc622d270719ce85cac07054d56b5ea49ea3a91c90ff00",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1619&snum=131",
+      "date": "2023-07-06",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1619-2023",
+      "act": "nay",
+      "motion": "Enactment (Roll Call #483), LD 1619 as amended by Committee Amendment A (H-700)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Enactment (Roll Call #483), LD 1619 as amended by Committee Amendment A (H-700), 2023-07-06: nay (tally 20–11); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e3492009790199a3733c3f3bd919d010457bbd9afa883fdc041a2e6b0bd8584",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=682&snum=132",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-682-2025",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2025-06-10: nay (tally 20–14); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ME-LD-682-2025/ME-LD-682-2025.amended.txt",
+          "sha256": "dbb5835e47d654e17824e7bb793a61fdfcce7dbb7ebd76a23705ab40f995c98f"
+        }
+      }
+    },
+    {
+      "id": "725d2c2c85e7ab1b8fb1360d904e8884d0b82921a85ab1585e8f8d1a2e44237f",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1007&snum=132",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1007-2025",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2025-06-10: nay (tally 21–13); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "informed consent for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c80088b4b74af9785cb7678b632d219d19d6fff9473e79dba51ef4ce667f888",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1154&snum=132",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1154-2025",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2025-06-10: nay (tally 21–13); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "informed consent: perinatal hospice information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e1b603d0f88ad222d1f0b29000829cdf53c46cb0467d92186f64d8acbe0f73c0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=494&snum=131",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-494-2023",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2023-06-21: nay (tally 22–12); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "16b871fad1add085e10dc766ee8b8741c84794e75172a20c3eaa7e875eb6fad4",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=538&snum=132",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-538-2025",
+      "act": "nay",
+      "motion": "ACCEPT MAJORITY OUGHT TO PASS AS AMENDED REPORT",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJORITY OUGHT TO PASS AS AMENDED REPORT, 2025-05-21: nay (tally 19–13); census gate: none.",
+      "subjects": [
+        "prescriber privacy for medication abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "689154eb38183b5ccecea96c973d2c4626b654cd3e8ba5a83ea6af29e7d35b47",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=616&snum=131",
+      "date": "2023-06-21",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-616-2023",
+      "act": "nay",
+      "motion": "ACCEPT MAJORITY OUGHT TO PASS AS AMENDED REPORT",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJORITY OUGHT TO PASS AS AMENDED REPORT, 2023-06-21: nay (tally 23–11); census gate: none.",
+      "subjects": [
+        "shield law: malpractice insurance for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32b066e5bbf364c7a29ca14435ac5d87678fb5a254c5e40a8d328ddb0828b6aa",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=780&snum=131",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-780-2023",
+      "act": "nay",
+      "motion": "FINAL PASSAGE-CONRES 2/3 VOTE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, FINAL PASSAGE-CONRES 2/3 VOTE, 2024-05-10: nay (tally 21–13); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ME-LD-780-2023/ME-LD-780-2023.amended.txt",
+          "sha256": "9b9e7315ec04b60717009c75f00234dd44dfa9f557772795de352030747f1115"
+        }
+      }
+    },
+    {
+      "id": "393ffb194b57b530a45a8057c495794bb0905f076e75760e80239fa53fe0cbbf",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=825&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-825-2021",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJ ONTP RPT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJ ONTP RPT, 2021-06-16: nay (tally 22–13); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "options and alternatives counselling before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9dc6ab47d309dd31be8a04644e55272fe1468123619ca8c971577568cf536d41",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=851&snum=130",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-851-2021",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJ ONTP RPT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJ ONTP RPT, 2021-06-17: nay (tally 23–12); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "abortion pill reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b4b75332b39e71e1528f719be0d606662d886b557abdeeecd011eacc7b7ed029",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=886&snum=132",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-886-2025",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2025-06-10: nay (tally 21–13); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6a065d778ca20a66b7247edd9df93b997039ebe405799d38ab904debf2158e87",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=915&snum=130",
+      "date": "2021-06-17",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-915-2021",
+      "act": "nay",
+      "motion": "Senate ACCEPT MAJ ONTP RPT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME Senate, Senate ACCEPT MAJ ONTP RPT, 2021-06-17: nay (tally 22–13); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "989072c7e9fa01ce5b329f5d436d512c55d839de5a4f0e805b3e74cb6dc3841b",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1154&snum=132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1154-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1154-2025 (Open States sponsor list): An Act To Require That Informed Consent For Abortion Include Information On Perinatal Hospice.",
+      "subjects": [
+        "informed consent: perinatal hospice information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe5e2c5411e4fb2748edaec7cabb693692e5ab7f20d1567871fb51b45ab1e1b5",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=825&snum=130",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-825-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ME-LD-825-2021 (Open States sponsor list): An Act To Ensure Equality In Women'S Health Care Access In Maine By Requiring Facilities Providing Abortions To Inform Patients Of Options And Alternatives.",
+      "subjects": [
+        "options and alternatives counselling before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e6033d6c50237e289ff16a3c867303bfbd875e387d8e38a1aea431ef37614c18",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/profile/harold-trey-l-stewart-iii/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We must increase the supply of base-load energy that’s reliable and cheap.",
+      "note": "Their Bangor Daily News candidate questionnaire answer on meeting electricity demand.",
+      "subjects": [
+        "base-load energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f298c632336b0000ace119d9ad0db060a7b4ae027565389a6e56de7f5ddeacb9",
+          "sha256": "f298c632336b0000ace119d9ad0db060a7b4ae027565389a6e56de7f5ddeacb9"
+        }
+      }
+    },
+    {
+      "id": "80ff0f98e70930855c1deda0f36ac08cae5a5a1964a1a63cba937dc252bd3d2e",
+      "kind": "own-words",
+      "url": "https://mainemorningstar.com/2025/10/22/what-maines-political-leaders-think-about-question-1/",
+      "date": "2025-10-22",
+      "date_precision": "day",
+      "passage": "Despite scare tactics and lies by those who oppose Question 1, this referendum will not decrease the accessibility of absentee voting.",
+      "instrument_id": "ME-LD-1149-2025",
+      "note": "On Question 1, in an article on what political leaders think of it.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 20",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/fd73567b74dda5cc9e497756e9e6f5ff3d3d0570e76156736ab02fd857b7f859",
+          "sha256": "fd73567b74dda5cc9e497756e9e6f5ff3d3d0570e76156736ab02fd857b7f859"
+        }
+      }
+    },
+    {
+      "id": "b6e6bdb6eb36c3f577334ab84249c2171b9407558f79008cf42b3fdd96356db0",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0061&item=1&snum=132",
+      "date": "2025-01-08",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-38-2025",
+      "act": "sponsor",
+      "motion": "cosponsor",
+      "note": "Printed on the first page of the bill as filed: \"Cosponsored by Senators: FARRIN of Somerset, LIBBY of Cumberland, STEWART of Aroostook\". Read on the bill as filed.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 20",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "665f98acd30a4d00c9615727f567921dd49703997066b7ee889a6424dc659b81",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0548&item=1&snum=132",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "analyzing data on the outcomes for individuals seeking asylum, including the status and resolution of asylum claims",
+      "act": "sponsor",
+      "motion": "Maine Legislative Document 1318 (2025), a bill to have a state office collect data on immigration status and on \"the outcomes for individuals seeking asylum\"",
+      "note": "ACT: sponsor of Maine Legislative Document 1318 (2025), as printed in the text. Text from the shared bill text store.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c76f998d11cca11e31336a5d93512a1ec6375cc8a3e76ead89987c532747a5ed",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280085256",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-123-2023",
+      "act": "nay",
+      "motion": "Accept Majority Ought Not To Pass Report RC #288",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Accept Majority Ought Not To Pass Report RC #288, 2023-06-12: nay (tally 24–7); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 123 (2023-2024 Maine Regular Session): An Act to Eliminate the Educational Purposes Exception to the Prohibition on t"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "568fcc5e5c4f0dee5510b3daddfb12d9b553810e9166d9dae493ee76e4d216b7",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280098062",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1395-2025",
+      "act": "nay",
+      "motion": "Accept Majority Ought Not To Pass Report RC #254",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Accept Majority Ought Not To Pass Report RC #254, 2025-05-29: nay (tally 20–15); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 1395 (2025-2026 Maine Regular Session): An Act Regarding Human Trafficking Prevention Instruction and Dissemination o"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3d91b2770c7fe2e46050f9950306f85cfc61cacd92a51d99bd67c13c39e74a6",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280087047",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1008-2023",
+      "act": "nay",
+      "motion": "Senate Committee or not placed (the bill's record was not read): ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Senate Committee or not placed (the bill's record was not read): ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2023-06-13: nay (tally 27–6); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "ratings for school library books, and limits by school level"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+        "fetched_at": "2026-12-28T16:00:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "abc69fd001e4ac113e3e34b93fa5857808b6252cda11cf965ec040f1e4726608",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=893&snum=132",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-893-2025",
+      "act": "yea",
+      "motion": "ENACTMENT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ENACTMENT, 2025-06-25: yea (tally 16–16).",
+      "subjects": [
+        "let a statewide nonprofit farm organization offer health coverage to its members without following the laws and rules for insurers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f2fdebc6b08becc6ecd59e65b1364f4cce072da6210a452c5c7eefd9b08d78c",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2208&snum=132",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-2208-2025",
+      "act": "nay",
+      "motion": "ACCEPT MAJ OTP-A RPT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ OTP-A RPT, 2026-04-07: nay (tally 20–14).",
+      "subjects": [
+        "use state money to help people pay premiums after extra federal help ended, including people with higher incomes whose premiums are above 8."
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed03267a65fc7dbe123ee730a3101b51630aad4f748d84c1152a9641ab6bea56",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1045&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1045-2021",
+      "act": "nay",
+      "motion": "ACCEPT MAJ OTP-A RPT",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ OTP-A RPT, 2021-06-16: nay (tally 21–13).",
+      "subjects": [
+        "create a state health plan covering medically necessary care for every resident, once federal approval and money and a further state law are"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -642,6 +1328,89 @@
       "found": 1,
       "at": "2026-12-01T22:37:15.824Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Trey Stewart\" Maine state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Trey Stewart\" Maine state senator campaign website issues abortion life reproductive rights; \"Trey Stewart\" Maine state senator candidate questionnaire voter guide answers abortion exceptions weeks; \"Trey Stewart\" Maine state senator abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 6 opened, 6 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Trey L. Stewart Senator Maine 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 4 pages listed, 2 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:47:29.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Trey Stewart\" Maine state senator oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Trey Stewart\" Maine state senator candidate questionnaire library book bans: finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

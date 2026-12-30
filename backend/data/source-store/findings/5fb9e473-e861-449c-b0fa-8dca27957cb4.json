@@ -1,0 +1,101 @@
+{
+  "politician_id": "5fb9e473-e861-449c-b0fa-8dca27957cb4",
+  "findings": [
+    {
+      "id": "e3a33f311785116943d589f01a868ec16a51bf6c12d38ce35e1c348bb2ba61b0",
+      "kind": "own-words",
+      "url": "https://web.stanford.edu/~mrosenfe/Bishop_vs_Oklahoma_US_2014.pdf",
+      "date": "2004-02",
+      "date_precision": "month",
+      "passage": "recognize something other than what God has ordained as traditional marriage obviously detracts or deteriorates the importance of the traditional marriage",
+      "note": "own words on same-sex couples (step 28)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Todd Hiett\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Todd Hiett Corporation Commissioner 2020 election Trump Biden statement",
+        "search results only; no page opened (nothing found about him)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.051Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Todd Hiett Corporation Commissioner Oklahoma \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Todd Hiett\" Oklahoma Corporation Commissioner asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Todd Hiett\" Oklahoma Corporation Commissioner oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Todd Hiett of Oklahoma Corporation Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Todd Hiett Oklahoma Corporation Commissioner official website issues health care\": finished",
+        "12 pages listed, 9 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:13:21Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

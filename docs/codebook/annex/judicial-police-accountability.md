@@ -97,5 +97,5 @@ investigation", "public integrity unit", "civilian oversight", "internal affairs
 - **For a prosecutor, the police are "the office's own side"** in rung 1: they are the office's
   working partners _(ruled 2026-10-01)_.
 - **Legislation** on police accountability by a legislator is outside this office → `off`; an
-  attorney general's own legislative career is `pre-seating` (V5).
+  attorney general's own legislative votes count as earlier evidence when they are on this question (V5, 2026-12-24).
 - **Budget and omnibus votes** → V4 `multi-subject`.

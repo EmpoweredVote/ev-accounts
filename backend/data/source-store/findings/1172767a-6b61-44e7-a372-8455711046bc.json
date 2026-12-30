@@ -520,7 +520,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-21T02:57:57.729Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1ed584b8176d1d4f9f36cd5b99dec1800f062f0fa05c9093f1b637180ffde9bf",
+          "sha256": "1ed584b8176d1d4f9f36cd5b99dec1800f062f0fa05c9093f1b637180ffde9bf"
+        }
       }
     },
     {
@@ -591,6 +595,205 @@
           "sha256": "bbdfc0ffc67d4358d53fd3f59f57d5ff396dd241b6195f04f207f62dc654a625"
         }
       }
+    },
+    {
+      "id": "0c52c3247944616a7775484a736afc57f462e4ede1dcd42dcca08992710930df",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12595/Overview",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-416-2025",
+      "act": "nay",
+      "motion": "(1st Reprint)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NV Assembly, (1st Reprint), 2025-05-21: nay (tally 29–13); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/NV-AB416-2025",
+          "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
+        }
+      }
+    },
+    {
+      "id": "44aa95e554164a96221c50d5e44f5d1f8db13d329e8875c144f232d7e3f2837c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/82nd2023/Bills/AB/AB88.pdf",
+      "date": "2023-01-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-88-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Sponsored Nevada AB 88 (2023). Voters at the polls must show a driver's license, state ID card or tribal photo ID. A voter without one casts a provisional ballot that is not counted unless the ID is shown by the Friday after election day. Mail voters are asked for ID numbers or a copy of their ID. The bill says: \"means a current and valid: 1. Driver’s license or identification card issued by the Department of Motor Vehicles ... must be provided to the county or city clerk not later than 5 p.m. on the Friday following election day and that failure to do so will result in the provisional ballot ",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f3329e986b580b38807cb0aa6adbc1c24d7d6e470901beb848bb587c70b733b",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "nay",
+      "motion": "Roll call on SJR 7 (passed; constitutional majority)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Assembly, Roll call on SJR 7 (passed; constitutional majority), 2023-05-10: nay (tally 28–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2d91acdc3523afe2e5c753d59cca6f7cfdd6499c33733e3c42c796c4d5dec49c",
+      "kind": "own-words",
+      "url": "https://pvtimes.com/news/greg-hafen-ii-reconciliation-bill-needs-reconsideration-before-it-hurts-nevada-106191",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "However, weakening fossil fuel production in the name of renewables today isn’t a realistic path forward.",
+      "note": "Pahrump Valley Times column under his name, on the federal reconciliation bill and oil and gas, as state legislator.",
+      "subjects": [
+        "fossil fuel production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d",
+          "sha256": "ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d"
+        }
+      }
+    },
+    {
+      "id": "2e95ff86e068b448fcb40e268937c0559039acb73f50d3e0d6c8d982b2249916",
+      "kind": "own-words",
+      "url": "https://pvtimes.com/news/greg-hafen-ii-reconciliation-bill-needs-reconsideration-before-it-hurts-nevada-106191",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "The reconciliation package removes standard tax provisions for the energy industry and adds a new methane fee on operations.",
+      "note": "Pahrump Valley Times column under his name, on federal taxes and fees on oil and gas, as state legislator.",
+      "subjects": [
+        "oil and gas taxes",
+        "methane fee"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d",
+          "sha256": "ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d"
+        }
+      }
+    },
+    {
+      "id": "954a511dfaa76458c12b230e7924875c8760a20a6b363cac126db57ddaff80bb",
+      "kind": "own-words",
+      "url": "https://pvtimes.com/news/greg-hafen-ii-reconciliation-bill-needs-reconsideration-before-it-hurts-nevada-106191",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Increased taxes on this industry will increase the overall cost of energy, which will impact Nevada’s businesses and in turn, be passed on to consumers through increased electric bills and more inflation. We need policies that lower the cost of energy rather than complicate and increase them.",
+      "note": "Pahrump Valley Times column under his name, on taxes on the oil and gas industry, as state legislator.",
+      "subjects": [
+        "oil and gas taxes",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d",
+          "sha256": "ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d"
+        }
+      }
+    },
+    {
+      "id": "85c9c0117b2a1f3ba5f26053fd9bfd99efd771ff511eb648081e5a7b0dd76d49",
+      "kind": "own-words",
+      "url": "https://pvtimes.com/news/greg-hafen-ii-reconciliation-bill-needs-reconsideration-before-it-hurts-nevada-106191",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Plans to penalize the oil and gas industry would not impact energy demand.",
+      "note": "Pahrump Valley Times column under his name, on federal penalties on oil and gas, as state legislator.",
+      "subjects": [
+        "oil and gas policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search",
+        "fetched_at": "2026-12-27T08:14:20.053Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d",
+          "sha256": "ea9f37b9a085313947c1e9fbb0f26cb5131234c4998a19a380047aaeda43008d"
+        }
+      }
+    },
+    {
+      "id": "33eb7b081f7583ded57f9a4f952334a83a32760c798e5489a353945544cfe8a8",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8151/Votes",
+      "date": "2021-05-30",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-420-2021",
+      "act": "nay",
+      "motion": "Assembly: Final Passage, 3rd Reprint (Final Passage)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NV Assembly, Assembly: Final Passage, 3rd Reprint (Final Passage), 2021-05-30: nay (tally 26–15).",
+      "subjects": [
+        "create a public health plan, called the Public Option, that people can buy on the state's marketplace or directly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -621,6 +824,76 @@
       "found": 3,
       "at": "2026-11-21T02:57:57.729Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Gregory Hafen\" Nevada assembly member asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Gregory Hafen\" Nevada assembly member campaign website issues abortion life reproductive rights; \"Gregory Hafen\" Nevada assembly member candidate questionnaire voter guide answers abortion exceptions weeks; \"Gregory Hafen\" Nevada assembly member abortion interview OR debate OR statement ban weeks exceptions Roe viability); 13 pages listed, 11 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Gregory T. Hafen II Assemblymember Nevada 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T21:48:36.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Gregory Hafen\" Nevada state representative oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Gregory Hafen\" Nevada state representative candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/50622/race/16136/election/968 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T11:16:57.849Z",
+      "by": "education-library-books Stage 5 step 17 search"
     }
   ]
 }

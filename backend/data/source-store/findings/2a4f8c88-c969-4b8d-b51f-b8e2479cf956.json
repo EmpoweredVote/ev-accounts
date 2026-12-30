@@ -1,0 +1,316 @@
+{
+  "politician_id": "2a4f8c88-c969-4b8d-b51f-b8e2479cf956",
+  "findings": [
+    {
+      "id": "7ba1fc76160a487ca405396ad9e1a590f19c6b9473c635de7d4b3e9976852e34",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb18-097",
+      "date": "2018-03-08",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-97-2018",
+      "act": "nay",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Colorado Senate: nay on CO-SB-97-2018, 2018-03-08. SB097 (2018 Regular): Concealed Handgun Carry With No Permit Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37eed69d48fc780098e8212751765485d2bcd3825499d9b4a6138ecf80e5b706",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb17-116",
+      "date": "2017-03-23",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-116-2017",
+      "act": "nay",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Colorado Senate: nay on CO-SB-116-2017, 2017-03-23. SB116 (2017 Regular): Concealed Handgun Carry Without A Permit Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "743bcbe2b51714544c965458f43b35d603f30585033cfa1405bb4849ed69aa74",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb18-052",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-52-2018",
+      "act": "nay",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Colorado Senate: nay on CO-SB-52-2018, 2018-03-29. SB052 (2018 Regular): Repeal Ammunition Magazine Prohibition Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf5981c974f420ed159c03bc0ddb632d7d1dec38d7e6e2e8123842233f702b85",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb17-007",
+      "date": "2017-02-10",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-7-2017",
+      "act": "nay",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "As a member of the Colorado Senate: nay on CO-SB-7-2017, 2017-02-10. SB007 (2017 Regular): Repeal Ammunition Magazine Prohibition Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f27ba2e1333a8ec6a0dc00b51d631a8a546a9ac07fede41ac60cea8aa1117b13",
+      "kind": "record",
+      "url": "http://leg.colorado.gov/bills/sb18-192",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "passage": "A REQUIREMENT THAT A LOCAL GOVERNMENT THAT INTERFERES WITH OIL AND GAS OPERATIONS COMPENSATE PERSONS DAMAGED BY THE INTERFERENCE",
+      "act": "nay",
+      "motion": "Colorado SB 18-192, third reading, Senate",
+      "note": "Colorado Senate, 2018-03-29: nay (19 yes). The bill would make a local government pay owners when it bans fracking or pauses oil and gas work.",
+      "subjects": [
+        "making local governments pay for drilling bans"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d71a4b63f73351224605460e42faa37ceb415619b8f1eb072d265ec85646daad",
+      "kind": "record",
+      "url": "http://leg.colorado.gov/bills/sb18-230",
+      "date": "2018-05-03",
+      "date_precision": "day",
+      "passage": "MODIFICATION OF THE LAWS GOVERNING THE ESTABLISHMENT OF DRILLING UNITS FOR OIL AND GAS WELLS",
+      "act": "nay",
+      "motion": "Colorado SB 18-230, third reading, Senate",
+      "note": "Colorado Senate, 2018-05-03: nay (19 yes). The bill changes how land is joined into drilling units.",
+      "subjects": [
+        "drilling unit rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d099b0a197109833ae02c0e1f985a0c01de3fb3af6f0af4c6e0f95a7ca3b02bc",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb17-284",
+      "date": "2017-04-11",
+      "date_precision": "day",
+      "passage": "The bill requires the abortion provider to provide certain information to the woman at least 24 hours prior to performing an abortion.",
+      "act": "nay",
+      "motion": "Voted no on Senate Bill 17-284 in a Senate committee, where it failed, 4 to 3",
+      "note": "Voted no in a committee of the Colorado Senate on Senate Bill 17-284, which would have required abortion providers to give a woman certain information at least 24 hours before an abortion. The passage is from the official summary.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d1e0e4034a62cf23d662385a7d87fe8fdd2be2a606b2c7b8c2939a2b9d3ab666",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb18-132",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-132-2018",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CO Senate, BILL, 2018-04-19: yea (tally 35–0).",
+      "subjects": [
+        "study letting more people aged 30 and older buy catastrophic health plans, and ask for federal approval if the study finds that average prem"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Jefferson County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Amanda Gonzalez OR sheriff",
+        "search: Jefferson County commissioners letter Hickenlooper SAVE America Act NDAA Kerr Zenzinger Dahlkemper",
+        "https://www.jeffco.us/DocumentCenter/View/58911",
+        "https://www.jeffco.us/DocumentCenter/View/58912"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andy Kerr\" Jefferson County Colorado asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andy Kerr\" Jefferson County Colorado guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Andy Kerr\" Jefferson County Commissioner Colorado campaign website issues abortion life reproductive rights; \"Andy Kerr\" Jefferson County Commissioner Colorado candidate questionnaire voter guide answers abortion exceptions weeks; \"Andy Kerr\" Jefferson County Commissioner Colorado abortion interview OR debate OR statement ban weeks exceptions Roe viability); 11 pages listed, 10 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Andy Kerr Commissioner Jefferson County Colorado 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 2 opened, 4 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T11:53:43.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Andy Kerr\" Jefferson County Colorado oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Andy Kerr\" Jefferson County Colorado candidate questionnaire library book bans: finished",
+        "6 pages listed, 4 opened and read, 2 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/1413/race/812/election/189 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T13:08:40.851Z",
+      "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Andy Kerr Jefferson County Colorado commissioner candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 14 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:37:10Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

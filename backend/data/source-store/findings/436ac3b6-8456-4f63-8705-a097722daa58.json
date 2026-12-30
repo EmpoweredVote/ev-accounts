@@ -349,7 +349,262 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T21:23:45.845Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9a6e3a33d97cc19a8908bec96dad9f1be31247e863d09dcdb76f000483f618a1",
+          "sha256": "9a6e3a33d97cc19a8908bec96dad9f1be31247e863d09dcdb76f000483f618a1"
+        }
+      }
+    },
+    {
+      "id": "682ab318d84df6321a27bd702ee0ffde6d23af7ecef0881ba1c0650f1786ebde",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: yea (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bd363778a4a71935e69ff7706cd3ee2e63b18ef31aec8e03b85cc10eeb2c542",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2025&code=R",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-195-2025",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 195 & 1119",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 195 & 1119, 2025-03-27: yea (tally 109–32); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "df069d5e267fd101a7ad9cc013c848f34796b94b54be2609cf22f0ce635261b9",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MO-HB-1667-2026 (LegiScan sponsor list): Creates the \"Born-Alive Abortion Survivors Protection Act\".",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "752311c7122becf607141c34d72f35ad2b4128caafbab5ca4e240677d10a0149",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR14&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HJR-14-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HJR-14-2025 (LegiScan sponsor list): Proposes a constitutional amendment regarding the right to life.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-14-2025/MO-HJR-14-2025.introduced.txt",
+          "sha256": "60316ed40aa9578ef9ee6bd8d4b4c0a502d0d7195575e34e750e8172160c4266"
+        }
+      }
+    },
+    {
+      "id": "fe25c0fd3ac2f3644eb70126a484e073f4ac74fb672821f264a0b970795934cc",
+      "kind": "record",
+      "url": "https://mocatholic.org/wp-content/uploads/rpt26ProtectHumanLife-2.pdf",
+      "date": "2026-01",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "Missouri House bill HB1682 (2026) sponsored by Whaley, listed by a Catholic conference report.",
+      "note": "Missouri House bill HB1682 (2026) sponsored by Whaley, listed by a Catholic conference report. The page says: Original Bill: HB1682 Amended Bill: Sponsor: Rep. Burt Whaley (R) Description: Establishes the \"Missouri Prenatal Equal Protection Act\".",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c7c8c5174a11294ed5428f94a0a9413b99d2e4afb20210febb44d440075e7e1f",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1682&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1682-2026",
+      "act": "sponsor",
+      "note": "Main sponsor of MO-HB-1682-2026, Missouri Prenatal Equal Protection Act (HB 1682, 2026). What the bill does: It abolishes abortion by applying homicide law, with a defense only for procedures to avert the pregnant woman's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0afe3c603720b8946743be8a2514304bb4ca54ab0284c89fc3357b0e54cd5429",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1072&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1072-2025",
+      "act": "sponsor",
+      "note": "Signed on as a sponsor of MO-HB-1072-2025, Missouri Prenatal Equal Protection Act (HB 1072, 2025). What the bill does: It abolishes abortion by applying homicide law, with a defense only for procedures to avert the pregnant woman's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "efc96c04ce150e46a90277913f226786912e9800dcec26b40d65d7ba61ba4569",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1417&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1417-2025",
+      "act": "sponsor",
+      "note": "Main sponsor of MO-HB-1417-2025, Missouri Prenatal Equal Protection Act (HB 1417, 2025). What the bill does: It abolishes abortion by applying homicide law, with a defense only for procedures to avert the pregnant woman's death.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 2 (step 18)",
+        "fetched_at": "2026-12-25T03:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e6a1b6b46bcdd8373c54e3b89380cc72ef4e928ce91554d60753aea496c82942",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/bill/HCR48/2026",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-48-2026",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "LegiScan MO 2026 Regular Session HCR48: Burt Whaley is listed as a cosponsor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c630b1e876ec6fc2a0d05652ef3140a1d5c0692447691a82cbb5e357fbbf73ac",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB2465&year=2026&code=R&style=new",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2465-2026",
+      "act": "yea",
+      "motion": "House Third Read and Passed (H) - AYES: 149 NOES: 0 PRESENT: 0",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MO House, House Third Read and Passed (H) - AYES: 149 NOES: 0 PRESENT: 0, 2026-04-07: yea (tally 149–0).",
+      "subjects": [
+        "count a business with only one eligible worker as a small employer under the state's rules for small-business health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1a8901ec4e510c837785ebf16d64d3f99b9db79c4290f57a4295096bcc4cf3a4",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HCR50&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HCR-50-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 50 (2026): Rejects the Obergefell v. Hodges decision and calls upon the Supreme Court of the United States to reverse Obergefell v. Hodges",
+      "subjects": [
+        "a request to the U.S. Supreme Court to reverse its 2015 marriage ruling and to restore marriage as a union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -431,6 +686,95 @@
       "found": 1,
       "at": "2026-11-12T21:23:45.845Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Burt Whaley\" Missouri state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Burt Whaley\" Missouri state representative campaign website issues abortion life reproductive rights; \"Burt Whaley\" Missouri state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Burt Whaley\" Missouri state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Burt Whaley Representative Missouri 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 2 pages listed, 2 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:48:19.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Burt Whaley\" Missouri state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Burt Whaley\" Missouri state representative candidate questionnaire library book bans: finished",
+        "5 pages listed, 0 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/80573/race/34846/election/1501 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80573/race/11977/election/1110 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80573/race/27404/election/1415 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/80573/race/11977/election/1245 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Burt Whaley of Missouri house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Burt Whaley Missouri house of representatives official website issues health care\": finished",
+        "9 pages listed, 3 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:16:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

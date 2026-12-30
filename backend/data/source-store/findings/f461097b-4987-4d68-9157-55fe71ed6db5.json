@@ -1,0 +1,174 @@
+{
+  "politician_id": "f461097b-4987-4d68-9157-55fe71ed6db5",
+  "findings": [
+    {
+      "id": "7bc571c39c784f4e0b1f38dc73fda660c9e01c65a1794e11062ba8a764408ec8",
+      "kind": "own-words",
+      "url": "https://lookout.co/?p=219916",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "disenfranchise certain demographics",
+      "note": "Worries about the federal changes; no standard of their own",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Santa Cruz County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" supervisors OR sheriff Clark OR Rosell OR Tricia Webber",
+        "search: Santa Cruz County supervisors oppose SAVE America Act voter ID Manu Koenig OR Felipe Hernandez OR Justin Cummings OR Kimberly De Serpa",
+        "https://pajaronian.com/supervisors-oppose-federal-election-and-voter-id-laws/",
+        "https://pajaronian.com/?p=1405315",
+        "https://lookout.co/?p=219916",
+        "https://kioncentralcoast.com/?p=1176777",
+        "https://www.santacruzcountyca.gov/Portals/0/County/GrandJury/GJ2026_final/Election Integrity.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tricia Webber\" Santa Cruz County California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tricia Webber\" Santa Cruz County California guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tricia Webber\" Santa Cruz County County Clerk California campaign website issues abortion life reproductive rights; \"Tricia Webber\" Santa Cruz County County Clerk California candidate questionnaire voter guide answers abortion exceptions weeks; \"Tricia Webber\" Santa Cruz County County Clerk California abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 8 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Tricia Webber County Clerk Santa Cruz County California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 6 pages listed, 6 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:17:42.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 9 pages listed, 8 opened and read, 1 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T03:04:42Z",
+      "by": "border-security more searches, trial of 150 (step 25)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tricia Webber\" Santa Cruz County California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Tricia Webber Santa Cruz County California County Clerk campaign website issues abortion; Tricia Webber Santa Cruz County California candidate questionnaire forum abortion Roe v. Wade; What has County Clerk Tricia Webber of Santa Cruz County California said about abortion?); 15 pages listed or crawled, 11 opened, 0 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T17:38:00Z",
+      "by": "abortion Stage 5 step 38 (test: what a fresh search still finds)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tricia Webber\" Santa Cruz County California candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Tricia Webber Santa Cruz County California county clerk candidate questionnaire health care insurance\": finished",
+        "17 pages listed, 12 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:45:36Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -24,7 +24,7 @@ const draft = (n: number, texts = ['Voted for a bill on risk orders.', 'Voted fo
   sentences: [...(texts.length > 1 ? [{ text: 'They have voted for risk orders.', lead: true }] : []), ...texts.map((text, i) => ({ text, cites: cites[i] }))],
 });
 
-function world(draftFiles: Record<string, unknown>) {
+function world(draftFiles: Record<string, unknown>, findings: Finding[] = [finding(1), finding(2)]) {
   const dir = mkdtempSync(join(tmpdir(), 'summary-assemble-'));
   const stage5 = join(dir, 'stage5'); const store = join(dir, 'store');
   const batchDir = join(stage5, 'summaries', 'b1');
@@ -36,7 +36,7 @@ function world(draftFiles: Record<string, unknown>) {
       politician_id: pid(n), topic_key: TOPIC, season: 3, season_id: 's', revision_id: 'r', outcome: 'seated', value: 3,
       reasoning: 'x', tags: [], finding_ids: [fid(1)], codebook: '0.6', coded_by: 'c', coded_at: '2026-10-31T00:00:00Z',
     }));
-    writeFileSync(join(store, 'findings', `${pid(n)}.json`), JSON.stringify({ politician_id: pid(n), findings: [finding(1), finding(2)], searches: [] }));
+    writeFileSync(join(store, 'findings', `${pid(n)}.json`), JSON.stringify({ politician_id: pid(n), findings, searches: [] }));
     return { politician_id: pid(n), name: `Person ${n}`, outcome: 'seated', value: 3, finding_ids: [fid(1), fid(2)], left_out: 0 };
   });
   writeFileSync(join(batchDir, 'people.json'), JSON.stringify(people));
@@ -47,6 +47,29 @@ function world(draftFiles: Record<string, unknown>) {
 const lines = (p: string) => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
 
 describe('assemble', () => {
+  it('names a summary whose every source is a bare site address before the checks run (abortion step 14, 2026-12-24)', () => {
+    const bare = { ...finding(1), url: 'https://www.example.gov/' } as Finding;
+    const w = world({ '1.json': [draft(1, ['Voted for a bill on risk orders.'], [[fid(1)]]), draft(2)] }, [bare, finding(2)]);
+    expect(w.run()).toMatchObject({ toCheck: 2, bareOnly: [pid(1)] });
+  });
+
+  it('names a seat whose every source is a plain Ballotpedia page before the checks run (2026-12-27)', () => {
+    const plain = { ...finding(1), url: 'https://ballotpedia.org/Person_One' } as Finding;
+    const w = world({ '1.json': [draft(1, ['Voted for a bill on risk orders.'], [[fid(1)]]), draft(2)] }, [plain, finding(2)]);
+    expect(w.run()).toMatchObject({ toCheck: 2, bareOnly: [], ballotpediaOnly: [pid(1)] });
+  });
+
+  it('refuses he, she, his or her in the words we write, and leaves a quotation alone (360 saved summaries, 2026-12-23)', () => {
+    for (const text of ['She voted for a bill on risk orders.', 'Voted for a bill on risk orders in his first term.']) {
+      const w = world({ '1.json': [draft(1, [text], [[fid(1)]])] });
+      expect(w.run()).toMatchObject({ lintedOut: 1, toCheck: 0 });
+      expect(lines(join(w.batchDir, 'lint-refused.jsonl'))[0].problems.join(' ')).toMatch(/pronoun/);
+    }
+    const quoted = world({ '1.json': [draft(1, ['Voted for a bill on risk orders, and said "he can wait" and “she can too”.'], [[fid(1)]])] });
+    quoted.run();
+    expect(lines(join(quoted.batchDir, 'lint-refused.jsonl'))).toEqual([]);
+  });
+
   it('refuses a bill described with no stored text, and accepts it once the bill has a reading (Ruling 8)', () => {
     const d = draft(1, ['Voted for a bill to ban bump stocks.'], [[fid(1)]]);
     const w = world({ '1.json': [d] });
@@ -158,7 +181,7 @@ describe('assemble', () => {
     expect(lines(join(batchDir, 'lint-refused.jsonl')).some((x) => x.politician_id === pid(1))).toBe(false);
   });
 
-  it('allows one rewrite per person; a second is refused and the first rewrite is kept', () => {
+  it('refuses a second rewrite with no reason and keeps the first; accepts it once a reason is written', () => {
     const { batchDir, run } = world({
       '1.json': [draft(1)],
       'rewrite-1.json': draft(1, ['Voted for a bill on risk orders.'], [[fid(1)]]),
@@ -170,5 +193,16 @@ describe('assemble', () => {
     expect(row.text).toContain('risk orders');
     const refused = lines(join(batchDir, 'lint-refused.jsonl'));
     expect(refused.find((x) => x.file === 'rewrite-2.json').problems.join(' ')).toMatch(/more than one rewrite/);
+
+    // A blank reason, or a reason for another person, is not a reason.
+    const reasons = join(batchDir, 'drafts', 'rewrite-reasons.jsonl');
+    const line = (n: number, reason: string) => JSON.stringify({ file: 'rewrite-2.json', politician_id: pid(n), reason });
+    writeFileSync(reasons, `${line(1, '  ')}\n${line(2, 'other person')}\nnot json\n`);
+    run();
+    expect(lines(join(batchDir, 'summaries.jsonl'))[0].text).toContain('risk orders');
+
+    writeFileSync(reasons, `${line(1, 'the script misread the surname')}\n`);
+    run();
+    expect(lines(join(batchDir, 'summaries.jsonl'))[0].text).toContain('second bill');
   });
 });

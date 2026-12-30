@@ -1,0 +1,156 @@
+{
+  "politician_id": "85d25f61-b747-4f37-b906-158fe9cd8ab5",
+  "findings": [
+    {
+      "id": "d491fde38e52b2cfc7fe321cb5d0a0ed9c97eb04ccbf481fd2dd821f5c8341a8",
+      "kind": "own-words",
+      "url": "https://www.ichooselife.org/Data/FinalVotersGuide-2.pdf?Revision=LPV&Timestamp=Gq6VbJ",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Allen Fort Wayne City Common Council, At Large Marty Bender Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y Y B Y",
+      "note": "Own answers as a candidate for city council in 2023 to the printed survey of an advocacy group. The table prints one answer for each of 20 questions, in order; the nineteenth answer is B. Question 19: \"Under what circumstances do you believe abortion should be legal? (Treatment for a mother's life threatening illness that unintentionally results in the death of the baby is not considered an abortion.) Mark all that apply. [...] A. Abortion should never be legal. B. Rape and/or incest. C. If the child is determined to have a mental or physical disability or for sex selection. D. Abortion should be legal in all cases.\" The row was read on the page image.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
+        "fetched_at": "2026-12-27T19:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Fort Wayne Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council OR mayor Tucker"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Martin Bender\" Fort Wayne Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Martin Bender\" Fort Wayne Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Martin Bender\" Fort Wayne Council Member Indiana campaign website issues abortion life reproductive rights; \"Martin Bender\" Fort Wayne Council Member Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Martin Bender\" Fort Wayne Council Member Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 3 pages listed, 1 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Martin Bender Council Member At Large City of Fort Wayne Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 3 pages listed, 1 opened, 2 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:49:37.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters), and pages saved earlier for any topic: finished; 1 pages listed, 0 opened and read, 1 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-27T02:55:51Z",
+      "by": "gun-policy Stage 5, three searches a person, local officials in large places (step 63)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Martin Bender\" Fort Wayne Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Martin Bender\" Fort Wayne Indiana candidate questionnaire library book bans: finished",
+        "1 pages listed, 0 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Martin Bender Fort Wayne Indiana city council candidate questionnaire health care insurance\": finished",
+        "14 pages listed, 9 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:36:22Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

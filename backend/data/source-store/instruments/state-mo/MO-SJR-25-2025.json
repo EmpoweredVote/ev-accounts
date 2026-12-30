@@ -1,0 +1,40 @@
+{
+  "id": "MO-SJR-25-2025",
+  "scope": "state:mo",
+  "title": "Establishes provisions relating to reproductive health care",
+  "urls": [
+    "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=445",
+    "https://www.senate.mo.gov/25info/pdf-bill/intro/SJR25.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "FIRST REGULAR SESSION SENATE JOINT RESOLUTION NO. 25 103RD GENERAL ASSEMBLY 1010S.02I KRISTINA MARTIN, Secretary JOINT RESOLUTION Submitting to the qualified voters of Missouri, an amendment to article I of the Constitution of Missouri, by adding thereto one new section relating to reproductive health care. Be it resolved by the Senate, the House of Representatives concurring therein: That at the next general election to be held in the state of Missouri, on Tuesday next following the first Monday in November, 2026, or at a special election to be called by the governor for that purpose, there is hereby submitted to the qualified voters of this state, for adoption or rejection, the following amendment to article I of the Constitution of the state of Missouri: Section A. Article I, Constitution of Missouri, is amended by adding thereto one new section, to be known as section 36(a), to read as follows: Section 36(a). 1. Notwithstanding any provision of section 36 of article I of this Constitution to the contrary, no gender transition procedure shall be performed upon a child under eighteen years of age. 2. Notwithstanding any provision of section 36 of article I of this Constitution to the contrary, no abortion shall be performed or induced upon a woman, except in cases of medical emergency or rape. 3. The general assembly shall have the authority to enact laws to carry out the provisions of this section. ",
+  "sponsors": [
+    {
+      "name": "Mary Coleman",
+      "politician_id": "b02d011d-b872-4b4a-9aa7-8d3aed85a203",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "other subjects in the same bill (step 2 reading)"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-25-2025/MO-SJR-25-2025.introduced.txt",
+      "sha256": "45c9a80ab28d937af532a150be80413facd4846c66d5b76db7c61803b55c9043"
+    }
+  }
+}

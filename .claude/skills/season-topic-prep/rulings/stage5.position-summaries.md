@@ -24,6 +24,10 @@ ruled:
 - **Ruling 2, no direction marker, no compass effect:** no label, badge or half-filled spoke shows a direction; the
   summary's words carry it: "We haven't built a way to show a direction and I don't think we want to right now."
   A person with no rung keeps an empty spoke, and a summary never counts in a voter's match.
+  - **Amended 2026-12-22 (Chris Andrews):** a blank with evidence says "what evidence we have and that it fits no rung
+    or is a direction only or something like that and give a brief explanation and sources". So a `doesnt-fit` summary
+    ends with one plain sentence on why the evidence does not place the person. A blank with no evidence only says we
+    looked. Before this the writer was told not to explain a missing position.
 - **Ruling 3, a second opinion until the runner retires it:** no blind check and no human review ("No time to do a
   blind check"). Instead every summary the Claude check passes is also checked by one GPT and one Gemini model
   through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
@@ -118,4 +122,19 @@ ruled:
   that fix".
 - **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
   passed summaries were refused for having no context row.
-
+- **Ruling 10, more than one rewrite, with a good reason:** "we can have more than one rewrite, we just need a good
+  reason for it". A second or later rewrite is allowed when the reason is written down: what was wrong, and what
+  changed. A new try with no change of cause is not a reason. Both checks still run on the new text, and the bar
+  does not move. Before this a person had one rewrite.
+- **Date and source:** 2026-12-22, Chris Andrews, in conversation, after ranked-choice batch `rcv-bills-01`, where a
+  script read the "V" in "Sam C. Mims, V" as the surname and a near-unanimous reason was given to the one No voter.
+- **Ruling 11, a placed person's summary names the evidence for another rung:** 2026-12-23, Chris Andrews, approving
+  three governors on the asylum topic: "make sure we indicate the evidence that might push them to another rung (like
+  DeSantis) as part of the summary." So a seated person's summary names the act or statement that could point to
+  another position, on either side, with its citation, and says in the same sentence why it weighed less. No rung is
+  named. It replaces "nothing may point to the other side" (rule 3 of the writer and checker templates). A mention
+  with no reason, or with a reason the findings do not show, still fails; the opening line stays true of the whole
+  record; a seated record is not called mixed. Tested 2026-12-23 on 14 summaries, two checks each: the one good
+  summary passed, and all five bad ones about direction failed (no reason, a false reason, a one-sided opening line,
+  a seated record called mixed, a flipped side). A later opposite vote named in the same sentence was accepted as the
+  reason, which is right.

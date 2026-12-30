@@ -1,0 +1,421 @@
+{
+  "politician_id": "6cd02c2b-6bca-4b74-9703-0917872bf3f7",
+  "findings": [
+    {
+      "id": "a0785bb81c624c7a80f9aed3ce8851a74ac7190fc9f45dc2fe272298c51b46ff",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb7",
+      "date": "2017-03-09",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-7-2017",
+      "act": "yea",
+      "motion": "floor vote, WI Assembly: read a third time and concurred in",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "As a member of the Wisconsin Assembly: yea on WI-SB-7-2017, 2017-03-09. SB 7: expiration dates of renewed licenses to carry a concealed weapon. Cast in a state legislature before the present local office; tally 92–7; census gate: near-unanimous (an earlier office counts, codebook 0.7).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7cab8ab7f3f2b761ed6098d3fc9a5d3fd9d4496b3b189820ebcc606cc0d373fd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab217",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-217-2014",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2013-06-13: nay (tally 58–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c931f1a22b27e7ac75a56b45ffb23968e0ee76bb560990d1890291cfe6f460ee",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb206",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-206-2014",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2013-06-13: nay (tally 56–39); census gate: none.",
+      "subjects": [
+        "admitting privileges and mandatory ultrasound"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4529621d9e3e02be029a5d0d963b6c4388d289bec9c27ac2bf1685284195e58a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab214",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-214-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-214-2017 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that requires taking water from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T04:11:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-AB-214-2017.introduced.txt",
+          "sha256": "0879f232e2d9f5ccd8a54e3810cba2b4fa7dc3783e407e556bee3d112430920a"
+        }
+      }
+    },
+    {
+      "id": "bab79d5929e402a330766c8349044c30c395c0d25c7140f55e8dd3a952bf0136",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/asm/bill/ab323",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-323-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-323-2015 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that needs water withdrawn from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T04:11:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-AB-323-2015.introduced.txt",
+          "sha256": "bb81d07c94491684cfafff996fe23b85525e06989075ef37126c6d4ece5e2dcc"
+        }
+      }
+    },
+    {
+      "id": "99f1a0e87c666dca171ea81c87b91d1d86f37b4cb637d3321155e97c3b3c0d19",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab778",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-778-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-778-2013 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that requires taking water from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-22T20:16:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/WI-AB-778-2013.introduced.txt",
+          "sha256": "ea1b6a061128321b31166d8e837f6129edd7c7e11285e1163e24125bc2ff6347"
+        }
+      }
+    },
+    {
+      "id": "b084cb8b11b29362e6920b8ef26389321f468fb7807790b6505f56139d0a3b87",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb152",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-152-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-152-2017 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that needs water taken from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T04:12:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-SB-152-2017.introduced.txt",
+          "sha256": "e9daf0f32e08a2ad02c2899aaab1ecfabd57e737fdf7823ac541012ca5c5de80"
+        }
+      }
+    },
+    {
+      "id": "a995942b619d9bcb259b329922872caaf4c067bbfd42dd74664f785da7718367",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/asm/bill/ab101",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-101-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 101 (2015): Premium and cost-sharing assistance for health plans through the Medical Assistance program. (FE)",
+      "subjects": [
+        "use the state Medicaid program to help some adults earning up to 133 percent of the poverty level buy private marketplace health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42b16bd7eea6a1ba2de713a3007c22716dd4b0632014726a039556f75aae0130",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab363",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-363-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 363 (2017): Prohibiting preexisting condition exclusion and setting rates or cost sharing based on preexisting conditions. (FE)",
+      "subjects": [
+        "bar group health plans from excluding preexisting conditions, and bar health insurers from setting premiums or cost sharing based on those c"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T18:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d378fcb40d7383bd078b802bc1f3c65eab52b83bafd2ec7ca455d69ff49393c6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb554",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-554-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 554 (2014): Requiring a private school participating in a parental choice program to employ certain special education staff and to comply with certain provisions of the Ame",
+      "subjects": [
+        "require private schools that take vouchers and enroll children with disabilities to employ licensed special education staff"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46a72cbb984361795185518dbfbd653f346ac1c24e7b7302c4a4cf931fab0b2e",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: nay (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "debbb3178d0bd0269bcef58c5ea2c486c45663e892d9b715b2f896cc3e99db65",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb327",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-327-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 327 (2017): Relating to: marriage between persons of the same sex and extending parentage rights to married couples of the same sex. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law and to extend parental rights to married same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0133109019220ff784ed0ccfc40340945be2afd186712a97e9481186e4db2218",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab417",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-417-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 417 (2017): Relating to: marriage between persons of the same sex and extending parentage rights to married couples of the same sex. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law and to extend parental rights to married same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Racine Wisconsin \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council OR mayor Cory Mason",
+        "https://www.wpr.org/politics/wisconsins-voter-id-law-would-be-enshrined-state-constitution-under-gop-proposal"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cory Mason\" Racine Wisconsin asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Cory Mason\" Racine Wisconsin guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Cory Mason\" Racine Wisconsin abortion position ban exceptions weeks candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Cory Mason City of Racine Wisconsin 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 0 pages listed, 0 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-23T23:43:32.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Cory Mason\" Racine Wisconsin oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Cory Mason\" Racine Wisconsin candidate questionnaire library book bans: finished",
+        "8 pages listed, 0 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    }
+  ]
+}

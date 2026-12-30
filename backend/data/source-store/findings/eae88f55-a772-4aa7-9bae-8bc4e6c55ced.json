@@ -1036,6 +1036,50 @@
           "sha256": "c06a46720d1b166dceaa0ef272ed74e5f4a8f5c4f1148b046a8eff645bdb1f21"
         }
       }
+    },
+    {
+      "id": "0e8e0c4b40a8a073b1b635a07a6517ae89382cc204acc14928450f8b747c6ff0",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1298526",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "House - House concurred in Senate amendments",
+      "note": "IN House, LegiScan IN 2023 Regular Session HB1334, roll call 1298526 (House, 2023-04-11, \"House - House concurred in Senate amendments\"): Dale DeVon voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dd24fccc002b36afc2d65c87dae7c3bd375efa342aea2eb53b33a0ff3fe26621",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1258600",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "note": "IN House, LegiScan IN 2023 Regular Session HB1334, roll call 1258600 (House, 2023-02-22, \"House - Third reading\"): Dale DeVon voted Yea.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 13",
+        "fetched_at": "2026-12-24T17:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

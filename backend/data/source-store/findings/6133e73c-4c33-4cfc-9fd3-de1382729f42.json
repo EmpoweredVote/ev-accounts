@@ -187,9 +187,9 @@
       }
     },
     {
-      "id": "fc5db24ed7606ca3331032250313d6868d6b7d43770da5d6876688b5e26be0fb",
+      "id": "06a0401ff36aed8e94d40e717996dd643754c37c6f31540ea475b8578f49be9a",
       "kind": "record",
-      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135 (403 via WebFetch and curl)",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
       "date": "2015-05-22",
       "date_precision": "day",
       "instrument_id": "CA-AB-1135-2016",
@@ -4292,7 +4292,1552 @@
           "sha256": "01b3be6577a45d935cf52d314b55461e6c597e8523580bb261f4148be287a9f3"
         }
       }
+    },
+    {
+      "id": "341dc09e4fdaabad2273d27a7cb7eec4e6626aafc5f64911a06baa9d307bb5e8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "AB 1472 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 1472 LIMÓN Assembly Third Reading, 2017-05-15: yea (tally 74–4); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "04b70bba40f4fd1944506f5b000ae9c79fdbfc18cad0beb36ae451d70fa51092",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1775",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1775-2017",
+      "act": "yea",
+      "motion": "AB 1775 MURATSUCHI Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1775 MURATSUCHI Concurrence in Senate Amendments, 2018-08-29: yea (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1775-2017.chaptered.txt",
+          "sha256": "1fb79c73eabf3ac70f8fa31abe846a2642586f6e904638d684ae625e93507253"
+        }
+      }
+    },
+    {
+      "id": "9839f041207d02d8bf51832cd1de433fa350098d744ac38a5624c3e8bc696dff",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2018-02-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "yea",
+      "motion": "AJR 29 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AJR 29 LIMÓN Assembly Third Reading, 2018-02-08: yea (tally 56–9); census gate: none.",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "0ff123de65ab18082153fff87ec887e24d409a1f8b7323f0bf8e73536de53d97",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB834",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-834-2017",
+      "act": "yea",
+      "motion": "SB 834 Jackson Senate Third Reading By MURATSUCHI",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 834 Jackson Senate Third Reading By MURATSUCHI, 2018-08-27: yea (tally 45–25); census gate: none.",
+      "subjects": [
+        "bars new state leases for oil and gas infrastructure in state waters serving new federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-834-2017.chaptered.txt",
+          "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
+        }
+      }
+    },
+    {
+      "id": "80b8ac5645fba5f94ec1b70b124f162244cc79be994a49a48fdc592c1b70a885",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1440",
+      "date": "2019-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1440-2019",
+      "act": "yea",
+      "motion": "AB 1440 Levine Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 1440 Levine Assembly Third Reading, 2019-05-30: yea (tally 48–21); census gate: none.",
+      "subjects": [
+        "replaces the regulator's duty to encourage oil and gas development with a duty of wise oversight"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1440-2019.enrolled.txt",
+          "sha256": "8032a3799e9d518ba6d7e1bd37f4443f066f16f7403a375867ef38d589c087d5"
+        }
+      }
+    },
+    {
+      "id": "df09ff9726331ca70bb81f8cb90159bfbf8bbe315dab6ea3ed13f6c74ab11b84",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2257",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2257-2021",
+      "act": "yea",
+      "motion": "AB 2257 Boerner Horvath Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 2257 Boerner Horvath Concurrence in Senate Amendments, 2022-08-25: yea (tally 56–14); census gate: none.",
+      "subjects": [
+        "Orders a cost study of voluntarily giving up producing offshore leases, with recommendations to advance the end of offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2257-2021.chaptered.txt",
+          "sha256": "e4860f0d4084ae011fda1b24816afab6f49674f63da48b85e62799ca04872b89"
+        }
+      }
+    },
+    {
+      "id": "cd535f9437d89c37f2176a77d9a7bb129b20056e348307ad2520415fd00a826e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1137",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1137-2021",
+      "act": "yea",
+      "motion": "SB 1137 Gonzalez Senate Third Reading By BRYAN",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1137 Gonzalez Senate Third Reading By BRYAN, 2022-08-30: yea (tally 46–24); census gate: none.",
+      "subjects": [
+        "bars most new well approvals within health protection zones around homes and other sensitive sites"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1137-2021.chaptered.txt",
+          "sha256": "2f20f5484df732f64d403e578c51aa32cc6b4addaf5438d0597f62e66db701ec"
+        }
+      }
+    },
+    {
+      "id": "0efaf96b94e81ce1be5a039a4a7d8e57ff419917e48ce6e10de7661376c70701",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1314",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1314-2021",
+      "act": "yea",
+      "motion": "SB 1314 Limón Senate Third Reading By Cristina Garcia",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SB 1314 Limón Senate Third Reading By Cristina Garcia, 2022-08-30: yea (tally 47–23); census gate: none.",
+      "subjects": [
+        "Bans injecting carbon dioxide from capture projects into wells to recover more oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-1314-2021.chaptered.txt",
+          "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
+        }
+      }
+    },
+    {
+      "id": "c19c7bb87a3652aa9d544d5df871b96c66909d4017a76bcef570853c92f9c58c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "yea",
+      "motion": "AB 218 Budget Assembly Third Reading By TING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 218 Budget Assembly Third Reading By TING, 2023-03-23: yea (tally 60–14); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "b7a7b7ee96affe43640dce78a45f6a75af1b0a6230936f93457e66c7309d0437",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2024-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "yea",
+      "motion": "AB 218 BUDGET Concurrence in Senate Amendments By GABRIEL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 218 BUDGET Concurrence in Senate Amendments By GABRIEL, 2024-08-31: yea (tally 58–17); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "18eb09d2671a06d2bdbc3cac490e0d0afb57d9a5eb55492da243e97e8fc242fb",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB704",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-704-2023",
+      "act": "yea",
+      "motion": "SB 704 Min Senate Third Reading By Pellerin",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, SB 704 Min Senate Third Reading By Pellerin, 2023-09-11: yea (tally 68–5); census gate: near-unanimous.",
+      "subjects": [
+        "ends special coastal permit treatment for new or expanded oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-704-2023.chaptered.txt",
+          "sha256": "1649390fc5cc8b6467ddcd0d03fe36695027d892062c8077bce8b6fdbcbd0d65"
+        }
+      }
+    },
+    {
+      "id": "4ae3785d02ec3110c261b30fe48e4a65d697e3b0dbc1cd37e66fd2d57e0c0b75",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2711",
+      "date": "2026-05-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2711-2025",
+      "act": "yea",
+      "motion": "AB 2711 Ellis Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 2711 Ellis Assembly Third Reading, 2026-05-28: yea (tally 47–4); census gate: near-unanimous.",
+      "subjects": [
+        "Sets deadlines for completeness checks and decisions on drilling notices, with approval by default if the state misses the decision deadline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-2711-2025.amended-senate.txt",
+          "sha256": "2391cb042bd8ae3fb51720373973407a263e57a57365fc77d3a116cd2e34f61e"
+        }
+      }
+    },
+    {
+      "id": "69f79b22b272513b7c17ef84932102b6a898202b3236418c9ff7abc8de50b70a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "yea",
+      "motion": "SB 237 Grayson Senate Third Reading By WILSON",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, SB 237 Grayson Senate Third Reading By WILSON, 2025-09-13: yea (tally 66–4); census gate: near-unanimous.",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "ef5b1371ce99743f00d7d22fe5a44b6cdf7f09968049b30e1f059cca7e9a88de",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "yea",
+      "motion": "SJR 12 Laird Senate Third Reading By Hart",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SJR 12 Laird Senate Third Reading By Hart, 2026-08-03: yea (tally 56–13); census gate: none.",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
+    },
+    {
+      "id": "e24703475eace17ca705d42b5877008b78a66fdc7e4a4ada9fdc82a4f094ecf9",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AJR29",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-AJR-29-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-AJR-29-2017 (LegiScan sponsor list): Oil and gas: offshore drilling: operations: leases..",
+      "subjects": [
+        "Supports keeping the federal ban on new drilling in federal waters off California",
+        "Urges the Interior Secretary to take California out of the proposed offshore leasing plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AJR-29-2017.chaptered.txt",
+          "sha256": "5bfd80970d1b1cc4b9874936b8fb0011e41eeaa16ca7d5b12207160d16f9e943"
+        }
+      }
+    },
+    {
+      "id": "e339271ae33c7b05c27defcfd93b40ac5c41a19d3007e1fcd5fd414d45b2f0d3",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SJR-12-2025 (LegiScan sponsor list): Proposed 2026–2031 National Outer Continental Shelf Oil and Gas Leasing Program: opposition..",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
+    },
+    {
+      "id": "44e0c65e58552f312face15e27ba259b5781cec05ac2704d7f655fc5e7519862",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "yea",
+      "motion": "AB 1973 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 1973 Aguiar-Curry Assembly Third Reading, 2026-05-18: yea (tally 53–16); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f62503e124072a0d2d375187f4df2f44a7cfa8117b7c459bcaac97b4392ddd83",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "yea",
+      "motion": "SB 245 Gonzalez Senate Third Reading By Akilah Weber",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 245 Gonzalez Senate Third Reading By Akilah Weber, 2022-03-17: yea (tally 52–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35aae9983d658b20f04fc75774370426af3f3d947c68576f9d00c9b0f6480d6d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB54",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-54-2025",
+      "act": "yea",
+      "motion": "AB 54 Krell Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 54 Krell Assembly Third Reading, 2025-05-12: yea (tally 61–10); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "031c6ba3109156f7adf764cc99146130886ed4173e16174f4e3425da2b59baaf",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-08-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "SB 320 Leyva Senate Third Reading By CARRILLO",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 320 Leyva Senate Third Reading By CARRILLO, 2018-08-29: yea (tally 52–25); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bfc4a4d8e28376257e22958f87e692514d4b438700aac7b61fd48a76f8abd006",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202120220SCA10",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "yea",
+      "motion": "SCA 10 Atkins Senate Third Reading By RENDON",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SCA 10 Atkins Senate Third Reading By RENDON, 2022-06-27: yea (tally 58–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b870fc3669277ff5385f82c2a63240c23ab6b90adc201c110d1c5fa3de93e4c2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB260",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-260-2025",
+      "act": "yea",
+      "motion": "AB 260 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 260 Aguiar-Curry Assembly Third Reading, 2025-05-19: yea (tally 61–11); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a16762f0100f93a4c765677b3a52aff2f54ed3ee7d76eff34eef82bb0dc819d2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "yea",
+      "motion": "AB 2540 Stefani Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 2540 Stefani Assembly Third Reading, 2026-05-26: yea (tally 60–18); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0754fba26a36ee79ae1be4dcc05f8697a70d74eb032923237116ac7fb033d305",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/AB1116/id/1584402",
+      "date": "2025-06-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1116-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (60-18).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "18b8841ff37f5ef472e814cc27e3b385885eea95fcf68512df396e76dc384ea8",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1174/id/1465843",
+      "date": "2024-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1174-2024",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (57-16).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8292198ac7c750a5dadfd1c04670a77c95af08d1b0e13d64bd7d27a46fca85f6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202320240AB888",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "California Assembly Bill 888 (2023), a bill to let people who have applied for asylum and may work in the country get state college grants",
+      "note": "ACT: voted Yes in the Assembly on California Assembly Bill 888 (2023), passed 77 to 0. The text (https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240AB888): \"also provide eligibility to a noncitizen who has filed a designated application for asylum and has a valid employment authorization document and social security number\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state bills on asylum and the border (step 35)",
+        "fetched_at": "2026-12-27T15:43:05Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "011c4dce0b9c914b579dfeff58e03924ca72f1db2e69951b47b88cf10be7f944",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1288/id/560198",
+      "date": "2016-08-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1288 (2016), California: Assembly third reading",
+      "note": "Passed the Assembly 48 to 26. The bill would let cities, counties and school bodies adopt ranked-choice voting with the approval of their voters. The bill says: \"A municipal legislative body may submit to the registered voters an ordinance providing for the election of an officer of the city by ranked choice voting.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee3047708eb31977b87a3c6c73c48a2997ed7fabe5a9f947a1f06ebb379abecd",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB212/id/892925",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 212 (2019), California: Assembly third reading",
+      "note": "Passed the Assembly 56 to 18. The bill would let cities, counties and school bodies adopt ranked-choice voting with the approval of their voters. The bill says: \"A municipal legislative body may submit to the registered voters an ordinance providing for the election of an officer of the city by ranked choice voting.\"",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T06:27:34.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "958488ea122d65ae6b48c1ea82db8f62bfc58feaefcb77de07200aa7bf217703",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1085",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 1085 (2023), California: Assembly third reading",
+      "note": "Passed 63 to 12. The bill has the state health program cover help finding and keeping housing for people who are homeless or at risk of it.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1c5e327a10f743029111e6ea2ddd59d3730bb51777cf9f6963f7f9c9cfee470f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2162",
+      "date": "2018-05-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 2162 (2018), California: Assembly third reading",
+      "note": "Passed 52 to 22. The bill makes cities and counties approve supportive housing faster where apartment buildings are allowed.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2ceb7b13039cb377e1ce3a0697f0236148ea4789b7e896390f6d2c32b4f20e3",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2817",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 2817 (2022), California: Assembly third reading",
+      "note": "Passed 57 to 12. The bill creates a state program that pays part of the rent so that homeless people can get housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51375faa2d59de6d45a241a78212e558e497c6a14527a119bb4191e2cbcfbd9c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB816",
+      "date": "2021-05-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 816 (2021), California: Assembly third reading",
+      "note": "Passed 55 to 15. The bill puts projects for homeless people first in line for a federal fund that pays for low-cost rental housing.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7085137d4a95ad50f8c94bc00dc603cc229adc76bb59c0758ea885b5c7dd4385",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB74",
+      "date": "2017-06-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 74 (2017), California: Assembly third reading",
+      "note": "Passed 61 to 16. The bill creates a state grant program for housing for homeless people who use emergency care often.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3703887f585d8b47d330103efa9b59b1d488ebc25a9ebe8779c7f4ed3140627f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB2405",
+      "date": "2020-08-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 2405 (2020), California: Assembly concurrence",
+      "note": "Passed 64 to 8. The bill makes it state policy to place homeless people in permanent housing and offer them supportive services.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "694f544848cb41883e435ccdd8d2368ebee1060b5d088aeb2774a9eb51de42f1",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB2405",
+      "date": "2020",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Assembly Bill 2405 (2020), California",
+      "note": "Listed among the sponsors and cosponsors. The bill makes it state policy to place homeless people in permanent housing and offer them supportive services.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "238895b5a607512ba50f95ea9fb69ff1241bc05eec22d8505f1e83f02a3958fe",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AJR9",
+      "date": "2023",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Assembly Joint Resolution 9 (2023-24), California",
+      "note": "Listed among the sponsors and cosponsors. The resolution asks Congress to pass three housing bills, among them the Ending Homelessness Act of 2023. It passed the Assembly without a No vote.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "776e526a63a18297dfc97e080947c67c44b5a3a41afbe97251b9299e088f5618",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB3300",
+      "date": "2020",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Assembly Bill 3300 (2020), California",
+      "note": "Listed among the sponsors and cosponsors. The bill, the California Access to Housing and Services Act, sets up yearly state money for housing and services for homeless people. It passed the Assembly 62 to 2.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "87c6f7ebcb07d4923e511611f679ab982d7c1fc3b7d0f2a2b0a3eb8a8457d12a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2339",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 2339 (2022), California: Assembly third reading",
+      "note": "Passed 55 to 16. The bill makes cities and counties set aside suitable areas for emergency shelters in their housing plans.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c164aa131d6536ecaf04651431c42c5c614b6c674cf4bd8095a1b84ca61cf1a2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200SB1138",
+      "date": "2020-08-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1138 (2020), California: Assembly third reading",
+      "note": "Passed 56 to 14. The bill makes cities and counties set aside areas where year-round emergency shelters are allowed.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b208243918d269e1e05e1575981eb51e68057bba926ca645c284d35a9180cf8",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB891",
+      "date": "2019-05-24",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Assembly Bill 891 (2019), California: Assembly third reading",
+      "note": "Passed 55 to 17. The bill has larger cities and counties set up safe parking programs, where people can sleep in their vehicles.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f632382a9433e5faab2553e418bc19b1b2f29aa512f8aa3edc6fec7f75c84ab",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201520160SB1380",
+      "date": "2016-08-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate Bill 1380 (2016), California: Assembly third reading",
+      "note": "Passed 55 to 24. The bill makes state programs that pay for housing for homeless people follow Housing First, and sets up a state council. It calls Housing First a way of \"connecting homeless people to permanent housing as quickly as possible\".",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8e8aa7c0fe6cbfcb06aebf0d0b83382d23e7d684438114b83403cd00ff7f5d1f",
+      "kind": "own-words",
+      "url": "https://missoulacurrent.com/california-fund-homelessness/",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "We must commit to ongoing funding, not just one-time funding,",
+      "note": "Said as a member of the state assembly on Assembly Bill 1165 of the same person, which would require the legislature to pay for housing and homelessness every year.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.123Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "46571b55358ce8416911c5e1c22a3500de91c7cbef921f41d87b72d3cbb350f9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180SB910",
+      "date": "2018-08-16",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-910-2017",
+      "act": "yea",
+      "motion": "SB 910 Hernandez Senate Third Reading By WOOD",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 910 Hernandez Senate Third Reading By WOOD, 2018-08-16: yea (tally 51–21).",
+      "subjects": [
+        "ban insurers from selling short-term health insurance policies in the state"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82a8be7e328865b448fa36fa9e461dd29e8828ccbb7b9a604f13f26c6aadd9af",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB414",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-414-2019",
+      "act": "yea",
+      "motion": "AB 414 Bonta Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 414 Bonta Assembly Third Reading, 2019-05-29: yea (tally 55–18).",
+      "subjects": [
+        "require a yearly state tax agency report on the requirement to have health coverage, its penalty and state subsidies"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42444ffc013e1c79b39ae2c4ad822b7b3ef840dee7511442fff9a1bb38e5efee",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB414",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-414-2019",
+      "act": "yea",
+      "motion": "AB 414 Bonta Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CA House, AB 414 Bonta Concurrence in Senate Amendments, 2019-09-12: yea (tally 71–0).",
+      "subjects": [
+        "require a yearly state tax agency report on the requirement to have health coverage, its penalty and state subsidies"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2593e4b77364f73bf0cf6bf4c47238ee8c976db0c63ff44632a001ec69cda061",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB944",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-944-2021",
+      "act": "yea",
+      "motion": "SB 944 Pan Senate Third Reading By Wood Amendment Set #1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 944 Pan Senate Third Reading By Wood Amendment Set #1, 2022-08-22: yea (tally 59–14).",
+      "subjects": [
+        "have the state marketplace help lower its buyers' out-of-pocket costs, if extra federal premium help is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d8761a25c5a229ed5c1b56109ab6ef041c47f07d5fcd6bbf6397264c711e099f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB944",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-944-2021",
+      "act": "yea",
+      "motion": "SB 944 Pan Senate Third Reading By Wood",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 944 Pan Senate Third Reading By Wood, 2022-08-31: yea (tally 63–11).",
+      "subjects": [
+        "have the state marketplace help lower its buyers' out-of-pocket costs, if extra federal premium help is available"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e97c9b1b0d2d1b7adc0d12ce53c22e69b878ca51fbed065aa3a2cee19b0d85a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "yea",
+      "motion": "AB 2530 Wood Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2530 Wood Assembly Third Reading, 2022-05-23: yea (tally 53–15).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d6d245b52ca2c2efdc4e266d8b2e3d6aa8b288cd26a9601ce7766b272d071a5c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB2530",
+      "date": "2022-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2530-2021",
+      "act": "yea",
+      "motion": "AB 2530 Wood Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2530 Wood Concurrence in Senate Amendments, 2022-08-25: yea (tally 56–16).",
+      "subjects": [
+        "give extra premium and cost help on the state marketplace to people who lose job-based health coverage because of a strike, lockout or other"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2872d8fc288c263a8996bce6ac1a2f2f3ca0ccd678fe57cbf0079a5f52ee0622",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB644",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-644-2021",
+      "act": "yea",
+      "motion": "SB 644 Leyva Senate Third Reading By Luz Rivas Amendment Set #1",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, SB 644 Leyva Senate Third Reading By Luz Rivas Amendment Set #1, 2022-08-22: yea (tally 62–9).",
+      "subjects": [
+        "require the state health insurance marketplace to get information on people applying for unemployment, disability or family leave pay and te"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "64e8532e472d379819b08e7a8aeed19c0e69eb36179d07198558ad9c66f28074",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB644",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-644-2021",
+      "act": "yea",
+      "motion": "SB 644 Leyva Senate Third Reading By Luz Rivas",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CA House, SB 644 Leyva Senate Third Reading By Luz Rivas, 2022-08-31: yea (tally 68–7).",
+      "subjects": [
+        "require the state health insurance marketplace to get information on people applying for unemployment, disability or family leave pay and te"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c788447ff9124e8da2bab49a13970d2ef867e0fdef1268c62e5f4f7138c7b0e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB2435",
+      "date": "2024-04-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2435-2023",
+      "act": "yea",
+      "motion": "AB 2435 Maienschein Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2435 Maienschein Assembly Third Reading, 2024-04-22: yea (tally 53–13).",
+      "subjects": [
+        "extend until 2030 the state health insurance marketplace board's power to adopt rules through the emergency process"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca8ce5363d7f83125a28240ac2714422ce582117b5d34b7cae6295fbf4481a1e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB4",
+      "date": "2023-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-4-2023",
+      "act": "yea",
+      "motion": "AB 4 Arambula Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 4 Arambula Assembly Third Reading, 2023-05-25: yea (tally 64–9).",
+      "subjects": [
+        "create a program, if lawmakers fund it, that lets people barred from the state marketplace by immigration status enroll in health coverage"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7bf10a26d143b1692d62006c7454313268b97ae53f53859fd7f66cd96b9d596",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1929",
+      "date": "2026-05-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1929-2025",
+      "act": "yea",
+      "motion": "AB 1929 Ortega Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 1929 Ortega Assembly Third Reading, 2026-05-27: yea (tally 56–20).",
+      "subjects": [
+        "require nonprofit health plans sold on the state marketplace to disclose their major investments each year, to be posted publicly"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1bde06c31a4f5f56fb354b9ccc319713a95061d6f23eec1832e64c99a5a48263",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2565",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2565-2017",
+      "act": "yea",
+      "motion": "AB 2565 CHIU Assembly Third Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "CA House, AB 2565 CHIU Assembly Third Reading, 2018-05-30: yea (tally 59–15).",
+      "subjects": [
+        "require the state marketplace to help pay premiums for enrollees who qualify for federal premium tax credits, if the budget funds it"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Mike Gipson\" California Board of Equalization campaign website issues abortion life reproductive rights; \"Mike Gipson\" California Board of Equalization candidate questionnaire voter guide answers abortion exceptions weeks; \"Mike Gipson\" California Board of Equalization abortion interview OR debate OR statement ban weeks exceptions Roe viability); 22 pages listed, 18 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 35 pages listed, 21 opened and read, 14 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike Gipson\" California Board of Equalization oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mike Gipson\" California State Board of Equalization official campaign website issues priorities",
+        "search: \"Mike Gipson\" California State Board of Equalization candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Mike Gipson\" California State Board of Equalization \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.mikegipson.net/issues",
+        "https://gipson.asmdc.org/press-releases?page=0",
+        "https://gipson.asmdc.org/biography",
+        "https://gipson.asmdc.org/",
+        "https://a65.asmdc.org/",
+        "https://a65.asmdc.org/biography",
+        "https://a65.asmdc.org/?page=16",
+        "https://gipson.asmdc.org/?page=37",
+        "https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "https://vigarchive.sos.ca.gov/2026/primary/candidates/boe-candidate-statements.htm",
+        "https://laist.com/news/politics/voter-guides/2026-election-california-general-board-of-equalization-district-3",
+        "https://calmatters.org/california-voter-guide-2026/board-of-equalization/",
+        "https://ballotpedia.org/Mike_Gipson",
+        "https://www.fppc.ca.gov/siteassets/documents/enforcement_div/enf_letters/2026/july/no-action-closure-letter-re-fppc-no.-2026-00369-gipson-for-board-of-equalization-2026-and-mike-gipson.pdf",
+        "https://bluevoterguide.org/district/CA/California_Board_of_Equalization_District_3/43379/",
+        "https://gipson.asmdc.org/press-releases/20261222-speaker-rivas-california-has-lost-one-its-true-icons-passing-clint-eastwood",
+        "https://gipson.asmdc.org/press-releases/20261221-50-ways-speaker-rivas-and-assembly-democrats-delivered-californians-2026",
+        "https://gipson.asmdc.org/press-releases/20261216-bill-introduced-suspend-capital-gains-tax-longtime-homeowners",
+        "https://www.mikegipson.net/",
+        "https://www.mikegipson.net/about"
+      ],
+      "found": 0,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "state bills on asylum and the border: official texts, sponsor lists and roll calls"
+      ],
+      "found": 1,
+      "at": "2026-12-27T15:43:05Z",
+      "by": "border-security state bills on asylum and the border (step 35)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.861Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Mike Gipson\" California Board of Equalization candidate questionnaire library book bans: finished",
+        "6 pages listed, 3 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/48725/race/25622/election/1385 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, supporter and candidate lists, bill sessions on file; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T06:27:34.047Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.198Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 13,
+      "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.123Z",
+      "by": "source-collector"
+    }
+  ]
 }

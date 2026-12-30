@@ -385,6 +385,574 @@
           "sha256": "c82aca6905adcd127cdd348aeb836f78df29b15bd4beb177a62784466d0c8670"
         }
       }
+    },
+    {
+      "id": "8a5d9237975d1cf0b4ade4fbb4b75e64efbbcdf02b0ab4cb5c9fcc2fd70899e0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/923",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-923-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-15",
+      "note": "co sponsor of US-HR-923-2023 (cosponsor 2023-12-15): HR 923 (118th Congress): POWER Act of 2023.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-923-2023.introduced.txt",
+          "sha256": "5d92e3bad62ca6ee5b04d03e929e19d626f0165b4d23b4a5d02b1364416ea621"
+        }
+      }
+    },
+    {
+      "id": "7dbab40a87112005d9dbd55669e90fedac95ddf482e01b553a22c89d745a28bb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/526",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-526-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-526-2025 (cosponsor 2025-01-16): HR 526 (119th Congress): Declaration of Energy Independence Act.",
+      "subjects": [
+        "brings back noncompetitive leasing by requiring unsold land to be offered within 30 days",
+        "lowers onshore oil and gas royalty rates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-526-2025.introduced.txt",
+          "sha256": "2b722099e44b06c052b7c00cb16a1ca1f97a252cfaeea7f67cc00f73adbd4771"
+        }
+      }
+    },
+    {
+      "id": "fcf3b75b7e145c3cb4514fa25c4e5189b63c23799ea2fc74b08a39fdaf1f98da",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3049",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3049-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-19",
+      "note": "co sponsor of US-HR-3049-2023 (cosponsor 2023-12-19): HR 3049 (118th Congress): Utah School and Institutional Trust Lands Administration Exchange Act of 2023.",
+      "subjects": [
+        "Permanently withdraws land the United States acquires from Utah from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3049-2023.introduced.txt",
+          "sha256": "ad57d02e047c65f44222fdb9deccdeeebe2e39db29f08522f00bfd2bc22d6134"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ccb1d3a5a51f4528ac1e2a5f6d3663aa68f342657bef576cbb7cb5b1f14f799e",
+      "kind": "own-words",
+      "url": "https://maloy.house.gov/Issues/Issue/?IssueID=15136",
+      "date": "2024-01-01",
+      "date_precision": "year",
+      "passage": "I believe we need to reinstate the Remain in Mexico policy and continue constructing our border wall to protect our national security.",
+      "note": "Statement on her official issue page for border security and immigration. She supports bringing back the policy of making people wait in Mexico and continuing the border wall. The page carries no date; the year is an estimate from the wording about the prior administration.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.731Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d7399780de04d79e065c192c6313f74fabf77116331da0668459b0ea8fc849e9",
+          "sha256": "d7399780de04d79e065c192c6313f74fabf77116331da0668459b0ea8fc849e9"
+        }
+      }
+    },
+    {
+      "id": "70ad63d7b6f854ca08059c3346d802e597f5ad8cb6b8aecfe28f43cf4a089dfb",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50834017/rep-maloy-visits-us-mexico-border-touts-gop-measure-points-finger-at-biden-policy",
+      "date": "2024-01-03",
+      "date_precision": "day",
+      "passage": "The House already passed HR2. ... The Senate needs to take it up, and the administration needs to step up and address this crisis. We don't even need new laws to handle the border better — that's a policy decision,",
+      "note": "Quoted by KSL after a visit to Eagle Pass, Texas. She backs H.R. 2, which the news story says limits asylum eligibility and resumes wall building, and says the administration could act without new laws.",
+      "subjects": [
+        "asylum limits in H.R. 2",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.731Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/29f8bc72c906e94faf220fbd6731a82f9c654197ab60b27651c711c9de951743",
+          "sha256": "29f8bc72c906e94faf220fbd6731a82f9c654197ab60b27651c711c9de951743"
+        }
+      }
+    },
+    {
+      "id": "75eb468319cda6b7e6b1cbf52f1ceb8f2f42ed138d3403bbba91360b11504c2d",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51045219/celeste-maloy-calls-for-better-coordination-between-states-feds-on-border-enforcement",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "One of the things that I found really disturbing there in Arizona is that the federal government has left so much of this to the states and the counties when it's not their job,",
+      "note": "Quoted by KSL from her briefing to a Utah legislative subcommittee. She says border enforcement is a federal job and wants federal-state coordination. Nothing on asylum terms.",
+      "subjects": [
+        "border agents or enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.731Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/78d6f19e0e016fc0f996aa36dfd623f3c1889fbe211b3ee29d233e3045bafc2e",
+          "sha256": "78d6f19e0e016fc0f996aa36dfd623f3c1889fbe211b3ee29d233e3045bafc2e"
+        }
+      }
+    },
+    {
+      "id": "5a65b610c4b139d239cfa803c9823ab19a6811aa3bbf7b19987c55e259729325",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/",
+      "date": "2024-06-10",
+      "date_precision": "day",
+      "passage": "“I don’t think it’s the job of Congress to overturn what a state says their vote totals are.”[READ: Here’s Celeste Maloy and Utah GOP primary challenger Colby Jenkins views on wars in Ukraine and Israel]That stance echoes statements she made in an interview with The Salt Lake Tribune during last year’s special election.",
+      "note": "Said at a June 10, 2024 debate, reported by the Salt Lake Tribune. She said she would not challenge state-certified results. The same article reports that in a 2023 Tribune interview, asked who won in 2020, she answered 'Joe Biden' (reporter's account of her answer). Date is the article date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c929364c13db652d471ef58cf3f200bef585181258282c596bd89f46a576d9a0",
+          "sha256": "c929364c13db652d471ef58cf3f200bef585181258282c596bd89f46a576d9a0"
+        }
+      }
+    },
+    {
+      "id": "f3c9827e7ac8ae1fa83414d69eb8c590600313f0527e52e49c9c2a3f5e3cbfb6",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/",
+      "date": "2024-06-10",
+      "date_precision": "day",
+      "passage": "Burgess Owens in voting not to certify the results.“States certify their own elections,” Maloy said Monday, affirming that she would not challenge election results.",
+      "note": "Her words at the same debate, as quoted by the Salt Lake Tribune, tied to her saying she would not challenge election results.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c929364c13db652d471ef58cf3f200bef585181258282c596bd89f46a576d9a0",
+          "sha256": "c929364c13db652d471ef58cf3f200bef585181258282c596bd89f46a576d9a0"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bedd300a929d1cb98d9ba924261363590e4b051792f6d856e612dcfa672a800",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-21-2025 (LegiScan sponsor list): Born-Alive Abortion Survivors Protection Act.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e62fa7df80f2b70cd27c562a4cee51e8262f48db327faf1c446be3162c198709",
+      "kind": "own-words",
+      "url": "https://celesteforutah.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "She will continue fighting for American energy independence and affordability.",
+      "note": "Maloy campaign issues page (celesteforutah.com), on energy independence, as representative.",
+      "subjects": [
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c4c7375e576bd5376af1abf8c813397226b8a0d0e8c0f3a55f58a7ef8e339f1",
+          "sha256": "3c4c7375e576bd5376af1abf8c813397226b8a0d0e8c0f3a55f58a7ef8e339f1"
+        }
+      }
+    },
+    {
+      "id": "3bfa7e1ea63c3ff2eb6b7459c0a58f58f3643da86804f6da2d2385b9da22784e",
+      "kind": "own-words",
+      "url": "https://celesteforutah.com/issues",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Celeste has voted to undo burdensome regulations that have stifled domestic energy production and driven up costs.",
+      "note": "Maloy campaign issues page (celesteforutah.com), on domestic energy production regulations, as representative.",
+      "subjects": [
+        "domestic energy production",
+        "federal regulations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c4c7375e576bd5376af1abf8c813397226b8a0d0e8c0f3a55f58a7ef8e339f1",
+          "sha256": "3c4c7375e576bd5376af1abf8c813397226b8a0d0e8c0f3a55f58a7ef8e339f1"
+        }
+      }
+    },
+    {
+      "id": "b85562fe6853099e37932027522a41f9f73f447c215a2cbdaac21863fcb9fedf",
+      "kind": "own-words",
+      "url": "https://cresenergy.com/press-releases/icymi-cres-president-and-ceo-exclusive-interview-with-rep-celeste-maloy",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "passage": "Figuring out how to do it, like we do oil and gas, where there’s not much above ground, but you’ve got a large reach below ground, opens up places that aren’t like the rural areas in the west.",
+      "note": "Interview with the CRES president, mainly about geothermal energy, with a passing reference to oil and gas drilling.",
+      "subjects": [
+        "oil and gas drilling",
+        "geothermal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/27aea80e2f67982223ca03c5d9df29335b8feb62d7b1c70aabb6325fb88cf101",
+          "sha256": "27aea80e2f67982223ca03c5d9df29335b8feb62d7b1c70aabb6325fb88cf101"
+        }
+      }
+    },
+    {
+      "id": "d73bffa4ad0762536bde13fdd86fe723a082209b2af829b8012ece739b8d8a20",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8f6239434f890fd938dcdb5fa337014786edfa5a64011c82b89f44d54a221f60",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7453",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7453-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7453 (2026): CLEAN Act",
+      "subjects": [
+        "end the premium tax credit for sex offenders"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -411,6 +979,99 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum limits in H.R. 2",
+        "border wall",
+        "border enforcement by states and feds",
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 '\"Celeste Maloy\" asylum': returned only unrelated pages about psychiatric hospitals and other people; nothing on her",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned only general explainers and hearings; none named her (her own issue page, found another way, does)",
+        "search 3 '\"Title 42\" border': returned only general Title 42 coverage; nothing on her",
+        "search 4 'border bill asylum 2024': returned Congressional Record pages and bill analyses; she appears only as a presiding officer and in roll-call lists, no statement of hers",
+        "search 5 'immigration issues border': returned a KSL story from Jan. 2024 on her border trip (read and used) and hearing listings",
+        "search 6 'site:maloy.house.gov asylum border': the site operator returned no pages from her site; nothing on her",
+        "her official House site: home page and issues list read; the Border Security and Immigration issue page read and used; no press-release list found (the press-release URL returned 404); issues/immigration URL returned 404",
+        "KSL, June 18, 2024: story on her briefing to the Utah Legislature, read; about border enforcement coordination, not asylum terms",
+        "congress.gov: not opened; her H.R. 2 position is a floor measure passed before she took office (she was sworn in late 2023), so no vote of hers on it was found",
+        "H.R. 2 (2023) text pulled with the bill-text command; marks not known",
+        "Ballotpedia: not reviewed (allowance spent on her own pages)",
+        "campaign site: not reviewed",
+        "the clerk's roll-call page for one January 2025 vote was opened; it was not an asylum bill, and no asylum vote of hers was located"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.731Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Celeste Maloy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Celeste Maloy January 6 2021 electoral votes statement objection (she was not in Congress then; nothing found)",
+        "search: Celeste Maloy \"2020 election\" interview OR debate",
+        "search: Celeste Maloy 2020 election Biden legitimately/won/certify",
+        "search (extended): Celeste Maloy says Biden won 2020 election OR Trump won OR stolen",
+        "opened: https://www.ksl.com/article/50766214/celeste-maloy-kathleen-riebe-square-off-on-debate-stage-ahead-of-2nd-district-election (paraphrase only, no direct quote on winner)",
+        "opened: https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Celeste Maloy\" Utah Congress campaign website issues abortion life reproductive rights; \"Celeste Maloy\" Utah Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Celeste Maloy\" Utah Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 6 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Celeste Maloy\" Utah Congress oil gas coal drilling energy production: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Celeste Maloy\" Utah Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

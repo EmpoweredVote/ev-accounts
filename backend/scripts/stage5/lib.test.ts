@@ -77,6 +77,12 @@ describe('verifiableWindow', () => {
   it('returns null for a page that never names the person', () => {
     expect(verifiableWindow(filler(80), { fullName: 'Mark Warner' })).toBeNull();
   });
+  it('passes over the menu at the top for real text further down, and keeps the menu only when nothing else names the person', () => {
+    const nav = 'Statement on Voting | Senator Mark Warner Skip to main content About Mark Biography Committees Issues News Press Releases Contact Donate Newsletter Services Photos Videos Events Privacy Volunteer Home Search Subscribe ' + 'Home About Issues News Events Contact Donate '.repeat(12);
+    const body = 'Senator Mark Warner said today that every eligible voter should be able to cast a ballot and that he will keep working with the members of both chambers until the bill is passed.';
+    expect(verifiableWindow(`${nav} ${filler(120)} ${body}`, { fullName: 'Mark Warner' })).toContain('every eligible voter');
+    expect(verifiableWindow(`${nav} ${filler(120)}`, { fullName: 'Mark Warner' })).toContain('Warner');
+  });
 });
 
 describe('unverifiableNote', () => {
@@ -84,6 +90,10 @@ describe('unverifiableNote', () => {
     expect(unverifiableNote([{ url: 'https://a.example/x', snippets: [{ verdict: 'name_not_present' }, { verdict: 'name_not_present' }] }],
       '2026-11-03')).toBe('Blank approved with no verified source (2026-11-03, approve-batch --unverifiable-blank; ruling '
       + '2026-10-31 "Write a blank for all 26"): no cited page verified: https://a.example/x (name_not_present).');
+  });
+  it('says which old page was checked by hand, and when', () => {
+    expect(unverifiableNote([{ url: 'https://a.example/x', snippets: [], hand_opened: { opened_on: '2026-12-23' } }], '2026-12-24'))
+      .toContain('https://a.example/x (old source, checked by hand on 2026-12-23)');
   });
   it('says so when nothing could be cited', () => {
     expect(unverifiableNote(null, '2026-11-03')).toMatch(/: no page could be cited\.$/);

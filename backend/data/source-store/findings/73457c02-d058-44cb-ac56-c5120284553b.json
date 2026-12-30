@@ -1,0 +1,142 @@
+{
+  "politician_id": "73457c02-d058-44cb-ac56-c5120284553b",
+  "findings": [
+    {
+      "id": "334d54f7e22993317571ec8118c0cefa37fe531a315586893cd1a14102e0c7de",
+      "kind": "record",
+      "url": "https://bsquarebulletin.com/expected-start-of-abortion-ban-prompts-vigil-on-monroe-county-courthouse-lawn/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Attended a vigil held as Indiana's near-total abortion ban was about to take effect, as a nominee for city office. The page prints no words of this person.",
+      "note": "Attended a vigil held as Indiana's near-total abortion ban was about to take effect, as a nominee for city office. The page prints no words of this person. The page says: Vigil attendees also included other Democratic Party nominees for city office in the fall election: Hopi Stosberg (District 3 city council); Sydney Zulich (District 6 city council); and Kerry Thomson (Bloomington mayor).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 3 (step 19)",
+        "fetched_at": "2026-12-26T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Bloomington Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" common council OR mayor OR clerk"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Hopi Stosberg\" Bloomington Indiana asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Hopi Stosberg\" Bloomington Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Hopi Stosberg\" Bloomington City Common Council - Indiana campaign website issues abortion life reproductive rights; \"Hopi Stosberg\" Bloomington City Common Council - Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Hopi Stosberg\" Bloomington City Common Council - Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 12 pages listed, 8 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 3 (step 19)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Hopi H Stosberg City Common Council - City of Bloomington Indiana 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 1 pages listed, 0 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:48:34.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Hopi Stosberg\" Bloomington Indiana oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Hopi Stosberg\" Bloomington Indiana candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Hopi H Stosberg Bloomington Indiana city common council candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 13 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T10:33:59Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

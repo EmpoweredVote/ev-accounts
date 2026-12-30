@@ -1,0 +1,68 @@
+{
+  "id": "US-HR-2648-2025",
+  "scope": "federal",
+  "title": "HR 2648 (119th Congress): Secure Background Checks Act of 2025",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/2648",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr2648ih/xml/BILLS-119hr2648ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend title 18, United States Code, to prohibit a person who fails to meet age and residential requirements from shipping, transporting, possessing, or receiving firearms and ammunition, to increase the penalties for transfer of a firearm to any person who is under indictment, and for other purposes.\n2. Age and residential requirement Section 922(g) of title 18, United States Code, is amended—(1) in paragraph (8)(C)(ii), by striking or at the end; (2) in paragraph (9), by striking the comma at the end and inserting a semicolon; and(3) by inserting after paragraph (9) the following:(10) who fails to meet the age requirement—(A) described in subsection (b)(1); and(B) in the person’s State of residence; or(11) who—(A) does not reside in (or if the person is a corporation or other business entity, does not maintain a place of business in) the State in which the licensee’s place of business is located; and(B) is not subject to an exception under subparagraph (A) or (B) of subsection (b)(3),.\n3. Penalties Section 924(a)(2) of title 18, United States Code, is amended by striking , or (o) and inserting (n), or (o).",
+  "sponsors": [
+    {
+      "name": "Joe Neguse",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "2c71d91b-7ad8-4984-b9a6-81587c41ea0d"
+    },
+    {
+      "name": "Jake Auchincloss",
+      "role": "co",
+      "version": "cosponsor 2025-04-03",
+      "politician_id": "41945b74-325e-4fa2-9cc9-edd11ead9ed3"
+    },
+    {
+      "name": "Robin L. Kelly",
+      "role": "co",
+      "version": "cosponsor 2025-04-03",
+      "politician_id": "9d9ce75d-b1ba-4051-a87e-e84c1619be8a"
+    },
+    {
+      "name": "Madeleine Dean",
+      "role": "co",
+      "version": "cosponsor 2025-04-03",
+      "politician_id": "bf942e86-fe8c-496f-9a36-212e9f9403e3"
+    },
+    {
+      "name": "Henry C. \"Hank\" Johnson",
+      "role": "co",
+      "version": "cosponsor 2025-04-07",
+      "politician_id": "135f4a8f-6e03-453f-a5b2-9a3b338f26c3"
+    },
+    {
+      "name": "Robert Menendez",
+      "role": "co",
+      "version": "cosponsor 2026-12-10",
+      "politician_id": "fc7a00d6-c552-4627-87f7-b0fc5cfe486c"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2648-2025.introduced.txt",
+      "sha256": "fcdaf4b2a4054cafbe813e0d9aaac68db748d120dd5caebe26a7ee88c350f2b1"
+    }
+  }
+}

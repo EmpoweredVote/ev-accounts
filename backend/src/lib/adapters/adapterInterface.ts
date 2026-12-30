@@ -126,6 +126,13 @@ export interface UpsertResult {
   skipped: number;
   unresolved: number;
   errors: number;
+
+  /**
+   * Rows DELETED because a later filing replaced them. runIngestion skips the summary refresh when
+   * a run changed nothing, so an adapter that deletes must count it here: a delete that is not
+   * counted leaves the politician's totals too high until the next age-based refresh.
+   */
+  removed?: number;
 }
 
 /**

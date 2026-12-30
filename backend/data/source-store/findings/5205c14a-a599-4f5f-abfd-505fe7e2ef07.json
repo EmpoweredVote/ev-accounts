@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T23:47:37.705Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/50f0bea40b652b3d58d5e8c53b53deb41fcd8c33d6fe887a8e33a57dc7fbd414",
+          "sha256": "50f0bea40b652b3d58d5e8c53b53deb41fcd8c33d6fe887a8e33a57dc7fbd414"
+        }
       }
     },
     {
@@ -452,7 +456,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:00:44.392Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c3de7e8b31192ba0dc221cfe67c6bd00355512b054196f393acbc65f1c5e8921",
+          "sha256": "c3de7e8b31192ba0dc221cfe67c6bd00355512b054196f393acbc65f1c5e8921"
+        }
       }
     },
     {
@@ -473,7 +481,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:00:44.392Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/c3de7e8b31192ba0dc221cfe67c6bd00355512b054196f393acbc65f1c5e8921",
+          "sha256": "c3de7e8b31192ba0dc221cfe67c6bd00355512b054196f393acbc65f1c5e8921"
+        }
       }
     },
     {
@@ -493,7 +505,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-06T00:00:44.392Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/50f0bea40b652b3d58d5e8c53b53deb41fcd8c33d6fe887a8e33a57dc7fbd414",
+          "sha256": "50f0bea40b652b3d58d5e8c53b53deb41fcd8c33d6fe887a8e33a57dc7fbd414"
+        }
       }
     },
     {
@@ -524,6 +540,296 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/NC-S-280-2025.edition-3.html",
           "sha256": "2f5dc12ef153c0522ded230925540f44679a8e8bf8d246ad23dd814badc35b98"
         }
+      }
+    },
+    {
+      "id": "e2b42426aceba32ae633de243e442e042e645acb36094dd0661a3409406e9746",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Motion 11, Roll Call #215)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC Senate, Veto override (Motion 11, Roll Call #215), 2023-05-16: nay (tally 30–20); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b264bff0328160d48f1d508c32116555a1304d9d7b8b77c121b4c9fb9fbf0ec",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "NC-S-405-2021",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Second Reading, 2021-05-11: nay (tally 28–21); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4e13dfed16db17d1bf06b95e6300d959c23451634aa5b3037b9092ca65ef080",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/S467",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-S-467-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-S-467-2025 (LegiScan sponsor list): Right to Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-S-467-2025/NC-S-467-2025.amended.txt",
+          "sha256": "dfc2de69d86f465c0414baf024e3e33771881df809421be2f863b6631cad649d"
+        }
+      }
+    },
+    {
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
+      "kind": "record",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.206Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0",
+          "sha256": "b81a362abd2adcaf424374973a158f4bc10c66fb1e8bac64b66fa8ce56d06ad0"
+        }
+      }
+    },
+    {
+      "id": "ec0db59bc493a1a46e518596644a207ba6202d44af3a4f421eef1237dacb8147",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H805",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-805-2025",
+      "act": "nay",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2025-07-29: nay (tally 30–19); census gate: none.",
+      "subjects": [
+        "parents and school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+        "fetched_at": "2026-12-28T07:30:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2d9ad26a9d624ddab33fe23eff1cca57a11fc6e22874e10c1d9d245cfe6d301",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S399",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-S-399-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 399 (2021): Essential Health Benefits/Assoc. Health Plans",
+      "subjects": [
+        "require health plans offered by employer associations to cover the basic benefits listed in federal law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5dd1fe555076f07af95f1f335fa2154c10adfe69038fa7e3a399f37862438b5d",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/S459",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-SB-459-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 459 (2025): Constitutional Repeal of Art. XIV Sec. 6.",
+      "subjects": [
+        "a proposed amendment to end the ban on same-sex marriage in the North Carolina constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d26425df52fada8c625502d7eaddfab0238d45ec279a38de9910c6d8526c3bf3",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/S381",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-SB-381-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 381 (2025): Equality for All.",
+      "subjects": [
+        "a bill to ban discrimination in North Carolina based on sexual orientation, gender identity and other traits, for example in housing and job"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "122d9df06c911b286d42ef4870813642238c78d53d18a28e78566d840a29931d",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2024-05-02: nay (tally 28–15).",
+      "subjects": [
+        "add money to the state's private school scholarships so that every student who applies can get one, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b93867d35d9a2c72f93a58090a9fbf5f8881d91829e7993a5dfd2268a34bd97",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2025-07-29: nay (tally 30–19).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c7a3e7e6db595f067e6d49a9275d387a5966c09185d6655dedc944f0633a2a9",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "Motion 11 Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Motion 11 Veto Override, 2026-06-03: nay (tally 30–19).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b688213d19ceb3f3e296f54bb907f0df689b107066e8f7a0965687831aeca685",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/S439",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-S-439-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 439 (2025): Moratorium on Opportunity Scholarships",
+      "subjects": [
+        "stop giving new state scholarships for private school and move the money to public schools, with the aim of ending the program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -598,6 +904,149 @@
       "found": 3,
       "at": "2026-11-06T00:00:44.392Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 North Carolina General Assembly candidate voter ID photo ID answer",
+        "search: North Carolina House Democrats statement voter ID photo ID law representative says",
+        "search: NC legislators SAVE Act proof of citizenship state representative senator statement",
+        "search: NC candidate questionnaire voter ID General Assembly 2024 newspaper voter guide",
+        "search: Dan Blue voter ID statement",
+        "search: Pricey Harrison OR Deb Butler OR Robert Reives voter ID photo ID",
+        "search: Natalie Murdock OR Sydney Batch OR Lisa Grafstein voter ID",
+        "search: Mike Schietzelt OR Mark Hollo OR Jerry Tillett OR Brian Echevarria voter ID election integrity",
+        "search: NC Senate Democrats SAVE America Act proof of citizenship voter registration married women",
+        "search: NC photo ID veto override House vote 2018 Senate Bill 824",
+        "search: North Carolina candidate forum debate voter ID state house candidate 2024 2022",
+        "search: NC absentee ballot ID driver's license legislators 2025 SB 382 HB 958",
+        "search: NC Newsline voter ID constitutional amendment 2026 mail ballots House vote",
+        "search: PBS NC State Lines voter ID amendment legislators panel October 2026",
+        "search: Schietzelt candidate NC House District 35 answers our questions voter ID",
+        "search: Port City Daily 2024 voter guide candidate questionnaires General Assembly",
+        "search: Democracy NC voter guide 2024 NC House Senate candidates photo ID positions",
+        "search: Julie von Haefen OR Allen Buansi OR Vernetta Alston OR Marcia Morey voter ID amendment statement",
+        "search: Jay Chaudhuri OR Julie Mayfield OR Val Applewhite voter ID mail ballot amendment Senate debate",
+        "search: Ballotpedia Candidate Connection North Carolina House 2024 voter ID survey",
+        "search: North Carolina Senate Bill 82 voter ID legislators said",
+        "search: North Carolina photo voter ID constitutional amendment 2018 House Senate debate",
+        "search: North Carolina House Bill 589 voter ID 2013 debate legislators",
+        "search: North Carolina Senate Bill 824 voter ID 2018 House vote",
+        "search: NC Senate Bill 747 2023 voter ID absentee mail ballot debate",
+        "search: North Carolina legislators SAVE Act proof of citizenship statement",
+        "search: North Carolina General Assembly proof of citizenship voter registration bill 2025 House committee",
+        "search: NC legislators voter ID Griffin Supreme Court race missing ID numbers",
+        "search: NC Senate Bill 382 2025 voter ID registration quoted Democrats",
+        "search: North Carolina voter ID House Bill 1092 quoted",
+        "search: ncleg.gov voter ID bill House Elections Law committee testimony",
+        "search: NC Newsline voter ID bill Blue Murdock Mayfield",
+        "search: North Carolina 2026 ballot amendment photo ID mail voting legislature vote",
+        "search: NC House Bill 958 elections bill photo ID overseas voters June 2026",
+        "search: NC citizen-only voting amendment 2024 HB 1074 House vote",
+        "search: NC Senate Bill 88 / 326 / House Bill 1074 voter ID citizenship",
+        "search: Rep. Pricey Harrison / Butler / Reives voter ID bill said",
+        "search: Sen. Grafstein / Batch / Chaudhuri voter ID elections bill",
+        "search: NC House Democrats voter ID mail ballot bill quoted",
+        "search: NC legislature 2023 voter ID implementation bills quoted legislators",
+        "search: Citing security, Republicans push to exclude student ID cards North Carolina",
+        "search: NC House passes elections bill only GOP votes 2026",
+        "search: NC Democrats voter ID amendment lame duck Dec 2024 SB 921 floor debate",
+        "search: NC Democratic legislators statement voter ID photo ID Amendment lawsuit",
+        "search: NC House Democrats press release SAVE America Act proof of citizenship voting",
+        "search: Sen. Dan Blue voter ID statement North Carolina",
+        "search: Rep. Deb Butler voter ID op-ed",
+        "search: NC Senate Democrats Natalie Murdock voter ID photo ID quoted",
+        "search: Rep. Pricey Harrison voter ID newsletter",
+        "search: NC Republican legislators Schietzelt Campbell Scott voter ID bill statement",
+        "search: NC Legislative Black Caucus voter ID letter statement",
+        "search: NC lawmakers missing ID numbers HAVA statement legislators",
+        "search: NC legislator candidate questionnaire voter ID answer 2026",
+        "search: Mayfield OR Grafstein OR Batch voter ID proof of citizenship",
+        "search: NC General Assembly Democrats SAVE Act letter Congress",
+        "search: NC House voter ID mail ballots amendment 2026 Democrats debate floor",
+        "search: Voter ID NC Senate Dems ask What's the rush",
+        "search: NC HB 127 voter registration citizenship Democrats quoted",
+        "search: Leader Reives Leader Blue statement S747",
+        "search: NC voter ID amendment mail-in SB 921 Democrats quote",
+        "search: NC Republican lawmaker op-ed voter ID Hise Tillett Hollo Huneycutt",
+        "https://ncnewsline.com/2024/12/11/proposed-constitutional-amendment-to-require-photo-id-for-mail-voting-passes-legislature/",
+        "https://www.wral.com/election-integrity-or-voter-suppression-nc-senate-approves-big-changes-for-future-elections/20921701/",
+        "https://www.wunc.org/politics/2023-06-05/gop-elections-bill-will-suppress-vote-democrats-say",
+        "https://ncnewsline.com/2023/06/02/nc-senate-republicans-propose-sweeping-voting-changes-including-new-rules-for-mail-in-ballots/",
+        "https://abc11.com/post/north-carolina-politics-general-assembly-transgender-bill-parents-of-rights/13411171/",
+        "https://news.yahoo.com/nc-republicans-pass-stricter-mail-010418213.html",
+        "https://abc11.com/post/elections-overhaul-election-integrity-voting-north-carolina/13407361/",
+        "https://www.axios.com/local/raleigh/2023/06/06/nc-republicans-election-law-absentee-same-day",
+        "https://ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2023/S/676"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.206Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Julie Mayfield\" North Carolina state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Julie Mayfield\" North Carolina state senator oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Julie Mayfield\" North Carolina state senator candidate questionnaire library book bans: finished",
+        "11 pages listed, 3 opened and read, 8 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/53336/race/17542/election/1206 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53336/race/30817/election/1457 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53336/race/17542/election/946 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53336/race/11455/election/763 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

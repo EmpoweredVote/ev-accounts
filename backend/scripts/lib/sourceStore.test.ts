@@ -1,12 +1,12 @@
-import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, readdirSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
-  DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, storePaths, upsertInstrument, upsertPerson, validateStore,
+  DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, barredSiteProblems, storePaths, toolFetchedBacklog, upsertInstrument, upsertPerson, validateStore,
   mergeStore, topicListHash,
-  FindingSchema, PersonFindingsSchema, findingId, upsertFindings, searchedFor, LawSchema,
+  FindingSchema, PersonFindingsSchema, findingId, upsertFindings, mergeFindings, searchedFor, LawSchema,
   type Law,
   type Instrument, type Vote, type Finding, type PersonFindings,
 } from './sourceStore.js';
@@ -91,6 +91,18 @@ describe('upsertInstrument', () => {
     expect(saved.title).toBe('Police training (revised)');
     expect(saved.provenance.fetched_at).toBe('2026-10-10T00:00:00Z');
   });
+  it('keeps every vote when a record prints one motion for several votes of a day', () => {
+    const three = [vote('previous question', 19), { ...vote('previous question', 19), no: 11 }, { ...vote('previous question', 19), no: 9 }, { ...vote('previous question', 19), no: 9 }];
+    upsertInstrument(root, inst({ votes: three }));
+    const read = (): Vote[] => JSON.parse(readFileSync(storePaths(root).instrument('state:wa', 'WA-ESSB-5044-2021'), 'utf8')).votes;
+    // the same list again, then one of them alone: nothing is lost and nothing is added
+    upsertInstrument(root, inst({ votes: three, provenance: prov('2026-10-10T00:00:00Z') }));
+    expect(read().map((v) => v.no)).toEqual([1, 11, 9, 9]);
+    upsertInstrument(root, inst({ votes: [{ ...three[1], note: 'checked' }], provenance: prov('2026-10-11T00:00:00Z') }));
+    expect(read().map((v) => v.no)).toEqual([1, 11, 9, 9]);
+    expect(read()[1].note).toBe('checked');
+    expect(read()[0].note).toBeUndefined();
+  });
   it('keeps the existing value when the incoming object is older', () => {
     upsertInstrument(root, inst({ title: 'New' }));
     upsertInstrument(root, inst({ title: 'Stale', provenance: prov('2026-01-01T00:00:00Z') }));
@@ -157,6 +169,53 @@ describe('validateStore', () => {
     expect(problems).toHaveLength(1);
     expect(problems[0].file).toBe('dead-ends.jsonl:3');
     expect(problems[0].error).toMatch(/duplicate of line 1/);
+  });
+  it('refuses a new finding on a site that bars our tools, unless a person saved the page', () => {
+    const put = (url: string, at: string, method: string) => {
+      const f = { kind: 'own-words' as const, url, date: '2024', date_precision: 'year' as const, passage: 'No new limits.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: { ...prov(at), method } };
+      rmSync(root, { recursive: true, force: true });
+      upsertFindings(root, { politician_id: PID, findings: [{ id: findingId(f), ...f }], searches: [] } as unknown as PersonFindings);
+      return validateStore(root);
+    };
+    const late = '2026-12-25T00:00:00.000Z';
+    for (const host of ['ivoterguide.com', 'www.ivoterguide.com']) {
+      const bad = put(`https://${host}/candidate/1/race/2/election/3`, late, 'webfetch');
+      expect(bad).toHaveLength(1);
+      expect(bad[0].error).toMatch(/bars our tools/);
+    }
+    expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', late, 'hand-saved')).toEqual([]);
+    expect(put('https://ivoterguide.com/candidate/1/race/2/election/3', '2026-11-05T00:00:00.000Z', 'webfetch')).toEqual([]);
+    expect(put('https://notivoterguide.com/a', late, 'webfetch')).toEqual([]);
+  });
+  it('akleg.gov: a tool\'s finding from before the tools asked for Claude\'s names stays valid and is counted; a new one is refused', () => {
+    const put = (at: string, method: string) => {
+      const f = { kind: 'own-words' as const, url: 'https://www.akleg.gov/basis/Bill/Detail/31?Root=HB302', date: '2020', date_precision: 'year' as const, passage: 'No new limits.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: { ...prov(at), method } };
+      rmSync(root, { recursive: true, force: true });
+      upsertFindings(root, { politician_id: PID, findings: [{ id: findingId(f), ...f }], searches: [] } as unknown as PersonFindings);
+      return [validateStore(root).length, toolFetchedBacklog(root).find((b) => b.host === 'akleg.gov')?.findings ?? 0];
+    };
+    expect(put('2026-12-27T18:22:00Z', 'curl')).toEqual([0, 1]);
+    expect(put('2026-12-29T00:00:00Z', 'curl')).toEqual([1, 0]);
+    expect(put('2026-12-29T00:00:00Z', 'hand-saved')).toEqual([0, 0]);
+    expect(put('2026-12-29T00:00:00Z', 'api')).toEqual([0, 0]); // the data came from Open States; the address is only the citation
+  });
+  it('no finding in the repo store cites a site that bars our tools without a page a person saved', () => {
+    const repo = join(__dirname, '..', '..', 'data', 'source-store');
+    expect(readdirSync(join(repo, 'findings')).length).toBeGreaterThan(1000); // the check read something
+    expect(barredSiteProblems(repo).map((p) => `${p.file}: ${p.error}`)).toEqual([]);
+  }, 60_000);
+  it('reports a new finding whose address holds a space, and leaves an older one alone', () => {
+    const put = (url: string, at: string) => {
+      const f = { kind: 'own-words' as const, url, date: '2024-01-02', date_precision: 'day' as const, passage: 'I support background checks.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: prov(at) };
+      rmSync(root, { recursive: true, force: true });
+      upsertFindings(root, { politician_id: PID, findings: [{ id: findingId(f), ...f }], searches: [] } as unknown as PersonFindings);
+      return validateStore(root);
+    };
+    const bad = put('https://example.org/vote?id=1 (403 via curl)', '2026-12-25T00:00:00.000Z');
+    expect(bad).toHaveLength(1);
+    expect(bad[0].error).toMatch(/holds a space/);
+    expect(put('https://example.org/vote?id=1', '2026-12-25T00:00:00.000Z')).toEqual([]);
+    expect(put('https://example.org/vote?id=1 (403 via curl)', '2026-12-23T00:00:00.000Z')).toEqual([]);
   });
   it('is clean for an empty or missing store', () => {
     expect(validateStore(root)).toEqual([]);
@@ -275,6 +334,26 @@ describe('findings', () => {
     expect(saved.findings[0].subjects.sort()).toEqual(['election administration', 'voter ID at the polls']);
     expect(saved.findings[0].gate_by_topic).toEqual({ 'voting-rights': 'none', 'elections-admin': 'multi-subject' });
   });
+  it('keeps the pointer to our saved copy when a newer copy of the finding has none', () => {
+    const f = findings().findings[0];
+    const saved_copy = { path: `saved-pages/${'a'.repeat(64)}`, sha256: 'a'.repeat(64) };
+    const old = { ...f, provenance: { ...f.provenance, fetched_at: '2026-01-01T00:00:00Z', saved_copy } };
+    const newer = { ...f, provenance: { ...f.provenance, fetched_at: '2026-02-01T00:00:00Z' } };
+    for (const pair of [[old, newer], [newer, old]]) {
+      const p = mergeFindings(findings({ findings: [pair[0]] }) as PersonFindings, findings({ findings: [pair[1]] }) as PersonFindings).findings[0].provenance;
+      expect(p.saved_copy).toEqual(saved_copy);
+      expect(p.fetched_at).toBe('2026-02-01T00:00:00Z');
+    }
+  });
+
+  it('keeps a known date when a newer copy of the same words has none', () => {
+    const f = withId(ownWords({ date: '2024-05', date_precision: 'month' }));
+    const g = { ...f, date: '', date_precision: 'unknown', provenance: { ...f.provenance, fetched_at: '2030-01-01T00:00:00.000Z' } };
+    for (const pair of [[f, g], [g, f]]) {
+      const merged = mergeFindings(findings({ findings: [pair[0]] }) as PersonFindings, findings({ findings: [pair[1]] }) as PersonFindings);
+      expect(merged.findings[0]).toMatchObject({ date: '2024-05', date_precision: 'month' });
+    }
+  });
   it('needs a motion (the act named) for a record with no instrument id', () => {
     const rec = ownWords({ kind: 'record', passage: undefined, act: 'yea', local_record: true });
     expect(FindingSchema.safeParse({ id: 'x', ...rec }).success).toBe(false);
@@ -346,6 +425,41 @@ const writeLaw = (r: string, l: any) => {
   writeFileSync(f, JSON.stringify(l));
 };
 
+describe('findings set aside', () => {
+  const f = (over: Partial<Finding> = {}): Finding => {
+    const b = { kind: 'own-words' as const, url: 'https://guide.example/1', date: '2026', date_precision: 'year' as const, passage: 'No new limits.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: prov('2026-11-01T00:00:00Z'), ...over };
+    return { id: findingId(b), ...b };
+  };
+  const file = () => JSON.parse(readFileSync(storePaths(root).findings(PID), 'utf8')) as PersonFindings;
+  const put = (x: Partial<PersonFindings>) => upsertFindings(root, { politician_id: PID, findings: [], searches: [], ...x });
+  const aside = (x: Finding) => ({ finding: x, reason: 'not proven', at: '2026-12-24T21:00:00Z' });
+
+  it('takes the finding out of use and leaves the others', () => {
+    const other = f({ passage: 'Something else.' });
+    put({ findings: [f(), other] });
+    put({ set_aside: [aside(f())] });
+    expect(file().findings.map((x) => x.id)).toEqual([other.id]);
+    expect(file().set_aside).toHaveLength(1);
+  });
+  it('is not brought back by an old copy, even one fetched later by a tool', () => {
+    put({ set_aside: [aside(f())] });
+    put({ findings: [f({ provenance: prov('2027-01-01T00:00:00Z') })] });
+    expect(file().findings).toEqual([]);
+  });
+  it('comes back when a person saved the page', () => {
+    put({ set_aside: [aside(f())] });
+    put({ findings: [f({ provenance: { ...prov('2027-01-01T00:00:00Z'), method: 'hand-saved' } })] });
+    expect(file().findings).toHaveLength(1);
+    expect(file().set_aside).toBeUndefined();
+  });
+  it('validate refuses a finding that is in use and set aside at once', () => {
+    put({ set_aside: [aside(f())] });
+    expect(validateStore(root)).toEqual([]);
+    writeFileSync(storePaths(root).findings(PID), JSON.stringify({ ...file(), findings: [f()] }));
+    expect(validateStore(root).map((x) => x.error).join()).toContain('set aside and in use at once');
+  });
+});
+
 describe('law', () => {
   it('law: a valid file validates', () => {
     expect(LawSchema.safeParse(law()).success).toBe(true);
@@ -398,5 +512,21 @@ describe('law', () => {
       rmSync(staging, { recursive: true, force: true });
       rmSync(staging2, { recursive: true, force: true });
     }
+  });
+});
+
+describe('a link on bills of two states (2026-12-27: a Pennsylvania text on 15 Virginia and Texas bills)', () => {
+  const pa = 'https://www.palegis.us/legislation/bills/text/PDF/2023/0/HB0113/PN0089';
+  it('refuses both bills', () => {
+    upsertInstrument(root, inst({ id: 'PA-HB-113-2023', scope: 'state:pa', urls: [pa] }));
+    upsertInstrument(root, inst({ id: 'VA-SB-44-2016', scope: 'state:va', urls: ['https://example.org/va', pa] }));
+    const p = validateStore(root);
+    expect(p).toHaveLength(2);
+    expect(p.every((x) => x.error.includes('another state'))).toBe(true);
+  });
+  it('leaves two bills of one state with one act alone', () => {
+    upsertInstrument(root, inst({ id: 'TN-HB-1093-2025', scope: 'state:tn', urls: [pa] }));
+    upsertInstrument(root, inst({ id: 'TN-SB-1075-2025', scope: 'state:tn', urls: [pa] }));
+    expect(validateStore(root)).toEqual([]);
   });
 });

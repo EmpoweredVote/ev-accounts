@@ -131,7 +131,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.243Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1e30911a50f4d0dfe59eb7f2408f516291ccbcb7a75261c1077ae2677703b94a",
+          "sha256": "1e30911a50f4d0dfe59eb7f2408f516291ccbcb7a75261c1077ae2677703b94a"
+        }
       }
     },
     {
@@ -151,7 +155,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.243Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1e30911a50f4d0dfe59eb7f2408f516291ccbcb7a75261c1077ae2677703b94a",
+          "sha256": "1e30911a50f4d0dfe59eb7f2408f516291ccbcb7a75261c1077ae2677703b94a"
+        }
       }
     },
     {
@@ -172,7 +180,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.243Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4a2754976d097749e4b6bd4b7bf46e0393ca6ce342cd731d4b7c835d9c3ca4c7",
+          "sha256": "4a2754976d097749e4b6bd4b7bf46e0393ca6ce342cd731d4b7c835d9c3ca4c7"
+        }
       }
     },
     {
@@ -192,7 +204,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.243Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bd7348a358c0179b7530e236caa504db229a1d5a81bc41747fc89346499c2989",
+          "sha256": "bd7348a358c0179b7530e236caa504db229a1d5a81bc41747fc89346499c2989"
+        }
       }
     },
     {
@@ -215,6 +231,640 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.243Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "4529621d9e3e02be029a5d0d963b6c4388d289bec9c27ac2bf1685284195e58a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab214",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-214-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-214-2017 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that requires taking water from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-AB-214-2017.introduced.txt",
+          "sha256": "0879f232e2d9f5ccd8a54e3810cba2b4fa7dc3783e407e556bee3d112430920a"
+        }
+      }
+    },
+    {
+      "id": "b084cb8b11b29362e6920b8ef26389321f468fb7807790b6505f56139d0a3b87",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb152",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-152-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-152-2017 (LegiScan sponsor list): Prohibiting certain mining and drilling activities that cause the destruction or filling in of a lake bed, reservoir, or flowage or that cause the withdrawal of water from a reservoir or flowage..",
+      "subjects": [
+        "Bans oil and gas drilling that needs water taken from a reservoir or flowage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-SB-152-2017.introduced.txt",
+          "sha256": "e9daf0f32e08a2ad02c2899aaab1ecfabd57e737fdf7823ac541012ca5c5de80"
+        }
+      }
+    },
+    {
+      "id": "4f76105eaa33f1faa2fd90ce27a24e83ea1c59e9519f5ad815974a0a542b053d",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab656",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-656-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-656-2017 (LegiScan sponsor list): Right to choose an abortion and elimination of certain abortion-related regulations..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-AB-656-2017/WI-AB-656-2017.introduced.txt",
+          "sha256": "942c0836beacff27c9a817c4a63eeb98767ba90ce66bd17c1371e19eb9881794"
+        }
+      }
+    },
+    {
+      "id": "e9e9b026a68a6dd9a55b5c5b0a2435544eb330acb666094f3b781724765d4b48",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb569",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-569-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-569-2017 (LegiScan sponsor list): Right to choose an abortion and elimination of certain abortion-related regulations..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-569-2017/WI-SB-569-2017.introduced.txt",
+          "sha256": "0b46785cdab0e16e80d8fc7dcc2988a017f58f00aa84661a24744f37aeb8ad47"
+        }
+      }
+    },
+    {
+      "id": "0097426f21c8a60b26f606ba7e847752aa2ae2b2ed8bf2e42148e99dfe36c8ba",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab1029",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-1029-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-1029-2019 (LegiScan sponsor list): Right to choose an abortion and elimination of certain abortion-related regulations..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/WI-AB-1029-2019.txt",
+          "sha256": "63d6eae0296d5f36f086ed169f6a1701fbb228de1f87c95cb0f4520adf91c069"
+        }
+      }
+    },
+    {
+      "id": "ca37a958b8f8b35f453fda0a8cc11436cd318f46968244c947cee3a8a3ba64cf",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/sen/bill/sb898",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-898-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-898-2019 (LegiScan sponsor list): Right to choose an abortion and elimination of certain abortion-related regulations..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-898-2019/WI-SB-898-2019.introduced.txt",
+          "sha256": "660fd0f613535959603bcf663c1a357c47b753ac441959f9018b04e3495c3ac0"
+        }
+      }
+    },
+    {
+      "id": "677e37bdf5b93428f07c55535419bc64deea6c61c49ba37058639ab88b322c7e",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/david-crowley-announces-plan-to-protect-reproductive-freedom-in-wisconsins-constitution/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As governor, I will veto any ban, protect birth control, and fight to put your freedom in the state constitution where no politician, court, or billionaire can take it away. Bottom line: I will never stop fighting to defend a woman’s right to choose and make their own reproductive health care decisions.",
+      "note": "Campaign press release for governor, on a plan to put reproductive freedom in the Wisconsin constitution",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be702c6db824d60258097f4831619b856f5c6b80d4440c295b350c856217fb1d",
+          "sha256": "be702c6db824d60258097f4831619b856f5c6b80d4440c295b350c856217fb1d"
+        }
+      }
+    },
+    {
+      "id": "2a7a5b7be3fda3a4ce4b2f2f311b177fd45656eff19e8052da6853784c6fb1d3",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/david-crowley-announces-plan-to-protect-reproductive-freedom-in-wisconsins-constitution/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Establish a fundamental right to make and carry out decisions about reproductive health, including contraception, fertility treatment, pregnancy, miscarriage care, and abortion. Keep medical judgments about viability and necessary care with the treating health care professional. Prevent the state from penalizing someone for seeking health care or helping another person seek care.",
+      "note": "Campaign press release listing what his constitutional amendment proposal would do",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be702c6db824d60258097f4831619b856f5c6b80d4440c295b350c856217fb1d",
+          "sha256": "be702c6db824d60258097f4831619b856f5c6b80d4440c295b350c856217fb1d"
+        }
+      }
+    },
+    {
+      "id": "9a977800281a91bb22d79e90cee8116214132e03379b8202814b1b4cb5db164e",
+      "kind": "own-words",
+      "url": "https://pbswisconsin.org/video-stub-for-abortion-laws-and-wisconsins-2026-candidates-for-governor/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "When I was a state representative in 2017, I coauthored legislation declaring abortion as health care.",
+      "note": "His answer in a gubernatorial candidate Q&A, about his earlier role as state representative",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/560fce93b59171c3c9164944573726e2fc9d10f119fffceb13c1ec7348e25359",
+          "sha256": "560fce93b59171c3c9164944573726e2fc9d10f119fffceb13c1ec7348e25359"
+        }
+      }
+    },
+    {
+      "id": "279a538e0d169ad22e501b836f6114581be5a7791ffea4c6960029458973a932",
+      "kind": "record",
+      "url": "https://urbanmilwaukee.com/pressrelease/david-crowley-announces-plan-to-protect-reproductive-freedom-in-wisconsins-constitution/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "supported Assembly Joint Resolution 10 as state representative, per his campaign press release; year not printed there",
+      "note": "supported Assembly Joint Resolution 10 as state representative, per his campaign press release; year not printed there The page says: And years before the Dobbs decision, Crowley supported the Assembly Joint Resolution 10 which declares abortion is healthcare.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94c6771e0c1770d58edfab9699925e969b001f5f156c9ac5eaefb3b28bd3325c",
+      "kind": "own-words",
+      "url": "https://www.votebeat.org/wisconsin/2026/10/29/david-crowley-tom-tiffany-differ-on-election-platform/",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "Crowley called voter ID an “extreme barrier” in low-income communities and communities of color",
+      "note": "The report reads: Crowley called voter ID an \"extreme barrier\" in low-income communities and communities of color. Quoted by the reporter of an article on both candidates for governor (2026-10-29); the words themselves are of 2020.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 21",
+        "fetched_at": "2026-12-27T04:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8dc759e5fe5cc89a5507d14825d85c3fc01b59c445b46f25b93519bb244c511d",
+          "sha256": "8dc759e5fe5cc89a5507d14825d85c3fc01b59c445b46f25b93519bb244c511d"
+        }
+      }
+    },
+    {
+      "id": "e63a582a3f3f681de8edfe70c65d2198c2cb9202d5cd99185b9fe2570e5b205c",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20190406213705/http://www.uselectedofficials.org",
+      "date": "2018-12-14",
+      "date_precision": "day",
+      "passage": "End permitting of new oil, gas, and coal projects and infrastructure, and begin a swift, managed decline of fossil fuel production, starting with phasing out production within a 2,500-foot public health buffer zone of occupied buildings and vulnerable areas",
+      "act": "signed",
+      "motion": "Letter of elected officials from 40 states to governors, Congress and other elected officials on fossil fuels",
+      "note": "Signed as an elected official, one of 365 named with the office held then. The letter was released in December 2018. It asks governments to end permits for new oil, gas and coal projects and to begin a swift, managed decline of fossil fuel production.",
+      "subjects": [
+        "phase out existing fossil fuel production",
+        "no new oil, gas or coal projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 33 letters",
+        "fetched_at": "2026-12-27T14:07:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee",
+          "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
+        }
+      }
+    },
+    {
+      "id": "d851e042ba6e7b07c1b09d4b3f47fff1cf6c45fbd8bb7e5f7c295bda97031832",
+      "kind": "own-words",
+      "url": "https://pbswisconsin.org/video-stub-for-election-denial-and-wisconsins-2026-races-for-governor-ag/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We have free and fair elections here in the state of Wisconsin, and I’m always going to sing and yell at the mountaintops about how I believe in our election system. But you’re not going to get that with Congressman Tom Tiffany. I mean, we’re talking about someone who voted against certifying the 2020 election for Wisconsin voters. Someone who’s not willing to stand up and say Donald Trump actually lost the 2020 election.",
+      "note": "Interview with PBS Wisconsin as a candidate for governor, from the transcript.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/dd5f0a758db4d2245a0473c6a27c3c5340475ac53b542a9eac580aad60d01b50",
+          "sha256": "dd5f0a758db4d2245a0473c6a27c3c5340475ac53b542a9eac580aad60d01b50"
+        }
+      }
+    },
+    {
+      "id": "81426b6c87dc0f487e81b560754539fec1e61383c803a57a7db585088fa446e5",
+      "kind": "own-words",
+      "url": "https://www.fox6now.com/news/fbi-sought-interview-milwaukee-county-elections-director-official",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "In 2020, election clerks did their jobs. The election was safe and secure. Donald Trump lost the popular vote in Wisconsin. No amount of fear and intimidation from the Trump administration will change that truth.",
+      "note": "Full statement as Milwaukee County Executive on the FBI visit to the county elections director, printed by FOX6 Milwaukee.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 66 (pages and papers on file)",
+        "fetched_at": "2026-12-28T03:42:04.333Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/7ff46f4628d547a420463f7a18a24d5fc82a35ee6e50da4c953e4fc1e935f43e",
+          "sha256": "7ff46f4628d547a420463f7a18a24d5fc82a35ee6e50da4c953e4fc1e935f43e"
+        }
+      }
+    },
+    {
+      "id": "045bca7d37acee4d7a16103e96aaa51de0cdadfcdfcbf6649e3ed87d8ff7af65",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/politics/tom-tiffany-doubles-down-on-2020-election-denialism/",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "when you’re having FBI agents approaching Milwaukee County’s election director at her home versus actually contacting Milwaukee County [and] meeting her in her place of employment. Instead of us focusing on how we address the rising costs that we’re seeing across the entire country, we’re continually litigating and relitigating the 2020 election.",
+      "note": "Said as Milwaukee County Executive and a candidate for governor, on the FBI visit to the county elections director. Quoted by UpNorthNews.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.863Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5272e101e05e0be5f6f99b4a0cccd8b55f59b6a885d480d80169d045d98bf1ee",
+          "sha256": "5272e101e05e0be5f6f99b4a0cccd8b55f59b6a885d480d80169d045d98bf1ee"
+        }
+      }
+    },
+    {
+      "id": "9bfb98e952a85be21fc7f597a445d434d48851aaf525b731e901d21fbc917ddc",
+      "kind": "own-words",
+      "url": "https://pbswisconsin.org/news-item/the-2020-vote-is-a-focus-of-wisconsins-only-gubernatorial-debate-in-2026/",
+      "date": "2026-10-21",
+      "date_precision": "day",
+      "passage": "He didn’t say anything nefarious was going on with our elections,” Crowley said. “He didn’t say anything happened throughout the process. He just didn’t like the fact of how money was being spent.",
+      "note": "Said at a debate as a candidate for governor, on the other candidate's reasons for objecting to electoral votes in 2021. Quoted by PBS Wisconsin.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T05:06:37.863Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0b674f42822ca302c4fe3d9aaa1d44cb91d66a4e4b54dac65f02daebababce01",
+          "sha256": "0b674f42822ca302c4fe3d9aaa1d44cb91d66a4e4b54dac65f02daebababce01"
+        }
+      }
+    },
+    {
+      "id": "35e13564eb5b15ea5cd36b738cf3ccce4e1df95b4efbf824e4d1bf9d3f60526b",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/crowley-releases-badger-basics-a-governing-framework-built-on-affordability-care-and-opportunity/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As Milwaukee County Executive, Crowley invested nearly $50 million in affordable housing, saved taxpayers $30 million through Housing First programs, and delivered results for one-sixth of the state’s entire population.",
+      "note": "Release from David Crowley's campaign for governor, about the candidate's record as Milwaukee County Executive.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ccb2bcea747e748f5f54bc965b7d7553fc566bd47fee37a500d3597bab1b2ad9",
+          "sha256": "ccb2bcea747e748f5f54bc965b7d7553fc566bd47fee37a500d3597bab1b2ad9"
+        }
+      }
+    },
+    {
+      "id": "51fa86423dda582831f4ffe6fb6cbc771aec75fa1db101b2de3c90034e9acffe",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab377",
+      "date": "2017",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Assembly Bill 377 (2017), Wisconsin",
+      "note": "Listed among the sponsors and cosponsors. The bill adds money for transitional housing grants for homeless people.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.534Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "799824f63bddd4645e5a067d07a2e2cf2c826876f721bcd60683ed46bdf2e1ee",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/pressrelease/during-fair-housing-month-county-executive-david-crowley-hosts-roundtable-on-expanding-housing-access-for-working-families/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "April is Fair Housing Month, a time to reinforce that access to quality, affordable housing is not just a goal – it is a fundamental foundation for health, stability, and economic mobility,” said County Executive Crowley. “My administration has realized significant progress in developing affordable housing and advancing our work to address homelessness.",
+      "note": "Statement as Milwaukee County executive at a meeting on housing. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c2f374ac516d6af09a4f40b831547d7940e4b9af3161a4cb28c5d0e38a6a8462",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/2024/02/26/mke-county-crowley-signs-first-in-state-housing",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "passage": "When folks are experiencing emergency housing situations and dealing with trauma this will be a safe accessible place for them to come to, and when people arrive support services and staff will be available here to help them heal, access resources and look to a brighter future.",
+      "note": "Said as Milwaukee County executive on signing $1 million for a building with crisis housing and affordable apartments.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f2f4d53f21119f58c046fef299507ab555ea8fd472447a214d310f3214399656",
+      "kind": "own-words",
+      "url": "https://milwaukeecourier.com/news/2026/11/16/qa-wisconsin-governor-elect-david-crowley-on-election-results-and-priorities-including-education-healthcare-marijuana-act-10-prisoner-commutations",
+      "date": "2026-11-16",
+      "date_precision": "day",
+      "passage": "We recently just announced at the county, grant dollars coming from this federal administration to help with veteran homelessness.",
+      "note": "Interview as governor-elect, on work as Milwaukee County executive.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.120Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42b16bd7eea6a1ba2de713a3007c22716dd4b0632014726a039556f75aae0130",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab363",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-363-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 363 (2017): Prohibiting preexisting condition exclusion and setting rates or cost sharing based on preexisting conditions. (FE)",
+      "subjects": [
+        "bar group health plans from excluding preexisting conditions, and bar health insurers from setting premiums or cost sharing based on those c"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "39dc20e14991c904d31097dd5c407aa4ee6fa1f66fac38bed501020a0e651e81",
+      "kind": "own-words",
+      "url": "https://milwaukeecourier.com/news/2026/09/29/david-crowley-proposes-healthcare-public-option-for-every-wisconsin-household",
+      "date": "2026-09",
+      "date_precision": "month",
+      "passage": "As governor, I’ll open BadgerCare to all Wisconsinites, which will create more competition and lower the cost of coverage.",
+      "note": "Campaign statement on a public option through BadgerCare",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T08:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "46a72cbb984361795185518dbfbd653f346ac1c24e7b7302c4a4cf931fab0b2e",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: nay (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc9446bad16bf9bcfd639d23148fb9284e87bfeb5502a4ba5058d70bf54fc80b",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb725",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-725-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 725 (2018): An education savings account program for gifted and talented pupils, providing an exemption from emergency rule procedures, granting rule-making authority, and ",
+      "subjects": [
+        "create state-funded accounts for gifted students from low-income families that could pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4411f63d3f9470b9bd08c22a497cc022640ee03fd4f2f68ce7531b91b6892e0",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab337",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-337-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 337 (2019): Relating to: marriage between persons of the same sex and extending parentage rights to married couples of the same sex. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law and to extend parental rights to married same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0133109019220ff784ed0ccfc40340945be2afd186712a97e9481186e4db2218",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab417",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-417-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 417 (2017): Relating to: marriage between persons of the same sex and extending parentage rights to married couples of the same sex. (FE)",
+      "subjects": [
+        "a bill to write same-sex marriage into Wisconsin law and to extend parental rights to married same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -256,6 +906,172 @@
       ],
       "found": 5,
       "at": "2026-11-10T22:15:40.243Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"David Crowley\" Wisconsin governor oil gas drilling permits statement: finished",
+        "search 2 \"David Crowley\" public lands drilling fracking governor said: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"David Crowley\" Wisconsin candidate for governor abortion position ban weeks exceptions Roe viability: finished; 6 pages listed, 3 opened, 3 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 19 pages listed, 13 opened and read, 6 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"David Crowley\" Wisconsin Governor official campaign website issues priorities",
+        "search: \"David Crowley\" Wisconsin Governor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"David Crowley\" Wisconsin Governor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://crowleyforwi.com/plan",
+        "https://www.crowleyforwi.com/Plan",
+        "https://urbanmilwaukee.com/pressrelease/crowley-releases-badger-basics-a-governing-framework-built-on-affordability-care-and-opportunity/",
+        "https://www.wpr.org/news/governor-candidate-david-crowley-data-centers-budget-surplus-elections",
+        "https://spectrumnews1.com/wi/milwaukee/news/2026/10/20/david-crowley-wisconsin-governor-race",
+        "https://fox6now.com/news/david-crowley-joins-race-wisconsin-governor",
+        "https://fox11online.com/news/state/david-crowley-plans-wisconsin-governor-first-term-priorities-day-after-election",
+        "https://www.yahoo.com/news/articles/david-crowley-latest-democrat-jumping-152639667.html",
+        "https://www.aarp.org/states/wisconsin/crowley-tiffany-governor-2026-q-and-a/",
+        "https://wisconsinwatch.org/es/2026/10/El-candidato-a-gobernador-de-Wisconsin--Crowley-Tiffany--responde-a-las-preguntas-de-los-lectores.-Elecciones/",
+        "https://urbanmilwaukee.com/2026/10/07/your-right-to-know-where-candidates-for-governor-stand-on-open-government/",
+        "https://wisconsinwatch.org/?p=1321266",
+        "https://wisconsinwatch.org/2026/10/wisconsin-governor-candidates-crowley-tiffany-election-administration-differences/",
+        "https://www.votebeat.org/wisconsin/2026/10/29/david-crowley-tom-tiffany-differ-on-election-platform/",
+        "https://www.wuwm.com/2026-august-primary-wisconsin-governor-race-candidates",
+        "https://www.wpr.org/politics/wisconsin-democrats-push-automatic-voter-registration",
+        "https://www.dailywire.com/news/wisconsin-blocks-election-clerks-from-checking-voters-immigration-status",
+        "https://www.crowleyforwi.com/"
+      ],
+      "found": 1,
+      "at": "2026-12-27T05:45:00Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, signed letters and court papers, sponsor lists on file; no web search yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T03:42:04.333Z",
+      "by": "2020-election step 66 (pages and papers on file)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved",
+        "blocked: https://fox11online.com/news/political/david-crowley-tom-tiffany-in-depth-interviews-wisconsin-governor-race-affordability-budget-surplus-school-education-funding-taxes-data-centers Wisconsin governor candidates Crowley, Tiffany go in-depth on the issues (the site asks our tools to stay out)"
+      ],
+      "found": 2,
+      "at": "2026-12-28T05:06:37.863Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"David Crowley\" Wisconsin Governor candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.194Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 2,
+      "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 3,
+      "at": "2026-12-28T17:20:16.120Z",
       "by": "source-collector"
     }
   ]

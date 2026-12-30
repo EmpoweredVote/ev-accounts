@@ -1,0 +1,204 @@
+{
+  "politician_id": "b0cc209a-6164-4756-9327-ad65172f2037",
+  "findings": [
+    {
+      "id": "7f62966b59948eef1d3f2bd8e8938f102d0c11a00dce881aef9775f8ff5bd3fe",
+      "kind": "own-words",
+      "url": "https://brooksformaryland.org/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We must protect access to reproductive healthcare, including a patient's right to an abortion",
+      "note": "Own campaign website as a candidate for the Maryland House of Delegates, undated (read in December 2026).",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a7eebf590d12de4ceb9d190378aa1549a73321ed8110d012e61a6b30cc966fdf",
+          "sha256": "a7eebf590d12de4ceb9d190378aa1549a73321ed8110d012e61a6b30cc966fdf"
+        }
+      }
+    },
+    {
+      "id": "d400e5ead1cf934d7a8537f9f5a80c8608b9924ada24881babf17ac582c7231e",
+      "kind": "own-words",
+      "url": "https://brooksformaryland.org/issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will work to protect the Affordable Care Act at the state level and support initiatives that improve access to care and lower prescription drug costs.",
+      "note": "Campaign site issues page, healthcare section",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Amy Brooks\" Maryland state representative guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 4 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Amy Brooks\" Maryland state delegate campaign website issues abortion life reproductive rights; \"Amy Brooks\" Maryland state delegate candidate questionnaire voter guide answers abortion exceptions weeks; \"Amy Brooks\" Maryland state delegate abortion interview OR debate OR statement ban weeks exceptions Roe viability); 4 pages listed, 2 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 6 pages listed, 4 opened and read, 2 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Amy Brooks\" Maryland state representative oil gas drilling energy production: finished",
+        "2 pages listed, 1 opened, 1 would not open",
+        "blocked: https://marylandmatters.org/voter-guides/contests/district-13/"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Amy Brooks\" Maryland house of delegates official campaign website issues priorities",
+        "search: \"Amy Brooks\" Maryland house of delegates candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Amy Brooks\" Maryland house of delegates \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.thebanner.com/voter-guide/2026/maryland/ga/delegates/maryland-house-of-delegates-district-13-6NM5GZL2BRGVZKP7T625MRVMOI/",
+        "https://marylandmatters.org/voter-guides/contests/district-13/",
+        "https://assets.nationbuilder.com/lwvmaryland/pages/14140/attachments/original/1779569105/Howard_Voters_Guide-ONLINE-FINAL_COPY.pdf",
+        "https://ballotpedia.org/Amy_Brooks"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Amy Brooks\" Maryland state representative candidate questionnaire library book bans: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.188Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.115Z",
+      "by": "source-collector"
+    }
+  ]
+}

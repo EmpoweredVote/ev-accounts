@@ -1,0 +1,626 @@
+{
+  "politician_id": "c09bed40-e329-45a5-a5f1-5293e038cc66",
+  "findings": [
+    {
+      "id": "ce5848b7cccd880dbed650b8b59404c5d28a0fbc5d214a40d985f852d74f84a2",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_356&sess=1516&house=A",
+      "date": "2015-06-04",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-356-2015",
+      "act": "nay",
+      "motion": "AB 356 WILLIAMS Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 356 WILLIAMS Assembly Third Reading, 2015-06-04: nay (tally 28–33); census gate: none.",
+      "subjects": [
+        "Lets the state require monitoring for leaks at underground tanks and at disposal and injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname, home state and years in office match; fossil-fuels Stage 5, step 13)",
+        "fetched_at": "2026-12-24T05:45:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-356-2015.amended-assembly.txt",
+          "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
+        }
+      }
+    },
+    {
+      "id": "8e12ab8fb9149b6c5dadc526db49de1ac7cee954a39ebffe5ca7b161d6f52e69",
+      "kind": "record",
+      "url": "https://ocagendaext.oc.gov/LegacyDocViewer/a37f5f1d-9621-49ea-bcf4-626749745ffc",
+      "date": "2025-12-16",
+      "date_precision": "day",
+      "passage": "Adopt resolution opposing 5-year plan expanding new offshore oil drilling",
+      "act": "nay",
+      "motion": "Item S28D of 2025-12-16: resolution against the federal plan for new offshore oil drilling",
+      "local_record": true,
+      "note": "Orange County Board of Supervisors, 2025-12-16: nay (2-2, 1 abstention (Nguyen); failed). The motion failed. Foley moved it and Sarmiento seconded it. A resolution on a federal plan; it changes no county rule.",
+      "subjects": [
+        "opposing new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 32",
+        "fetched_at": "2026-12-27T10:56:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9be0d928eca5b9f2d6fff8699504c1bbb160d26569e2e63fbab2fd8f16483c96",
+          "sha256": "9be0d928eca5b9f2d6fff8699504c1bbb160d26569e2e63fbab2fd8f16483c96"
+        }
+      }
+    },
+    {
+      "id": "7e12e8fbee86f3569cd09e64ef60b79acfd34b61f9dfa2d4f48edec7d9b7cac7",
+      "kind": "own-words",
+      "url": "https://m.washingtontimes.com/news/2025/sep/24/california-county-decides-time-remove-pets-voter-rolls/",
+      "date": "2025-09-24",
+      "date_precision": "day",
+      "passage": "The fact that a dog was registered and voted in two elections here in Orange County proves just how vulnerable our system is and why we need Voter ID laws in California.",
+      "note": "Quoted after a county board vote to check the voter list for pets. Backs voter ID; names no kind of ID.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5, from a page opened and saved in a visible browser with Chris Andrews present (T56)",
+        "fetched_at": "2026-12-27T18:10:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open28/vr28-01.txt",
+          "sha256": "2cfc4001f0db85bc289a7d7f0307a01f2ed7df354ebdeafda2d85371043d97c6"
+        }
+      }
+    },
+    {
+      "id": "88a31fa391857db76ad2678901b795d47c555883240de31a93a254149e39e972",
+      "kind": "record",
+      "url": "https://ocagendaext.oc.gov/ExtDocViewer/60d75f22-d119-4799-8278-310f1b0653cc",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "passage": "Chair Chaffee - Approve allocation of $100,000 from Fourth District discretionary funds to Planned Parenthood of Orange and San Bernardino Counties [...] Noes: Nguyen and Wagner",
+      "act": "nay",
+      "motion": "Approve $100,000 from Fourth District discretionary funds for Planned Parenthood of Orange and San Bernardino Counties",
+      "note": "Official minutes of the Orange County Board of Supervisors, 2026-11-17, item 4. Supervisor Wagner voted No on $100,000 in county money for Planned Parenthood of Orange and San Bernardino Counties. The item was approved. The minutes do not say what the money is for and do not name abortion, and they give no reason for the vote.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 48 (six local officials left out by mistake)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/step48-six/pages/ee60a02546bbd675.2026-12-27.txt",
+          "sha256": "ba5c1ed770694f519c94315ccdb385da5852217fd15dc1af56984f83a2ec9736"
+        }
+      }
+    },
+    {
+      "id": "af8abbff4fc796ccfdecaf23e5b14f43556d441dbff7cd17d794d2187312d43d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201320140ACA5",
+      "date": "2013",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "Co-sponsor, as a member of the California State Assembly, of ACA 5 (2013-2014 session), a proposed amendment to the state constitution. Its title is \"Abortion: parental notification.\" Only the title and the sponsor list were read; the state site does not let our tools open the text.",
+      "subjects": [
+        "parental notification before an abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) (abortion Stage 5 step 48)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4c6c231ca177ad97cc8b8bc3588bdab63a6f695c40d75020f3ce30a314181b13",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201320140ACA5",
+      "date": "2014-01-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Be adopted and be re-referred to the Committee on Judiciary",
+      "note": "Assembly committee vote on ACA 5 (2013-2014 session), \"Abortion: parental notification.\", 2014-01-14: yea (tally 5-12; the motion failed). Only the title was read, not the text.",
+      "subjects": [
+        "parental notification before an abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) (abortion Stage 5 step 48)",
+        "fetched_at": "2026-12-28T03:38:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "06a0401ff36aed8e94d40e717996dd643754c37c6f31540ea475b8578f49be9a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2015-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "yea",
+      "motion": "AB 1135 AGRI. Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1135 AGRI. Consent Calendar Second Day Regular Session, 2015-05-22: yea (tally 74–0); census gate: near-unanimous.",
+      "subjects": [
+        "broader assault weapon definition (no fixed magazine)",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29)",
+        "fetched_at": "2026-10-29T23:15:37.091Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1135-2016.amended-2016-05-11.html",
+          "sha256": "fc9ae2fb16e805ebd3494e9ba944e554f979a49588a6806603c0fe8e21c3b284"
+        }
+      }
+    },
+    {
+      "id": "15b3017370dd42adce62c16d78ff9193f89ecc66708a06e7dc115857877685e0",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1511&sess=1516&house=A",
+      "date": "2015-04-16",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1511-2016",
+      "act": "yea",
+      "motion": "AB 1511 INS. Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1511 INS. Consent Calendar Second Day Regular Session, 2015-04-16: yea (tally 79–0); census gate: near-unanimous.",
+      "subjects": [
+        "loans of firearms exempt from dealer transfer only between close family",
+        "loaned handgun must be registered to the lender"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-05-17, via LegiScan getBillText)",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1511-2016.amended-2016-05-17.html",
+          "sha256": "19fc5b467e3fba393f88376f186243627841db3e15417284948f762eda4256c4"
+        }
+      }
+    },
+    {
+      "id": "09e92c192df89dfb65314ba1e1c07e28a8d4c2024e7c52e3647b59487aaeb21a",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1235&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1235-2016",
+      "act": "nay",
+      "motion": "SB 1235 De Leon Senate Third Reading By MCCARTY",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1235 De Leon Senate Third Reading By MCCARTY, 2016-06-30: nay (tally 46–30); census gate: none.",
+      "subjects": [
+        "licensed ammunition vendors only",
+        "Justice Department approval for each ammunition purchase from July 2019",
+        "ammunition sales in person or through a vendor"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Enrolled 2016-06-30, via LegiScan getBillText)",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1235-2016.enrolled-2016-06-30.html",
+          "sha256": "23a837706bdbdd8cd5ac3f2b29b7d483b650e8f92d36e9eaa7a7d87daa2d1124"
+        }
+      }
+    },
+    {
+      "id": "f9b4bcc6876f32679027879851c4b7c8e574bfccfc60afe22964a9c36b03fda0",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1446&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1446-2016",
+      "act": "nay",
+      "motion": "SB 1446 Hancock Senate Third Reading By LOW",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1446 Hancock Senate Third Reading By LOW, 2016-06-30: nay (tally 44–31); census gate: none.",
+      "subjects": [
+        "possessing a large-capacity magazine is an infraction from July 1, 2017",
+        "owners must remove, sell, destroy or surrender such magazines",
+        "exceptions for retired peace officers, museums, old firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-03-28, via LegiScan getBillText)",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1446-2016.amended-2016-03-28.html",
+          "sha256": "dade83d714356d08978c8a1651c0df38f6102ed5bf2d5997dbf52125dba0c6ca"
+        }
+      }
+    },
+    {
+      "id": "78af4553f394549800d79525e2b651a57701a6b66619bbbe6c2870a85488115a",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_707&sess=1516&house=S",
+      "date": "2015-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-707-2015",
+      "act": "nay",
+      "motion": "SB 707 Wolk Senate Third Reading By DODD",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 707 Wolk Senate Third Reading By DODD, 2015-09-01: nay (tally 54–24); census gate: none.",
+      "subjects": [
+        "license holders may carry within 1,000 feet of a school but not on grounds",
+        "no carry on college campuses by license holders",
+        "ammunition on school grounds only in locked container in vehicle"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2015-08-17, via LegiScan getBillText)",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-707-2015.amended-2015-08-17.html",
+          "sha256": "aca3751d78ea2b45091f6d97f0e09c84205c5aa5a8f7b5f218189690492c42ea"
+        }
+      }
+    },
+    {
+      "id": "573f3103cba5283c0c1e6d40730b4da1631ff535337ddaceefd6a2964d0db178",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-880-2016",
+      "act": "nay",
+      "motion": "SB 880 Hall Senate Third Reading By JONES-SAWYER",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 880 Hall Senate Third Reading By JONES-SAWYER, 2016-06-30: nay (tally 44–30); census gate: none.",
+      "subjects": [
+        "assault weapon definition tied to fixed vs detachable magazines",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-05-17, via LegiScan getBillText)",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-880-2016.amended-2016-05-17.html",
+          "sha256": "28430c78237b3c8bf7cfcf75eadc7690b5b5588440e16224cb829e864f8d4cd7"
+        }
+      }
+    },
+    {
+      "id": "842829ea94802182ec3fd5b2ab87611134de7f6badeea7907499dd7ab45ebf6b",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "nay",
+      "motion": "AB 1135 LEVINE Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1135 LEVINE Concurrence in Senate Amendments, 2016-06-30: nay (tally 46–30); census gate: none.",
+      "subjects": [
+        "broader assault weapon definition (no fixed magazine)",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29); step 72: matched by the member id in the stored roll call",
+        "fetched_at": "2026-10-29T23:15:37.091Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1135-2016.amended-2016-05-11.html",
+          "sha256": "fc9ae2fb16e805ebd3494e9ba944e554f979a49588a6806603c0fe8e21c3b284"
+        }
+      }
+    },
+    {
+      "id": "c8d1d6487790b7cffca084485199df252262468c9f5465ce4a6987a9e718624c",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1511&sess=1516&house=A",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1511-2016",
+      "act": "nay",
+      "motion": "AB 1511 SANTIAGO Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1511 SANTIAGO Concurrence in Senate Amendments, 2016-06-30: nay (tally 43–31); census gate: none.",
+      "subjects": [
+        "loans of firearms exempt from dealer transfer only between close family",
+        "loaned handgun must be registered to the lender"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-05-17, via LegiScan getBillText); step 72: matched by the member id in the stored roll call",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1511-2016.amended-2016-05-17.html",
+          "sha256": "19fc5b467e3fba393f88376f186243627841db3e15417284948f762eda4256c4"
+        }
+      }
+    },
+    {
+      "id": "f8bb29a7f3ae403db2d2667ef5986094281aac22d825c7b5848d1f8779556771",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/proposed-gun-law-would-ban-gun-shows-at-orange-county-fairgrounds-3693976",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "passage": "“There is to my mind very little legitimate science or study behind the idea that gun shows are in particular a source of some of the tragedies that we have seen around the country in the last few years,”",
+      "note": "Said on 2021-02-11 as Orange County supervisor, against a state bill that would ban gun and ammunition sales on public property, ending gun shows there",
+      "subjects": [
+        "gun shows"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f6ebdd46ebba98e5e04f2da20979baa4248ede1abac51060da2e6989d5cad1fb",
+          "sha256": "f6ebdd46ebba98e5e04f2da20979baa4248ede1abac51060da2e6989d5cad1fb"
+        }
+      }
+    },
+    {
+      "id": "4d590ec1079f21bb4cb0a2278d79827e799a1883069f474b983c3d03de4e23e7",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/proposed-gun-law-would-ban-gun-shows-at-orange-county-fairgrounds-3693976",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "passage": "“It also isn’t going to solve the problem because those who won’t obey the laws against shooting people aren’t going to obey the laws against having guns and those who will obey the laws can be counted on to responsibly use, store, and learn their weapons.”",
+      "note": "Said in February 2021 as Orange County supervisor, against a state bill to end gun shows on public property",
+      "subjects": [
+        "gun shows",
+        "gun bans"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f6ebdd46ebba98e5e04f2da20979baa4248ede1abac51060da2e6989d5cad1fb",
+          "sha256": "f6ebdd46ebba98e5e04f2da20979baa4248ede1abac51060da2e6989d5cad1fb"
+        }
+      }
+    },
+    {
+      "id": "2719afc64a40b6b417deb211acc38e78609985c31126784db1aed4950be6fa76",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/proposed-gun-law-would-ban-gun-shows-at-orange-county-fairgrounds-3693976",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "passage": "“Responsible gun ownership is not only a fundamental right in this country but at the end of the day, we’re watching an increase in crime;",
+      "note": "Said in February 2021 as Orange County supervisor, on people buying guns",
+      "subjects": [
+        "gun ownership"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f6ebdd46ebba98e5e04f2da20979baa4248ede1abac51060da2e6989d5cad1fb",
+          "sha256": "f6ebdd46ebba98e5e04f2da20979baa4248ede1abac51060da2e6989d5cad1fb"
+        }
+      }
+    },
+    {
+      "id": "eaa44a92e74783357e67451e2e691b39ed6d301c90dc8f1c3b169c24ba752188",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2024/06/oc-supervisors-consider-gun-storage-law-spark-constitutional-questions/",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "“What’s the point of the gun if it can’t be accessed? I mean, you might as well have a stapler to throw at people,”",
+      "note": "Said as chairman of the county board on 2024-06-25, against drafting a county ordinance on locked storage of guns at home",
+      "subjects": [
+        "gun storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4fd0401f7d0abb7730c4f7e7565b323e438ec0382d308b9c4cd408ec2add0e8d",
+          "sha256": "4fd0401f7d0abb7730c4f7e7565b323e438ec0382d308b9c4cd408ec2add0e8d"
+        }
+      }
+    },
+    {
+      "id": "af8bd44825497ca691f996d2fa317fc2e43f6804f5f5ed913fae851c4b27acba",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2024/06/oc-supervisors-consider-gun-storage-law-spark-constitutional-questions/",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "“In the gun control arena, you must have a history and tradition … of these types of ordinances that stretch back to the founding, to the writing of the Second Amendment,”",
+      "note": "Said as chairman of the county board on 2024-06-25, on whether a gun storage ordinance would survive a lawsuit",
+      "subjects": [
+        "gun storage",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, officials once left out by mistake (step 72)",
+        "fetched_at": "2026-12-28T03:41:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4fd0401f7d0abb7730c4f7e7565b323e438ec0382d308b9c4cd408ec2add0e8d",
+          "sha256": "4fd0401f7d0abb7730c4f7e7565b323e438ec0382d308b9c4cd408ec2add0e8d"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Orange County California supervisors voter ID OR proof of citizenship OR SAVE Act Barnes Spitzer Wagner Janet Nguyen Foley",
+        "search: Orange County supervisors Wagner OR Foley OR Chaffee OR Sarmiento voter ID vote board of supervisors",
+        "https://bos3.oc.gov/pr-bos-investigate-on-voter-rolls",
+        "https://m.washingtontimes.com/news/2025/sep/24/california-county-decides-time-remove-pets-voter-rolls/",
+        "https://m.washingtontimes.com/news/2025/sep/24/california-county-cross-check-voter-rolls-pet-license-databases/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Donald Wagner\" Orange County California asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Donald Wagner\" Orange County California oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Donald P. Wagner Supervisor Orange County California 2020 presidential election Biden won OR stolen OR fraud OR legitimate\": finished; 5 pages listed, 4 opened, 1 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T13:16:00.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Don Wagner Orange County supervisor official website issues abortion pro-life; Don Wagner Assembly Irvine candidate questionnaire answers abortion; What has Don Wagner of Orange County said about abortion?)",
+        "extra searches: Assembly statements on AB 775, AB 154 and ACA 5; Orange County board votes; the bill dataset of the Assembly years 2013 to 2016 was read (2011 and 2012 are not on disk)",
+        "documents of councils we hold: this place is not among them",
+        "pages saved for all topics: searched",
+        "blocked: https://www.msnbc.com/msnbc/california-reproductive-rights-revolution-msna279481 (robots file bars Claude by name)"
+      ],
+      "found": 3,
+      "at": "2026-12-28T03:38:00Z",
+      "by": "abortion Stage 5 step 48 (six local officials left out by mistake)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "three web searches by name (own site; questionnaires; interviews), saved pages of all topics, votes in every earlier office"
+      ],
+      "found": 7,
+      "at": "2026-12-28T03:41:11Z",
+      "by": "gun-policy Stage 5, officials once left out by mistake (step 72)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Donald P. Wagner Orange County California supervisor candidate questionnaire health care insurance\": finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:48:41Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

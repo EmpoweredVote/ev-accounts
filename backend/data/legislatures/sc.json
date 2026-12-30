@@ -42,5 +42,6 @@
   "quirks": [
     "Most change marks are CSS classes (sc_strike / sc_insert), not tags.",
     "A mark can split a single word."
-  ]
+  ],
+  "prior_law": "Official dated statute text: the S.C. Code of Laws pages on scstatehouse.gov (www.scstatehouse.gov/code/t<TT>c<CCC>.php, one page per chapter, with a HISTORY line per section) are current only; dated copies are Internet Archive captures of those pages (official-archived; the CDX list at web.archive.org/cdx/search/cdx?url=scstatehouse.gov/code/<page>.php shows them, fetch with <timestamp>id_ for the raw page). The pages are updated after each session, months after an act takes effect (Act 111 of 2024, effective 2024-03-07, is not on captures up to mid-July 2024: the page content is byte-identical to the February capture; it is on the September-November 2024 captures), so date a capture by its HISTORY lines, not its timestamp. Bill versions on scstatehouse.gov from the 125th session (2023-) (prever/<bill>_<date>.htm) mark the law they change: struck existing words in spans of class scstrike, new words in scinsert (the plain text the store keeps drops both marks); a ratified act's Word file on its bill page (sess<N>_<years>/bills/<bill>.docx) prints the final words without marks. To read the words a bill struck, drop the scinsert spans and keep the scstrike spans of that version. Bills that only add sections or articles need no prior law. Worked examples: backend/data/source-store/instruments/state-sc/*.prior-law.*.txt (bill-readers W1-C3 round 2, 2026-12-18)."
 }

@@ -1,0 +1,56 @@
+{
+  "id": "US-S-4227-2022",
+  "scope": "federal",
+  "title": "S 4227 (117th Congress): A bill to streamline the oil and gas permitting process and to recognize fee ownership for certain oil and gas drilling or spacing units, and for other purposes",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/4227",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/2/s/BILLS-117s4227is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "117 S4227 IS: To streamline the oil and gas permitting process and to recognize fee ownership for certain oil and gas drilling or spacing units, and for other purposes. U.S. Senate 2022-05-16 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II117th CONGRESS2d SessionS. 4227IN THE SENATE OF THE UNITED STATESMay 16, 2022Mr. Hoeven (for himself and Mr. Cramer) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo streamline the oil and gas permitting process and to recognize fee ownership for certain oil and gas drilling or spacing units, and for other purposes.1.Compliance with BLM permitting(a)In generalNotwithstanding any other provision of law but subject to any State requirements, a Bureau of Land Management drilling permit shall not be required under the Federal Oil and Gas Royalty Management Act of 1982 (30 U.S.C. 1701 et seq.) or section 3164.1 of title 43, Code of Federal Regulations (or a successor regulation), for an action occurring within an oil and gas drilling or spacing unit if—(1)less than 50 percent of the minerals within the oil and gas drilling or spacing unit are minerals owned by the Federal Government; and(2)the Federal Government does not own or lease the surface estate within the area directly impacted by the action.(b)NotificationEach State with an approved permit to drill or drilling plan that would impact or extract oil and gas owned by the Federal Government shall notify the Secretary of the Interior of the approved permit to drill or drilling plan not later than 45 days after the date on which the permit or plan is approved.(c)RoyaltiesNothing in this section affects the amount of royalties due to the Federal Government from the production of the Federal minerals within the oil and gas drilling or spacing unit.",
+  "sponsors": [
+    {
+      "name": "John Hoeven",
+      "politician_id": "e6596b34-8d9f-4593-bf0c-4fe7fc17cd26",
+      "role": "prime",
+      "version": "introduced 2022-05-16"
+    },
+    {
+      "name": "Kevin Cramer",
+      "politician_id": "88c06231-8e34-43ff-befb-8868b44383e6",
+      "role": "co",
+      "version": "cosponsor 2022-05-16"
+    },
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "co",
+      "version": "cosponsor 2022-07-20"
+    },
+    {
+      "name": "John Barrasso",
+      "politician_id": "e4b27d5e-59de-4e71-a8a7-28e7b9a80807",
+      "role": "co",
+      "version": "cosponsor 2022-12-14"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:29:10.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4227-2022.introduced.txt",
+      "sha256": "0609dfbd9abd8fe56c2d319bd2044d5dac05aba68ea1451baf4d127eae04945f"
+    }
+  }
+}

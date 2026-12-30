@@ -338,7 +338,801 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "7f3105d93c5ab5aac818ab3ed2ad7b9069a2f930b498b4ed57b3e82c74f623d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8034",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8034-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-20",
+      "note": "co sponsor of US-HR-8034-2026 (cosponsor 2026-03-20): HR 8034 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "subjects": [
+        "doubles the oil quantity eligible for the percentage depletion tax break"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8034-2026.introduced.txt",
+          "sha256": "81709b0a616a0a0920f1b21368a8c64a95ac957a39aff67eba46c4c010c4df3e"
+        }
+      }
+    },
+    {
+      "id": "9f9fcdf8b5a7131162a9ed51ba9002cfa3cfc84394b866c026f94583c4cab95e",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-visits-southern-border",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "passage": "“President Trump is exactly right: we didn’t need new legislation to secure the border – all we needed was a new President,”",
+      "note": "Statement after a visit to the Nogales port of entry, Border Patrol station and the border wall. He says the migrant crisis eased and that the administration's border policies should be written into law. He does not mention asylum terms.",
+      "subjects": [
+        "border wall, agents or troops",
+        "pausing asylum claims at the border",
+        "codify border policies"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f0dae17d5efa45dae6ad2fd595f9963bc4080dc1d7c1b5b40ee43fa78edb5728",
+          "sha256": "f0dae17d5efa45dae6ad2fd595f9963bc4080dc1d7c1b5b40ee43fa78edb5728"
+        }
+      }
+    },
+    {
+      "id": "13bb016e2e7e5520d46401963b38ac86db9e03bf2bdebc648e7319bbf76fb28d",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-visits-southern-border",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "passage": "Now, we must codify the President’s commonsense policies to ensure America’s borders remain secure and we never again return to the disastrous policies of the previous administration.",
+      "note": "Same statement: he calls for putting the current administration's border policies into statute. The page does not list which policies.",
+      "subjects": [
+        "codify border policies",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f0dae17d5efa45dae6ad2fd595f9963bc4080dc1d7c1b5b40ee43fa78edb5728",
+          "sha256": "f0dae17d5efa45dae6ad2fd595f9963bc4080dc1d7c1b5b40ee43fa78edb5728"
+        }
+      }
+    },
+    {
+      "id": "7aa2a9332e86b2ee1ec362c52601b570530f0713a2ba22adef348e87dbbac459",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/rep-derek-schmidt-introduces-bill-strengthen-state-and-federal-cooperation",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "In addition, H.R. 7664 closes dangerous loopholes by expanding current law’s “aggravated felony” definition to include all alien felons and clarifies that aliens who are convicted felons are ineligible for admission or asylum in the United States.",
+      "note": "His release on his own bill says convicted felons would be ineligible for asylum. It does not address the border process.",
+      "subjects": [
+        "asylum ineligibility for criminal convicts"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e87693946b4a776e04827806e57c58068a801a2f6556cd097f99388278a7b810",
+          "sha256": "e87693946b4a776e04827806e57c58068a801a2f6556cd097f99388278a7b810"
+        }
+      }
+    },
+    {
+      "id": "e0f52093f69bae7668e37cebd9f4a681a978a24de3fac0a270255cbb9430597b",
+      "kind": "record",
+      "url": "https://schmidt.house.gov/media/press-releases/rep-derek-schmidt-introduces-bill-strengthen-state-and-federal-cooperation",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7664-2026",
+      "act": "sponsor",
+      "note": "Introduced the State Partnerships to Enhance Removal of Criminal Aliens Act. It widens the aggravated felony definition. Its amendments to the asylum section on particularly serious crimes would make a person convicted of an aggravated felony count as convicted of a particularly serious crime, which bars asylum. It also lets DHS sign agreements with state prosecutors to handle removal cases.",
+      "subjects": [
+        "asylum ineligibility for criminal convicts"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19ed3d4e5988dc4c95a008eb737faaec83e8f822e192c26e8e6226d6a9c18631",
+      "kind": "own-words",
+      "url": "https://kclyradio.com/?p=42455",
+      "date": "2022-07-18",
+      "date_precision": "day",
+      "passage": "He also has challenged new Biden policies that would have dramatically altered the asylum process by taking the decisions out of the hands of immigration judges and give the decision to DHS asylum officers.",
+      "note": "A radio-station item republishing the Kansas Attorney General's release in his name, from when he held that earlier office. It says he joined litigation against the plan to stop Title 42 and against a DHS rule that moved first asylum decisions from judges to asylum officers. Date is the item's publication date.",
+      "subjects": [
+        "hearing before a judge versus officer screening",
+        "Title 42",
+        "challenge to asylum officer rule"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bd25572e55b6b7f7fa20aa21e3bbd30b74c8cbdae9ffa934e3e4d09f4cde2f6c",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-cosponsored-border-security-bill-passes-house",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "“I was proud to cosponsor and vote for this legislation, and I’m confident it’s the first of many actions we take this year to secure our borders and improve community safety.",
+      "note": "Statement on the House passing H.R. 29 (Laken Riley Act), which requires detention of people who commit property crimes and lets state attorneys general sue federal officials over immigration enforcement. It says nothing on asylum.",
+      "subjects": [
+        "border enforcement",
+        "detention of people accused of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2d7b861cf2ff076dd3a76f1f18d86f03a83de53cec82484753c73c8e0ed9d96b",
+      "kind": "record",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-cosponsored-border-security-bill-passes-house",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-29-2025",
+      "act": "yea",
+      "motion": "Passage of H.R. 29, Laken Riley Act (House vote)",
+      "note": "His release says he cosponsored and voted for the bill. The bill requires detention of non-citizens charged with certain property crimes. It does not set asylum terms.",
+      "subjects": [
+        "border enforcement",
+        "detention of people accused of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:43.181Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5869ea6a7d793dc4577395d62bb347fdced02e4a8ac4270fbc30413bc10ec3e9",
+      "kind": "own-words",
+      "url": "https://kvoe.com/?p=144540",
+      "date": "2020-12-12",
+      "date_precision": "day",
+      "passage": "Following the Supreme Court’s announcement of its decision, Schmidt stated “the Court’s decision means it is time to put this election behind us.”",
+      "note": "KVOE (Emporia, KS) quoting Kansas Attorney General Schmidt after the Supreme Court declined the Texas case on the 2020 result. It does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.223Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/71ddc043e109794c18def963b0e0b182239c38f9aab37ae49c340e785968bf8c",
+          "sha256": "71ddc043e109794c18def963b0e0b182239c38f9aab37ae49c340e785968bf8c"
+        }
+      }
+    },
+    {
+      "id": "0ef97cf7876791787834fbfa1b125dbdd42abe923f22198a62e9b41bf7bd6979",
+      "kind": "own-words",
+      "url": "https://sunflowerstatejournal.com/schmidt-supports-lawsuit-challenging-election-results/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "“Everyone would benefit from clarity about what the U.S. Constitution requires of states as they administer federal elections.”",
+      "note": "Sunflower State Journal quoting Schmidt, then Kansas Attorney General, as he backed the Texas lawsuit on the 2020 result (that suit asked the Court to throw out the results in four states). It does not say who won or whether fraud happened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.223Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b0baf8a7af67a3b507741e6fae5a3608de8ad844714af2187f555cdf20044bef",
+          "sha256": "b0baf8a7af67a3b507741e6fae5a3608de8ad844714af2187f555cdf20044bef"
+        }
+      }
+    },
+    {
+      "id": "785f7b739a60e18a3e3673ee148d87cf9b9165e78389a3c4e781eed1dfcd4664",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163215/20201209144840609_2020-12-09%20-%20Texas%20v.%20Pennsylvania%20-%20Amicus%20Brief%20of%20Missouri%20et%20al.%20-%20Final%20with%20Tables.pdf",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "In the numerous cases identified in the Bill of Complaint, non-legislative actors in each Defendant State repeatedly stripped away the statutory safeguards that the \"Legislature thereof\" had enacted to protect against fraud in voting by mail.",
+      "act": "signed",
+      "motion": "Signed: Brief of State of Missouri and 16 Other States as Amici Curiae in Support of Plaintiff's Motion for Leave to File Bill of Complaint",
+      "note": "Signed paper, dated 2020-12-09; the same text was read once for every signer. It also says: [...] CONCLUSION The allegations in the Bill of Complaint raise important constitutional issues under the Electors Clause of Article II, § 1.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.236Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/f906ffc6803b94488f95071de0b2dcf99842080f56699738a3e91d1090cf1e6d",
+          "sha256": "f906ffc6803b94488f95071de0b2dcf99842080f56699738a3e91d1090cf1e6d"
+        }
+      }
+    },
+    {
+      "id": "3011c676d01f36955265356bd149a6d9fd398f0711080028fe9eb49eb22cc62e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB7296/2025",
+      "date": "2026-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7296-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for U.S. Senate Bill 1383 (the SAVE America Act) on February 11, 2026. The bill requires people to prove they are citizens, with papers such as a passport or a birth certificate shown with photo ID, before they can register for federal elections. It also requires photo ID to vote. The bill says: \"a State may not register an individual to vote in elections for Federal office held in the State unless, at the time the individual applies to register to vote, the individual provides documentary proof of United States citizenship.\" Voted for U.S. House Bill 22 (the SAVE Act) on April 10, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb861b5a7b3f68a1da7d688be5bec03043bcbd9d3869911d19d7518ccf1f5d72",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-15",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-05-15): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c85b3b35c1a8a73d0602914a6fad7613580791a10fed570c471dd47994fc3478",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/issues/congress?page=4",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Following four years of disastrous energy policy – primarily driven by Executive Orders – this legislation would prohibit the president from declaring a moratorium on the use of hydraulic fracturing (fracking) unless previously authorized by Congress.",
+      "note": "Their office press release on voting for H.R. 26, on fracking moratoriums, as U.S. representative.",
+      "subjects": [
+        "fracking",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/994e89faa47639250760d205b566b7eb526c205ccf239ac0d4ff16fa8eebf0ed",
+          "sha256": "994e89faa47639250760d205b566b7eb526c205ccf239ac0d4ff16fa8eebf0ed"
+        }
+      }
+    },
+    {
+      "id": "99fd0dac148ed947fc6b172909a92fd30d5c1306056c09256687ea79a9e0d2a5",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-votes-protect-americas-energy-independence",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "For four years, Kansas families suffered from high energy costs resulting from the previous administration’s severely misguided energy policy. Thankfully, with President Trump back in office, our great nation will once again be a world leader in energy production. I proudly supported the Protecting American Energy Production Act to ensure commonsense, America first energy policy remains in place regardless of who’s in the White House.",
+      "note": "Congressman Schmidt's House office press release on their vote on a bill barring a presidential fracking moratorium.",
+      "subjects": [
+        "fracking",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a7204caa54c21697b469b988b93cfab505b1215b66a43abcf643a57f4528a9f7",
+          "sha256": "a7204caa54c21697b469b988b93cfab505b1215b66a43abcf643a57f4528a9f7"
+        }
+      }
+    },
+    {
+      "id": "3e17a6adffd01311f881c4edb2ea743ce24b35e1f76aa259f5d8e9be3ced0abc",
+      "kind": "own-words",
+      "url": "https://schmidt.house.gov/media/press-releases/schmidt-house-begin-undo-bidens-war-energy",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "And the Biden methane fee would cripple the small producer oil and gas production we have in eastern Kansas, hurting thousands of small businesses, workers, and landowners. This week’s votes are a step toward rolling back the intrusion of big government into our lives and making energy more affordable for Kansans.",
+      "note": "Congressman Schmidt's House office press release on House votes including one on a methane fee on oil and gas producers.",
+      "subjects": [
+        "methane fee",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/54a7de54843cd99d045373d55c9643951af977a820c9e12f828cf5e8f136e46b",
+          "sha256": "54a7de54843cd99d045373d55c9643951af977a820c9e12f828cf5e8f136e46b"
+        }
+      }
+    },
+    {
+      "id": "2a78a422217123f0448dc042f7615f38d6e7e35ddd1b83edc62e34ad5ab9a063",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "946950dc9c196bc76e83c3e2baa2e02b7b03d8e51e7535e080d71d0707823ecc",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/archive/historical/journals/2006/2005_S_Journal_0113.pdf",
+      "date": "2005-01-13",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1601-2005",
+      "act": "yea",
+      "motion": "Final action, adopted",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "KS Senate, Final action, adopted, 2005-01-13: yea (tally 28–11).",
+      "subjects": [
+        "an amendment to the Kansas constitution to recognize only marriage between one man and one woman and to deny the rights of marriage to any o"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before judge or officer",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "Title 42",
+        "border wall, agents or troops",
+        "asylum ineligibility for criminal convicts"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person; name search also empty)",
+        "search 1 '\"Derek Schmidt\" asylum': returned only pages about an immigration judge with a similar surname, nothing on this person",
+        "search 2 '\"Derek Schmidt\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': general program pages, nothing naming him",
+        "search 3 '\"Derek Schmidt\" \"Title 42\" border': general Title 42 statements by other members, nothing naming him",
+        "search 4 '\"Derek Schmidt\" border bill asylum 2024': led to his House site releases on the Laken Riley Act; nothing on 2024 asylum bills",
+        "search 5 '\"Derek Schmidt\" immigration issues border': led to his House site releases and a lead to his earlier attorney general statements",
+        "search 6 'site:schmidt.house.gov asylum border': returned his southern border visit and a cosponsor statement; no page on asylum policy itself",
+        "his official House site (schmidt.house.gov press releases read: border visit, Laken Riley Act statement, women-protection bill statement, Feb 2026 bill release)",
+        "congress.gov-style bill record: H.R. 7664 text read from the saved bill-text copy; on-file cosponsorships not collected again",
+        "KCLY Radio news item republishing his 2022 attorney general office release (read)",
+        "blocked: https://ballotpedia.org/Derek_Schmidt (HTTP 403)",
+        "ontheissues.org pages seen as leads only, not cited"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:34:43.181Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derek Schmidt January 6 2021 electoral votes statement objection Kansas attorney general 2020 election",
+        "search: Derek Schmidt \"2020 election\" Biden won legitimately OR fraud interview Kansas congressman (nothing about him)",
+        "search: Kansas Attorney General Derek Schmidt 2020 election Biden won statement fraud governor campaign 2022",
+        "search: Derek Schmidt Kansas AG Texas v. Pennsylvania amicus brief December 2020 (nothing useful)",
+        "search: Schmidt \"time to put this election behind us\" Supreme Court Texas lawsuit",
+        "opened: https://schmidt.house.gov/media/press-releases/schmidt-congress-certify-presidential-election (about the 2024 election, not used)",
+        "opened: https://sunflowerstatejournal.com/schmidt-supports-lawsuit-challenging-election-results/",
+        "opened: https://patch.com/kansas/across-ks/derek-schmidt-embraces-integrity-kansas-elections-audio-clip-gop-forum (Kansas elections in general, not the 2020 result; not used)",
+        "opened: https://kvoe.com/?p=144540",
+        "blocked: https://www2.ljworld.com/... (redirect to content.ljworld.com, not followed)",
+        "blocked: https://www.snopes.com/news/2020/11/14/biden-win-senators-congress/ (HTTP 402)",
+        "the signed Texas v. Pennsylvania brief itself was not opened",
+        "search: Derek Schmidt governor debate Biden won 2020 election legitimately",
+        "search: Derek Schmidt Biden 2020 election result Texas lawsuit explained",
+        "opened: https://flatlandkc.org/news-issues/kelly-schmidt-paint-competing-visions-of-kansas-in-gubernatorial-debate/",
+        "opened: https://www2.ljworld.com/news/state-government/2020/dec/09/kansas-attorney-general-joins-republican-effort-to-subvert-presidential-election/",
+        "opened: https://hayspost.com/posts/fbc85b32-17fc-4f4c-acd4-45c1882d20e5 (article body missing)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.223Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.236Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Derek Schmidt\" Kansas Congress campaign website issues abortion life reproductive rights; \"Derek Schmidt\" Kansas Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Derek Schmidt\" Kansas Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 14 pages listed, 10 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Derek Schmidt\" Kansas Congress oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Derek Schmidt\" Kansas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

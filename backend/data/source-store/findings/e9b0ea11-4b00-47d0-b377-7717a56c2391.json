@@ -1,0 +1,79 @@
+{
+  "politician_id": "e9b0ea11-4b00-47d0-b377-7717a56c2391",
+  "findings": [
+    {
+      "id": "c76211a7f63636fee226f7a9c599568bd2ef283b928b9b20deab536e5638b30b",
+      "kind": "own-words",
+      "url": "https://wfaa.com/article/news/local/frisco-isd-board-votes-remove-books-from-libraries-state-lawmaker-requests/287-6218a195-af6e-47ea-ba37-78cfec8d96e4",
+      "date": "2022-11-30",
+      "date_precision": "day",
+      "passage": "\"I'm just surprised and disappointed that these books got this far,\" Elad said.",
+      "note": "During the appeal votes. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:27:42.810Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/fri_wfaa.txt",
+          "sha256": "a11f3b389fc0c93512a649f2aa2487edcf4d3854cba7b5304ce185cb6ba0bb02"
+        }
+      }
+    },
+    {
+      "id": "aa906e2d3441354394b2c9e87d0d2dab1faa5d74fe7e5cb08d70e4ca9d7a6b8e",
+      "kind": "record",
+      "url": "https://wfaa.com/article/news/local/frisco-isd-board-votes-remove-books-from-libraries-state-lawmaker-requests/287-6218a195-af6e-47ea-ba37-78cfec8d96e4",
+      "date": "2022-11-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Removal of seven challenged books on appeal (votes book by book)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Level III appeals on seven books brought by a state representative: five removed from all district libraries, The Glass Castle and The Perks of Being a Wallflower kept. Adds Elad's votes to remove. Tally: 5 removed, 2 kept; two members absent. Text on the page: Lowe and Elad supported each of Patterson's appeals, meaning one swing vote was the only thing needed to remove a book permanently. Known from a news report; not checked against the minutes. Census gate: none.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:27:42.810Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/fri_wfaa.txt",
+          "sha256": "a11f3b389fc0c93512a649f2aa2487edcf4d3854cba7b5304ce185cb6ba0bb02"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://wfaa.com/article/news/local/frisco-isd-board-votes-remove-books-from-libraries-state-lawmaker-requests/287-6218a195-af6e-47ea-ba37-78cfec8d96e4",
+        "search: Frisco ISD trustees 2025 2026 library books vote SB 13",
+        "search: Frisco ISD 2025 candidates Q&A library books",
+        "search: Frisco ISD vote library books reconsideration trustees 2024 2025"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

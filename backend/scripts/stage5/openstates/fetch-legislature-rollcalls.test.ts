@@ -557,6 +557,7 @@ describe('the legislature\'s own vote list — Kansas', () => {
     // another bill's page, and a substitute of this one
     expect(() => INDEX.KS.read(KS_HB2476, '2017-2018', 'HB 2477')).toThrow(/the bill page is not HB 2477/);
     expect(INDEX.KS.read(tamper(KS_HB2476, '<h1>HB 2476</h1>', '<h1>S Sub for HB 2476</h1>'), '2017-2018', 'HB 2476')).toEqual(bi);
+    expect(INDEX.KS.read(tamper(KS_HB2476, '<h1>HB 2476</h1>', '<h1>Sub HB 2476</h1>'), '2017-2018', 'HB 2476')).toEqual(bi);
     // an action the tool does not know stops it
     expect(() => INDEX.KS.read(tamper(KS_HB2476, 'Final Action - Passed as amended;', 'Final Disposition;'), '2017-2018', 'HB 2476')).toThrow(/whose action the tool does not know/);
   });
@@ -607,11 +608,18 @@ describe('the legislature\'s own vote list — Colorado', () => {
     expect(INDEX.CO.read(ksFixture('co-2019-hb19-1049-bill'), '2019A', 'HB 19-1049')).toMatchObject({ floor: [], motion: 0, committee: 2 });
   });
 
+  it('reads the vote rows as the site prints them since December 2026, with no role on the row', () => {
+    // 2026-12-23: SB25-063 "prints 3 votes and lists 0"
+    const now = CO_HB1177.replaceAll(`<tr class='mb-0' role="row">`, `<tr class='mb-0'>`);
+    expect(now).not.toBe(CO_HB1177);
+    expect(INDEX.CO.read(now, '2019A', 'HB 19-1177')).toEqual(INDEX.CO.read(CO_HB1177, '2019A', 'HB 19-1177'));
+  });
+
   it('knows a vote on the bill from a vote on a motion, and stops on an action it does not know', () => {
     for (const a of ['Third Reading|BILL', 'Senate Amendments|REPASS', 'House Amendments|CONCUR', 'Conference Committee Report|ADOPT CCR']) {
       expect(CO_FLOOR_ACTION.test(a)).toBe(true);
     }
-    for (const a of ['Third Reading|AMD (L.023)', 'Committee of the Whole|ADOPT', 'Senate Amendments|NOT CONCUR APPT CC', 'Third Reading|PERM']) {
+    for (const a of ['Third Reading|AMD (L.023)', 'Committee of the Whole|ADOPT', 'Senate Amendments|NOT CONCUR APPT CC', 'Third Reading|PERM', 'Third Reading|PREV ?']) {
       expect(CO_FLOOR_ACTION.test(a)).toBe(false);
       expect(CO_MOTION_ACTION.test(a)).toBe(true);
     }
@@ -658,6 +666,14 @@ describe('the legislature\'s own vote list — North Dakota', () => {
       .toMatchObject({ voice: 1, motion: 0 });
     const d = INDEX.ND.read(tamper(ND_HB1279, '<td>Second reading, passed as amended, yeas 47 nays 0</td>', '<td>Division A passed, yeas 47 nays 0</td>'), '65', 'HB 1279');
     expect([d.floor.length, d.motion]).toEqual([2, 1]);
+  });
+
+  it('reads a vote over the Governor\'s veto as a vote on the bill, passed or sustained', () => {
+    // the words of 2023 SB 2360 and 2025 SB 2307 (ndlegis.gov, read 2026-12-23)
+    for (const words of ['Passed over veto, yeas 33 nays 14', 'Veto sustained, yeas 25 nays 20']) {
+      const d = INDEX.ND.read(tamper(ND_HB1279, '<td>Second reading, passed as amended, yeas 47 nays 0</td>', `<td>${words}</td>`), '65', 'HB 1279');
+      expect(d.floor[1]).toMatchObject({ motion: words, tally: [...words.match(/\d+/g)!.map(Number), -1] });
+    }
   });
 
   it('stops on another bill\'s page, an action it does not know, or a vote linked to the other chamber\'s journal', () => {
@@ -996,6 +1012,11 @@ describe('the legislature\'s own vote list — Maine', () => {
     expect(() => meHouseRows(swap(LIST, '<strong>4</strong> roll call', '<strong>5</strong> roll call'), '132')).toThrow(/the list prints 5 roll calls and 4 read/);
     expect(() => meHouseRows(LIST, '131')).toThrow(/not the House's roll-call list of the 131st/);
     expect(() => meHousePdfs(swap(PDFS, '<strong>4</strong> PDF', '<strong>3</strong> PDF'), '132')).toThrow(/the PDF list prints 3 files, links 4 and 4 read/);
+    // 2026-12-29: the House filed the 133rd's first roll call in the 132nd's folder. A file that names another Legislature is
+    // not a vote of this one: it is left out, and the list is still read. An odd name of THIS Legislature still refuses it.
+    const next = meHousePdfs(swap(PDFS, '034.574.132S1.pdf', '009.999.133R1.pdf'), '132');
+    expect(next.get(999)).toBeUndefined();
+    expect(next.size).toBe(meHousePdfs(PDFS, '132').size - 1);
     expect(() => meHousePdfs(swap(PDFS, '034.574.132S1.pdf', '034.574.132X1.pdf'), '132')).toThrow(/the PDF list prints 4 files, links 4 and 3 read/);
     // two PDFs for one roll call: neither is read, and the vote is reported
     const twice = swap(PDFS, '033.541.132S1.pdf', '033.574.132S1.pdf');

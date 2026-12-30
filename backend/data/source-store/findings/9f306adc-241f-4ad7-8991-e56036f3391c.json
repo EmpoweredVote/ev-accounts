@@ -1,6 +1,89 @@
 {
   "politician_id": "9f306adc-241f-4ad7-8991-e56036f3391c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "362f18a771626093f3559372c5b610ec84fce305b569cbbb23047088b59861a0",
+      "kind": "own-words",
+      "url": "https://votekayleekuehn.com/#platform",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "As a State Representative, I will support policies that reduce emissions, mitigate the risks of climate change, invest in sustainable practices, and protect our water, forests, and other natural resources.",
+      "note": "Campaign-site policy section on natural resources and climate. Says nothing about drilling or mining for oil, gas or coal; saved only because nothing closer exists. Date is the day the page was read, as the page carries no date.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:06.963Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c47ed9d2d2a0c9ed2ee252651c41a5b580b07d758c89c9f9f5f49096132f3d",
+      "kind": "own-words",
+      "url": "https://votekayleekuehn.com/#platform",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "We should continue reducing emissions while avoiding leakage by keeping energy-intensive, trade-exposed (EITE) industries and union jobs here under strong environmental standards instead of pushing production elsewhere with weaker protections.",
+      "note": "Same campaign-site section, on climate policy and industry. Not about drilling or mining directly. Date is the day the page was read.",
+      "subjects": [
+        "reducing emissions",
+        "industry and jobs under environmental standards"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:06.963Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "83da184692c242c23d5c7c721d1f77bfc2395c88d96b7042fa02332c44b8ce47",
+      "kind": "own-words",
+      "url": "https://www.myclallamcounty.com/2026/10/09/24th-district-house-candidates-clash-over-taxes-homelessness/",
+      "date": "2026-10-09",
+      "date_precision": "day",
+      "passage": "What I’ve seen, the data that I’ve seen says that housing first is what works the best. It prevents death. It ensures that people are getting their Maslow’s hierarchy of needs, right, their basic needs met. So if people don’t have that, then they can’t move off,",
+      "note": "Said at a candidate forum on a local radio station, as a candidate for the state house.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T17:20:16.118Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0306fa3e2cb3abde0f645830e86e0710858e91f3b0e7c86ca5c0e35708631a22",
+      "kind": "own-words",
+      "url": "https://wholewashington.org/?p=37924",
+      "date": "2026-05-27",
+      "date_precision": "day",
+      "passage": "I believe healthcare is a basic human right, so I support and admire the work Whole Washington is doing to push for a universal healthcare system.",
+      "note": "Statement on the Whole Washington site as a 2026 candidate for state House.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -32,6 +115,238 @@
       "found": 0,
       "at": "2026-11-13T20:42:56.531Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas coal production",
+        "no new drilling permits or leases",
+        "limits on drilling and mining",
+        "more or faster drilling",
+        "opening closed land or waters",
+        "moving to clean energy",
+        "methane and emissions",
+        "pipelines and export terminals"
+      ],
+      "places": [
+        "status check: a news story from March 2026 and a voter guide page show her as a candidate for state House, 24th District, Position 2; an August 2026 news story says she advanced from the primary to the November general election; no certified general-election result found",
+        "On the Record (0 meetings)",
+        "search 1 'Kaylee Kuehn oil gas drilling': returned only unrelated oil-company and law-firm pages, nothing about her",
+        "search 2 'offshore drilling OR oil and gas leasing Washington': nothing naming her",
+        "search 3 'fracking OR coal mining': nothing naming her",
+        "search 4 'energy issues' (campaign or issue page): found her campaign site, a voter guide page and a news profile; the voter guide shows her energy and climate questions unanswered; the news profile covers affordability, health care, education and veterans, nothing on drilling",
+        "search 5 'fossil fuels OR natural gas OR coal mine statement': nothing naming her",
+        "search 6 'site:votekayleekuehn.com drilling oil gas energy': search tool returned no pages from her site; I read the campaign site home page directly and found no mention of drilling, oil, gas or coal; its policy section on natural resources and climate is saved as the closest passage",
+        "campaign site https://votekayleekuehn.com (home page read; /issues returns 404)",
+        "https://ivoterguide.com/candidate/93064/race/34978/election/1502: climate and electricity-source questions marked did not answer; nothing on drilling",
+        "https://www.peninsuladailynews.com/?p=266425: news profile, nothing on drilling or energy",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not opened; a first-time candidate with no prior office, nothing on the subject expected"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:57:06.963Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 5 pages listed, 3 opened and read, 2 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kaylee Kuehn\" Washington state representative campaign website issues abortion life reproductive rights; \"Kaylee Kuehn\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kaylee Kuehn\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 1 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 10 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kaylee Kuehn\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Kaylee Kuehn\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Kaylee Kuehn\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://votekayleekuehn.com",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-24-2026-primary/",
+        "https://bluevoterguide.org/WA/candidate_Kaylee_Kuehn/762401",
+        "https://www.ballotready.org/people/kaylee-kuehn",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_24/32709/571?lang=es",
+        "https://wholewashington.org/?p=37924",
+        "https://votekayleekuehn.com/",
+        "https://votekayleekuehn.com/media"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Kaylee Kuehn Washington state representative campaign website issues abortion; Kaylee Kuehn Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Kaylee Kuehn of Washington said about abortion?); 16 pages listed or crawled, 8 opened, 6 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.856Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.192Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kaylee Kuehn\" Washington state representative candidate questionnaire library book bans: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: words or acts on the subject saved"
+      ],
+      "found": 1,
+      "at": "2026-12-28T17:20:16.118Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Kaylee Kuehn of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Kaylee Kuehn Washington house of representatives official website issues health care\": finished",
+        "8 pages listed, 4 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:17:13Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "047535f98cccab767fbe8dc7a19bf6de67293c0483c9fe5441349dc90b6763d9",
+        "kind": "own-words",
+        "url": "https://www.ballotready.org/people/kaylee-kuehn",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I also support addressing homelessness with compassion, accountability, mental health support, and treatment services because people deserve both safety and dignity.",
+        "note": "Kaylee Kuehn, candidate for state representative; own candidate statement as shown on a voter information page.",
+        "subjects": [
+          "homelessness"
+        ],
+        "topic_keys": [
+          "homelessness-response"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-28T16:02:10.534Z",
+          "method": "webfetch",
+          "saved_copy": {
+            "path": "saved-pages/997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944",
+            "sha256": "997e07f9dcea67b034444f44b5c44ca917b52c2e44abef540b7d826dc0a9f944"
+          }
+        }
+      },
+      "reason": "Text on BallotReady with no link to its source.",
+      "at": "2026-12-28T17:42:03.628Z"
     }
   ]
 }

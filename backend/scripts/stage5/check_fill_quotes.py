@@ -23,6 +23,10 @@ added in front). The text may hold more than the quote (a line number, a page he
 neighbours), a quote may carry on from another place when at least 4 tokens in a row are there, and a label of the
 quote's own (a number, a letter, "Sec", "new law"; or its first words up to a colon) is passed over. A word or a
 number the text does not have at that place is a miss: `MISS ... | exact: <why> at "<words>"`.
+A number after a section word ("Section 32", "§ 39-11-106", "Sec. 46.035") must be in the text after one too, in
+the quote and in an amending clause passed over as a label ("SECTION 8. Section 46.03, Penal Code, is amended ...:"):
+`MISS ... | section: "<word> <number>" is not in the text` (2026-12-21; over 13,000 real parts of two topics it fails
+none, and it catches a changed section number in 1,083 of 1,135 planted bills, against 881 before).
 Prints each miss and exits 1 when there is one. 🔴 Run it once on a planted wrong quote before trusting a clean result,
 and plant a hard one: change one number in a real quote.
 """
@@ -97,6 +101,28 @@ def exact(q, T, idx):
     return None
 
 
+# The number after a section word (2026-12-21, live-audit prep): "Section 1" changed to "Section 32" passed, because the
+# token rule above passes over a label of the quote's own (a number at its start, or one it ends on) and the windows
+# read letters only. The number that follows "Sec.", "Section", "Sections" or "§" in a quote ("45-9-101", "571.010",
+# "23A-2-207") must follow one of them in the text too, every part of it, or be the front of one. Change marks are
+# removed from both first ("13+}-{+3123"). In the text the word may be followed by a line number first ("section 15
+# 571.010"), so the number after that is kept as well; a number broken over a line after a hyphen is joined. Numbers
+# after a space are not part of it ("sec. 5845. (2)" is 5845).
+MARKS = re.compile(r'\[\[-|-\]\]|\{\+|\+\}|\[\+|\+\]|\[-|-\]')
+_N = r'\d+[a-z]?(?:(?:[.:–]|-\s*)\d+[a-z]?)*'
+SECNUM = re.compile(r'(?:\b(?:sec|secs|section|sections)\b\.?|§+)\s*(' + _N + r')(?:\s+(' + _N + r'))?', re.I)
+def _parts(n): return tuple(re.split(r'[.:–]|-\s*', n.lower()))
+def sec_numbers(text):
+    full = {_parts(n) for m in SECNUM.finditer(MARKS.sub('', text)) for n in m.groups() if n}
+    return {n[:k] for n in full for k in range(1, len(n) + 1)}
+def sec_miss(quote, SN, label_first=False):
+    """'' when every section number of the quote is in the text after a section word; else the first that is not"""
+    q = MARKS.sub('', quote)
+    for i, m in enumerate(SECNUM.finditer(q)):
+        if i == 0 and label_first and q[m.end(1):m.end(1) + 1] != '.': continue
+        if _parts(m.group(1)) not in SN: return m.group(0).split()[0] + ' ' + m.group(1)
+    return ''
+
 def main():
     fills, texts = opt('--fills', required=True, usage=USAGE), opt('--texts', required=True, usage=USAGE)
     xx = opt('--state', required=True, usage=USAGE).lower(); flag, skip = opt('--flag'), set(opts('--skip'))
@@ -118,12 +144,19 @@ def main():
             raws = raws + [re.sub(r'\[(?![-+])[^\[\]]*?\]', '', r, flags=re.S) for r in raws]
         variants = [v for r in raws for v in (plain(r).replace('[-', '').replace('-]', ''), plain(re.sub(r'\[-.*?-\]', '', r, flags=re.S)))]
         TT = [(T, index(T)) for T in map(toks, variants)]
+        SN = set().union(*(sec_numbers(v) for v in variants))
         t = ' || '.join(norm(plain(r).replace('[-', '').replace('-]', '')) + ' || ' + norm(plain(re.sub(r'\[-.*?-\]', '', r, flags=re.S))) for r in raws)
         for line in (x.get('operative_text') or '').split('\n'):
             for rx in strips: line = rx.sub(' ', line, count=1)
             m = re.match(r'^\s*' + SEC + r'\s*[\w.\-]+\s*\(.{0,160}?\)\s*:\s*', line, flags=re.I) or re.match(r'^\s*' + SEC + r'\s*[\w.\-]+\s*:\s*', line, flags=re.I)
             q = line[m.end():] if m else line
-            if re.match(r'^\s*(Sec|SEC)', q): q = re.sub(r'^\s*' + SEC + r'\s*[\w.\-]+[^:]{0,160}:\s*', '', q, flags=re.I)
+            if re.match(r'^\s*(Sec|SEC)', q):
+                head = q; q = re.sub(r'^\s*' + SEC + r'\s*[\w.\-]+[^:]{0,160}:\s*', '', q, flags=re.I)
+                # the bill's own amending clause, passed over above ("SECTION 8. Section 46.03, Penal Code, is amended
+                # ...:"): its section numbers are still the bill's words. Its first number is the fill's own label
+                # when no full stop follows it ("Section 571.031 (RSMo), new:"), and is then left alone.
+                wrong = sec_miss(head[:len(head) - len(q)], SN, label_first=True)
+                if wrong: bad += 1; print('MISS', iid, '| section:', '"' + wrong + '" is not in the text |', head[:120])
             q = re.sub(r'^\s*\[[^\]]*\]\s*', '', q)
             q = re.sub(r'^\s*(\([a-zA-Z0-9]{1,4}\)\s*)+', '', q)
             for part in re.split(r'\s*(?:\.\.\.|…)\s*', q):
@@ -134,11 +167,17 @@ def main():
                     w = n.split(); idx = range(0, max(1, len(w) - 7), 4); miss = [i for i in idx if ' '.join(w[i:i + 8]) not in t]
                     if len(miss) > len(idx) * 0.25: bad += 1; print('MISS', iid, len(miss), '/', len(idx), '|', part[:120]); continue
                 # a label of the fill's own in front of the quote ("New Sec. 4 (new law): ...") is not the bill's words
-                qs = [toks(part)] + ([toks(part.split(':', 1)[1])] if ':' in part[:60] else [])
+                pieces = [part] + ([part.split(':', 1)[1]] if ':' in part[:60] else [])
+                qs = [toks(x) for x in pieces]
                 res = [exact(q, T, ix) for q in qs if q for T, ix in TT]
                 if all(res):
                     k, why = max(res); q = qs[0]; bad += 1
                     print('MISS', iid, '| exact:', why, 'at "' + ' '.join(q[max(0, k - 4):k]) + ' >>' + ' '.join(q[k:k + 4]) + '<<" |', part[:120])
+                    continue
+                passed = [x for x, q in zip(pieces, qs) if q and any(exact(q, T, ix) is None for T, ix in TT)]
+                wrong = [sec_miss(x, SN) for x in passed]
+                if wrong and all(wrong):
+                    bad += 1; print('MISS', iid, '| section:', '"' + wrong[0] + '" is not in the text |', part[:120])
     print(f'{bills} bill(s), checked {tot} quote parts; misses {bad}' + (f'; {notext} bill(s) with no saved text' if notext else ''))
     return 1 if bad or notext else 0
 

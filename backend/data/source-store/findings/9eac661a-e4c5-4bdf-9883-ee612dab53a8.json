@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-15T21:13:04.871Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
       }
     },
     {
@@ -40,7 +44,148 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-15T21:13:04.871Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
+      }
+    },
+    {
+      "id": "d4c5176398b699ccf0584d3376527a9f52a62acf1894994aeace071a1f3ed2bc",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Currently - oil, The future is nuclear energy.",
+      "note": "Voter guide questionnaire for the 2024 State Auditor race. Answer to: What do you believe is the most reliable energy source that will supply the growing demand for electricity? Says nothing on drilling or mining.",
+      "subjects": [
+        "most reliable energy source",
+        "energy mix"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "head session (old sources, ut-01)",
+        "fetched_at": "2026-12-23T03:43:36.284Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
+      }
+    },
+    {
+      "id": "86aec6109702e3b9ee902046b9c3093363f4b7b4c1185b4bb15141494c35a951",
+      "kind": "own-words",
+      "url": "https://utahpolicy.com/news-release/64245-tina-cannon-statement-on-supreme-court-decision-to-overturn-roe-v-wade",
+      "date": "2022-06",
+      "date_precision": "unknown",
+      "passage": "The Supreme Court Decision regarding Roe v. Wade is the news the pro-life movement has been fighting for and eagerly anticipating for nearly 50 years. This is a win for the sanctity of life. Over two dozen states will now be abortion free due to trigger laws and state constitutional laws. The pro-abortion movement will marshal their forces, attack the Supreme Court and make every effort to codify into federal law their positions. The battle to make abortion unthinkable will become more intense as blue states seek to codify abortion until birth, while red states will seek to protect life from its very beginning.",
+      "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c91983c896fd3ef216cf47492a7e1f3c82792c20c827e7181f303c5158beef62",
+          "sha256": "c91983c896fd3ef216cf47492a7e1f3c82792c20c827e7181f303c5158beef62"
+        }
+      }
+    },
+    {
+      "id": "4618f476ee3c4100f433d27001c7771c9446c99efcd29d49ea0f87414cc30c55",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+      "note": "Answered by the person. The page is headed: Voter Guide Profile for UT Auditor candidate - Tina Cannon. St. = State, Rep. = House member, Dist. = district. Page opened with Chris present, 2026-12-27.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 17, from a page opened and saved in a visible browser with Chris Andrews present",
+        "fetched_at": "2026-12-27T13:30:00.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/59-cannon.txt",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
+      }
+    },
+    {
+      "id": "c926603df5ece313cd263d5aa4d6f8e9caf0b6edb4fe31c8bc62e36e3ae16c6e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Under what circumstances should an elective abortion be allowed? Rape, Incest, Life of the Mother",
+      "note": "Own answers as a candidate for Utah state auditor in 2024 to the printed questionnaire of a voter guide. The candidate's own answer stands after each printed question or statement. Page opened with Chris present.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 42 (own answers in pages already saved)",
+        "fetched_at": "2026-12-27T21:30:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/59-cannon.txt",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
+      }
+    },
+    {
+      "id": "95988be995ffc5b525c9ba60f81143b675e610581dba11c920bc196e54e9b6f7",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "What most closely matches your view on healthcare: A) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.) B) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options. C) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary. D) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded. C",
+      "note": "The person's own answer to a voter guide questionnaire: the printed question, its four options, then the answer. Page opened and saved with Chris Andrews present, 2026-12-26 or 2026-12-27",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "1dd4070e43b933ba35e58cbf5d846c36d863cf80a087640d8f4462ac49085302",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree A strong and moral society depends upon strong family structure, and public policy should support marriage and family. I don't want government to interfere with religious definitions for marriage or any other religious definition.",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2024-06-25); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
       }
     }
   ],
@@ -94,6 +239,156 @@
       "found": 0,
       "at": "2026-11-24T16:18:52.454Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "offshore drilling",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): only unrelated operators and a different person; nothing on the subject",
+        "search 2 (offshore drilling / leasing Utah): federal lease-sale pages only; nothing naming her",
+        "search 3 (fracking OR coal mining): unrelated people and regions; nothing on the subject",
+        "search 4 (energy issues, run twice): her State Auditor profile and news on audit budgets; nothing on the subject",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): general Utah energy pieces; nothing attributed to her",
+        "search 6 (official site drilling oil gas energy): site operator ignored, no pages from her site on the subject",
+        "her official State Auditor page https://auditor.utah.gov/about-us/meet-auditor-tina-cannon read: no mention of the subject; she is the Utah State Auditor (sworn in January 2025), an office that does not touch drilling or mining policy",
+        "Ballotpedia page fetched: nothing on the subject",
+        "sponsor list: covered by bulk bill data (not a legislator)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:27:16.159Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "sources of the earlier season's answer, read again for this question: https://ivoterguide.com/candidate/52484/race/20343/election/1107"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:43:36.284Z",
+      "by": "head session (old sources, ut-01)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Tina Cannon\" Utah auditor \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Cannon Utah auditor election integrity 2020 election audit statement",
+        "blocked: https://auditor.at.utah.gov/about-us/meet-auditor-tina-cannon (certificate name mismatch; not worked around)",
+        "no other page opened; results showed bio and signature-gathering audit only",
+        "search: \"Tina Cannon\" Utah 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Tina Cannon\" Utah state auditor \"2020 election\" interview OR debate",
+        "search: Tina Cannon Utah 1st District congress candidate 2020 election integrity fraud Trump Biden position",
+        "opened: https://sltrib.com/news/politics/2024/10/15/2024-election-utah-auditor",
+        "opened: https://sltrib.com/news/politics/2024/06/07/auditor-candidates-tina-cannon"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Tina Cannon Utah State Auditor voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://le.utah.gov/interim/2026/pdf/00003861.pdf",
+        "https://utahpolicy.com/?p=74700"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Tina Cannon\" Utah Utah State Auditor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Tina Cannon\" Utah State Auditor campaign website issues abortion life reproductive rights; \"Tina Cannon\" Utah State Auditor candidate questionnaire voter guide answers abortion exceptions weeks; \"Tina Cannon\" Utah State Auditor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 5 opened, 5 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tina Cannon\" Utah State Auditor official campaign website issues priorities",
+        "search: \"Tina Cannon\" Utah State Auditor candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Tina Cannon\" Utah State Auditor \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://sltrib.com/news/politics/2024/10/15/2024-election-utah-auditor",
+        "https://ballotpedia.org/Tina_Cannon_(Utah)",
+        "https://sltrib.com/news/politics/2024/06/07/auditor-candidates-tina-cannon",
+        "https://auditor.at.utah.gov/about-us/meet-auditor-tina-cannon",
+        "https://www.ballotready.org/people/tina-cannon-a75e6f21-0024-437f-a262-4d9d304d6899",
+        "https://sltrib.com/news/politics/2024/11/05/marlo-oaks-tina-cannon-headed-wins",
+        "https://utahpolicy.com/?p=74700",
+        "https://auditor.at.utah.gov/?p=849",
+        "https://auditor.at.utah.gov",
+        "https://auditor.utah.gov",
+        "https://auditor.at.utah.gov/?p=118"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:55:00Z",
+      "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Tina Cannon\" Utah State Auditor candidate questionnaire library book bans: finished",
+        "10 pages listed, 0 opened and read, 10 not opened (closed to our tools, gone or empty)",
+        "blocked: https://www.sltrib.com/news/education/2025/06/18/audit-utah-teachers-librarians/ (NOT OPENED bars Claude by name)",
+        "blocked: https://ivoterguide.com/candidate/52484/race/20343/election/1233 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/52484/race/20343/election/1107 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

@@ -1,6 +1,57 @@
 {
   "politician_id": "e9c692d8-1fe8-41a0-bead-8bb40981874e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b6133b27db0ceaaf973e463d4e2f751b20464d96250cde0662057e65d867fdd5",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/House/2013/HJournal_Final_2SS_11-08-13_Day10_p91_.pdf",
+      "date": "2013-11-08",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "HI House, Third Reading, 2013-11-08: yea (tally 30–19).",
+      "subjects": [
+        "a bill to open marriage to same-sex couples in Hawaii law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aaf02ed189d9769c2fa3447e9c05f491631682f00ad19c2a964d51c11b59f556",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/House/2013/HJournal_Final_2SS_11-06-13_Day08_p24_.pdf",
+      "date": "2013-11-06",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "HI House, Second Reading, 2013-11-06: yea (tally 30–18).",
+      "subjects": [
+        "a bill to open marriage to same-sex couples in Hawaii law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +82,139 @@
       "found": 0,
       "at": "2026-11-21T20:41:15.506Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derek Kawakami \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Derek Kawakami Hawaii statement January 6 Capitol insurrection Trump election",
+        "search: Kawakami Kauai mayor statement Capitol riot OR election Trump Biden 2021 Kauai",
+        "opened: https://www.hawaiipublicradio.org/post/latest-state-officials-congressional-delegation-react-capitol-riot (he is not in it)",
+        "blocked: https://www.mauinews.com/news/local-news/2021/01/hawaii-leaders-condemn-anti-democratic-action/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.041Z",
+      "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Derek Kawakami \"voter ID\" OR \"photo ID\"",
+        "search: Derek Kawakami \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Derek Kawakami voter ID would support instead sworn statement utility bill interview questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Derek Kawakami\" Hawaii Lieutenant Governor asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 6 opened and read, 3 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Derek Kawakami\" Hawaii Lieutenant Governor campaign website issues abortion life reproductive rights; \"Derek Kawakami\" Hawaii Lieutenant Governor candidate questionnaire voter guide answers abortion exceptions weeks; \"Derek Kawakami\" Hawaii Lieutenant Governor abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 6 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Derek Kawakami\" Hawaii Lieutenant Governor oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Derek Kawakami Hawaii Lieutenant Governor campaign website issues abortion; Derek Kawakami Hawaii candidate questionnaire forum abortion Roe v. Wade; What has Lieutenant Governor Derek Kawakami of Hawaii said about abortion?); 16 pages listed or crawled, 8 opened, 4 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Derek Kawakami\" Hawaii Lieutenant Governor candidate questionnaire library book bans: finished",
+        "5 pages listed, 3 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Derek Kawakami of Hawaii Lieutenant Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Derek Kawakami Hawaii Lieutenant Governor official website issues health care\": finished",
+        "19 pages listed, 12 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:17:24Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

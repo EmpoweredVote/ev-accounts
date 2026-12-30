@@ -1,6 +1,54 @@
 {
   "politician_id": "8d2c15bc-5a9f-485d-9ba8-6227355da41f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2d5ad2be95a51219546896399116dfa17359c6150ead878d3863f97e1fc04ed2",
+      "kind": "record",
+      "url": "https://www.nlc.org/wp-content/uploads/2022/06/National-League-of-Cities-Open-Letter-to-Congress-PDF-Final-1.pdf",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "Requiring a waiting period of up to 30 days for the purchase or transfer of all guns so that local police agencies may check the criminal and mental health status of purchasers; 3. Banning the manufacture, sale, importation, or transfer of all automatic and semi-automatic assault- type weapons",
+      "act": "signed",
+      "motion": "Signed, by name with the city (as Councilmember Vancouver, WA), an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine",
+      "note": "Signed, by name with the city (as Councilmember Vancouver, WA), an open letter from local elected officials to Congress (National League of Cities, 2022-06-08): it calls on Congress to quickly enact stronger laws by nine steps; these are the second and third.",
+      "subjects": [
+        "assault weapons ban",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)",
+        "fetched_at": "2026-12-27T04:30:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ae6d773a95acc1cb273f2e0586cd6ea3d1794f24e9c435f4ce20a62cf0e8fab3",
+          "sha256": "ae6d773a95acc1cb273f2e0586cd6ea3d1794f24e9c435f4ce20a62cf0e8fab3"
+        }
+      }
+    },
+    {
+      "id": "6c288d2426de5b223d9bfa8585aa1309dac4a57f565ef052c4be2ed52d24454b",
+      "kind": "own-words",
+      "url": "https://electdianaperez.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Support homelessness prevention programs, including behavioral and mental health treatment services",
+      "note": "Priorities page of the campaign website, as a candidate for the state house. The page has no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-28T16:02:10.535Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +74,218 @@
       "found": 0,
       "at": "2026-11-13T20:39:14.919Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy issues",
+        "natural resources management"
+      ],
+      "places": [
+        "scope check: on the 2026 general-election ballot for state House, District 17, Position 2 (https://ivoterguide.com/candidate/93039/race/34964/election/1502); also a Vancouver city councilor (https://www.camaspostrecord.com/news/2026/jan/08/vancouver-city-councilor-diana-perez-to-run-for-17th-district-position/)",
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name oil gas drilling): nothing on the subject; results were about a different person, the U.S. Representative with a similar surname",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing on the subject; same different-person results as search 1",
+        "search 3 (fracking or coal mining): nothing on the subject; no result named her",
+        "search 4 (energy issues, campaign): nothing on the subject; a voter guide page shows the energy and environment questions unanswered (https://ivoterguide.com/candidate/93039/race/34964/election/1502); her stated priorities are housing, affordability, small business, child care, and managing land and natural resources responsibly (news story, Camas-Washougal Post-Record, 2026-01-08)",
+        "search 5 (fossil fuels, natural gas, coal mine statement): nothing on the subject",
+        "search 6 (official site only): not run as a site search; no campaign site of her own turned up in three searches for one, only voter guides and a news story",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-17-house-position-2/ (403)",
+        "Ballotpedia: no page for her found in search results",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:56:35.412Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 2 opened and read, 4 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Diana Perez\" Washington state representative campaign website issues abortion life reproductive rights; \"Diana Perez\" Washington state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Diana Perez\" Washington state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 1 pages listed, 0 opened, 1 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws"
+      ],
+      "places": [
+        "signature lists of three public letters on gun laws: National League of Cities 2022-06-08, U.S. Conference of Mayors 2022-06-02 and 2023-04-19"
+      ],
+      "found": 1,
+      "at": "2026-12-27T04:30:54Z",
+      "by": "gun-policy Stage 5, signers of three public letters matched to the roster (step 67)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "one search (interviews, debates and opinion pieces), no date limit: finished; 8 pages listed, 3 opened and read, 5 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Diana Perez\" Washington house of representatives official campaign website issues priorities",
+        "search: \"Diana Perez\" Washington house of representatives candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Diana Perez\" Washington house of representatives \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://origin.camaspostrecord.com/news/2026/jan/08/vancouver-city-councilor-diana-perez-to-run-for-17th-district-position/",
+        "https://arcwa.org/wp-content/uploads/2026/06/Diana_Perez-1.pdf",
+        "https://washingtonstatestandard.com/voter-guides/contests/legislative-district-17-house-position-2/",
+        "https://bluevoterguide.org/district/WA/Washington_House_of_Representatives_District_17/55614/721",
+        "https://bluevoterguide.org/WA/candidate_Diana_Perez/762390?lang=es",
+        "https://www.ballotready.org/people/diana-perez-acbe2c2c-6381-4014-906f-dffe9832dc1e"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Diana Perez Washington state representative campaign website issues abortion; Diana Perez Washington candidate questionnaire forum abortion Roe v. Wade; What has state representative Diana Perez of Washington said about abortion?); 20 pages listed or crawled, 9 opened, 7 barred by the site's robots file, 4 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.855Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.206Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Diana Perez\" Washington state representative candidate questionnaire library book bans: finished",
+        "4 pages listed, 1 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/93039/race/34964/election/1502 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/93039/race/28806/election/1435 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "sponsor lists",
+        "roll calls"
+      ],
+      "places": [
+        "pages already saved for all Season 3 topics, bill sessions on file, group letters on homelessness; no web search of this person yet"
+      ],
+      "found": 1,
+      "at": "2026-12-28T16:02:10.535Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.128Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Diana H. Perez of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Diana H. Perez Washington house of representatives official website issues health care\": finished",
+        "12 pages listed, 10 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:14:57Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

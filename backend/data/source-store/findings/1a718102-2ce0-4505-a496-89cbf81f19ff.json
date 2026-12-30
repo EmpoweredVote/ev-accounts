@@ -1,0 +1,255 @@
+{
+  "politician_id": "1a718102-2ce0-4505-a496-89cbf81f19ff",
+  "findings": [
+    {
+      "id": "ebcba320496a5bdb2f9793d9a0d56a0a83de38da604cff54e45b896d9e49b550",
+      "kind": "own-words",
+      "url": "https://www.claytontuckertx.com/big_bend_supreme_court_ruling_statement",
+      "date": "2026-11-10",
+      "date_precision": "day",
+      "passage": "Protecting our border and protecting our Texas heritage should go hand in hand. We should never have to sacrifice one for the other.",
+      "note": "Statement on a court ruling that allows a border wall in Big Bend, on the person's own site. It objects to \"spending billions of taxpayer dollars to scar Big Bend\".",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)",
+        "fetched_at": "2026-12-27T17:51:07.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ff8a691f75482e8485b9f1e27cae6189f72a28b9d540ec6628f66e705d743c18",
+          "sha256": "ff8a691f75482e8485b9f1e27cae6189f72a28b9d540ec6628f66e705d743c18"
+        }
+      }
+    },
+    {
+      "id": "6eae4b8f397944739d5f279bedd9a7be4b8bbde4abc956824e12c64826c4ed2c",
+      "kind": "own-words",
+      "url": "https://www.claytontuckertx.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "All Texans deserve affordable, timely healthcare.",
+      "note": "Campaign issues page, healthcare summary.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Clayton Tucker\" Texas Texas Agriculture Commissioner guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 11 opened and read, 7 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Clayton Tucker\" Texas Agriculture Commissioner campaign website issues abortion life reproductive rights; \"Clayton Tucker\" Texas Agriculture Commissioner candidate questionnaire voter guide answers abortion exceptions weeks; \"Clayton Tucker\" Texas Agriculture Commissioner abortion interview OR debate OR statement ban weeks exceptions Roe viability); 10 pages listed, 6 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site, from the voting-rights search of the same words; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 27 pages listed, 14 opened and read, 13 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Clayton Tucker\" Texas Agriculture Commissioner oil gas drilling energy production: finished",
+        "1 pages listed, 1 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Clayton Tucker\" Texas Agriculture Commissioner official campaign website issues priorities",
+        "search: \"Clayton Tucker\" Texas Agriculture Commissioner candidate questionnaire voter guide answers voter ID election integrity",
+        "search: \"Clayton Tucker\" Texas Agriculture Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://texasmonthly.com/news-politics/texas-agriculture-commissioner-clayton-tucker/",
+        "https://www.texastribune.org/2026/10/15/texas-election-2026-agriculture-commissioner-nate-sheets-clayton-tucker/",
+        "https://www.ksat.com/news/texas/2026/10/15/in-race-to-lead-texas-agriculture-department-sheets-and-tucker-clash-on-data-centers-credentials/",
+        "https://www.ballotready.org/people/clayton-tucker",
+        "https://www.tpr.org/2026-11-04/democrat-clayton-tucker-wins-texas-agriculture-commissioner-race",
+        "https://www.kut.org/politics/2026-11-04/texas-agriculture-commissioner-election-results-2026",
+        "https://www.newsfromthestates.com/node/432937",
+        "https://ballotpedia.org/Clayton_Tucker",
+        "https://communityimpact.com/central-austin/election/q-a-get-to-know-the-candidates-running-for-texas-agriculture-commissioner/",
+        "https://www.tpr.org/government-politics/2026-10-20/candidates-for-texas-agriculture-commissioner-spar-over-eligibility-for-office",
+        "https://goodparty.org/people/clayton-tucker-915fdfa9"
+      ],
+      "found": 0,
+      "at": "2026-12-27T04:09:26Z",
+      "by": "voting-rights Stage 5 web search of November 2026 winners, step 21"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "four web searches a person, the person's own sites"
+      ],
+      "found": 1,
+      "at": "2026-12-27T17:51:07.000Z",
+      "by": "border-security state officials in TX, AZ, CA, NM and FL (step 40)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (Clayton Tucker Texas Agriculture Commissioner campaign website issues abortion; Clayton Tucker Texas candidate questionnaire forum abortion Roe v. Wade; What has Agriculture Commissioner Clayton Tucker of Texas said about abortion?); 17 pages listed or crawled, 7 opened, 8 barred by the site's robots file, 2 would not open; no words or acts of the person on abortion found on the pages that opened"
+      ],
+      "found": 0,
+      "at": "2026-12-27T20:56:00Z",
+      "by": "abortion Stage 5 step 41 (a fresh search for the rest of the state and federal group)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.840Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Clayton Tucker\" Texas Agriculture Commissioner candidate questionnaire library book bans: finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/53259/race/32326/election/1471 (closed to us)",
+        "blocked: https://ivoterguide.com/candidate/53259/race/8288/election/791 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.204Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.127Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Clayton Tucker of Texas Texas Agriculture Commissioner said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Clayton Tucker Texas Texas Agriculture Commissioner official website issues health care\": finished",
+        "19 pages listed, 13 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:08:49Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -398,7 +398,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T01:42:02.080Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3423b86d4f7e72222bf0383f45e023eef4aa394d29976d4eb8d38bfb3b21ce27",
+          "sha256": "3423b86d4f7e72222bf0383f45e023eef4aa394d29976d4eb8d38bfb3b21ce27"
+        }
       }
     },
     {
@@ -461,6 +465,678 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "1d716b71ca74d5ff45d71e0c38cc22f53d0df9f638cb88aec78332eed42dc6df",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "nay",
+      "motion": "Passage: House Vote #772",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA House, Passage: House Vote #772, 2022-03-25: nay (tally 97–61); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "97a044db97e6d6d4c63c0dfe9cb4f6e7c622b8ddda68554442ccbfbb983076cb",
+      "kind": "record",
+      "url": "http://www.legis.ga.gov/Legislation/20232024/221783.pdf",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "WHEREAS, Donald John Trump lost the 2020 presidential election, both nationally and in the State of Georgia;",
+      "act": "sponsor",
+      "motion": "Sponsor of GA HR869 (2024): Secretary of State; keep Donald John Trump off any ballots related to nomination of candidates for election to Office of President; urge",
+      "note": "The measure they sponsored, dated 2024-01-24; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c9d6e1730587729df560dbb85e7f932acc0b833c4c510fe0d5a59dcefb2abc7b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #93",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #93, 2017-02-23: yea (tally 162–1); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "1f3accae20388b5ce82b84627ca29dbce5c81f2d774be3deeb7238564f25b992",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #355",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #355, 2017-03-28: yea (tally 168–1); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "20ed303ba81605d20f3bb26e86746e1874feee3a1d810fb8af292465b177b96d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50136",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-205-2017",
+      "act": "yea",
+      "motion": "House Vote #448",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "GA House, House Vote #448, 2018-01-29: yea (tally 164–2); census gate: near-unanimous.",
+      "subjects": [
+        "Adds public notice and a 30-day comment period before a drilling permit is decided",
+        "Creates a severance tax on oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/GA-HB-205-2017.enrolled.txt",
+          "sha256": "80376fd4f6ea9d8ad107d3872129286474c4cb92a9eef217202391ceec743384"
+        }
+      }
+    },
+    {
+      "id": "a34e27e31cfd1a6865c80d5d198dac463a032fd0b8bbeef6012ec6c308a700f9",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/54340",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-48-2019",
+      "act": "yea",
+      "motion": "House Vote #369",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, House Vote #369, 2019-04-02: yea (tally 125–36); census gate: none.",
+      "subjects": [
+        "states opposition to oil and gas exploration and drilling off Georgia's coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-48-2019.introduced.txt",
+          "sha256": "e005bdc3912508ee31af01ac4f4a7398c4c6a75369e5cced71696037abedf828"
+        }
+      }
+    },
+    {
+      "id": "22f0ec80f39f961f116bd63ba5c89d8df26a8526a5f567f721f296d87e84ab0c",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63157",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HR-1147-2021",
+      "act": "nay",
+      "motion": "Adopt: House Vote #874",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "GA House, Adopt: House Vote #874, 2022-04-04: nay (tally 99–70); census gate: none.",
+      "subjects": [
+        "asks the president to resume federal lease sales and prepare a new offshore leasing program",
+        "calls for an end to restrictions on developing onshore and offshore oil and natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/GA-HR-1147-2021.introduced.txt",
+          "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
+        }
+      }
+    },
+    {
+      "id": "3150cfd2cd5b21a496ebe45a8cb97943065ee6ee4f99e3deb021db0b2a5d20e1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: nay (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cb82500a835d6cd86182476ea91be96d3e0d3529f61ce2d1ec06272df158e7e6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "Passage: House Vote #795",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Passage: House Vote #795, 2014-03-18: nay (tally 105–64); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4defdff21e9dc92666945b79bb638d24a6c7c9e1f8a2b0c241a15dcd685af6bb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/221783",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "Donald John Trump lost the 2020 presidential election, both nationally and in the State of Georgia",
+      "act": "sponsor",
+      "motion": "GA HR 869 (2024): asks to keep Donald Trump off the 2024 ballot",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4ae0d93b96c1238beffab93a1a7d168994b6a694ec7203c6c989b4404e5f82d3",
+      "kind": "record",
+      "url": "https://s3.documentcloud.org/documents/23808781/final_-call-for-special-legislative-session-to-consider-gun-safety-legislation-284-1.pdf",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "We request a special legislative session to consider the following bills: 1) HB 44 - Universal Background Check Act - Requires that everyone who acquires a gun, including through private gun sales and transfers, undergoes a background check. 2) HB 135 and 161 - Safe Storage - HB 135 establishes that failure to secure a firearm that is subsequently accessed by a minor and publicly displayed or used for a threat of violence, or accessed by anyone and used for a crime, or to cause injury or death shall be a misdemeanor. HB 161 requires that any firearm that might be accessed by a minor be safely secured. 3) HB 584 - Georgia Red Flag Protective Order Act - Permits state courts to order the temporary removal of firearms from a person they believe may present an imminent danger to themselves or others. ... These common sense measures are proven policy solutions to curb gun violence.",
+      "act": "signed",
+      "motion": "Signed: letter of 71 Georgia House members to the governor, the House speaker and the lieutenant governor, May 10, 2023, \"Call for special legislative session to address gun safety legislation\"",
+      "note": "Letter printed in full with the names of 71 House members on page 4; this person is listed there as \"Rep. Kimberly Alexander, HD 66\". The letter asks for a special session and a special committee that would hear testimony \"and vote on these proposals\"; the three dots in the passage stand for footnotes between two pages. The same letter is stored for every signer on file. Opened by Claude in a browser with a person present on 2026-12-26 (the site refuses our plain tools).",
+      "subjects": [
+        "background checks for every gun buyer, private sales included",
+        "safe storage of guns",
+        "red flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 54",
+        "fetched_at": "2026-12-26T22:52:22Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/03-georgia-letter.pdf",
+          "sha256": "7038394b35c25b7f667774ae24cb51feb70130c22b18424120d554011dc36a44"
+        }
+      }
+    },
+    {
+      "id": "c2e6ffb7935aecc024fc0cc4a4d972a557a1573ec061b1331d8bb45393ecc7fd",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20192020/181405",
+      "date": "2019-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-106-2019",
+      "act": "nay",
+      "motion": "House Vote #288",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA House, House Vote #288, 2019-03-25: nay (tally 104–67).",
+      "subjects": [
+        "let the governor ask the federal government to waive some Affordable Care Act rules for health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b006b39802874cb410bfb5b2049dfc357d56bfeefdc3894fb84d388fde9b9363",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20132014/143506",
+      "date": "2014-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-707-2013",
+      "act": "nay",
+      "motion": "House PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "GA House, House PASSAGE, 2014-03-03: nay (tally 115–59).",
+      "subjects": [
+        "bar the state from running a health insurance marketplace and bar the insurance commissioner from enforcing the federal health law's insuran"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aaea16fdefe79906b04612187296511b57e74ec7071a52b1e1390560746e7e56",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-02-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #142",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #142, 2017-02-28: nay (tally 111–62).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "75ce9aa3b34ad40afafb0a993d8dc713f12ee454fe81a70793ed8892610009c0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #396",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #396, 2017-03-30: nay (tally 100–65).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5d5dbc3634ab4601935bfc88b88aa9b6eae7bed16a1786409911437deaaa69d3",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2018-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #854",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #854, 2018-03-29: nay (tally 99–54).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9607953ba66753a0ae067a82e675093e8a3fb8257114199e1879a50ed9c4d3e2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "nay",
+      "motion": "Passage: House Vote #206",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #206, 2021-03-08: nay (tally 98–71).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0135b7a744cb9c5f74470831c6d19ea4db951f8ed31d729d7b3f967305c8908",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "nay",
+      "motion": "Agree To Senate Sub As Am: House Vote #591",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Agree To Senate Sub As Am: House Vote #591, 2022-03-03: nay (tally 94–66).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddbd030a69f8f7e13af38639c4539183b8832a25888cd44bbf8017f5b6ddc296",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59811",
+      "date": "2022-04-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-517-2021",
+      "act": "nay",
+      "motion": "Adopt Ccr: House Vote #903",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Adopt Ccr: House Vote #903, 2022-04-04: nay (tally 98–68).",
+      "subjects": [
+        "let people claim a larger state tax credit for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1a9e3f5e73c0e6f43e431dec76ad82185aa00cdcc3ae318826ccd7b5f8e2acb4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59080",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-47-2021",
+      "act": "nay",
+      "motion": "Passage: House Vote #309",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #309, 2021-03-25: nay (tally 91–71).",
+      "subjects": [
+        "let more children with disabilities get state scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "790947c92671be65d88ecdb88c29fba013945d459db8545fc7cfe55df28bdbb2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Passage: House Vote #369",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #369, 2023-03-29: nay (tally 85–89).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "29a5b136da6b84617f76665e3bde1bda1ff0c6a47d3e971f1ec91656b7becbe5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "nay",
+      "motion": "Passage: House Vote #697",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Passage: House Vote #697, 2024-03-14: nay (tally 91–82).",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b2968e58ab28efb5defc2d1483ced9c61fc3701e36d9e974077c213e2371b47",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72910",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-1220-2025",
+      "act": "nay",
+      "motion": "House Vote #616",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #616, 2026-03-04: nay (tally 106–63).",
+      "subjects": [
+        "let more military families and students with disabilities get private school scholarships that are paid by donors who receive a state tax cr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aca23691897687358bfe7859984ed0ad792096ff5564ecfbb807a7b1d53623eb",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #267",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #267, 2025-03-06: nay (tally 98–75).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e38987028146b91b83242cd2ee7b779c26c2358e61589964b0158e9f39e7e00",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "nay",
+      "motion": "House Vote #831",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, House Vote #831, 2026-03-31: nay (tally 99–67).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "13c447112564555511fbed1cca71efbddb4d9791767e1a85792c6d3d9598f6a4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/62378",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1458-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1458 (2022): Buildings and housing; prohibit discrimination based on age, creed, disability, gender identity, sexual orientation, and source of income",
+      "subjects": [
+        "a bill to ban housing discrimination in Georgia based on sexual orientation, gender identity and other traits"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -522,6 +1198,156 @@
       "found": 1,
       "at": "2026-11-12T01:42:02.080Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.222Z",
+      "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Georgia General Assembly candidate questionnaire voter ID",
+        "search: Georgia state House candidate voter guide photo ID absentee ballot answer",
+        "search: Georgia legislator SAVE Act proof of citizenship statement",
+        "search: Georgia Democratic state senator says voter ID law SB 202 absentee ID interview",
+        "search: Georgia Republican state representative voter ID campaign issues election integrity page",
+        "search: Georgia legislature proof of citizenship voter registration bill 2026 lawmakers quoted",
+        "search: Georgia Senate candidate debate voter ID election 2024 state house",
+        "search: GPB candidate Q&A Georgia legislature voting rights ID requirements",
+        "search: Georgia lawmakers voter ID driver's license number absentee ballot SB 189 2024 statement",
+        "search: Georgia Legislative Black Caucus SAVE America Act statement",
+        "search: Georgia state representative op-ed voter ID photo ID polls",
+        "search: Georgia legislators newsletter election bill citizenship verification voter rolls 2025 2026",
+        "search: Saira Draper SAVE Act AJC op-ed Elizabeth Johnson David Worley",
+        "search: Tim Fleming voter ID REAL ID to vote Georgia House election committee",
+        "search: Georgia House proof of citizenship bill Houston Gaines Victor Anderson Scott Hilton debate vote 2026",
+        "search: Georgia Recorder Senate crossover day proof of citizenship SB 568 senators said",
+        "search: Georgia Recorder voter ID bill REAL ID Democrats Republicans House vote lawmakers 2026",
+        "search: SR 4EX Georgia citizen voting constitutional amendment special session senators",
+        "search: Henry McNeal Turner Voting Rights Act Georgia Nikki Merritt Kim Jackson Josh McLaurin voter ID",
+        "search: Georgia state senator Elena Parent OR Sally Harrell OR Derek Mallow absentee ID number voting law said",
+        "search: Georgia SB 202 voter ID absentee legislators quoted debate",
+        "search: Georgia House bill proof of citizenship voter registration legislators say hearing",
+        "search: Georgia SB 189 2024 voter ID absentee Democrats Republicans floor debate",
+        "search: Georgia SAVE Act legislators Georgia Senate resolution proof of citizenship",
+        "search: Georgia constitutional amendment citizens only voting 2022 Ehrhart Sainz Efstration voter ID",
+        "search: Georgia 2025 voter ID bill absentee ballot Senate Ethics committee Max Burns Elena Parent",
+        "search: Georgia 2026 special session SR 4EX noncitizen voting amendment House debate",
+        "search: Georgia House votes down constitutional noncitizen voting ban Democrats Rep. said",
+        "search: Georgia House HB 531 absentee ID 2021 Democrats Republicans debate Rep.",
+        "search: Georgia SB 241 2021 OR HB 334 photo ID absentee Rep. names",
+        "search: Georgia Recorder voter ID photo ID constitutional amendment SR 838 Dolezal",
+        "search: Georgia legislators SAVE America Act state lawmakers statement Democrats",
+        "search: Georgia Senate crossover day 2026 voter ID amendment fails senators said",
+        "search: Georgia House Democrats Draper Panitch Romman voter ID proof of citizenship",
+        "search: Georgia HB 397 2025 voter ID OR citizenship House debate",
+        "search: Georgia legislature 2026 noncitizen voting special session House vote Georgia Recorder",
+        "search: Georgia Democratic legislators SAVE America Act proof of citizenship statement",
+        "search: Georgia state representative op-ed voter ID absentee ballot SB 202",
+        "search: Georgia legislative black caucus press release voter ID proof of citizenship",
+        "search: Georgia Senate Republican caucus press release photo ID absentee ballots bill signed",
+        "search: Georgia lawmakers letter Congress SAVE Act voting citizenship",
+        "search: Georgia House proof of citizenship voter registration bill 2025 2026 Rep. quoted",
+        "search: Sen. Elena Parent OR Josh McLaurin OR Kim Jackson voter ID statement",
+        "search: Rep. Saira Draper OR Ruwa Romman OR Scott Holcomb voter ID absentee citizenship",
+        "search: Georgia lawmaker newsletter voter ID mail ballots driver's license number legislative update",
+        "search: Georgia Republican legislators Chuck Efstration OR Shaw Blackmon OR Tim Fleming election bill ID",
+        "search: Georgia Democrats lawsuit voter ID amicus brief legislators joined",
+        "search: Georgia General Assembly 2026 election bills citizenship verification voter rolls lawmakers react",
+        "search: Georgia Democratic caucus statement noncitizen voting constitutional amendment SR 4EX special session",
+        "search: Jesse Petrea citizenship voting bill Georgia House statement",
+        "search: Henry McNeal Turner Georgia Voting Rights Act legislators announce Merritt Draper voter ID",
+        "search: Georgia Senate bill 2026 voter ID absentee ballot Democrats Sen. Harold Jones OR Derek Mallow OR Sally Harrell opposed",
+        "search: Georgia state lawmakers sign letter oppose SAVE Act Georgia Senate House Democrats",
+        "https://wjla.com/news/nation-world/georgia-house-passes-gop-bill-rolling-back-voting-access"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kimberly Alexander\" Georgia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.legis.ga.gov/api/legislation/document/20232024/221783"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.260Z",
+      "by": "stage5-step25"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Kimberly Alexander\" Georgia state representative campaign website issues abortion life reproductive rights; \"Kimberly Alexander\" Georgia state representative candidate questionnaire voter guide answers abortion exceptions weeks; \"Kimberly Alexander\" Georgia state representative abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 5 opened, 2 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T03:40:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 2 (step 18)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kimberly Alexander\" Georgia state representative oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Kimberly Alexander\" Georgia state representative candidate questionnaire library book bans: finished",
+        "7 pages listed, 4 opened and read, 3 not opened (closed to our tools, gone or empty)",
+        "blocked: https://ivoterguide.com/candidate/46773/race/11783/election/796 (closed to us)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
     }
   ]
 }

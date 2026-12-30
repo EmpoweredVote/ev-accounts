@@ -1,0 +1,38 @@
+{
+  "id": "US-S-5118-2026",
+  "scope": "federal",
+  "title": "S 5118 (119th Congress): Local Input Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/5118",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/2/s/BILLS-119s5118is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "119 S5118 IS: Local Input Act U.S. Senate 2026-07-23 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II119th CONGRESS2d SessionS. 5118IN THE SENATE OF THE UNITED STATESJuly 23, 2026Mr. Luján introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo require the Secretary of the Interior to meaningfully involve the public and State, Tribal, and local government officials prior to determining whether to offer certain parcels of land for oil or gas leasing, and for other purposes.1.Short titleThis Act may be cited as the Local Input Act.2.Requirement for meaningful involvement in leasing determinations(a)Meaningful involvement(1)In generalPrior to offering a parcel of land for oil or gas leasing under section 17 of the Mineral Leasing Act (30 U.S.C. 226), the Secretary of the Interior shall meaningfully involve the public and State, Tribal, and local government officials in determining whether to offer that parcel for leasing under that section.(2)Minimum requirementsThe meaningful involvement required under paragraph (1) for a parcel of land shall include, at a minimum—(A)public disclosure of—(i)the proposal to offer the parcel for leasing; and(ii)an analysis of the expected effects of offering the parcel for leasing on—(I)the surface and subsurface resources of the parcel; and(II)uses of the parcel other than uses for oil or gas activities, including any uses considered in a land use plan developed for the parcel under section 202 of the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1712);(B)an opportunity for the public to comment on the proposal; and(C)consideration of any input, including from—(i)the public;(ii)State and local governments; and(iii)government-to-government consultation with federally recognized Indian Tribes.(b)Leasing determinationBased on the meaningful involvement required under subsection (a) for a parcel of land, the Secretary of the Interior may decide not to offer that parcel for oil or gas leasing under section 17 of the Mineral Leasing Act (30 U.S.C. 226).",
+  "sponsors": [
+    {
+      "name": "Ben Ray Luján",
+      "politician_id": "27d57833-842f-427c-bedd-aa1695fe550f",
+      "role": "prime",
+      "version": "introduced 2026-07-23"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:44:51.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5118-2026.introduced.txt",
+      "sha256": "feab6aa4bd4fea5f55f146b662d393dc9a5c088fc6d1b39f4683387ebf6872e6"
+    }
+  }
+}

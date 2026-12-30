@@ -1,0 +1,148 @@
+{
+  "politician_id": "e9b045ad-253d-46a1-a07b-c51e153fd718",
+  "findings": [
+    {
+      "id": "7f735619fb66920a3ddf6c3eff1fa410e94b81bb25195c16fbb115fa81f58ecf",
+      "kind": "own-words",
+      "url": "https://verifiedvoting.org/a-spotlight-on-election-officials-steve-dennison/",
+      "date": "2022-08-16",
+      "date_precision": "day",
+      "passage": "There’s quite a spotlight on election officials right now and, while our work should be transparent and scrutinized, the level of mistrust toward election officials right now isn’t warranted. We got it right in 2020 in Deschutes County and throughout Oregon — we executed our processes the same way we always do — and our hand count audit proved it.",
+      "note": "Written questions and answers with Verified Voting.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:08:52.021Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ec0396290e32e037c7c029b4697cf1140345dfb8178e812b8fdab3280d5033b0",
+          "sha256": "ec0396290e32e037c7c029b4697cf1140345dfb8178e812b8fdab3280d5033b0"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Deschutes County Oregon \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners clerk sheriff",
+        "search: Deschutes County clerk Steve Dennison SAVE America Act vote by mail Chang DeBone",
+        "https://www.klcc.org/politics-government/2026-04-02/with-a-national-vote-by-mail-fight-ahead-central-oregon-leaders-say-some-damage-is-already-done",
+        "https://www.opb.org/article/2026/09/15/deschutes-county-clerk-mail-in-voting-oregon-politics/",
+        "https://ktvz.com/news/government-politics/2025/08/19/president-trump-plans-executive-order-in-attempt-to-end-mail-in-ballots-how-it-could-affect-central-oregon-voters/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison\" Deschutes County Oregon asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison\" Deschutes County Oregon guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://verifiedvoting.org/a-spotlight-on-election-officials-steve-dennison/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:08:52.021Z",
+      "by": "claude-opus-5-6"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Steve Dennison\" Deschutes County County Clerk Oregon campaign website issues abortion life reproductive rights; \"Steve Dennison\" Deschutes County County Clerk Oregon candidate questionnaire voter guide answers abortion exceptions weeks; \"Steve Dennison\" Deschutes County County Clerk Oregon abortion interview OR debate OR statement ban weeks exceptions Roe viability); 7 pages listed, 4 opened, 3 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-26T21:00:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 4 (step 21)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison\" Deschutes County Oregon oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:37:17.413Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison\" Deschutes County Oregon candidate questionnaire library book bans: finished",
+        "1 pages listed, 1 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T12:19:46.219Z",
+      "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Steve Dennison Deschutes County Oregon county clerk candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 15 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T11:28:46Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

@@ -20,6 +20,10 @@ Fetched 2026-11-26.
   made with the project's `minutesTextFromPdf`, kept to PDF pages 3-5 only: the motion that opens Ord 2026-06 (page 3)
   and "Reasonable Condition #5: This Reasonable Condition 05 is sponsored by Councilmember Zulich." (pages 4-5), a
   condition heading printed with no "Synopsis". The pages hold no Zoom details; nothing is changed.
+- `minutes/2026-12-16-memorandum.txt`: the clerk's Memorandum for the 2026-12-16 Regular Session (OnBoard meeting file
+  17935, https://bloomington.in.gov/onboard/meetingFiles/17935/download, fetched 2026-12-29), whole, as layout text made
+  with the project's `minutesTextFromPdf`. Its agenda numbers are printed straight against the headings
+  ("7.3.Ordinance 2026-40").
 - `packets/*.txt`: City of Bloomington Common Council meeting packets (public city records, OnBoard meeting files
   `https://bloomington.in.gov/onboard/meetingFiles/<id>/download`, fetched 2026-11-28), as layout text made with the
   project's own `extractPdfItems` + `layoutLines` (what `minutesTextFromPdf` gives), kept to the listed PDF pages only. The

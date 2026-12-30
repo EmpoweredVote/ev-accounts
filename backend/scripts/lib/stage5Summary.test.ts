@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  actClaimProblems, gateAndSubjectProblems, billTextProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
+  actClaimProblems, pronounProblems, gateAndSubjectProblems, billTextProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
   type SummaryDraft, type SummaryCheck,
 } from './stage5Summary.js';
 import { shownSha256 } from './stage5QuoteCheck.js';
@@ -72,7 +72,20 @@ describe('lintSummary', () => {
   });
   it('reads a middle initial as part of a name, not a sentence end', () => {
     expect(lintSummary(led('Danica A. Roem voted for A.', 'Richard H. Stuart voted for B.'), ctx(fs))).toEqual([]);
+    expect(lintSummary(led('J.D. Diggs voted for A.', 'Bob voted for B.'), ctx(fs))).toEqual([]);
     expect(lintSummary(led('He voted for it. She voted for B.'), ctx(fs)).join()).toMatch(/more than one sentence/);
+    // a first name written short is not a sentence end (Wm. Weston J. Newton, South Carolina)
+    expect(lintSummary(led('Wm. Weston J. Newton voted for it.'), ctx(fs)).join()).not.toMatch(/more than one sentence/);
+  });
+  it('reads "Roe v. Wade" as one name, not a sentence end (abortion, 2026-12-26)', () => {
+    expect(lintSummary(led('Smith backs the Roe v. Wade standard.'), ctx(fs)).join()).not.toMatch(/more than one sentence/);
+    expect(lintSummary(led('Smith backs Roe v. Wade. Jones does not.'), ctx(fs)).join()).toMatch(/more than one sentence/);
+  });
+  it('refuses a cited quotation that ends in its own full stop (border-security, 2026-12-27)', () => {
+    expect(lintSummary(led('Smith wrote: "We must secure the border."'), ctx(fs)).join()).toMatch(/full stop inside the quotation mark/);
+    expect(lintSummary(led('Smith wrote: “We must secure the border.”'), ctx(fs)).join()).toMatch(/full stop inside the quotation mark/);
+    expect(lintSummary(led('Smith wrote: "We must secure the border".'), ctx(fs)).join()).not.toMatch(/full stop inside/);
+    expect(lintSummary(led('Smith spoke of "Washington, D.C."'), ctx(fs)).join()).not.toMatch(/full stop inside/);
   });
   it('refuses the word rung and a rung number', () => {
     expect(lintSummary(led('Holds rung 3.'), ctx(fs)).join(' ')).toMatch(/rung/i);
@@ -246,6 +259,29 @@ describe('actClaimProblems: "sponsored" or "voted" must match the cited findings
   });
 });
 
+describe('the closing "why no position" sentence of a doesnt-fit summary', () => {
+  const blank = { ...code, outcome: 'doesnt-fit' } as Stage5Code;
+  const why = { text: 'That shows a direction, not how far he would go.', why: true };
+  const withWhy = (...sentences: SummaryDraft['sentences']): SummaryDraft => ({ politician_id: PID, topic_key: 'gun-policy', sentences });
+  const one = { text: 'A.', cites: ['f1'] };
+  const lint = (d: SummaryDraft, c = blank) => lintSummary(d, { findings: [f1, f2], code: c, sides: '1,2,3/4,5' });
+  it('is required once, last, without cites; one cited sentence still needs no opening line', () => {
+    expect(lint(withWhy(one, why))).toEqual([]);
+    expect(lint(withWhy(one)).join(' ')).toMatch(/ends with one "why" sentence/);
+    expect(lint(withWhy(why, one)).join(' ')).toMatch(/must be the last sentence/);
+    expect(lint(withWhy(one, { ...why, cites: ['f1'] })).join(' ')).toMatch(/carries no cites/);
+    expect(lint(withWhy(one, { ...why, text: 'It fits no rung.' })).join(' ')).toMatch(/ladder wording/);
+  });
+  it('is refused on a seated summary', () => {
+    expect(lint(withWhy(one, why), { ...code, outcome: 'seated' } as Stage5Code).join(' ')).toMatch(/only a doesnt-fit summary/);
+  });
+  it('renders with no marker and rests on every cited finding', () => {
+    const r = buildSummary(withWhy(one, why), [f1, f2]);
+    expect(r.text).toBe('A [1]. That shows a direction, not how far he would go.');
+    expect(r.cites).toEqual([['f1'], ['f1']]);
+  });
+});
+
 describe('gateAndSubjectProblems: a subject-only bill and a gated vote called a position', () => {
   const rec = (id: string, bill: string, gate?: string): Finding => ({
     id, kind: 'record', url: `https://example.gov/${bill}`, date: '2024-01-01', date_precision: 'day', act: 'yea', instrument_id: bill,
@@ -307,5 +343,18 @@ describe('billTextProblems: a bill described with no stored text (Ruling 8, 2026
   });
   it('names each textless bill once when a part cites one with text and one without', () => {
     expect(one('He voted for bills to require ID and to end drop boxes.', ['t1', 'n2'])).toEqual([expect.stringMatching(/UT-SB-9-2025/)]);
+  });
+});
+
+describe('pronounProblems and the surname Her', () => {
+  const d = (text: string): SummaryDraft => ({ politician_id: 'p', topic_key: 'gun-policy', sentences: [{ text, cites: ['f1'] }] }) as SummaryDraft;
+  it('lets the surname through for that person only', () => {
+    expect(pronounProblems(d('In the House, Her sponsored a bill.'), 'Kaohly Her')).toEqual([]);
+    expect(pronounProblems(d('Her sponsored a bill.'), 'Mary Lee')).toHaveLength(1);
+    expect(pronounProblems(d('Her sponsored a bill.'))).toHaveLength(1);
+  });
+  it('still refuses a real pronoun about a person named Her, even after the surname', () => {
+    expect(pronounProblems(d('Her voted for her bill.'), 'Kaohly Her')[0]).toMatch(/pronoun "her"/);
+    expect(pronounProblems(d('Her said she would vote yes.'), 'Kaohly Her')[0]).toMatch(/pronoun "she"/);
   });
 });

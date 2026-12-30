@@ -60,9 +60,10 @@ export const STORE_ID_RE = /\b[A-Z]{2}-[A-Z]+(?:-[A-Z0-9]+)*-(?:19|20)\d{2}\b/g;
 export const LABEL_RE = /(?<![\w.#-])(?:[SQCDLW]\d{1,2}|H\d{1,2}|R\d{1,2}(?:-(?:[A-Z]{1,3}|\d{1,2}))?)(?![\w.-]*\d)(?!-[A-Za-z])/g;
 
 /** `GA-HB-1324-2025` → `hb1324`, the gate's canonical form; null for ids with no number after the type.
- *  An older Colorado id keeps the session year in the number: `CO-SB25-003-2025` → `sb3`. */
+ *  An older Colorado id keeps the session year in the number: `CO-SB25-003-2025` → `sb3`.
+ *  `US-H-R-26-2023` → `hr26` (two House bills are stored that way). */
 export function storeIdToken(id: string): string | null {
-  const m = /^[A-Z]{2}-([A-Z]+)(?:\d{2})?-0*(\d+)\b/.exec(id);
+  const m = /^[A-Z]{2}-([A-Z]+)(?:\d{2})?-0*(\d+)\b/.exec(id.replace(/^US-H-R-/, 'US-HR-'));
   return m ? `${m[1].toLowerCase()}${m[2]}` : null;
 }
 
@@ -116,12 +117,23 @@ const flat = (s: string) => normalizeText(s).replace(/\s+/g, ' ').trim();
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 
 /**
+ * A stored bill text that keeps its change marks, as the bill reads once it passes: struck [-words-] dropped, added
+ * {+words+} kept without the marks. The same reading as bill_table.py `as_passed`; keep the two in step.
+ */
+export function asPassed(marked: string): string {
+  return marked
+    .replace(/\[\[-[\s\S]*?-\]\]|\[-[\s\S]*?-\]/g, ' ')
+    .replace(/\{\+|\+\}/g, ' ')
+    .replace(/\s+(?=[,.;:)\]])/g, '');
+}
+
+/**
  * Quoted spans (four words or more, the gate's own floor) found in none of `sources`. A coder's ellipsis or
  * bracketed insertion splits a quote into pieces; each piece of two words or more must be found (the
  * `quote_fix.py` trim later turns such a quote into the act's exact pieces).
  */
 export function unsourcedQuotes(text: string, sources: readonly string[], rungTexts: readonly string[]): string[] {
-  const hay = sources.map(flat);
+  const hay = sources.flatMap((s) => (/\{\+|\[-/.test(s) ? [flat(s), flat(asPassed(s))] : [flat(s)]));
   const rungs = rungTexts.map(flat);
   const out: string[] = [];
   for (const q of extractQuotedPhrases(text)) {

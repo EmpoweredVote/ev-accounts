@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:37:29.597Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bf34954a1283ba0317a5b82238111009fa2462edde6a751e094e06541c07cd3a",
+          "sha256": "bf34954a1283ba0317a5b82238111009fa2462edde6a751e094e06541c07cd3a"
+        }
       }
     },
     {
@@ -40,7 +44,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T22:37:29.597Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bf34954a1283ba0317a5b82238111009fa2462edde6a751e094e06541c07cd3a",
+          "sha256": "bf34954a1283ba0317a5b82238111009fa2462edde6a751e094e06541c07cd3a"
+        }
       }
     },
     {
@@ -124,7 +132,11 @@
       "provenance": {
         "fetched_by": "source-collector-rerun",
         "fetched_at": "2026-10-27T19:11:43.757Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/35724bc2a77dcddc8a74b9efb03fc6b36131b213a191d63d9b62255b56a99417",
+          "sha256": "35724bc2a77dcddc8a74b9efb03fc6b36131b213a191d63d9b62255b56a99417"
+        }
       }
     },
     {
@@ -811,6 +823,145 @@
         "fetched_at": "2026-10-31T20:33:58.919Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "06859c49231366409c6ebcd082d56654a73867eb3c7322c60c3e4c86a5c09f71",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/SB0010/id/1538227",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-10-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (39-9).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0da3e17cf42858840b09ca1a8a42190c9705998a558e206726162222f9d714f5",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (36-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c943943a6ba715d5f07b884e896f5cc6449d5b3c2ffe03217455abcbd3834b9",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1485/id/1038008",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1485-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (42-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "16ba85047a690b28ef491c801e9c95fe5e5af089709785fd40ba46912f9fbb15",
+      "kind": "own-words",
+      "url": "https://www.nuvo.net/news/senators-speak-out-on-gun-violence-after-last-thursday-s-mass-shooting/article_c3b21b04-a1d6-11eb-bbb5-db179eef697b.html",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "passage": "Hoosiers demand and deserve action from the legislature to address the structural issues that create the environment for these tragedies to take place.",
+      "note": "Quoted words in TheStatehouseFile.com after the FedEx shooting in Indianapolis; names no law. Opened with Chris present, 2026-12-26.",
+      "subjects": [
+        "gun violence, no law named"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 55",
+        "fetched_at": "2026-12-26T23:18:14.000Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/pages-opened-with-chris-2026-12-26/47-ford.txt",
+          "sha256": "259be84fdfd72bb95e3ca09f03f194f7543b8cc5c04c68feda3f7ed27895bf72"
+        }
+      }
+    },
+    {
+      "id": "16b65835f1c6b9e41449801b2568929f104afe82ddbe9c92ef77e4e658fcdaad",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/meet-the-candidates-running-for-indiana-senate-district-29",
+      "date": "2022-11-03",
+      "date_precision": "day",
+      "passage": "The only abortion policy I would support is repealing SB1 and returning to Indiana’s pre-Dobbs standard, protecting a woman’s right to choose up until the point of fetal viability and always putting the health and safety of the mother at the forefront.",
+      "note": "Own answer as a candidate for the Indiana Senate, District 29, to WFYI: \"Would you support the legislature revisiting Indiana’s abortion law? What would you change?\" The article prints the answers of J.D. Ford only; the other candidate did not respond.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 15 (closing check)",
+        "fetched_at": "2026-12-27T02:47:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4b76c4e3cf87a1b1a5fed140ee0b0cf27ef4cc8baa1230b288b59d2621155bc0",
+          "sha256": "4b76c4e3cf87a1b1a5fed140ee0b0cf27ef4cc8baa1230b288b59d2621155bc0"
+        }
+      }
+    },
+    {
+      "id": "7a7cae7fa35a2cbc96aa87aa61e45f159c013cebbe788f9e7b5de5459fa70de4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-1-2022",
+      "act": "nay",
+      "motion": "Senate concurred in House amendments (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate concurred in House amendments (final), 2022-08-05: nay (tally 28–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "votes in our database (abortion Stage 5 step 15)",
+        "fetched_at": "2026-12-27T02:47:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -894,6 +1045,34 @@
       "found": 1,
       "at": "2026-10-31T20:33:58.919Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 15 pages listed, 6 opened and read, 9 not (refused, barred by robots.txt, gone or no answer); no words of the person on asylum or the border"
+      ],
+      "found": 0,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics"
+      ],
+      "found": 0,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
     }
   ]
 }

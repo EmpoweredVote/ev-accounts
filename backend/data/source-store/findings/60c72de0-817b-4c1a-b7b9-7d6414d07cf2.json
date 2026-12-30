@@ -1,0 +1,526 @@
+{
+  "politician_id": "60c72de0-817b-4c1a-b7b9-7d6414d07cf2",
+  "findings": [
+    {
+      "id": "10e67396e5069b32a01b01b1f9782acddc8496924133308e963e99448661389d",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/062122.pdf",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "instrument_id": "PR-P-del-S-693-2022",
+      "act": "yea",
+      "motion": "Votación Final, P. del S. 693 (segundo informe), as amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PR Senate, Votación Final, P. del S. 693 (segundo informe), as amended, 2022-06-21: yea (tally 16–9); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e9c230bff2f7bd2ab1db01c65d35c18300d6240657ae0eb521a82738b2d6aae5",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/060826.pdf",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "passage": "Cuando el tribunal determine que existen motivos suficientes para creer que la parte peticionaria ha sido víctima de un delito violento en el que medie un arma de fuego o arma blanca, según tipificado en esta Ley, podrá emitir una orden de protección y ordenará a la parte peticionada entregar a la Policía de Puerto Rico para su custodia, bien sea con carácter temporero, indefinido o permanente, cualquier arma de fuego sobre la cual se le haya expedido una licencia de armas, tener o poseer, de portación, de tiro al blanco o cualquier combinación de estas, según fuere el caso, y ordenará la suspensión de la licencia de armas del peticionado bajo los mismos términos",
+      "instrument_id": "PR-PS-1010-2026",
+      "act": "yea",
+      "motion": "Votación Final, PS 1010",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1010, 2026-06-08: yea (tally 23–4; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed by the Senate on 2026-06-08: a victim of a violent crime with a gun or blade could ask a court for a protection order; the court would order the other person to hand their guns to the police and suspend their gun license.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f876c97e4b4add6f033ae2bbaf784a1cf618dfb1c7338cdc5e4424126abd064",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/030724.pdf",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "El proceso de investigación incluirá, la entrevista a la pareja consensual y expareja consensual de la persona solicitante de una licencia de armas. Este requisito será uno compulsorio. Si la pareja o expareja consensual del solicitante se negare a ser entrevistada, así se hará constar como parte del expediente de investigación y, de ser posible, incluirá las razones para tal negativa. La negativa a entrevista por parte de la pareja o expareja consensual no se utilizará como una razón para denegar la licencia solicitada",
+      "instrument_id": "PR-PC-1671-2023",
+      "act": "yea",
+      "motion": "Votación Final, PC 1671",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 1671, 2024-03-07: yea (tally 18–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It makes an interview with the current or former partner of a person who asks for a gun license a required part of the check. A refusal to be interviewed could not be used to deny the license. The House and the Senate passed it; its author withdrew it on 2024-03-12.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cf6f208cad5309d41c849471586cd9a54dac6d4c3003002ba43e7a1892ecb37f",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/111025.pdf",
+      "date": "2025-11-10",
+      "date_precision": "day",
+      "passage": "si el tribunal encuentra mediante prueba clara, robusta y convincente que el peticionado representa un peligro significativo de causar lesiones personales a sí mismo o a otros al tener bajo su custodia o control, o al comprar, poseer o recibir, un arma de fuego o cualquier munición, deberá expedir una orden de protección por riesgo extremo por el período de tiempo que considere apropiado, hasta un máximo de doce (12) meses",
+      "instrument_id": "PR-PS-711-2025",
+      "act": "nay",
+      "motion": "Votación Final, PS 711",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 711, 2025-11-10: nay (tally 15–9; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed by the Senate on 2025-11-10: relatives, health workers and police could ask a court to bar a person found to be dangerous from having or buying guns, for up to 12 months.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f3c34881ae1813c84b0e0dd89ec351a2f21d950590a299602254e1be88c3b20f",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/093019.pdf",
+      "date": "2019-09-30",
+      "date_precision": "day",
+      "passage": "La Oficina de Licencia de Armas, expedirá licencias de armas a todo peticionario que cumpla con los siguientes requisitos [...] reducir los costos asociados a poseer y portar un arma",
+      "instrument_id": "PR-PS-1050-2018",
+      "act": "yea",
+      "motion": "Votación Final, PS 1050",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1050, 2019-09-30: yea (tally 15–6; Senate roll call at votaciones.senado.evotepr.com). What it does: A new gun law in place of Law 404-2000. Its title says it lowers the costs of having and carrying a gun. It says that the police office will issue a license to everyone who meets the listed conditions, and one license covers having and carrying. A license is still required.",
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:08:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d7e7f353a6a77d4e2f9611374cf4e34487eab1bad499d40d637ed0b5aad2f162",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/136779",
+      "date": "2023-06-30",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral. No se permitirá el voto de personas sin tarjeta de identificación válida",
+      "instrument_id": "PR-PC-4-2021",
+      "act": "nay",
+      "motion": "Votación Final, PC 4",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 4, 2023-06-30: nay (tally 16–10; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed on 2023-06-30 it changes many parts of the 2020 election code. A person without a valid ID card could not vote until they get one.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbdffca4da5677d4260412fee53d5dfb3dc7f626326df39d0c1ba2c4229c3832",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/136779",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley deberá acudir a la JIP o a las Oficinas que la Comisión indique para obtener su Tarjeta de Identificación Electoral. No se permitirá el voto de personas sin tarjeta de identificación válida",
+      "instrument_id": "PR-PC-4-2021",
+      "act": "yea",
+      "motion": "Votación Final, PC 4",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Votación Final, PC 4, 2023-05-04: yea (tally 19–5; Senate roll call at votaciones.senado.evotepr.com). What it does: As passed on 2023-06-30 it changes many parts of the 2020 election code. A person without a valid ID card could not vote until they get one.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7fc7d6a9ae9e018326fd8710fd39a543954a1a2f4ae73aafc1d457d9fb96b3e0",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/129908",
+      "date": "2020-05-26",
+      "date_precision": "day",
+      "passage": "El Elector que no muestre una identificación válida autorizada por esta Ley votará en el colegio de “Añadidos a Mano”",
+      "instrument_id": "PR-PS-1314-2019",
+      "act": "yea",
+      "motion": "Votación Final, PS 1314",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Votación Final, PS 1314, 2020-05-26: yea (tally 18–8; Senate roll call at votaciones.senado.evotepr.com). What it does: A whole new election code. Voters show a current photo ID at the polls; a voter without one votes at a separate station for people added by hand.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "870f32288142b2b367c5f5c06ca8094da2b86f56007eaa6456b278ddc71fca98",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/158328",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "deberá presentar el Certificado de su Nacimiento en esa jurisdicción, el US Passport u otro documento oficial y fehaciente que exprese inequívocamente su fecha y lugar de nacimiento",
+      "instrument_id": "PR-PS-717-2025",
+      "act": "yea",
+      "motion": "Concurrence with the House changes, PS 717",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "PR Senate, Concurrence with the House changes, PS 717, 2026-02-26: yea (tally 18–6; Senate roll call at votaciones.senado.evotepr.com). What it does: It changes many parts of the 2020 election code. It keeps the rule on the papers people give to register, such as a birth certificate or passport for those born outside Puerto Rico.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:25:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b6535d83b45ecfa08c6d319d687e51117ca2c78a568620f218dfc77dab1d1aa",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/127044",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "El Senado de Puerto Rico expresa su más enérgico repudio a la política de separación de familias inmigrantes ejecutada en la frontera entre los Estados Unidos y México bajo la denominada política migratoria de ‘cero tolerancia’; como también la denegación de asilo a víctimas de violencia doméstica",
+      "instrument_id": "PR-RS-800-2018",
+      "act": "yea",
+      "motion": "Votación Final, RS 800",
+      "gate_by_topic": {
+        "border-security": "near-unanimous"
+      },
+      "note": "PR Senate, Votación Final, RS 800, 2018-06-19: yea (tally 30–0; Senate roll call at votaciones.senado.evotepr.com). What it does: It rejects separating immigrant families at the border with Mexico and denying asylum to victims of domestic violence.",
+      "subjects": [
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)",
+        "fetched_at": "2026-12-28T15:33:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82d7394cf229d1a517544de13cbbdc40e23fcda7ca2a343769ea8ac5e1602c40",
+      "kind": "record",
+      "url": "https://web.archive.org/web/2023id_/https://www.senado.pr.gov/document_vault/voting/1139/document/20230306.pdf",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "instrument_id": "PR-RS-739-2023",
+      "act": "nay",
+      "motion": "Votación Final, R. del S. 739",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Puerto Rico Senate, final vote on Senate Resolution 739, 2023-03-06: nay (14 for, 7 against, 2 abstained, 4 absent). Read on the Senate's own vote sheet (archived copy; the live page is gone) and in the Senate journal of that day.",
+      "subjects": [
+        "book removals in public schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "official vote sheet, compared with the Senate journal (education-library-books step 23)",
+        "fetched_at": "2026-12-28T20:00:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Puerto Rico Código Electoral identificación con foto votar legisladores posición",
+        "search: Puerto Rico voter ID law photo identification election legislators",
+        "search: SAVE Act Puerto Rico Pablo José Hernández comisionado residente prueba de ciudadanía",
+        "search: voto por correo identificación número licencia Puerto Rico enmienda Código Electoral Cámara Senado",
+        "search: Thomas Rivera Schatz identificación electoral voto proyecto Senado",
+        "search: María de Lourdes Santiago Código Electoral identificación electoral voto adelantado",
+        "search: Denis Márquez Código Electoral tarjeta electoral identificación votantes",
+        "search: Joanne Rodríguez Veve proyecto identificación votar elecciones",
+        "search: Comisión Estatal de Elecciones identificación con foto votantes sin tarjeta electoral legislatura 2025",
+        "search: SAVE America Act Puerto Rico voters citizenship proof Puerto Ricans",
+        "search: Vote411 Puerto Rico candidatos cuestionario Liga de Mujeres Votantes",
+        "search: candidatos gobernador debate identificación electoral fraude electoral Puerto Rico 2024 propuesta",
+        "search: Pablo José Hernández SAVE Act votó Cámara Puerto Rico ciudadanía votantes",
+        "search: Cámara aprueba enmiendas Código Electoral 2026 voto por correo identificación 189,511 electores",
+        "search: Código Electoral 2019 elimina votar con identificación de otra jurisdicción de Estados Unidos Senado Cámara debate",
+        "search: Jenniffer González voter ID Puerto Rico election integrity governor statement",
+        "search: Rodríguez Veve Código Electoral voto ausente identificación foto exigir votar propuesta",
+        "search: proyecto Cámara de Representantes Puerto Rico requisito identificación con foto votante enmienda Código Electoral radica representante",
+        "search: Puerto Rico legislators SAVE Act reaction Puerto Ricans birth certificate vote stateside",
+        "search: Sistema Único de Información Legislativa identificación votar tarjeta electoral proyecto Cámara 2025 2026 vigencia tarjeta",
+        "search: Puerto Rico Cámara aprueba proyecto identificación con foto votar legisladores",
+        "search: Puerto Rico Senado proyecto voto por correo identificación electores Código Electoral enmienda",
+        "search: Puerto Rico voter ID bill legislators photo ID election code",
+        "search: Código Electoral 2020 Puerto Rico identificación electoral con foto verificación Rivera Schatz Méndez",
+        "search: Puerto Rico SAVE Act ciudadanía prueba legisladores Pierluisi Jenniffer González votar",
+        "search: Puerto Rico Código Electoral 2025 reforma electoral identificación votante CEE vista pública",
+        "search: Puerto Rico voto adelantado voto ausente identificación número licencia proyecto Cámara Senado",
+        "search: Puerto Rico Senate Bill voter identification 2020 election code Rivera Schatz Dalmau photo ID news",
+        "search: Rodríguez Veve identificación electoral votar proyecto",
+        "search: María de Lourdes Santiago Código Electoral identificación electores crítica",
+        "search: Denis Márquez Código Electoral identificación con foto votar",
+        "search: sutra.oslpr.org proyecto identificación con foto electoral votar Cámara P. de la C.",
+        "search: Supremo valida voto por correo identificación foto legisladores reacciones",
+        "search: Rivera Schatz PS 717 voto por correo identificación Senado debate minorías",
+        "search: Comisionada Residente / Jenniffer González SAVE America Act Puerto Rico",
+        "search: Cámara aprueba enmiendas Código Electoral febrero 2026 debate representantes",
+        "search: Puerto Rico legisladores voto por correo fraude identificación Código Electoral 2020 Diario de Sesiones",
+        "search: Puerto Rico ley voto ausente copia identificación con foto enmienda proyecto 2021-2023 subsanar",
+        "search: San Juan Daily Star electoral code amendments voter ID lawmakers said",
+        "search: Proyecto Dignidad Código Electoral identificación electoral votar tarjeta electoral",
+        "search: identificación votar Código Electoral 2019 licencia otra jurisdicción debate",
+        "search: CEE contará votos electores identificación no validada JAVAA 2020",
+        "search: Gobernadora objeciones cambios Código Electoral voto adultos mayores",
+        "search: Puerto Rico SAVE America Act acta de nacimiento votantes legislador reacciona",
+        "search: Puerto Rico legisladores identificación con foto votar Código Electoral proyecto",
+        "search: Puerto Rico SAVE Act proof of citizenship voter ID legislator statement",
+        "search: Rivera Schatz identificación electoral voto por correo proyecto Senado",
+        "search: María de Lourdes Santiago voto por correo identificación Código Electoral columna",
+        "search: Denis Márquez identificación electoral votantes Cámara de Representantes",
+        "search: Johnny Méndez reforma electoral tarjeta de identificación electoral voto",
+        "search: Comisión Estatal de Elecciones voto adelantado voto por correo requisito identificación ley 2025",
+        "search: Joanne Rodríguez Veve identificación votar fraude electoral proyecto",
+        "search: Puerto Rico Senate bill voter identification mail ballots Código Electoral amendments 2025",
+        "search: SAVE Act Puerto Rico votantes ciudadanía prueba legislador",
+        "search: Cámara Puerto Rico aprueba medida electoral identificación votante Código Electoral vistas públicas",
+        "search: Eliezer Molina OR Carmelo Ríos OR Javy Hernández identificación electoral voto elecciones",
+        "search: PS 717 Código Electoral copia identificación electoral voto adelantado correo minorías rechazan",
+        "search: Cámara aprueba enmiendas Código Electoral febrero 2026 PS 717 votación",
+        "search: Ley SAVE America Puerto Rico Comisionado Residente electores acta de nacimiento",
+        "search: Metro Puerto Rico identificación votar legislador PNP propone exigir identificación con foto",
+        "search: Senado Puerto Rico votos explicativos Código Electoral PS 717",
+        "search: Puerto Rico voter ID law Electoral Code photo ID requirement legislators",
+        "search: Rafy Santos OR Wilmer Reyes OR Nitza Morán OR Gregorio Matías Código Electoral identificación",
+        "search: noticel extranjeros residentes votar tarjeta electoral proyecto PNP voto adelantado"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Migdalia Padilla Alvelo\" Puerto Rico Senado asilo frontera inmigrantes: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Migdalia Padilla Alvelo\" Puerto Rico state senator armas de fuego Ley de Armas posición candidato: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 1 opened and read, 6 not (refused, robots.txt, gone or skipped); nothing kept"
+      ],
+      "found": 0,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Migdalia Padilla Alvelo\" Puerto Rico state senator página oficial campaña propuestas aborto vida; \"Migdalia Padilla Alvelo\" Puerto Rico cuestionario candidato aborto semanas excepciones; \"Migdalia Padilla Alvelo\" Puerto Rico aborto entrevista proyecto voto semanas viabilidad); 4 pages listed, 4 opened, 0 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result",
+        "election fraud"
+      ],
+      "places": [
+        "search \"Migdalia Padilla Alvelo senador Senado de Puerto Rico elecciones presidenciales 2020 Biden Trump ganó fraude\": finished; 4 pages listed, 4 opened, 0 not opened; no usable words of the person on the result"
+      ],
+      "found": 0,
+      "at": "2026-12-24T10:33:48.000Z",
+      "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Migdalia Padilla Alvelo\" Puerto Rico petróleo gas carbón perforación energía: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Migdalia Padilla Alvelo\" Puerto Rico candidato libros bibliotecas escolares prohibir censura: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T08:17:29.630Z",
+      "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "limits on buying, having or carrying a gun"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T15:08:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (gun-policy, 2026-12-28)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter identification"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 4,
+      "at": "2026-12-28T15:25:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (voting-rights, 2026-12-28)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border"
+      ],
+      "places": [
+        "Puerto Rico bill files on disk, 2017 to 2026: author lists and texts",
+        "Puerto Rico Senate roll calls of the measures on this topic (votaciones.senado.evotepr.com)"
+      ],
+      "found": 1,
+      "at": "2026-12-28T15:33:00Z",
+      "by": "Puerto Rico check of finished Season 3 topics (border-security, 2026-12-28)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Migdalia Padilla Alvelo of Puerto Rico state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Migdalia Padilla Alvelo Puerto Rico state senate official website issues health care\": finished",
+        "13 pages listed, 10 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:16:57Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ]
+}

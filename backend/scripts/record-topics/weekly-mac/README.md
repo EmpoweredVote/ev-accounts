@@ -13,6 +13,13 @@ so this run lives on the Mac that holds the `claude-ev` login. These are copies 
 Setup: `git clone --depth 1 <repo> ~/ev-record-topics/checkout`, `npm ci` in `backend/`, copy `backend/.env` in.
 Run from a standalone clone, not a worktree and not `~/Documents` (launchd cannot read it).
 
+🔴 **After a database password reset, copy `backend/.env` into the clone again.** The clone's `.env` is a copy, so a
+Supabase reset of `postgres` leaves it on the old password. The 2026-12-13 run died in 10 s on `28P01` and job-health's
+9-day queue alert found it on 2026-12-16 (~432k bills waiting). Refresh and prove it:
+`cp <ev-accounts>/backend/.env ~/ev-record-topics/checkout/backend/.env`, then `cmp` the two and run
+`npx tsx scripts/record-topics/queue-count.mts` in the clone's `backend/` (expect `{"n":…}`). Since then `run-weekly.sh`
+checks the login before the run and names this fix in its notification and log.
+
 Proven 2026-12-02: one re-queued bill (`reread:weekly-run-proof`) was coded by a launchd run, queue 1 → 0.
 Open: `job-health` check for a queue older than 9 days; a `pmset` wake before the run; `pg_stat_statements` check
 after the first Sunday run.

@@ -1,0 +1,56 @@
+{
+  "id": "US-HR-57-2025",
+  "scope": "federal",
+  "title": "HR 57 (119th Congress): Ending Catch and Release Act of 2025",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/57",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr57ih/xml/BILLS-119hr57ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Ending Catch and Release Act of 2025 .\n2.\nInspection of applicants for admission\nSection 235(b) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b) ) is amended by—\n(1)\nin paragraph (1)—\n(A)\nin subparagraph (A)—\n(i)\nin clause (i)—\n(I)\nby striking section 212(a)(6)(C) and inserting section 212(a)(6)(A), 212(a)(6)(C), or ; and\n(II)\nby striking the period at the end and inserting . The Secretary may not parole or otherwise release the alien into the United States. ; and\n(ii)\nin clause (ii)—\n(I)\nby striking section 212(a)(6)(C) and inserting section 212(a)(6)(A), 212(a)(6)(C), or ; and\n(II)\nby striking the period at the end and inserting . The Secretary may not parole or otherwise release the alien into the United States. ; and\n(B)\nin subparagraph (B)—\n(i)\nin clause (i), by striking Attorney General and inserting Secretary ;\n(ii)\nin clause (ii), by striking the alien shall be detained for further consideration of the application for asylum and inserting the alien shall either be detained for further consideration of the application for asylum by an immigration judge or if the alien arrived on land from a foreign territory contiguous to the United States, be returned to that territory for further consideration of the application for asylum by an immigration judge. The Secretary may not parole or otherwise release the alien into the United States ;\n(iii)\nin clause (iii)—\n(I)\nin subclause (I), by striking the period at the end and adding . The Secretary shall remove the alien within 72 hours. If the alien cannot be removed, the alien shall be detained until removed. The Secretary may not parole or otherwise release the alien into the United States. ;\n(II)\nin subclause (II), by striking has not and inserting has or has not ; and\n(III)\nin subclause (IV), by striking the period at the end and inserting . The Secretary may not parole or otherwise release the alien into the United States. ; and\n(iv)\nin clause (v), by striking there is a significant possibility, taking into account the credibility of the statements made by the alien in support of the alien's claim and such other facts as are known to the officer, that the alien could establish eligibility for asylum under section 208 and inserting it is more likely than not that the alien will be able to establish eligibility for asylum under section 208 ; and\n(2)\nin paragraph (2)—\n(A)\nin subparagraph (A)—\n(i)\nby striking and (C) ; and\n(ii)\nby striking the alien shall be detained for a proceeding under section 240. and inserting the alien shall be either detained for a proceeding under section 240 or if the alien arrived on land from a foreign territory contiguous to the United States, be returned to that territory pending a proceeding under section 240. The Secretary may not parole or otherwise release the alien into the United States. ; and\n(B)\nby striking subparagraph (C).",
+  "sponsors": [
+    {
+      "name": "Andy Biggs",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad",
+      "role": "prime",
+      "version": "introduced 2025-01-03"
+    },
+    {
+      "name": "Nancy Mace",
+      "politician_id": "096ba968-82d5-46ce-86ab-4b387973978d",
+      "role": "co",
+      "version": "cosponsor 2025-01-03"
+    },
+    {
+      "name": "Brandon Gill",
+      "politician_id": "4b7c5474-9a09-4e12-8f74-17d5748909b3",
+      "role": "co",
+      "version": "cosponsor 2025-03-06"
+    },
+    {
+      "name": "Josh Brecheen",
+      "politician_id": "5297cab2-3706-458e-85cb-a6146347cbfb",
+      "role": "co",
+      "version": "cosponsor 2025-11-20"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:45.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr57ih.xml",
+      "sha256": "30337852c152b460ff824629329706b057a802578b5bbdedbca74a48d55cbfdf"
+    }
+  }
+}

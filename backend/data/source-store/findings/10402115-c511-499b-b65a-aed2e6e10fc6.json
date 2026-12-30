@@ -2,32 +2,191 @@
   "politician_id": "10402115-c511-499b-b65a-aed2e6e10fc6",
   "findings": [
     {
-      "id": "3c3cd688d1f3ae9a11d7102eee6220426291416599e2f1d9d192c1613bd747c1",
-      "kind": "record",
-      "url": "https://www.palegis.us/legislation/bills/2021/sb565",
-      "date": "2021-11-16",
-      "date_precision": "day",
-      "instrument_id": "PA-SB-565-2021",
-      "act": "nay",
-      "motion": "FP (final passage, page prints 'FP')",
-      "gate_by_topic": {
-        "gun-policy": "none"
-      },
-      "note": "PA House, FP (final passage, page prints 'FP'), 2021-11-16: nay (tally 107–92); census gate: none.",
+      "id": "3a3546764f87e83b217b6f04d106912516fdf7f2f8ad0fd0c7239045a76a74f9",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/democratic-candidate-apologizes-past-pro-police-pro-gun-posts-key-battleground-race",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "We need common-sense laws: universal background checks, closing the gun show loophole, and enforcing waiting periods so dangerous people don’t get their hands on guns,",
+      "note": "Campaign page words quoted in a news article on gun laws",
       "subjects": [
-        "carry a gun without a licence"
+        "background checks",
+        "waiting periods"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "T2 (source-collector subagent, gun-policy Stage 1, 2026-10-29)",
-        "fetched_at": "2026-10-29T23:30:09.001Z",
-        "method": "webfetch",
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-gun-policy/stage1/raw/T2-docs/PA_SB565_PN1212.pdf",
-          "sha256": "8599bf5e56d8378a456fd36d933e5a05733e1a059d642ddb6883c809f6226568"
+          "path": "saved-pages/b6a33814e13c08a894976a30239125ea0756f4e9dfb0966645378c07730b87f9",
+          "sha256": "b6a33814e13c08a894976a30239125ea0756f4e9dfb0966645378c07730b87f9"
         }
+      }
+    },
+    {
+      "id": "f7b1119c87fcc7d9d159c2a9f142dc033d5028ae1b8b9519b6afcb5a312941a6",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/democratic-candidate-apologizes-past-pro-police-pro-gun-posts-key-battleground-race",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "This wouldn’t change things for responsible gun owners, but it would for kids who are afraid to go to school.",
+      "note": "Campaign page words quoted in a news article, on effect of proposed gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6a33814e13c08a894976a30239125ea0756f4e9dfb0966645378c07730b87f9",
+          "sha256": "b6a33814e13c08a894976a30239125ea0756f4e9dfb0966645378c07730b87f9"
+        }
+      }
+    },
+    {
+      "id": "2e4ae51f22d9b6af64d0f13c20b9cbd19d962059843d4610f444ee848344117b",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to codify Roe v. Wade and pass legislation to overturn Trump abortion bans in red states.",
+      "note": "Campaign website platform, on Roe v. Wade and state abortion bans. Page 4 (a Republican state lawmaker of the same name) left out as a likely namesake.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ff022a81af694d89b89196dc22d36b32a25c5ba7f5d98d3af02a3d7a551da8a5",
+          "sha256": "ff022a81af694d89b89196dc22d36b32a25c5ba7f5d98d3af02a3d7a551da8a5"
+        }
+      }
+    },
+    {
+      "id": "d7bde5846d684aaf08a24b9fa2630da8201aff836ac0ef6da2b18686dae6167b",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The government has no business telling people what to do with their own bodies. Period.",
+      "note": "Campaign website platform, in the section on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+        "fetched_at": "2026-12-25T00:30:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ff022a81af694d89b89196dc22d36b32a25c5ba7f5d98d3af02a3d7a551da8a5",
+          "sha256": "ff022a81af694d89b89196dc22d36b32a25c5ba7f5d98d3af02a3d7a551da8a5"
+        }
+      }
+    },
+    {
+      "id": "7dde785d61e8c6c55ad7df909772f2d3341d0057a967fa4eed542e669432fd25",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need an immigration system that deters illegal entry and secures our border, while treating people humanely and give law-abiding folks a shot at earning citizenship.",
+      "note": "Campaign issues page, on border security and immigration.",
+      "subjects": [
+        "securing the border",
+        "illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ff022a81af694d89b89196dc22d36b32a25c5ba7f5d98d3af02a3d7a551da8a5",
+          "sha256": "ff022a81af694d89b89196dc22d36b32a25c5ba7f5d98d3af02a3d7a551da8a5"
+        }
+      }
+    },
+    {
+      "id": "f3e9ecb86f04ebce3ff54dd4efff6c96f8bc98b821299133c68974d9aca4f895",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/#:~:text=Secure%20the%20border%20and%20build%20a",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Secure the border and build a working immigration system",
+      "note": "Platform heading on campaign site.",
+      "subjects": [
+        "securing the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security, people who were missing from the list (step 31)",
+        "fetched_at": "2026-12-27T06:37:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3e425d2b16892411d2cf86ba13752b6c09e905ac69ef3db8d5a57a84162bc7fa",
+          "sha256": "3e425d2b16892411d2cf86ba13752b6c09e905ac69ef3db8d5a57a84162bc7fa"
+        }
+      }
+    },
+    {
+      "id": "2795aa04cf0a3468371aa818e601d772245269298aaae754e2cd30aa2b860243",
+      "kind": "own-words",
+      "url": "https://www.electbobbrooks.net/platform",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "passage": "I support Medicare for All",
+      "note": "Campaign website platform page, on building a healthcare system (Medicare for All); page 5 dates this text 2026-08-03.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 4",
+        "fetched_at": "2026-12-28T20:15:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3114b670e5e8e822c334646b2660901347ba075b64ebbbda837176ff2ca20c42",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=800",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-800-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 800 (2019): In educational tax credits, further providing for definitions and for limitations.",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, and raise the family income limit for them from $85"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -83,6 +242,122 @@
       "found": 0,
       "at": "2026-10-27T01:00:42.068Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bob Brooks\" Pennsylvania Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Bob Brooks\" Pennsylvania Congress campaign website issues abortion life reproductive rights; \"Bob Brooks\" Pennsylvania Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Bob Brooks\" Pennsylvania Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 15 pages listed, 11 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews, debates and opinion pieces), no date limit: finished; 20 pages listed, 13 opened and read, 7 not (refused, barred by robots.txt, gone or no answer); 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-27T06:37:19.000Z",
+      "by": "border-security, people who were missing from the list (step 31)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Bob Brooks\" Pennsylvania Congress oil gas coal drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 0,
+      "at": "2026-12-27T08:14:20.053Z",
+      "by": "fossil-fuels Stage 5 step 23 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election",
+        "January 6, 2021",
+        "election integrity"
+      ],
+      "places": [
+        "three named web searches, 2026-12-27 (own site; what was said on the 2020 result; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T05:06:37.854Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Bob Brooks\" Pennsylvania Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting",
+        "open and top-four primaries"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on ranked-choice voting; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T07:26:59.199Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelter, camping rules, Housing First and supportive housing"
+      ],
+      "places": [
+        "three named web searches, 2026-12-28 (own site; what was said on homelessness; acts and news): all three answered",
+        "pages the searches listed, opened by script: nothing by this person on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-28T17:20:16.123Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -273,7 +273,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:28:15.740Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/449574a48a8f72e6cf2049d3840bf5d8e893116642e8fa54c4f4274037e47396",
+          "sha256": "449574a48a8f72e6cf2049d3840bf5d8e893116642e8fa54c4f4274037e47396"
+        }
       }
     },
     {
@@ -294,7 +298,390 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-03T00:28:15.740Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/449574a48a8f72e6cf2049d3840bf5d8e893116642e8fa54c4f4274037e47396",
+          "sha256": "449574a48a8f72e6cf2049d3840bf5d8e893116642e8fa54c4f4274037e47396"
+        }
+      }
+    },
+    {
+      "id": "d7ccf03701b41a6d1bb4d050162ca334db991fe8fd3593d39b022f8fab852116",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: nay (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "ea2d40e4d343a37881a439479fd639ed673d26f54b85d8d609075d3c40d5767d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: nay (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "70dc62deace5f972d2ed08cd18a447d5cda72a4bb1775966c7f183ca2a66dc71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: nay (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "86212408347fa8b2e32aa051f2f703ac1010b67c195602462dc18fccd1621eec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: nay (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3db7bfea6fdd6584a5f2afb5821c6ce560ac15c8fb4cda4305f1e3df06a05730",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: nay (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "a62241e4fbb16fae36601c648996a39fb9634a0485dbca18c38234be010f21a2",
+      "kind": "own-words",
+      "url": "https://wskg.org/regional-news/2024-10-23/josh-riley-democratic-candidate-for-nys-19th-congressional-district-talks-immigration-abortion-national-politics",
+      "date": "2024-10-23",
+      "date_precision": "day",
+      "passage": "“We should have thousands of additional agents at the southwest border. I believe there are some places along the southwest border where it makes sense to have physical barriers to secure the border,” Riley said. “I think we need a surge in immigration judges right now. Folks who are coming to America and seeking asylum, for example, have to wait sometimes over four years to have that paperwork processed.”",
+      "note": "In a public radio interview as a candidate, he is quoted calling for more border agents, some physical barriers, and more immigration judges to shorten long asylum waits.",
+      "subjects": [
+        "border wall, agents or troops",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/87a08d11781be3d2b255e1fc2b15a99da75be5824b03b7d58e0232a0985a1cac",
+          "sha256": "87a08d11781be3d2b255e1fc2b15a99da75be5824b03b7d58e0232a0985a1cac"
+        }
+      }
+    },
+    {
+      "id": "1fc79eebadebbc468fdeaeac6f1b67997a03d812e8c0a56a65e3cd58a0111c48",
+      "kind": "own-words",
+      "url": "https://www.ithaca.com/news/regional_news/democratic-challenger-josh-riley-criticizes-republican-incumbent-molinaro-president-biden-on-immigration-policy-failures/article_d50aaca8-358b-11ef-8cb3-67189353eb17.html",
+      "date": "2024-06-28",
+      "date_precision": "day",
+      "passage": "\"For months, I've been calling on politicians from both parties, Joe Biden, Marc Molinaro, and Democrats and Republicans at every level to get serious about solving the crisis at the border,\" Riley said.",
+      "note": "Quoted by the Ithaca Times at a campaign event. The story says he backed the bipartisan Senate border proposal, which it describes as adding 1,500 border patrol agents, better technology to stop fentanyl at ports of entry, and processing asylum claims more efficiently. Those details are the reporter's summary, not his words.",
+      "subjects": [
+        "bipartisan Senate border bill",
+        "faster asylum decisions",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f284d9da011ab9f714dbc2d33b8cff1e1d7eda58987cda55372f2c6af031188",
+      "kind": "own-words",
+      "url": "https://www.ithaca.com/news/ithaca/josh-riley-supports-the-laken-riley-act-he-also-supports-protecting-federal-funding-for-sanctuary/article_5ba11400-df50-11ef-a5ef-cf8dca747110.html",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "passage": "“We need an immigration system that is tough and fair,” Riley said. “People here working hard, paying taxes, following the rules, and contributing to our community should have a pathway to legal status.” He continued saying, “At the same time, we must secure the border with more agents, better technology, and an orderly process so people who would commit violent crime can’t just walk into our country.",
+      "note": "Quoted by the Ithaca Times after his Laken Riley Act vote. He calls for more agents, better technology and an orderly process at the border, and a pathway to legal status for people already here who follow the rules. Nothing here on who may ask for asylum.",
+      "subjects": [
+        "border wall, agents or troops",
+        "general immigration system"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f1642781029de7d1264fe0e283b1c6d57265b5b85bf5015efc3d9a266b46053",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/20256",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-29-2025",
+      "act": "yea",
+      "motion": "On Passage, H.R. 29, Laken Riley Act",
+      "note": "House roll call 6, passed 264 to 159. Riley voted Yea. The bill requires detention of certain migrants charged with crimes; it does not change who may ask for asylum. He missed the later vote on the Senate-amended version.",
+      "subjects": [
+        "detention of migrants charged with crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a2eb3566ce7fdbb5382c4f4b736fabe0d6aac89abd535b723ab995b73df56f00",
+      "kind": "own-words",
+      "url": "https://riley.house.gov/media/press-releases/riley-bill-supporting-clean-energy-jobs-passes-house",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "passage": "We’re bringing home good manufacturing jobs to build the batteries, solar panels, and semiconductors the world needs to save the planet, and I’m not going to let a bunch of lackeys for the oil industry undermine us with weak arguments based on bogus data.",
+      "note": "From his office's release on the House passing his Clean Energy Demonstration Transparency Act (H.R. 1453). He backs clean energy manufacturing and criticizes an oil-industry-linked witness. He says nothing about drilling or mining itself; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "criticism of oil industry (nothing on drilling or mining itself)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:28.403Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea09458a019354efa59750591cdb3167855314d4a117c07add4532e41f0bad84",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/asked-nys-19th-house-district-090411686.html?fr=sycsrp_catchall",
+      "date": "2022-11-04",
+      "date_precision": "day",
+      "passage": "We need to restore and strengthen our Democracy and our faith in it, not undermine it.Who won the 2020 presidential election?Joe Biden.",
+      "note": "Riley's answer to the questionnaire question 'Who won the 2020 presidential election?' as a candidate for NY-19, in a Times Herald-Record (USA TODAY Network) piece republished on Yahoo. He added: 'The fact that candidates even need to be asked this question demonstrates the perilous state of our Democracy.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a7866545b16c63d8c41431c6ee5f610fc2b23a187b7c7aff1ac0a898cbd39f37",
+          "sha256": "a7866545b16c63d8c41431c6ee5f610fc2b23a187b7c7aff1ac0a898cbd39f37"
+        }
+      }
+    },
+    {
+      "id": "01a271ce47bbddee7e4e9c642865d741863ef1fb40ceb5114f7c7ff1a64b420d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-06-10",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2025-06-10): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "66c38cdbb8d435a58aaa40d2a267863efbbd233c2fa6c19f7835f4aae2e590eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: yea (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59b271033733b02b51f745a137441ff5d649811d3779612e90c27fa17d1b76c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-15-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 15 (2025): US-HR-15-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
       }
     }
   ],
@@ -324,6 +711,118 @@
       "found": 2,
       "at": "2026-12-03T00:28:15.740Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "border wall, agents or troops",
+        "bipartisan Senate border bill"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person",
+        "search 1 (\"Josh Riley\" asylum): returned unrelated pages about other people and mental-health asylums; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only; nothing naming him",
+        "search 3 (Title 42 border): general policy pages and hearings; nothing naming him",
+        "search 4 (border bill asylum 2024): general coverage of the 2024 Senate border bill; nothing naming him",
+        "search 5 (immigration issues border): mostly other members' pages; led to a critic's site (lead only) and to the news stories cited here",
+        "search 6 (site:riley.house.gov asylum border): no pages from his site returned",
+        "his official site https://riley.house.gov/: home page read; priorities list has no immigration or border page; /issues/immigration returned 404; site search blocked: https://riley.house.gov/search",
+        "blocked: https://joshriley.com/ (403)",
+        "blocked: https://www.congress.gov/member/josh-riley/R000622 (403); vote taken from the House Clerk roll call instead",
+        "House Clerk roll call 6 of 2025 (H.R. 29), read",
+        "Ballotpedia: page fetched but nothing on the subject found in it",
+        "news: WSKG interview (2024-10-23), Ithaca Times stories (2024-06-28, 2025-01-30), read",
+        "not reviewed: https://radiocatskill.org/rep-josh-riley-on-government-shutdown-deadline-ice-reforms-and-local-impact/ (radio interview, not opened)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.728Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "oil industry criticism",
+        "no own words found on ending, limiting or expanding drilling or mining",
+        "pipelines and fracking (nothing from him)"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Josh Riley\" oil gas drilling: returned only unrelated oil-industry people named Riley; nothing about this member",
+        "search 2 \"Josh Riley\" offshore drilling OR public lands leasing: returned general offshore leasing news; nothing naming him",
+        "search 3 \"Josh Riley\" fracking OR coal mining: returned unrelated fracking and coal pages (Australia, UK); nothing naming him",
+        "search 4 \"Josh Riley\" energy issues: returned his official site pages on utility bills and rate cases, plus news on his utility-bill work; no drilling or mining content",
+        "search 5 \"Josh Riley\" statement drilling permits OR lease sale OR Arctic refuge: returned Arctic refuge lease sale statements from others; nothing from him",
+        "search 6 site:riley.house.gov drilling oil gas energy: returned other House members' sites only; I then searched his own site directly for drilling, oil and gas, fracking, natural gas, coal and clean energy: only the clean energy bill release and unrelated items (heating aid, fertilizer prices, farm bill) came up",
+        "his official site https://riley.house.gov (read; the issues/energy page is a 404; priorities list is Bringing Down Costs, Fighting Corruption, Rural Communities, Lowering Utility Bills)",
+        "extra search on pipelines/fracking in the Southern Tier: only advocacy groups urging him to act; no statement from him found",
+        "Ballotpedia: page returned empty to my fetch, not reviewed: https://ballotpedia.org/Josh_Riley",
+        "congress.gov sponsorships: not searched beyond the five votes already on file"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:46:28.403Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Riley \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: Josh Riley congressman Ithaca January 6 election certified Biden legitimately won (nothing)",
+        "search: Josh Riley statement January 6 anniversary (nothing)",
+        "search: Josh Riley 2022 Biden election Molinaro",
+        "opened: https://www.yahoo.com/news/asked-nys-19th-house-district-090411686.html (Times Herald-Record candidate questionnaire, 2022)",
+        "note: not in Congress on January 6, 2021",
+        "search: Josh Riley Biden legitimately won 2020 election debate Marc Molinaro",
+        "search: Josh Riley 2020 election Biden won NY-19 candidate says election legitimate January 6",
+        "opened: https://riley.house.gov/issues/congress (nothing on the 2020 result)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Josh Riley\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Josh Riley\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Josh Riley\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://riley.house.gov/?p=11805"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Josh Riley\" New York Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
     }
   ]
 }

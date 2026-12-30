@@ -1,6 +1,7 @@
 """Stage 5 set-up for a topic that has none yet: writes the five files the Stage 5 tools need, each only if missing.
 
   python3 -I scripts/stage5/stage5_init.py --topic <key> [--print]
+  python3 -I scripts/stage5/stage5_init.py sessions --stage5 <stage5> [--print]     (only the links to the bill sessions)
   python3 -I scripts/stage5/stage5_init.py lint --profile <stage5>/topic-profile.json [--triage-ruling <id>] [--print]
 
 Why (2026-12-03): voting-rights had to work out these files on its own, and gun-policy's were built by hand over weeks.
@@ -18,6 +19,8 @@ Writes into `<research root>/s3-prep-<key>/stage5/`, never over an existing file
   STATE-QUEUE.md      every state with 20 or more sitting state-level people on the roster: states with a
                       legislature profile first (their readers exist), then by roster size. The runner reorders it.
                       Linked from process-efficiency-2026-11/STATE-QUEUE-<key>.md, the path NEXT.md reads.
+  legiscan/ds/        a link for each whole bill session we hold, one source a session (sessions.tsv), at the place the vote tools look. The
+                      sessions are read packed, so most links point at nothing: that is normal. Again after new sessions came.
 Then prints what the session must still fill. It never writes "set_up_ok": `lint` does, or the runner's own words.
 Nothing is copied from another topic: no settled line, skip rule, side or coder ruling carries over.
 It writes nothing to the database. --print shows what it would write and writes nothing.
@@ -43,9 +46,10 @@ from _args import opt
 import csv, glob, json, re, shutil, subprocess
 from collections import Counter
 from next_step import BACKEND, RESEARCH, S3, SKILL, db_json, sh
+import _door
 
 ROOT = os.path.dirname(BACKEND)
-USAGE = 'stage5_init.py --topic <key> [--print] | lint --profile <topic-profile.json> [--triage-ruling <id>] [--print]'
+USAGE = 'stage5_init.py --topic <key> [--print] | sessions --stage5 <stage5> [--print] | lint --profile <topic-profile.json> [--triage-ruling <id>] [--print]'
 NAMES = dict(al='Alabama', ak='Alaska', az='Arizona', ar='Arkansas', ca='California', co='Colorado', ct='Connecticut',
              de='Delaware', fl='Florida', ga='Georgia', hi='Hawaii', id='Idaho', il='Illinois', in_='Indiana', ia='Iowa',
              ks='Kansas', ky='Kentucky', la='Louisiana', me='Maine', md='Maryland', ma='Massachusetts', mi='Michigan',
@@ -90,6 +94,29 @@ def queue_text(key, roster):
         'Written by stage5_init.py: states with a legislature profile first, then by roster size. The runner may reorder it',
         'at any time; a session never does. Mark a row 🛑 in its first cell to hold it, with the reason in its last cell.', '',
         '| Order | State | xx | Reader | People |', '|---|---|---|---|---|', *rows, ''])
+
+
+# Special sessions that share their years with a LegiScan session and are not in it (compared bill by bill, 2026-12-29). Of the 187
+# Open States sessions with such years, all others are the same session as LegiScan's, California's special ones included.
+OWN_BILLS = {'MN-900141', 'UT-900044', 'UT-900045'}
+
+
+def link_sessions(S, dry):
+    """Link every whole bill session of sessions.tsv into S/legiscan/ds. Never over what is there. A partial session (a few
+    bills cut out for one topic) gets no link: its missing votes would read as "no vote". A session we hold from both sources gets
+    one link, LegiScan's unless the folder has the other: with both, every bill counts twice. '' when nothing was missing."""
+    ds = os.path.join(S, 'legiscan', 'ds'); L = {n: r for n, r in _door.listed().items() if r['kind'] != 'partial'}
+    ours = lambda r: r['kind'] == 'openstates'
+    same = lambda a, b: a['name'][:2] == b['name'][:2] and ours(a) != ours(b) and not {a['name'], b['name']} & OWN_BILLS and a['year_start'] <= b['year_end'] and b['year_start'] <= a['year_end']
+    there = [r for n, r in L.items() if os.path.lexists(os.path.join(ds, n))]; taken = lambda r, by: any(same(r, x) for x in by)
+    first = [r for n, r in sorted(L.items()) if not ours(r) and r not in there and not taken(r, there)]
+    more = [r for n, r in sorted(L.items()) if ours(r) and r not in there and not taken(r, there + first)]
+    new = {r['name']: str(_door.root() / r['home']) for r in first + more}
+    if not new: return ''
+    if dry: return f'would link {len(new)} bill sessions in {ds}'
+    os.makedirs(ds, exist_ok=True)
+    for n, home in new.items(): os.symlink(home, os.path.join(ds, n))
+    return f'linked {len(new)} bill sessions in {ds} (read packed, in memory; a link that points at nothing is normal)'
 
 
 def link_queue(S, key, H, dry):
@@ -192,6 +219,10 @@ def lint():
 
 def main():
     if sys.argv[1:2] == ['lint']: return lint()
+    if sys.argv[1:2] == ['sessions']:
+        S = os.path.abspath(opt('--stage5', required=True, usage=USAGE))
+        if not os.path.isdir(S): raise SystemExit(f'{S} is not a folder')
+        return print(link_sessions(S, '--print' in sys.argv) or 'every bill session is linked already; nothing written')
     key = opt('--topic', required=True, usage=USAGE); dry = '--print' in sys.argv
     R = os.path.join(RESEARCH, f's3-prep-{key}'); S = os.path.join(R, 'stage5'); did = []
     if not os.path.isdir(R): raise SystemExit(f'{R} does not exist: run next_step.py first (an old trail may need a ruling)')
@@ -233,6 +264,8 @@ def main():
     if dry and not have('STATE-QUEUE.md') and did and did[-1].startswith('would write STATE-QUEUE.md'):
         did.append(f'would link {os.path.join(RESEARCH, "process-efficiency-2026-11", f"STATE-QUEUE-{key}.md")} to it')
     elif (msg := link_queue(S, key, os.path.join(RESEARCH, 'process-efficiency-2026-11'), dry)): did.append(msg)
+
+    if msg := link_sessions(S, dry): did.append(msg)
 
     prof = json.loads(open(os.path.join(S, 'topic-profile.json')).read()) if have('topic-profile.json') else {}
     drafts = [k for k in ('search', 'triage') if 'DRAFT' in json.dumps(prof.get(k, ''))]

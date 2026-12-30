@@ -338,7 +338,790 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "cf756e70be85919af823f4826919c1733996781e8535dfbbb59ebece715e91b7",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/issues/border-security-and-immigration",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "A secure border is essential to protecting our country and upholding the rule of law. Pat supports enforcing immigration laws, strengthening border security, and combating human trafficking and drug smuggling. By modernizing our immigration system, we can protect our communities while ensuring fairness for those seeking to contribute legally.",
+      "note": "His official issue page (undated; read 2026-12-22). General border and immigration statement; does not mention asylum.",
+      "subjects": [
+        "general border security",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4e643811880764ef423a17c56343b49f917d6a4e31d55a20742fc7aa5aa09de7",
+          "sha256": "4e643811880764ef423a17c56343b49f917d6a4e31d55a20742fc7aa5aa09de7"
+        }
+      }
+    },
+    {
+      "id": "7dcced801f925f2ff9316ae726f79388d78a0379ef1ea38c15d5cea825b2e5a0",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-stop-illegal-entry-act-2025",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "This bill makes clear that if you violate our borders and commit crimes on U.S. soil, you will face real consequences. The days of catch-and-release and wrist-slap penalties must end.",
+      "note": "Statement in his name on passing H.R. 3486 (penalties for illegal entry and re-entry). Mentions ending catch-and-release; no asylum mention.",
+      "subjects": [
+        "catch and release",
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "12100026e12e26c7f1dead22e20aacf5cc1242051bf178d9004996d0e173f8c0",
+      "kind": "record",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-stop-illegal-entry-act-2025",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "yea",
+      "note": "Voted to pass the Stop Illegal Entry Act of 2025, which adds penalties for people who enter or re-enter illegally, per his release.",
+      "subjects": [
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "034654c17f14d178cd9ab5e887ff97b91bfa40eb99f394002b5a03dc341b6e73",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-introduces-guard-act-enforce-immigration-law-and-end",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "passage": "Now we have governors blocking National Guard deployments that would help protect our communities. It’s dangerous, irresponsible, and exactly why this bill is needed. The federal government has a duty to act when states refuse to do their job.",
+      "note": "Release in his name introducing the GUARD Act, which lets the President use the National Guard for immigration enforcement. Not about asylum.",
+      "subjects": [
+        "troops for immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35c5d6ffc90c65df6e8719476b2cfe3fba96f26faed4ed33fabed8edb127e430",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2022-05-26/nc-congressional-candidate-pat-harrigan-looks-to-win-back-charlotte-republicans",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "passage": "I think it’s clear Biden won the 2020 election,” he said.Whoever wins the race, their time in office may be short-lived.If the Republicans win a majority on the North Carolina Supreme Court, they may redraw the state’s congressional map.",
+      "note": "Harrigan's words in a WFAE interview during his 2022 run for Congress, as quoted by WFAE. The page ends the quote with a comma.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/4f1719d85e87e9ab1ac017b2a938814777a33eaf0c1ff36df5472ba1290fb164",
+          "sha256": "4f1719d85e87e9ab1ac017b2a938814777a33eaf0c1ff36df5472ba1290fb164"
+        }
+      }
+    },
+    {
+      "id": "466d259666d43fc482a7d7b2dfb7662302cd0201e6bc29b743bfda3f24251b7f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-27",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-03-27): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "2cf0202a12b660487fcb1b5adee09229d84b26bacd444261818b4d01a4d1a9ff",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3034",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3034-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-13",
+      "note": "co sponsor of US-HR-3034-2025 (cosponsor 2025-05-13): HR 3034 (119th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3034-2025.introduced.txt",
+          "sha256": "4032e3218716ea351f6824175aa9a52b5dfc89601ab34a31ab94e366357d9b81"
+        }
+      }
+    },
+    {
+      "id": "5dea78412fa4fe1c49173e4f5616636f194f808837d014ca6f8e4e1ab3a4a01f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2025-01-23): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
+    },
+    {
+      "id": "2af82a81164e0d846fcb2b92af0dee1ca85ad2d583dbfcaf9a7e477aee91aba0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9009",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-02",
+      "note": "co sponsor of US-HR-9009-2026 (cosponsor 2026-06-02): HR 9009 (119th Congress): Firearm Freedom Act of 2026.",
+      "subjects": [
+        "repeal of the ban on having or transferring machineguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9009-2026.introduced.txt",
+          "sha256": "b8b3f4d9546b87343d7cd975ab308865e5ceb6a073a4fa6d027b4a772350199e"
+        }
+      }
+    },
+    {
+      "id": "2d2b0a31aeaa2124c44b5ddc7ad3b340336529b30cf3b75a57120f5beefbb72f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-17",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-09-17): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5947e49b7708e830ebb2c10cc1e5f0862ce0477fb0b051c14cf0ba0d10533929",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-722-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-722-2025 (LegiScan sponsor list): Life at Conception Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-722-2025/US-HR-722-2025.introduced.txt",
+          "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
+        }
+      }
+    },
+    {
+      "id": "e40d3cd1853b63ff5bd3f72f40a2b7db93ec8a54a28514a32098f4710f30ef4e",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Radical environmentalists want to gut domestic energy production and hand control to China and OPEC. This bill ensures we keep the lights on, costs low, and jobs here at home.",
+      "note": "House office press release on a bill barring a presidential ban on fracking, as representative.",
+      "subjects": [
+        "fracking",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/374880dd36855db5b49eb1e10a28a09ef2f9870ddc149a8b2682a3ca9735f858",
+          "sha256": "374880dd36855db5b49eb1e10a28a09ef2f9870ddc149a8b2682a3ca9735f858"
+        }
+      }
+    },
+    {
+      "id": "8a21f74e2008f533d41022c8d5c9146cc6da46ad073a0ce00868c94f4ce9ec82",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-protecting-american-energy-production-act",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "Energy security is national security. Shutting down American energy doesn’t just kill jobs—it makes us dependent on foreign adversaries who want to see us fail",
+      "note": "House office press release on a bill barring a presidential ban on fracking, as representative.",
+      "subjects": [
+        "fracking",
+        "energy security"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/374880dd36855db5b49eb1e10a28a09ef2f9870ddc149a8b2682a3ca9735f858",
+          "sha256": "374880dd36855db5b49eb1e10a28a09ef2f9870ddc149a8b2682a3ca9735f858"
+        }
+      }
+    },
+    {
+      "id": "381524bd8d33c56d443f1216add39573714260ff08ccdba07d2a3ad58a46f0c1",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-block-burdensome-bureau-ocean-energy-management",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "Instead of creating unnecessary roadblocks, we should be empowering American companies to provide affordable energy and create jobs. I’m standing up for hard-working Americans who would bear the cost of this needless regulation.",
+      "note": "House office press release on blocking an offshore oil and gas reporting rule, as representative.",
+      "subjects": [
+        "offshore oil and gas",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04ca4fe48695836c1e3c8816cc9816a75298fe08b9bc92a20b0f2fe31be9b7c0",
+          "sha256": "04ca4fe48695836c1e3c8816cc9816a75298fe08b9bc92a20b0f2fe31be9b7c0"
+        }
+      }
+    },
+    {
+      "id": "53c61776ea2338b9a850c4d8156d376cc9c288b05ff704c85eaf58998d5965dc",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/issues/energy-independence-and-security",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Pat supports an all-of-the-above energy strategy that leverages America’s natural resources and drives innovation in renewables and nuclear power. By prioritizing domestic energy production, we can lower costs, create jobs, and reduce reliance on foreign adversaries.",
+      "note": "House office issues page on energy independence and security.",
+      "subjects": [
+        "all of the above",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 23 search, part 2",
+        "fetched_at": "2026-12-27T10:14:17.722Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b1e0aa1c8bc15f495a963d80f516e24326f49ad56d0c1fba77d7ac996b805da3",
+          "sha256": "b1e0aa1c8bc15f495a963d80f516e24326f49ad56d0c1fba77d7ac996b805da3"
+        }
+      }
+    },
+    {
+      "id": "e03b1bfd21ce988974079771c39636cc14852bba8208ad5eb3c5cb8d6781095a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/65072/race/1742/election/1090",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I am a staunch supporter of pro-life initiatives and legislation. Abortion should only be allowed in the cases of rape, incest, and when the life of the mother is at stake.",
+      "note": "Own answer in a voter guide questionnaire, filled in by the candidate for the 2024 primary for the U.S. House. The printed question: \"Under what circumstances should an elective abortion be allowed?\" Read on the page with Chris Andrews present, 2026-12-27.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 35 (the last pages opened together)",
+        "fetched_at": "2026-12-27T14:33:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a71d763fcbb93cd60075a7ed19d53f5acdd4ef58c483a3062f26dc646ae4fe02",
+          "sha256": "a71d763fcbb93cd60075a7ed19d53f5acdd4ef58c483a3062f26dc646ae4fe02"
+        }
+      }
+    },
+    {
+      "id": "d43fd046ee9c661536f226065204b10b638b3ddec9e3bf0ee953cae8814a8581",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7 (2025): No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
+      "subjects": [
+        "bar federal money, including premium tax credits, for health plans that cover abortion"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6170b639258a938a399a2dd4afd20fdd12ac31c8f6ab0adfe3685b2c6c92d538",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1834",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1834-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 11",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "US House, On Passage RC# 11, 2026-01-08: nay (tally 230-196).",
+      "subjects": [
+        "extend the larger tax credits that lower health insurance premiums through 2028, also for people above the usual income limit"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "171518a90d5c6e3b14b0b4224d0d4887c57089ee14ec2bae280fc6abd5bae041",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d2cee6231ca0e35f18e1c9729e1455d7abe5d0e29b0ce0c5b9bd86141ce40c5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/65072/race/1742/election/1090",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2024-03-05); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall, agents or troops",
+        "catch and release",
+        "legal pathways"
+      ],
+      "places": [
+        "On the Record (0 meetings; the extractor found no appearances)",
+        "search 1 \"Pat Harrigan\" asylum: returned only unrelated pages about psychiatric hospitals, nothing on him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned general policy pages, none naming him",
+        "search 3 Title 42 border: returned other members' statements and an unrelated writer with a similar surname, nothing on him",
+        "search 4 border bill asylum 2024: surfaced his official issue page and 2025 border releases; nothing from 2024 on asylum",
+        "search 5 immigration issues border: surfaced his official issue page and press releases; a Daily Signal op-ed result was blocked: https://www.dailysignal.com/2025/03/18/cost-open-border-enormous/ (403)",
+        "search 6 site:harrigan.house.gov asylum border: only his border issue page and a special-interest-alien reporting release; no page on asylum",
+        "his official House site: read the border security and immigration issue page (pages 0-3) and three releases (GUARD Act, Stop Illegal Entry Act, special interest alien reporting); the word asylum does not appear on them",
+        "congress.gov / bill text: US-HR-273-2025 text held locally (already on file, not re-collected)",
+        "Ballotpedia and campaign site: not reviewed separately (allowance used on the official site)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:20.075Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pat Harrigan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pat Harrigan NC-10 candidate 2020 election Biden legitimate president debate interview",
+        "opened: https://www.wfae.org/politics/2022-05-26/nc-congressional-candidate-pat-harrigan-looks-to-win-back-charlotte-republicans",
+        "January 6 2021 search not run (not in office)",
+        "search: Pat Harrigan Did Joe Biden win 2020 election candidate forum",
+        "search: Pat Harrigan 2020 election Biden legitimate primary interview",
+        "opened: https://www.wfae.org/politics/2022-05-16/the-nc-primary-and-the-big-lie-what-gop-candidates-are-saying-about-the-2020-election (does not mention Harrigan)",
+        "opened: https://www.yahoo.com/news/nc-members-congress-agree-donald-025942884.html (does not mention Harrigan)",
+        "opened: https://harrigan.house.gov/media/in-the-news/fox-8-swing-state-ep-010-pat-harrigan (nothing on 2020)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.232Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Pat Harrigan\" North Carolina Congress oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open",
+        "blocked: https://www.billtrack50.com/public/scorecard/legislator/Jekcs6wAVEmFcNp-cQBIQQ/29635/embed"
+      ],
+      "found": 4,
+      "at": "2026-12-27T10:14:17.722Z",
+      "by": "fossil-fuels Stage 5 step 23 search, part 2"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Pat Harrigan\" North Carolina Congress school library books book ban: finished",
+        "3 pages listed, 3 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ]
 }

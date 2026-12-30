@@ -202,6 +202,320 @@
           "sha256": "dc2e63136aaa75fcc392af14f19bb2aae027e280992db65f70d454213a650e4e"
         }
       }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "ec1d068251d7a163d2452b7c8e263d496fae91360dae1e39b3186ab7faac831e",
+      "kind": "own-words",
+      "url": "https://menefee.house.gov/media/press-releases/rep-menefee-pushes-for-nuclear-energy-investments-in-houston",
+      "date": "2026-09-02",
+      "date_precision": "day",
+      "passage": "Nuclear energy is the next frontier, and there's a lot of opportunity ahead. But as we grow this industry, we have to make sure the communities surrounding these facilities aren't left carrying the burden.",
+      "note": "From his office's press release on a House energy subcommittee hearing on nuclear power. He speaks about growing nuclear energy and Houston jobs; it says nothing about ending, limiting or expanding oil, gas or coal drilling or mining. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy",
+        "nuclear energy",
+        "not about drilling or mining itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:52.809Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d7ff9fcd03fef39f13a73d7f7434783ee0c5c5a50a4e55b66a29aa52ab4b68b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/18",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-18-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-28",
+      "note": "co sponsor of US-HR-18-2025 (cosponsor 2026-04-28): HR 18 (119th Congress): Bipartisan Background Checks Act of 2025.",
+      "subjects": [
+        "background checks on private gun transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-18-2025.introduced.txt",
+          "sha256": "ffbe50707928d98f44a706a0e484171d2e2b6cae91bf297ca30f56d07f927f37"
+        }
+      }
+    },
+    {
+      "id": "fb0cff091db9547f039202dfe8567ef7eeae5893963365a027ea65d2206d384f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2368-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-24",
+      "note": "co sponsor of US-HR-2368-2025 (cosponsor 2026-03-24): HR 2368 (119th Congress): Raise the Age Act of 2025.",
+      "subjects": [
+        "age 21 to buy some semiautomatic rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2368-2025.introduced.txt",
+          "sha256": "9a022cf103eb631fe5dfbd65889bc25280a5addf118776fb4974adb6b4d1b940"
+        }
+      }
+    },
+    {
+      "id": "3a7e1ee878b45403af0d30ddfd48563ca8be5335e6e0fff67b3cf0a5d132cbf4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3115",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3115-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor, listed on congress.gov 2026-12-23",
+      "note": "co sponsor of US-HR-3115-2025 (cosponsor, listed on congress.gov 2026-12-23): HR 3115 (119th Congress): Assault Weapons Ban of 2025.",
+      "subjects": [
+        "ban on semiautomatic assault weapons and magazines over 15 rounds, existing ones kept",
+        "background check on transfers of kept weapons",
+        "safe storage for kept weapons",
+        "federal grants may pay for buy-backs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk, cosponsors checked on congress.gov 2026-12-23 (gun-policy Stage 5 step 17); operative text cut by script from the shared bill text store copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-12-23T21:12:08.720761Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-3115-2025.txt",
+          "sha256": "7dfbf22328f2d0dd7dca31ee8ec0927d7b9659800bc175181bb5b39e778ee1f4"
+        }
+      }
+    },
+    {
+      "id": "1a568ba5b9fa6252dabbf727e4fc4e0a32f7f5c17417205b0af928bd4c62727b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3868",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3868-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-20",
+      "note": "co sponsor of US-HR-3868-2025 (cosponsor 2026-04-20): HR 3868 (119th Congress): Enhanced Background Checks Act of 2025.",
+      "subjects": [
+        "longer wait when a background check is unfinished"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3868-2025.introduced.txt",
+          "sha256": "1b28d72b2753920685fb39b2bd2b9ac692fccaef9cd200444a309274514dc425"
+        }
+      }
+    },
+    {
+      "id": "5f7be527b0f702a8baa4ddd9b235b8360af61ee60114eb60de96a7613537e2b5",
+      "kind": "own-words",
+      "url": "https://stylemagazine.com/news/2026/mar/17/congressman-christian-menefee-visits-houston-immigration-detention-facility-calls-for-reform/",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "passage": "Americans agree that violent criminals should be deported and that border communities deserve protection. But what the Trump administration is doing goes far beyond that,",
+      "note": "Quoted in a news story on a visit to an immigration detention center in Houston.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security federal people with nothing found (step 37)",
+        "fetched_at": "2026-12-27T16:58:48Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1e31f6867a00b32cf078636a6000a4477b976f18677333978b6220b0bd60e1d5",
+          "sha256": "1e31f6867a00b32cf078636a6000a4477b976f18677333978b6220b0bd60e1d5"
+        }
+      }
+    },
+    {
+      "id": "ccbb968ab7ac87a29ac42c2c7b74a58a136b0df08288bdb4b855a5edb1ca4e00",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Christian_Menefee",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "The right to abortion, birth control, and fertility treatments shouldn’t depend on where you live—it should be protected under federal law. In Congress, Christian will fight to restore abortion rights, defend contraception and IVF, and block a national abortion ban.",
+      "note": "Own campaign website as a candidate for Congress in Texas, as reprinted by Ballotpedia.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fa3408502bbf20342f4d41fc42d781dff00f134bae668878b1343717e1d94ba1",
+          "sha256": "fa3408502bbf20342f4d41fc42d781dff00f134bae668878b1343717e1d94ba1"
+        }
+      }
+    },
+    {
+      "id": "964c936b59d87a8e6f55120fe3373f7d8c6d222a179bad116094d8f72970e17c",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLS/119/2/hr/BILLS-119hr10600ih.xml",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "to authorize the use of Federal foreign assistance funds for comprehensive reproductive health care services [...] to make reproductive health care, including family planning, and safe abortion widely available",
+      "act": "sponsor",
+      "motion": "Sponsor or co-sponsor of H.R. 10600 of 2026",
+      "note": "Sponsor or co-sponsor of H.R. 10600 of 2026, which would let U.S. foreign aid pay for abortion care.",
+      "subjects": [
+        "access to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 step 39 (test: what a fresh search still finds)",
+        "fetched_at": "2026-12-27T18:22:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ac4cca8793a9e6fdaa5c3243c4790b387e9912de9aa9a54de473a1a1b3f8b6d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3069",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3069-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3069 (2025): Medicare for All Act",
+      "subjects": [
+        "create one national health insurance program, Medicare for All"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f990f773f1db0c265bb59c4d7a43b10b2b0c3c2f81d320bf0385537bf8cbc6fb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4104",
+      "date": "2026-10-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4104-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4104 (2025): Health Equity and Access under the Law for Immigrant Families Act of 2025",
+      "subjects": [
+        "open the premium tax credits and the insurance marketplaces to more immigrants"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 steps 2 to 6 (govinfo BILLSTATUS bulk, our votes table), by bioguide id",
+        "fetched_at": "2026-12-28T21:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fdad67b957d3cfc14af47fd5c01f6d3561ee0c8048f4508e93554c9c4284710d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9289",
+      "date": "2026-06-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9289-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 9289 (2026): Keep Public Funds in Public Schools Act of 2026",
+      "subjects": [
+        "end the federal tax credit for donations to groups that pay school scholarships, including for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59b271033733b02b51f745a137441ff5d649811d3779612e90c27fa17d1b76c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-15-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 15 (2025): US-HR-15-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -233,6 +547,194 @@
       "found": 4,
       "at": "2026-10-30T22:57:34.508Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "stopping asylum claims at the border",
+        "asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways and appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "Search 1 (name asylum): returned only general asylum coverage; no page naming this person",
+        "Search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only; nothing naming this person",
+        "Search 3 (Title 42 border): general Title 42 pages and 2022-23 House debate; nothing naming this person",
+        "Search 4 (border bill asylum 2024): 2024 Senate border bill material only; nothing naming this person",
+        "Search 5 (immigration issues border): led to his official site's immigration page and press releases on ICE detention visits, a fatal ICE shooting and TPS; nothing on asylum at the border",
+        "Search 6 (official site asylum border): only his immigration issues page matched; it has no asylum or border text (page fetched, HTTP 200)",
+        "Extra news search (name, TX-18, asylum seekers, border vote): only detention, TPS and ICE funding items; nothing on asylum terms",
+        "On the Record (1 meeting, House floor 2026-07-16): no asylum or border words in the transcript file",
+        "https://menefee.house.gov/issues/immigration: read, nothing on the subject",
+        "blocked: https://www.congress.gov/member/christian-menefee/M001230 (HTTP 403, sponsorships not checked)",
+        "Ballotpedia: page returned empty content, not reviewed: https://ballotpedia.org/Christian_Menefee",
+        "not reviewed: the individual press releases on ICE detention visits and TPS (off the asylum subject by their titles)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.498Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (1 meeting, a July 16, 2026 House floor speech on a veterans' benefits bill; nothing on the subject)",
+        "search 1 \"Christian Menefee\" oil gas drilling: returned only people with similar names in the drilling business and a state regulator; nothing about this person",
+        "search 2 offshore drilling OR public lands leasing: returned general leasing-program news and advocacy pages; none named him",
+        "search 3 fracking OR coal mining: returned unrelated fracking and coal stories; none named him",
+        "search 4 energy issues: returned his Sept 2, 2026 press release on nuclear energy investment in Houston (saved) and other members' pages",
+        "search 5 statement drilling permits OR lease sale OR Arctic refuge: returned statements by other lawmakers and groups; none by him",
+        "search 6 official site drilling oil gas energy: returned only the energy issues page of his site, which refused my direct fetch",
+        "blocked: https://menefee.house.gov/issues/energy",
+        "his official site press release page on nuclear energy (read in full, saved)",
+        "blocked: https://www.congress.gov/member/christian-menefee/M001230",
+        "blocked: https://ballotpedia.org/Christian_Menefee (page came back empty)",
+        "one extra news search on him with oil and gas and energy transition: nothing on drilling or mining; the sponsored bill on file is not repeated here"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:47:52.809Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Christian Menefee \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Christian Menefee January 6 2021 electoral votes statement objection",
+        "search: Christian Menefee \"2020 election\" interview OR debate",
+        "search: Christian Menefee Harris County Attorney Trump stolen election Biden legitimately won",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not a member then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Christian Menefee\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Christian Menefee\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Christian Menefee\" voter ID would support instead sworn statement utility bill interview"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "three web searches, all finished (\"Christian Menefee\" Texas Congress campaign website issues abortion life reproductive rights; \"Christian Menefee\" Texas Congress candidate questionnaire voter guide answers abortion exceptions weeks; \"Christian Menefee\" Texas Congress abortion interview OR debate OR statement ban weeks exceptions Roe viability); 9 pages listed, 5 opened, 4 would not open; no words of the person on abortion limits"
+      ],
+      "found": 0,
+      "at": "2026-12-25T00:30:00.000Z",
+      "by": "abortion Stage 5 search of everyone, part 1 (step 14)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "six web searches a person, the person's own sites, saved pages of other topics, House roll calls of 1996 and 2005"
+      ],
+      "found": 1,
+      "at": "2026-12-27T16:58:48Z",
+      "by": "border-security federal people with nothing found (step 37)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "school library books and book bans"
+      ],
+      "places": [
+        "search 1 \"Christian Menefee\" Texas Congress school library books book ban: finished",
+        "0 pages listed, 0 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-28T06:00:59.758Z",
+      "by": "education-library-books Stage 5 step 15 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "364c05699604be51c035bd648f3e902dc9a3e4b97291006dbb3f20c067182745",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Christian_Menefee#Campaign_themes",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "The right to abortion, birth control, and fertility treatments shouldn’t depend on where you live—it should be protected under federal law. In Congress, Christian will fight to restore abortion rights, defend contraception and IVF, and block a national abortion ban.",
+        "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site, not a survey answer; the campaign's own site bars Claude, so the words are not confirmed there.",
+      "at": "2026-12-26T19:05:00Z"
+    },
+    {
+      "finding": {
+        "id": "c890c197959f4da7007af63b1bcb16f9c8183a6e2608e082f988b23c2eb6f5ab",
+        "kind": "own-words",
+        "url": "https://ballotpedia.org/Christian_Menefee#Campaign_themes",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Decisions about birth control, abortion, and IVF should be made by families—not politicians. I’ve fought back in court against Texas’s extreme abortion bans and defended access to reproductive healthcare in other court cases",
+        "note": "Own words, from a page that an earlier season cited; opened and read on 2026-12-24.",
+        "subjects": [
+          "abortion"
+        ],
+        "topic_keys": [
+          "abortion"
+        ],
+        "provenance": {
+          "fetched_by": "abortion Stage 5 search of everyone, part 1 (step 14)",
+          "fetched_at": "2026-12-25T00:30:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Ballotpedia's reprint of a campaign site, not a survey answer; the campaign's own site bars Claude, so the words are not confirmed there.",
+      "at": "2026-12-26T19:05:00Z"
     }
   ]
 }
