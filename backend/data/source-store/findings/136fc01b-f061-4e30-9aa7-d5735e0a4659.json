@@ -1052,6 +1052,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "29e65cdb407ce8cd0bec4ee06166a1255a6fc77bde43bfe52ef9b20e008da2ba",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1037",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1037-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1037 (2021): Relating to certain statutory changes to reflect and address same-sex marriages and parenting relationships and to the removal of provisions regarding the crimi",
+      "subjects": [
+        "a bill to rewrite Texas laws so that marriage covers same-sex couples and to remove provisions against homosexual conduct"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

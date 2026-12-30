@@ -1502,6 +1502,50 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1c2cb6f6d895dd4870c7bdc660618c760b2628ce8e727e4c5dfa564db4b569eb",
+      "kind": "record",
+      "url": "https://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=84R&Bill=HB1745",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1745-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1745 (2015): Relating to the funding and issuing of marriage licenses and certifications and the recognition of certain marriages.",
+      "subjects": [
+        "a bill to stop state and local government employees in Texas from licensing or recognizing marriages that are not between one man and one wo"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d06f6796b2bc09bc9d69a87540bfcd46a56bd5ffcd7e67b2e49d17ae12f7988d",
+      "kind": "record",
+      "url": "https://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=84R&Bill=HB4105",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4105-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4105 (2015): Relating to the issuance, enforcement, and recognition of marriage licenses and declarations of informal marriage.",
+      "subjects": [
+        "a bill to stop state and local governments in Texas from licensing or recognizing any marriage except between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

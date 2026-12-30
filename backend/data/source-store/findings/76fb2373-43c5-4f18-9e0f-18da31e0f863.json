@@ -1098,6 +1098,31 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "eb8bf64182fbe39439015477bb4c2f10c78da702ea4437073074a0362728659b",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/79r/html/79rday55final.htm",
+      "date": "2005-04-25",
+      "date_precision": "day",
+      "instrument_id": "TX-HJR-6-2005",
+      "act": "yea",
+      "motion": "Adopted (Record 396)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "TX House, Adopted (Record 396), 2005-04-25: yea (tally 101–29).",
+      "subjects": [
+        "an amendment to the Texas constitution to recognize only marriage between one man and one woman and to bar any similar legal status, such as"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

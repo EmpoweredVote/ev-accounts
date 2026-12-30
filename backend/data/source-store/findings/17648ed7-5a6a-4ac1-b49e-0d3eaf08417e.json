@@ -1019,6 +1019,50 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ff8a3e905d5f8729551909b3ef2c040bb386a21e5eb61453a24d1c32ef44d638",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB970",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-970-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 970 (2023): Relating to the repeal of statutes regarding the criminality or unacceptability of homosexual conduct and to the recognition of certain same-sex relationship st",
+      "subjects": [
+        "a bill to repeal old Texas laws against homosexual conduct and to allow the state to recognize certain same-sex relationships"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cdb22feef8f2085b333f858b7ae876118ee544dc4ce029855f3956231339214f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB254",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-254-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 254 (2019): Relating to the prohibition of certain discrimination based on sexual orientation or gender identity or expression; providing an administrative penalty; creatin",
+      "subjects": [
+        "a bill to ban discrimination in Texas based on sexual orientation or gender identity, for example in jobs"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1793,6 +1793,56 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "41283c337264e73b4510995e74416640545d32d2b9806d3c4fa13a54678f3951",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB612",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-612-2026",
+      "act": "yea",
+      "motion": "Passed Senate (24-Y 16-N 0-A)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA Senate, Passed Senate (24-Y 16-N 0-A), 2026-02-02: yea (tally 24–16).",
+      "subjects": [
+        "a bill to have voters decide on an amendment that replaces the same-sex marriage ban in the Virginia constitution with a rule that marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8ed3a359c2624d9235c3981624f17bf937f055024a1af6113bb414f525f7574",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB311",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-311-2026",
+      "act": "yea",
+      "motion": "Read third time and passed Senate (25-Y 15-N 0-A)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (25-Y 15-N 0-A), 2026-02-02: yea (tally 25–15).",
+      "subjects": [
+        "a bill to have voters decide on an amendment that replaces the same-sex marriage ban in the Virginia constitution with a rule that marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
