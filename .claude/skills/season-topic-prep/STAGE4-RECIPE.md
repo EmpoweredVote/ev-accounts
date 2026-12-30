@@ -159,6 +159,8 @@ A clarifying rewording keeps the seats with no re-audit; say so in `README.md`.
   `{{OPEN_PIN_ID}}` ≠ `{{REV_PREV_ID}}`; fill `{{OPEN_PIN_ID}}` from the facts query's `pin` row, never by copying the
   control. Found on gun-policy (CA_0338, 2026-10-30: Season 2 pins revision 2, the control is revision 3); on that
   date 13 topics were in this state.
+- **An empty note cannot be written as `$g$$g$`.** The `$$` in it ends the DO block early. Use `''` when a revision has no note
+  under the question (CA_0854, 2026-12-29).
 - **Approve, never publish.** Publishing would make the revision current in the open season. Opening the draft
   season publishes its pins.
 - **No `--season draft` research on the topic before the apply.** Rows written earlier pin the control revision in
