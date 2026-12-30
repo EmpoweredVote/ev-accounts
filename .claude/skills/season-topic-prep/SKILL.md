@@ -55,6 +55,11 @@ stage starts, never before, and do not work a stage from this card alone.
   for strike-through). Never a `curl` of your own: a page saved without its address is lost to everyone else. Rules:
   [SOURCE-STORE.md](SOURCE-STORE.md) "Web pages". A blocked portal is a gap, never
   "none". Record it in the store's `dead-ends.jsonl`.
+- 🔴 **Bill sessions stay packed; never unpack, copy or download one for a scan.** They are read in memory at the old folder paths
+  (`<stage5>/legiscan/ds/<ST>-<id>`), so an empty path there is normal and never means "no votes". `ls`, `grep`, `find` and `jq` do
+  not see them: use the tools, or Python with the `bill_sessions` line at its top ([SOURCE-STORE.md](SOURCE-STORE.md) "Working files of a closed topic").
+  Only to look at one session by hand: `npm run session -- session <ST>-<id>`, and `npm run session -- tidy --go` when done.
+  Work in a copy of the repo that holds the newest `origin/master`: older tools fill the disk.
 - **Dry mode** (research only, or a test run of this skill) stops at Stage 4 yes #1, before the slot reservation.
   Write the source store as a staging copy (`--root <research folder>/<stage>/store-staging`), merged later with
   `source-store -- merge` (reference/settings-and-commands.md).
@@ -124,6 +129,8 @@ After Stage 4, follow [STAGE5.md](STAGE5.md): build the roster of everyone the t
 roll calls on file, one search round per person (own words for everyone), code from the saved findings, and stop at the
 early check after federal and two or three contrasting states. 🔴 No database write before the early check passes;
 then `desk.py write --auto` writes each batch when its check sets hold.
+
+The last step of every topic is STAGE5.md "Closing a topic": nobody missing, pages stored, then its files off the Mac.
 
 ## Who runs the steps: a slim head and one fresh session per step
 
