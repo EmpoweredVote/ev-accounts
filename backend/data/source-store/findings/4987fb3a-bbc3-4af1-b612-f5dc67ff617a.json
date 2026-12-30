@@ -433,6 +433,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4634972d07583305e6018d40139c05af86be7af3c699ffd9d4844f61cfa23443",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26370",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1306-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1306 (2026): authorize the provision of charitable contributions to a scholarship granting organization.",
+      "subjects": [
+        "set up scholarships, paid by donations, for families earning up to three times the local median income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

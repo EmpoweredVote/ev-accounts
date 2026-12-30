@@ -223,6 +223,53 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d378fcb40d7383bd078b802bc1f3c65eab52b83bafd2ec7ca455d69ff49393c6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb554",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-554-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 554 (2014): Requiring a private school participating in a parental choice program to employ certain special education staff and to comply with certain provisions of the Ame",
+      "subjects": [
+        "require private schools that take vouchers and enroll children with disabilities to employ licensed special education staff"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46a72cbb984361795185518dbfbd653f346ac1c24e7b7302c4a4cf931fab0b2e",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: nay (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

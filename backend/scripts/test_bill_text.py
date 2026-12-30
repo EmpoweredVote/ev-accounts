@@ -409,6 +409,15 @@ class T(unittest.TestCase):
         m = bt.make_text(page(LIBRARY, 'Deletions appear in <s>this style type</s>.').encode(), 'html', 'IN')
         self.assertEqual((m['status'], m['struck']), ('unknown', 0)); self.assertIn('bold', m['note'])
 
+    def test_arizonas_new_words_stand_in_a_span_of_their_own(self):
+        """AZ HB 2723 of 2021 came back with 4 struck and 0 added: new words stand in <span class=UP>, which no reader knew."""
+        page = b"""<html><body><p>16-926. The report shall list a <span
+class=UP>new <span style='font-size:10pt'>inner</span> rule</span> and gifts of more than <s>$50</s> <span class=UP>$100</span> by <span class=SNUM>name</span>.</p></body></html>"""
+        m = bt.make_text(page, 'html', 'AZ')
+        self.assertEqual((m['struck'], m['added']), (1, 2)); self.assertRegex(m['marked'], r'\{\+new\s+inner\s+rule\+\} and gifts'); self.assertIn('{+$100+}', m['marked'])
+        self.assertNotIn('{+name', m['marked']); self.assertIn('rule and gifts', m['plain'])
+        self.assertEqual(bt.make_text(page, 'html', 'KS')['added'], 0)   # only Arizona's style sheet gives the class this meaning
+
     def test_no_marks_is_unknown_until_a_person_checks(self):
         self.plant(cand('/plain')); d, _ = bt.get(self.s, self.ID); self.assertEqual(d['marks_status'], 'unknown')
         self.s.no_changes(d['id'], 'read the page: a new act'); self.assertEqual(bt.get(self.s, self.ID)[0]['marks_status'], 'no-changes')
@@ -500,6 +509,22 @@ class T(unittest.TestCase):
         named = [L[1], dict(L[2], type='Amended')]; self.assertEqual(bt.wanted(named, None)['type'], 'Amended')
         d = {'version_name': 'Introduced', 'version_date': None, 'source_url': u % 3}   # stored under the wrong name before this fix
         self.assertIn('check on the page itself', bt.held([d], last, None)['_note'])
+
+    def test_mississippi_file_names_say_which_version_it_is(self):   # SB 2413 (2022) and eight more: the version passed by the Senate was given as the bill as filed
+        u = 'http://billstatus.ls.state.ms.us/documents/2022/pdf/SB/2400-2499/SB2413%s.pdf'
+        L = [dict(type=t, date='', state_link=u % c) for t, c in (('Introduced', 'PS'), ('Introduced', 'IN'), ('Comm Sub', 'CS'))]
+        self.assertEqual(bt.wanted(L, 'introduced')['state_link'], u % 'IN')
+        self.assertEqual(bt.wanted(L, None)['state_link'], u % 'PS')
+        self.assertNotIn('introduced', bt.wanted(L, None)['type'].lower())
+        self.assertEqual(bt.wanted(L + [dict(type='Introduced', date='', state_link=u % 'SG')], None)['state_link'], u % 'SG')
+        self.assertIsNone(bt.wanted([L[0]], 'introduced'))   # the text as filed is not listed: never a later one in its place
+
+    def test_a_south_dakota_amendment_is_not_taken_for_the_bill(self):   # SB 201 (2025) and six more: amendments are listed undated, as "Introduced"
+        u = 'https://mylrc.sdlegislature.gov/api/Documents/%s.pdf'
+        L = [dict(type=t, date=d, state_link=u % n) for t, d, n in (('Introduced', '', 282824), ('Introduced', '2025-02-05', 280784), ('Engrossed', '2025-02-25', 283001))]
+        self.assertEqual(bt.wanted(L, 'introduced')['state_link'], u % 280784)
+        self.assertEqual(bt.wanted(L[:2], None)['state_link'], u % 280784)
+        self.assertIsNone(bt.wanted(L[:1], 'introduced')); self.assertIsNone(bt.wanted(L[:1], None))   # HB 1319 (2022): only an amendment is listed
 
     def test_a_new_version_is_a_new_row(self):
         self.plant(cand('/plain', typ='Introduced', date='2023-01-10')); bt.get(self.s, self.ID)

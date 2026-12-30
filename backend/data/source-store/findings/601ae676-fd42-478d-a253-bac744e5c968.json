@@ -1444,6 +1444,78 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0ccaf798e0547ec9c603ecd3302fc517bc13fbc7f024ccee49c9587503f847ac",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",
+      "date": "2023-03-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2023",
+      "act": "nay",
+      "motion": "Third Reading RCS#34",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#34, 2023-03-17: nay (tally 83–27).",
+      "subjects": [
+        "let every student in Florida who can attend public school get a state scholarship that can pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b30a6d4ffc7de4a9a645a396cecdfbb9dbea5ce8d3f7a5d211a6b67f97b7e98a",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/1629",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1629-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1629 (2023): Financial Accountability in Publicly Funded Education",
+      "subjects": [
+        "set more rules for private schools that take state scholarships, and create a task force on school funding"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a581d970025d7190e28e39d846aa5058d7ba9c04818ac2d04aad800b033d07be",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/7030/ByCategory",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7030-2025",
+      "act": "nay",
+      "motion": "Third Reading RCS#67",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#67, 2025-04-09: nay (tally 80–27).",
+      "subjects": [
+        "change how the state pays for and runs its private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
