@@ -3604,6 +3604,156 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9a65860463f3da148f91b2fe2f9c095d84366dae7a82d8a528c8a6f2a594f857",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6757",
+      "date": "2018-09-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6757-2018",
+      "act": "nay",
+      "motion": "On Passage, roll call 411",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 411, 2018-09-27: nay (tally 240-177).",
+      "subjects": [
+        "change many tax and savings rules, one of which would let college savings accounts pay for more school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e22c94237dd605de940ec4497f10124a6dfcb9ad2d933a63d1232e720b7bcc90",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/88",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-88-2017",
+      "act": "nay",
+      "motion": "On the motion to concur in the Senate amendment with an amendment, roll call 470",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On the motion to concur in the Senate amendment with an amendment, roll call 470, 2018-12-20: nay (tally 220-183).",
+      "subjects": [
+        "change many tax and savings rules, one of which would let college savings accounts pay for more school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "54af8fe42194a6c007f74f367b71ab99fff8afb36c94e966e6fa8f1de589a886",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/10",
+      "date": "2015-10-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-10-2015",
+      "act": "nay",
+      "motion": "On Passage, roll call 559",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 559, 2015-10-21: nay (tally 240-191).",
+      "subjects": [
+        "continue the federal program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ca4bde5c9c36ac59d2f1109239d2dd4f5634a995c0794e1aadf8e6434d42cd3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/471",
+      "date": "2011-03-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-471-2011",
+      "act": "nay",
+      "motion": "On Passage, roll call 204",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Passage, roll call 204, 2011-03-30: nay (tally 225-195).",
+      "subjects": [
+        "restart the federal program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d426d960df1572b366cae940e63b39d8480709c158ae996e9485a2a078e9b2b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/2765",
+      "date": "2003-09-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2765-2003",
+      "act": "yea",
+      "motion": "On Agreeing to the Norton of the District of Columbia Amendment (H.Amdt. 367), roll call 479",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Agreeing to the Norton of the District of Columbia Amendment (H.Amdt. 367), roll call 479, 2003-09-05: yea (tally 203-203).",
+      "subjects": [
+        "take out the money for a new Washington, D.C., school voucher program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "545d418e2a7cd973870f6e90c86e908358da0081ee081f82426c8cbe37aac396",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/2765",
+      "date": "2003-09-09",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2765-2003",
+      "act": "nay",
+      "motion": "On Agreeing to the Tom Davis of Virginia Amendment (H.Amdt. 368), roll call 490",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US House, On Agreeing to the Tom Davis of Virginia Amendment (H.Amdt. 368), roll call 490, 2003-09-09: nay (tally 209-208).",
+      "subjects": [
+        "create a program that pays for private school in Washington, D.C., for low-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

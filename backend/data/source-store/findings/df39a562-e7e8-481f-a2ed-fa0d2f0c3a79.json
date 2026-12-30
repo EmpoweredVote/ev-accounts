@@ -1893,6 +1893,72 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c2b08d88e42d9fd04d2ea18e4c4c869d03c5dc2c1d361010be3f5d6d683b3109",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6795",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6795-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 6795 (2023): ACE Act",
+      "subjects": [
+        "let families use tax-free college savings accounts for more school costs, including private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "caefb5ea4f604c12a2369ce1b6cf0afa705728657af8426484ce75a44f7704d9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/833",
+      "date": "2025-05-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-833-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 833 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d8371e39c2a59f2c2c30e333a4cd31f36f73c99ee9b5d0e4ca8b6bd05aee4437",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/750",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-750-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 750 (2025): ACE Act",
+      "subjects": [
+        "let families use tax-free college savings accounts for more school costs, including private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1715,6 +1715,97 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fa01e9b4340246a33f430bc474c5c56ae14abdf6ebddc361af522ee24fe47cc6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/292",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-292-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 292 (2025): Educational Choice for Children Act of 2025",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c9eaa23e5563ec426a2354dceb13adf7b0499cf1e21264311580bfb4d5d87c5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/120",
+      "date": "2023-05-31",
+      "date_precision": "day",
+      "instrument_id": "US-S-120-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 120 (2023): Educational Choice for Children Act",
+      "subjects": [
+        "create a tax credit for donations to groups that pay school scholarships, including for private school, for families earning up to three tim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59ff677efdccc979b22dd845ec7f2e8a3721526642b85e9a98c915cdc8f2e57",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/695",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-695-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 695 (2019): Education Savings Accounts for Military Families Act of 2019",
+      "subjects": [
+        "create accounts that children of military families can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae46bd660ba13fb2cdefe4f147f16d1874cf825eb244044f87984e3841a80a03",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1",
+      "date": "2017-12-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2017",
+      "act": "yea",
+      "motion": "Amendment SA 1852 S.Amdt.1852 RC# 298",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "US Senate, Amendment SA 1852 S.Amdt.1852 RC# 298, 2017-12-02: yea (tally 50-50). The Senate prints December 1, 2017, 11:38 p.m.",
+      "subjects": [
+        "let families use tax-free college savings accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -4002,6 +4002,28 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d19585b1d1fe659d29c733df1b0b56a0559492da05c441156564729b8007b59a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/8150",
+      "date": "2020-09-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8150-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 8150 (2020): SCHOOLS Act",
+      "subjects": [
+        "help schools reopen safely in the pandemic, with a rule that the money may not be used for vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
