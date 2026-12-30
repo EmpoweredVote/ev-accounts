@@ -11499,6 +11499,46 @@ def auto_yes_lets_a_signatures_only_healthcare_batch_through_and_no_other(t):
     assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
 
 
+@check
+def auto_yes_lets_a_same_sex_marriage_batch_through_when_every_sponsorship_is_on_the_official_list(t):
+    """Chris Andrews, 2026-12-30: a same-sex-marriage batch may be written with fewer than two roll calls compared when
+    every cited sponsorship is on the official sponsor list. Unlike healthcare's ruling it may cite votes too, but each
+    one must have been compared. A batch not listed, a name not found or an act nobody compared is still refused."""
+    n = 0; RULE = 'process.same-sex-marriage-sponsor-lists'
+    def go(want, word, codes=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3', 'v1'], 'c': [], **(codes or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'same-sex-marriage', 'batch': 'tx-01', 'roll_calls_compared': 1, 'member_votes_compared': 1, 'cosponsorships_compared': 3,
+             'cosponsor_names_not_found': [], 'uncompared_ruling': RULE, 'not_compared': 'nothing: one roll call is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'codes/a.json', 'pids-write.txt'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(1, 'does not list the batch same-sex-marriage/zz-01', batch='zz-01')
+    go(1, 'does not list the batch healthcare/tx-01', topic='healthcare')
+    go(1, 'does not list the batch same-sex-marriage/tx-01', uncompared_ruling='process.healthcare-signatures-only')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, '1 signature(s) not found on the official bill', cosponsor_names_not_found=['Ann A TX-HB-1-2025'])
+    go(1, '`cosponsor_names_not_found` must be a list', cosponsor_names_not_found=None)
+    go(1, 'cosponsorships_compared must be the true count', cosponsorships_compared=0)
+    go(1, 'the results cite 5 act(s), but 3 signature(s) and 1 vote(s)', codes={'a': ['f1', 'f2', 'v2']})
+    go(1, 'the results cite 4 act(s), but 3 signature(s) and 0 vote(s)', roll_calls_compared=0, member_votes_compared=0)
+    go(1, 'has a position that cites no act', codes={'b': [], 'a': ['f1', 'f2', 'f3', 'v1']})
+    go(1, 'differences is 1', differences=1)
+    go(1, 'Russo is coded twice', odd=['Russo is coded twice'])
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    B = glob.glob(f'{t}/1/s3-prep-tp/stage5/write/tx-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+    text = open(a.SPONSOR_LISTS_RULING).read(); assert 'status: active' in text
+    open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SPONSOR_LISTS_RULING = f'{t}/off.md'
+    assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
 ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',
           lambda t, B: (ay_w(f'{B}/gate-output-final.txt', 'stance-gate: 3 rows · high=2 medium=0 · evidence rows=9\n'), os.utime(f'{B}/gate-output-final.txt', (1.9e9, 1.9e9))),
           lambda t, B: ay_has(f'{B}/gate-output-final.txt', 'high=2'))
