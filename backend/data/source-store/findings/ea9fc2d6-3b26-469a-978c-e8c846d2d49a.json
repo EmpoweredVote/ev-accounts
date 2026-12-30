@@ -925,6 +925,46 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "c5f2da30eb3e1dde023465d5d96c961f160b622cec2a3b781983098e93ac83b3",
+      "kind": "own-words",
+      "url": "https://elections2018.news.baltimoresun.com/primary/us-house/district-6/aruna-miller/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "A healthy population is as important as an educated population, which is why we should be moving toward a single payer system that covers every American.",
+      "note": "2018 Baltimore Sun guide answer, as a candidate for U.S. House.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c9d3b42c31fbc2493aa7cc66816edc18d06c925c1e8b1f2e83dd3af57a3f4bcd",
+      "kind": "own-words",
+      "url": "https://elections2018.news.baltimoresun.com/primary/us-house/district-6/aruna-miller/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "We must not only defend the ACA against efforts to repeal it, but expand upon it to further improve access to healthcare for all Americans.",
+      "note": "Same 2018 answer, as a candidate for U.S. House, on the ACA.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

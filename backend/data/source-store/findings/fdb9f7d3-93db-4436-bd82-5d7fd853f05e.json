@@ -2060,6 +2060,26 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "264f4465caca7d04fc90048188e85a7684287251a21d31b76c1a8183ebf1b541",
+      "kind": "own-words",
+      "url": "https://elections2018.news.baltimoresun.com/state-house/district-12/jessica-feldmark/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "I support a single-payer system as a way to achieve these goals.",
+      "note": "2018 Baltimore Sun guide answer on health care access.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

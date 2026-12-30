@@ -1805,6 +1805,26 @@
           "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
         }
       }
+    },
+    {
+      "id": "469c6ea765e6b8dc818881ec2d6da1eb68991f6043d2664d818fad17d2f19c20",
+      "kind": "own-words",
+      "url": "https://www.2026election.com/race/2026-house-mi-11",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I strongly support a robust public option as a pathway to universal coverage.",
+      "note": "Quoted from his campaign site on a public option.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
