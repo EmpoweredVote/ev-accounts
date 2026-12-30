@@ -36,6 +36,7 @@ const MAY_FETCH: Record<string, string> = {
   "backend/scripts/stage5/_openrouter.py": "a model API (off)",
   "backend/scripts/stage5/build_evidence.py": "the cited page itself, to show a reader can open it",
   "backend/scripts/stage5/cited_law.py": "statute sections a bill cites (prior law)",
+  "backend/scripts/stage5/federal_cosponsors.py": "sponsor lists from api.congress.gov, no texts",
   "backend/scripts/stage5/iga-pdf.ts": "bill_text.py's own Indiana reader",
   "backend/scripts/stage5/iga-votes.ts": "Indiana roll calls",
   "backend/scripts/stage5/me-record-votes.ts": "Maine roll calls",

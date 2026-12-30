@@ -1183,6 +1183,75 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "54bc048de4e9ffe2fce830a331cb0df695ee7c082402d898fac74cdb6c0e0505",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-joint-resolution/106",
+      "date": "2004-09-30",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-106-2004",
+      "act": "yea",
+      "motion": "On Passage: Proposing an amendment to the Constitution of the United States relating to marriage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US House, On Passage: Proposing an amendment to the Constitution of the United States relating to marriage, 2004-09-30: yea (tally 227-186).",
+      "subjects": [
+        "a proposed amendment to the U.S. Constitution to define marriage as only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "44e54b74c1295d0569816c73d73581e44e0efac4b20ec03d51fe0cf9fb03847e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-joint-resolution/106",
+      "date": "2004-09-28",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-106-2004",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 106 (2004): Proposing an amendment to the Constitution of the United States relating to marriage.",
+      "subjects": [
+        "a proposed amendment to the U.S. Constitution to define marriage as only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fa6731ebebf959e32350e1e1f55059f81efd2b4891b1ae0b014b5e4eab7f8f01",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-joint-resolution/56",
+      "date": "2003-07-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-56-2003",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 56 (2003): Proposing an amendment to the Constitution of the United States relating to marriage.",
+      "subjects": [
+        "a proposed amendment to the U.S. Constitution to define marriage as only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

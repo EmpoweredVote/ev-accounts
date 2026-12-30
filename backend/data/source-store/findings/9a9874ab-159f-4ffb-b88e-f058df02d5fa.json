@@ -4046,6 +4046,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "013934ceefe5a8a7b4e35dd17ad8aaf34800e0851c74ac5e2363978ad037e2c6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1209",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1209-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.Res. 1209 (2020): Expressing support for Supreme Court decisions affirming the constitutionally protected right of same-sex couples to marry.",
+      "subjects": [
+        "a resolution to support the Supreme Court rulings that same-sex couples have a constitutional right to marry"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9d484bbc23f64d46f14d88b03c361c410cba2566c06f36f067aa8692ad04de1d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1503",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1503-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 1503 (2025): US-S-1503-2025",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

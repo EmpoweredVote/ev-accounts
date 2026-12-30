@@ -1773,6 +1773,78 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aa33a0dd75f1b5579f893fbc833aba20b900a14c5968a2e6b7705473bcb86380",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/resolutions/house/joint/3",
+      "date": "2014-01-28",
+      "date_precision": "day",
+      "instrument_id": "IN-HJR-3-2014",
+      "act": "yea",
+      "motion": "House Floor -",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "IN House, House Floor -, 2014-01-28: yea (tally 57–40).",
+      "subjects": [
+        "an amendment to the Indiana constitution to recognize only marriage between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b2a4016bd400ab3109c56450140eac4f4266dbec600038304b731fe0082b7f3",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/resolutions/house/joint/3",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "IN-HJR-3-2014",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 3 (2014): Marriage.",
+      "subjects": [
+        "an amendment to the Indiana constitution to recognize only marriage between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "619eec2940534d33af1f38ad172c3243a36918b64cae58dac9566d975c92405c",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2011/bills/PDF/Hrollcal/0185.PDF.pdf",
+      "date": "2011-02-15",
+      "date_precision": "day",
+      "instrument_id": "IN-HJR-6-2011",
+      "act": "yea",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "IN House, Third reading passed, 2011-02-15: yea (tally 70–26).",
+      "subjects": [
+        "an amendment to the Indiana constitution to recognize only marriage between one man and one woman and to bar any similar legal status, such "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

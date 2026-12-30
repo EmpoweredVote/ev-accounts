@@ -193,6 +193,26 @@ class T(unittest.TestCase):
         import page_scan, saved_pages; n = page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
         self.assertEqual(n, 1); self.assertEqual(self.run_('check', '--topic', 'lampz').returncode, 2)
 
+    def test_html_is_stored_compressed_and_comes_back_whole(self):
+        """HTML goes to the store as gzip under the same name; the sha256 stays that of the page. What was stored before is read as it is."""
+        import gzip, unittest.mock as m
+        page = ('<p>' + 'the lamp is mine ' * 400 + '</p>').encode(); pdf = b'%PDF-1.4 ' + b'x' * 500; tiny = b'<p>a</p>'; gz = gzip.compress(b'a file that was gzip when we saved it' * 9)
+        F = {ps.sha(b): (k, b) for k, b in (('html', page), ('pdf', pdf), ('html', tiny), ('other', gz))}; held = {}
+        def http(self, method, path, body=None, ctype=None):
+            if method == 'POST': held[path] = (body, ctype); return 200, b''
+            return (200, held[path][0]) if path in held else (404, b'')
+        with m.patch.object(ps.LiveStore, 'http', http):
+            s = ps.LiveStore(); s.put(F)
+            b, ctype = held[ps.path_of(ps.sha(page), 'html')]
+            self.assertLess(len(b), len(page) / 4); self.assertEqual((gzip.decompress(b), ctype), (page, 'application/gzip'))
+            self.assertEqual(held[ps.path_of(ps.sha(pdf), 'pdf')], (pdf, 'application/pdf')); self.assertEqual(held[ps.path_of(ps.sha(tiny), 'html')], (tiny, 'text/html'))
+            for h, (k, x) in F.items(): self.assertEqual(s.read(h, k), x)
+            held[ps.path_of(ps.sha(page), 'html')] = (page, 'text/html'); self.assertEqual(s.read(ps.sha(page), 'html'), page)          # stored before 2026-12-30
+            held[ps.path_of(ps.sha(page), 'html')] = (b[:-20], ''); self.assertRaises(ps.Refused, s.read, ps.sha(page), 'html')            # cut short
+            held[ps.path_of(ps.sha(page), 'html')] = (gzip.compress(b'another page'), ''); self.assertNotEqual(ps.sha(s.read(ps.sha(page), 'html')), ps.sha(page))   # verify sees it
+        d = ps.FolderStore(self.store); d.put(F); self.assertEqual({h: d.read(h, k) for h, (k, _) in F.items()}, {h: x for h, (_, x) in F.items()})
+        self.assertLess(os.path.getsize(os.path.join(self.store, 'files', ps.sha(page) + '.html')), len(page) / 4)
+
     def test_verify_sees_a_changed_file(self):
         self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); self.run_('sync', '--lists')
         d = os.path.join(self.store, 'files'); open(os.path.join(d, os.listdir(d)[0]), 'a').write('x')
@@ -222,6 +242,20 @@ class T(unittest.TestCase):
         out = os.path.join(self.d, 'back.html'); r = self.run_('original', '--url', self.u + '/a', '--out', out)
         self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(open(out, 'rb').read(), whole)
         self.assertEqual(self.run_('original', '--url', self.u + '/zz', '--out', out + '2').returncode, 1)
+
+    def test_clean_reads_back_then_deletes_in_one_go(self):
+        """What the topic runner starts before each step: `verify` and `tidy` together, one at a time on this Mac."""
+        import fcntl
+        self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
+        top = os.path.join(self.d, 'saved-pages'); left = lambda *e: [f for _, _, fs in os.walk(top) for f in fs if f.endswith(e)]
+        self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--hours', '0', store='down'); self.assertEqual(r.returncode, 1); self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--hours', '0'); self.assertIn('would delete 1 originals', r.stdout, r.stderr); self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--go'); self.assertIn('deleted 0 originals', r.stdout, r.stderr); self.assertEqual(len(left('.html')), 1)
+        with open(os.path.join(self.d, 'person-pages', 'clean.lock'), 'w') as f:
+            fcntl.flock(f, fcntl.LOCK_EX)
+            r = self.run_('clean', '--hours', '0', '--go'); self.assertEqual(r.returncode, 0); self.assertIn('already running', r.stdout); self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--hours', '0', '--go'); self.assertIn('deleted 1 originals', r.stdout, r.stderr); self.assertEqual((left('.html'), len(left('.txt'))), ([], 1))
 
     def test_tidy_stops_when_the_store_does_not_answer(self):
         self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A); self.run_('verify')

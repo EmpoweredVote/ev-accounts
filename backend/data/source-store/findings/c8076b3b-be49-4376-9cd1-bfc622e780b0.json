@@ -394,6 +394,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "3221654e73c24a68e848bc483093db1f475326aac1b2ae6361479626baf38487",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HJR-1-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 1 (2023): Proposing an amendment to the Constitution of the State of Alaska relating to marriage.",
+      "subjects": [
+        "a proposed amendment to end the ban on same-sex marriage in the Alaska constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "183d1baa071c04029a09aec5be6a503b219ad3113689111984642064ba08972e",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB99",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-99-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 99 (2023): An Act relating to and prohibiting discrimination based on sexual orientation or gender identity or expression.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

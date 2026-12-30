@@ -1621,6 +1621,53 @@
       }
     },
     {
+      "id": "62059f168d4e902539fa50af5467edc160cebfcb14d0f7231f9070f4c390e0e0",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/WU01/LI/HJ/2006/0/20060606.pdf",
+      "date": "2006-06-06",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2381-2006",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, Final passage, 2006-06-06: yea (tally 136–61).",
+      "subjects": [
+        "an amendment to the Pennsylvania constitution to recognize only marriage between one man and one woman and to bar any legal equivalent, such"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea5203e086aa2926059e47c357ae5803551f97de92a7c63dacabcbafd21773db",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2005/0/HB2381/PN4145",
+      "date": "2006-01-31",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2381-2006",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2381 (2006): PA-HB-2381-2006",
+      "subjects": [
+        "an amendment to the Pennsylvania constitution to recognize only marriage between one man and one woman and to bar any legal equivalent, such"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "b8690be5422fe2a9660ce07067adb893b5acb41add601bd67d6a5c970555a9c3",
       "kind": "record",
       "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=140",

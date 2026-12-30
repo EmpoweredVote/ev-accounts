@@ -1069,6 +1069,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ddc43cd17114a9b5c49e10f6654bcfe77e4db0757be45581bcc42b1b9db21423",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB1107&year=2015&code=R",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1107-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1107 (2015): Modifies provisions of the law relating to marriages other than a marriage between a man and a woman",
+      "subjects": [
+        "a bill to keep and tighten the Missouri law that recognizes only marriage between a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

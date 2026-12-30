@@ -412,10 +412,12 @@ describe("a governor's signing line", () => {
     };
     // Maryland (HB 785 of 2024) and Florida (HB 1467 of 2022) write "Approved by": 2026-12-24.
     for (const yes of ["Governor Signed in Lieutenant Governor's office for filing", 'Governor Signed',
-      'Approved by the Governor - Chapter 129', 'Approved by Governor']) expect(await at(yes)).toBe(1);
+      'Approved by the Governor - Chapter 129', 'Approved by Governor',
+      // Virginia (HB 612 of 2026): the chapter follows without a space, then the day the law starts
+      'Approved by Governor-Chapter 1 (effective July 1, 2026)', 'Approved by Governor-Chapter 819 (effective 7/1/2026)']) expect(await at(yes)).toBe(1);
     for (const no of ['House/ to Governor in Executive Branch - Governor', "Governor Vetoed in Lieutenant Governor's office for filing",
       'Governor Did Not Sign', 'Became Law w/o Governor Signature', 'Signed by Officers and presented to Governor',
-      'Vetoed by the Governor (Policy)', 'Approved by Governor; line item vetoes']) expect(await at(no)).toBe(0);
+      'Vetoed by the Governor (Policy)', 'Approved by Governor; line item vetoes', 'Approved by Governor-Chapter 1 (effective 7/1/2026); item vetoed']) expect(await at(no)).toBe(0);
   });
   it('verifies when a dated term as governor of that state covers the day', async () => {
     expect(verifyLegiscanLine(SIGNED, BILL_URL, await record(), gov('2015-01-20')).verdict).toBe('verified');

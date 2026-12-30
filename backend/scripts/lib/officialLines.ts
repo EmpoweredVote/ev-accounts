@@ -29,15 +29,25 @@ export function withOwnPages(needs: Record<string, Need[]>, own: [string, string
   return out;
 }
 
+/** The bill as a saved record prints it: MI-HJR-6-2005 -> HJR6. Michigan names a joint resolution by letter: MI-HJRU-2004 -> HJRU. */
+const billOf = (instrument: string): string | null => {
+  const n = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(instrument);
+  if (n) return `${n[1]}${n[2]}`;
+  const l = /^[A-Z]{2}-([HS]JR)-?([A-Z]{1,2})-\d{4}$/.exec(instrument);
+  return l && `${l[1]}${l[2]}`;
+};
+
 const VOTES = ['yea', 'nay', 'abstain'];
 
 /**
  * `tallies`: "<url>|<bill>|<chamber>|<date>" -> "yea-nay" of the saved record. `csv`: legiscan-evidence.csv as written.
  * `sponsored`: "<url>|<bill>|<chamber>" -> the store's bill id, from the saved record. A sponsor list prints no date and a
  * bill number comes back every session, so a sponsorship is matched on that id and never on the number alone.
+ * `signed`: "<name>|<the store's bill id>" -> a governor's line for signing that bill, already verified against their dated term.
  */
 export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<string, RollCall>, csv: string,
-  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>(), voted = new Map<string, string>()) {
+  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>(), voted = new Map<string, string>(),
+  signed = new Map<string, { url: string; line: string }>()) {
   const calls = new Map(Object.entries(map).map(([k, v]) => [v.legiscan, { chamber: k.split('|')[1], ...v }]));
   // A name can hold a comma or quote marks ("Luther H. Cifers, III"), so a quoted field is read whole.
   const field = (q: string | undefined, bare: string | undefined) => q === undefined ? bare : q.replace(/""/g, '"');
@@ -53,11 +63,12 @@ export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<str
       const mine = linesOf.get(name) ?? [];
       const one = v.call ? map[v.call] : undefined;
       const call = v.call ? one && { chamber: v.call.split('|')[1], ...one } : calls.get(v.url);
-      const m = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(v.instrument ?? '');
-      const hits = !m ? [] : !VOTES.includes(v.act)
+      const bill = billOf(v.instrument ?? '');
+      const signature = v.act === 'signed' ? signed.get(`${name}|${v.instrument}`) : undefined;
+      const hits: { url: string; line: string }[] = v.act === 'signed' ? (signature ? [signature] : []) : !bill ? [] : !VOTES.includes(v.act)
         ? mine.filter(({ url, parsed: p }) => p.act === 'sponsor' && sponsored.get(`${url}|${p.bill}|${p.chamber}`) === v.instrument)
         : !call ? [] : mine.filter(({ url, parsed: p }) => p.act !== 'sponsor'
-          && p.bill === `${m[1]}${m[2]}` && p.date === call.date
+          && p.bill === bill && p.date === call.date
           && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
           && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`
           // a saved vote on an amendment never stands for the vote on the bill
@@ -92,8 +103,8 @@ export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[]
     const w = amendment ? /^(yea|nay|abstain): an amendment's roll call in the (?<ch>House|Senate) on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
       : /^(yea|nay|abstain): (?<ch>)0 LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
         ?? /^(yea|nay|abstain): (?=.* in the (?<ch>House|Senate)$)\d+ LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+), none on third reading in the \w+$/.exec(why);
-    const m = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(instrument);
-    const hits = !w || !m ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === `${m[1]}${m[2]}`
+    const bill = billOf(instrument);
+    const hits = !w || !bill ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === bill
       && p.date === w[3] && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === w[4]
       && (!w.groups!.ch || (p.chamber === 'Assembly' ? 'House' : p.chamber) === w.groups!.ch)
       && (amendment ? voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === instrument : !/-AMDT-/.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? '')));

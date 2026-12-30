@@ -1306,6 +1306,100 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "94fb38f96904c7d2a5ea09228cc3820b9e452c6d4a27b76272ce4431b1556550",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HJ3",
+      "date": "2026-01-16",
+      "date_precision": "day",
+      "instrument_id": "VA-HJR-3-2026",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA Senate, Passage, 2026-01-16: yea (tally 26–13).",
+      "subjects": [
+        "a proposed amendment to replace the same-sex marriage ban in the Virginia constitution with a rule that marriage licenses cannot be denied b"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "579e7e7d0a86f711d40ca332f0a918656fc8c22745ac0fe0b2a5bf43fc3da691",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HJ3",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "VA-HJR-3-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 3 (2026): Constitutional amendment (second reference); marriage between two adult persons; repeal of same-sex marriage prohibition; affirmative right to marry.",
+      "subjects": [
+        "a proposed amendment to replace the same-sex marriage ban in the Virginia constitution with a rule that marriage licenses cannot be denied b"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "15bba06bed6be069a1a58b2a2af428999464541f7359a0a703383a26cc968294",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SJ3",
+      "date": "2026-01-16",
+      "date_precision": "day",
+      "instrument_id": "VA-SJR-3-2026",
+      "act": "yea",
+      "motion": "Agree to",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA Senate, Agree to, 2026-01-16: yea (tally 23–16).",
+      "subjects": [
+        "a proposed amendment to replace the same-sex marriage ban in the Virginia constitution with a rule that marriage licenses cannot be denied b"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "13713ef2da440053457f7de2b4b6bbfe6a738204712c9279f9de735da67164a2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SJ3",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "VA-SJR-3-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SJR 3 (2026): Constitutional amendment (second reference); marriage between two adult persons; repeal of same-sex marriage prohibition; affirmative right to marry.",
+      "subjects": [
+        "a proposed amendment to replace the same-sex marriage ban in the Virginia constitution with a rule that marriage licenses cannot be denied b"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1325,6 +1325,53 @@
       }
     },
     {
+      "id": "55422e16e792287c1f00f712553901d4c744f31af080f83691906e13ca56f1c5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2011/S/933",
+      "date": "2011-09-13",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-514-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "NC Senate, Third reading, 2011-09-13: yea (tally 30–16).",
+      "subjects": [
+        "an amendment to the North Carolina constitution to make marriage between one man and one woman the only domestic legal union the state recog"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "964169f6debd8e8da6d8e0f6d173e76cacd6b5d27158cf93518ac532a03f40ad",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2011/S106",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "NC-SB-106-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 106 (2011): Defense of Marriage.",
+      "subjects": [
+        "a proposed amendment to the North Carolina constitution to make marriage between a man and a woman the only domestic legal union the state r"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "1fd84d5978a42eb1578122e99bf7aa8ba08170d2ecd3cd5aec9f47915cf7936e",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2019/S609",

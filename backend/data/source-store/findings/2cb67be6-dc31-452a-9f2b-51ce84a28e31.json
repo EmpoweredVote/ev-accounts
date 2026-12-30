@@ -993,6 +993,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2efc51d2527c789b36dc5ccac2b2ad8b5241afe055d38f8a318d65a193a54504",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/244416.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1092-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1092 (2023): revise the definition of marriage.",
+      "subjects": [
+        "a bill to change the marriage law of South Dakota from a man and a woman to two persons"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

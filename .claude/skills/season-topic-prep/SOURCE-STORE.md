@@ -205,8 +205,12 @@ a voter guide questionnaire asks about ten topics at once.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
-  older than 24 hours. Run both when a topic closes. A missing original is normal and never means that the page was not saved. To look at
+  older than 24 hours. Run both when a topic closes. While a topic runs, the topic runner does it: before each step it starts
+  `npm run page -- clean --hours 12 --go` (both commands in one, one at a time on the Mac) in the background, because two topics saved 19 GB of
+  pages in one night (2026-12-30). A topic worked without the runner needs that command by hand, once a day. A missing original is normal and never means that the page was not saved. To look at
   the page itself (a circled answer, a highlight): `npm run page -- original --url "<address>" --out <file>`.
+- **HTML is stored compressed** (gzip, since 2026-12-30), under the page's own sha256. Our commands unpack it. A file taken from the bucket
+  another way may be gzip although its name ends in `.html`; code older than PR "HTML stored as gzip" reads it as NOT MATCHING: merge master.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
   `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the
   finding's `url` does not change. It also sets the method to `hand-saved` when a finding on a site that bars us stands on a page a person

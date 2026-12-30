@@ -59,7 +59,7 @@ w = csv.DictWriter(open(f'{B}/evidence.csv', 'w', newline=''), fieldnames=['full
 json.dump(log, open(f'{B}/legiscan-merge-log.json', 'w'), indent=1); json.dump(cross, open(f'{B}/legiscan/crosscheck.json', 'w'), indent=1)
 noline = sorted({(n, v['url'], v['act'], v.get('instrument', '')) for n, vs in needs.items() for v in vs if (n, v['url']) not in have})
 json.dump(noline, open(f'{B}/legiscan/no-line.json', 'w'), indent=1)
-left = sorted({(r['full_name'], r[c]) for r in rows for c in uc if HOST in r[c]})
+left = sorted({(r['full_name'], r[c]) for r in rows for c in uc if any(h in r[c] for h in HOST.split(','))})
 dis = [c for c in cross if not c['agree']]
 print('evidence rows', len(ev), 'lines cited', sum(1 for l in lines if (l['full_name'], l['source_url']) in cited), 'official uncited', sum('uncite' in x[1] for x in log),
       'cross-checked', len(cross), 'disagree', len(dis), 'official still cited', len(left), 'no LegiScan line', len(noline))

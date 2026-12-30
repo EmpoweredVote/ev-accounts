@@ -1,11 +1,12 @@
 """page_store.py: the private store of saved research pages (CA_0799 to CA_0801), and the polite fetch. Used by saved_pages.py only.
 
 Tables essentials.saved_pages (one row per saved copy of an address) and essentials.saved_page_files (one row per file, by
-sha256, with its readable text); bytes in the private bucket `saved-pages`. Voters never see any of it: a citation links the
+sha256, with its readable text); bytes in the private bucket `saved-pages`.
+HTML is stored as gzip under the same name (since 2026-12-30: 21% of the size on 2,000 pages); sha256 and byte_size are those of the page. Voters never see any of it: a citation links the
 original address. LiveStore is production; FolderStore keeps the same calls over a folder (SAVED_PAGES_STORE=<dir>, tests);
 SAVED_PAGES_STORE=down behaves like a store that does not answer. No method reads body_text of rows it was not asked for.
 """
-import hashlib, html, http.client, json, os, re, subprocess, sys, threading, time, urllib.parse
+import gzip, hashlib, html, http.client, json, os, re, subprocess, sys, threading, time, urllib.parse, zlib
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -299,7 +300,7 @@ class LiveStore:
         def one(x):
             s, (k, b) = x
             if not b: return
-            status, said = self.http('POST', path_of(s, k), b, MIME[k])
+            z = pack(k, b); status, said = self.http('POST', path_of(s, k), z, MIME[k] if z is b else 'application/gzip')
             if status != 200 and not (status in (400, 409) and re.search(rb'exists|Duplicate', said)): raise Refused(f'storage refused {s[:12]}: {status} {said[:160]!r}')
         with ThreadPoolExecutor(self.jobs) as ex: list(ex.map(one, files.items()))
 
@@ -363,7 +364,20 @@ class LiveStore:
     def read(self, s, k):
         status, b = self.http('GET', path_of(s, k))
         if status != 200: raise Refused(f'read {s[:12]}: {status}')
-        return b
+        return unpack(s, b)
+
+
+def pack(k, b):
+    """What goes to the store: HTML as gzip when that is smaller, anything else as it is (a PDF only shrinks to 93%)."""
+    z = gzip.compress(b, 6, mtime=0) if k == 'html' else b
+    return z if len(z) < len(b) else b
+
+
+def unpack(s, b):
+    """The page as it came. Files stored before 2026-12-30, and pages that were gzip themselves, already have the sha256 they are named after."""
+    if b[:2] != b'\x1f\x8b' or sha(b) == s: return b
+    try: return gzip.decompress(b)
+    except (OSError, EOFError, zlib.error) as e: raise Refused(f'read {s[:12]}: the compressed copy is damaged ({e})')
 
 
 def path_of(s, k): return f'{s[:2]}/{s}.{EXT[k]}'
@@ -382,7 +396,7 @@ class FolderStore:
     def put(self, files):
         for s, (k, b) in files.items():
             if b:
-                with open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'wb') as f: f.write(b)
+                with open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'wb') as f: f.write(pack(k, b))
     def add(self, pages, files):
         F, P, fresh = self._t('files'), self._t('pages'), 0
         for f in files: F.setdefault(f['sha256'], f)
@@ -410,7 +424,8 @@ class FolderStore:
     def unverified(self): return [[s, f['file_type']] for s, f in self._t('files').items() if not f.get('verified_at') and f['byte_size']]
     def verified(self, shas): F = self._t('files'); [F[s].update(verified_at='x') for s in shas]; self._t('files', F)
     def originals(self, shas, kind): F = self._t('files'); return {s: self.read(s, kind) for s in shas if F[s]['file_type'] == kind}
-    def read(self, s, k): return open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'rb').read()
+    def read(self, s, k):
+        with open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'rb') as f: return unpack(s, f.read())
 
 
 class DownStore:

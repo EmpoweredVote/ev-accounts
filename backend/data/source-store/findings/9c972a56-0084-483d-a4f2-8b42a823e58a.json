@@ -1136,6 +1136,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dc061c77f5ab1ae316488534c65037e0611ece4d22707851d4e036b7038e0227",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB1663",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1663-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1663 (2017): Relating to certain statutory changes to reflect and address same-sex marriages and parenting relationships.",
+      "subjects": [
+        "a bill to rewrite Texas marriage laws to cover same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

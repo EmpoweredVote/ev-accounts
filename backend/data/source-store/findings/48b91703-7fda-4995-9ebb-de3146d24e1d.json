@@ -588,6 +588,31 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2fdc2fa56ce5d6081fb90f90ad1018c6fbc66a729e2b6c3658c569000d6d6ba3",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/13info/pdf-jrnl/DAY70.pdf",
+      "date": "2013-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-320-2013",
+      "act": "yea",
+      "motion": "Senate, 3rd reading of SS for HCS",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MO Senate, Senate, 3rd reading of SS for HCS, 2013-05-17: yea (tally 19–11).",
+      "subjects": [
+        "a bill to change the discrimination law of Missouri, which in the Senate version also banned discrimination based on sexual orientation or g"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

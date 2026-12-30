@@ -3263,6 +3263,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "634fabdc85d963eaa7e7743ab68dec7d684810cd070b704259e950cdb54e47b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-joint-resolution/32",
+      "date": "2015-02-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-32-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 32 (2015): Marriage Protection Amendment",
+      "subjects": [
+        "a proposed amendment to the U.S. Constitution to define marriage as only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55422e16e792287c1f00f712553901d4c744f31af080f83691906e13ca56f1c5",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2011/S/933",
+      "date": "2011-09-13",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-514-2011",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "NC Senate, Third reading, 2011-09-13: yea (tally 30–16).",
+      "subjects": [
+        "an amendment to the North Carolina constitution to make marriage between one man and one woman the only domestic legal union the state recog"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

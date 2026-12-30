@@ -1210,6 +1210,50 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0cfacaa6a4577f7a657c1f521894359bd837bf3c095374749936f336f6292955",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78349",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCR-2014-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 2014 (2023): same-sex marriage; constitutional right",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Arizona constitution with a rule that marriage cannot be prohibited beca"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53f595058fd3e426fedb876c95b93e1d714037cacfa58019b69a85e03a377ff4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83221",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2758-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2758 (2025): Antidiscrimination; public accommodations; employment; housing",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
