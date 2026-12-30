@@ -1393,6 +1393,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f1917240dc5237cac6e0702a808e7577f090c518e32a33bc137e1feddbfccdd0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?211+sum+HB2225",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2225-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2225 (2021): Empowerment Scholarship Accounts; established, report.",
+      "subjects": [
+        "create state-funded accounts for private school costs for children of active-duty service members and students with disabilities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

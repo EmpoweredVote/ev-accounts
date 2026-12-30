@@ -785,6 +785,53 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "81ef2f37c1fd64a311b741ee61a9e9f3146c2fb9538c93a20fd2e23654fe90bf",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "HB 349 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO House, HB 349 HBs FOR THIRD READING, 2021-02-25: yea (tally 82–71).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7830aad9ecc6ffefedd98aed7632bfeb46a3ddedf59bd296a1056e7b71d9fce7",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1911&year=2024&code=R&style=new",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1911-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1911 (2024): Establishes the \"Missouri Parental Choice Tax Credit Act\" relating to a tax credit for certain educational expenses",
+      "subjects": [
+        "give parents a tax credit for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

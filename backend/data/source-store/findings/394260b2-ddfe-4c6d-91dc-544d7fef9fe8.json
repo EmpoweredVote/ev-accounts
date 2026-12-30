@@ -1037,6 +1037,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8a46bfc7481220493fc98c73fd9d4f7e8562d32798f8567ff27e0df49d86e96c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0387&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-387-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 387 (2017): K-12 education expense subtraction and credit modified, credit extended to tuition, subtraction and credit amounts increased, income phaseout increased, and cre",
+      "subjects": [
+        "raise the state tax deduction for private school tuition, which has no income limit, and add a tuition tax credit for lower-income families"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "85d082ce10adb63e0a80a5a5f9848e66a95afff7d8d7b0653f700e9739d74e69",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0482&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-482-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HF 482 (2019): Choice scholarships created for students who have dropped out of high school, rulemaking authorized, and money appropriated.",
+      "subjects": [
+        "create state scholarships that let young people who dropped out finish high school at a private high school or a college, in families earnin"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
