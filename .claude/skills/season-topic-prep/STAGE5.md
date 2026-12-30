@@ -1192,6 +1192,11 @@ govinfo copy (`govinfo.gov/content/pkg/FR-<date>/html/<doc>.htm`), which prints 
 The gate also reads a presidential order (`Executive Order 14008`), an offshore leasing docket (`BOEM-2025-0483`) and `89 Fed. Reg. 38712`: name
 the one the paper prints. A letter that prints no number, law or docket is written as `statement` and waits with the own-words seats, even when the
 code counts it as an act. Do not name another act only to pass. (fossil-fuels step 30, 2026-12-27)
+Cases heard together share one heading ("Nos. 14-556, 14-562 In the Supreme Court"): write one of them as "No. 14-556, U.S. Supreme Court" and cite the
+heading. The number of an appeals court is not read, so such a brief is `statement`.
+**A signed PDF: take every passage from the text the verifier reads** (`extractPdfText` in `src/lib/pdfText.ts`), and put that text in `<batch>/pages/<sha1 of the
+address>.txt` before step 4. `pdftotext` reads a list of signers in another order, so the names around a signer differ and 58 of 63 signers came back
+`verified=0`. Cite three passages: the case number, what the paper asks, and the signer's name in the list. (same-sex-marriage step 39, 2026-12-30)
 
 **List every office a person held before you call a record complete.** Votes and sponsorships are found by script; the acts of a cabinet secretary, an agency
 head or a mayor are not. A former Interior Secretary was first coded on House votes alone, and a public land order they signed was found only because a

@@ -469,6 +469,10 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(ids('No. 26-239 In the Supreme Court of the United States'));
     expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(['no26239']);
     expect(ids('No. 26-239')).toEqual([]);
+    // cases heard together, under one heading (same-sex-marriage step 39)
+    expect(ids('Nos. 14-556, 14-562, 14-571, 14-574 IN THE Supreme Court of the United States')).toEqual(['no14556', 'no14562', 'no14571', 'no14574']);
+    expect(ids('Nos. 14-556, 14-562, 14-571, 14-574')).toEqual([]);
+    expect(ids('Nos. 14-556, 14-562 of the docket. In the Supreme Court')).toEqual([]);
     expect(ids('Indiana v. Mayorkas, No. 1:23-cv-00106')).toEqual(ids('Case 1:23-cv-00106-CRH Document 1'));
     expect(ids('88 Fed. Reg. 11,704')).toHaveLength(1);
     expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));

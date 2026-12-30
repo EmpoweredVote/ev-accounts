@@ -322,6 +322,12 @@ export function extractInstrumentIdentifiers(text: string): string[] {
     const re = new RegExp(pattern.source, pattern.flags.includes('g') ? pattern.flags : `${pattern.flags}g`);
     out.push(...(text.match(re) ?? []));
   }
+  // Cases the Supreme Court heard together share one heading: "Nos. 14-556, 14-562, 14-571, 14-574 In the Supreme Court"
+  // (same-sex-marriage step 39, 2026-12-30: the Obergefell briefs 66 officials signed). Each number on it is read as if it
+  // stood alone; the words "In the Supreme Court" (or "U.S. Supreme Court") stay required, as for one number.
+  for (const m of text.matchAll(/\bNos\. (\d{2}-\d{1,5}(?:(?:,| and|, and| &) \d{2}-\d{1,5})+),? (?:In the Supreme Court|U\.S\. Supreme Court)\b/gi)) {
+    out.push(...m[1].match(/\d{2}-\d{1,5}/g)!.map((n) => `No. ${n}`));
+  }
   return out;
 }
 
