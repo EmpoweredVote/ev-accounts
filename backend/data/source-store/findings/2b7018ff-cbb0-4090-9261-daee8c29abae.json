@@ -1,6 +1,47 @@
 {
   "politician_id": "2b7018ff-cbb0-4090-9261-daee8c29abae",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8891f5dffaebc7d8029441e11489e804546f84d400f7011656a76f0e52d7a8c2",
+      "kind": "own-words",
+      "url": "https://trevorjung.com/issues/high-costs",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Because Congress allowed Affordable Care Act tax credits to expire, more than 270,000 Wisconsinites are at risk of losing their health insurance, and healthcare costs statewide are projected to increase by over $280,000,000.",
+      "note": "Campaign site, issues page on high costs, about the expired ACA tax credits.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57d7611c117472c68286582d4e3d7e7000670218d31cde41c3558367edbc6f8a",
+      "kind": "own-words",
+      "url": "https://trevorjung.com/issues/high-costs",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will fight to protect affordable coverage and make sure Wisconsin does not compound federal inaction with state-level neglect.",
+      "note": "Campaign site, issues page on high costs, about health coverage.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

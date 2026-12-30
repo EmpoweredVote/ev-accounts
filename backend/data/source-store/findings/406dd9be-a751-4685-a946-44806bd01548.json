@@ -510,6 +510,46 @@
           "sha256": "c6f94e77a05c796d510ff4acef9085b2fc819cdfc420b52af977ae74c87a20df"
         }
       }
+    },
+    {
+      "id": "f74f651e9e8d3e88e83fc3cff8addf315dbc8d51d77b6d2d07c509dd74acec29",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/press-release/2020/attorney-general-james-statement-aca-supreme-court-oral-arguments",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "Attorney General James and a coalition of attorneys general defended the ACA in its entirety",
+      "note": "ACT: as Attorney General, joined a coalition defending the ACA in California v. Texas, per her press release",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "03f000419ac2d50a0bb2125c76197ea1be96629b743b9ae17ff81fcfb5d4f519",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/press-release/2020/attorney-general-james-marks-10-year-anniversary-aca-continuing-fight-protect",
+      "date": "2020-03-23",
+      "date_precision": "day",
+      "passage": "imagine if Americans were charged more for health coverage because of a pre-existing condition, like the coronavirus, or worse, if they were denied coverage altogether.",
+      "note": "Statement on the ACA's 10-year anniversary, on pre-existing conditions",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
