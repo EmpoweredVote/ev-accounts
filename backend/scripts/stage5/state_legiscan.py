@@ -429,6 +429,17 @@ def key(f):
     return {'bill': bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))[0], 'year': int(m.group(4)) + YS, 'sp': special_no(m.group(3), f.get('url')), 'chamber': ch, 'yea': int(t.group(1)), 'nay': int(t.group(2)), 'date': f['date'], 'instrument': f['instrument_id']}
 
 
+def amendment_vote(f):
+    """The reason line of a vote on a floor amendment (TX-SB-1-AMDT-95-2013), with its day and tally; None for any other
+    finding. A LegiScan roll-call page names the bill and not the amendment, so it is no proof of what was voted on: the
+    vote waits for the chamber's saved journal (official-lines.ts, takeUnmapped). Texas, school vouchers, 2026-12-30:
+    50 people rest on a House vote on a budget amendment, and each was held as "lacks a bill id"."""
+    i = store_id(f.get('instrument_id'))
+    if not re.match(ST + r'-[A-Z]+-\d+-AMDT-[A-Z]?\d+-\d{4}$', i): return None
+    k = key({**f, 'instrument_id': re.sub(r'-AMDT-[A-Z]?\d+', '', i)})
+    return k and f"{f['act'].lower()}: an amendment's roll call on {k['date']} with {k['yea']}-{k['nay']}"
+
+
 def acts():
     """(research row, finding, url) for every record finding cited on a seated row from one of the hosts."""
     for r in csv.DictReader(open(f'{B}/research.csv')):
@@ -456,6 +467,7 @@ else:
         if act in VOTE:
             k = key(f)
             if committee(f.get('motion')): unmapped.append([n, u, ins, f"{act}: a committee vote ({(f.get('motion') or '')[:60]})"]); continue
+            if (why := amendment_vote(f)): unmapped.append([n, u, ins, why]); continue
             if not k: unmapped.append([n, u, ins, f'{act}: the finding lacks a bill id, chamber, tally or date']); continue
             hs = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == k['date']]
             if not hs and 'open states' in ((f.get('provenance') or {}).get('fetched_by') or '').lower():

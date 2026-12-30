@@ -10135,6 +10135,24 @@ def state_legiscan_cites_the_legislatures_own_page_for_an_open_states_roll_call(
 
 
 @check
+def state_legiscan_leaves_an_amendment_vote_for_the_saved_journal(t):
+    """A vote on a floor amendment is never paired with a LegiScan roll call of its bill, even one on the same day with
+    the same tally: that page does not name the amendment. It waits in unmapped.json with its day and tally, which
+    official-lines.ts answers from the saved journal. One with no tally is unmapped as before."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://journals.house.off.gov/d44', 'https://journals.house.off.gov/d46']}])
+    os.makedirs(f'{t}/f')
+    v = lambda u, i, note: {'kind': 'record', 'url': f'https://journals.house.off.gov/{u}', 'act': 'yea', 'instrument_id': i, 'date': '2013-04-04', 'chamber': 'H', 'note': note, 'motion': 'House Amendment No. 95'}
+    json.dump({'findings': [v('d44', 'XX-SB-1-AMDT-95-2013', 'tally 103-43'), v('d46', 'XX-SB-1-AMDT-8-2013', 'no totals')]}, open(f'{t}/f/a.json', 'w'))
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov')
+    assert json.load(open(f'{B}/legiscan/vote-pages.json')) == [], 'an amendment vote must not be looked up on LegiScan'
+    json.dump([{'url': 'XX-SB-1-2013|H|2013-04-04|103-43', 'hits': [{'roll_call_id': 5, 'date': '2013-04-04', 'desc': 'RV#169', 'bill_url': 'https://legiscan.com/XX/bill/SB1/2013'}]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+    un = {u[2]: u[3] for u in json.load(open(f'{B}/legiscan/unmapped.json'))}
+    assert un == {'XX-SB-1-AMDT-95-2013': "yea: an amendment's roll call on 2013-04-04 with 103-43", 'XX-SB-1-AMDT-8-2013': 'yea: the finding lacks a bill id, chamber, tally or date'}, un
+    assert read_csv(f'{B}/legiscan/pairs.csv') == []
+
+
+@check
 def legiscan_merge_cross_checks_a_vote_cited_on_a_legislature_page(t):
     """A vote line on a legislature's own roll-call page is cross-checked against the finding like a LegiScan one: a
     Yea finding with a Nay line stops the merge (exit 1). "was absent or not voting" agrees with an abstain finding."""

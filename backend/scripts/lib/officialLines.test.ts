@@ -97,6 +97,11 @@ describe('takeUnmapped', () => {
   ])('leaves %s unmapped', (_, over) => {
     const r = takeUnmapped({}, [vote(over)], lines, tallies); expect(r.added).toEqual([]); expect(r.left).toHaveLength(1); expect(r.needs).toEqual({});
   });
+  it("answers a floor amendment's vote from the saved journal, on its own day and tally only (Texas)", () => {
+    const amdt = (when: string) => takeUnmapped({}, [vote({ 2: 'UT-SCR-8-AMDT-95-2021', 3: `yea: an amendment's roll call on ${when}` })], lines, tallies);
+    expect(amdt('2021-03-05 with 55-16').needs['Walt Brooks']).toEqual([{ url: J, official: H, act: 'yea', instrument: 'UT-SCR-8-AMDT-95-2021' }]);
+    expect(amdt('2021-03-05 with 54-16').added).toEqual([]); expect(amdt('2021-03-04 with 55-16').added).toEqual([]);
+  });
   it('refuses two votes of one person on one page', () => { expect(() => takeUnmapped({}, [vote(), vote()], lines, tallies)).toThrow(/two votes/); });
 });
 
