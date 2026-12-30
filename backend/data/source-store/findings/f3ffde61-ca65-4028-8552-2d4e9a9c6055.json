@@ -2525,6 +2525,156 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eb8715917ec11e60d34b2b68c4f585b3181fe7cd0091a3c7a7f5632f324c6d13",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB2238",
+      "date": "2015-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2238-2015",
+      "act": "nay",
+      "motion": "VOTE: PASSAGE (57-Y 42-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (57-Y 42-N), 2015-02-10: nay (tally 57–42).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "545c58da300d2331e7f6aa603727f9d4bb22883f7ee51911fca12c20bfb76415",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1605",
+      "date": "2017-02-21",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1605-2017",
+      "act": "nay",
+      "motion": "Passed Senate with substitute with amendment (21-Y 19-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA Senate, Passed Senate with substitute with amendment (21-Y 19-N), 2017-02-21: nay (tally 21–19).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities in families earning up to three times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37f90518f7bb426e329c99aa7586cefffd6ede1ed34b6feb133500daa0cb26dd",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1365",
+      "date": "2019-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1365-2019",
+      "act": "nay",
+      "motion": "Read third time and passed Senate (23-Y 17-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (23-Y 17-N), 2019-02-01: nay (tally 23–17).",
+      "subjects": [
+        "pay more to students with disabilities from Virginia's private school scholarships, which are paid by donors who receive a state tax credit "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ae3edeffdbb1da14628d363ea64e9e919f97d9d2e37c174239d7d84993e4c31",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1365",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1365-2019",
+      "act": "nay",
+      "motion": "House amendment agreed to by Senate (23-Y 15-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA Senate, House amendment agreed to by Senate (23-Y 15-N), 2019-02-13: nay (tally 23–15).",
+      "subjects": [
+        "pay more to students with disabilities from Virginia's private school scholarships, which are paid by donors who receive a state tax credit "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d0fc68144b0066105f2772a1698f97fb452e839d80e9301bf9b45e83e36df8a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB1227",
+      "date": "2013-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1227-2013",
+      "act": "nay",
+      "motion": "VOTE: PASSAGE (69-Y 30-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (69-Y 30-N), 2013-02-13: nay (tally 69–30).",
+      "subjects": [
+        "change some rules of two tax credits for donors, one of which pays for private school scholarships for families earning up to three times th"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fce6853bb69e90f03cf6d3c67805e1fbb4ad0bb12a00cf07df5f4521d609ee0f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?131+sum+SB1227",
+      "date": "2013-02-21",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1227-2013",
+      "act": "nay",
+      "motion": "VOTE: ADOPTION (64-Y 33-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (64-Y 33-N), 2013-02-21: nay (tally 64–33).",
+      "subjects": [
+        "change some rules of two tax credits for donors, one of which pays for private school scholarships for families earning up to three times th"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -248,6 +248,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f26b579d3baf80aa6870dce4560a4b5681be369b89a68c9bc15207b7bb17209e",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB2900&year=2026&code=R&style=new",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2900-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2900 (2026): Modifies provisions governing Missouri empowerment scholarship accounts",
+      "subjects": [
+        "bar schools that discriminate, including by sexual orientation or gender identity, from taking Missouri's private school scholarships, which"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

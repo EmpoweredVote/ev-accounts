@@ -396,6 +396,31 @@
         "fetched_at": "2026-12-30T16:27:38Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "34df4e87973dada6c7b2a72a0007868f92ee202d4d6187a2e1dc6d34dbaa8437",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-05-06",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "nay",
+      "motion": "Third Reading (HCS for HB 349)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading (HCS for HB 349), 2021-05-06: nay (tally 20–13).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
