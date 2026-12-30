@@ -1,6 +1,27 @@
 {
   "politician_id": "cc73b642-f01e-4fa4-b681-aa25482f655f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b5785415c95649d45550d5f51ddd0c37c4417cb09d8f4923245648f9c018afea",
+      "kind": "own-words",
+      "url": "https://www.am1100theflag.com/news/blaha-speaks-on-national-call-regarding-possible-enhanced-affordable-care-act-premium-tax-credit-expiration/",
+      "date": "2025-10-01",
+      "date_precision": "day",
+      "passage": "She said that approximately 89,000 Minnesota residents ‘will have to pay more for healthcare’ if the tax credits are not extended.",
+      "note": "Quoted in a news report on a national call",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

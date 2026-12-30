@@ -393,6 +393,66 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9df8b05ac53eb4d333af3322a5e8616a57f98126e1671dae129d425347562a90",
+      "kind": "own-words",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB2119",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Relating to preauthorization of certain benefits by certain health benefit plan issuers. Author: Garcia Hernandez, Cassandra",
+      "note": "ACT: author of House Bill 2119 (89th Texas Legislature). In preauthorization a health plan must approve care before a patient gets it",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:51:32Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "21a5c6b24d8337675aa7969e7dafb4cc275c5273a487db0c880c9886edc38469",
+      "kind": "own-words",
+      "url": "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/HB02119I.PDF",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "under this section may not require preauthorization for a screening",
+      "note": "ACT: what House Bill 2119 would add to state law, printed in its text: a health benefit plan issuer may not require preauthorization for a screening mammogram",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:51:32Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67f4ece5e72c6920125656c9d88b50828e4ad2d10d6d7844158333a51c8a1245",
+      "kind": "own-words",
+      "url": "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/HB02119I.PDF",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "mammogram or diagnostic imaging described by Subsection (a) or",
+      "note": "ACT: the next line of the same sentence of House Bill 2119",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:51:32Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

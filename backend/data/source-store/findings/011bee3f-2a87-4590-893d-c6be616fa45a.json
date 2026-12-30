@@ -1,6 +1,47 @@
 {
   "politician_id": "011bee3f-2a87-4590-893d-c6be616fa45a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b80122c9768366f347ba20dc9805065201d0b5e7b27081221da9c7e51a164d46",
+      "kind": "own-words",
+      "url": "https://themonroetimes.com/local-election-coverage/oemichen-brings-new-ideas-to-lingering-childcare-questions/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I managed to get the Commissioner of Insurance here in Wisconsin to agree to allow all these farmers",
+      "note": "Said in a newspaper interview as a candidate",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9b394bd5a0995c12af316e4d9d9dece75ccc1cf72c8cfa693109b28da1862a1a",
+      "kind": "own-words",
+      "url": "https://themonroetimes.com/local-election-coverage/oemichen-brings-new-ideas-to-lingering-childcare-questions/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "considered part of a large group",
+      "note": "The same sentence",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
