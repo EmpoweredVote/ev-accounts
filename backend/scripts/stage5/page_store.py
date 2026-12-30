@@ -166,10 +166,11 @@ def original_site(u):
 class Fetcher:
     """One page at a time per site, one honest name (name_for), robots.txt first, also for the place a redirect ends.
     Members' own sites on one server count as one site (SHARED). After STOP_AFTER refusals in a row a site is asked nothing more: on
-    2026-12-29 a run asked hundreds of <member>.house.gov sites side by side, the server shut us out, and about 2,000 more requests followed."""
+    2026-12-29 a run asked hundreds of <member>.house.gov sites side by side, the server shut us out, and about 2,000 more requests followed.
+    The same after STOP_AFTER requests in a row without any answer: each can hang for 60 seconds, and pages of other sites wait behind it."""
     PACE, STOP_AFTER, SHARED = 2.0, 5, ('house.gov', 'senate.gov', 'senate.ca.gov', 'asmdc.org')
 
-    def __init__(self): self.robots, self.last, self.lock, self.hosts, self.no = {}, {}, threading.Lock(), {}, {}
+    def __init__(self): self.robots, self.last, self.lock, self.hosts, self.no, self.mute = {}, {}, threading.Lock(), {}, {}, {}
 
     @classmethod
     def site(cls, url):
@@ -192,12 +193,14 @@ class Fetcher:
         host = self.site(url)
         with self.lock: hl = self.hosts.setdefault(host, threading.Lock())
         with hl:
-            if self.no.get(host, 0) >= self.STOP_AFTER: return 'STOP', b'', url
+            if max(self.no.get(host, 0), self.mute.get(host, 0)) >= self.STOP_AFTER: return 'STOP', b'', url
             wait = self.last.get(host, 0) + self.PACE - time.time()
             if wait > 0: time.sleep(wait)
             try: r = self.get(url)
             finally: self.last[host] = time.time()
-            if not url.endswith('/robots.txt'): self.no[host] = self.no.get(host, 0) + 1 if r[0] in ('401', '403', '429') else 0
+            if not url.endswith('/robots.txt'):
+                self.no[host] = self.no.get(host, 0) + 1 if r[0] in ('401', '403', '429') else 0
+                self.mute[host] = self.mute.get(host, 0) + 1 if r[0] == '000' else 0
             return r
 
     def allowed(self, url):
@@ -208,20 +211,21 @@ class Fetcher:
             p = urllib.parse.urlsplit(u); root = f'{p.scheme}://{p.netloc}'
             if root not in self.robots:
                 code, body, _ = self._polite(root + '/robots.txt')
-                if code == 'STOP': return self.stopped()
+                if code == 'STOP': return self.stopped(root)
                 self.robots[root] = robots_groups(code, body.decode('utf-8', 'replace'))
             out.append(robots_answer(self.robots.get(root), u))
         return next((a for a in out if not a.startswith('allowed')), out[0])
 
-    @classmethod
-    def stopped(cls): return f'not asked: the site had refused {cls.STOP_AFTER} pages in a row'
+    def stopped(self, url):
+        if self.mute.get(self.site(url), 0) >= self.STOP_AFTER: return f'not readable: the site gave no answer {self.STOP_AFTER} times in a row'
+        return f'not asked: the site had refused {self.STOP_AFTER} pages in a row'
 
     def page(self, url):
         """(robots answer, code, bytes or None, final address)"""
         a = self.allowed(url)
         if not a.startswith('allowed'): return a, '', None, None
         code, body, eff = self._polite(url)
-        if code == 'STOP': return self.stopped(), '', None, None
+        if code == 'STOP': return self.stopped(url), '', None, None
         if urllib.parse.urlsplit(eff).netloc != urllib.parse.urlsplit(url).netloc:
             b = self.allowed(eff)
             if not b.startswith('allowed'): return b + ' (where the address leads)', '', None, None

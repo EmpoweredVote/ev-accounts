@@ -193,6 +193,9 @@ a voter guide questionnaire asks about ten topics at once.
   all of them, and after 5 refusals in a row the site is asked nothing more (`NOT OPENED ... not asked`). On healthcare (2026-12-29) six
   commands side by side opened about 5,000 house.gov pages, the server shut us out, and 2,000 more requests followed. Give all pages of
   such a server to ONE command. A page not asked is unread, never "nothing found".
+- **A site that never answers is left alone after 5 requests in a row** (`NOT OPENED ... not readable: the site gave no answer`). Before
+  2026-12-29 one site that let every request hang for 60 seconds held up the pages of all other sites in the same run. Such a page is
+  unread, never "nothing found".
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is

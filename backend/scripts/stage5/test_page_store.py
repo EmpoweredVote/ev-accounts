@@ -63,6 +63,20 @@ class T(unittest.TestCase):
         self.assertEqual([g.page(f'https://a.senate.gov/{n}')[1] for n in range(9)], ['403'] * 4 + ['200'] + ['403'] * 4)   # an answer in between starts the count again
         self.assertEqual([ps.Fetcher.site(u) for u in ('https://a.house.gov/x', 'https://nothouse.gov/', 'https://WWW.b.org/')], ['house.gov', 'nothouse.gov', 'www.b.org'])
 
+    def test_a_site_that_never_answers_is_left_alone(self):
+        """2026-12-29: one site let every request hang for 60 seconds, and the 100 pages of other sites in the same run waited behind it."""
+        class F(ps.Fetcher): PACE = 0
+        f, asked = F(), []
+        def get(u):
+            asked.append(u); return ('200', b'', u) if u.endswith('robots.txt') else ('000', b'', u) if 'mute.org' in u else ('200', b'x', u)
+        f.get = get
+        r = [f.page(f'https://mute.org/{n}') for n in range(9)]
+        self.assertEqual([x[1] for x in r[:5]], ['000'] * 5); self.assertEqual(len([u for u in asked if not u.endswith('robots.txt')]), 5)
+        self.assertTrue(all(x[0].startswith('not readable') and x[2] is None for x in r[5:]))   # "not readable": save's check for a dead network counts these words
+        self.assertEqual(f.page('https://other.org/a')[1], '200')
+        g = F(); codes = iter(['000'] * 4 + ['200'] + ['000'] * 4); g.get = lambda u: ('200' if u.endswith('robots.txt') else next(codes), b'x', u)
+        self.assertEqual([g.page(f'https://b.org/{n}')[1] for n in range(9)], ['000'] * 4 + ['200'] + ['000'] * 4)
+
     def test_save_keeps_the_page_here_and_in_the_store(self):
         r = self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
         self.assertEqual(r.returncode, 0, r.stderr); p, = self.pages()
