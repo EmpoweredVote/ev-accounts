@@ -397,6 +397,15 @@ class T(unittest.TestCase):
         m = bt.make_text(page(LIBRARY, 'Deletions appear in <s>this style type</s>.').encode(), 'html', 'IN')
         self.assertEqual((m['status'], m['struck']), ('unknown', 0)); self.assertIn('bold', m['note'])
 
+    def test_arizonas_new_words_stand_in_a_span_of_their_own(self):
+        """AZ HB 2723 of 2021 came back with 4 struck and 0 added: new words stand in <span class=UP>, which no reader knew."""
+        page = b"""<html><body><p>16-926. The report shall list a <span
+class=UP>new <span style='font-size:10pt'>inner</span> rule</span> and gifts of more than <s>$50</s> <span class=UP>$100</span> by <span class=SNUM>name</span>.</p></body></html>"""
+        m = bt.make_text(page, 'html', 'AZ')
+        self.assertEqual((m['struck'], m['added']), (1, 2)); self.assertRegex(m['marked'], r'\{\+new\s+inner\s+rule\+\} and gifts'); self.assertIn('{+$100+}', m['marked'])
+        self.assertNotIn('{+name', m['marked']); self.assertIn('rule and gifts', m['plain'])
+        self.assertEqual(bt.make_text(page, 'html', 'KS')['added'], 0)   # only Arizona's style sheet gives the class this meaning
+
     def test_no_marks_is_unknown_until_a_person_checks(self):
         self.plant(cand('/plain')); d, _ = bt.get(self.s, self.ID); self.assertEqual(d['marks_status'], 'unknown')
         self.s.no_changes(d['id'], 'read the page: a new act'); self.assertEqual(bt.get(self.s, self.ID)[0]['marks_status'], 'no-changes')

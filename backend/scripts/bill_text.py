@@ -381,6 +381,17 @@ def change_runs(text):
     return [x for x in br.change_runs(text) if not re.fullmatch(r'(?i)\W*this\s+style\s+type\W*', x)]
 
 
+def az_new_words(page):
+    """Arizona sets new words in <span class=UP> (blue capitals by its style sheet), not in <u> or <ins>, so every Arizona page came
+    back with "0 added". Each such span is turned into <ins>; spans inside it are matched, so the right </span> closes it."""
+    out, last, open_ = [], 0, []
+    for m in re.finditer(r'(?i)<(/?)span\b([^>]*)>', page):
+        if not m[1]: up = bool(re.search(r'(?i)\bclass\s*=\s*["\']?UP\b', m[2])); open_.append(up); tag = '<ins>' if up else None
+        else: tag = '</ins>' if open_ and open_.pop() else None
+        if tag: out += [page[last:m.start()], tag]; last = m.end()
+    return ''.join(out) + page[last:]
+
+
 def make_text(blob, ftype, state):
     """{plain, marked, status, struck, added, note}. status is 'marks' or 'unknown'; code never says 'no-changes'."""
     note, struck, added, marked = '', 0, 0, None
@@ -400,7 +411,9 @@ def make_text(blob, ftype, state):
             else: note = 'The PDF change-mark reader failed.'
         if len(re.sub(r'\s', '', plain)) < 200: note = (note + ' The PDF holds almost no text: it may be a scan.').strip()
     elif ftype in ('html', 'xml'):
-        page = readable(blob, ftype); text = re.sub(r'\n\s*\n+', '\n\n', br.html_marked(page)); a, s = marks_reach.html_counts(page)
+        page = readable(blob, ftype)
+        if state == 'AZ': page = az_new_words(page)
+        text = re.sub(r'\n\s*\n+', '\n\n', br.html_marked(page)); a, s = marks_reach.html_counts(page)
         plain = re.sub(r'\[-.*?-\]', '', text, flags=re.S); plain = re.sub(r'\{\+(.*?)\+\}', r'\1', plain, flags=re.S)
         runs = change_runs(text); struck = sum(x.startswith('[-') for x in runs); added = len(runs) - struck
         if runs: marked = text
