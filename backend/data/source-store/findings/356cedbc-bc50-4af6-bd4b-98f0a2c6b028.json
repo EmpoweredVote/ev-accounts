@@ -1,6 +1,27 @@
 {
   "politician_id": "356cedbc-bc50-4af6-bd4b-98f0a2c6b028",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a96dd776195646008f1c795af991c76494a82ab4f5e680b37ca51534ad313468",
+      "kind": "own-words",
+      "url": "https://www.penbaypilot.com/article/rockport-filmmaker-josh-gerritsen-launches-campaign-maine-house-district-41/264647",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I believe that health care is a human right and that Medicare For All is the only way to fix our broken system.",
+      "note": "Statement in the person's own campaign launch article",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
