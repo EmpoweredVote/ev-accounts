@@ -504,8 +504,8 @@ export function ksReadHistory(body: string, session: string, bill: string): Bill
   if ('archive' in site) {
     // the archive's bill page: "<h1>HB 2476</h1>", and one table row per action, in tabs of ten, all on the page
     const h1 = [...body.matchAll(/<h1>\s*([^<]+?)\s*<\/h1>/g)].map((x) => x[1].replace(/\s+/g, ''));
-    // a substitute keeps its number: "<h1>S Sub for HB 2278</h1>" (2017-2018), "H Sub for Sub for SB 53"
-    if (!h1.some((x) => x.toUpperCase().replace(/^(?:[HS]SUBFOR|SUBFOR)+/, '') === tag)) throw new Error(`the bill page is not ${bill} of ${session}`);
+    // a substitute keeps its number: "<h1>S Sub for HB 2278</h1>" (2017-2018), "H Sub for Sub for SB 53", "Sub HB 2119" (2021-2022)
+    if (!h1.some((x) => x.toUpperCase().replace(/^(?:[HS]?SUB(?:FOR)?)+(?=[HS])/, '') === tag)) throw new Error(`the bill page is not ${bill} of ${session}`);
     for (const row of body.matchAll(/<tr>([\s\S]*?)<\/tr>/g)) {
       if (!/vote_view/.test(row[1])) continue;
       const cells = [...row[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/g)].map((x) => x[1]);

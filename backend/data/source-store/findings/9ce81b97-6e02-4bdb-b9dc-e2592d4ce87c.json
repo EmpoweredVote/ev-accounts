@@ -1898,6 +1898,103 @@
       }
     },
     {
+      "id": "2d32ccd01ba13ec8f5e093863fb303cebc006a3dc97d1c7dd851b75c9f671fd6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2 (2025): Relating to the establishment of an education savings account program.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e65f9070bd8e8daad0ab62861a51f08fa6a94d92042ef6187e062d0ad0928b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time RV#300",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Read 3rd time RV#300, 2025-04-17: yea (tally 86–61).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba6e61f38f5c2634f57db0a887b9560a73a44b8bb8ba7d664b22723f5ee84361",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/85R/HTML/85RDAY46FINAL.HTM",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1-AMDT-8-2017",
+      "act": "yea",
+      "motion": "Amendment No. 8 to CSSB 1, Record 165 - adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Amendment No. 8 to CSSB 1, Record 165 - adopted, 2017-04-06: yea (tally 103–44).",
+      "subjects": [
+        "bar the use of budget money for private school vouchers, education savings accounts or tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30266026283d5de090ee4ad389dbd8e1223c887726a75e4491d3066a8b9d4dab",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/88R/HTML/88RDAY36FINAL.HTM",
+      "date": "2023-04-06",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-1-AMDT-45-2023",
+      "act": "nay",
+      "motion": "Amendment No. 45 to CSHB 1, Record 111 - adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Amendment No. 45 to CSHB 1, Record 111 - adopted, 2023-04-06: nay (tally 86–52).",
+      "subjects": [
+        "bar the use of budget money for private school vouchers, education savings accounts or tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "f26cc593e73a98487e818efdc3a176d1e1564515275808266b1203fce486336d",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=84R&Bill=HB1745",

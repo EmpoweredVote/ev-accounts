@@ -45,7 +45,7 @@ const VOTES = ['yea', 'nay', 'abstain'];
  * bill number comes back every session, so a sponsorship is matched on that id and never on the number alone.
  */
 export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<string, RollCall>, csv: string,
-  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>()) {
+  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>(), voted = new Map<string, string>()) {
   const calls = new Map(Object.entries(map).map(([k, v]) => [v.legiscan, { chamber: k.split('|')[1], ...v }]));
   // A name can hold a comma or quote marks ("Luther H. Cifers, III"), so a quoted field is read whole.
   const field = (q: string | undefined, bare: string | undefined) => q === undefined ? bare : q.replace(/""/g, '"');
@@ -67,7 +67,9 @@ export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<str
         : !call ? [] : mine.filter(({ url, parsed: p }) => p.act !== 'sponsor'
           && p.bill === bill && p.date === call.date
           && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
-          && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`);
+          && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`
+          // a saved vote on an amendment never stands for the vote on the bill
+          && !/-AMDT-/.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? ''));
       if (hits.length !== 1) { left += 1; return v; }
       // The merge pairs a line with its vote by person and page, so one page can answer only one vote per person.
       if (added.some((a) => a.name === name && a.url === hits[0].url)) throw new Error(`${name}: two votes on one saved page, ${hits[0].url}`);
@@ -84,16 +86,25 @@ export type Unmapped = [name: string, page: string, instrument: string, why: str
  * A vote older than the LegiScan datasets on disk never becomes a need: state_legiscan.py leaves it in unmapped.json as
  * "yea: 0 LegiScan roll calls on 2019-03-27 with 28-7" (Idaho, 2026-12-24: 102 votes of 2019 to 2024). When the person's own
  * line on a saved page has that bill, day and tally, the vote joins the needs with that line. The side is not checked here:
- * legiscan_merge.py compares it with the finding and stops on a difference. Run it after takeOfficialLines, with its `needs`.
+ * legiscan_merge.py compares it with the finding and stops on a difference. A vote on a floor amendment waits there too, as
+ * "nay: an amendment's roll call in the House on 2013-04-04 with 103-43" (Texas House budget amendments, 2026-12-30); it is
+ * answered only by a record that names that amendment as its `instrument` (`voted`: "<url>|<bill>|<chamber>|<date>" -> id). So does a final vote
+ * when LegiScan's roll calls of that day and tally are all labelled as something else ("yea: 2 LegiScan roll calls on 2023-10-12
+ * with 18-13, none on third reading in the Senate", Texas SB 1); any other tie stays unmapped. Run it after takeOfficialLines, with its `needs`.
  */
-export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[], linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>) {
+export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[], linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, voted = new Map<string, string>()) {
   const out = Object.fromEntries(Object.entries(needs).map(([n, vs]) => [n, [...vs]]));
   const added: { name: string; url: string; line: string }[] = [];
   const left = unmapped.filter(([name, official, instrument, why]) => {
-    const w = /^(yea|nay|abstain): 0 LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why);
+    const amendment = /-AMDT-/.test(instrument);
+    const w = amendment ? /^(yea|nay|abstain): an amendment's roll call in the (?<ch>House|Senate) on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
+      : /^(yea|nay|abstain): (?<ch>)0 LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
+        ?? /^(yea|nay|abstain): (?=.* in the (?<ch>House|Senate)$)\d+ LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+), none on third reading in the \w+$/.exec(why);
     const bill = billOf(instrument);
     const hits = !w || !bill ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === bill
-      && p.date === w[2] && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === w[3]);
+      && p.date === w[3] && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === w[4]
+      && (!w.groups!.ch || (p.chamber === 'Assembly' ? 'House' : p.chamber) === w.groups!.ch)
+      && (amendment ? voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === instrument : !/-AMDT-/.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? '')));
     if (hits.length !== 1) return true;
     const mine = out[name] ??= [];
     // The merge pairs a line with its vote by person and page, so one page can answer only one vote per person.

@@ -557,6 +557,7 @@ describe('the legislature\'s own vote list — Kansas', () => {
     // another bill's page, and a substitute of this one
     expect(() => INDEX.KS.read(KS_HB2476, '2017-2018', 'HB 2477')).toThrow(/the bill page is not HB 2477/);
     expect(INDEX.KS.read(tamper(KS_HB2476, '<h1>HB 2476</h1>', '<h1>S Sub for HB 2476</h1>'), '2017-2018', 'HB 2476')).toEqual(bi);
+    expect(INDEX.KS.read(tamper(KS_HB2476, '<h1>HB 2476</h1>', '<h1>Sub HB 2476</h1>'), '2017-2018', 'HB 2476')).toEqual(bi);
     // an action the tool does not know stops it
     expect(() => INDEX.KS.read(tamper(KS_HB2476, 'Final Action - Passed as amended;', 'Final Disposition;'), '2017-2018', 'HB 2476')).toThrow(/whose action the tool does not know/);
   });
