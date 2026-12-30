@@ -613,6 +613,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8454d2c2f3a3e22abe6f8826391a42aee3b6ae8c7979a64826dce82369811e88",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB500",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-500-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 500 (2023): Relating to campaign finance; declaring an emergency.",
+      "subjects": [
+        "to set limits on gifts to candidates for state office and to political committees, and to bar gifts to them from any source the bill does no"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:36Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "613cc7ee4f50edac159af94c68b05e392d3ea5b65296116dc3bcdee3b20b79f8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB3343",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3343-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 3343 (2021): Relating to campaign finance; declaring an emergency.",
+      "subjects": [
+        "to set limits on gifts to candidates and political committees, and to bar any gift to a candidate that the bill does not expressly allow"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:36Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

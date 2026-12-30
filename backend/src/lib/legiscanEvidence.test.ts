@@ -414,10 +414,25 @@ describe("a governor's signing line", () => {
     for (const yes of ["Governor Signed in Lieutenant Governor's office for filing", 'Governor Signed',
       'Approved by the Governor - Chapter 129', 'Approved by Governor',
       // Virginia (HB 612 of 2026): the chapter follows without a space, then the day the law starts
-      'Approved by Governor-Chapter 1 (effective July 1, 2026)', 'Approved by Governor-Chapter 819 (effective 7/1/2026)']) expect(await at(yes)).toBe(1);
+      'Approved by Governor-Chapter 1 (effective July 1, 2026)', 'Approved by Governor-Chapter 819 (effective 7/1/2026)',
+      // Oregon (HB 4024 of 2024) ends with a full stop; Kansas (HB 2054 of 2025) prints the day in the action
+      'Governor signed.', 'Approved by Governor on Tuesday, April 8, 2025']) expect(await at(yes)).toBe(1);
     for (const no of ['House/ to Governor in Executive Branch - Governor', "Governor Vetoed in Lieutenant Governor's office for filing",
       'Governor Did Not Sign', 'Became Law w/o Governor Signature', 'Signed by Officers and presented to Governor',
-      'Vetoed by the Governor (Policy)', 'Approved by Governor; line item vetoes', 'Approved by Governor-Chapter 1 (effective 7/1/2026); item vetoed']) expect(await at(no)).toBe(0);
+      'Vetoed by the Governor (Policy)', 'Vetoed by Governor on Tuesday, April 8, 2025', 'Approved by Governor on Tuesday, April 8, 2025 except line item',
+      'Enrolled and presented to Governor on Monday, March 31, 2025', 'Approved by Governor; line item vetoes', 'Approved by Governor-Chapter 1 (effective 7/1/2026); item vetoed']) expect(await at(no)).toBe(0);
+  });
+  it('takes the day Kansas prints in the action, not the later day of the entry', async () => {
+    const q = fakeApi().query;
+    const f = createLegiscanRecordFetcher(async (op, params) => {
+      const r = structuredClone(await q(op, params));
+      if (r.bill?.history) r.bill.history = [{ date: '2025-06-24', chamber: '', action: 'Approved by Governor on Sunday, June 22, 2025' }];
+      return r;
+    });
+    const rec = await f(BILL_URL);
+    expect(JSON.parse(rec).bills[0].signed).toEqual([{ date: '2025-06-22', action: 'Approved by Governor on Sunday, June 22, 2025' }]);
+    expect(verifyLegiscanLine(SIGNED, BILL_URL, rec, gov('2015-01-20')).verdict).toBe('verified');
+    expect(verifyLegiscanLine(SIGNED.replace('2025-06-22', '2025-06-24'), BILL_URL, rec, gov('2015-01-20')).verdict).toBe('snippet_not_found');
   });
   it('verifies when a dated term as governor of that state covers the day', async () => {
     expect(verifyLegiscanLine(SIGNED, BILL_URL, await record(), gov('2015-01-20')).verdict).toBe('verified');

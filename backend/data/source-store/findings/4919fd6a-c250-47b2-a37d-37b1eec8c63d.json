@@ -827,6 +827,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b99d896e0988c0b2e54f329ab73bc3fdece22456912ad195c7af41018acaea53",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB941",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-941-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 941 (2023): Relating to political contributions by entities that receive state moneys; declaring an emergency.",
+      "subjects": [
+        "to bar nonprofit corporations that receive state money from giving to candidates and political committees during the two-year budget period "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:36Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

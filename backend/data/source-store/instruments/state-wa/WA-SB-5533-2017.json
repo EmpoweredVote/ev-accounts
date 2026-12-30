@@ -13,10 +13,119 @@
       "politician_id": "c60ccfdc-8065-431b-90ef-8aac1cb1d667",
       "role": "co",
       "version": "sponsor list on file"
+    },
+    {
+      "name": "John Braun",
+      "politician_id": "755f24a5-2330-4546-9679-d5f7fa94aaa9",
+      "role": "co",
+      "version": "sponsor list on file"
+    },
+    {
+      "name": "Phil Fortunato",
+      "politician_id": "d3fad6d8-8022-4c66-b505-4e7a8fc816d7",
+      "role": "co",
+      "version": "sponsor list on file"
     }
   ],
   "single_subject": [],
-  "votes": [],
+  "votes": [
+    {
+      "date": "2017-03-07",
+      "body": "WA Senate",
+      "motion": "Senate 3rd Reading & Final Passage (#14)",
+      "kind": "roll-call",
+      "yes": 25,
+      "no": 24,
+      "note": "dataset roll call 90002046 (converted from Open States); members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Michael Baumgartner",
+          "politician_id": "c60ccfdc-8065-431b-90ef-8aac1cb1d667",
+          "vote": "yea"
+        },
+        {
+          "name": "John Braun",
+          "politician_id": "755f24a5-2330-4546-9679-d5f7fa94aaa9",
+          "vote": "yea"
+        },
+        {
+          "name": "Curtis King",
+          "politician_id": "fec68f5f-c9e1-4579-869a-7b4a78f7da90",
+          "vote": "yea"
+        },
+        {
+          "name": "Patty Kuderer",
+          "politician_id": "9c3beb27-18df-4c31-86ac-3921d0c776ab",
+          "vote": "nay"
+        },
+        {
+          "name": "Marko Liias",
+          "politician_id": "eba44d6a-6602-4a90-bef0-44ab12db6109",
+          "vote": "nay"
+        },
+        {
+          "name": "Jamie Pedersen",
+          "politician_id": "3ac881c7-2d11-42c1-9bc0-23f54770a64b",
+          "vote": "nay"
+        },
+        {
+          "name": "Christine Rolfes",
+          "politician_id": "8f96526a-f369-4f45-86ba-a2a3a3ea67f8",
+          "vote": "nay"
+        },
+        {
+          "name": "Judy Warnick",
+          "politician_id": "b316dce9-ed2e-44f6-b974-bf639cacb816",
+          "vote": "yea"
+        },
+        {
+          "name": "Lisa Wellman",
+          "politician_id": "1ff1e922-601b-45f3-a43d-2ef69220f54b",
+          "vote": "nay"
+        },
+        {
+          "name": "Annette Cleveland",
+          "politician_id": "14332488-3986-4e86-abc2-666b7a3f2dd5",
+          "vote": "nay"
+        },
+        {
+          "name": "Steve Conway",
+          "politician_id": "054dd953-bc6b-44de-8173-00efab5a9c04",
+          "vote": "nay"
+        },
+        {
+          "name": "Phil Fortunato",
+          "politician_id": "d3fad6d8-8022-4c66-b505-4e7a8fc816d7",
+          "vote": "yea"
+        },
+        {
+          "name": "Bob Hasegawa",
+          "politician_id": "219f7fc7-d02b-46a0-acad-dfc09814ed11",
+          "vote": "nay"
+        },
+        {
+          "name": "Steve Hobbs",
+          "politician_id": "87f17e16-15dc-47d7-889a-40ee329f17b7",
+          "vote": "nay"
+        },
+        {
+          "name": "Rebecca Saldaña",
+          "politician_id": "4218b4c2-d642-431e-a279-5aff5100379f",
+          "vote": "nay"
+        },
+        {
+          "name": "Mark Schoesler",
+          "politician_id": "f893ae5d-6659-40cd-a874-e9351efcdb95",
+          "vote": "yea"
+        },
+        {
+          "name": "Shelly Short",
+          "politician_id": "a88093ad-c483-49c1-ae1e-9f851cdb53fc",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
   "provenance": {
     "fetched_by": "official bill text on file; sponsor lists and roll calls from the datasets on disk (campaign-finance Stage 5); operative_text holds the parts the readers saw, not the whole bill",
     "fetched_at": "2026-12-30T19:58:10Z",

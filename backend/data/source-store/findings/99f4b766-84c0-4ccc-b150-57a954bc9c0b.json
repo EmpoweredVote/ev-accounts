@@ -1802,6 +1802,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d5ea09b60632e58c37bddf60c811d84a857a452baab224fa1dab9983dd6854ec",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1245",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1245-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1245 (2023): Campaign Practices For Municipal Elections",
+      "subjects": [
+        "to set the first limits on gifts to candidates for city and town offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1208,6 +1208,53 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2ac3b9413f523f397eb7870dcfaa594ff702689f4b41b2ebc559f3be07dc94bf",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/SB941",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-941-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 941 (2023): Relating to political contributions by entities that receive state moneys; declaring an emergency.",
+      "subjects": [
+        "to bar nonprofit corporations that receive state money from giving to candidates and political committees during the two-year budget period "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:36Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e5debae1f34382a744e804aace5315026d61961a228420e91921b4fb68981815",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/HB4024",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4024-2024",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading.  Carried by Lieber, Knopp.  Passed.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading.  Carried by Lieber, Knopp.  Passed., 2024-03-07: yea (tally 22–6).",
+      "subjects": [
+        "to set limits on gifts to candidates, political parties and political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:36Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
