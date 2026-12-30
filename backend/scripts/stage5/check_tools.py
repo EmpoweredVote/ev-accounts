@@ -901,6 +901,20 @@ def evidence_of_a_batch_with_several_states(t):
 
 
 @check
+def recipe_asks_no_page_for_a_batch_of_hand_opened_pages(t):
+    """Step 5's rehearsal asked an archive again for a bill a person had opened by hand (school vouchers in-02,
+    2026-12-30). With "no_page_requests" in recipe.json both rehearsals pass --no-page-requests, and step 4 fetches nothing."""
+    import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
+    c = {'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': 'IN', 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}
+    for closed in (False, True):
+        s = rr.steps({**c, 'no_page_requests': closed}, f'{t}/b')
+        runs = [x for n in (5, 12) for x in s[n][1] if 'verify-stance-research.ts' in x]
+        assert len(runs) == 2 and all(('--no-page-requests' in x) == closed for x in runs), (closed, runs)
+        build = [x for x in s[4][1] if 'build_evidence.py' in x]
+        assert len(build) == 1 and (' --fetch' in build[0]) == (not closed), (closed, build)
+
+
+@check
 def evidence_never_cites_a_page_menu(t):
     """build_evidence.py added a passage around the FIRST place a page prints the surname: its title, then its menu.
     1,011 draft passages were menus (DE-256, 2026-12-26). It takes the first place that is real text instead."""

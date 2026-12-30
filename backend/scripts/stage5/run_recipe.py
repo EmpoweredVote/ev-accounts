@@ -9,7 +9,8 @@ The batch folder holds `recipe.json`, written once by hand:
   {"stage5": "<abs>/stage5", "topic": "gun-policy", "unit": "state:mo", "level": "state", "state": "MO",
    "roster": "<abs>/stage5/roster.tsv", "codes": "<abs>/stage5/codes", "saved_root": "<abs>/.planning/research",
    "votes": "legiscan" | "legiscan-plan" | "iga" | "ma" | "federal" | "none", "official_host": "house.mo.gov",
-   "max_urls": 20, "legiscan_args": "--session-start odd"}     (legiscan_args optional: extra state_legiscan.py flags)
+   "max_urls": 20, "legiscan_args": "--session-start odd"}     (legiscan_args optional: extra state_legiscan.py flags;
+   "no_page_requests": true for a batch whose pages were opened by hand and stay closed)
 
 LegiScan is read from the datasets on disk (`<stage5>/legiscan/ds/<ST>-*`) whenever they exist for the state: the run
 sets LEGISCAN_DATASETS itself and spends no API call. The live API is used only when there are none, or when the
@@ -108,6 +109,8 @@ def steps(c, b):
     write = f"zsh scripts/stage5/write-batch.sh {st} {b} {key} {unit}"
     gate = f"npx tsx scripts/stance-gate.ts --dir {b}"
     verify = f"{TSX} scripts/verify-stance-research.ts --dir {b} --season draft --threshold 1 --batch-id {os.path.basename(b)}"
+    # Pages a person opened by hand and that stay closed: neither rehearsal, nor step 4, asks a site for anything (in-02).
+    closed = bool(c.get('no_page_requests')); verify += ' --no-page-requests' if closed else ''
     votes = {
         'legiscan': [f"{TSX} scripts/stage5/legiscan-rollcalls.ts {state} {b}/legiscan/vote-pages.json {b}/legiscan/rollcall-map.json",
                      f"{PY} scripts/stage5/legiscan_pairs.py {b} {FINDINGS} --topic {key} --state {state} --host {host} --rollcalls {b}/legiscan/rollcall-map.json"],
@@ -135,7 +138,7 @@ def steps(c, b):
         1: ('quote check', [], 'agent'),
         2: ('dry run again; hand rows', [f"{write} 1"], None),
         3: ('bundle', ['PIDS'], None),
-        4: ('evidence', [f"{PY} scripts/stage5/build_evidence.py {b} {c['roster']} {FINDINGS} --fetch {scope}{mx}",
+        4: ('evidence', [f"{PY} scripts/stage5/build_evidence.py {b} {c['roster']} {FINDINGS}{'' if closed else ' --fetch'} {scope}{mx}",
                          f"{PY} scripts/stage5/pdf_pages.py {b}"], 'save'),
         5: ('old Season 1 sources', [f"{gate} > {b}/gate-output-0.txt || true", f"{verify} > {b}/verify-dry-run-0.txt",
                                      f"{TSX} scripts/stage5/s1-sources.ts --topic {key} {b}", 'FALLBACK'], None),
