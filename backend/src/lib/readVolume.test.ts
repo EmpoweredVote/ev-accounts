@@ -9,6 +9,7 @@ import {
   saveReported,
   readVolumeProblems,
   redactQueryText,
+  saveSnapshot,
   type ReadCounter,
   type ReadVolumeResult,
   type ReportedRow,
@@ -28,7 +29,7 @@ const counter = (over: Partial<ReadCounter>): ReadCounter => ({
   userid: 10, dbid: 5, queryid: '111', toplevel: true, sharedBlksRead: 0, calls: 1, rolname: 'postgres', statsReset: RESET, ...over,
 });
 const snap = (over: Partial<SnapshotRow>): SnapshotRow => ({
-  userid: 10, dbid: 5, queryid: '111', toplevel: true, sharedBlksRead: 0, statsReset: RESET, takenAt: YESTERDAY, ...over,
+  userid: 10, dbid: 5, queryid: '111', toplevel: true, sharedBlksRead: 0, calls: 0, statsReset: RESET, takenAt: YESTERDAY, ...over,
 });
 
 describe('READ_VOLUME_ALERT_BLOCKS', () => {
@@ -91,6 +92,43 @@ describe('readVolumeDeltas', () => {
     ], GB);
     expect(r.hits.map((h) => h.queryid)).toEqual(['y', 'x']);
     expect(r.examined).toBe(3);
+  });
+});
+
+// 2026-12-29: the email printed the calls since pg_stat_statements was reset as "calls since the last daily check".
+describe('calls in the window', () => {
+  const diff = (before: Partial<SnapshotRow>, now: Partial<ReadCounter>) =>
+    readVolumeDeltas([snap(before)], [counter(now)], GB).hits[0].calls;
+
+  it('counts the calls since the snapshot, not since the reset', () =>
+    expect(diff({ sharedBlksRead: 10 * GB, calls: 9000 }, { sharedBlksRead: 12 * GB, calls: 9003 })).toBe(3));
+  it('a counter evicted and re-added: all its calls are new', () =>
+    expect(diff({ sharedBlksRead: 9 * GB, calls: 5 }, { sharedBlksRead: 2 * GB, calls: 8 })).toBe(8));
+  it('evicted and re-added, and already past its old reads: fewer calls than saved shows it, so reads and calls are both taken whole', () => {
+    const r = readVolumeDeltas([snap({ sharedBlksRead: 2 * GB, calls: 500 })], [counter({ sharedBlksRead: 5 * GB, calls: 4 })], GB);
+    expect(r.hits.map((h) => [h.blocks, h.calls])).toEqual([[5 * GB, 4]]);
+  });
+  it('a query not in the snapshot: all its calls are new', () =>
+    expect(diff({ queryid: 'other' }, { sharedBlksRead: 2 * GB, calls: 8 })).toBe(8));
+  it('a snapshot saved before calls were kept: not known, never the running total', () => {
+    const r = readVolumeDeltas([snap({ sharedBlksRead: GB, calls: null })], [counter({ sharedBlksRead: 3 * GB, calls: 9000 })], GB);
+    expect(r.hits[0].calls).toBeNull();
+    const what = readVolumeProblems({ result: r })[0].what;
+    expect(what).toMatch(/in an unknown number of calls since the last daily check/);
+    expect(what).not.toMatch(/9000|9,000/);
+  });
+  it('one role not known makes the sum over roles not known', () => {
+    const hit = { userid: 10, dbid: 5, queryid: 'a', toplevel: true, blocks: 2 * GB, rolname: 'ev_api' };
+    const c = classifyReadHits({ basis: 'snapshot', since: YESTERDAY, examined: 9, hits: [{ ...hit, calls: null }, { ...hit, userid: 11, calls: 4 }] }, [], NOW);
+    expect(c.alert[0].calls).toBeNull();
+  });
+  it('saves the calls beside the blocks for tomorrow', async () => {
+    const sent: Array<[string, unknown[] | undefined]> = [];
+    const client = { query: async <T,>(sql: string, v?: unknown[]): Promise<{ rows: T[] }> => { sent.push([sql, v]); return { rows: [] }; }, release: () => {} };
+    await saveSnapshot({ query: client.query, connect: async () => client }, [counter({ sharedBlksRead: 7, calls: 42 })], NOW);
+    const insert = sent.find(([q]) => q.includes('INSERT'))!;
+    expect(insert[0]).toMatch(/shared_blks_read, calls, stats_reset/);
+    expect(insert[1]!.slice(4, 6)).toEqual([[7], [42]]);
   });
 });
 
