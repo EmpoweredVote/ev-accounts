@@ -1979,3 +1979,28 @@ cannot confirm (`below-threshold`), in this order:
 10. **Keep a come-back list** (`.planning/todos/<topic>-COME-BACK-LIST.md`): each closed or gone page with the person, why it
     failed, and where else the words may be. Remove a line when the words are found.
 11. Report how many pages were opened, how many held words, and how many people moved.
+
+## Closing a topic: the last steps, in this order
+
+From `backend/` of a copy that holds the newest `origin/master`. Each part must pass before the next.
+
+**1. Nobody is missing** (section 7b and "Before a topic closes" hold the detail).
+- `check-explained.ts --topic <key> --codes <stage5>/codes` exits 0.
+- `no-result.ts --topic <key> --reasons <stage5>/no-result-reasons.tsv --out <tsv>` names nobody without a reason. It reads working
+  files, so it runs before part 3.
+
+**2. Every page is in the store.**
+- List and save the cited pages that have no copy (SOURCE-STORE.md "Web pages": the `link --out` block).
+- `npm run page -- check --topic <key>` exits 0. Write down how many pages "have no saved page".
+
+**3. The files leave the Mac** (SOURCE-STORE.md "Working files of a closed topic": read it first, above all what is left out).
+Only when no session uses the topic's folder and no other topic is reading it.
+- `npm run page -- verify`, then `npm run page -- tidy --go`: page originals older than 24 hours go, their texts stay. This needs no yes: each was proven in the store.
+- Write the topic's two lists in `TOPICS` of `research_copies.py`, with its test. LegiScan and Open States files are never stored and never deleted.
+- `python3 scripts/legiscan/research_copies.py save <topic folder>`: packs, stores, reads back.
+- Commit the changed `research-copies.tsv` and get the PR merged. Without that list nobody finds the pieces. If you may not merge, leave the PR
+  open, print the plan below, and ask for the merge and the deletion in one `NEEDS CHRIS` line.
+- `python3 scripts/legiscan/research_copies.py free <topic folder>` prints the plan. Read it, then send Chris its size and what goes.
+  🛑 `--go` deletes: it needs Chris's yes for this topic. A session with nobody watching ends here with a `NEEDS CHRIS` line.
+- After `--go`: `npm run page -- check --topic <key>` gives the same number as in part 2, and one `restore` of a piece with `--root <test folder>` works.
+- Write at the top of the topic's NEXT file what left the Mac and the `find` and `restore` commands.

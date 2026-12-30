@@ -8,4 +8,4 @@ while not os.path.exists(os.path.join(d, 'legiscan', 'sessions.py')) and not os.
     if os.path.dirname(d) == d: sys.exit('scripts/legiscan/sessions.py not found above ' + os.path.abspath(__file__))
     d = os.path.dirname(d)
 sys.path.append(os.path.join(d, 'legiscan') if os.path.exists(os.path.join(d, 'legiscan', 'sessions.py')) else os.path.join(d, 'backend', 'scripts', 'legiscan'))
-from sessions import MADE_UP, Missing, files, held, homes, on_hand, session, session_of_call  # noqa: E402,F401
+from sessions import MADE_UP, Missing, files, held, homes, listed, on_hand, root, session, session_of_call  # noqa: E402,F401
