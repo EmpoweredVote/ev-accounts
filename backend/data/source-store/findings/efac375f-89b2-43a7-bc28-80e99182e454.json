@@ -725,6 +725,50 @@
           "sha256": "21a8fde70f2fcfd0aa0fd6db9df08bbbd77d748ca6c4cab01e493003529cbfc3"
         }
       }
+    },
+    {
+      "id": "3517f0f465a7e3ac37b9b8beb03afbe3f717d8cd679f7919440cfb39c320459b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=833&Bill=SB18",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-18-S3-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 18 (2013): Relating to a school choice program for certain students with disabilities.",
+      "subjects": [
+        "give students with disabilities scholarships for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11c3b903fcbd0b6509e8949457f54bb6dd6501e10498fbfe339681dfc24fd39c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=83R&Bill=SB23",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-23-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 23 (2013): Relating to the establishment of the Texas Equal Opportunity Scholarship Program.",
+      "subjects": [
+        "create private school scholarships, paid by donations that earn a tax credit, for families earning up to twice the limit for reduced-price s"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
