@@ -448,6 +448,131 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f6379ac317caf4f88b402f38647a97200d5a88a96af53686ea9a1ab2f007f201",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=935&session=124&summary=B",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "SC-S-935-2021",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2022-03-30: yea (tally 25–15).",
+      "subjects": [
+        "create education accounts that students on Medicaid or with disabilities could use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7f6b5f9c4207fb3c3e191929002e4d118f2d138d092e70c564cc12a51c6edb68",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=39&session=125&summary=B",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "instrument_id": "SC-S-39-2023",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2023-01-31: yea (tally 28–15).",
+      "subjects": [
+        "create state scholarships that can pay for private school, for families earning up to four times the poverty level once the program is fully"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "624cdbeb9b2b657e603ba46d89e61a8ad9a122b8509ca25d6572fa7eae303324",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=285&session=125&summary=B",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "SC-S-285-2023",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2023-03-15: yea (tally 28–9).",
+      "subjects": [
+        "give a tax credit for donations that pay for private school scholarships, for families earning up to four times the poverty level and some o"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1541268ba6239f4890d5dcaa0acd858f04c53b9dcf1353a2d09169361bcc9139",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2025-01-30: yea (tally 32–12).",
+      "subjects": [
+        "keep state scholarships that can pay for private school open to families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "af2184bfe3b81be82c0dcfb1b8931c13385d1e334625cef742a0c1a54915127a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=62&session=126&summary=B",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "yea",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, 3rd Reading, 2025-02-04: yea (tally 31–9).",
+      "subjects": [
+        "keep state scholarships that can pay for private school open to families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
