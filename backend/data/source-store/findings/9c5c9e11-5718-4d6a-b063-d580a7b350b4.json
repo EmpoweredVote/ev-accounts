@@ -1136,6 +1136,31 @@
           "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
         }
       }
+    },
+    {
+      "id": "54be17c2a7d3d6aaaf9f0009d193db2bd54d092906e94470c256dd9adfbf8069",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=50&year=2026",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "HI-SCR-50-2026",
+      "act": "yea",
+      "motion": "Reconsider: Adopted as amended in HD 1.",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "HI House, Reconsider: Adopted as amended in HD 1., 2026-04-21: yea (tally 51–0).",
+      "subjects": [
+        "set up a working group to design a basic, affordable health plan open to every resident"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1288,6 +1313,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Andrew Takuya Garrett of Hawaii house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Andrew Takuya Garrett Hawaii house of representatives official website issues health care\": finished",
+        "24 pages listed, 19 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:32:19Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

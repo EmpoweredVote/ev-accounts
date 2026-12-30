@@ -757,6 +757,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "16c265c6196b25bffe0e465988ef7808025fe6a44836ec1ac2bfbb2160116256",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb186.html",
+      "date": "2024-03-28",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-186-2024",
+      "act": "yea",
+      "motion": "Third Reading W/FINAL ccr1 RSN# 3155",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KY Senate, Third Reading W/FINAL ccr1 RSN# 3155, 2024-03-28: yea (tally 37–0).",
+      "subjects": [
+        "require a report on the cost of any bill that would make health plans cover more"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -943,6 +968,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Matthew Deneen of Kentucky state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Matthew Deneen Kentucky state senate official website issues health care\": finished",
+        "13 pages listed, 8 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:20:52Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ],
   "set_aside": [

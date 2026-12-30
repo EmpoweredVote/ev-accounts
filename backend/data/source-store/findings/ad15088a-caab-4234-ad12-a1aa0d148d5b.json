@@ -1215,6 +1215,31 @@
         "fetched_at": "2026-12-23T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5f7c15856e649f7cce754dea7e2e3e92543a1b6bedd5ed5785ba36878400d620",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0425.html",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-425-2024",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "UT House, House passed 3rd reading, 2024-02-22: yea (tally 71–0).",
+      "subjects": [
+        "make health plans use rebates from drug makers to benefit the people they cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1313,6 +1338,22 @@
       "found": 0,
       "at": "2026-12-24T08:28:05.000Z",
       "by": "2020-election Stage 5 search of everyone by name"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Matt MacPherson of Utah house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Matt MacPherson Utah house of representatives official website issues health care\": finished",
+        "15 pages listed, 7 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:17:13Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

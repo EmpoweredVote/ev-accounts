@@ -44,6 +44,26 @@
           "sha256": "beef7c984f01c9ad6a6c250eb60f93d4d6dc28a11a4c0604913dec84a41871d5"
         }
       }
+    },
+    {
+      "id": "bd23724ddfe7d1afe9901aa4890be83b2ddc317a8ad9478fd5237f5684808cdf",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/2018-02-27/same-sex-marriage-flashpoint-alabama-considers-quitting-the-marriage-business",
+      "date": "2018-02",
+      "date_precision": "month",
+      "passage": "I believe marriage is between a man and a woman and firmly believe that biblical world view",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -144,6 +164,22 @@
       "found": 0,
       "at": "2026-12-27T06:55:00Z",
       "by": "voting-rights Stage 5 web search by name, step 24"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Wes Allen of Alabama Secretary of State said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Wes Allen Alabama Secretary of State official website issues health care\": finished",
+        "9 pages listed, 5 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:30:01Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

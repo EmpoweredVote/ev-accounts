@@ -24,6 +24,26 @@
           "sha256": "d126ff4e4eaf95248b5192a59cc6cdbdfb1765b0ec292dafb3a2338d46683c44"
         }
       }
+    },
+    {
+      "id": "1ba7a7b0c9375587126d1731a20058d25e635eed4a8a06b82820aae587ed1d9e",
+      "kind": "own-words",
+      "url": "https://watermarkoutnews.com/2026/08/19/samuel-vilchez-santiago-advances-in-race-for-house-district-43/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "I will fight to repeal discriminatory laws, oppose attacks on LGBTQ+ rights",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -228,6 +248,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Samuel Vilchez Santiago of Florida house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Samuel Vilchez Santiago Florida house of representatives official website issues health care\": finished",
+        "12 pages listed, 11 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:16:10Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

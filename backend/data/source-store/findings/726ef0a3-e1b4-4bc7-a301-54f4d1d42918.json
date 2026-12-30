@@ -408,6 +408,53 @@
       }
     },
     {
+      "id": "34c38f8bcca0fd74151f758903cba40a64acd9382d23a7fb54d49709c802c401",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb170",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-170-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 170 (2013): Creating a refundable individual income tax credit for tuition expenses paid for dependents who attend certain public and private elementary and secondary schoo",
+      "subjects": [
+        "give parents a tax credit for private school tuition, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eca4fbff0142d785469e22c9eaa37f32f68dfe76784beb8ea0159edc5fe5d24c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "yea",
+      "motion": "Assembly PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly PASSAGE, 2025-11-19: yea (tally 54–44).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "b30d963eeb5eb63c82b286cdbe6a9fa13dc565dae43085b48accdd971e7be3f7",
       "kind": "record",
       "url": "https://docs.legis.wisconsin.gov/document/journals/2005/A862",

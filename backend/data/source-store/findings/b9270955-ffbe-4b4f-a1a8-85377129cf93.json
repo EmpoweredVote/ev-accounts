@@ -875,6 +875,28 @@
         "fetched_at": "2026-12-28T17:20:16.133Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ac9adb8df3951dd65b21190036aab203f58a70dfc774296e96863cbb6e817bcd",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-063",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-63-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 63 (2021): Multiple Employer Welfare Arrangements Offer Insurance",
+      "subjects": [
+        "let more groups of employers offer shared health plans, with a waiver from the state insurance commissioner"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1063,6 +1085,22 @@
       "found": 3,
       "at": "2026-12-28T17:20:16.133Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Edie Hooton of Colorado University of Colorado Regent said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Edie Hooton Colorado University of Colorado Regent official website issues health care\": finished",
+        "12 pages listed, 9 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:32:27Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

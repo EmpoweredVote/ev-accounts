@@ -450,6 +450,26 @@
           "sha256": "c6f94e77a05c796d510ff4acef9085b2fc819cdfc420b52af977ae74c87a20df"
         }
       }
+    },
+    {
+      "id": "21ace21a4bbb5be5ffe9c9f4dd380c15d2a678696d15c68a267ebe396991dd6d",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/896747",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Attorney General Aaron Frey Joins Brief in Support of LGBTQ+ Workers",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -622,6 +642,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Aaron M. Frey of Maine Attorney General said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Aaron M. Frey Maine Attorney General official website issues health care\": finished",
+        "19 pages listed, 5 opened and read, 14 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:10:45Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

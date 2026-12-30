@@ -795,6 +795,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7b9f5d75d1417e2e42963b64159f8e649802c7565c1ca51c071d18e1b01b32e0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB290",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-290-2023",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "TX House, House passage, 2023-04-26: yea (tally 149–0).",
+      "subjects": [
+        "let people who work for themselves without employees join health plans that groups of employers share, and hold newer shared plans to more i"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -926,6 +951,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Brian Harrison of Texas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Brian Harrison Texas house of representatives official website issues health care\": finished",
+        "15 pages listed, 3 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:08:58Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

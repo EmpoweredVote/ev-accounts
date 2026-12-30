@@ -725,6 +725,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2813fde71e1771b0d47fac1063d15509b74615ce13cf3d66c878290067c3c05d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4218&session=125&summary=B",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4218-2023",
+      "act": "yea",
+      "motion": "House Passage of Bill",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SC House, House Passage of Bill, 2024-03-06: yea (tally 101–0).",
+      "subjects": [
+        "bar health and life insurers from denying coverage based only on a person's genetic information"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "daaee231bcc1c282b7997b76dbdeef0d5700445fe8d7e057f0cc497c69d61340",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0920&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-S-920-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 920 (2026): Health insurance",
+      "subjects": [
+        "set rules for insurers that use artificial intelligence to decide whether to approve care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -844,6 +891,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Matthew W. \"Matt\" Leber of South Carolina state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Matthew W. \"Matt\" Leber South Carolina state senate official website issues health care\": finished",
+        "11 pages listed, 5 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:05:22Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

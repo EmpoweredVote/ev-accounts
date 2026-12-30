@@ -264,6 +264,56 @@
           "sha256": "0c45179bab8057d62c0e3d41c663e95260908e04f417d616bbc0d2463f7c6d47"
         }
       }
+    },
+    {
+      "id": "f2b3ebc56100dfd52c852fcee6a850196dbe07c3a22291216926f36470eb6ddd",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR9",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y27 N10 E3 #912",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED Y27 N10 E3 #912, 2025-04-25: yea (tally 27–10).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "38cb70fdf43334f27e0ebcaa860134b0d83b9c7d97e6327cadf09f396f3a0dc0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR9",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-9-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED ON RECONSIDERATION Y26 N14 #927",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "AK House, House (H) PASSED ON RECONSIDERATION Y26 N14 #927, 2025-04-28: yea (tally 26–14).",
+      "subjects": [
+        "urge Congress to extend, beyond 2025, the extra federal tax credits that help people pay their premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -441,6 +491,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has David Nelson of Alaska house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"David Nelson Alaska house of representatives official website issues health care\": finished",
+        "14 pages listed, 3 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:27:38Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

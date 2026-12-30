@@ -415,6 +415,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8665b11981e5f89f0e9337cc0d2ab457116258ff11576144fa105fd262cca76e",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25724",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1009-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1009 (2025): provide for the creation and use of South Dakota educational empowerment accounts, and to provide a penalty therefor.",
+      "subjects": [
+        "create state-funded accounts for private school costs that are open to any South Dakota student who could attend public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -585,6 +607,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Kathy Rice of South Dakota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Kathy Rice South Dakota house of representatives official website issues health care\": finished",
+        "17 pages listed, 8 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:00:43Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

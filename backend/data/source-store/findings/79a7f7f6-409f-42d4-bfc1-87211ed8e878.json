@@ -256,6 +256,31 @@
       }
     },
     {
+      "id": "d58c00b05be0da2f37728f35a29de425827da97ff418026ef0209fb5e3a3aea9",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0116/",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "ID-H-116-2025",
+      "act": "yea",
+      "motion": "Senate Read third time in full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Read third time in full –, 2025-03-05: yea (tally 33–0).",
+      "subjects": [
+        "end the state program that let insurers share the cost of covering small-business workers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "27fc4c2e6fb129579b7b45f21ac924aee63c1d235fd3cfc98b1c05c6c3e37435",
       "kind": "record",
       "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/HJM017/",
@@ -470,6 +495,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Brandon Shippy of Idaho state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Brandon Shippy Idaho state senate official website issues health care\": finished",
+        "14 pages listed, 4 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:18:30Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

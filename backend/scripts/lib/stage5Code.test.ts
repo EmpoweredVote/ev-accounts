@@ -22,6 +22,11 @@ const code = (over: Partial<Stage5Code>): Stage5Code => ({
 } as Stage5Code);
 
 describe('checkCode', () => {
+  it('refuses a coding time that has not come yet, so a later quote check is never read as an older one', () => {
+    const now = new Date('2026-12-30T09:00:00Z');
+    expect(checkCode(code({ coded_at: '2026-12-30T15:00:00Z' }), person([vote]), now)).toEqual([expect.stringMatching(/^coded_at 2026-12-30T15:00:00Z is in the future/)]);
+    expect(checkCode(code({ coded_at: '2026-12-30T08:59:00Z' }), person([vote]), now)).toEqual([]);
+  });
   it('accepts a valid code of each outcome', () => {
     expect(checkCode(code({}), person([vote]))).toEqual([]);
     expect(checkCode(code({ outcome: 'doesnt-fit', value: undefined, open_note: 'Backs ID but names no rung act.', tags: ['direction-only'], finding_ids: [words.id], evidence_basis: 'own-words', blank_class: 'wording' }), person([words]))).toEqual([]);

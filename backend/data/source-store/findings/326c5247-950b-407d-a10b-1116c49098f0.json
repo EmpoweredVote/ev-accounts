@@ -664,6 +664,78 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "283aaf275ebd743fd4454a3dd924fa6dbd245eff2aa54fb030fa522588f436b6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1604 (2025): Cost sharing; out-of-pocket expense credit.",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6918fd40f30e54f1501df33bbfdd8d050b133de94e867daab919e0deff86bc72",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Third reading, 2025-03-25: yea (tally 44–3).",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45a7279f0a268097a8446655012230c600f1ee86ead605fea5a144467d91a2b7",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "yea",
+      "motion": "Senate - Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Conference Committee Report 1, 2025-04-23: yea (tally 45–2).",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -815,6 +887,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Cyndi Carrasco of Indiana state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Cyndi Carrasco Indiana state senate official website issues health care\": finished",
+        "15 pages listed, 10 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:29:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

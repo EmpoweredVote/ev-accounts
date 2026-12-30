@@ -149,6 +149,26 @@
           "sha256": "e291d4ad231803d64df01de8fa2cfe0cb49c49be566ca590c7b6c11369a07a9e"
         }
       }
+    },
+    {
+      "id": "8c49e4207c7162783ad2bd7ef8e68d4f1508f1603562fcbee328abe6d002bddb",
+      "kind": "own-words",
+      "url": "https://capitolfax.com/2013/10/15/frerichs-calls-out-cross-on-gay-marriage",
+      "date": "2013-10",
+      "date_precision": "month",
+      "passage": "I am proud to be one of only two Downstate Senators to co-sponsor and vote for both marriage equality and civil unions",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -300,6 +320,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Mike Frerichs of Illinois Treasurer said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Mike Frerichs Illinois Treasurer official website issues health care\": finished",
+        "15 pages listed, 9 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:32:20Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

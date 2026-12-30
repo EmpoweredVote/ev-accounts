@@ -34,10 +34,67 @@
     }
   ],
   "single_subject": [],
-  "votes": [],
+  "votes": [
+    {
+      "date": "2025-03-05",
+      "body": "FL House",
+      "motion": "House Insurance & Banking Subcommittee",
+      "kind": "roll-call",
+      "yes": 16,
+      "no": 0,
+      "note": "LegiScan roll call 1507191; members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Marie Paule Woodson",
+          "politician_id": "c2e03f0c-06e4-458d-b0d0-0bb7d518e6fa",
+          "vote": "yea"
+        },
+        {
+          "name": "Adam Botana",
+          "politician_id": "37b66315-11a3-4b5f-8e1e-ef0311b68de6",
+          "vote": "yea"
+        },
+        {
+          "name": "Kevin D. Chambliss",
+          "politician_id": "bab5c75a-ea6d-43b4-8e43-2d1c9afc27b8",
+          "vote": "yea"
+        },
+        {
+          "name": "Lisa Dunkley",
+          "politician_id": "436d32f3-72eb-45da-acc8-0925d6d886d4",
+          "vote": "yea"
+        },
+        {
+          "name": "Bradford Troy \"Brad\" Yeager",
+          "politician_id": "48d0f08c-d6ec-4108-8579-20095e400b20",
+          "vote": "yea"
+        },
+        {
+          "name": "Karen Gonzalez Pittman",
+          "politician_id": "6b8dff04-4fdf-4dc8-862e-b47468df5e8a",
+          "vote": "yea"
+        },
+        {
+          "name": "Berny Jacques",
+          "politician_id": "e62c42fd-8cb5-4589-aa38-6da86d40b7e8",
+          "vote": "yea"
+        },
+        {
+          "name": "Adam Anderson",
+          "politician_id": "72cfc405-2838-46f4-b72a-5aa21a7deacf",
+          "vote": "yea"
+        },
+        {
+          "name": "Jennifer Kincart Jonsson",
+          "politician_id": "f21c3ef6-c56e-4168-b9e9-a4162b86fadc",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
   "provenance": {
     "fetched_by": "official bill text on file; sponsor lists and roll calls from the datasets on disk (healthcare Stage 5 steps 2 to 7); operative_text holds the parts the readers saw, not the whole bill",
-    "fetched_at": "2026-12-29T20:00:00Z",
+    "fetched_at": "2026-12-30T14:56:51Z",
     "method": "api"
   }
 }

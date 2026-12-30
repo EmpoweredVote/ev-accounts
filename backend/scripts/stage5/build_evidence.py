@@ -47,7 +47,7 @@ if os.path.exists(src) and os.path.exists(f'{B}/research.csv'):
 if not os.path.exists(src): os.rename(f'{B}/research.csv', src)
 rows = list(csv.DictReader(open(src))); cols = list(rows[0].keys())
 LEVEL = sys.argv[sys.argv.index('--level') + 1] if '--level' in sys.argv else 'federal'
-STATE = sys.argv[sys.argv.index('--state') + 1] if '--state' in sys.argv else None
+STATE = sys.argv[sys.argv.index('--state') + 1] or None if '--state' in sys.argv else None   # '' = a batch with people of several states
 # Most source URLs a seated row keeps. stance-gate reads any number of source_url_N columns; the federal default of 8
 # dropped cited acts on a federal batch (2026-11-03), which then ran with 20. --max-urls N sets it for any level.
 MAXU = int(sys.argv[sys.argv.index('--max-urls') + 1]) if '--max-urls' in sys.argv else (8 if LEVEL == 'federal' else 20)

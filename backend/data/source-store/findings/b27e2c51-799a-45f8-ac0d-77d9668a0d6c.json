@@ -178,6 +178,31 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b59d6ee8e69fdddb4b35e853b2bce6b62a7a2a24b5b65ccde8e2abd87fb451b2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2126&year=2018",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-2126-2018",
+      "act": "yea",
+      "motion": "The committees on HHS recommend that the measure be PASSED, WITH AMENDMENTS.",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "HI House, The committees on HHS recommend that the measure be PASSED, WITH AMENDMENTS., 2018-02-06: yea (tally 5–0).",
+      "subjects": [
+        "bar insurers from excluding preexisting conditions or charging more based on gender, and let children stay on a parent's plan until age 26"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -292,6 +317,21 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Andria Tupola Honolulu Hawaii city council candidate questionnaire health care insurance\": finished",
+        "19 pages listed, 11 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:53:14Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

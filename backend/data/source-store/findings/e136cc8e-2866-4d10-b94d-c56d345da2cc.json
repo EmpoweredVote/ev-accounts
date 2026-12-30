@@ -921,7 +921,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -946,7 +946,51 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d2b94b09dcbfdac9a32275c0bf7b73b21beb824feda69d5198185bdb79361e6c",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4407",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4407-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4407 (2025): Human services: medical services; MIcare act; create. Creates new act.",
+      "subjects": [
+        "create MIcare, a state program to cover all residents through a single payment system"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d6109f006a7ceab791d63016d8465729fb4c63eafc9cd2b6928bb4bfc5e3eab",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4893",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4893-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4893 (2023): Human services: medical services; MIcare act; create. Creates new act.",
+      "subjects": [
+        "create MIcare, a state program to cover all residents through a single payment system"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },

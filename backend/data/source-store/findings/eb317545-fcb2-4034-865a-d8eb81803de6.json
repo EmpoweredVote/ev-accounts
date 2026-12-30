@@ -962,6 +962,22 @@
       "found": 7,
       "at": "2026-12-28T17:20:16.123Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Brad Lander of New York Congress said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Brad Lander New York Congress official website issues health care\": finished",
+        "28 pages listed, 19 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-29T20:21:06Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

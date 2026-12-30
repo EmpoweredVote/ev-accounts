@@ -1290,7 +1290,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -1312,8 +1312,50 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "83661d6ac59ccf19a65ff29d738a657ef0d633cbc3bd4ec6ce49674899e2eeb9",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1125&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1125-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 1125 (2019): Minnesota health plan, health board, health fund, office of health quality and planning, ombudsman for patient advocacy, and auditor general for the Minnesota h",
+      "subjects": [
+        "create the Minnesota Health Plan, one public plan to cover all necessary care for all residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8d08914944f2e8b8ee00fcda77a7c4bda759e2a17435c37ac80cd558f9436832",
+      "kind": "own-words",
+      "url": "https://pnhp.org/news/the-anniversary-of-medicare-a-time-to-reflect-and-act/",
+      "date": "2013-08-13",
+      "date_precision": "day",
+      "passage": "As our state begins full implementation of the Affordable Care Act, it is appropriate to reflect on the progress we have made on giving healthcare access to Americans, and commit to delivering Medicare for All.",
+      "note": "His newspaper column on the Medicare anniversary",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T08:15:00Z",
+        "method": "curl"
       }
     },
     {
