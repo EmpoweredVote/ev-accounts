@@ -1,6 +1,6 @@
 -- CC_0647 — Missouri State Auditor, re-elected 2026-11-03: new term from 2027-01-11.
 --
--- NOT YET APPLIED. ▶ APPLY BEFORE 2027-01-11 UTC (4pm Pacific on January 10). P1 refuses it from that day on.
+-- APPLIED TO PRODUCTION BY HAND 2026-12-30 (1 term, 1 date; read back). ⛔ Do not apply again: P2 refuses it.
 -- One seat; the holder and the winner are the same person, so no name on screen changes, today or on the day.
 --
 -- WINNER: the result recorded for the 2026-11-03 general election; "called", not certified.
