@@ -786,6 +786,31 @@
           "sha256": "ff86319d6df2443f717f2e40aae26d707dbf6471f7d2dea3c80364799e70ee71"
         }
       }
+    },
+    {
+      "id": "d13a4a87d7b39fc9fdd56ba4417d3f214b5e79797ecd5b4e74843896694fe4bc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2208&year=2018",
+      "date": "2018-02-21",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-2208-2018",
+      "act": "yea",
+      "motion": "The committees on CPC recommend that the measure be PASSED, UNAMENDED.",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "HI House, The committees on CPC recommend that the measure be PASSED, UNAMENDED., 2018-02-21: yea (tally 11–0).",
+      "subjects": [
+        "make health plans sold through associations follow all state laws"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -955,6 +980,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Bob McDermott of Hawaii state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Bob McDermott Hawaii state senate official website issues health care\": finished",
+        "9 pages listed, 4 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:27:28Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ],
   "set_aside": [

@@ -390,6 +390,28 @@
       }
     },
     {
+      "id": "3b330f3f24a9ec0d124d1ceac6bf4516ffe108ff7e4627ada52ac4b665df6db3",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26123",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-190-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 190 (2025): provide school choice through an education tax credit.",
+      "subjects": [
+        "give property owners a tax credit for private school or homeschool costs that they pay, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "c91bea5cafd2813af09a238111d47aed589a8311fc7197b90167d4249424aaec",
       "kind": "record",
       "url": "https://sdlegislature.gov/Session/Bill/26173",
@@ -563,6 +585,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Travis Ismay of South Dakota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Travis Ismay South Dakota house of representatives official website issues health care\": finished",
+        "17 pages listed, 6 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:02:53Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

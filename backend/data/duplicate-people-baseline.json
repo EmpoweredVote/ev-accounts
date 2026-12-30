@@ -1,6 +1,6 @@
 {
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
-  "_updated": "2026-12-29",
+  "_updated": "2026-12-30",
   "pairs": {
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
@@ -591,6 +591,46 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-12-29 (CA_0853). One is a state representative in Georgia; the other won Box Elder County Commission Seat A in Utah on 2026-11-03 (electionresults.utah.gov) and takes office 2027-01-04."
+    },
+    "59b781ad-22f8-46c9-b536-e19971e47fc1|ba811f6c-f2eb-5040-b588-685037fb651b": {
+      "names": "Justin Jones ~ Justin Jones",
+      "state": "ga",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0857). The people already stored under this name are a state representative in Tennessee, a commissioner in Clark County, Nevada, and a councilmember in Pasadena, California; this pair is one of them and the winner of Baldwin County Commission District 3 in Georgia on 2026-11-03 (sworn in 2026-12-21, unionrecorder.com), who takes office 2027-01-01."
+    },
+    "8b40944d-30a6-42f4-b4d0-bfa9427e36a6|ba811f6c-f2eb-5040-b588-685037fb651b": {
+      "names": "Justin Jones ~ Justin Jones",
+      "state": "ga",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0857). The people already stored under this name are a state representative in Tennessee, a commissioner in Clark County, Nevada, and a councilmember in Pasadena, California; this pair is one of them and the winner of Baldwin County Commission District 3 in Georgia on 2026-11-03 (sworn in 2026-12-21, unionrecorder.com), who takes office 2027-01-01."
+    },
+    "40bad041-2a76-48fa-a65b-2bb1763dfaeb|ba811f6c-f2eb-5040-b588-685037fb651b": {
+      "names": "Justin Jones ~ Justin Jones",
+      "state": "ga",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-30 (CA_0857). The people already stored under this name are a state representative in Tennessee, a commissioner in Clark County, Nevada, and a councilmember in Pasadena, California; this pair is one of them and the winner of Baldwin County Commission District 3 in Georgia on 2026-11-03 (sworn in 2026-12-21, unionrecorder.com), who takes office 2027-01-01."
+    },
+    "58eb7358-4138-59c6-b297-8c9fb24e5088|9f2780f0-597d-4eda-ab82-0b49f4e96829": {
+      "names": "Darrell Jackson Jr. ~ Darrell Jackson",
+      "state": "sc",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Father and son, 2026-12-30 (CA_0857). Darrell Jackson is the state senator for District 21; Darrell \"DJ\" Jackson Jr., his son, won Richland County Council District 11 on 2026-11-03 and takes office 2027-01-01 (carolinapanorama.com)."
     }
   }
 }

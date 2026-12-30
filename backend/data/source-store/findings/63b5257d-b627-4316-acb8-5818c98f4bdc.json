@@ -489,6 +489,97 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3b04ad1fe2c0c9754d4f9e838be06b544803aef77b2a0abe685bb8b22c1b8643",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25659",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1020-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1020 (2025): establish education savings accounts.",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7db485b84115325091ae85b84b9cf61423b9e79b636964929de9ea1f0a301c62",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26424",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-84-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 84 (2026): increase thresholds for the value of and eligibility for the partners in education scholarship. It passed the Senate 34 to 0.",
+      "subjects": [
+        "raise the income limit and the size of private school scholarships in the state's tax credit program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c2aa32e7fe62cba7b262ad179579778c7d1dc4fd1c07e3231d802a279404a96",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/47585.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-117-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 117 (2018): revise certain provisions regarding the partners in education tax credit program.",
+      "subjects": [
+        "change the state's tax credit program for private school scholarships, which are for families earning up to one and a half times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fd3f0b67b9770376f1f26748a1f115acf4af7eaf9166807b6cf430bef6502b1",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/47585.pdf",
+      "date": "2018-02-27",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-117-2018",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, Do Pass, 2018-02-27: yea (tally 55–9).",
+      "subjects": [
+        "change the state's tax credit program for private school scholarships, which are for families earning up to one and a half times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -628,6 +719,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Leslie J. Heinemann of South Dakota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Leslie J. Heinemann South Dakota house of representatives official website issues health care\": finished",
+        "19 pages listed, 3 opened and read, 16 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:15:53Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1090,6 +1090,31 @@
       }
     },
     {
+      "id": "1b1f4dc9a0ebdd32abd4d4b0f44d8ae2ff18a0e42bd6190392eede64fc479f99",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-07",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC House, Second Reading, 2019-08-07: nay (tally 82–32).",
+      "subjects": [
+        "set standards for health plans that groups of employers offer through associations"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "9bbcba930f50568928488edcd864bf0b5c7800e98aef4c6647c123229135d213",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2021/H450",
@@ -1319,6 +1344,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Brandon Lofton of North Carolina house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Brandon Lofton North Carolina house of representatives official website issues health care\": finished",
+        "18 pages listed, 11 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:16:57Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

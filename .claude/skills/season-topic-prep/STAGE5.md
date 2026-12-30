@@ -84,6 +84,12 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
+  **When one member sponsored a council resolution, open its official page: every co-sponsor counts too (LR5).** A search per person
+  misses most of them. Healthcare step 29 (2026-12-30): one resolution in one city placed 8 sitting members, 7 of them missed by our searches.
+  So before the search person by person, ask the council record systems for the topic's words in resolution titles, on the public data service
+  only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
+  `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
+  to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
   **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
   at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
   and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
@@ -572,6 +578,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- 🔴 **A bill that only limits a program is not support for it** (school-vouchers, 2026-12-30). Blind readers gave Wisconsin bills with a cap
+  on pupils or lower payments the answer of the program itself, and 11 opponents landed beside its supporters. Such a bill is no rung.
+  Before placing, list everyone who sponsored both a limiting bill and a repeal bill.
 - **A failed amendment can place people when the bill cannot** (gun policy, step 52, 2026-12-26). A bill on many
   subjects shows a direction only, but a roll call on an amendment to delete its topic part is a vote on that part.
   MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
@@ -954,6 +963,10 @@ Each check also records the sha256 of the exact text voters will see (`shown_tex
 edited later has no check.
 Run the check again every time you write a batch. The newest check for a finding wins, and a check made before
 the code was made never counts. Each line's `at` is an ISO timestamp with a time zone.
+🔴 A script that builds code files stamps `coded_at` with the clock, never with a typed-in time: a time later in the day made
+a passed check look older than the code, and the quote was left off the page (healthcare step 25). `checkCode` refuses a future time.
+🔴 When a saved page prints a surname only and the chamber has two members of that name, find a page of the same site that prints
+both: the one without an initial is then known (Florida, "Robinson" and "Robinson, W."). A dataset's link is not proof.
 
 **2. Dry run again; hand rows.** Run the dry run again (`research-stage5-1.csv`) so the passed checks count, and
 copy it to `research.csv`. The writer maps each blank to a V6 reason by the ruling in RULINGS.md "Mapping a blank to a

@@ -261,6 +261,26 @@
           "sha256": "ca3a52b26067570f66b20967e3d7a1ff386d63d710a9dd3ef9ece8fae524e6cd"
         }
       }
+    },
+    {
+      "id": "db3c4cdf1d848ab7d0558de2f1e9481e4cbbb18fe067f87885c5bfca866ed83e",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2022/apr/15/sarah-godlewski/godlewski-base-claim-johnsons-view-coverage-those-/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "Ron Johnson is trying to let insurance companies deny coverage to people with pre-existing conditions like cancer, depression, pregnancy, diabetes — or even COVID.",
+      "note": "Her April 1, 2022 tweet, when State Treasurer and U.S. Senate candidate, on insurers and pre-existing conditions.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

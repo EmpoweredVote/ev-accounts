@@ -394,6 +394,56 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aa39fd2c6fd69d5fc050aa59fabce8ca5020a4d86d0bb1fbac0612161d1a3c65",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/7070",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7070-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#304",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#304, 2019-04-30: yea (tally 76–39).",
+      "subjects": [
+        "change several education rules, including creating state scholarships for private school for families earning up to three times the poverty "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2eb914e09354c90088b14287ec39bd2baaa918888d163942c410280c7b46878",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/7045/ByCategory",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7045-2021",
+      "act": "yea",
+      "motion": "Third Reading RCS#192",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#192, 2021-04-21: yea (tally 79–36).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to about 3.75 times the poverty level, and put the state's scholarships for "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

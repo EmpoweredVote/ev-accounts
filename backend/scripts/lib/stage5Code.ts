@@ -74,11 +74,13 @@ export const ownOrdinance = (f: Finding): boolean =>
   f.kind === 'record' && f.local_record === true && f.act === 'yea' && /\bordinance no\. ?\S*\d/i.test(f.motion ?? '') && !/\bresolution\b/i.test(f.motion ?? '');
 
 /** Problems with one code, in plain words; an empty list means it passes. */
-export function checkCode(code: Stage5Code, pf: PersonFindings): string[] {
+export function checkCode(code: Stage5Code, pf: PersonFindings, now: Date = new Date()): string[] {
   const out: string[] = [];
   const parsed = Stage5CodeSchema.safeParse(code);
   if (!parsed.success) return parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`);
   if (pf.politician_id !== code.politician_id) out.push('the findings file is for another person');
+  // A build script with a typed-in time wrote 15:00 at 08:15; the quote check made in between then looked older than the code (healthcare step 25).
+  if (Date.parse(code.coded_at) > now.getTime() + 5 * 60_000) out.push(`coded_at ${code.coded_at} is in the future: write the real time, or a later quote check does not count`);
   // A seat voters will see never rests on an unchecked script rule: this runs at ingest, in the report and at write.
   if (code.coded_by === SCRIPT_CODER && !code.script_check) out.push(NEEDS_STANDING_CHECK);
 

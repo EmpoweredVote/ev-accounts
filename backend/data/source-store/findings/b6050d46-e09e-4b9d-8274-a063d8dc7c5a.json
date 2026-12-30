@@ -240,6 +240,31 @@
       }
     },
     {
+      "id": "5b4bb79a45424ad36110f4afafd621506942ea546d94df0794504fa47e0f9b36",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0116/",
+      "date": "2025-02-17",
+      "date_precision": "day",
+      "instrument_id": "ID-H-116-2025",
+      "act": "yea",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2025-02-17: yea (tally 68–0).",
+      "subjects": [
+        "end the state program that let insurers share the cost of covering small-business workers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "86d4ddff6e893a6a46121109ec5c9290c74674cb9a9de58126177c0dcbcb9496",
       "kind": "own-words",
       "url": "https://arbiteronline.com/?p=12577",
@@ -427,6 +452,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Monica C. Church of Idaho house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Monica C. Church Idaho house of representatives official website issues health care\": finished",
+        "18 pages listed, 14 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:31:19Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

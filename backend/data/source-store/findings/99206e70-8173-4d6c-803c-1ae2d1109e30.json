@@ -324,6 +324,31 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "efa5c0aca6ae2fa1406da46f0a2c043185e4b8665e6d447e792b90aecb83c647",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H5123",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5123-2022",
+      "act": "yea",
+      "motion": "House  Passage: further amendment, which replaces the whole bill (H. 5169), adopted - 126 YEAS to 27 NAYS",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "MA House, House  Passage: further amendment, which replaces the whole bill (H. 5169), adopted - 126 YEAS to 27 NAYS, 2022-07-29: yea (tally 126–27).",
+      "subjects": [
+        "let people with incomes up to five times the poverty line get state help with health insurance costs, for two years"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -521,6 +546,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Mark J. Cusack of Massachusetts house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Mark J. Cusack Massachusetts house of representatives official website issues health care\": finished",
+        "12 pages listed, 12 opened and read, 0 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:07:41Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

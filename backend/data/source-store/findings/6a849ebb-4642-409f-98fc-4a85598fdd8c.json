@@ -805,6 +805,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "deda1e93e74fb0d60a8d5724dab520f7514e22211b7efd6ab2e060d68f2ebf4d",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1410/details",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1410-2023",
+      "act": "nay",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "IN House, House - Third reading, 2023-02-21: nay (tally 67–28).",
+      "subjects": [
+        "make health plans that groups of employers share give public employers data on their own claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1024,6 +1049,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Renee Pack of Indiana house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Renee Pack Indiana house of representatives official website issues health care\": finished",
+        "15 pages listed, 10 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:19:41Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

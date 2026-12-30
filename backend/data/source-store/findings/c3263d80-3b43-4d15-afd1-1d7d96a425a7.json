@@ -889,6 +889,56 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c2eb914e09354c90088b14287ec39bd2baaa918888d163942c410280c7b46878",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/7045/ByCategory",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7045-2021",
+      "act": "yea",
+      "motion": "Third Reading RCS#192",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#192, 2021-04-21: yea (tally 79–36).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to about 3.75 times the poverty level, and put the state's scholarships for "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e7044b3de98e15e9bf1c26b5c3d3788c10f9e8b4fbb113e096efefa5255960c",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",
+      "date": "2023-03-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS#34",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#34, 2023-03-17: yea (tally 83–27).",
+      "subjects": [
+        "let every student in Florida who can attend public school get a state scholarship that can pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

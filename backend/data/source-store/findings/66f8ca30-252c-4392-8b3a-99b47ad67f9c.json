@@ -52,6 +52,31 @@
           "sha256": "829b1d8244a03f08674cae77ab4cc954fe963e03f50edceb78e37ce15383500d"
         }
       }
+    },
+    {
+      "id": "525aa6cd898f2bb2fea5118eb9d58afd1f773e0ee2789f1075d633502abc9145",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2550",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2550-2025",
+      "act": "yea",
+      "motion": "House FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA House, House FINAL PASSAGE, 2026-06-10: yea (tally 200–2).",
+      "subjects": [
+        "TITLE"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -242,6 +267,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Catherine I Wallen of Pennsylvania house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Catherine I Wallen Pennsylvania house of representatives official website issues health care\": finished",
+        "25 pages listed, 20 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:13:28Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1292,6 +1292,31 @@
           "sha256": "e3eb93b032e5ab3f3d891e51c0d31ce07fd47698765e133892b610cbe4a411f1"
         }
       }
+    },
+    {
+      "id": "6f937f3a0f375e223075de113ab0d07ba803ced4c6b05d632b6f45e98aa8d55f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb100",
+      "date": "2025-04-02",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-100-2025",
+      "act": "yea",
+      "motion": "Senate Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Passed, 2025-04-02: yea (tally 32–0).",
+      "subjects": [
+        "let certain long-established farm organizations offer their members health coverage that state insurance rules do not apply to, if members a"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

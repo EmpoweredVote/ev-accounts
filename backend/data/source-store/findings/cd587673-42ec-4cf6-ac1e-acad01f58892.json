@@ -1123,7 +1123,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -1148,7 +1148,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -1173,7 +1173,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -1195,8 +1195,72 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "32fe47bb270efaadc4c835edf81dcb623d0dc786d01d4e4ba80106bb9929b07a",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4407",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4407-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4407 (2025): Human services: medical services; MIcare act; create. Creates new act.",
+      "subjects": [
+        "create MIcare, a state program to cover all residents through a single payment system"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "40c9a1294360273e3e293299cba91db2b7c98df173d78a3296cd635d6af1e64d",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4893",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4893-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4893 (2023): Human services: medical services; MIcare act; create. Creates new act.",
+      "subjects": [
+        "create MIcare, a state program to cover all residents through a single payment system"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "088a3da041be47d25229360390026066e6ed233504a95283278998bd706d0c40",
+      "kind": "own-words",
+      "url": "https://www.carrierheingans.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Guarantee healthcare to all Michiganders, not tied to a job, by creating a universal, Medicare-for-all-style healthcare system",
+      "note": "Campaign site priorities page, as candidate for Michigan House",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 25",
+        "fetched_at": "2026-12-30T08:15:00Z",
+        "method": "curl"
       }
     },
     {

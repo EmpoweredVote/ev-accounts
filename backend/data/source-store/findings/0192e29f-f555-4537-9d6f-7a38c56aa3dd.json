@@ -1,6 +1,27 @@
 {
   "politician_id": "0192e29f-f555-4537-9d6f-7a38c56aa3dd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "62f03eaebaea7f6ca919e99abef350b3f162a1004644ff3de3293df591f03ff1",
+      "kind": "own-words",
+      "url": "https://www.alexfornevada.com/issues/healthcare",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I believe healthcare is a right, not a privilege. Although more of a federal issue, I support Medicare For All",
+      "note": "His campaign site healthcare page, on Medicare for All",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

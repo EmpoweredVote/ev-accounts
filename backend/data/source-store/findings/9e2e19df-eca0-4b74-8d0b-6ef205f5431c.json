@@ -568,7 +568,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -615,7 +615,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -659,7 +659,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -703,7 +703,29 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4b01430d44ebf0231ba68e6b62d5fef2da1b5a9710ceadee651f74d4599be50",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1129&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1129-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 1129 (2019): Minnesota health plan, health board, health fund, office of health quality and planning, ombudsman for patient advocacy, and auditor general for the Minnesota h",
+      "subjects": [
+        "create the Minnesota Health Plan, one public plan to cover all necessary care for all residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },

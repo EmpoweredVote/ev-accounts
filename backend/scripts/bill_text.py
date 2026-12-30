@@ -41,7 +41,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/9', 2.0   # /9: Hawaii's hand-stamped numbers and lost page tops; /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/10', 2.0   # /10: Arizona's new words; /9: Hawaii's hand-stamped numbers and lost page tops; /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -381,6 +381,17 @@ def change_runs(text):
     return [x for x in br.change_runs(text) if not re.fullmatch(r'(?i)\W*this\s+style\s+type\W*', x)]
 
 
+def az_new_words(page):
+    """Arizona sets new words in <span class=UP> (blue capitals by its style sheet), not in <u> or <ins>, so every Arizona page came
+    back with "0 added". Each such span is turned into <ins>; spans inside it are matched, so the right </span> closes it."""
+    out, last, open_ = [], 0, []
+    for m in re.finditer(r'(?i)<(/?)span\b([^>]*)>', page):
+        if not m[1]: up = bool(re.search(r'(?i)\bclass\s*=\s*["\']?UP\b', m[2])); open_.append(up); tag = '<ins>' if up else None
+        else: tag = '</ins>' if open_ and open_.pop() else None
+        if tag: out += [page[last:m.start()], tag]; last = m.end()
+    return ''.join(out) + page[last:]
+
+
 def make_text(blob, ftype, state):
     """{plain, marked, status, struck, added, note}. status is 'marks' or 'unknown'; code never says 'no-changes'."""
     note, struck, added, marked = '', 0, 0, None
@@ -400,7 +411,9 @@ def make_text(blob, ftype, state):
             else: note = 'The PDF change-mark reader failed.'
         if len(re.sub(r'\s', '', plain)) < 200: note = (note + ' The PDF holds almost no text: it may be a scan.').strip()
     elif ftype in ('html', 'xml'):
-        page = readable(blob, ftype); text = re.sub(r'\n\s*\n+', '\n\n', br.html_marked(page)); a, s = marks_reach.html_counts(page)
+        page = readable(blob, ftype)
+        if state == 'AZ': page = az_new_words(page)
+        text = re.sub(r'\n\s*\n+', '\n\n', br.html_marked(page)); a, s = marks_reach.html_counts(page)
         plain = re.sub(r'\[-.*?-\]', '', text, flags=re.S); plain = re.sub(r'\{\+(.*?)\+\}', r'\1', plain, flags=re.S)
         runs = change_runs(text); struck = sum(x.startswith('[-') for x in runs); added = len(runs) - struck
         if runs: marked = text
@@ -655,6 +668,12 @@ def ohio_order(texts):
     return [dict(t, type=f'{no}_{code}') if code != 'IN' and t.get('type') == 'Introduced' else t for no, code, t in L]
 
 
+def south_dakota_dated(texts):
+    """South Dakota lists amendments among the versions, as Introduced and without a date; every version of the bill has a date."""
+    if not texts or not all('mylrc.sdlegislature.gov/' in t['state_link'] for t in texts): return texts
+    return [t for t in texts if t.get('date')]
+
+
 THREE = re.compile(r'(?i)legis\.ga\.gov/legislation/\d+/(\d+)\.pdf$|billstatus\.ls\.state\.ms\.us/.*/[HS][A-Z]\d+(IN|CS|PS|SG)\.(?:pdf|htm)$|legislature\.ky\.gov/recorddocuments/bill/\w+/\w+/((?:orig_)?bill)\.pdf$|legislature\.ky\.gov/law/acts/.*/(\d+)\.pdf$')
 MS_STEP = {'IN': ('Introduced', 0), 'CS': ('Committee substitute', 1), 'PS': ('Passed first chamber', 2), 'SG': ('Sent to governor', 3)}
 
@@ -677,7 +696,7 @@ def file_stem(u): return re.sub(r'\.(?:pdf|html?)$', '', (u or '').rstrip('/').r
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
-    texts = ga_ms_ky_order(ohio_order(colorado_names(maine_items(by_print(texts)))))
+    texts = ga_ms_ky_order(south_dakota_dated(ohio_order(colorado_names(maine_items(by_print(texts))))))
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':

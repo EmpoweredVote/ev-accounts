@@ -989,6 +989,81 @@
       }
     },
     {
+      "id": "5b4bb79a45424ad36110f4afafd621506942ea546d94df0794504fa47e0f9b36",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0116/",
+      "date": "2025-02-17",
+      "date_precision": "day",
+      "instrument_id": "ID-H-116-2025",
+      "act": "yea",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2025-02-17: yea (tally 68–0).",
+      "subjects": [
+        "end the state program that let insurers share the cost of covering small-business workers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8eefa6ef31d5e7969f994b883a7898fdf6ea72b45558f442375616575b04ca7e",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0275/",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "ID-H-275-2019",
+      "act": "nay",
+      "motion": "Senate Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ID House, Senate Read Third Time in Full –, 2019-03-22: nay (tally 58–11).",
+      "subjects": [
+        "let insurers offer a new kind of short-term health plan that people can renew, under standards set by the state insurance director"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9414c0743bcd2feef728cc4b372b670dcc27e343008734be4148d6a8fd06adae",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0523/",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "ID-H-523-2024",
+      "act": "nay",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2024-02-28: nay (tally 55–12).",
+      "subjects": [
+        "let people use tax-free medical savings accounts to pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "773832467d37275da1ea0bf07de177a8d8ed66fa3946c1a942c4318c3890322a",
       "kind": "own-words",
       "url": "https://idahodlcc.org/democratic-legislators-unanimously-oppose-same-sex-marriage-ban",
@@ -1201,6 +1276,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has John Gannon of Idaho house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"John Gannon Idaho house of representatives official website issues health care\": finished",
+        "14 pages listed, 7 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:10:09Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

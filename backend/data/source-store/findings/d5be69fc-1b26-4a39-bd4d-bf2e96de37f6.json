@@ -1212,6 +1212,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2813fde71e1771b0d47fac1063d15509b74615ce13cf3d66c878290067c3c05d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4218&session=125&summary=B",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4218-2023",
+      "act": "yea",
+      "motion": "House Passage of Bill",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SC House, House Passage of Bill, 2024-03-06: yea (tally 101–0).",
+      "subjects": [
+        "bar health and life insurers from denying coverage based only on a person's genetic information"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1312,6 +1337,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Lee Hewitt of South Carolina house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Lee Hewitt South Carolina house of representatives official website issues health care\": finished",
+        "17 pages listed, 14 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:06:37Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -687,6 +687,94 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3b04ad1fe2c0c9754d4f9e838be06b544803aef77b2a0abe685bb8b22c1b8643",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25659",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1020-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1020 (2025): establish education savings accounts.",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3b330f3f24a9ec0d124d1ceac6bf4516ffe108ff7e4627ada52ac4b665df6db3",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26123",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-190-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 190 (2025): provide school choice through an education tax credit.",
+      "subjects": [
+        "give property owners a tax credit for private school or homeschool costs that they pay, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77453b04fc8af775cb35a364381a0603a10247ff64a54fec5470784ba9f7d2c8",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26730",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1168-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1168 (2026): provide a property tax credit for the payment of nonpublic school tuition.",
+      "subjects": [
+        "give property owners a tax credit for private school tuition that they pay, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7db485b84115325091ae85b84b9cf61423b9e79b636964929de9ea1f0a301c62",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26424",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-84-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 84 (2026): increase thresholds for the value of and eligibility for the partners in education scholarship. It passed the Senate 34 to 0.",
+      "subjects": [
+        "raise the income limit and the size of private school scholarships in the state's tax credit program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -839,6 +927,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has John Sjaarda of South Dakota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"John Sjaarda South Dakota house of representatives official website issues health care\": finished",
+        "16 pages listed, 5 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:09:57Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

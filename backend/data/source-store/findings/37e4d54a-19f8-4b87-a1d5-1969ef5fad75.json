@@ -180,6 +180,22 @@
       "found": 0,
       "at": "2026-12-28T17:20:16.119Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jim O'Connell of New Hampshire Executive Councilor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jim O'Connell New Hampshire Executive Councilor official website issues health care\": finished",
+        "11 pages listed, 7 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:12:11Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

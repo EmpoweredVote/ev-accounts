@@ -610,6 +610,31 @@
       }
     },
     {
+      "id": "2813fde71e1771b0d47fac1063d15509b74615ce13cf3d66c878290067c3c05d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4218&session=125&summary=B",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4218-2023",
+      "act": "yea",
+      "motion": "House Passage of Bill",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SC House, House Passage of Bill, 2024-03-06: yea (tally 101–0).",
+      "subjects": [
+        "bar health and life insurers from denying coverage based only on a person's genetic information"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "1a7b9f96bec91361c39028142414b66d683c71507be1abd72b078846e63b8252",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3738&session=125&summary=B",
@@ -790,6 +815,22 @@
       "found": 1,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Heather Bauer of South Carolina house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Heather Bauer South Carolina house of representatives official website issues health care\": finished",
+        "12 pages listed, 7 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:20:02Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

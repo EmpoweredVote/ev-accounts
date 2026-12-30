@@ -991,6 +991,31 @@
           "sha256": "93f6c044a03e140dd48d1380794c90bfe02890095bd2228819c8d2fbbc67df8d"
         }
       }
+    },
+    {
+      "id": "6c180747556a9efcb7c06fe2ed97feab4296d397696d397cbd4569f57c55ade2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB62",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-62-2025",
+      "act": "yea",
+      "motion": "SB 62 Menjivar Senate Third Reading By Bonta",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CA House, SB 62 Menjivar Senate Third Reading By Bonta, 2025-09-03: yea (tally 76–0).",
+      "subjects": [
+        "TITLE"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1192,6 +1217,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Maggy Krell of California state assembly said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Maggy Krell California state assembly official website issues health care\": finished",
+        "18 pages listed, 14 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:32:19Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

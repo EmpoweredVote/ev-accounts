@@ -151,6 +151,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6ab2fa40dfbd302d6219b9d6f7abc3768734c52c77875efa236d47039bad4eeb",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB368/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-368-2026",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-03-27: yea (tally 87–37).",
+      "subjects": [
+        "let people deduct from state income tax what they pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -331,6 +356,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Mike Storm of Kansas house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Mike Storm Kansas house of representatives official website issues health care\": finished",
+        "11 pages listed, 6 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:16:27Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

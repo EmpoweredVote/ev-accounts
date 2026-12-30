@@ -76,6 +76,31 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "806194041360f5d53d5d8dbfaff92bab229afd3fc2e7dd1f6ffdde8cd8cbbf4c",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/7055",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7055-2018",
+      "act": "yea",
+      "motion": "Third Reading RCS#13",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#13, 2018-03-05: yea (tally 20–17).",
+      "subjects": [
+        "change many education rules, including giving students who were bullied or attacked at school a scholarship for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -180,6 +205,21 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"René Garcia Miami-Dade County Florida commissioner candidate questionnaire health care insurance\": finished",
+        "14 pages listed, 8 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:37:44Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }
