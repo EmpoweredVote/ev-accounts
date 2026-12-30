@@ -2299,6 +2299,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5509980177d9c016a1f6c6e7fd97d90abeed0f7efa4cc16bfb502e815e75c2ed",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/law/Journals/2009/SJ_09_058.htm",
+      "date": "2009-03-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5688-2009",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WA Senate, Final passage, 2009-03-10: yea (tally 30–18).",
+      "subjects": [
+        "a bill to treat registered domestic partners in Washington, including same-sex couples, the same as married spouses under state law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

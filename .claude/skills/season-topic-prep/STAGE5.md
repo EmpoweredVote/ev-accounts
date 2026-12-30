@@ -191,6 +191,11 @@ npm run topic:stage5-prefill --prefix backend -- --topic <key> --research <abs t
 npm run topic:stage5-prefill --prefix backend -- --topic <key> --research <abs topic folder> --subjects <abs>/stage5/subjects.json --from-table
 ```
 
+🔴 **Federal bills: compare the sponsors with congress.gov before you place anyone.** Our cosponsor table holds only part of the
+cosponsors of many House bills. On same-sex-marriage (2026-12-29) 1,865 were missing, and 126 people had no record or another answer
+because of it. Run `python3 scripts/stage5/federal_cosponsors.py --bills … --acts … --people … --cache … --out …`, add what it finds, and
+run it again until it prints 0. List every version of a bill, one per Congress: six marriage amendments were not in the bill list.
+
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds
 only what is new.
@@ -1203,6 +1208,11 @@ govinfo copy (`govinfo.gov/content/pkg/FR-<date>/html/<doc>.htm`), which prints 
 The gate also reads a presidential order (`Executive Order 14008`), an offshore leasing docket (`BOEM-2025-0483`) and `89 Fed. Reg. 38712`: name
 the one the paper prints. A letter that prints no number, law or docket is written as `statement` and waits with the own-words seats, even when the
 code counts it as an act. Do not name another act only to pass. (fossil-fuels step 30, 2026-12-27)
+Cases heard together share one heading ("Nos. 14-556, 14-562 In the Supreme Court"): write one of them as "No. 14-556, U.S. Supreme Court" and cite the
+heading. The number of an appeals court is not read, so such a brief is `statement`.
+**A signed PDF: take every passage from the text the verifier reads** (`extractPdfText` in `src/lib/pdfText.ts`), and put that text in `<batch>/pages/<sha1 of the
+address>.txt` before step 4. `pdftotext` reads a list of signers in another order, so the names around a signer differ and 58 of 63 signers came back
+`verified=0`. Cite three passages: the case number, what the paper asks, and the signer's name in the list. (same-sex-marriage step 39, 2026-12-30)
 
 **List every office a person held before you call a record complete.** Votes and sponsorships are found by script; the acts of a cabinet secretary, an agency
 head or a mayor are not. A former Interior Secretary was first coded on House votes alone, and a public land order they signed was found only because a
@@ -1286,6 +1296,10 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
 write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
+🔴 Before the write, read the `RE-RESEARCH` count of `verify-dry-run.txt`: it must be 0, or each row on it must have a reason. The write
+check passes with such rows, and once the others are approved the check set cannot approve them (Kansas, 2026-12-30: 6 of 29). When the
+cause is a sponsor list whose saved words do not match the page as the checker reads it (`span_too_short`), save the list as a `sponsor` record in
+`official-records.json` and run again from step 7.
 A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
 After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
 closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
@@ -1676,7 +1690,8 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
    A batch whose people have no vote on file cannot pass the automatic write check (it needs two roll calls compared). Leave them
    waiting and say so; do not add a person with votes only to pass it. Healthcare has Chris's yes for batches that rest on
-   signatures alone (`process.healthcare-signatures-only`): list the batch there after every signature was found on the official bill.
+   signatures alone (`process.healthcare-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
+   (`process.same-sex-marriage-sponsor-lists`): list the batch there after every signature was found on the official bill.
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
    that bars bots (California's bill pages), put the official text in `<batch>/pages/<sha1 of the address>.txt` before `run_recipe.py`
    starts; the text comes from the Legislature's bulk file. Fossil-fuels step 49 fetched one such page by mistake.

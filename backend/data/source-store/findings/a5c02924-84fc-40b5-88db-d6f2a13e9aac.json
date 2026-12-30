@@ -1232,6 +1232,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cea8af391d715e43a2ee588e193c4efba7f2d005db6581afc7192ea7e57eb0f6",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0031&session=121&summary=B",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "SC-SB-31-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 31 (2016): Amendment to the U.S. Constitution",
+      "subjects": [
+        "a request for a national convention to add to the U.S. Constitution that marriage is only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

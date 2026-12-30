@@ -39,7 +39,8 @@ batch-write
                       `uncompared_ruling`, says in `not_compared` what was not compared, and gives the true counts.
                       process.healthcare-signatures-only does the same for the healthcare batches it lists, and asks
                       more: the batch rests on signatures alone, and each one was found on the official bill
-                      (signatures_problem).
+                      (signatures_problem). process.same-sex-marriage-sponsor-lists does it for the same-sex-marriage
+                      batches it lists; those may cite votes too, and each cited vote must have been compared.
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -117,6 +118,8 @@ UNCOMPARED = 'process.library-books-uncompared-votes'
 UNCOMPARED_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{UNCOMPARED}.md')
 SIGNATURES = 'process.healthcare-signatures-only'
 SIGNATURES_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES}.md')
+SPONSOR_LISTS = 'process.same-sex-marriage-sponsor-lists'
+SPONSOR_LISTS_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SPONSOR_LISTS}.md')
 SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
@@ -261,12 +264,14 @@ def recipe_ok(b):
     return bad
 
 
-def signatures_problem(b, d):
-    """'' when the batch rests on signatures alone and every one was found on the official bill; else what is wrong.
-    Chris Andrews's yes of 2026-12-29 covers no other batch: one signature not found, or one cited vote or statement, fails."""
-    c = json.loads(read(b, 'recipe.json'))
-    if c.get('topic') != 'healthcare': return f'{SIGNATURES} covers healthcare only, not {c.get("topic")}'
-    if d.get('roll_calls_compared') != 0 or d.get('member_votes_compared') != 0: return f'{SIGNATURES} covers a batch without votes only: this one has votes, so compare two roll calls'
+def signatures_problem(b, d, rid):
+    """'' when every signature the batch cites was found on the official bill and nothing else is uncompared; else what
+    is wrong. Healthcare (2026-12-29): signatures alone, one cited vote fails. Same-sex marriage (2026-12-30): cited
+    votes may stand beside them when each was compared. One signature not found, or one cited statement, fails both."""
+    c = json.loads(read(b, 'recipe.json')); topic = {SIGNATURES: 'healthcare', SPONSOR_LISTS: 'same-sex-marriage'}[rid]
+    if c.get('topic') != topic: return f'{rid} covers {topic} only, not {c.get("topic")}'
+    votes = d['member_votes_compared']
+    if rid == SIGNATURES and (d.get('roll_calls_compared') != 0 or votes != 0): return f'{SIGNATURES} covers a batch without votes only: this one has votes, so compare two roll calls'
     miss = d.get('cosponsor_names_not_found')
     if not isinstance(miss, list): return 'desk-check.json: `cosponsor_names_not_found` must be a list (empty when every signature was found)'
     if miss: return f'{len(miss)} signature(s) not found on the official bill, hold those people: ' + '; '.join(str(x)[:80] for x in miss[:3])
@@ -279,7 +284,8 @@ def signatures_problem(b, d):
         k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
         if k.get('outcome') == 'seated' and not ids: return f'{pid} has a position that cites no act'
         cited += len(ids)
-    if cited != n: return f'the results cite {cited} act(s), but {n} signature(s) were compared: the batch must rest on compared signatures alone'
+    if rid == SIGNATURES and cited != n: return f'the results cite {cited} act(s), but {n} signature(s) were compared: the batch must rest on compared signatures alone'
+    if cited != n + votes: return f'the results cite {cited} act(s), but {n} signature(s) and {votes} vote(s) were compared: every cited act must be compared'
     return ''
 
 
@@ -287,8 +293,8 @@ def uncompared_allowed(b, d):
     """(True, why) when a ruling lets this one batch be written with fewer than two roll calls compared. The ruling file
     lists the batches as `<topic>/<batch folder>`; no other batch passes, whatever its desk-check.json says."""
     rid = d.get('uncompared_ruling')
-    path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING}.get(rid) if isinstance(rid, str) else None
-    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r} or {SIGNATURES!r}'
+    path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r} or {SPONSOR_LISTS!r}'
     p = watch(path)
     if not os.path.exists(p): return False, f'{rid} is missing'
     t = open(p, encoding='utf-8').read()
@@ -299,8 +305,8 @@ def uncompared_allowed(b, d):
     if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
     for k in ('roll_calls_compared', 'member_votes_compared'):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
-    if rid == SIGNATURES:
-        bad = signatures_problem(b, d)
+    if rid in (SIGNATURES, SPONSOR_LISTS):
+        bad = signatures_problem(b, d, rid)
         if bad: return False, bad
     return True, f'{rid} lists {name}'
 

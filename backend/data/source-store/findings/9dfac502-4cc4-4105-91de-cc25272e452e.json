@@ -3609,6 +3609,28 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "41cb3b0324d3cb56f78d145157542c24334731aed3557e7fd90c7f5fbf228e79",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0892&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-892-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 892 (2017): Marriage - As introduced, enacts the \"Tennessee Natural Marriage Defense Act,\" which states the policy of Tennessee to defend natural marriage between one man a",
+      "subjects": [
+        "a bill to defend the Tennessee rule that only marriage between one man and one woman is recognized, regardless of any court decision"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

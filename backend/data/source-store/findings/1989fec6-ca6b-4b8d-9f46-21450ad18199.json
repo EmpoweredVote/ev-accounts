@@ -549,6 +549,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "d62d482fc521517ee895b636f543b4deb56316a0ab3cd620c1a7b1d469892ef6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=SB108",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-SB-108-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 108 (2023): An Act relating to and prohibiting discrimination based on sexual orientation or gender identity or expression.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1be7b547347a2e4aff4fab48211da5789b2d4da5439ccc9cafe277b1a82d9f89",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HB184#tab5_4",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-184-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 184 (2017): An Act adding to the powers and duties of the State Commission for Human Rights; and relating to and prohibiting discrimination based on sexual orientation or g",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

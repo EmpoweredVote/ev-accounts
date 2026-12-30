@@ -2337,6 +2337,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "17b97b5267191a064ffea62e2cdc1a71e7546636288a30801b12e0198625144d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2884&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2884-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2884 (2024): PROPOSING AN AMENDMENT TO ARTICLE 1, SECTION 23, OF THE HAWAII CONSTITUTION RELATING TO MARRIAGE.",
+      "subjects": [
+        "a proposed amendment to replace the power to limit marriage to opposite-sex couples in the Hawaii constitution with a right to marry regardl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2f41acb08359a6f3e6236961a22b0d3c9b6c8be0673da08db3e7fc1d91f79686",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=897&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-897-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 897 (2023): PROPOSING AN AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROVIDE INDIVIDUALS WITH THE RIGHT TO MARRY ANY HUMAN BEING AND FOR THAT RIGHT NOT TO BE AB",
+      "subjects": [
+        "a proposed amendment to add to the Hawaii constitution a right to marry any human being"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

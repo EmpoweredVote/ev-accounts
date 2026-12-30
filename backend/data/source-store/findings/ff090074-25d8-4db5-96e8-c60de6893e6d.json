@@ -422,6 +422,75 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "009eca0ecfa89a38cea88cdfbd18eea3a96f08aeaed5da0029f7db5d1b18af61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5-2021",
+      "act": "yea",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US House, On passage, 2021-02-25: yea (tally 224-206).",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0566e6a8b0723b6ac5d2d2dd7a650377b8bcf1c5c9e8fc506eaada27938e6b06",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5",
+      "date": "2021-02-18",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 5 (2021): Equality Act",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1578e2cce1dc670b99c6729019edb65b243e7e83d1a38816a7eeb83364176e4a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 5 (2019): Equality Act",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1567,6 +1567,56 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b6133b27db0ceaaf973e463d4e2f751b20464d96250cde0662057e65d867fdd5",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/House/2013/HJournal_Final_2SS_11-08-13_Day10_p91_.pdf",
+      "date": "2013-11-08",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "HI House, Third Reading, 2013-11-08: yea (tally 30–19).",
+      "subjects": [
+        "a bill to open marriage to same-sex couples in Hawaii law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aaf02ed189d9769c2fa3447e9c05f491631682f00ad19c2a964d51c11b59f556",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/House/2013/HJournal_Final_2SS_11-06-13_Day08_p24_.pdf",
+      "date": "2013-11-06",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "HI House, Second Reading, 2013-11-06: yea (tally 30–18).",
+      "subjects": [
+        "a bill to open marriage to same-sex couples in Hawaii law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

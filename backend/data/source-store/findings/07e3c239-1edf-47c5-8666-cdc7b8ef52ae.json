@@ -1149,6 +1149,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b30d963eeb5eb63c82b286cdbe6a9fa13dc565dae43085b48accdd971e7be3f7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/journals/2005/A862",
+      "date": "2006-02-28",
+      "date_precision": "day",
+      "instrument_id": "WI-SJR-53-2005",
+      "act": "yea",
+      "motion": "Read a third time and concurred in",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WI House, Read a third time and concurred in, 2006-02-28: yea (tally 62–31).",
+      "subjects": [
+        "an amendment to the Wisconsin constitution to recognize only marriage between one man and one woman and to bar any similar legal status, suc"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

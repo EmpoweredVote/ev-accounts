@@ -2352,6 +2352,31 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "b2cab1dda092e89779f0fb029928504edfc9b449757340642abf6ffcd829cb79",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/law/Journals/2012/SJ_12_024.htm",
+      "date": "2012-02-01",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6239-2012",
+      "act": "yea",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WA Senate, Final passage, 2012-02-01: yea (tally 28–21).",
+      "subjects": [
+        "a bill to open civil marriage in Washington to same-sex couples, while no church has to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

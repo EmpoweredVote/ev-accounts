@@ -1,0 +1,86 @@
+{
+  "id": "OR-HB-2007-2007",
+  "scope": "state:or",
+  "title": "HB 2007 (2007): Bill to give same-sex couples in Oregon legal recognition through domestic partnerships",
+  "urls": [
+    "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureVotes?$filter=SessionKey%20eq%20'2007R1'%20and%20MeasureNumber%20eq%202007"
+  ],
+  "version": "as-filed",
+  "operative_text": "Relating to same-sex relationships; creating new provisions",
+  "sponsors": [],
+  "single_subject": [],
+  "votes": [
+    {
+      "date": "2007-04-17",
+      "body": "OR House",
+      "motion": "Third reading passed",
+      "kind": "roll-call",
+      "yes": 34,
+      "no": 26,
+      "note": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureVotes?$filter=SessionKey%20eq%20'2007R1'%20and%20MeasureNumber%20eq%202007; members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Fred Girod",
+          "politician_id": "6b107b84-afbe-4141-8951-bafb65543dda",
+          "vote": "nay"
+        },
+        {
+          "name": "Gregory Smith",
+          "politician_id": "81cda574-d820-4ac3-b7fe-0ac3d2638c28",
+          "vote": "nay"
+        },
+        {
+          "name": "Kim Thatcher",
+          "politician_id": "b548a0f7-5086-4124-a510-49ef8f60f515",
+          "vote": "nay"
+        },
+        {
+          "name": "Nancy Nathanson",
+          "politician_id": "ca404c61-11af-43d9-9563-07dde3f7b8e7",
+          "vote": "yea"
+        },
+        {
+          "name": "Suzanne Bonamici",
+          "politician_id": "6ffb9093-7489-4197-aebc-67065c239fc3",
+          "vote": "yea"
+        },
+        {
+          "name": "Tina Kotek",
+          "politician_id": "66c3bd97-94d1-4287-b1b8-86605a38cb97",
+          "vote": "yea"
+        },
+        {
+          "name": "Tobias Read",
+          "politician_id": "94105ea6-e6f7-4629-b30c-a8fe713e1cad",
+          "vote": "yea"
+        }
+      ]
+    },
+    {
+      "date": "2007-05-02",
+      "body": "OR Senate",
+      "motion": "Third reading passed",
+      "kind": "roll-call",
+      "yes": 21,
+      "no": 9,
+      "note": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureVotes?$filter=SessionKey%20eq%20'2007R1'%20and%20MeasureNumber%20eq%202007; members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Bruce Starr",
+          "politician_id": "0c228d44-a876-4371-bdfd-13fdfd8ea9b6",
+          "vote": "nay"
+        },
+        {
+          "name": "Floyd Prozanski",
+          "politician_id": "b6f5cd9e-a9d2-44ff-9027-0d931765f378",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+    "fetched_at": "2026-12-30T08:00:00Z",
+    "method": "api"
+  }
+}

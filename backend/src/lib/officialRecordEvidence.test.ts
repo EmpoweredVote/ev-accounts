@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import fixture from './__fixtures__/officialRecords.json' with { type: 'json' };
-import { formatOfficialLine, formatSignedLine, isOfficialHost, printsSignature, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
+import { formatOfficialLine, formatSignedLine, isOfficialHost, printsDate, printsSignature, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
   type OfficialMember, type OfficialRecord, type OfficialRecordsFile, type OfficialSide } from './officialRecordEvidence.js';
 import { verifyEvidence } from './researchVerifier.js';
 
@@ -241,6 +241,13 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(printsSignature(HB374.replace('Governor Signed', 'Governor Vetoed'), '2022-03-24')).toBe(false);
     expect(printsSignature(HB374.replace('Governor Signed', 'Lieutenant Governor Signed'), '2022-03-24')).toBe(false);
   });
+  it("reads Colorado's history row: the day, the location Governor, then Governor Signed", () => {
+    const SB14 = 'Bill history (14) Date Location Action 04/07/2025 Governor Governor Signed 03/28/2025 Governor Sent to the Governor 03/28/2025 House Signed by the Speaker of the House';
+    expect(printsSignature(SB14, '2025-04-07')).toBe(true);
+    expect(printsSignature(SB14, '2025-03-28')).toBe(false);
+    expect(printsSignature(SB14.replace('Governor Signed', 'Governor Vetoed'), '2025-04-07')).toBe(false);
+    expect(printsSignature(SB14.replace('Governor Governor Signed', 'Lieutenant Governor Governor Signed'), '2025-04-07')).toBe(false);
+  });
   it.each([
     ['a governor of another state', { terms: [{ state: 'TX', start: '2019-01-07', end: null }] }, 'governor-then'],
     ['someone who took office later', { terms: [{ state: 'ID', start: '2024-03-28', end: null }] }, 'governor-then'],
@@ -270,4 +277,12 @@ describe('a state printed beside a name (House Clerk roll calls)', () => {
     expect(membersFor('Davis (IL)', [m('Danny', 'Davis', '7')])).toEqual([]);
   });
   it('leaves a bare surname meaning every member of that name', () => expect(membersFor('Davis', house)).toHaveLength(3));
+});
+
+describe('printsDate', () => {
+  it('reads the date the House Clerk prints on an old roll call, 12-Jul-1996', () => {
+    expect(printsDate('<action-date>12-Jul-1996</action-date>', '1996-07-12')).toBe(true);
+    expect(printsDate('<action-date>12-Jul-1996</action-date>', '1996-07-02')).toBe(false);
+    expect(printsDate('<action-date>12-Jun-1996</action-date>', '1996-07-12')).toBe(false);
+  });
 });

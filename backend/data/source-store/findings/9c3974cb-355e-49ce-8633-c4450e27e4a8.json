@@ -1579,6 +1579,100 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9575886d0ad723b388005efe66fab1fcfa0407481a6adabe87a2a370ca24eee8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-concurrent-resolution/25",
+      "date": "2011-03-08",
+      "date_precision": "day",
+      "instrument_id": "US-HCONRES-25-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Con.Res. 25 (2011): Expressing the sense of Congress with respect to the Obama administration's discontinuing to defend the Defense of Marriage Act.",
+      "subjects": [
+        "a resolution to criticize the Obama administration for no longer defending in court the federal law that defined marriage as one man and one"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c9d9a6e3279ef00ae01974e56673d6db89022e0245e87cd9c95e5d1daf029b5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5331",
+      "date": "2019-12-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5331-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 5331 (2019): Fairness for All Act",
+      "subjects": [
+        "a bill to ban discrimination based on sexual orientation or gender identity, for example in jobs and housing, with exceptions for religious "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0054ab6c5463da7860e8d0c954e7fa7be8192522b0c4749a45d0ee78410c7f60",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll378.xml",
+      "date": "2006-07-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-88-2006",
+      "act": "yea",
+      "motion": "On Passage: Proposing an amendment to the Constitution of the United States relating to marriage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US House, On Passage: Proposing an amendment to the Constitution of the United States relating to marriage, 2006-07-18: yea (tally 236-187).",
+      "subjects": [
+        "a proposed amendment to the U.S. Constitution to define marriage as only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25a2befd170ebb86617b0b113368292c9bd20fa2ac7d0fb0ecdd431423430576",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2004/roll484.xml",
+      "date": "2004-09-30",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-106-2004",
+      "act": "yea",
+      "motion": "On Passage: Proposing an amendment to the Constitution of the United States relating to marriage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US House, On Passage: Proposing an amendment to the Constitution of the United States relating to marriage, 2004-09-30: yea (tally 227-186).",
+      "subjects": [
+        "a proposed amendment to the U.S. Constitution to define marriage as only the union of a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -230,6 +230,11 @@ describe('NAMES_INSTRUMENT — what it must keep refusing', () => {
     expect(NAMES_INSTRUMENT.test('the AJR passed')).toBe(false);
     expect(NAMES_INSTRUMENT.test('ajr 10')).toBe(false);
   });
+
+  it('sees a California constitutional amendment (twentieth widening, 2026-12-30, same-sex-marriage step 36)', () => {
+    for (const x of ['was a sponsor of ACA 5 (2023), an amendment', 'ACA5', 'SCA 1 (2023)']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
+    for (const x of ['the ACA was repealed', 'ACA 2010', 'aca 5', 'SCA rules']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
+  });
 });
 
 describe('INSTRUMENT_SRC', () => {

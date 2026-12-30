@@ -1190,6 +1190,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d77466b1f4d7ecebd96a7ba2f0c6c888113d0528edfd55dc2e6b5e273e63e1e0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB1685",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1685-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1685 (2023): Relating to certain statutory changes to reflect and address same-sex marriages.",
+      "subjects": [
+        "a bill to rewrite Texas marriage laws to cover same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae05c7b7c2221bc5041451f6bcab03757d9489dc6346f345fcd2ff0973551d3a",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=83R&Bill=HB1300",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1300-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1300 (2013): Relating to authorizing a marriage between two persons of the same sex in this state and repealing the statutory prohibition against the recognition of a civil ",
+      "subjects": [
+        "a bill to let same-sex couples marry in Texas and to end the ban on recognizing their civil unions from other states"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
