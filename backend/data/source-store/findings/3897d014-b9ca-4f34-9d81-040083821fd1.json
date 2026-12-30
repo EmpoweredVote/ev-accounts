@@ -186,10 +186,10 @@
       "id": "fb0dd3478ee2059174dbb7399e47d3b27199a2bb07f4d0d1ed132fcc78da3c05",
       "kind": "own-words",
       "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=178",
-      "date": "undated",
-      "date_precision": "unknown",
+      "date": "2026",
+      "date_precision": "year",
       "passage": "SB 1327 - Nicola, Joe Creates provisions relating to cost-sharing under health benefit plans",
-      "note": "ACT: sponsor of Senate bill on cost-sharing and out-of-pocket maximums in health plans, 2026 session",
+      "note": "ACT: sponsor of Senate Bill 1327, Missouri Senate",
       "subjects": [
         "health insurance"
       ],
@@ -198,7 +198,47 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
-        "fetched_at": "2026-12-30T16:20:45Z",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "082bba21b6dd6fe116c2214f30b19f6d8c805db6b931177d9da32f5e4d7b1e22",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=178",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This act provides that when calculating an enrollee's overall contribution to an out-of-pocket max or any cost-sharing requirement under a health benefit plan",
+      "note": "ACT: summary of Senate Bill 1327",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "899de25574466f506aed8378ba22f0a3ed399850a38a450b12a8a57ae4420424",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=178",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "any amounts paid by the enrollee or paid on behalf of the enrollee for any medication for which a generic substitute is not available",
+      "note": "ACT: the same summary: what the plan must count. An out-of-pocket max is the most a patient pays in a year",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
         "method": "curl"
       }
     }
