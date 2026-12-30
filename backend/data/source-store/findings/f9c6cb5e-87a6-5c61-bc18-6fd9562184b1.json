@@ -1,6 +1,27 @@
 {
   "politician_id": "f9c6cb5e-87a6-5c61-bc18-6fd9562184b1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f04f3a8f82ed993c49492ae9983e6629de8a1c4af887fd07b18ecad544aa1d3f",
+      "kind": "own-words",
+      "url": "https://foxforfl.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Florida must move to expand Medicaid",
+      "note": "Own campaign site, page on priorities",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

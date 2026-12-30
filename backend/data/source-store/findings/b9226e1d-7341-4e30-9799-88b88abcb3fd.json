@@ -595,6 +595,26 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "574e224cae8f509543069a644ee8afa21adc308b2e799a2dea4c24627baa17bf",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Senators/member?id=31",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "advocates passionately for increased funding for educational opportunities and universal health care for all",
+      "note": "Own page on the state senate's website",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -233,6 +233,46 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1a5ec1e4478e0dd8f8a3bb0c09ca6133ad284217549481a6b04ec3d59466a3e9",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=1288",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Senator Angela Walton Mosley Discusses 2024 Legislative Session Priorit",
+      "note": "ACT: heading of the news release about the bills this person filed",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "00384b01fdee25b805448e9530209c1b0aaa7f7c5f5d047bb7ea75b1bb9b5fc7",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=1288",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "prohibits all health benefit plan from imposing cost-sharing for treatment of advanced stage cancer",
+      "note": "ACT: Senate Bill 1102 in the same news release",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T20:43:24Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
