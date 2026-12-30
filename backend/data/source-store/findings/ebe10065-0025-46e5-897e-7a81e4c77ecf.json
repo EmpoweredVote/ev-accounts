@@ -2188,6 +2188,28 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "47aa36bd3667406abc92ec73e14f9135b9bd4ed7b85c21c62eff80646e28cfcb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/133",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "US-SRES-133-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.Res. 133 (2025): A resolution expressing support for the local public K-12 schools of the United States and condemning any actions that would defund public education or weaken o",
+      "subjects": [
+        "state support for public schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

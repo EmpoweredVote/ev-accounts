@@ -97,7 +97,9 @@ export function verifyRollCallLine(line: string, url: string, xml: string, lastN
     // "Franklin, C. Scott": a leading initial before the name the member goes by. That name must be the politician's
     // first name, whole; the surname, the state and the vote were already matched above.
     const known = /^\p{L}\.? (\p{L}{2,})$/u.exec(given)?.[1];
-    if (!first || !(first === given || first === known || (given.length === 1 && first.startsWith(given)))) return { verdict: 'name_not_present' };
+    // "Boyle, Brendan F.": the first name whole, then a middle initial (the final period is already off).
+    const plain = /^(\p{L}{2,}) \p{L}$/u.exec(given)?.[1];
+    if (!first || !(first === given || first === known || first === plain || (given.length === 1 && first.startsWith(given)))) return { verdict: 'name_not_present' };
   }
   return { verdict: 'verified', matchOffset: 0 };
 }

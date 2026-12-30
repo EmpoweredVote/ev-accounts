@@ -1435,6 +1435,50 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "81bddd6adcd6a20747fcbfb5ba46969d238a2bac03d2f389f6d64db886fb7e37",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/976",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-976-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 976 (2023): TCJA Permanency Act",
+      "subjects": [
+        "make parts of the 2017 tax law permanent, and let college savings accounts pay for more school costs, including private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e33fd2bd1878ea9591604a422134dca3559aa0e7440cc8fd29ffc70b1ce34502",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1733",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1733-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1733 (2023): Kids in Classes Act",
+      "subjects": [
+        "make states give some federal school money to parents, including for private school tuition, when in-person classes are not available"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

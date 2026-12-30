@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-590-2007",
+  "scope": "federal",
+  "title": "H.R. 590 (110th Congress): Student Financial Readiness Act of 2007",
+  "urls": [
+    "https://www.congress.gov/bill/110th-congress/house-bill/590",
+    "https://www.govinfo.gov/content/pkg/BILLS-110hr590ih/xml/BILLS-110hr590ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "[text summary] Official summary:  Student Financial Readiness Act of 2007 - Amends the Internal Revenue Code to: (1) increase from $2,000 to $5,000 the annual contribution limit to Coverdell education savings accounts; (2) adjust such contribution limit for inflation after 2007; and (3) prohibit contributions by individuals whose modified adjusted gross income exceeds $150,000 ($300,000 for married couples filing joint tax returns).",
+  "sponsors": [
+    {
+      "name": "Henry Cuellar",
+      "politician_id": "b28df80b-5302-4016-9274-8f8320b5b9a9",
+      "role": "co",
+      "version": "cosponsor 2007-03-01"
+    },
+    {
+      "name": "Michael McCaul",
+      "politician_id": "1139cf4b-c7be-464f-b343-69c4b0f8ace6",
+      "role": "co",
+      "version": "cosponsor 2007-02-05"
+    },
+    {
+      "name": "Tim Walberg",
+      "politician_id": "30c32663-db0f-4ada-b85f-eaeed3766511",
+      "role": "co",
+      "version": "cosponsor 2007-02-28"
+    }
+  ],
+  "single_subject": [],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) and official text or official summary, school-vouchers Stage 5 steps 2 to 22; operative_text holds the parts the readers saw, not the whole bill",
+    "fetched_at": "2026-12-30T12:00:00Z",
+    "method": "api"
+  }
+}

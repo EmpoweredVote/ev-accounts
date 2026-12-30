@@ -1434,6 +1434,28 @@
           "sha256": "eeef77d2e7f81908abc2ab3abac305d6a00527ea723e78b7cff088cbec96085b"
         }
       }
+    },
+    {
+      "id": "c654d2f5bb7629c94ed0a2d14476700ede4f8c93c96290f4a6d7bd67faa2ae24",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4297",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "instrument_id": "US-S-4297-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 4297 (2026): Keep Public Funds in Public Schools Act",
+      "subjects": [
+        "end the federal tax credit for donations to groups that pay school scholarships, including for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

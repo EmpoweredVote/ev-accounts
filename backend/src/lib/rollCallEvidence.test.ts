@@ -60,6 +60,13 @@ describe('rollCallEvidence', () => {
     expect(verifyRollCallLine(l, URL, xml, 'Franklin', 'Scottie Franklin').verdict).toBe('name_not_present');
     expect(verifyRollCallLine(l.replace('Aye', 'No'), URL, xml, 'Franklin', 'Scott Franklin').verdict).toBe('snippet_not_found');
   });
+  it('matches a roll name with the first name and a middle initial', () => {
+    const xml = XML.replace('</vote-data>', '<recorded-vote> <legislator name-id="B001296" sort-field="Boyle, Brendan F." unaccented-name="Boyle, Brendan F." party="D" state="PA" role="legislator">Boyle, Brendan F.</legislator> <vote>No</vote> </recorded-vote> </vote-data>');
+    const l = 'House roll call 345 (2024), H R 8281, On Passage: Boyle, Brendan F. (PA) voted No.';
+    expect(verifyRollCallLine(l, URL, xml, 'Boyle', 'Brendan F. Boyle').verdict).toBe('verified');
+    expect(verifyRollCallLine(l, URL, xml, 'Boyle', 'Brenda Boyle').verdict).toBe('name_not_present');
+    expect(verifyRollCallLine(l.replace('No.', 'Aye.'), URL, xml, 'Boyle', 'Brendan F. Boyle').verdict).toBe('snippet_not_found');
+  });
   it('matches a two-word surname the clerk prints whole', () => {
     const xml = XML.replace('</vote-data>', '<recorded-vote> <legislator name-id="L000273" sort-field="Leger Fernandez" unaccented-name="Leger Fernandez" party="D" state="NM" role="legislator">Leger Fernandez</legislator> <vote>No</vote> </recorded-vote> </vote-data>');
     const v = 'House roll call 345 (2024), H R 8281, On Passage: Leger Fernandez (NM) voted No.';

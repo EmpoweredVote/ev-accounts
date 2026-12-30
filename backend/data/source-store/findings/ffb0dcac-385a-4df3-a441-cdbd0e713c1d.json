@@ -332,6 +332,28 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d11eaf1b401d6d1c538f1fdda54e73215b5442faf59749dbe618c5c61307dec4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/senate-bill/4",
+      "date": "2003-03-07",
+      "date_precision": "day",
+      "instrument_id": "US-S-4-2003",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 4 (2003): Opportunity for Every Child Act of 2003",
+      "subjects": [
+        "give low-income students in low-performing public schools help to attend private school, and start such a program in Washington, D.C."
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 22 (govinfo BILLSTATUS bulk, our votes table compared with the House Clerk and the Senate), by bioguide id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
