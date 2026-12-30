@@ -161,6 +161,7 @@ from _barred import bars_claude, is_barred  # a site that bars our tools: never 
 from _iga import is_iga, iga_text  # iga.in.gov through the official API, never the browser UA
 from _congress import is_congress, congress_text  # congress.gov through api.congress.gov, never the browser UA
 from _ballotpedia import ballotpedia_non_survey  # survey answers only (ruling 2026-11-02)
+from _own_site import is_own_site  # the person's own site, also when cited from archive.org
 from _archive import live_failed, archive_text  # archive.org when the live page is refused, as the verifier
 def window(t, i, j, n=30):
     w = t.split(' '); pos = len(t[:i].split(' ')) - 1; end = len(t[:j].split(' '))
@@ -342,8 +343,7 @@ for r in out:
     for k in cols:
         u = r.get(k) or ''
         if k.startswith('source_url') and u:
-            host = u.split('/')[2].lower()
-            if len(sur) >= 4 and sur in host.replace('-', '') and 'ballotpedia' not in host: own.append({'url': u, 'source_kind': 'own-site'})
+            if is_own_site(u, sur, r['full_name']): own.append({'url': u, 'source_kind': 'own-site'})
 json.dump({'sources': own}, open(f'{B}/sources.json', 'w'), indent=1)
 print('own-site urls', len(own))
 if menus:

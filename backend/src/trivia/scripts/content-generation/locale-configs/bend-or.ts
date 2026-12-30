@@ -58,16 +58,16 @@ import type { LocaleConfig } from './bloomington-in.js';
  * practical ceiling without inventing officials; do not pad it.
  *
  * CURRENT OFFICEHOLDERS:
- * - Mayor (Seat 7): Melanie Kebler — elected 2022, term ends January 2027
- * - Councilor, Seat 5: Ariel Méndez — term ends January 2027
- * - Councilor, Seat 6: Mike Riley — term ends January 2027
+ * - Mayor (Seat 7): Melanie Kebler — elected 2022, reelected 2026, term ends January 2031
+ * - Councilor, Seat 5: Ariel Méndez — reelected 2026, term ends January 2031
+ * - Councilor, Seat 6: Elana Reinholtz — elected 2026, takes over from Mike Riley in January 2027
  * - Councilors (Seats 1–4, terms end January 2029): Megan Perkins, Megan Norris,
  *   Gina Franzosa, Steve Platt
- * - City Manager: Eric King (appointed 2008)
- * - Bend–La Pine Schools Superintendent: Dr. Steven Cook (since July 2025)
+ * - City Manager: Eric King (appointed 2008; retiring June 2027)
+ * - Bend–La Pine Schools Superintendent: Dr. Steven Cook (since July 2021)
  * - BPRD Executive Director: Michelle Healy
- * - BPRD Board Chair: Donna Owens (term through June 30, 2027)
- * - BPRD Board Vice-Chair: Cary Schneider (term through June 30, 2029)
+ * - BPRD Board Chair: Cary Schneider (term through June 30, 2029)
+ * - BPRD Board Vice-Chair: Deb Schoen (term through June 30, 2029)
  * - BPRD Board Director: Nathan Hovekamp (term through June 30, 2029)
  *
  * DELIBERATELY OMITTED: the Bend police chief. As of late July 2026 the city was
@@ -140,39 +140,20 @@ export const bendOrConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Melanie Kebler', role: 'Mayor', district: 'Seat 7', termEnd: '2027-01-01T00:00:00Z' },
-    { name: 'Ariel Méndez', role: 'City Councilor', district: 'Seat 5', termEnd: '2027-01-01T00:00:00Z' },
-    { name: 'Mike Riley', role: 'City Councilor', district: 'Seat 6', termEnd: '2027-01-01T00:00:00Z' },
+    { name: 'Melanie Kebler', role: 'Mayor', district: 'Seat 7', termEnd: '2031-01-01T00:00:00Z' },
+    { name: 'Ariel Méndez', role: 'City Councilor', district: 'Seat 5', termEnd: '2031-01-01T00:00:00Z' },
+    { name: 'Elana Reinholtz', role: 'City Councilor', district: 'Seat 6', termStart: '2027-01-15T00:00:00Z', termEnd: '2031-01-01T00:00:00Z' },
     { name: 'Megan Perkins', role: 'City Councilor', termEnd: '2029-01-01T00:00:00Z' },
     { name: 'Megan Norris', role: 'City Councilor', termEnd: '2029-01-01T00:00:00Z' },
     { name: 'Gina Franzosa', role: 'City Councilor', termEnd: '2029-01-01T00:00:00Z' },
     { name: 'Steve Platt', role: 'City Councilor', termEnd: '2029-01-01T00:00:00Z' },
-    { name: 'Eric King', role: 'City Manager', termEnd: '2027-01-01T00:00:00Z' },
-    {
-      name: 'Steven Cook',
-      role: 'Superintendent, Bend–La Pine Schools',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Michelle Healy',
-      role: 'Executive Director, Bend Park & Recreation District',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Donna Owens',
-      role: 'Board Chair, Bend Park & Recreation District',
-      termEnd: '2027-06-30T00:00:00Z',
-    },
-    {
-      name: 'Cary Schneider',
-      role: 'Board Vice-Chair, Bend Park & Recreation District',
-      termEnd: '2029-06-30T00:00:00Z',
-    },
-    {
-      name: 'Nathan Hovekamp',
-      role: 'Board Director, Bend Park & Recreation District',
-      termEnd: '2029-06-30T00:00:00Z',
-    },
+    { name: 'Eric King', role: 'City Manager', termEnd: '2027-06-01T00:00:00Z' },
+    { name: 'Steven Cook', role: 'Superintendent, Bend–La Pine Schools', termEnd: '2028-01-01T00:00:00Z' },
+    { name: 'Michelle Healy', role: 'Executive Director, Bend Park & Recreation District', termEnd: '2028-01-01T00:00:00Z' },
+    // The board picks its chair and vice-chair each July, so those two end before their board terms do.
+    { name: 'Cary Schneider', role: 'Board Chair, Bend Park & Recreation District', termEnd: '2027-06-30T00:00:00Z' },
+    { name: 'Deb Schoen', role: 'Board Vice-Chair, Bend Park & Recreation District', termEnd: '2027-06-30T00:00:00Z' },
+    { name: 'Nathan Hovekamp', role: 'Board Director, Bend Park & Recreation District', termEnd: '2029-06-30T00:00:00Z' },
   ],
 
   sourceUrls: [

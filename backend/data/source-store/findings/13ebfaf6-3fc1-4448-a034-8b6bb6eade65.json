@@ -1,6 +1,47 @@
 {
   "politician_id": "13ebfaf6-3fc1-4448-a034-8b6bb6eade65",
-  "findings": [],
+  "findings": [
+    {
+      "id": "53170184919596a846a66f6df5401b9e83538423631a3e79991d69fe5e6892fd",
+      "kind": "own-words",
+      "url": "https://dane.legistar.com/HistoryDetail.aspx?ID=21361974&GUID=35C8E745-FA5B-47AE-ABA5-8008B2512737",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "IN SUPPORT OF THE MEDICARE FOR ALL ACT OF 2019",
+      "note": "ACT: title of 2020 RES-295 of the Dane County Board, passed 30 to 6",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b02fca79c729cf2ac606809d844d49701d7211c706df1e81baab389dc4cd2ee",
+      "kind": "own-words",
+      "url": "https://dane.legistar.com/HistoryDetail.aspx?ID=21361974&GUID=35C8E745-FA5B-47AE-ABA5-8008B2512737",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "JERRY BOLLIG Ayes",
+      "note": "ACT: roll call of 2020 RES-295 of the Dane County Board, passed 30 to 6",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

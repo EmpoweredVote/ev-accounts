@@ -620,6 +620,31 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d533f572cc02fd6c11caa3f5d0851c6033ec524a41922f5108ed7fcd54399b18",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H269&votesToView=all",
+      "date": "2013-07-18",
+      "date_precision": "day",
+      "instrument_id": "NC-H-269-2013",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC Senate, Second Reading, 2013-07-18: yea (tally 36–6).",
+      "subjects": [
+        "create state scholarships for children with disabilities that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

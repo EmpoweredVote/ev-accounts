@@ -16,12 +16,12 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - ALL officeholder questions MUST have expiresAt set.
  * - No addresses or phone numbers in answer options (quality rule).
  *
- * CURRENT OFFICEHOLDERS (as of 2026):
- * - Mayor: Esther E. Manheimer (term ends December 2026; elected 2013, seeking 4th term)
- * - Vice Mayor: S. Antanette Mosley (term ends December 2026)
- * - Council Member: Sheneika Smith (term ends December 2026)
- * - Council Member: Maggie Ullman (term ends December 2026)
- * - Council Member: Kim Roney (term ends December 2028)
+ * CURRENT OFFICEHOLDERS (updated 2026-12-30; council seated December 8, 2026):
+ * - Mayor: Kim Roney (term ends December 2030; succeeded Esther E. Manheimer)
+ * - Vice Mayor: S. Antanette Mosley (reelected to council; vice mayor is chosen by the council)
+ * - Council Member: Maggie Ullman (term ends December 2030)
+ * - Council Member: Drew Ball (term ends December 2030)
+ * - Council Member: Jeffrey Burroughs (appointed to Roney's seat; term ends December 2028)
  * - Council Member: Sage Turner (term ends December 2028)
  * - Council Member: Bo Hess (term ends December 2028)
  * - City Manager: Dakisha "DK" Wesley (sworn in January 12, 2026)
@@ -46,7 +46,7 @@ export const ashevilleNcConfig: LocaleConfig = {
       slug: 'city-government',
       name: 'City Government',
       description:
-        'Asheville uses a council-manager form of government. The seven-member City Council consists of a separately elected Mayor plus six at-large council members — there are no wards or districts. The City Manager (currently Dakisha "DK" Wesley, sworn in January 12, 2026) handles daily operations. Mayor Esther Manheimer has served since 2013 and is seeking a fourth term in 2026. Focus on: government structure, how many council members, election cycle (4-year staggered terms), roles of mayor vs. city manager, current officeholders. Avoid attributing county functions (Buncombe County Board of Commissioners) to city government.',
+        'Asheville uses a council-manager form of government. The seven-member City Council consists of a separately elected Mayor plus six at-large council members — there are no wards or districts. The City Manager (currently Dakisha "DK" Wesley, sworn in January 12, 2026) handles daily operations. Mayor Kim Roney took office in December 2026, succeeding Esther Manheimer, who had served since 2013. Focus on: government structure, how many council members, election cycle (4-year staggered terms), roles of mayor vs. city manager, current officeholders. Avoid attributing county functions (Buncombe County Board of Commissioners) to city government.',
     },
     {
       slug: 'founding-history',
@@ -90,46 +90,14 @@ export const ashevilleNcConfig: LocaleConfig = {
   },
 
   officeholders: [
-    {
-      name: 'Esther E. Manheimer',
-      role: 'Mayor',
-      termEnd: '2026-12-01T00:00:00Z',
-    },
-    {
-      name: 'S. Antanette Mosley',
-      role: 'Vice Mayor',
-      termEnd: '2026-12-01T00:00:00Z',
-    },
-    {
-      name: 'Sheneika Smith',
-      role: 'Council Member',
-      termEnd: '2026-12-01T00:00:00Z',
-    },
-    {
-      name: 'Maggie Ullman',
-      role: 'Council Member',
-      termEnd: '2026-12-01T00:00:00Z',
-    },
-    {
-      name: 'Kim Roney',
-      role: 'Council Member',
-      termEnd: '2028-12-01T00:00:00Z',
-    },
-    {
-      name: 'Sage Turner',
-      role: 'Council Member',
-      termEnd: '2028-12-01T00:00:00Z',
-    },
-    {
-      name: 'Bo Hess',
-      role: 'Council Member',
-      termEnd: '2028-12-01T00:00:00Z',
-    },
-    {
-      name: 'Dakisha "DK" Wesley',
-      role: 'City Manager',
-      termEnd: '2028-12-01T00:00:00Z',
-    },
+    { name: 'Kim Roney', role: 'Mayor', termEnd: '2030-12-01T00:00:00Z' },
+    { name: 'S. Antanette Mosley', role: 'Vice Mayor', termEnd: '2028-12-01T00:00:00Z' },
+    { name: 'Maggie Ullman', role: 'Council Member', termEnd: '2030-12-01T00:00:00Z' },
+    { name: 'Drew Ball', role: 'Council Member', termEnd: '2030-12-01T00:00:00Z' },
+    { name: 'Jeffrey Burroughs', role: 'Council Member', termEnd: '2028-12-01T00:00:00Z' },
+    { name: 'Sage Turner', role: 'Council Member', termEnd: '2028-12-01T00:00:00Z' },
+    { name: 'Bo Hess', role: 'Council Member', termEnd: '2028-12-01T00:00:00Z' },
+    { name: 'Dakisha "DK" Wesley', role: 'City Manager', termEnd: '2028-12-01T00:00:00Z' },
   ],
 
   sourceUrls: [

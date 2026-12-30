@@ -12,6 +12,7 @@ import { fileURLToPath } from 'url';
 import { dirname, resolve } from 'path';
 
 import type { LocaleConfig } from '../scripts/content-generation/locale-configs/bloomington-in.js';
+import { currentOfficeholders, outlivesMinimum } from './replacementExpiry.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -68,6 +69,13 @@ export async function generateReplacement(
       return { replaced: false, reason: 'no-locale-config' };
     }
 
+    // Never prompt with officials whose terms have ended. If none are left the config is
+    // stale, and generating anyway would only restate an out-of-date answer.
+    const officeholders = currentOfficeholders(config.officeholders, new Date());
+    if (config.officeholders?.length && officeholders.length === 0) {
+      return { replaced: false, reason: 'stale-officeholders' };
+    }
+
     // Static imports for lightweight modules
     const { client, MODEL, EFFORT, firstText, describeContent } = await import('../scripts/content-generation/anthropic-client.js');
     const { buildSystemPrompt } = await import('../scripts/content-generation/prompts/system-prompt.js');
@@ -86,7 +94,7 @@ export async function generateReplacement(
         config!.name,
         { [topic!]: 1 },
         config!.collectionSlug,
-        config!.officeholders,
+        officeholders,
       );
 
       const userMessage =
@@ -253,6 +261,12 @@ export async function generateReplacement(
         archivedExternalId,
         collectionSlug,
       }));
+    }
+
+    // A replacement that is already expired (or about to be) would be swept and replaced
+    // again every hour. Checked here so it also covers the near-duplicate retry above.
+    if (!outlivesMinimum(parsedQuestion.expiresAt, new Date())) {
+      return { replaced: false, reason: 'expires-too-soon' };
     }
 
     // 8. Resolve topicId from topics table
