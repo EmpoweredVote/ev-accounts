@@ -1,6 +1,27 @@
 {
   "politician_id": "d299057b-6db5-424a-bc7b-5f64da6a7787",
-  "findings": [],
+  "findings": [
+    {
+      "id": "edf466b82e1f77e5ec5c7b044df4741a0ee8e362dcd7d20220f4a9ceb46ee99a",
+      "kind": "own-words",
+      "url": "https://nmpolitics.net/index/2017/07/we-need-a-contract-with-new-mexico/",
+      "date": "2017-07",
+      "date_precision": "month",
+      "passage": "The NewMexiCare Act of 2018 – Pass a single-payer program that will cover the basic health-care needs for all New Mexicans.",
+      "note": "Column by this person, \"We need a Contract with New Mexico\"",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

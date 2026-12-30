@@ -1,6 +1,27 @@
 {
   "politician_id": "ac7636a5-edf2-4f32-b712-1fdd5a8909f9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a8bd60d1c08f4a5e46e38f44b84a36aa4a517d2458ca6f5a61956e9a4e3a6585",
+      "kind": "own-words",
+      "url": "https://www.madisonteachers.org/wp-content/uploads/2026/10/Dina-Nina-Martinez-Rutherford-Representative-to-Assembly-District-76.pdf",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "On healthcare, I’ll champion a BadgerCare public option with lower premiums and greater coverage, full Medicaid expansion, paid family and medical leave, and bold action to cap the cost of prescription drugs and hold big insurance companies accountable for price-gouging Wisconsin families.",
+      "note": "Candidate statement for Assembly District 76 in a teachers' union PDF; on a public option and insurers.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
