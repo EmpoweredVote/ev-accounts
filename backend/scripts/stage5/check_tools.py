@@ -876,6 +876,12 @@ def evidence_of_a_batch_with_several_states(t):
         run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings', '--level', 'state', '--state', state)
         ev = [e['snippet'] for e in csv.DictReader(open(f'{B}/evidence.csv'))]
         assert any('ask the court to hold' in s for s in ev), (state, ev)
+    # The recipe builds a shell line, where an empty value is no word at all: --state then took '--max-urls' for its state.
+    import importlib, shlex; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
+    for state, want in (('IL', 'IL'), ('', None)):
+        four = [c for c in rr.steps({'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': state, 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}, B)[4][1] if 'build_evidence.py' in c]
+        assert len(four) == 1, four
+        w = shlex.split(four[0]); assert (w[w.index('--state') + 1] if '--state' in w else None) == want, (state, four)
 
 
 @check
