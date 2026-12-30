@@ -1,6 +1,27 @@
 {
   "politician_id": "9864f822-2c4b-49e8-88d8-ee6ea08f4bda",
-  "findings": [],
+  "findings": [
+    {
+      "id": "071a35a2b0f1e93673fdf6468a0c45ce2d5002a53becbad6479c3ef862b0e556",
+      "kind": "own-words",
+      "url": "https://www.electrandi.com/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Universal healthcare solutions that reduce cost and complexity",
+      "note": "Platform page of campaign site, healthcare section.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

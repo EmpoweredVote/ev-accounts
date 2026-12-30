@@ -1,6 +1,27 @@
 {
   "politician_id": "662e8d2c-e6db-4cb8-a59e-afe84f98fcba",
-  "findings": [],
+  "findings": [
+    {
+      "id": "74ac75d52c8ca269982bf2f642000b49050245a33c73f83eb9bde1daf8b3fd90",
+      "kind": "own-words",
+      "url": "https://www.kristieforaz.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will protect our health coverage and support seniors, veterans, and those with disabilities.",
+      "note": "From the priorities page of her State Senate campaign site, health care section.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

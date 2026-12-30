@@ -394,6 +394,26 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e5c89069ff74816d7215a05adcfaac0749680fcf22bb489d1f13162e9f2e6f0f",
+      "kind": "own-words",
+      "url": "https://voteforgabe.com/issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Gabe supports policies that will lower the costs of insurance, medical treatment, and prescription drugs",
+      "note": "Campaign site issues page on healthcare costs; near, no specific insurance policy",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
