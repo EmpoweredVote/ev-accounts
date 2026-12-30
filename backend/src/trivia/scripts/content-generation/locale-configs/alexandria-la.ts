@@ -19,14 +19,14 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - No addresses or phone numbers in answer options (quality rule).
  *
  * CURRENT OFFICEHOLDERS (verify before writing expiring questions):
- * - Mayor: Jacques M. Roy (4th term, started Dec 5, 2022, term ~ends Dec 2026)
- * - City Council: 5 district members + 2 at-large (Council President: Cynthia Perry)
- *   Known members: Malcolm Larvadain, Jules Green, Gary Johnson, Chuck Fowler,
- *   Lizzie Felter (District 4), Jim Villard, Reddex Washington
+ * - Mayor: Jacques M. Roy (5th term, reelected in the Dec 12, 2026 runoff; term ends ~Dec 2030)
+ * - City Council: 5 district members + 2 at-large (Council President: Cynthia Perry, chosen
+ *   again by the council in December 2026; Vice President: Lizzie Felter)
+ *   The rest of the council was elected in 2026: verify members before naming them
  * - State House District 26: Ed Larvadain III (D), eligible through 2028 term
  *
  * EXPIRING QUESTION GUIDANCE:
- * - Mayor Roy's term ends Dec 2026 → expiresAt: '2026-12-05T00:00:00Z'
+ * - Mayor Roy's term ends Dec 2030 → expiresAt: '2030-12-01T00:00:00Z'
  * - State House rep eligible through 2028 → expiresAt: '2028-01-01T00:00:00Z'
  * - Aim for 15–30% of questions expiring (council members + mayor = ~10 questions)
  */
@@ -139,12 +139,12 @@ export const alexandriaLaConfig: LocaleConfig = {
     {
       name: 'Jacques M. Roy',
       role: 'Mayor',
-      termEnd: '2026-12-05T00:00:00Z',
+      termEnd: '2030-12-01T00:00:00Z',
     },
     {
       name: 'Cynthia Perry',
       role: 'City Council President',
-      termEnd: '2026-12-05T00:00:00Z',
+      termEnd: '2027-12-01T00:00:00Z',
     },
     {
       name: 'Ed Larvadain III',

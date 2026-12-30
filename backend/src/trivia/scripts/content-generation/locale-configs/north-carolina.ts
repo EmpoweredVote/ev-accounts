@@ -31,8 +31,8 @@ import type { LocaleConfig } from './bloomington-in.js';
  *   (first Jewish governor in NC history)
  * - Lt. Governor: Rachel Hunt (D), sworn Jan 1, 2025; term ends Jan 1, 2029
  * - Attorney General: Jeff Jackson (D), sworn Jan 1, 2025; term ends Jan 1, 2029
- * - Senate President Pro Tem: Sen. Phil Berger (R), 2025–2026 session (2-year GA terms)
- * - House Speaker: Rep. Destin Hall (R-Caldwell), 2025–2026 session
+ * - Senate President Pro Tem: Sen. Todd Johnson, 2027–2028 session (follows Phil Berger; formal vote Jan 13, 2027)
+ * - House Speaker: Rep. Robert Reives, 2027–2028 session (follows Destin Hall; formal vote Jan 13, 2027)
  * - Supreme Court Chief Justice: Paul Newby (R), elected Nov 2020
  */
 export const northCarolinaConfig: LocaleConfig = {
@@ -49,7 +49,7 @@ export const northCarolinaConfig: LocaleConfig = {
       slug: 'state-government',
       name: 'State Government',
       description:
-        'North Carolina uses a governor-led executive branch with a bicameral General Assembly (50-member Senate + 120-member House). Both chambers serve 2-year terms. The governor may veto legislation; overrides require a three-fifths majority in both chambers. The Lieutenant Governor (Rachel Hunt, sworn Jan 1, 2025) holds a unique dual role: she presides over the NC Senate AND serves as an executive officer — the only NC elected official with powers in both branches. Gov. Josh Stein (76th governor, sworn Jan 1, 2025) is the first Jewish governor in NC history. Senate President Pro Tem Phil Berger (R) and House Speaker Destin Hall (R-Caldwell) lead their respective chambers. The NC Supreme Court has 7 justices; Chief Justice Paul Newby (R). Do NOT write questions about city/county government. Focus on: General Assembly structure, governor powers, term lengths, current officeholders, how veto override works.',
+        'North Carolina uses a governor-led executive branch with a bicameral General Assembly (50-member Senate + 120-member House). Both chambers serve 2-year terms. The governor may veto legislation; overrides require a three-fifths majority in both chambers. The Lieutenant Governor (Rachel Hunt, sworn Jan 1, 2025) holds a unique dual role: she presides over the NC Senate AND serves as an executive officer — the only NC elected official with powers in both branches. Gov. Josh Stein (76th governor, sworn Jan 1, 2025) is the first Jewish governor in NC history. The Senate President Pro Tem and the House Speaker lead their respective chambers; both posts change hands in January 2027. The NC Supreme Court has 7 justices; Chief Justice Paul Newby (R). Do NOT write questions about city/county government. Focus on: General Assembly structure, governor powers, term lengths, current officeholders, how veto override works.',
     },
     {
       slug: 'state-history',
@@ -108,15 +108,18 @@ export const northCarolinaConfig: LocaleConfig = {
       role: 'Attorney General',
       termEnd: '2029-01-01T00:00:00Z',
     },
+    // Awaiting a formal chamber vote on 2027-01-13; termStart is the day after. Confirm once it happens.
     {
-      name: 'Phil Berger',
+      name: 'Todd Johnson',
       role: 'Senate President Pro Tempore',
-      termEnd: '2026-12-01T00:00:00Z',
+      termStart: '2027-01-14T00:00:00Z',
+      termEnd: '2029-01-01T00:00:00Z',
     },
     {
-      name: 'Destin Hall',
+      name: 'Robert Reives',
       role: 'House Speaker',
-      termEnd: '2026-12-01T00:00:00Z',
+      termStart: '2027-01-14T00:00:00Z',
+      termEnd: '2029-01-01T00:00:00Z',
     },
     {
       name: 'Paul Newby',

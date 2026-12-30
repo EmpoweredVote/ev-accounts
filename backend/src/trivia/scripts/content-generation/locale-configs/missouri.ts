@@ -26,8 +26,8 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - Secretary of State: Denny Hoskins (R)
  * - Attorney General: Catherine Hanaway (R, appointed August 2025; first woman)
  * - State Treasurer: Vivek Malek
- * - Senate President Pro Tem: Cindy O'Laughlin (R, first woman in role, 2025)
- * - House Speaker: Jon Patterson (R, first Asian-American Speaker, Lee's Summit)
+ * - Senate President Pro Tem: Jason Bean (from January 2027; follows Cindy O'Laughlin, first woman in role)
+ * - House Speaker: Alex Riley, Springfield (from January 2027; follows Jon Patterson, first Asian-American Speaker)
  */
 export const missouriConfig: LocaleConfig = {
   locale: 'missouri',
@@ -43,7 +43,7 @@ export const missouriConfig: LocaleConfig = {
       slug: 'state-government',
       name: 'State Government',
       description:
-        'Missouri has a bicameral General Assembly: 34-member Senate (4-year terms) and 163-member House (2-year terms). Term limits: 8 years per chamber OR 16 years total. Governor Mike Kehoe (58th, R) sworn January 13, 2025. Lt. Governor David Wasinger (R). Secretary of State Denny Hoskins (R). Attorney General Catherine Hanaway (R, appointed August 2025; first woman to hold this office). State Treasurer Vivek Malek. Senate President Pro Tem Cindy O\'Laughlin (R, first woman elected to this role, 2025). House Speaker Jon Patterson (R, first Asian-American Speaker, elected 152-10 in January 2025, from Lee\'s Summit). Missouri Supreme Court: 7 judges; merit-based nonpartisan selection since 1940; governor appoints from 3 finalists; 12-year retention terms. Write questions about: General Assembly structure, term limits, governor powers, current officeholders, Supreme Court merit selection, number of Senate/House members.',
+        'Missouri has a bicameral General Assembly: 34-member Senate (4-year terms) and 163-member House (2-year terms). Term limits: 8 years per chamber OR 16 years total. Governor Mike Kehoe (58th, R) sworn January 13, 2025. Lt. Governor David Wasinger (R). Secretary of State Denny Hoskins (R). Attorney General Catherine Hanaway (R, appointed August 2025; first woman to hold this office). State Treasurer Vivek Malek. 2025–2026 session leaders: Senate President Pro Tem Cindy O\'Laughlin (first woman elected to this role, 2025) and House Speaker Jon Patterson (first Asian-American Speaker, elected 152-10 in January 2025). New leaders take over in January 2027. Missouri Supreme Court: 7 judges; merit-based nonpartisan selection since 1940; governor appoints from 3 finalists; 12-year retention terms. Write questions about: General Assembly structure, term limits, governor powers, current officeholders, Supreme Court merit selection, number of Senate/House members.',
     },
     {
       slug: 'state-capitol',
@@ -85,8 +85,9 @@ export const missouriConfig: LocaleConfig = {
     { name: 'Denny Hoskins', role: 'Secretary of State', termEnd: '2029-01-13T00:00:00Z' },
     { name: 'Catherine Hanaway', role: 'Attorney General', termEnd: '2029-01-13T00:00:00Z' },
     { name: 'Vivek Malek', role: 'State Treasurer', termEnd: '2029-01-13T00:00:00Z' },
-    { name: "Cindy O'Laughlin", role: 'Senate President Pro Tem', termEnd: '2027-01-12T00:00:00Z' },
-    { name: 'Jon Patterson', role: 'House Speaker', termEnd: '2027-01-12T00:00:00Z' },
+    // Awaiting a formal chamber vote on 2027-01-06; termStart is the day after. Confirm once it happens.
+    { name: 'Jason Bean', role: 'Senate President Pro Tem', termStart: '2027-01-07T00:00:00Z', termEnd: '2029-01-03T00:00:00Z' },
+    { name: 'Alex Riley', role: 'House Speaker', termStart: '2027-01-07T00:00:00Z', termEnd: '2029-01-03T00:00:00Z' },
   ],
 
   sourceUrls: [

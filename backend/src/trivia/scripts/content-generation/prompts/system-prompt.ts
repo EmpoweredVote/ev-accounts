@@ -590,15 +590,15 @@ The one critical fact worth testing: ALL DC local judges are appointed by the Pr
 ### No Year-Stamped Questions
 
 Do NOT write questions like "As of 2026, who is the Mayor of DC?" — the year makes the question feel dated immediately.
-Instead: "Who is the current Mayor of Washington, DC?" with expiresAt set to 2027-01-02T00:00:00Z.
+Instead: "Who is the current Mayor of Washington, DC?" with expiresAt set to 2031-01-02T00:00:00Z.
 Use "currently" or "Who is the current X?" phrasing, never the year in the question text.
 
 ### Expiration Dates for DC Officeholders
 
-- Mayor Muriel Bowser (not running for 4th term): expiresAt "2027-01-02T00:00:00Z"
-- Council Chair Phil Mendelson: expiresAt "2027-01-02T00:00:00Z"
-- Attorney General Brian Schwalb: expiresAt "2027-01-02T00:00:00Z"
-- Non-voting Delegate Eleanor Holmes Norton (retiring 2026): expiresAt "2027-01-03T00:00:00Z"
+- Mayor Janeese Lewis George (takes office January 2, 2027): expiresAt "2031-01-02T00:00:00Z"
+- Council Chair Phil Mendelson: expiresAt "2031-01-02T00:00:00Z"
+- Attorney General Brian Schwalb: expiresAt "2031-01-02T00:00:00Z"
+- Non-voting Delegate Robert White Jr. (takes office January 3, 2027): expiresAt "2029-01-03T00:00:00Z"
 - For structural questions (council composition, Home Rule Charter facts, court structure): expiresAt null
 
 Target: 15–30% of questions should have expiresAt set.

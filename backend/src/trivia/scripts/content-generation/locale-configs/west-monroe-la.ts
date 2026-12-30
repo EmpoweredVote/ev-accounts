@@ -13,16 +13,16 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - No addresses or phone numbers in answer options (quality rule).
  *
  * CURRENT OFFICEHOLDERS:
- * - Mayor: Staci Albritton Mitchell (re-elected 2022, took office July 1, 2018; term ends ~2026)
- * - Alderman: James D. "Polk" Brian
+ * - Mayor: Staci Albritton Mitchell (took office July 1, 2018; third term runs to June 30, 2030)
  * - Alderman: Morgan Lowe Buxton
- * - Alderman: Thom Hamilton
+ * - Alderman: Madison Coates
+ * - Alderman: Trevor Land
  * - Alderman: Rodney Welch
  * - Alderman: Ben Westerburg
  * - State Rep District 15: Foy Bryan Gadberry (Republican; elected 2019; term through 2028)
  * - State Senate District 33: Stewart Cathey Jr.
  *
- * EXPIRATION: Mayor and alderman questions → 2026-07-01. State Rep Gadberry → 2028-01-01.
+ * EXPIRATION: Mayor and alderman questions → 2030-07-01. State Rep Gadberry → 2028-01-01.
  */
 export const westMonroeLaConfig: LocaleConfig = {
   locale: 'west-monroe-la',
@@ -37,7 +37,7 @@ export const westMonroeLaConfig: LocaleConfig = {
     {
       slug: 'wmnla-city-government',
       name: 'City Government',
-      description: `West Monroe's mayor-alderman form of government. Mayor Staci Albritton Mitchell (re-elected 2022; first female mayor; background in agricultural economics and small business). The Board of Aldermen has 5 at-large members: James "Polk" Brian, Morgan Lowe Buxton, Thom Hamilton, Rodney Welch, Ben Westerburg. Cover: how many aldermen, how they are elected (at-large vs. ward), the mayor's role, city departments, the city's first charter (1889), and municipal services like the city court and utilities department. Do NOT write questions about Monroe's government.`,
+      description: `West Monroe's mayor-alderman form of government. Mayor Staci Albritton Mitchell (in her third term since July 2026; first female mayor; background in agricultural economics and small business). The Board of Aldermen has 5 at-large members: Morgan Lowe Buxton, Madison Coates, Trevor Land, Rodney Welch, Ben Westerburg. Cover: how many aldermen, how they are elected (at-large vs. ward), the mayor's role, city departments, the city's first charter (1889), and municipal services like the city court and utilities department. Do NOT write questions about Monroe's government.`,
     },
     {
       slug: 'wmnla-founding-history',
@@ -82,12 +82,12 @@ export const westMonroeLaConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Staci Albritton Mitchell', role: 'Mayor', termEnd: '2026-07-01T00:00:00Z' },
-    { name: 'James D. "Polk" Brian', role: 'Alderman', termEnd: '2026-07-01T00:00:00Z' },
-    { name: 'Morgan Lowe Buxton', role: 'Alderman', termEnd: '2026-07-01T00:00:00Z' },
-    { name: 'Thom Hamilton', role: 'Alderman', termEnd: '2026-07-01T00:00:00Z' },
-    { name: 'Rodney Welch', role: 'Alderman', termEnd: '2026-07-01T00:00:00Z' },
-    { name: 'Ben Westerburg', role: 'Alderman', termEnd: '2026-07-01T00:00:00Z' },
+    { name: 'Staci Albritton Mitchell', role: 'Mayor', termEnd: '2030-07-01T00:00:00Z' },
+    { name: 'Morgan Lowe Buxton', role: 'Alderman', termEnd: '2030-07-01T00:00:00Z' },
+    { name: 'Madison Coates', role: 'Alderman', termEnd: '2030-07-01T00:00:00Z' },
+    { name: 'Trevor Land', role: 'Alderman', termEnd: '2030-07-01T00:00:00Z' },
+    { name: 'Rodney Welch', role: 'Alderman', termEnd: '2030-07-01T00:00:00Z' },
+    { name: 'Ben Westerburg', role: 'Alderman', termEnd: '2030-07-01T00:00:00Z' },
     { name: 'Foy Bryan Gadberry', role: 'State Representative District 15', termEnd: '2028-01-01T00:00:00Z' },
   ],
 

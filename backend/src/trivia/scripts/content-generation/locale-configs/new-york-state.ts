@@ -26,13 +26,14 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - No addresses or phone numbers in answer options (quality rule).
  * - State questions only — anything about a specific city's local governance must be cut.
  *
- * CURRENT OFFICEHOLDERS (all terms end ~January 2027):
+ * OFFICEHOLDERS (updated 2026-12-30; statewide terms run to ~January 2031):
  * - Governor: Kathy Hochul (57th Governor; first woman; became governor Aug 24, 2021)
- * - Lieutenant Governor: Antonio Delgado (term ends Jan 2027)
+ * - Lieutenant Governor: Adrienne Adams (from Jan 1, 2027; succeeds Antonio Delgado)
  * - Attorney General: Letitia James (first Black woman to hold statewide NY office)
  * - Comptroller: Thomas DiNapoli (in office since 2007)
  * - Assembly Speaker: Carl Heastie (first African American Speaker, since Feb 3, 2015)
- * - Senate Majority Leader: Andrea Stewart-Cousins (first woman to hold this role)
+ * - Senate Majority Leader: Shelley Mayer (since Dec 4, 2026; follows Andrea Stewart-Cousins, the first woman
+ *   to hold this role, who died in November 2026)
  */
 export const newYorkStateConfig: LocaleConfig = {
   locale: 'new-york-state',
@@ -78,7 +79,7 @@ export const newYorkStateConfig: LocaleConfig = {
       slug: 'current-officials',
       name: 'Current Officials',
       description:
-        'Current New York State officeholders. All questions in this topic MUST have expiresAt set. Cover: Governor Kathy Hochul (57th Governor, first woman governor of NY, assumed office Aug 24, 2021 after Andrew Cuomo resigned, won full term in 2022); Lt. Governor Antonio Delgado; Attorney General Letitia James (first Black woman to hold statewide office in NY); Comptroller Thomas DiNapoli (in office since 2007, running for 5th full term); Assembly Speaker Carl Heastie (first African American Speaker, since Feb 3, 2015); Senate Majority Leader Andrea Stewart-Cousins (first woman to hold this role). Maximum 1 question per officeholder.',
+        'Current New York State officeholders. All questions in this topic MUST have expiresAt set. Cover: Governor Kathy Hochul (57th Governor, first woman governor of NY, assumed office Aug 24, 2021 after Andrew Cuomo resigned, won full terms in 2022 and 2026); Lt. Governor Adrienne Adams (from Jan 1, 2027); Attorney General Letitia James (first Black woman to hold statewide office in NY); Comptroller Thomas DiNapoli (in office since 2007); Assembly Speaker Carl Heastie (first African American Speaker, since Feb 3, 2015); Senate Majority Leader Shelley Mayer (chosen December 4, 2026). Maximum 1 question per officeholder.',
     },
   ],
 
@@ -92,36 +93,13 @@ export const newYorkStateConfig: LocaleConfig = {
   },
 
   officeholders: [
-    {
-      name: 'Kathy Hochul',
-      role: 'Governor',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Antonio Delgado',
-      role: 'Lieutenant Governor',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Letitia James',
-      role: 'Attorney General',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Thomas DiNapoli',
-      role: 'Comptroller',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Carl Heastie',
-      role: 'Assembly Speaker',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
-    {
-      name: 'Andrea Stewart-Cousins',
-      role: 'Senate Majority Leader',
-      termEnd: '2027-01-01T00:00:00Z',
-    },
+    { name: 'Kathy Hochul', role: 'Governor', termEnd: '2031-01-01T00:00:00Z' },
+    { name: 'Adrienne Adams', role: 'Lieutenant Governor', termStart: '2027-01-01T00:00:00Z', termEnd: '2031-01-01T00:00:00Z' },
+    { name: 'Letitia James', role: 'Attorney General', termEnd: '2031-01-01T00:00:00Z' },
+    { name: 'Thomas DiNapoli', role: 'Comptroller', termEnd: '2031-01-01T00:00:00Z' },
+    { name: 'Shelley Mayer', role: 'Senate Majority Leader', termEnd: '2029-01-01T00:00:00Z' },
+    // Awaiting a formal chamber vote on 2027-01-06; termStart is the day after. Confirm once it happens.
+    { name: 'Carl Heastie', role: 'Assembly Speaker', termStart: '2027-01-07T00:00:00Z', termEnd: '2029-01-01T00:00:00Z' },
   ],
 
   sourceUrls: [

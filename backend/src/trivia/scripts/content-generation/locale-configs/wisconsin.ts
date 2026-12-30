@@ -46,18 +46,18 @@ import type { LocaleConfig } from './bloomington-in.js';
  *   at Ripon is a HISTORICAL event and may be named as such; do not label any
  *   living officeholder's affiliation.
  *
- * CURRENT OFFICEHOLDERS (all five constitutional officers' terms expire
- * January 4, 2027 — the 2026 general election fills them):
- * - Governor: Tony Evers (term ends 2027-01-04)
- * - Lieutenant Governor: Sara Rodriguez (term ends 2027-01-04)
- * - Attorney General: Josh Kaul (term ends 2027-01-04)
- * - Secretary of State: Sarah Godlewski (term ends 2027-01-04)
- * - State Treasurer: John S. Leiber (term ends 2027-01-04)
+ * OFFICEHOLDERS (updated 2026-12-30 after the November 2026 election; the five
+ * constitutional officers' new terms run 2027-01-04 to 2031-01-06):
+ * - Governor: David Crowley (succeeds Tony Evers)
+ * - Lieutenant Governor: Sarah Godlewski (succeeds Sara Rodriguez)
+ * - Attorney General: Josh Kaul (reelected)
+ * - Secretary of State: JoCasta Zamarripa (succeeds Sarah Godlewski)
+ * - State Treasurer: Yee Leng Xiong (succeeds John S. Leiber)
  * - Supreme Court Chief Justice: Jill J. Karofsky (chief justice term ends
  *   2027-04-30; her seat on the court runs to July 2030)
- * - Senate President: Mary Felzkowski (session ends 2027-01-04)
- * - Assembly Speaker: Robin Vos, Speaker since January 2013 (session ends
- *   2027-01-04)
+ * - Senate President: Mark Spreitzer (chosen by caucus; formal vote 2027-01-04)
+ * - Assembly Speaker: Greta Neubauer (chosen by caucus; formal vote 2027-01-04;
+ *   follows Robin Vos, Speaker since January 2013)
  *
  * STATE-SCALE RULE: zero overlap with current or future city collections.
  */
@@ -127,18 +127,15 @@ export const wisconsinConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Tony Evers', role: 'Governor', termEnd: '2027-01-04T00:00:00Z' },
-    { name: 'Sara Rodriguez', role: 'Lieutenant Governor', termEnd: '2027-01-04T00:00:00Z' },
-    { name: 'Josh Kaul', role: 'Attorney General', termEnd: '2027-01-04T00:00:00Z' },
-    { name: 'Sarah Godlewski', role: 'Secretary of State', termEnd: '2027-01-04T00:00:00Z' },
-    { name: 'John S. Leiber', role: 'State Treasurer', termEnd: '2027-01-04T00:00:00Z' },
-    {
-      name: 'Jill J. Karofsky',
-      role: 'Chief Justice, Wisconsin Supreme Court',
-      termEnd: '2027-04-30T00:00:00Z',
-    },
-    { name: 'Mary Felzkowski', role: 'Senate President', termEnd: '2027-01-04T00:00:00Z' },
-    { name: 'Robin Vos', role: 'Speaker of the Assembly', termEnd: '2027-01-04T00:00:00Z' },
+    { name: 'David Crowley', role: 'Governor', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Sarah Godlewski', role: 'Lieutenant Governor', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Josh Kaul', role: 'Attorney General', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'JoCasta Zamarripa', role: 'Secretary of State', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Yee Leng Xiong', role: 'State Treasurer', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Jill J. Karofsky', role: 'Chief Justice, Wisconsin Supreme Court', termEnd: '2027-04-30T00:00:00Z' },
+    // Awaiting a formal chamber vote on 2027-01-04; termStart is the day after. Confirm once it happens.
+    { name: 'Mark Spreitzer', role: 'Senate President', termStart: '2027-01-05T00:00:00Z', termEnd: '2029-01-01T00:00:00Z' },
+    { name: 'Greta Neubauer', role: 'Speaker of the Assembly', termStart: '2027-01-05T00:00:00Z', termEnd: '2029-01-01T00:00:00Z' },
   ],
 
   sourceUrls: [

@@ -24,6 +24,13 @@ describe('currentOfficeholders', () => {
     ];
     expect(currentOfficeholders(list, now).map(o => o.name)).toEqual(['Running']);
   });
+  it('waits for termStart before using someone who has not taken office', () => {
+    const list = [
+      { name: 'Incoming', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    ];
+    expect(currentOfficeholders(list, now)).toEqual([]);
+    expect(currentOfficeholders(list, new Date('2027-01-04T00:00:00Z')).map(o => o.name)).toEqual(['Incoming']);
+  });
   it('treats a missing list as empty', () => {
     expect(currentOfficeholders(undefined, now)).toEqual([]);
   });

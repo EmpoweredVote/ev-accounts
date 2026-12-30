@@ -19,14 +19,14 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - No addresses or phone numbers in answer options (quality rule).
  * - Do not conflate Navajo Nation governance with Arizona state government.
  *
- * CURRENT OFFICEHOLDERS (terms end Jan 2027 unless noted):
- * - Governor: Katie Hobbs (took office Jan 2, 2023; term ends Jan 4, 2027)
- * - Attorney General: Kris Mayes (term ends Jan 2027)
- * - Secretary of State: Adrian Fontes (term ends Jan 2027)
- * - State Treasurer: Kimberly Yee (term ends Jan 2027)
- * - Superintendent of Public Instruction: Tom Horne (term ends Jan 2027)
- * - Senate President: Warren Petersen (57th Legislature, 2025–2026)
- * - House Speaker: Steve Montenegro (57th Legislature, 2025–2026)
+ * OFFICEHOLDERS (updated 2026-12-30 after the November 2026 election; terms end Jan 2031 unless noted):
+ * - Governor: Katie Hobbs (took office Jan 2, 2023; reelected 2026)
+ * - Attorney General: Kris Mayes (reelected 2026)
+ * - Secretary of State: Adrian Fontes (reelected 2026)
+ * - State Treasurer: Nick Mansour (from Jan 4, 2027)
+ * - Superintendent of Public Instruction: Teresa Leyba Ruiz (from Jan 4, 2027)
+ * - Senate President: Priya Sundareshan (58th Legislature, 2027–2028; formal vote Jan 11, 2027)
+ * - House Speaker: Oscar De Los Santos (58th Legislature, 2027–2028; formal vote Jan 11, 2027)
  * - U.S. Senator: Mark Kelly (term ends Jan 2029)
  * - U.S. Senator: Ruben Gallego (term ends Jan 2031)
  *
@@ -100,13 +100,14 @@ export const arizonaConfig: LocaleConfig = {
   },
 
   officeholders: [
-    { name: 'Katie Hobbs', role: 'Governor', termEnd: '2027-01-04T00:00:00Z' },
-    { name: 'Kris Mayes', role: 'Attorney General', termEnd: '2027-01-06T00:00:00Z' },
-    { name: 'Adrian Fontes', role: 'Secretary of State', termEnd: '2027-01-06T00:00:00Z' },
-    { name: 'Kimberly Yee', role: 'State Treasurer', termEnd: '2027-01-06T00:00:00Z' },
-    { name: 'Tom Horne', role: 'Superintendent of Public Instruction', termEnd: '2027-01-06T00:00:00Z' },
-    { name: 'Warren Petersen', role: 'Senate President', termEnd: '2027-01-12T00:00:00Z' },
-    { name: 'Steve Montenegro', role: 'House Speaker', termEnd: '2027-01-12T00:00:00Z' },
+    { name: 'Katie Hobbs', role: 'Governor', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Kris Mayes', role: 'Attorney General', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Adrian Fontes', role: 'Secretary of State', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Nick Mansour', role: 'State Treasurer', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    { name: 'Teresa Leyba Ruiz', role: 'Superintendent of Public Instruction', termStart: '2027-01-04T00:00:00Z', termEnd: '2031-01-06T00:00:00Z' },
+    // Awaiting a formal chamber vote on 2027-01-11; termStart is the day after. Confirm once it happens.
+    { name: 'Priya Sundareshan', role: 'Senate President', termStart: '2027-01-12T00:00:00Z', termEnd: '2029-01-08T00:00:00Z' },
+    { name: 'Oscar De Los Santos', role: 'House Speaker', termStart: '2027-01-12T00:00:00Z', termEnd: '2029-01-08T00:00:00Z' },
     { name: 'Mark Kelly', role: 'U.S. Senator', termEnd: '2029-01-03T00:00:00Z' },
     { name: 'Ruben Gallego', role: 'U.S. Senator', termEnd: '2031-01-03T00:00:00Z' },
   ],
