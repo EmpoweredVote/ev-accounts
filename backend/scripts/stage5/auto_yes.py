@@ -40,7 +40,12 @@ batch-write
                       process.healthcare-signatures-only does the same for the healthcare batches it lists, and asks
                       more: the batch rests on signatures alone, and each one was found on the official bill
                       (signatures_problem). process.same-sex-marriage-sponsor-lists does it for the same-sex-marriage
-                      batches it lists; those may cite votes too, and each cited vote must have been compared.
+                      batches it lists; those may cite votes too, and each cited vote must have been compared. There a
+                      sponsorship missing from the printed list passes only when `found_in_both_collections` gives it as
+                      LegiScan and Open States both list it, with the reason it is not printed.
+                      process.same-sex-marriage-own-words lifts the minimums for the batches it lists that rest only on
+                      own words or signed papers (kinds read from the source store); everybody placed must be named in
+                      approve-skip.txt, here and at the approval (own_words_problem).
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -120,6 +125,8 @@ SIGNATURES = 'process.healthcare-signatures-only'
 SIGNATURES_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES}.md')
 SPONSOR_LISTS = 'process.same-sex-marriage-sponsor-lists'
 SPONSOR_LISTS_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SPONSOR_LISTS}.md')
+OWN_WORDS_SSM = 'process.same-sex-marriage-own-words'
+OWN_WORDS_SSM_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{OWN_WORDS_SSM}.md')
 SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
@@ -274,6 +281,15 @@ def signatures_problem(b, d, rid):
     if rid == SIGNATURES and (d.get('roll_calls_compared') != 0 or votes != 0): return f'{SIGNATURES} covers a batch without votes only: this one has votes, so compare two roll calls'
     miss = d.get('cosponsor_names_not_found')
     if not isinstance(miss, list): return 'desk-check.json: `cosponsor_names_not_found` must be a list (empty when every signature was found)'
+    both = d.get('found_in_both_collections', [])
+    if both:
+        if rid != SPONSOR_LISTS: return f'found_in_both_collections is for {SPONSOR_LISTS} only'
+        if not isinstance(both, list) or not all(isinstance(e, dict) and all(isinstance(e.get(k), str) and e[k].strip() for k in ('name', 'instrument', 'legiscan', 'openstates', 'why_not_printed')) for e in both):
+            return 'desk-check.json: found_in_both_collections must give name, instrument, legiscan, openstates (the sponsor as each one lists it) and why_not_printed for each'
+        named = [f'{e["name"]} {e["instrument"]}' for e in both]
+        extra = [x for x in named if x not in miss]
+        if extra: return f'found_in_both_collections names a sponsorship that is not in cosponsor_names_not_found: {extra[0][:80]}'
+        miss = [x for x in miss if x not in named]
     if miss: return f'{len(miss)} signature(s) not found on the official bill, hold those people: ' + '; '.join(str(x)[:80] for x in miss[:3])
     n = d.get('cosponsorships_compared')
     if type(n) is not int or n < 1: return 'desk-check.json: cosponsorships_compared must be the true count, 1 or more'
@@ -289,12 +305,51 @@ def signatures_problem(b, d, rid):
     return ''
 
 
+def findings_dir():
+    """The source store's findings folder. STAGE5_FINDINGS_DIR is honoured only in test mode, like STAGE5_SWITCH_FILE."""
+    o = os.environ.get('STAGE5_FINDINGS_DIR')
+    return o if o and _switch.test_mode() else rr.FINDINGS
+
+
+def own_words_problem(b, d):
+    """'' when the batch rests only on people's own words or on a paper they signed, and everybody in it is named in
+    approve-skip.txt; else what is wrong. What each cited act is comes from the source store, not from the batch."""
+    c = json.loads(read(b, 'recipe.json'))
+    if c.get('topic') != 'same-sex-marriage': return f'{OWN_WORDS_SSM} covers same-sex-marriage only, not {c.get("topic")}'
+    if d['roll_calls_compared'] or d['member_votes_compared']: return f'{OWN_WORDS_SSM} covers a batch without votes only: this one has votes'
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') != 'seated': continue
+        if not ids: return f'{pid} has a position that cites no act'
+        p = watch(os.path.join(findings_dir(), f'{pid}.json'))
+        have = {f['id']: f for f in json.load(open(p, encoding='utf-8'))['findings']} if os.path.exists(p) else {}
+        for i in ids:
+            f = have.get(i)
+            if f is None: return f'{pid}: cited act {i[:12]} is not in the source store'
+            if f.get('kind') != 'own-words' and f.get('act') != 'signed': return f'{pid} cites {f.get("act") or f.get("kind")!r}: this ruling covers own words and signed papers only'
+    left = unskipped(b, [r['full_name'] for r in placed_rows(b)])
+    if left: return f'{len(left)} placed person(s) are not in approve-skip.txt: ' + '; '.join(left[:6])
+    return ''
+
+
+def placed_rows(b):
+    import csv, io
+    return [r for r in csv.DictReader(io.StringIO(read(b, 'research.csv'))) if (r.get('value') or '').strip() not in ('', '0')]
+
+
+def unskipped(b, names):
+    sk = watch(os.path.join(b, 'approve-skip.txt'))
+    skip = {l.strip() for l in open(sk)} if os.path.exists(sk) else set()
+    return sorted(n for n in names if n not in skip)
+
+
 def uncompared_allowed(b, d):
     """(True, why) when a ruling lets this one batch be written with fewer than two roll calls compared. The ruling file
     lists the batches as `<topic>/<batch folder>`; no other batch passes, whatever its desk-check.json says."""
     rid = d.get('uncompared_ruling')
-    path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING}.get(rid) if isinstance(rid, str) else None
-    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r} or {SPONSOR_LISTS!r}'
+    path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING,
+            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SPONSOR_LISTS!r} or {OWN_WORDS_SSM!r}'
     p = watch(path)
     if not os.path.exists(p): return False, f'{rid} is missing'
     t = open(p, encoding='utf-8').read()
@@ -307,6 +362,9 @@ def uncompared_allowed(b, d):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
     if rid in (SIGNATURES, SPONSOR_LISTS):
         bad = signatures_problem(b, d, rid)
+        if bad: return False, bad
+    if rid == OWN_WORDS_SSM:
+        bad = own_words_problem(b, d)
         if bad: return False, bad
     return True, f'{rid} lists {name}'
 
@@ -398,7 +456,9 @@ def c_desk(x):
     d = json.load(open(os.path.join(x.b, 'desk-check.json')))
     if 'uncompared_ruling' in d:
         return True, None, (f'{d["roll_calls_compared"]} roll call(s) and {d["member_votes_compared"]} member vote(s) compared, 0 differences, nothing odd; '
-                            f'the two-roll-call minimum is lifted for this batch by {d["uncompared_ruling"]}. Not compared: {d["not_compared"].strip()}')
+                            f'the two-roll-call minimum is lifted for this batch by {d["uncompared_ruling"]}. Not compared: {d["not_compared"].strip()}'
+                            + (f'. {len(d["found_in_both_collections"])} sponsorship(s) not on the printed list, each in LegiScan and Open States: '
+                               + '; '.join(f'{e["name"]} {e["instrument"]}' for e in d['found_in_both_collections']) if d.get('found_in_both_collections') else ''))
     return True, None, 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
 
 
@@ -568,6 +628,9 @@ def c_own_words(x):
     seats = {r.get('full_name', '') for r in seated if (r.get('evidence_type') or '').strip() == 'statement'}
     levels = own_words_levels(x)
     if levels: seats |= names_at_levels(x, levels, {r.get('full_name', '') for r in seated})
+    # A signed paper is typed `record`, but a batch written under the own-words ruling stays in review whole.
+    dc = watch(os.path.join(x.b, 'desk-check.json'))
+    if os.path.exists(dc) and json.load(open(dc)).get('uncompared_ruling') == OWN_WORDS_SSM: seats |= {r.get('full_name', '') for r in seated}
     seats = sorted(seats)
     topic = x.recipe.get('topic') or ''
     retired, why = own_words_retired(topic)
