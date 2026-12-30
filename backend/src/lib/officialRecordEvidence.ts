@@ -37,6 +37,8 @@ export type OfficialChamber = (typeof OFFICIAL_CHAMBERS)[number];
 export interface OfficialMember {
   name: string; first_name: string; middle_name?: string; last_name: string; suffix?: string; nickname?: string;
   district: string; politician_id?: string;
+  /** The town or county the page prints beside this member ("BOYER of Poland", Maine). Set it only for members who share a surname. */
+  place?: string;
 }
 export interface OfficialRecord {
   state: string; session: string; bill: string; chamber: OfficialChamber;
@@ -126,16 +128,18 @@ const fold = (s: string): string => {
 const TITLE = /^\s*(?:(?:mr|madam|madame)\.?\s+)?(?:speaker|spk|president|senators?|sen|representatives?|reps?|delegates?|del)\b\.?\s*/i;
 
 /** A printed name taken apart: its words, and the district number or the state if the page prints one beside it. */
-function readPrinted(whole: string): { words: string[]; district: string | null; state: string | null } {
+function readPrinted(whole: string): { words: string[]; district: string | null; state: string | null; place: string | null } {
   // "Davis (IL)": the House Clerk prints the state where two members share a surname.
   const s = /\s\(([A-Z]{2})\)\s*$/.exec(whole);
   const printed = s ? whole.slice(0, s.index) : whole;
   // "Payne, 54th" and "Payne of the 54th" (Georgia), "Smith (District 12)" "Smith (12)" and "Brown 27" (Missouri).
   const d = /(?:(?:,|\sof the)\s*(\d+)(?:st|nd|rd|th)|\((?:district\s+)?(\d+)(?:st|nd|rd|th)?\)|\s(\d+))\s*$/i.exec(printed);
   const rest = (d ? printed.slice(0, d.index) : printed).replace(/\s+of\s+[A-Z].*$/, '');
+  const place = /\s+of\s+([A-Z].*)$/.exec(d ? printed.slice(0, d.index) : printed);
   let bare = rest;
   for (let next = bare.replace(TITLE, ''); next !== bare; next = bare.replace(TITLE, '')) bare = next;
-  return { words: fold(bare).split(' ').filter(Boolean), district: d ? String(Number(d[1] ?? d[2] ?? d[3])) : null, state: s ? s[1] : null };
+  return { words: fold(bare).split(' ').filter(Boolean), district: d ? String(Number(d[1] ?? d[2] ?? d[3])) : null, state: s ? s[1] : null,
+    place: place ? place[1] : null };
 }
 
 const number = (district: string): string => String(Number(/\d+/.exec(district)?.[0] ?? NaN));
@@ -153,9 +157,10 @@ function givenFits(rest: string[], m: OfficialMember): boolean {
 
 /** Can this printed name mean this member? `part` accepts one whole word of a two-word surname. */
 function printedFits(printed: string, m: OfficialMember, part = false): boolean {
-  const { words, district, state } = readPrinted(printed);
+  const { words, district, state, place } = readPrinted(printed);
   if (state !== null && !new RegExp(`^${state}(?![A-Za-z])`).test(m.district)) return false;
   if (district !== null && district !== number(m.district)) return false;
+  if (place !== null && m.place && fold(place) !== fold(m.place)) return false;
   const last = fold(m.last_name);
   const targets = part ? last.split(' ').filter((w) => w.length > 2 && last.includes(' ')) : [last.replace(/ /g, '')];
   for (let n = 1; n <= words.length; n++) {

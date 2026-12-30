@@ -47,8 +47,8 @@ batch-write
                       process.same-sex-marriage-own-words lifts the minimums for every batch of that topic that rests only on
                       own words or signed papers (kinds read from the source store); everybody placed must be named in
                       approve-skip.txt, here and at the approval (own_words_problem).
-                      process.same-sex-marriage-one-roll-call lifts the second roll call for the batches it lists that
-                      rest on votes alone, each compared (one_call_problem).
+                      process.same-sex-marriage-one-roll-call lifts the second roll call for every batch of that topic
+                      that rests on votes alone, each compared (one_call_problem).
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -342,13 +342,21 @@ def own_words_problem(b, d):
 
 
 def one_call_problem(b, d):
-    """'' when the batch rests on votes alone, one roll call was compared, and every cited act is one of its votes."""
+    """'' when the batch rests on votes alone, one roll call was compared, and every cited act is one of its votes. A person
+    without a position may also cite their own words, as the source store types them: those words place nobody."""
     c = json.loads(read(b, 'recipe.json')); votes = d['member_votes_compared']; cited = 0
+    if c.get('topic') != 'same-sex-marriage': return f'{ONE_CALL} covers same-sex-marriage only, not {c.get("topic")}'
     if d['roll_calls_compared'] != 1 or votes < 1: return f'{ONE_CALL} covers a batch whose one roll call was compared'
     if d.get('cosponsorships_compared') or d.get('cosponsor_names_not_found'): return f'{ONE_CALL} covers a batch that rests on votes alone'
     for pid in read(b, 'pids-write.txt').split():
         k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
         if k.get('outcome') == 'seated' and not ids: return f'{pid} has a position that cites no act'
+        if k.get('outcome') != 'seated' and ids:
+            p = watch(os.path.join(findings_dir(), f'{pid}.json'))
+            have = {f['id']: f for f in json.load(open(p, encoding='utf-8'))['findings']} if os.path.exists(p) else {}
+            gone = [i for i in ids if i not in have]
+            if gone: return f'{pid}: cited act {gone[0][:12]} is not in the source store'
+            ids = [i for i in ids if have[i].get('kind') != 'own-words']
         cited += len(ids)
     return '' if cited == votes else f'the results cite {cited} act(s), but {votes} vote(s) were compared: every cited act must be compared'
 
@@ -378,8 +386,8 @@ def uncompared_allowed(b, d):
     fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
     if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{rid} is not active'
     name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
-    # these two cover every batch of their topic that meets own_words_problem or signatures_problem; the others name each batch
-    if rid not in (OWN_WORDS_SSM, SIGNATURES_SV) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
+    # these three cover every batch of their topic that meets own_words_problem, signatures_problem or one_call_problem; the others name each batch
+    if rid not in (OWN_WORDS_SSM, SIGNATURES_SV, ONE_CALL) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
     if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
     for k in ('roll_calls_compared', 'member_votes_compared'):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'

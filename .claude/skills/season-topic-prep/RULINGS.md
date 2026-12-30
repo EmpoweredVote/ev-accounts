@@ -476,14 +476,17 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   `approve-skip.txt`, at the write and at the approval.
 - **Date and source:** 2026-12-30, Chris Andrews.
 - **Scope:** same-sex-marriage, Season 3 draft, every batch that rests only on own words or signed papers.
-### Three same-sex-marriage batches that rest on one vote may be written with that one roll call compared
-- **Ruling:** three same-sex-marriage batches whose people each rest on one vote and no sponsorship may be written to the
-  hidden draft with their one official roll call compared: `same-sex-marriage/ut-01`, `same-sex-marriage/co-loc`,
-  `same-sex-marriage/wa-loc`. No other batch is covered; a later one needs its own yes.
+### A same-sex-marriage batch that rests on one vote may be written with that one roll call compared
+- **Ruling:** a same-sex-marriage batch whose people rest on votes in one roll call, and on no sponsorship, may be written
+  to the hidden draft with that one official roll call compared. This covers `same-sex-marriage/ut-01`,
+  `same-sex-marriage/co-loc`, `same-sex-marriage/wa-loc`, `same-sex-marriage/ri-01`, `same-sex-marriage/nd-03`,
+  `same-sex-marriage/nd-04` and later batches of this topic in the same position. No listing is needed.
+- **A person without a position** may also cite their own words, for example when they publicly took the vote back. The
+  vote must still be compared. A placed person may cite nothing but compared votes.
 - **What it does not lift:** every other condition of the check set. Every vote the results cite was compared with no
   difference, and `auto_yes.py` refuses the batch when they cite anything else.
-- **Date and source:** 2026-12-30, Chris Andrews.
-- **Scope:** same-sex-marriage, Season 3 draft, the batches listed above.
+- **Date and source:** 2026-12-30, Chris Andrews. First ruled for three named batches, extended the same day.
+- **Scope:** same-sex-marriage, Season 3 draft.
 ### School-vouchers batches may be written when every signature is on the official bill
 - **Ruling:** a school-vouchers batch whose people rest only on bills they sponsored or co-sponsored may be written to
   the hidden draft without compared roll calls, when every signature it cites was found on the official bill. This

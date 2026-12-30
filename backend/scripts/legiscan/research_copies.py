@@ -110,7 +110,16 @@ TOPICS = {'s3-prep-voting-rights': (
     r'stage5/save28/(?:ext|os)/|stage5/winners-333/ls/|stage5/aspects-1227/contested2?\.json$|stage5/bills/votes(?:-all)?\.json$|stage5/explain/bills-db\.json$|stage5/nothing/(?:step17/pull|votes0)\.json$'
     r'|stage5/save29/(?:base|bills)\.json$|stage5/save30/(?:bills|measures)\.json$|stage5/save36/acts-\d\.json$',
     # 138 pages nobody wrote the address of, so the page store does not have them (33 of them went on 2026-12-29 and were put back)
-    only(rf'(?!stage5/save4\d/)stage5/{SNAPSHOT}', r'stage5/save4\d/|stage5/(?:save36/gov|save30/(?:dl|v)|save31/closed|save32/pages|opened-1228)/|stage5/bills/|(?:[^/]+/)+off(?:icial)?/pages/|stage5/winners-333/judge/'))}
+    only(rf'(?!stage5/save4\d/)stage5/{SNAPSHOT}', r'stage5/save4\d/|stage5/(?:save36/gov|save30/(?:dl|v)|save31/closed|save32/pages|opened-1228)/|stage5/bills/|(?:[^/]+/)+off(?:icial)?/pages/|stage5/winners-333/judge/')),
+    's3-prep-healthcare': (
+    # an extract of the Open States tables, acts and votes made from it and from LegiScan, the id map, and the bulk rows of Congress (public: govinfo.gov/bulkdata/BILLSTATUS)
+    r'stage5/write14/dump/|stage5/state-scan/|stage5/fed-scan/|forecast/(?:votes|sponsors)\.json$|stage5/(?:acts|member-ids[^/]*)\.tsv$|stage5/(?:db-votes|pool-all|bill-list[^/]*)\.json$'
+    r'|stage5/read/(?:acts|who)-[^/]*\.json$|stage5/step25/(?:bill-list[^/]*|(?:farm|pub)(?:-matched)?)\.json$|stage5/write8/(?:dbvotes[^/]*|matched|force|bill-list[^/]*)\.json$'
+    r'|stage5/write25/(?:acts|bill-list)[^/]*$|stage5/write12/(?:picks[^/]*|blanks)\.json$|stage5/write1[45]/(?:rosters|versions)\.json$',
+    # what a later command makes again from the page texts, and the copies from before step 30. The snapshots of the last write (write32) stay
+    only(rf'stage5/step7/units/[^/]+/(?:named-elsewhere\.json$|windows\.json$|before30/)|stage5/write3[3-5]/idx\.json$|(?!stage5/write32/)stage5/{SNAPSHOT}|stage5/(?:step8|write8)/(?:before|after)-write[^/]*\.json$',
+    # pages a person opened, official papers and signed letters, and the Congressional Record: scripts of campaign finance read its files here
+    r'stage4/|stage5/read/by-hand/|stage5/(?:words|step7/units/[^/]+)/record/|stage5/step7/letters/|stage5/write[^/]*/(?:[^/]+/)*(?:official|pages|live|xml|pdf|explain)/'))}
 # Folders where only the files of a list are stored, and may go; everything else is neither stored nor deleted. One path a line, in git.
 LISTS = Path(__file__).resolve().parent / 'research-lists'
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}

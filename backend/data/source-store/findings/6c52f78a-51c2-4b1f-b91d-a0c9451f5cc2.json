@@ -1193,28 +1193,6 @@
       }
     },
     {
-      "id": "c6e5727d4de69c31b9bea4a6b1edd677b9877e04006cfda95104f563ae18269d",
-      "kind": "record",
-      "url": "http://www.in.gov/apps/lsa/session/billwatch/billinfo?year=2013&session=1&request=getBill&doctype=HB&docno=1572",
-      "date": "2013",
-      "date_precision": "year",
-      "instrument_id": "IN-HB-1572-2013",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of HB 1572 (2013): Terminate choice scholarship program.",
-      "subjects": [
-        "end the state's private school voucher program"
-      ],
-      "topic_keys": [
-        "school-vouchers"
-      ],
-      "provenance": {
-        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-30T12:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "e88ed09629483e7f48355fb1ef3cf4fd2d1266ccc12fbbe0cb11572267c42f6a",
       "kind": "record",
       "url": "https://iga.in.gov/legislative/2021/bills/house/1005/",
@@ -1462,6 +1440,28 @@
         "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "aaa11ccf6fd82b4bfeed8333114c859d5425e07bd49853acae016b63a9f610f8",
+      "kind": "record",
+      "url": "https://archive.iga.in.gov/2013/bills/IN/IN1572.1.html",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1572-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1572 (2013): Terminate choice scholarship program.",
+      "subjects": [
+        "end the state's private school voucher program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T20:32:00Z",
+        "method": "hand-saved"
       }
     }
   ],

@@ -845,6 +845,54 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/ae5886f464138cdc88b37e8c341affd3215fad1399b16e2cd61efb249353c23c",
+          "sha256": "ae5886f464138cdc88b37e8c341affd3215fad1399b16e2cd61efb249353c23c"
+        }
+      }
+    },
+    {
+      "id": "07c955ac50197071704574e1a733f605bb9e948e5a09fe8892a8233ab6af8a81",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0999&GA=109",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1049-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1049 (2015): As introduced, enacts the \"Tennessee Choice & Opportunity Scholarship Act.\" - Amends TCA Title 49, Chapter 1.",
+      "subjects": [
+        "create private school scholarships for students from families who qualify for free or reduced-price school lunch and who are zoned for or at"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "51915f1658df61686a5b7af755d98223578f0b6f32beda47e5ad9e2ed55a8098",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0460&GA=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-460-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 460 (2017): Scholarships and Financial Aid - As introduced, enacts the \"Empowerment Scholarship Account Act.\" - Amends TCA Title 49, Chapter 1.",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit, for students who leave public school or start school in Tenness"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
     }
