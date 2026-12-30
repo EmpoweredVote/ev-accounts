@@ -15,6 +15,7 @@
 -- ROLLBACK: delete the office_terms rows whose source ends 'CC_0634'; set term_end NULL on the pinned terms (and how_ended
 --   NULL); delete the office_swearing_in rows whose notes = 'CC_0634'.
 --
+-- @profile-decision: follow-up — 15 newcomers; no default photo: Don Haggar, Eli Savit, Eric Barlow, Helena Foulkes, John Atkins, Kim Ahern, Robert Short, Stephanie Hilferty, Zack Filipovich. Office contact details are owed for all of them
 -- @incumbency-decision: no-effect — the election day 2026-11-03 stays covered by the same term for every person: old terms close
 -- on 2026-11-30 or later, and every new term starts after the election
 
