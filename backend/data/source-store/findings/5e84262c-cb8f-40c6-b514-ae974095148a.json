@@ -234,6 +234,56 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fc65d8f4c8e10c78d0ed3ce1a6d6067e26fbb07a6ce7d99b0dc914432c1a649b",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Adopt CCR",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Adopt CCR, 2026-03-27: yea (tally 29–10).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fed5df5a82c8b8a66f35688cd140cc7805ac76c632d0e6ffed31724b77e9133",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Override, 2026-04-09: yea (tally 29–10).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
