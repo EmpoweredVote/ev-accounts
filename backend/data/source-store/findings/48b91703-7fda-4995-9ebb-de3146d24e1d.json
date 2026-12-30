@@ -548,6 +548,46 @@
           "sha256": "7593877352c71894d6b48bf3665ead7736920655e85689aaf08d040abeec171a"
         }
       }
+    },
+    {
+      "id": "0eb14b460e4ef832956d0310648405f83eb97b65b3d717f4dae5fe6f40cbb0fa",
+      "kind": "own-words",
+      "url": "https://www.kbia.org/missouri-news/2025-07-15/kehoe-signs-legislation-on-water-exports-and-health-care-into-missouri-law",
+      "date": "2025-07",
+      "date_precision": "month",
+      "passage": "The health care bill Kehoe signed earlier on Monday contains several provisions. It includes a measure allowing the Missouri Farm Bureau to sell health care plans to its members.",
+      "note": "ACT: signed bill as governor allowing Farm Bureau health plans",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5819fe8cc4447eefbd20543aadab917e38cbfd901d86d1c2c498d84cd6adf4e7",
+      "kind": "own-words",
+      "url": "https://www.kbia.org/kbia-news/2025-07-14/missouri-farm-bureau-health-plans-get-final-approval-from-governor",
+      "date": "2025-07",
+      "date_precision": "month",
+      "passage": "It certainly gives options to Missouri farm families that they didn't have before,” Kehoe said. “As most people would understand, if you're not part of a large group, trying to get health insurance can be somewhat daunting.",
+      "note": "Governor on signing a law letting Farm Bureau sell health plans not bound by ACA rules",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
