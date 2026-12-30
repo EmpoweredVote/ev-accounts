@@ -150,6 +150,26 @@
           "sha256": "ada9cf0358038a3ede635ffa7327a5d385facd258ac3c6efb04e693f6ea54a22"
         }
       }
+    },
+    {
+      "id": "f0f62bdcbc58c4b709b448d593623f5ace6adb029c65bdd55b5cbbe712ef9661",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/minnesota/news/jake-johnson-us-house-1st-district-wcco-election-guide/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In the short term, we can restore ACA tax credits. We also should give people the choice of a not-for-profit public health option, and provide real competition and alternatives to the private insurers.",
+      "note": "Own answer to a TV station's questions for candidates",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -695,6 +715,22 @@
       "found": 0,
       "at": "2026-12-28T20:04:58.815Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jake Johnson of Minnesota Congress said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jake Johnson Minnesota Congress official website issues health care\": finished",
+        "22 pages listed, 19 opened and read, 3 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-30T16:59:34Z",
+      "by": "healthcare Stage 5 step 8 search"
     }
   ]
 }

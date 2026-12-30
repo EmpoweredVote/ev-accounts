@@ -166,7 +166,59 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 17 search",
         "fetched_at": "2026-12-28T08:35:51.908Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/450f361ee9d82526c6ffeef830b9390abf2d43e61922ad795d4160c67ff5cb6d",
+          "sha256": "450f361ee9d82526c6ffeef830b9390abf2d43e61922ad795d4160c67ff5cb6d"
+        }
+      }
+    },
+    {
+      "id": "3d9fe95f3426a8b2ad78bc32ba55f845048cad9ac50cc71f8368bd27f1c2e025",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210127203941/https://www.siegelfortexas.org/issues/",
+      "date": "2021-01-27",
+      "date_precision": "day",
+      "passage": "The most efficient, cost-effective system is a single-payer plan.",
+      "note": "Own campaign site for Congress, \"Where I Stand\", archive copy of January 2021",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7955963c6554fa696184308c226186f186cad7f42b0699c1a99b8b5e6f7823a0",
+          "sha256": "7955963c6554fa696184308c226186f186cad7f42b0699c1a99b8b5e6f7823a0"
+        }
+      }
+    },
+    {
+      "id": "a9c44fb1eb7f8a8a22cae5c6723544f4277aa04c0a66f4159b7eb7ac8297d135",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210127203941/https://www.siegelfortexas.org/issues/",
+      "date": "2021-01-27",
+      "date_precision": "day",
+      "passage": "That is why I support a Medicare-for-All healthcare system that leaves no one behind.",
+      "note": "The same page",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7955963c6554fa696184308c226186f186cad7f42b0699c1a99b8b5e6f7823a0",
+          "sha256": "7955963c6554fa696184308c226186f186cad7f42b0699c1a99b8b5e6f7823a0"
+        }
       }
     }
   ],
