@@ -25,6 +25,31 @@
         "fetched_at": "2026-10-27T15:31:24.695Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0c02b054c46ebd1d602ffd6de7e5c5163760f103dd7e7e515b0508a45633d8f1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: yea (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

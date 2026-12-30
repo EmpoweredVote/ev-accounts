@@ -424,6 +424,56 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "34d854bca1252252473afe40ee49c51a0d559eed1c1883d654b28334cbf872c6",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1540.html",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1540-2025",
+      "act": "yea",
+      "motion": "Motion for Final Passage on HB 1540",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on HB 1540, 2025-04-17: yea (tally 27–20).",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "56719d3832843d736e7577a2ae67ee8f515dffe88b0bbba329bb7ab60819f040",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2400.html",
+      "date": "2025-02-21",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2400-2025",
+      "act": "nay",
+      "motion": "Motion for Final Passage on SB 2400",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2400, 2025-02-21: nay (tally 25–22).",
+      "subjects": [
+        "create state-funded accounts for school costs, including private school, with larger amounts for lower-income families but no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

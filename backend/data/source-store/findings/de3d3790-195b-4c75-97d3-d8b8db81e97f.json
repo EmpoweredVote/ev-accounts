@@ -333,6 +333,75 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ffb1899f8152829a2cf3fdc0b728583b64ebb33b0fcecc98efa863b7e31899d7",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb1489",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1489-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1489 (2025): Establishing the Lifeline Scholarship Program and the Lifeline Scholarship Fund; and conferring powers and imposing duties on the State Treasury and Auditor Gen",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school or whose family earns"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c11e67e8f46e4c62a17c625c00b7b44c2eb565338806e1d387579e3909a0822e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2623",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2623-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2623 (2026): In educational tax credits, further providing for tax credits and for limitations, providing for Pennsylvania Learning Investment Tax Credit, for displaced stud",
+      "subjects": [
+        "give parents a tax credit for each child who is not in public school, with no income limit, and create private school scholarships for stude"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2356ad5387e3e8b05bcbc00895b3c83dc98fa961ad9878b6d21a0a86050162e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2632",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2632-2025",
+      "act": "nay",
+      "motion": "Floor: PN3651, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA House, Floor: PN3651, FINAL PASSAGE, 2026-06-22: nay (tally 105–97).",
+      "subjects": [
+        "replace the state's tax credits for private school scholarships with new ones of the same total amount"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

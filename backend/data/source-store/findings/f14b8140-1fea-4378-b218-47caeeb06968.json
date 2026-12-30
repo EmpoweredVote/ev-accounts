@@ -1623,6 +1623,156 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d9dca4e6badfd943c7e63d3291e0919c2ff8f66558e0527a083e4fbeba490904",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H269&votesToView=all",
+      "date": "2013-05-15",
+      "date_precision": "day",
+      "instrument_id": "NC-H-269-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2013-05-15: nay (tally 74–37).",
+      "subjects": [
+        "create state scholarships for children with disabilities that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35dbdbe6b779a94970e16f7233d654a5780836fcfa9eb836be028d8d43f394a5",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=H269&votesToView=all",
+      "date": "2013-07-22",
+      "date_precision": "day",
+      "instrument_id": "NC-H-269-2013",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2013-07-22: nay (tally 90–21).",
+      "subjects": [
+        "create state scholarships for children with disabilities that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dce9f71460d5a4ef73dbc45b9c0acfd2529ca0f88b6a5f9cab793880384faa4d",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=S561&votesToView=all",
+      "date": "2015-09-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-561-2015",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2015-09-29: yea (tally 100–14).",
+      "subjects": [
+        "add money to the state scholarships that help children with disabilities attend private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a9f5e96249abc1c3db6d286b9288954d3a60a6043fefb54d2885d766be0e2a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2023-05-17: nay (tally 65–45).",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4dd1cbe1ca8e5c3e53a4c80e89d2c3b4fff980c8b7a935db1e6a85cf25740a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-07-30: nay (tally 69–47).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49e8bb0fca14ce82bc789c3a65ebbad7de223d4feaee053f8537a2ac4848adab",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: nay (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

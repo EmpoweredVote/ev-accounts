@@ -1244,6 +1244,125 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dc7ebc7c8032e91e7bdc52b8bfb775187a6577692edf32701bb3ba90a4af1acf",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H1126",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1126-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1126 (2020): Enabling Opportunity Scholarship Reporting",
+      "subjects": [
+        "require a common test for some students in public schools and in private schools that take state scholarships, to compare results"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99feaabe6960801e608fe1ba6a28a9cdbee275370da4017f8453350a332de7f8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H569",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-569-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 569 (2021): Enabling Opportunity Scholarship Reporting",
+      "subjects": [
+        "require a common test for some students in public schools and in private schools that take state scholarships, to compare results"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a9f5e96249abc1c3db6d286b9288954d3a60a6043fefb54d2885d766be0e2a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H823",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "NC-H-823-2023",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Second Reading, 2023-05-17: nay (tally 65–45).",
+      "subjects": [
+        "let every student in North Carolina get a state scholarship for private school, with no income limit and larger amounts for lower-income fam"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d4dd1cbe1ca8e5c3e53a4c80e89d2c3b4fff980c8b7a935db1e6a85cf25740a8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, M11 Concur, 2025-07-30: nay (tally 69–47).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49e8bb0fca14ce82bc789c3a65ebbad7de223d4feaee053f8537a2ac4848adab",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H87",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "instrument_id": "NC-H-87-2025",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "NC House, Veto Override, 2026-05-20: nay (tally 71–46).",
+      "subjects": [
+        "have North Carolina join the federal tax credit for donations to groups that pay school scholarships, including for private school, for fami"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

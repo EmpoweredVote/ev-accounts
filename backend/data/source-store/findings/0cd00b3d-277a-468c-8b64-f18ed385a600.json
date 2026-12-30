@@ -695,6 +695,81 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0d1f30d227d9712e5f30c5204b1b26d1aecba8a1c21003d2ac261255e1c433af",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0093/",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "instrument_id": "ID-H-93-2025",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID House, Third Reading, 2025-02-07: nay (tally 42–28).",
+      "subjects": [
+        "give parents a tax credit for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "23beb2d37a2d50d6ce586cadc5f868a15b11560953535780b94141a9302e4872",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0934/",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "ID-H-934-2026",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID House, Third Reading, 2026-03-23: nay (tally 44–24).",
+      "subjects": [
+        "change some rules of Idaho's tax credit for private school costs and keep it open to families of any income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "56437caa6edd529104f1e6f07cb8425bcee2c3d65e70f79308a2cb015b0eb39d",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0339/",
+      "date": "2023-03-21",
+      "date_precision": "day",
+      "instrument_id": "ID-H-339-2023",
+      "act": "yea",
+      "motion": "Rules Suspended: Ayes 69 Nays 0 Abs/Excd 1, read in full as required –",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID House, Rules Suspended: Ayes 69 Nays 0 Abs/Excd 1, read in full as required –, 2023-03-21: yea (tally 27–43).",
+      "subjects": [
+        "ask voters, in a vote that would not be binding, whether public money should go to private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -14,11 +14,11 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - John A. Wilson Building (1350 Pennsylvania Ave NW) is DC's seat of government — NOT the US Capitol
  *
  * CURRENT OFFICEHOLDERS (with expiration dates):
- * - Mayor: Muriel Bowser (not running for 4th term; expiresAt: 2027-01-02)
- * - Council Chair: Phil Mendelson (expiresAt: 2027-01-02)
- * - Attorney General: Brian Schwalb (expiresAt: 2027-01-02)
- * - Non-voting Delegate to US House: Eleanor Holmes Norton (serving since 1991, retiring 2026;
- *   expiresAt: 2027-01-03 — can vote in committee but NOT on floor)
+ * - Mayor: Janeese Lewis George (from 2027-01-02, succeeding Muriel Bowser; expiresAt: 2031-01-02)
+ * - Council Chair: Phil Mendelson (reelected 2026; expiresAt: 2031-01-02)
+ * - Attorney General: Brian Schwalb (reelected 2026; expiresAt: 2031-01-02)
+ * - Non-voting Delegate to US House: Robert White Jr. (from 2027-01-03, succeeding Eleanor Holmes
+ *   Norton; expiresAt: 2029-01-03 — can vote in committee but NOT on floor)
  *
  * FORBIDDEN CONTENT — NEVER generate:
  * - Questions about the US Congress, US Supreme Court, the White House, or the President acting
@@ -51,12 +51,12 @@ export const washingtonDcConfig: LocaleConfig = {
     {
       slug: 'dc-government-structure',
       name: 'DC Government Structure',
-      description: 'The DC Council (13 members: Chairman elected at-large + 4 at-large members + 8 ward members, all 4-year terms, no term limits), Mayor (executive, 4-year term), DC Attorney General (elected since 2015, previously appointed by Mayor), Home Rule Charter (Congress enacted December 24, 1973; DC voters approved May 1974 by 4-to-1 margin), 103 years without elected local government (1871-1974), Board of Commissioners predecessor, Congressional override authority (30-day review period for DC legislation). Current Mayor: Muriel Bowser (not running for 4th term, expiresAt: 2027-01-02). Current Council Chair: Phil Mendelson (expiresAt: 2027-01-02). Current AG: Brian Schwalb (expiresAt: 2027-01-02). FRAMING: NEVER call DC a "city" — always "the District" or "Washington, DC". The DC Council is NOT a "city council." The John A. Wilson Building is where the Mayor and Council work — NOT the US Capitol.',
+      description: 'The DC Council (13 members: Chairman elected at-large + 4 at-large members + 8 ward members, all 4-year terms, no term limits), Mayor (executive, 4-year term), DC Attorney General (elected since 2015, previously appointed by Mayor), Home Rule Charter (Congress enacted December 24, 1973; DC voters approved May 1974 by 4-to-1 margin), 103 years without elected local government (1871-1974), Board of Commissioners predecessor, Congressional override authority (30-day review period for DC legislation). Mayor from January 2, 2027: Janeese Lewis George (expiresAt: 2031-01-02). Council Chair: Phil Mendelson (expiresAt: 2031-01-02). AG: Brian Schwalb (expiresAt: 2031-01-02). FRAMING: NEVER call DC a "city" — always "the District" or "Washington, DC". The DC Council is NOT a "city council." The John A. Wilson Building is where the Mayor and Council work — NOT the US Capitol.',
     },
     {
       slug: 'constitutional-status',
       name: 'Constitutional Status & Voting Rights',
-      description: 'Article I Section 8 Clause 17 (District Clause — Congress has exclusive legislative authority over the federal district). No voting representation in Congress: no senators, no voting House member. Non-voting Delegate to US House (can vote in committee, NOT on floor; Eleanor Holmes Norton serving since 1991, retiring 2026, expiresAt: 2027-01-03). 23rd Amendment (ratified 1961, DC gets electoral votes equal to least-populous state — currently 3; first presidential vote 1964). "Taxation Without Representation" license plate motto. DC Voting Rights Amendment (1978, passed Congress but expired 1985 without ratification). DC statehood debate (proposed name: Washington, Douglass Commonwealth, honoring Frederick Douglass; House passed statehood bill 2019 and 2021, Senate has not).',
+      description: 'Article I Section 8 Clause 17 (District Clause — Congress has exclusive legislative authority over the federal district). No voting representation in Congress: no senators, no voting House member. Non-voting Delegate to US House (can vote in committee, NOT on floor; Robert White Jr. from January 3, 2027, succeeding Eleanor Holmes Norton, who served from 1991; expiresAt: 2029-01-03). 23rd Amendment (ratified 1961, DC gets electoral votes equal to least-populous state — currently 3; first presidential vote 1964). "Taxation Without Representation" license plate motto. DC Voting Rights Amendment (1978, passed Congress but expired 1985 without ratification). DC statehood debate (proposed name: Washington, Douglass Commonwealth, honoring Frederick Douglass; House passed statehood bill 2019 and 2021, Senate has not).',
     },
     {
       slug: 'dc-courts-judiciary',
@@ -81,10 +81,10 @@ export const washingtonDcConfig: LocaleConfig = {
   ],
 
   officeholders: [
-    { name: 'Muriel Bowser', role: 'Mayor', termEnd: '2027-01-02T00:00:00Z' },
-    { name: 'Phil Mendelson', role: 'Council Chair', termEnd: '2027-01-02T00:00:00Z' },
-    { name: 'Brian Schwalb', role: 'Attorney General', termEnd: '2027-01-02T00:00:00Z' },
-    { name: 'Eleanor Holmes Norton', role: 'Delegate to Congress', termEnd: '2027-01-03T00:00:00Z' },
+    { name: 'Janeese Lewis George', role: 'Mayor', termStart: '2027-01-02T00:00:00Z', termEnd: '2031-01-02T00:00:00Z' },
+    { name: 'Phil Mendelson', role: 'Council Chair', termEnd: '2031-01-02T00:00:00Z' },
+    { name: 'Brian Schwalb', role: 'Attorney General', termEnd: '2031-01-02T00:00:00Z' },
+    { name: 'Robert White Jr.', role: 'Delegate to Congress', termStart: '2027-01-03T00:00:00Z', termEnd: '2029-01-03T00:00:00Z' },
   ],
 
   topicDistribution: {
