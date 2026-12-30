@@ -11585,8 +11585,8 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
     log = go(0, f'lifted for this batch by {RULE}')
     for end in (f'rulings/{RULE}.md', 'codes/a.json', 'findings/b.json', 'approve-skip.txt'):
         assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
-    go(1, 'does not list the batch same-sex-marriage/ow-zz', batch='ow-zz')
-    go(1, 'does not list the batch healthcare/ow-us', topic='healthcare')
+    go(0, f'lifted for this batch by {RULE}', batch='ow-zz')   # it covers every later batch of the topic that meets the conditions
+    go(1, 'covers same-sex-marriage only', topic='healthcare')
     go(1, 'does not list the batch same-sex-marriage/ow-us', uncompared_ruling='process.same-sex-marriage-sponsor-lists')
     go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
     go(1, 'not in approve-skip.txt: Bo B', skip='Ann A\nCy C\n')
@@ -11602,6 +11602,30 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
     # at approval a signed paper is typed `record`, so the own-words condition alone would let Ann (record) through
     go(1, 'not in approve-skip.txt: Ann A', which='batch-approve', skip='Bo B\n')
     go(0, 'every condition holds', which='batch-approve')
+
+
+@check
+def auto_yes_lets_three_same_sex_marriage_batches_through_on_one_roll_call(t):
+    """Chris Andrews, 2026-12-30: three small same-sex-marriage batches rest on one vote each. Their one roll call is
+    compared; the exception reaches no other batch, and no act that was not compared."""
+    n = 0; RULE = 'process.same-sex-marriage-one-roll-call'
+    def go(want, word, b=('v2',), **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['v1'], 'b': list(b), 'c': []}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'same-sex-marriage', 'batch': 'ut-01', 'roll_calls_compared': 1, 'member_votes_compared': 2, 'cosponsorships_compared': 0,
+             'uncompared_ruling': RULE, 'not_compared': 'no vote was left out: the batch cites one roll call', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        if want: assert [c['name'] for c in ay_log(B, 'batch-write')['conditions'] if not c['held']] == ['desk-check']
+    go(0, f'lifted for this batch by {RULE}')
+    go(1, 'does not list the batch same-sex-marriage/ut-02', batch='ut-02')
+    go(1, 'does not list the batch healthcare/ut-01', topic='healthcare')
+    go(1, 'one roll call', roll_calls_compared=0, member_votes_compared=0)
+    go(1, 'the results cite 3 act(s), but 2 vote(s)', b=('v2', 'f1'))
+    go(1, 'rests on votes alone', cosponsorships_compared=1)
+    go(1, 'has a position that cites no act', b=())
+    go(1, 'differences is 1', differences=1)
 
 
 ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',

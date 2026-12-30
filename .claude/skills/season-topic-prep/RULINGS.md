@@ -464,13 +464,22 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 ### Same-sex-marriage batches that rest on own words or a signed paper may be written, and stay in review
 - **Ruling:** a same-sex-marriage batch whose people rest only on their own words or on a paper they signed may be
   written to the hidden draft without compared roll calls. The checks of the quotes, the signatures and the readers take
-  their place. Batches: `same-sex-marriage/ow-us`, `same-sex-marriage/ow-st`, `same-sex-marriage/ow-lo`,
-  `same-sex-marriage/sp-us`.
+  their place. This covers every batch of this topic that meets the conditions below, later ones too; no batch needs to
+  be listed. First batches: `ow-us`, `ow-st`, `ow-lo`, `sp-us`. `desk-check.json` names this ruling in
+  `uncompared_ruling` and says in `not_compared` that no vote is cited.
 - **They stay in review.** Everybody placed is named in `approve-skip.txt`, and nobody is approved before the topic's
   own-words blind check has passed.
 - **What it does not lift:** every other condition of the check set. `auto_yes.py` reads what each cited act is from the
   source store and refuses the batch when one is a vote or a sponsorship, or when a placed person is missing from
   `approve-skip.txt`, at the write and at the approval.
+- **Date and source:** 2026-12-30, Chris Andrews.
+- **Scope:** same-sex-marriage, Season 3 draft, every batch that rests only on own words or signed papers.
+### Three same-sex-marriage batches that rest on one vote may be written with that one roll call compared
+- **Ruling:** three same-sex-marriage batches whose people each rest on one vote and no sponsorship may be written to the
+  hidden draft with their one official roll call compared: `same-sex-marriage/ut-01`, `same-sex-marriage/co-loc`,
+  `same-sex-marriage/wa-loc`. No other batch is covered; a later one needs its own yes.
+- **What it does not lift:** every other condition of the check set. Every vote the results cite was compared with no
+  difference, and `auto_yes.py` refuses the batch when they cite anything else.
 - **Date and source:** 2026-12-30, Chris Andrews.
 - **Scope:** same-sex-marriage, Season 3 draft, the batches listed above.
 ## Stage 5 rulings

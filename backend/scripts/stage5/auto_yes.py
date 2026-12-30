@@ -43,9 +43,11 @@ batch-write
                       batches it lists; those may cite votes too, and each cited vote must have been compared. There a
                       sponsorship missing from the printed list passes only when `found_in_both_collections` gives it as
                       LegiScan and Open States both list it, with the reason it is not printed.
-                      process.same-sex-marriage-own-words lifts the minimums for the batches it lists that rest only on
+                      process.same-sex-marriage-own-words lifts the minimums for every batch of that topic that rests only on
                       own words or signed papers (kinds read from the source store); everybody placed must be named in
                       approve-skip.txt, here and at the approval (own_words_problem).
+                      process.same-sex-marriage-one-roll-call lifts the second roll call for the batches it lists that
+                      rest on votes alone, each compared (one_call_problem).
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -127,6 +129,8 @@ SPONSOR_LISTS = 'process.same-sex-marriage-sponsor-lists'
 SPONSOR_LISTS_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SPONSOR_LISTS}.md')
 OWN_WORDS_SSM = 'process.same-sex-marriage-own-words'
 OWN_WORDS_SSM_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{OWN_WORDS_SSM}.md')
+ONE_CALL = 'process.same-sex-marriage-one-roll-call'
+ONE_CALL_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{ONE_CALL}.md')
 SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
@@ -333,6 +337,18 @@ def own_words_problem(b, d):
     return ''
 
 
+def one_call_problem(b, d):
+    """'' when the batch rests on votes alone, one roll call was compared, and every cited act is one of its votes."""
+    c = json.loads(read(b, 'recipe.json')); votes = d['member_votes_compared']; cited = 0
+    if d['roll_calls_compared'] != 1 or votes < 1: return f'{ONE_CALL} covers a batch whose one roll call was compared'
+    if d.get('cosponsorships_compared') or d.get('cosponsor_names_not_found'): return f'{ONE_CALL} covers a batch that rests on votes alone'
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') == 'seated' and not ids: return f'{pid} has a position that cites no act'
+        cited += len(ids)
+    return '' if cited == votes else f'the results cite {cited} act(s), but {votes} vote(s) were compared: every cited act must be compared'
+
+
 def placed_rows(b):
     import csv, io
     return [r for r in csv.DictReader(io.StringIO(read(b, 'research.csv'))) if (r.get('value') or '').strip() not in ('', '0')]
@@ -349,15 +365,16 @@ def uncompared_allowed(b, d):
     lists the batches as `<topic>/<batch folder>`; no other batch passes, whatever its desk-check.json says."""
     rid = d.get('uncompared_ruling')
     path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING,
-            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING}.get(rid) if isinstance(rid, str) else None
-    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SPONSOR_LISTS!r} or {OWN_WORDS_SSM!r}'
+            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING, ONE_CALL: ONE_CALL_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SPONSOR_LISTS!r}, {OWN_WORDS_SSM!r} or {ONE_CALL!r}'
     p = watch(path)
     if not os.path.exists(p): return False, f'{rid} is missing'
     t = open(p, encoding='utf-8').read()
     fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
     if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{rid} is not active'
     name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
-    if f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
+    # the own-words ruling covers every batch of its topic that meets own_words_problem; the others name each batch
+    if rid != OWN_WORDS_SSM and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
     if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
     for k in ('roll_calls_compared', 'member_votes_compared'):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
@@ -367,7 +384,10 @@ def uncompared_allowed(b, d):
     if rid == OWN_WORDS_SSM:
         bad = own_words_problem(b, d)
         if bad: return False, bad
-    return True, f'{rid} lists {name}'
+    if rid == ONE_CALL:
+        bad = one_call_problem(b, d)
+        if bad: return False, bad
+    return True, f'{rid} covers {name}'
 
 
 def desk_check_ok(b):
