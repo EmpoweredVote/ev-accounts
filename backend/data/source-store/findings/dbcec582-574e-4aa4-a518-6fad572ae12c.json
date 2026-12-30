@@ -384,6 +384,46 @@
         "fetched_at": "2026-12-28T17:20:16.115Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "69e2f219b8d4a9018c542a9f9a567a31ea3cf65f1fff4dc71b6f595456e1536c",
+      "kind": "own-words",
+      "url": "https://www.keishaforgovernor.com/news/reports-showing-more-than-500000-georgians-lost-health-care-coverage-due-to-trumps-aca-cuts",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Last week, Bottoms announced her CARE Plan for a Healthier Georgia which will expand Medicaid to cover more Georgians, pursue targeted state premium support to prevent Georgians who rely on the ACA from losing coverage, and protect Georgia’s rural hospitals by increasing reimbursements and providing support to keep rural hospitals open.",
+      "note": "Campaign site news release (2026 governor race) describing her CARE Plan: Medicaid expansion and state premium support",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e2591e71e7a53ad03a48f4699d8d28bb216ad8a2bcbf79507a0dd82a9dea1b07",
+      "kind": "own-words",
+      "url": "https://www.keishaforgovernor.com/news/keisha-lance-bottoms-urges-congress-to-act-before-georgians-lose-affordable-coverage",
+      "date": "2025-10-09",
+      "date_precision": "day",
+      "passage": "These tax credits have kept health care affordable for families across our state, and letting them expire will mean higher costs, fewer insured Georgians, and more hospitals shutting their doors.",
+      "note": "Campaign news release, on extending the enhanced ACA tax credits",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 20",
+        "fetched_at": "2026-12-30T01:50:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
