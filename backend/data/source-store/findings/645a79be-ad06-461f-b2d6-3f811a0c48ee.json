@@ -3415,6 +3415,75 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd2bb785d0d6f88f121370afd18b457a9d7db73a378c35d83a394d5806b735e8",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB871",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-871-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 871 (2021): Political Reform Act of 1974: contribution prohibitions.",
+      "subjects": [
+        "to bar investor-owned utilities from giving to candidates for state office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "481c49dbbbb84b68eedf50496447a369fb9d0459cb74e4e41f8eb86e43d65736",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB2079",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-2079-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 2079 (2020): Political Reform Act of 1974: contribution prohibitions.",
+      "subjects": [
+        "to bar investor-owned utilities from giving to candidates for state office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "af63b68b2a87375bb8513565020e9ad04677ab5033d58207a2fc8bdcab94cf43",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "yea",
+      "motion": "AB 571 Mullin Assembly Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, AB 571 Mullin Assembly Third Reading, 2019-05-29: yea (tally 65–13).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

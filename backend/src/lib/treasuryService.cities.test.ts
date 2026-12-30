@@ -3,7 +3,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 const query = vi.hoisted(() => vi.fn());
 vi.mock('./db.js', () => ({ pool: { query } }));
 
-import { getCities } from './treasuryService.js';
+import { getCities, resetCitiesIndexCache } from './treasuryService.js';
 
 /**
  * Unit coverage for GET /api/treasury/cities' optional `?slug=` filter.
@@ -33,6 +33,7 @@ const NO_ROWS = { rows: [] };
 const WHERE_CLAUSE = /^[ \t]*WHERE .*\r?\n/m;
 
 beforeEach(() => {
+  resetCitiesIndexCache();
   query.mockReset();
   query.mockResolvedValue(NO_ROWS);
 });
@@ -431,5 +432,31 @@ describe('getCities — the two query shapes', () => {
       await getCities(mode, 'plano-tx', filters);
       expect(sql()).toMatch(/ORDER BY m\.name\s*$/);
     }
+  });
+});
+
+describe('the whole index list is kept for 15 minutes', () => {
+  const ROW = { id: 'a', name: 'A', state: 'CA', entity_type: 'city', county_id: null, has_data: true, latest_year: '2024' };
+
+  it('answers the second call without a query, and gives the same list', async () => {
+    query.mockResolvedValue({ rows: [ROW] });
+    const first = await getCities('summary', undefined, { fields: 'index' });
+    expect(await getCities('summary', undefined, { fields: 'index' })).toEqual(first);
+    expect(query).toHaveBeenCalledTimes(1);
+  });
+
+  it('never answers a narrowed request or another shape from it', async () => {
+    query.mockResolvedValue({ rows: [ROW] });
+    await getCities('summary', undefined, { fields: 'index' });
+    await getCities('summary', undefined, { fields: 'index', state: 'CA' });
+    await getCities('summary', 'a-ca', { fields: 'index' });
+    await getCities('summary');
+    expect(query).toHaveBeenCalledTimes(4);
+  });
+
+  it('does not keep an empty list', async () => {
+    await getCities('summary', undefined, { fields: 'index' });
+    await getCities('summary', undefined, { fields: 'index' });
+    expect(query).toHaveBeenCalledTimes(2);
   });
 });

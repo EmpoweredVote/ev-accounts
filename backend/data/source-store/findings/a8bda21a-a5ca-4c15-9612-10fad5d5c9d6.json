@@ -2351,6 +2351,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2d35c5bd819dac65cebf2fe291931c880eaa5fbe0ba82ec944ce4c78f101034a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3735",
+      "date": "2018-12-10",
+      "date_precision": "day",
+      "instrument_id": "US-S-3735-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3735 (2018): SuperPAC Elimination Act of 2018",
+      "subjects": [
+        "to let citizens and lawful permanent residents give any amount directly to candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "657fb7de6882a464b69e69906e2288c145f2b687f58e205918710fe00a3ed92f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/senate-bill/3488",
+      "date": "2016-11-30",
+      "date_precision": "day",
+      "instrument_id": "US-S-3488-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3488 (2016): SuperPAC Elimination Act of 2017",
+      "subjects": [
+        "to let citizens and lawful permanent residents give any amount directly to candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -424,7 +424,10 @@ NEAR_LINES = {}  # (full_name, text url) -> a second Maine sponsor line that sta
 def special_no(sp, url):
     """The number of a special session. Texas prints it in its bill address (LegSess=892: the 89th, second special), and a
     store id there can carry S1 for any of them (TX-HB-144-S1-2025 is of the second; abortion tx-01, 2026-12-24). Indiana
-    prints it too, /legislative/2022ss1/, and there the store id names no special session at all (IN-SB-1-2022; in-01)."""
+    prints it too, /legislative/2022ss1/, and there the store id names no special session at all (IN-SB-1-2022; in-01).
+    Utah prints it as ~2020S4 (the 2020 Fourth Special Session, UT-HB-4003-2020; school-vouchers ut-01)."""
+    ut = re.search(r'le\.utah\.gov/~\d{4}S(\d)/', url or '')
+    if ut: return ut.group(1)
     ind = re.search(r'iga\.in\.gov/legislative/\d{4}ss(\d)/', url or '')
     if ind: return ind.group(1)
     m = re.search(r'LegSess=\d\d([1-9])\b', url or '') if sp else None

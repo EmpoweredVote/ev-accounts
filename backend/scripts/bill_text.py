@@ -243,19 +243,27 @@ class LiveStore:
         r = self._q(f"select coalesce(jsonb_agg(to_jsonb(x)), '[]') from ({sql}) x", **v); return json.loads(r[0]) if r else []
 
     def candidates(self, b):
-        rows = self._json("""select b.id, b.external_id, b.title, s.name, s.source, extract(year from s.start_date)::int y from essentials.legislative_bills b
-            join essentials.legislative_sessions s on s.id = b.session_id
-            where s.jurisdiction = :'j' and s.id in (select id from essentials.legislative_sessions where jurisdiction = :'j')
-              and replace(upper(b.number), ' ', '') ~ :'rx'""", j=STATE_NAMES.get(b['state'], ''), rx=f"^{b['kind']}0*{b['number']}$")
+        """The state's sessions first (a small table), then only the bills of the sessions that cover the year: reading every
+        session's bills for each lookup was the largest reader among the research tools, 9 GB a day (2026-12-30)."""
+        fit = {}
+        for s in self.sessions(STATE_NAMES.get(b['state'], '')):
+            years = sorted(ot.session_years(s['name'])) or ([s['y']] if s['y'] else [])
+            if not years: continue
+            sp = special_code(0, s['name']); a, z = canon_years(b['state'], years[0], years[-1], sp)
+            if a <= b['year'] <= z: fit[s['id']] = (a, z, sp, s['name'])
+        if not fit: return []
+        rows = self._json("""select b.id, b.title, b.session_id from essentials.legislative_bills b where b.session_id = any(string_to_array(:'ids', ',')::uuid[])
+              and replace(upper(b.number), ' ', '') ~ :'rx'""", ids=','.join(sorted(fit)), rx=f"^{b['kind']}0*{b['number']}$")
         out = []
         for r in rows:
-            years = sorted(ot.session_years(r['name'])) or ([r['y']] if r['y'] else [])
-            if not years or not r['title']: continue
-            sp = special_code(0, r['name']); a, z = canon_years(b['state'], years[0], years[-1], sp)
-            if a <= b['year'] <= z:
-                out.append({'state': b['state'], 'kind': b['kind'], 'number': b['number'], 'start': a, 'end': z, 'special': sp, 'title': r['title'],
-                            'title2': '', 'legiscan_id': None, 'session': r['name'], 'texts': [], 'bill_uuid': r['id']})
+            if not r['title']: continue
+            a, z, sp, name = fit[r['session_id']]
+            out.append({'state': b['state'], 'kind': b['kind'], 'number': b['number'], 'start': a, 'end': z, 'special': sp, 'title': r['title'],
+                        'title2': '', 'legiscan_id': None, 'session': name, 'texts': [], 'bill_uuid': r['id']})
         return out
+
+    def sessions(self, jurisdiction):
+        return self._json("select id, name, extract(year from start_date)::int y from essentials.legislative_sessions where jurisdiction = :'j'", j=jurisdiction)
 
     def docs(self, key): return self._json("select * from essentials.bill_text_documents where bill_key = :'k' and superseded_by is null", k=key)
     def docs_for(self, scope, kind, number, year):

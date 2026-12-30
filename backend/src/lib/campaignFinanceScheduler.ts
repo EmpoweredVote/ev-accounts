@@ -33,7 +33,7 @@ import { createIndianaAdapter, indianaYears } from './adapters/indianaAdapter.js
 import { writeUnresolved } from './adapters/indianaAdapter.js';
 import { createSocrataAdapter } from './adapters/socrataAdapter.js';
 import { createNetfileAdapter, assertNetfileRunHealthy } from './adapters/netfileAdapter.js';
-import { createOcpfAdapter, assertOcpfRunHealthy } from './adapters/ocpfAdapter.js';
+import { createOcpfAdapter, assertOcpfRunHealthy, recordOcpfSourceFailure } from './adapters/ocpfAdapter.js';
 import { pool } from './db.js';
 import { currentFecCycle } from './fecCycle.js';
 import { FEC_LEAST_RECENTLY_TRIED_ORDER_SQL } from './fecBurstResume.js';
@@ -560,6 +560,8 @@ export async function runAdapterForAll(adapterName: string, opts: { deadline?: n
           `[ocpf] per-source timeout (${PER_SOURCE_TIMEOUT_MS}ms): source=${ps.id}`
         )), PER_SOURCE_TIMEOUT_MS);
 
+        // Millisecond precision matches runIngestion's own started_at, written just after this.
+        const attemptStartedAt = new Date();
         try {
           await runIngestion(
             createOcpfAdapter(controller.signal),
@@ -569,23 +571,16 @@ export async function runAdapterForAll(adapterName: string, opts: { deadline?: n
           console.log(`[campaignFinanceScheduler] ocpf: source=${ps.id} done`);
         } catch (err) {
           failed++;
-          console.error(
-            `[campaignFinanceScheduler] ocpf: source=${ps.id} error:`,
-            err instanceof Error ? err.message : String(err)
-          );
-          await pool.query(
-            `UPDATE transparent_motivations.ingestion_runs
-             SET status = 'failed', completed_at = NOW(), notes = $1
-             WHERE status = 'running'
-               AND politician_source_id = $2
-               AND election_cycle = $3`,
-            [err instanceof Error ? err.message : String(err), ps.id, OCPF_CYCLE_KEY]
-          ).catch((e: unknown) => console.warn('[campaignFinanceScheduler] ocpf: zombie cleanup failed:', e));
+          const message = err instanceof Error ? err.message : String(err);
+          console.error(`[campaignFinanceScheduler] ocpf: source=${ps.id} error:`, message);
+          // Sets errors >= 1 (it was NULL on every failed row) and fills notes on a zombie row.
+          await recordOcpfSourceFailure(ps.id, OCPF_CYCLE_KEY, attemptStartedAt, message)
+            .catch((e: unknown) => console.warn('[campaignFinanceScheduler] ocpf: failure record failed:', e));
         } finally {
           clearTimeout(timeoutId);
         }
       }
-      // Every source has had its run; a run where all of them failed exits non-zero.
+      // Every source has had its run; a run where more than half failed exits non-zero.
       assertOcpfRunHealthy({ sources: sources.length, failed });
       break;
     }

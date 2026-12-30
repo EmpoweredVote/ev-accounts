@@ -3295,6 +3295,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "50e42a7588df7cb840f85c8dffaa4971a4a2f60393cfe880cd6358287234faa6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/6286",
+      "date": "2010-09-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6286-2010",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 6286 (2010): Free Speech and Citizen Fairness Act of 2010",
+      "subjects": [
+        "to end the yearly cap on the total that one person may give to all federal candidates and to political committees outside the national parti"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

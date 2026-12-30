@@ -1144,18 +1144,52 @@ export async function refreshSummaryAgg(politicianSourceId: string, cycle: strin
  * PRUNES rows (Cal-Access drops superseded amendments) can empty a cycle, and a cycle with
  * no contributions left would otherwise never be revisited, leaving its agg row stale.
  * refreshSummaryAgg deletes the agg row for such a cycle.
+ *
+ * When it fails, the source's rows are marked old (refreshed_at = epoch) before the error is passed on, so
+ * that summaryAggIsFresh says no and the next run tries again even if it changes nothing itself.
  */
 export async function refreshSummaryAggForSource(politicianSourceId: string): Promise<void> {
-  const cyclesRes = await pool.query<{ election_cycle: string }>(
-    `SELECT election_cycle FROM transparent_motivations.contributions
-     WHERE politician_source_id = $1
-     UNION
-     SELECT election_cycle FROM transparent_motivations.contribution_summary_agg
-     WHERE politician_source_id = $1`,
-    [politicianSourceId]
-  );
-  for (const r of cyclesRes.rows) {
-    await refreshSummaryAgg(politicianSourceId, r.election_cycle);
+  try {
+    const cyclesRes = await pool.query<{ election_cycle: string }>(
+      `SELECT election_cycle FROM transparent_motivations.contributions
+       WHERE politician_source_id = $1
+       UNION
+       SELECT election_cycle FROM transparent_motivations.contribution_summary_agg
+       WHERE politician_source_id = $1`,
+      [politicianSourceId]
+    );
+    for (const r of cyclesRes.rows) {
+      await refreshSummaryAgg(politicianSourceId, r.election_cycle);
+    }
+  } catch (err) {
+    await pool.query(
+      `UPDATE transparent_motivations.contribution_summary_agg SET refreshed_at = 'epoch'
+        WHERE politician_source_id = $1`,
+      [politicianSourceId]
+    ).catch(() => undefined);
+    throw err;
+  }
+}
+
+/**
+ * True when this source's summary was rebuilt recently enough that an ingest which changed nothing may
+ * leave it alone. The limit is 7 to 13 days, set by the source's id, so that sources refreshed on one day
+ * do not all come due on one day. A source with no summary row is never fresh. Reads the small agg table
+ * only; a failed read answers "not fresh", which costs one refresh.
+ */
+export async function summaryAggIsFresh(politicianSourceId: string, now: Date = new Date()): Promise<boolean> {
+  const maxAgeDays = 7 + (parseInt(politicianSourceId.slice(0, 4), 16) || 0) % 7;
+  try {
+    const { rows } = await pool.query<{ oldest: Date | null }>(
+      `SELECT min(refreshed_at) AS oldest
+         FROM transparent_motivations.contribution_summary_agg
+        WHERE politician_source_id = $1`,
+      [politicianSourceId]
+    );
+    const oldest = rows[0]?.oldest;
+    return oldest != null && now.getTime() - new Date(oldest).getTime() < maxAgeDays * 86_400_000;
+  } catch {
+    return false;
   }
 }
 

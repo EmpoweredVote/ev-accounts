@@ -661,6 +661,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "86c3a71434bc12387441d3c82939f5e1a5629428560fff285c24e74c316d7bdf",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb11",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-11-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 11 (2023): Establish the Backpack Scholarship Program",
+      "subjects": [
+        "let every student get a state scholarship for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88ffd656676ac33d8429801b0dbe2eb40caf24cd2bee051f2b17e09abbc44f3a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb96",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-96-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 96 (2025): Make state operating appropriations for FY 2026-27",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -413,11 +413,13 @@ for (const s of allStances) {
   idsByName.set(s.full_name, set);
 }
 const idsToLookUp = [...new Set([...idsByName.values()].flatMap((set) => [...set]))];
-// Compare as text so a malformed id in the CSV cannot throw a uuid cast error.
-const { rows: idRows } = idsToLookUp.length
+// Only well-formed ids are asked for, so a malformed one in the CSV cannot throw a uuid cast error. Compare as
+// uuid, not text: `id::text = ANY(...)` cannot use the primary key and read the whole index per call.
+const uuidsToLookUp = idsToLookUp.filter((id) => UUID_RE.test(id));
+const { rows: idRows } = uuidsToLookUp.length
   ? await pool.query<{ id: string; full_name: string; alternate_names: string[] | null }>(
-      `SELECT id::text AS id, full_name, alternate_names FROM essentials.politicians WHERE id::text = ANY($1::text[])`,
-      [idsToLookUp],
+      `SELECT id::text AS id, full_name, alternate_names FROM essentials.politicians WHERE id = ANY($1::uuid[])`,
+      [uuidsToLookUp],
     )
   : { rows: [] };
 const polById = new Map(idRows.map((p) => [p.id, p]));
@@ -593,7 +595,7 @@ if (duplicatePairs.length) {
 // A cited web.archive.org copy waits out the archive's request limit instead of reading as a broken link. When the
 // archive refuses us outright, ARCHIVE_CLOSED=1 asks it for nothing: those rows come out unread (RE-RESEARCH).
 const fetchSession = createVerificationFetchSession({
-  archiveRetryWaitsMs: [30_000, 60_000, 120_000], archiveClosed: process.env.ARCHIVE_CLOSED === '1',
+  liveRetryWaitsMs: [15_000, 30_000, 60_000], archiveRetryWaitsMs: [30_000, 60_000, 120_000], archiveClosed: process.env.ARCHIVE_CLOSED === '1',
 });
 const pages = pageRequests(NO_PAGE_REQUESTS);
 // On the Record meeting pages are a JS SPA with no transcript in the HTML: resolve them through

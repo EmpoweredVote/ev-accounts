@@ -5,8 +5,9 @@
  * readers such as ev-landing/briefing/refresh.mjs stop aggregating the 33 GB contributions table
  * themselves. ev-cto decision 0038 (Part A2): that briefing query read 19.2 GB per run.
  *
- * Runs once a day as the last step of the 'fec-burst' job (src/jobs/registry.ts), after the FEC
- * ingest has written its rows. The refresh is one sequential scan of contributions, so it needs a
+ * Runs as the last step of the daily 'fec-burst' job (src/jobs/registry.ts), after the FEC ingest has
+ * written its rows, but only on Mondays and Thursdays (UTC): its one reader is the briefing, published
+ * early on Tuesday and Friday, and each refresh reads the whole table (7.9 GB, 2026-12-30). The refresh is one sequential scan of contributions, so it needs a
  * statement_timeout far above the server's 30 s default; it sets one on its own connection only.
  *
  * Never throws: a failed refresh leaves yesterday's row in place and is logged. The ingest it
@@ -26,6 +27,30 @@ export interface ContributionTotals {
   max_cycle: string | null;
   refreshed_at: string;
   refresh_ms: number | null;
+}
+
+/** Monday and Thursday (UTC), or any day when the stored row is missing or over four days old. */
+export function totalsAreDue(now: Date, refreshedAt: Date | null): boolean {
+  if (!refreshedAt) return true;
+  return [1, 4].includes(now.getUTCDay()) || now.getTime() - refreshedAt.getTime() > 4 * 86_400_000;
+}
+
+/** The scheduled entry point: refresh when due. A failed look at the stored row refreshes. */
+export async function refreshContributionTotalsIfDue(now: Date = new Date()): Promise<ContributionTotals | null> {
+  let last: Date | null = null;
+  try {
+    const { rows } = await pool.query<{ refreshed_at: Date }>(
+      'SELECT refreshed_at FROM transparent_motivations.contribution_totals'
+    );
+    last = rows[0] ? new Date(rows[0].refreshed_at) : null;
+  } catch {
+    // Unknown age: refresh.
+  }
+  if (!totalsAreDue(now, last)) {
+    console.log(`[contributionTotals] not due: refreshed ${last?.toISOString()}`);
+    return null;
+  }
+  return refreshContributionTotals();
 }
 
 export async function refreshContributionTotals(): Promise<ContributionTotals | null> {

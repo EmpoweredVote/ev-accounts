@@ -294,6 +294,22 @@ def state_legiscan_reads_an_indiana_special_session(t):
 
 
 @check
+def state_legiscan_reads_a_utah_special_session(t):
+    """Utah, school-vouchers ut-01 (2026-12-30): HB 4003 of the 2020 Fourth Special Session is stored as UT-HB-4003-2020,
+    and only its page, /~2020S4/, says which session it is. Its five votes stayed unmapped."""
+    X, R = 'https://le.utah.gov/~2020S4/bills/static/HB4003.html', 'https://le.utah.gov/~2020/bills/static/HB0332.html'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [X, R]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda u, i, d, n: {'kind': 'record', 'url': u, 'act': 'yea', 'instrument_id': i, 'chamber': 'H', 'date': d, 'note': f'tally {n}', 'motion': 'House passed 3rd reading'}
+    json.dump({'findings': [v(X, 'UT-HB-4003-2020', '2020-04-23', '40-34'), v(R, 'UT-HB-332-2020', '2020-03-05', '46-24')]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, d, no, sp: {'roll_call_id': rc, 'date': d, 'desc': 'House passed 3rd reading', 'bill_url': f'https://open.pluralpolicy.com/ut/bills/2020{"S4" if sp else ""}/{no}/', 'openstates': True, 'bill_number': no, 'special': sp, 'state_link': f'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2020{"S4" if sp else "GS"}&voteid={rc}&house=H'}
+    json.dump([{'url': 'UT-HB-4003-2020|H|2020-04-23|40-34', 'hits': [h(7, '2020-04-23', 'HB4003', 1)]},
+               {'url': 'UT-HB-332-2020|H|2020-03-05|46-24', 'hits': [h(8, '2020-03-05', 'HB332', 0), h(9, '2020-03-05', 'HB332', 1)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'UT', '--host', 'le.utah.gov', '--topic', 'tp')
+    assert json.load(open(f'{B}/legiscan/unmapped.json')) == [], json.load(open(f'{B}/legiscan/unmapped.json'))
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly
@@ -11537,6 +11553,45 @@ def auto_yes_lets_a_signatures_only_healthcare_batch_through_and_no_other(t):
     B = glob.glob(f'{t}/1/s3-prep-tp/stage5/write/ma-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
     text = open(a.SIGNATURES_RULING).read(); assert 'status: active' in text
     open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SIGNATURES_RULING = f'{t}/off.md'
+    assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
+@check
+def auto_yes_lets_a_signatures_only_school_vouchers_batch_through_without_a_list(t):
+    """Chris Andrews, 2026-12-30: every school-vouchers batch that rests on bill signatures alone may be written when each
+    signature was found on the official bill, later states too. A vote, a missing name or another topic is refused."""
+    n = 0; RULE = 'process.school-vouchers-signatures-only'
+    def go(want, word, codes=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'], 'c': [], **(codes or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'school-vouchers', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 4, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'school-vouchers', 'batch': 'mn-01', 'roll_calls_compared': 0, 'member_votes_compared': 0, 'cosponsorships_compared': 3,
+             'cosponsor_names_not_found': [], 'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'codes/a.json', 'pids-write.txt'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(0, f'lifted for this batch by {RULE}', batch='zz-01')   # later states need no listing
+    go(1, 'covers school-vouchers only', topic='healthcare')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, '1 signature(s) not found on the official bill', cosponsor_names_not_found=['Ann A MN-HF-1-2025'])
+    go(1, 'found_in_both_collections is for', cosponsor_names_not_found=['Ann A MN-HF-1-2025'], found_in_both_collections=[{}])
+    go(1, '`cosponsor_names_not_found` must be a list', cosponsor_names_not_found=None)
+    go(1, 'cosponsorships_compared must be the true count', cosponsorships_compared=0)
+    go(1, 'this one has votes', roll_calls_compared=1, member_votes_compared=40)
+    go(1, 'the results cite 4 act(s), but 3 signature(s)', codes={'b': ['f3', 'a-vote']})
+    go(1, 'has a position that cites no act', codes={'b': [], 'a': ['f1', 'f2', 'f3']})
+    go(1, 'differences is 1', differences=1)
+    go(1, 'Russo is coded twice', odd=['Russo is coded twice'])
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    B = glob.glob(f'{t}/1/s3-prep-tp/stage5/write/mn-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+    text = open(a.SIGNATURES_SV_RULING).read(); assert 'status: active' in text
+    open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SIGNATURES_SV_RULING = f'{t}/off.md'
     assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
 
 
