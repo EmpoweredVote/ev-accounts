@@ -204,6 +204,32 @@
         "fetched_at": "2026-12-28T16:00:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "50b744ab549558b472042ef3d160c784358f2daa69f53397a006d3e8a9d26065",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280089073&chamber=H&serialnumber=177",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1841-2023",
+      "act": "nay",
+      "motion": "ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME House, ACC MAJ OUGHT NOT TO PASS REP, 2023-06-12: nay (tally 80–63). The motion was to accept a committee report that the bill ought not to pass: a Nay is a vote for the bill.",
+      "subjects": [
+        "create accounts of public education money that parents can use for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

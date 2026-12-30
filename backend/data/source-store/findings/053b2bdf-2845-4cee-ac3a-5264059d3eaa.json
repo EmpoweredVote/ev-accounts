@@ -268,6 +268,32 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b5f4f26c57ea267b196e73873f16ee3c0340e80301b1837146945f406dc3ba91",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280064223&chamber=S&serialnumber=207",
+      "date": "2017-06-01",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1132-2017",
+      "act": "yea",
+      "motion": "ACCEPT MAJ ONTP RPT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ME Senate, ACCEPT MAJ ONTP RPT, 2017-06-01: yea (tally 29–5). The motion was to accept a committee report that the bill ought not to pass: a Yea is a vote against the bill.",
+      "subjects": [
+        "create accounts of public education money that parents of children with disabilities can use for private school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 25)",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
