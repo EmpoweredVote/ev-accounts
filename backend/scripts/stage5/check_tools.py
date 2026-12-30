@@ -246,6 +246,35 @@ def state_legiscan_reads_two_copies_of_one_maine_roll_call(t):
 
 
 @check
+def state_legiscan_lines_a_governors_signature(t):
+    """Same-sex marriage, Virginia (2026-12-30): a governor's signed bills stopped the recipe as unmapped votes, though the
+    line writer and the verifier read a signature on LegiScan's bill page. An act of any other kind still stops."""
+    U = lambda n: f'https://lis.virginia.gov/bill-details/20261/HB{n}'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [U(1), U(2)]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    f = lambda n, a: {'kind': 'record', 'url': U(n), 'act': a, 'instrument_id': f'VA-HB-{n}-2026', 'date': '2026-02-06', 'note': ''}
+    json.dump({'findings': [f(1, 'signed'), f(2, 'vetoed')]}, open(f'{t}/f/a.json', 'w')); json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'VA', '--host', 'lis.virginia.gov', '--topic', 'tp')
+    assert [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')] == ['https://legiscan.com/VA/bill/HB1/2026']
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['VA-HB-2-2026']
+
+
+@check
+def state_legiscan_reads_a_resolution_named_by_letter(t):
+    """Michigan, same-sex marriage (2026-12-30): HJR U of 2004 has no number, so its votes stopped as "lacks a bill id" and
+    its sponsorships as "no bill id", and no saved journal page could answer them. A numbered bill still reads as before."""
+    U = 'https://www.legislature.mi.gov/documents/2003-2004/Journal/House/htm/2004-HJ-03-09-019.htm'; X = 'https://www.legislature.mi.gov/x.htm'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [U, X]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = {'kind': 'record', 'url': U, 'act': 'yea', 'instrument_id': 'MI-HJRU-2004', 'date': '2004-03-09', 'note': 'MI House, Third reading, 2004-03-09: yea (tally 65–38).', 'motion': 'Third reading'}
+    json.dump({'findings': [v, {**v, 'act': 'sponsor', 'url': X}, {**v, 'instrument_id': 'MI-HJR-2004'}]}, open(f'{t}/f/a.json', 'w')); json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'MI', '--host', 'www.legislature.mi.gov', '--topic', 'tp')
+    un = {u[2]: u[3] for u in json.load(open(f'{B}/legiscan/unmapped.json'))}
+    assert un == {'MI-HJRU-2004': 'yea: 0 LegiScan roll calls on 2004-03-09 with 65-38', 'MI-HJR-2004': 'yea: the finding lacks a bill id, chamber, tally or date'}, un
+    assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [['Ann Able', X, 'MI-HJRU-2004', 'sponsor']]
+
+
+@check
 def state_legiscan_reads_an_indiana_special_session(t):
     """Indiana, abortion in-01 (2026-12-24): SB 1 of the 2022 special session is stored as IN-SB-1-2022, and only its page,
     /legislative/2022ss1/, says which session it is. All 52 of its votes stayed unmapped, and a sponsorship would have
@@ -826,6 +855,33 @@ def evidence_cites_only_this_topics_roll_calls(t):
     out = open(f'{B}/research.csv').read()
     assert 'roll1.xml' in out, 'this topic\'s own roll call must be cited: ' + out
     assert 'roll2.xml' not in out, 'another topic\'s roll call must not be cited: ' + out
+
+
+@check
+def evidence_of_a_batch_with_several_states(t):
+    """A batch with people of several states has an empty state in recipe.json, so build_evidence.py ran with --state ''.
+    It then matched no person on the roster, and dropped every passage that is not quoted in the text (2026-12-30)."""
+    import hashlib as _h
+    B = f'{t}/b'; os.makedirs(f'{B}/pages'); os.makedirs(f'{t}/store/findings'); u = 'https://brief.example/a.pdf'
+    json.dump([{'politician_id': 'p1', 'full_name': 'Ann Poe'}], open(f'{B}/politicians.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\np1\tAnn Poe\tstate\tIL\n')
+    filler = 'The house was called to order and the members took up the calendar of the day in the usual way. ' * 12
+    ask = 'The signers ask the court to hold that the right in question applies to every couple in the same way and may not be denied.'
+    open(f'{B}/pages/{_h.sha1(u.encode()).hexdigest()}.txt', 'w').write(filler + ask + ' ' + filler + 'The brief is signed by Mayor Ann Poe of the city of Example and by the other mayors who are named in the list below. ' + filler)
+    json.dump({'politician_id': 'p1', 'findings': [{'id': 'f1', 'kind': 'record', 'act': 'signed', 'url': u, 'passage': ask, 'topic_keys': ['tp']}]}, open(f'{t}/store/findings/p1.json', 'w'))
+    for state in ('IL', ''):
+        write_csv(f'{B}/research.csv', [{'full_name': 'Ann Poe', 'topic_key': 'tp', 'value': '1', 'reasoning': 'Signed a brief.', 'evidence_type': 'record', 'blank_reason': '', 'source_url_1': u}])
+        for f in ('research-pre-evidence.csv', 'research.built.sha256'):
+            if os.path.exists(f'{B}/{f}'): os.remove(f'{B}/{f}')
+        run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings', '--level', 'state', '--state', state)
+        ev = [e['snippet'] for e in csv.DictReader(open(f'{B}/evidence.csv'))]
+        assert any('ask the court to hold' in s for s in ev), (state, ev)
+    # The recipe builds a shell line, where an empty value is no word at all: --state then took '--max-urls' for its state.
+    import importlib, shlex; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
+    for state, want in (('IL', 'IL'), ('', None)):
+        four = [c for c in rr.steps({'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': state, 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}, B)[4][1] if 'build_evidence.py' in c]
+        assert len(four) == 1, four
+        w = shlex.split(four[0]); assert (w[w.index('--state') + 1] if '--state' in w else None) == want, (state, four)
 
 
 @check
@@ -11482,6 +11538,121 @@ def auto_yes_lets_a_signatures_only_healthcare_batch_through_and_no_other(t):
     text = open(a.SIGNATURES_RULING).read(); assert 'status: active' in text
     open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SIGNATURES_RULING = f'{t}/off.md'
     assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
+@check
+def auto_yes_lets_a_same_sex_marriage_batch_through_when_every_sponsorship_is_on_the_official_list(t):
+    """Chris Andrews, 2026-12-30: a same-sex-marriage batch may be written with fewer than two roll calls compared when
+    every cited sponsorship is on the official sponsor list. Unlike healthcare's ruling it may cite votes too, but each
+    one must have been compared. A batch not listed, a name not found or an act nobody compared is still refused."""
+    n = 0; RULE = 'process.same-sex-marriage-sponsor-lists'
+    def go(want, word, codes=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3', 'v1'], 'c': [], **(codes or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'same-sex-marriage', 'batch': 'tx-01', 'roll_calls_compared': 1, 'member_votes_compared': 1, 'cosponsorships_compared': 3,
+             'cosponsor_names_not_found': [], 'uncompared_ruling': RULE, 'not_compared': 'nothing: one roll call is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'codes/a.json', 'pids-write.txt'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(1, 'does not list the batch same-sex-marriage/zz-01', batch='zz-01')
+    go(1, 'does not list the batch healthcare/tx-01', topic='healthcare')
+    go(1, 'does not list the batch same-sex-marriage/tx-01', uncompared_ruling='process.healthcare-signatures-only')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, '1 signature(s) not found on the official bill', cosponsor_names_not_found=['Ann A TX-HB-1-2025'])
+    both = {'name': 'Ann A', 'instrument': 'TX-HB-1-2025', 'legiscan': 'Ann A', 'openstates': 'Ann A', 'why_not_printed': 'the bill prints five names "and others"'}
+    miss = ['Ann A TX-HB-1-2025']
+    go(0, '1 sponsorship(s) not on the printed list, each in LegiScan and Open States: Ann A TX-HB-1-2025', cosponsor_names_not_found=miss, found_in_both_collections=[both])
+    go(1, 'Bo B TX-HB-1-2025', cosponsor_names_not_found=miss + ['Bo B TX-HB-1-2025'], found_in_both_collections=[both])
+    for k in ('legiscan', 'openstates', 'why_not_printed'):   # one collection alone is not enough, and the reason must be given
+        go(1, 'found_in_both_collections must give', cosponsor_names_not_found=miss, found_in_both_collections=[{**both, k: ''}])
+    go(1, 'found_in_both_collections must give', cosponsor_names_not_found=miss, found_in_both_collections='Ann A')
+    go(1, 'names a sponsorship that is not in cosponsor_names_not_found', found_in_both_collections=[both])
+    go(1, '`cosponsor_names_not_found` must be a list', cosponsor_names_not_found=None)
+    go(1, 'cosponsorships_compared must be the true count', cosponsorships_compared=0)
+    go(1, 'the results cite 5 act(s), but 3 signature(s) and 1 vote(s)', codes={'a': ['f1', 'f2', 'v2']})
+    go(1, 'the results cite 4 act(s), but 3 signature(s) and 0 vote(s)', roll_calls_compared=0, member_votes_compared=0)
+    go(1, 'has a position that cites no act', codes={'b': [], 'a': ['f1', 'f2', 'f3', 'v1']})
+    go(1, 'differences is 1', differences=1)
+    go(1, 'Russo is coded twice', odd=['Russo is coded twice'])
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    B = glob.glob(f'{t}/1/s3-prep-tp/stage5/write/tx-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+    text = open(a.SPONSOR_LISTS_RULING).read(); assert 'status: active' in text
+    open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.SPONSOR_LISTS_RULING = f'{t}/off.md'
+    assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
+@check
+def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_everybody_in_review(t):
+    """Chris Andrews, 2026-12-30: a same-sex-marriage batch that rests only on people's own words or on a paper they
+    signed has no roll call to compare. It may be written, and everybody in it stays in review until the blind check."""
+    n = 0; RULE = 'process.same-sex-marriage-own-words'
+    def go(want, word, acts=None, skip='Ann A\nBo B\nCy C\n', which='batch-write', cited=None, real_store=False, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1'], 'b': ['f2'], 'c': [], **(cited or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        os.makedirs(f'{d}/findings'); F = {'a': {'id': 'f1', 'kind': 'own-words'}, 'b': {'id': 'f2', 'kind': 'record', 'act': 'signed'}, **(acts or {})}
+        store = {} if real_store else {'STAGE5_FINDINGS_DIR': f'{d}/findings'}
+        for pid, f in F.items():
+            if f: json.dump({'findings': [f]}, open(f'{d}/findings/{pid}.json', 'w'))
+        if skip is not None: open(f'{B}/approve-skip.txt', 'w').write(skip)
+        k = {'topic': 'same-sex-marriage', 'batch': 'ow-us', 'roll_calls_compared': 0, 'member_votes_compared': 0,
+             'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay(which, B, env={**env, **store})
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, which)
+        if want: assert len([c for c in log['conditions'] if not c['held']]) == 1, log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'codes/a.json', 'findings/b.json', 'approve-skip.txt'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(0, f'lifted for this batch by {RULE}', batch='ow-zz')   # it covers every later batch of the topic that meets the conditions
+    go(1, 'covers same-sex-marriage only', topic='healthcare')
+    go(1, 'does not list the batch same-sex-marriage/ow-us', uncompared_ruling='process.same-sex-marriage-sponsor-lists')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, 'not in approve-skip.txt: Bo B', skip='Ann A\nCy C\n')
+    go(1, 'not in approve-skip.txt', skip=None)
+    go(1, "cites 'sponsor'", acts={'b': {'id': 'f2', 'kind': 'record', 'act': 'sponsor'}})
+    go(1, "cites 'yea'", acts={'a': {'id': 'f1', 'kind': 'record', 'act': 'yea'}})
+    go(1, 'is not in the source store', acts={'a': {'id': 'other', 'kind': 'own-words'}})
+    go(1, 'is not in the source store', acts={'a': None})
+    go(1, 'has a position that cites no act', cited={'a': []})
+    go(1, 'has votes', roll_calls_compared=1, member_votes_compared=1)
+    log = go(1, 'a: cited act f1 is not in the source store', real_store=True)   # without the override it reads the repo's own store
+    assert any(f.endswith('data/source-store/findings/a.json') for f in log['files']), log['files']
+    # at approval a signed paper is typed `record`, so the own-words condition alone would let Ann (record) through
+    go(1, 'not in approve-skip.txt: Ann A', which='batch-approve', skip='Bo B\n')
+    go(0, 'every condition holds', which='batch-approve')
+
+
+@check
+def auto_yes_lets_three_same_sex_marriage_batches_through_on_one_roll_call(t):
+    """Chris Andrews, 2026-12-30: three small same-sex-marriage batches rest on one vote each. Their one roll call is
+    compared; the exception reaches no other batch, and no act that was not compared."""
+    n = 0; RULE = 'process.same-sex-marriage-one-roll-call'
+    def go(want, word, b=('v2',), **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['v1'], 'b': list(b), 'c': []}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'same-sex-marriage', 'batch': 'ut-01', 'roll_calls_compared': 1, 'member_votes_compared': 2, 'cosponsorships_compared': 0,
+             'uncompared_ruling': RULE, 'not_compared': 'no vote was left out: the batch cites one roll call', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        if want: assert [c['name'] for c in ay_log(B, 'batch-write')['conditions'] if not c['held']] == ['desk-check']
+    go(0, f'lifted for this batch by {RULE}')
+    go(1, 'does not list the batch same-sex-marriage/ut-02', batch='ut-02')
+    go(1, 'does not list the batch healthcare/ut-01', topic='healthcare')
+    go(1, 'one roll call', roll_calls_compared=0, member_votes_compared=0)
+    go(1, 'the results cite 3 act(s), but 2 vote(s)', b=('v2', 'f1'))
+    go(1, 'rests on votes alone', cosponsorships_compared=1)
+    go(1, 'has a position that cites no act', b=())
+    go(1, 'differences is 1', differences=1)
 
 
 ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',

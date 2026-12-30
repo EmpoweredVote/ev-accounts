@@ -247,6 +247,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a8e0f0077bc1b9a8fa53f0436e17212ba3a1171d8efcf4b217faed891545ac7f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/70659",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1458-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1458 (2018): spouses; married couples; terminology",
+      "subjects": [
+        "a bill to end the ban on same-sex marriage in Arizona law and to use words such as \"spouse\" instead of \"husband\" and \"wife\""
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5be18a179229f33dff2d1fbde7a7028dd2baa115335bec462b61f2c2d216eed5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/73982",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1609-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1609 (2020): Antidiscrimination; housing; employment; public accommodations.",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

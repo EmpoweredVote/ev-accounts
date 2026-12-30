@@ -2294,6 +2294,50 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fddd4a3f22c030a086150611c6a37ad7293b9337d6def029c2dd84af270388b8",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5501&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-HB-5501-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 5501 (2026): Obergefell",
+      "subjects": [
+        "a request to the U.S. Supreme Court to reverse its 2015 marriage ruling and to restore marriage as a union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "59ab91954ffa67a7872b71b03a8139eba37e1046cff93cf50650aed11ea7af83",
+      "kind": "record",
+      "url": "http://www.scstatehouse.gov/billsearch.php?billnumbers=4949&session=122&summary=B",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SC-HB-4949-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4949 (2018): A BILL TO AMEND THE CODE OF LAWS OF SOUTH CAROLINA, 1976, BY ADDING SECTION 20-1-110 SO AS TO ENACT THE \"MARRIAGE AND CONSTITUTION RESTORATION ACT\"; TO DEFINE C",
+      "subjects": [
+        "a bill to stop South Carolina from recognizing any marriage that is not between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

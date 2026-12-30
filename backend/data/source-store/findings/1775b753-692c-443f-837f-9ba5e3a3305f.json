@@ -1,6 +1,27 @@
 {
   "politician_id": "1775b753-692c-443f-837f-9ba5e3a3305f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2b4301e736557fcdabe00d51894fdce9ad2a16252291864a7a5baec8481ec35a",
+      "kind": "own-words",
+      "url": "https://www.washingtonblade.com/2026/07/15/christa-tichy-hopes-to-preserve-lgbtq-representation-in-md-house-of-delegates/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "Bonnie was a big advocate for marriage equality. I want to continue that, and you know, make sure that legislation that protects that is in place",
+      "note": "own words on same-sex couples (step 25)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 25",
+        "fetched_at": "2026-12-30T14:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

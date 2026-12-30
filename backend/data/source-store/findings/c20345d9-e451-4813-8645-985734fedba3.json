@@ -1785,6 +1785,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "def486628a9785c97b1b8045354596c719a99de3fdd3bb22d46d633bc4dcc7d4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4157",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4157-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 4157 (2025): Equal Dignity for Married Taxpayers Act",
+      "subjects": [
+        "a bill to give married same-sex couples the same treatment in tax law as other married couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3fc14aef7c029515234f4f9be5324f3c9628bc7d87c70c93dff6bab57df1f76e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4326",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4326-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 4326 (2023): PRIDE Act of 2023",
+      "subjects": [
+        "a bill to apply federal income tax rules to married same-sex couples in the same way as to other married couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -486,6 +486,56 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d93a6a57236fd76a2a58511966cc469aec1f9cff802145f779d149f22a8c94f4",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/Chapters_noln/CH_199_hb0601t.pdf",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-601-2023",
+      "act": "signed",
+      "motion": "signed the bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "Signed HB 601 (2023) into law: State Police Retirement System, Law Enforcement Officers’ Pension System, and Judges’ Retirement System – Surviving Spouse Benefit – Same–Sex Spouses",
+      "subjects": [
+        "a bill to let certain retired Maryland police officers and judges correct their pension choice for a same-sex partner they later married"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "685d09c40d9497fe0194f217e8149d2e3927057789c7ab4f6c25ea68fa620e9c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/Chapters_noln/CH_200_sb0454t.pdf",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-454-2023",
+      "act": "signed",
+      "motion": "signed the bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "Signed SB 454 (2023) into law: State Police Retirement System, Law Enforcement Officers' Pension System, and Judges' Retirement System - Surviving Spouse Benefit - Same-Sex Spouses",
+      "subjects": [
+        "a bill to give a pension benefit to surviving spouses of some retired police officers and judges who named a same-sex partner and later marr"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

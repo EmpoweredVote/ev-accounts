@@ -1044,6 +1044,56 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "daf3e70dcd95a5fdf675a6bcc8fe0c4493a8ca680b8f3994b9c7c84574d3bc07",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB311",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-311-2026",
+      "act": "yea",
+      "motion": "Passed House (66-Y 31-N 0-A)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA House, Passed House (66-Y 31-N 0-A), 2026-02-25: yea (tally 66–31).",
+      "subjects": [
+        "a bill to have voters decide on an amendment that replaces the same-sex marriage ban in the Virginia constitution with a rule that marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "400bb2a4cefee2be31c4ccfe5d2d9c7a086e7d8d834ee274220800b6367ca00a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SJ3",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SJR-3-2026",
+      "act": "yea",
+      "motion": "Agreed to by House (61-Y 32-N 0-A)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA House, Agreed to by House (61-Y 32-N 0-A), 2026-02-02: yea (tally 61–32).",
+      "subjects": [
+        "a proposed amendment to replace the same-sex marriage ban in the Virginia constitution with a rule that marriage licenses cannot be denied b"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

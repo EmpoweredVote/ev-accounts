@@ -70,7 +70,8 @@ export interface OfficialLine {
 }
 
 const CH = OFFICIAL_CHAMBERS.slice().sort((a, b) => b.length - a.length).join('|');
-const LINE = new RegExp(String.raw`^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?) \((${CH})(?:, (\d{4}-\d{2}-\d{2}))?\): `
+// Michigan names a joint resolution by letter, HJR U of 2004 (same-sex marriage, 2026-12-30): `HJRU` has no number.
+const LINE = new RegExp(String.raw`^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?|[HS]JR[A-Z]{1,2}) \((${CH})(?:, (\d{4}-\d{2}-\d{2}))?\): `
   + String.raw`"([^"]+)" \((.+), District ([^()]+)\) (?:voted (${OFFICIAL_SIDES.join('|')})|(is listed as a sponsor))\.$`);
 
 const SIGNED = /^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?): Signed by the Governor on (\d{4}-\d{2}-\d{2})\.$/;
@@ -192,7 +193,7 @@ export function printsDate(text: string, iso: string): boolean {
   const has = (re: string) => new RegExp(`(?<!\\d)(?:${re})(?!\\d)`, 'i').test(text);
   const md = `0?${M}([/-])0?${D}`;
   return has(`${y}-${m}-${d}|${y}${m}${d}`) || has(`${md}\\1(?:${y}|${y.slice(2)})`)
-    || has(`(?:${name}|${name.slice(0, 3)}\\.?|${name.slice(0, 4)}\\.)\\s+0?${D},?\\s+${y}`) || has(`0?${D}\\s+(?:${name}|${name.slice(0, 3)})\\.?,?\\s+${y}`)
+    || has(`(?:${name}|${name.slice(0, 3)}\\.?|${name.slice(0, 4)}\\.)\\s+0?${D},?\\s+${y}`) || has(`0?${D}[\\s-]+(?:${name}|${name.slice(0, 3)})\\.?,?[\\s-]+${y}`)
     || (has(`${m}/${d}(?!/)`) && has(y));
 }
 
@@ -217,7 +218,8 @@ export const printsSignature = (text: string, date: string): boolean => {
   // Massachusetts' bill history is a table of day, branch, action: "8/10/2026 Executive Signed by the Governor, Chapter 188 of the Acts of 2026".
   if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) Executive Signed by the Governor, Chapter \d+ of the Acts of \d{4}/g)].some((m) => printsDate(m[1], date))) return true;
   // Utah's bill history is a table of day, action, owner: "3/24/2022 Governor Signed Lieutenant Governor's office for filing".
-  if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
+  // Colorado's is day, location, action: "04/07/2025 Governor Governor Signed".
+  if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) (?:Governor )?Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
   return [...t.matchAll(/(?<!\bnot )\b(?:signed|approved) by (?:the )?governor(?: on|,)? /gi)].some((m) => {
     const rest = t.slice(m.index + m[0].length);
     const day = /^(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);

@@ -1,6 +1,27 @@
 {
   "politician_id": "68ddd350-1bbd-4783-a70f-0f477028e6bc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f2029ba116fdab716a4c1a555a40aa62b7b8404843bd0428a056e9578eaf0050",
+      "kind": "own-words",
+      "url": "https://www.votestickney.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We must also work toward real universal healthcare and an affordable system that covers our care needs.",
+      "note": "Priorities page of campaign site, health care section.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

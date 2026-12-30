@@ -1,6 +1,27 @@
 {
   "politician_id": "3a16e1e7-653b-42bb-8ba3-95138db2c56e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4f5a61de10eadb3d3b42c30b269cefc2a2b26cb4044dc07c7f730522bcf57043",
+      "kind": "own-words",
+      "url": "https://oci.georgia.gov/document/press-release-archive/king-risks-associated-health-care-sharing-ministries/download",
+      "date": "2019-08-22",
+      "date_precision": "day",
+      "passage": "While the law allows legitimate HCSMs to assist families with paying for medical needs, it is very important that you know exactly what you are signing up for,",
+      "note": "Quoted in 2019 news release as Insurance Commissioner, on health care sharing ministries outside traditional insurance",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

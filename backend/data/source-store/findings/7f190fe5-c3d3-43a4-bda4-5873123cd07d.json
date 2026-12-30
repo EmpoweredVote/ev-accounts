@@ -2785,6 +2785,75 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "296da795cd799f679623d226979169263c37fef13fa90a8829a948f2bd91c6e8",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2003-2004/Journal/House/htm/2004-HJ-03-09-019.htm",
+      "date": "2004-03-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HJRU-2004",
+      "act": "yea",
+      "motion": "Third reading, not adopted (two thirds needed)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MI House, Third reading, not adopted (two thirds needed), 2004-03-09: yea (tally 65–38).",
+      "subjects": [
+        "an amendment to the Michigan constitution to recognize only marriage between one man and one woman and to bar any legal equivalent, such as "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9575886d0ad723b388005efe66fab1fcfa0407481a6adabe87a2a370ca24eee8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-concurrent-resolution/25",
+      "date": "2011-03-08",
+      "date_precision": "day",
+      "instrument_id": "US-HCONRES-25-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Con.Res. 25 (2011): Expressing the sense of Congress with respect to the Obama administration's discontinuing to defend the Defense of Marriage Act.",
+      "subjects": [
+        "a resolution to criticize the Obama administration for no longer defending in court the federal law that defined marriage as one man and one"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3418d6731c97a9febac908f3efe8a3490ae1f9ad1cc95ee0fb72bd83ed9c3645",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2003-2004/jointresolutionintroduced/House/htm/2004-HIJR-U.htm",
+      "date": "2004-01-22",
+      "date_precision": "day",
+      "instrument_id": "MI-HJRU-2004",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR U (2004): MI-HJRU-2004",
+      "subjects": [
+        "an amendment to the Michigan constitution to recognize only marriage between one man and one woman and to bar any legal equivalent, such as "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

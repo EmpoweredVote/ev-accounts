@@ -716,6 +716,70 @@
         "fetched_at": "2026-12-28T05:17:47.123Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b201362dc787c43c7a5a21307890c5471ed3b6d9dfc2e2a5be4b2135f5c090cc",
+      "kind": "own-words",
+      "url": "https://www.arizonaagenda.com/p/new-lawmaker-q-and-a-democratic-rep-fcb",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Simacek’s HB2782 never got a committee hearing, but it would have established a consumer assistance program to help people file complaints with health insurance carriers.",
+      "note": "ACT: bill sponsored in the Arizona House, a consumer assistance program for complaints against health insurers; it got no hearing",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:20:45Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5364f22a26adaa0487ac9e1681d27a247fd3f7de3b7f1fdc11952f61d1668e28",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85632",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCR-2062-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 2062 (2026): same-sex marriage; constitutional right.",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Arizona constitution with a rule that marriage cannot be prohibited beca"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17311d12ecd296f60524ef5003a1d48cfd7b981c2ae3914feb14afbbf986fa66",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82383",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCR-2033-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 2033 (2025): same-sex marriage; constitutional right",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Arizona constitution with a rule that marriage cannot be prohibited beca"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

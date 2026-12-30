@@ -417,6 +417,53 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "29b1db8aa50f76e59450a2d1394a31dc57748b5977708915d4f2e2b4dec832ca",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=HF1054&SessionKey=239",
+      "date": "2013-05-09",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1054-2013",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2013-05-09: yea (tally 75–59).",
+      "subjects": [
+        "a bill to open civil marriage in Minnesota to any two people, with protections for religious groups"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb22b6da6456e756bab5df3b25132ccace20d7dcea40e006c6be62974cba1cbe",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1054&ssn=0&y=2013",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1054-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HF 1054 (2013): Civil marriage between two persons, exemptions, and protections based on religious association provided.",
+      "subjects": [
+        "a bill to open civil marriage in Minnesota to any two people, with protections for religious groups"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
