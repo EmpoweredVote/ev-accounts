@@ -237,6 +237,56 @@
           "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
         }
       }
+    },
+    {
+      "id": "92bbebeb2f085cf2725a6945d26cd46fbbf60efc188e79ba037a73078b401fd8",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/SB0062.html",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-62-2022",
+      "act": "nay",
+      "motion": "passed 3rd reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT House, passed 3rd reading, 2022-03-02: nay (tally 41–29).",
+      "subjects": [
+        "open Utah's scholarships for students with disabilities, which can pay for private school, to their brothers and sisters"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "64689e5b3677edc67ea0af4b797fa10dfeae2d824d8d7f345ffa56e2f24dc88d",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0331.html",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-331-2022",
+      "act": "nay",
+      "motion": "failed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT House, failed, 2022-02-28: nay (tally 22–53).",
+      "subjects": [
+        "create state-funded accounts for private school costs for families earning up to 5.55 times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -294,6 +294,22 @@ def state_legiscan_reads_an_indiana_special_session(t):
 
 
 @check
+def state_legiscan_reads_a_utah_special_session(t):
+    """Utah, school-vouchers ut-01 (2026-12-30): HB 4003 of the 2020 Fourth Special Session is stored as UT-HB-4003-2020,
+    and only its page, /~2020S4/, says which session it is. Its five votes stayed unmapped."""
+    X, R = 'https://le.utah.gov/~2020S4/bills/static/HB4003.html', 'https://le.utah.gov/~2020/bills/static/HB0332.html'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [X, R]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda u, i, d, n: {'kind': 'record', 'url': u, 'act': 'yea', 'instrument_id': i, 'chamber': 'H', 'date': d, 'note': f'tally {n}', 'motion': 'House passed 3rd reading'}
+    json.dump({'findings': [v(X, 'UT-HB-4003-2020', '2020-04-23', '40-34'), v(R, 'UT-HB-332-2020', '2020-03-05', '46-24')]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, d, no, sp: {'roll_call_id': rc, 'date': d, 'desc': 'House passed 3rd reading', 'bill_url': f'https://open.pluralpolicy.com/ut/bills/2020{"S4" if sp else ""}/{no}/', 'openstates': True, 'bill_number': no, 'special': sp, 'state_link': f'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2020{"S4" if sp else "GS"}&voteid={rc}&house=H'}
+    json.dump([{'url': 'UT-HB-4003-2020|H|2020-04-23|40-34', 'hits': [h(7, '2020-04-23', 'HB4003', 1)]},
+               {'url': 'UT-HB-332-2020|H|2020-03-05|46-24', 'hits': [h(8, '2020-03-05', 'HB332', 0), h(9, '2020-03-05', 'HB332', 1)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'UT', '--host', 'le.utah.gov', '--topic', 'tp')
+    assert json.load(open(f'{B}/legiscan/unmapped.json')) == [], json.load(open(f'{B}/legiscan/unmapped.json'))
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly

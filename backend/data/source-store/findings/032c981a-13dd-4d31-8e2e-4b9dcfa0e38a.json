@@ -1613,6 +1613,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8578f6ac041eb2cd482cc330eb66742f5c4b8718773f214472c3dcc96e243a66",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb33",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-33-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 33 (2023): Establishes operating appropriations for fiscal years 2024-2025",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "13d6f8af807ed1532fccab073b4452f29fb46cf32ff43c4f211c65b5c9efcb30",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/sb89",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-89-2019",
+      "act": "nay",
+      "motion": "Conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH House, Conference report agreed to, 2020-11-19: nay (tally 53–36).",
+      "subjects": [
+        "change many school laws, on career schools, colleges, school taxes and Ohio's private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
