@@ -1026,6 +1026,106 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f806f3583f7cccb3ad06066139d33f7b3b7955fb9910c4c65c81551963d2a230",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb61/",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-61-2021",
+      "act": "yea",
+      "motion": "Emergency Final Action - Passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Emergency Final Action - Passed, 2021-02-11: yea (tally 23–14).",
+      "subjects": [
+        "let more low-income students get private school scholarships that are paid by donors who receive a state tax credit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a2792ba866d5665310d5936e517d7db6e5567ec50563fe6bbec26d1972f0a29d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB83/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-83-2023",
+      "act": "yea",
+      "motion": "Emergency Final Action - Passed as amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Emergency Final Action - Passed as amended, 2023-02-23: yea (tally 22–16).",
+      "subjects": [
+        "open private school scholarships, paid by donors who receive a state tax credit, to families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc65d8f4c8e10c78d0ed3ce1a6d6067e26fbb07a6ce7d99b0dc914432c1a649b",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Adopt CCR",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Adopt CCR, 2026-03-27: yea (tally 29–10).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fed5df5a82c8b8a66f35688cd140cc7805ac76c632d0e6ffed31724b77e9133",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB361/",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-361-2025",
+      "act": "yea",
+      "motion": "Override",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KS Senate, Override, 2026-04-09: yea (tally 29–10).",
+      "subjects": [
+        "have Kansas join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 5 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
