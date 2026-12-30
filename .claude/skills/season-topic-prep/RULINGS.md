@@ -439,7 +439,7 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   draft with fewer than two compared roll calls, when every sponsorship it cites was found on the official sponsor
   list. Votes it cites are still compared, every one of them. Batches where all of this held:
   `same-sex-marriage/tx-01`, `same-sex-marriage/az-01`, `same-sex-marriage/sc-01`,
-  `same-sex-marriage/ky-01`, `same-sex-marriage/ky-02`, `same-sex-marriage/ks-02`,
+  `same-sex-marriage/ky-01`, `same-sex-marriage/ky-02`, `same-sex-marriage/ky-03`, `same-sex-marriage/ks-02`,
   `same-sex-marriage/fl-01`, `same-sex-marriage/hi-01`, `same-sex-marriage/ms-01`,
   `same-sex-marriage/sd-01`, `same-sex-marriage/tn-01`, `same-sex-marriage/lf-01`,
   `same-sex-marriage/fl-loc`, `same-sex-marriage/hi-loc`, `same-sex-marriage/mi-loc`,
