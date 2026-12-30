@@ -983,6 +983,28 @@ def desk_start_finds_a_reader_proved_under_another_topic(t):
 
 
 @check
+def a_new_topic_reads_the_bill_sessions_we_hold_and_never_the_live_api(t):
+    """2026-12-29: the ds folder of a topic was made by hand. A new topic had none, and onfile_env then left the vote tools on
+    the live LegiScan API. stage5_init.py makes the links; without them the vote tools stop, unless the live API was allowed."""
+    sys.path.insert(0, TOOLS)
+    import importlib; si = importlib.import_module('stage5_init'); importlib.reload(si); of = importlib.import_module('_onfile'); importlib.reload(of)
+    sys.path.remove(TOOLS)
+    S = f'{t}/stage5'; ds = f'{S}/legiscan/ds'; os.makedirs(S)
+    assert of.onfile_env(S, 'yy', env={}) == {}, 'a state we hold nothing of'
+    assert of.onfile_env(S, 'IN', env={'LEGISCAN_LIVE': '1'}) == {}, 'the runner allowed the live API'
+    try: of.onfile_env(S, 'IN', env={})
+    except SystemExit as e: assert 'stage5_init.py sessions' in str(e), e
+    else: raise AssertionError('no ds folder: the vote tools went on to the live API')
+    assert 'would link' in si.link_sessions(S, True) and not os.path.exists(ds), '--print writes nothing'
+    os.makedirs(ds); os.symlink('/somewhere/else', f'{ds}/IN-1'); L = si._door.listed(); whole = {n for n, r in L.items() if r['kind'] != 'partial'}
+    si.link_sessions(S, False)
+    assert set(os.listdir(ds)) == whole | {'IN-1'} and len(whole) > 600, 'every whole session, no partial one'
+    assert all(os.readlink(f'{ds}/{n}') == str(si._door.root() / L[n]['home']) for n in whole) and os.readlink(f'{ds}/IN-1') == '/somewhere/else'
+    os.remove(f'{ds}/IN-1'); assert si.link_sessions(S, False) == '', 'a second run changes nothing'
+    assert of._door.held('IN', ds), 'the tools see the sessions through the links'
+
+
+@check
 def stage5_init_links_the_queue_where_next_md_reads_it(t):
     """Voting-rights, 2026-12-03: stage5_init.py wrote the queue to the topic's stage5/STATE-QUEUE.md, while NEXT.md
     reads process-efficiency-2026-11/STATE-QUEUE-<topic>.md and stops when it is missing. The set-up links the one to

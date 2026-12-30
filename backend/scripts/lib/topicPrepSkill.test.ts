@@ -72,6 +72,30 @@ describe('season-topic-prep Stage 5', () => {
   });
 });
 
+// 2026-12-29: the storage rules stood only in SOURCE-STORE.md, which no page of a new topic's path named. S3 research filled the disk.
+describe('a new topic is led to the storage rules', () => {
+  const closing = () => read('STAGE5.md').split(/^## /m).find((x) => x.startsWith('Closing a topic')) ?? '';
+
+  it('SKILL.md says how bill sessions are read, and links the closing steps', () => {
+    const md = read('SKILL.md');
+    expect(md).toContain('packed');
+    expect(md).toContain('bill_sessions');
+    expect(md).toContain('Closing a topic');
+  });
+  it('the set-up checklist links the sessions and puts the closing steps in the NEXT file', () => {
+    const md = read('STAGE5-NEW-TOPIC.md');
+    expect(md).toContain('legiscan/ds');
+    expect(md).toContain('Closing a topic');
+    expect(md).toContain('NEXT.md');
+  });
+  it('STAGE5.md gives the closing commands in the order that is safe', () => {
+    const md = closing();
+    const at = ['check-explained.ts', 'no-result.ts', 'page -- check', 'page -- verify', 'page -- tidy --go', 'research_copies.py save', 'research-copies.tsv', 'research_copies.py free'].map((x) => md.indexOf(x));
+    expect(at.every((x) => x >= 0), JSON.stringify(at)).toBe(true);
+    expect([...at].sort((a, b) => a - b)).toEqual(at);
+  });
+});
+
 describe('season-topic-prep companion files', () => {
   const files = ['SKILL.md', 'STAGE4-RECIPE.md', 'SOURCE-STORE.md', 'ADVERSARIAL-CHECK.md', 'RULINGS.md',
     'templates/drafter-prompt.md', 'templates/BRIEF-census-local.md', 'templates/BRIEF-census-state.md', 'templates/BRIEF-stage1.md',
