@@ -1978,6 +1978,106 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "16fe348c74fe421e5b33929d10f62a47eb757f99c7b65f36251fdc141eb31201",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2022%20House%20Journal.pdf#hb2853-2022",
+      "date": "2022-06-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2853-2022",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2022-06-22: yea (tally 31–26).",
+      "subjects": [
+        "open Arizona's state-funded accounts for private school costs to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "87f9d22042d03b00b7b42eb0fb6fed1d5e949cd5f239399ce3b18377567614ca",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2023%20Senate%20Journal.pdf#hb2504-2023",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2504-2023",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2023-06-12: yea (tally 16–14).",
+      "subjects": [
+        "let children who are in foster care, or were before finishing high school, get private school scholarships paid by donations that earn a sta"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c082dc24c4d38348b814142a60cdd08fb21f3cce4b11463a1e2c1eb9ddce2eb6",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2023%20Senate%20Journal.pdf#sb1243-2023",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1243-2023",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2023-02-21: yea (tally 16–13).",
+      "subjects": [
+        "merge two state tax credits for donations to groups that pay private school scholarships into one, with no income limit for the students"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0089e71c25eaae20074a46be61011f5fed01c7827fc9a5ba5bdf0ef81cd1ba1c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83925",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1142-2026",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2026-02-25: yea (tally 16–11).",
+      "subjects": [
+        "have Arizona join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

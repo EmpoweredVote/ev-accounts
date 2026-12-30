@@ -431,6 +431,15 @@ class=UP>new <span style='font-size:10pt'>inner</span> rule</span> and gifts of 
         self.assertNotIn('{+name', m['marked']); self.assertIn('rule and gifts', m['plain'])
         self.assertEqual(bt.make_text(page, 'html', 'KS')['added'], 0)   # only Arizona's style sheet gives the class this meaning
 
+    def test_arizonas_plural_title_words_are_found_in_the_singular(self):
+        """AZ HB 2150 of 2014 and SB 1431 of 2017 were refused as another document: the title says scholarships and families, the law scholarship and family."""
+        c = dict(state='AZ', kind='HB', number='2150', start=2014, end=2014, special='', title='Empowerment scholarships; military families', title2='')
+        text = 'House Engrossed State of Arizona 2014 HOUSE BILL 2150. Be it enacted by the Legislature. Section 15-2401 is amended: an empowerment scholarship account for the family of a member of the armed forces. ' * 4
+        self.assertIn('title words', bt.check_identity(c, text.encode(), 'html', text, 'https://x/2014/hb2150h.htm'))
+        other = 'House Engrossed State of Arizona 2014 HOUSE BILL 2150. Be it enacted by the Legislature. Section 28-101 is amended: a motor vehicle dealer. ' * 5
+        with self.assertRaisesRegex(bt.Refusal, 'title words'): bt.check_identity(c, other.encode(), 'html', other, 'https://x/2014/hb2150h.htm')
+        with self.assertRaisesRegex(bt.Refusal, 'title words'): bt.check_identity(dict(c, state='KS'), text.encode(), 'html', text, 'https://x/2014/hb2150h.htm')
+
     def test_no_marks_is_unknown_until_a_person_checks(self):
         self.plant(cand('/plain')); d, _ = bt.get(self.s, self.ID); self.assertEqual(d['marks_status'], 'unknown')
         self.s.no_changes(d['id'], 'read the page: a new act'); self.assertEqual(bt.get(self.s, self.ID)[0]['marks_status'], 'no-changes')

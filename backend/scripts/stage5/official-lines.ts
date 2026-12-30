@@ -20,7 +20,7 @@ import { join, resolve } from 'node:path';
 import { readOfficialRecords } from '../../src/lib/officialRecordPages.js';
 import { loadGovernorTerms } from '../../src/lib/governorTerms.js';
 import { officialLinesFor, parseOfficialLine, parseSignedLine } from '../../src/lib/officialRecordEvidence.js';
-import { officialPerson, takeOfficialLines, takeUnmapped, withOwnPages, type Need, type RollCall, type Unmapped } from '../lib/officialLines.js';
+import { officialPerson, takeOfficialLines, takeUnmapped, unlistedHosts, withOwnPages, type Need, type RollCall, type Unmapped } from '../lib/officialLines.js';
 
 const B = resolve(process.argv[2] ?? '');
 const file = join(B, 'official-records.json');
@@ -65,6 +65,12 @@ const first = takeOfficialLines(withOwnPages(read<Record<string, Need[]>>('legis
 const old = 'legiscan/unmapped.json';
 const second = takeUnmapped(first.needs, existsSync(join(B, old)) ? read<Unmapped[]>(old) : [], linesOf, tallies, voted);
 const needs = second.needs; const added = [...first.added, ...second.added]; const left = first.left;
+const recipe = read<{ official_host?: string; votes?: string }>('recipe.json');
+const missing = added.length ? [] : unlistedHosts(records.byUrl.keys(), recipe.official_host ?? '', recipe.votes ?? 'legiscan-plan');
+if (missing.length) {
+  console.error(`0 official lines from ${records.byUrl.size} saved page(s), and "official_host" in recipe.json does not name ${missing.join(', ')}: the votes cited there were not looked up. Add it and run step 7 again`);
+  process.exit(1);
+}
 const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
 writeFileSync(join(B, out), csv.replace(/\s*$/, '\n') + added.map((a) => [a.name, topic, a.url, a.line, '1'].map(q).join(',') + '\n').join(''));
 writeFileSync(join(B, 'legiscan/needs.json'), JSON.stringify(needs, null, 1));

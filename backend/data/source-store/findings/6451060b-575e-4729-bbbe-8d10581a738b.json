@@ -523,6 +523,56 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "500d452bc66e3a7813e24074ed261b5d1606832507423dca93646e0e824a4d45",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2022%20House%20Journal.pdf#hb2853-2022",
+      "date": "2022-06-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2853-2022",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2022-06-22: nay (tally 31–26).",
+      "subjects": [
+        "open Arizona's state-funded accounts for private school costs to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0524459f0f331a12bc95fa566006a5255ece9c3a58405e1790c0bffc93bc2492",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2023%20House%20Journal.pdf#sb1243-2023",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1243-2023",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2023-05-15: nay (tally 31–27).",
+      "subjects": [
+        "merge two state tax credits for donations to groups that pay private school scholarships into one, with no income limit for the students"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
