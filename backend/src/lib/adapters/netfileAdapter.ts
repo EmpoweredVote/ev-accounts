@@ -560,11 +560,12 @@ async function upsertContributions(contributions: ContributionInsert[]): Promise
   }
 
   // Prune only after a clean write: a failed batch means the keep-set is not all in the table.
+  let removed = 0;
   if (totalErrors === 0) {
-    await pruneSuperseded(deduped);
+    removed = await pruneSuperseded(deduped);
   }
 
-  return { inserted: totalInserted, updated: totalUpdated, skipped: totalDropped, unresolved: 0, errors: totalErrors };
+  return { inserted: totalInserted, updated: totalUpdated, skipped: totalDropped, unresolved: 0, errors: totalErrors, removed };
 }
 
 /**
@@ -582,7 +583,7 @@ async function upsertContributions(contributions: ContributionInsert[]): Promise
  * on politician_source_id alone, so the planner cannot pick the (data_source,
  * source_transaction_id) index and read every row of the source system.
  */
-async function pruneSuperseded(contributions: ContributionInsert[]): Promise<void> {
+async function pruneSuperseded(contributions: ContributionInsert[]): Promise<number> {
   const sourceID = contributions[0].politician_source_id;
   const keep = contributions.map((c) => c.source_transaction_id);
   const res = await pool.query(
@@ -601,6 +602,7 @@ async function pruneSuperseded(contributions: ContributionInsert[]): Promise<voi
   if (res.rowCount) {
     console.log(`[netfileAdapter] source=${sourceID}: pruned ${res.rowCount} superseded row(s)`);
   }
+  return res.rowCount ?? 0;
 }
 
 // ---------------------------------------------------------------------------

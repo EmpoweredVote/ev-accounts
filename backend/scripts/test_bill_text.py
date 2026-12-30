@@ -393,6 +393,19 @@ class T(unittest.TestCase):
         for k in ({'title': 'Relating to: hunting licenses for minors'}, {'special': '1'}, {'start': 2025, 'end': 2025}):
             with self.assertRaisesRegex(bt.Stop, '2 sessions', msg=k): bt.choose(b, [dict(own), dict(os_, **k)])
 
+    def test_only_sessions_of_the_year_are_searched(self):
+        """Every lookup read all of a state's bills: 9 GB a day (2026-12-30)."""
+        S = [{'id': 'a', 'name': '2021-2022 Regular Session', 'y': 2021}, {'id': 'b', 'name': '2023-2024 Regular Session', 'y': 2023},
+             {'id': 'c', 'name': '2023-2024 First Special Session', 'y': 2023}, {'id': 'd', 'name': 'unnamed', 'y': None}]
+        asked = []
+        class L(bt.LiveStore):
+            def _json(self, sql, **v):
+                if 'legislative_bills' not in sql: return S
+                asked.append(v); return [{'id': 'u1', 'title': 'x', 'session_id': 'b'}, {'id': 'u2', 'title': '', 'session_id': 'c'}]
+        b = {'state': 'GA', 'kind': 'HB', 'number': '5', 'year': 2024}; got = L().candidates(b)
+        self.assertEqual(asked[0]['ids'], 'b,c'); self.assertEqual([(c['bill_uuid'], c['start'], c['end'], c['special'], c['session']) for c in got], [('u1', 2023, 2024, '', S[1]['name'])])
+        asked.clear(); self.assertEqual(L().candidates(dict(b, year=1999)), []); self.assertEqual(asked, [])
+
     def test_200_that_is_not_a_text_is_not_saved(self):
         for p in ('/shell', '/empty'):
             self.plant(cand(p))

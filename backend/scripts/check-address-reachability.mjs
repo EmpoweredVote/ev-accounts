@@ -334,7 +334,7 @@ async function classify(fullShapes) {
  * drop a point inside the district's own polygon and run the real address-search join. Anything
  * that fails to resolve itself is a live hole no set-based check can see.
  */
-async function roundTrip() {
+async function roundTrip(sample) {
   const { rows } = await pool.query(
     `WITH sample AS (
        SELECT d.id AS did, lower(d.state) AS st, d.district_type AS dt, d.label,
@@ -373,7 +373,7 @@ async function roundTrip() {
            AND ST_Covers(gp.geometry, s.pt)
       )
       ORDER BY s.st, s.dt, s.label`,
-    [ADDRESSABLE, SAMPLE],
+    [ADDRESSABLE, sample],
   );
   return rows;
 }
@@ -486,7 +486,11 @@ function bucketKey(r) {
   const mode = await shapeMode();
   console.log(`shapes: ${mode.full ? 'every polygon tested' : 'polygon validity not tested on this run'} — ${mode.why}`);
   const findings = await classify(mode.full);
-  const rt = (await roundTrip()).map((r) => ({ ...r, chk: 'ST_COVERS_ROUNDTRIP' }));
+  // On a push with no recent boundary change, a fifth of the sample: it is the first part of the same
+  // ordered list, and the daily run probes all of it. 500 districts read ~86 MB a run (2026-12-30).
+  const sample = mode.full || sampleIdx > -1 ? SAMPLE : Math.ceil(SAMPLE / 5);
+  console.log(`round trip: ${sample} districts`);
+  const rt = (await roundTrip(sample)).map((r) => ({ ...r, chk: 'ST_COVERS_ROUNDTRIP' }));
   const all = [...findings, ...rt];
 
   // observed[check][state|district_type] = count
