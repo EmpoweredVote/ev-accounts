@@ -735,6 +735,244 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "09917b7597824f22563d62c82984736790ca43bbf77c2a1a76f62c35f20d79cf",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb554",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-554-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 554 (2014): Requiring a private school participating in a parental choice program to employ certain special education staff and to comply with certain provisions of the Ame",
+      "subjects": [
+        "require private schools that take vouchers and enroll children with disabilities to employ licensed special education staff"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f31589e933636c700212c253fde5af81b3f2225203b5daaac73459c310f97e6f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/sen/bill/sb615",
+      "date": "2016-02-16",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-615-2015",
+      "act": "nay",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2016-02-16: nay (tally 19–13).",
+      "subjects": [
+        "change the rules of the state's scholarships that help children with disabilities attend private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b1b9f45947fb47952916820e251719fbb4922fd15c129eebc3664207ec4f3566",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/sen/bill/sb615",
+      "date": "2016-03-15",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-615-2015",
+      "act": "nay",
+      "motion": "Assembly Amendment 1 concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Assembly Amendment 1 concurred in, 2016-03-15: nay (tally 19–13).",
+      "subjects": [
+        "change the rules of the state's scholarships that help children with disabilities attend private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6db42b094716983e93e26a014819c46e1e4ff5f76f8008b515ca990fe2ff5930",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "nay",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2017-06-14: nay (tally 28–5).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9500cb664fee45c47ff5165aff819c9cb60e85b5a3fca6ca81b6eefd26bf5cb9",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/sen/bill/sb661",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-661-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 661 (2020): State aid to the resident school district of a pupil attending a private school under the Racine or statewide parental choice program. (FE)",
+      "subjects": [
+        "let voters in a school district decide whether the district's state aid is cut to pay for private school vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f9194acca9e88ed36ba9be69e38139098e1f2ed5e5fa4bb609c12028d405c7f1",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/sen/bill/sb816",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-816-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 816 (2020): Phasing out parental choice programs and the Special Needs Scholarship Program, repealing the achievement gap reduction program and the student achievement guar",
+      "subjects": [
+        "phase out the state's private school voucher programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0dd831049bbadb70554a744ccb9cb2ef02cec07856425d2b20c9f477cac31c93",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab970",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-970-2021",
+      "act": "nay",
+      "motion": "Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Read a third time and concurred in, 2022-03-08: nay (tally 20–11).",
+      "subjects": [
+        "end the income limits for the state's private school voucher programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cfe3314e99560741cd2a7584c23aeff3e29d683e093c05e71a30778b7d991da9",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb330",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-330-2023",
+      "act": "nay",
+      "motion": "Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, Read a third time and passed, 2023-06-14: nay (tally 24–9).",
+      "subjects": [
+        "raise the amount the state pays per student in its private school voucher programs, which have income limits, and in independent charter sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6e90cd047126abda90b4b299b2b9d917e9eb96de2b69fb92d917d36e7e25414a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab307",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-307-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 307 (2025): The pupil participation limit in the state parental choice program.",
+      "subjects": [
+        "keep a limit on how many students from each school district can use the statewide private school voucher program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "518ec912328130ea2c75bedd6f0f682823f62e006ae0e0c2f2c7ec6156ed9a3a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "nay",
+      "motion": "CONCURRENCE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, CONCURRENCE, 2026-01-21: nay (tally 18–15).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
