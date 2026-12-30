@@ -269,6 +269,156 @@
           "sha256": "6933ecc1981c83b3d7313eea18239a5ee7b0e3d3bd08cbb353141deb4dac3127"
         }
       }
+    },
+    {
+      "id": "3e832cc9524099f6fc0a72fa8dda6e12f56b4fe4bab3c58ccb3df0dcfdc5f64f",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1326/details",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1326-2025",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2025-02-18: yea (tally 65–28).",
+      "subjects": [
+        "end the income limit for scholarships that are paid by donors who receive a state tax credit and can be used for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f62766d7434c78ccf4b1bdba7a002e5241f533e62f28cd3c905a8cd99b2ea68",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2025-02-06: yea (tally 57–28).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "213f4c4e267fb63ee1b56da6d0eaba4b8c35aade623e80fb3ea80501a1e6f1c0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1515/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1515-2025",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2025-04-24: nay (tally 62–30).",
+      "subjects": [
+        "change several education rules, including letting families ask the state to look again at a private school voucher decision"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b916725f9a5de3a5d0299be7c6711698a18b57047b1e37ef0cfbf5f47cb58232",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/358/details",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-358-2025",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2025-04-24: yea (tally 58–28).",
+      "subjects": [
+        "change several education rules, including approved teaching materials and which private schools can take vouchers"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd501357e2b769840355e893f391edfc29609071e02e9e06812a75079271875b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/senate/373/details",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-373-2025",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Third reading, 2025-04-15: yea (tally 76–20).",
+      "subjects": [
+        "change several education rules, including a test program for sharing buses and buildings among charter and private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "26a44c7d590b42135a746e90e276657d56f232e26998ef2eee51f82fd875986d",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/house/1266/details",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1266-2026",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2026-02-27: yea (tally 66–30).",
+      "subjects": [
+        "change many education rules, including how the state corrects private school voucher payments"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

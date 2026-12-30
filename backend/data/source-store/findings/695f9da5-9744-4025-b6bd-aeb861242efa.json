@@ -158,6 +158,103 @@
           "sha256": "50a91629b8d081cbf90bac6f06b4ad9898fc2a851f7f4d32bab7e9c65707a4b1"
         }
       }
+    },
+    {
+      "id": "1f16e87e09a90f7924c19512524b307577e974eda674b4dce89ca38e163c79fa",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72695",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-446-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 446 (2026): Student Scholarship Organizations; State of Georgia to participate in the federal tax credit program for contributions of individuals to scholarship granting or",
+      "subjects": [
+        "have Georgia join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "800104f9666452854a626cf16593798a1af1bcffbcb847473ef51570957ab44d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "yea",
+      "motion": "Senate Vote #802",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Senate Vote #802, 2026-03-25: yea (tally 30–20).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a8e32c4b7eca39c59238f27bc0556e75b3631b0e46f31150e0592f7567f4f28",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70057",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "yea",
+      "motion": "Senate Vote #973",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Senate Vote #973, 2026-04-02: yea (tally 30–22).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32909494b4fba57a3a036af6f0f9be24c0202df31b6a0fc802a17494841f6b5a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72695",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-446-2025",
+      "act": "yea",
+      "motion": "Senate Vote #556",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA Senate, Senate Vote #556, 2026-02-18: yea (tally 31–21).",
+      "subjects": [
+        "have Georgia join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

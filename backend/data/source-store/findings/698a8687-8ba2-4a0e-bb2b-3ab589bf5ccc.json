@@ -169,6 +169,78 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aaea16fdefe79906b04612187296511b57e74ec7071a52b1e1390560746e7e56",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-02-28",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #142",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #142, 2017-02-28: nay (tally 111–62).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "75ce9aa3b34ad40afafb0a993d8dc713f12ee454fe81a70793ed8892610009c0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/50151",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-217-2017",
+      "act": "nay",
+      "motion": "Vote #396",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "GA House, Vote #396, 2017-03-30: nay (tally 100–65).",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee662f5a909f089102ca373514df2f3e3b4a68c50677517f1117c01699b8ef0a",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/37729",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-13-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 13 (2013): Protecting Public School Funds Act; enact",
+      "subjects": [
+        "end the state tax credit for donations that pay for private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -192,6 +192,20 @@ def state_legiscan_breaks_a_tie_when_the_chamber_stands_before_the_motion(t):
 
 
 @check
+def state_legiscan_breaks_a_tie_on_georgias_vote_number(t):
+    """Two Senate votes of one day with one tally (Georgia HB 328, 2026-04-02: #972 and #973, both 30-22) differ only in
+    the number, and the converted description prints the chamber twice. The finding's "Senate Vote #973" picks the one."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://off.gov/s1']}])
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    json.dump({'findings': [{'kind': 'record', 'url': 'https://off.gov/s1', 'act': 'yea', 'instrument_id': 'XX-HB-1-2025', 'chamber': 'S', 'date': '2026-04-02', 'note': 'tally 30-22', 'motion': 'Senate Vote #973'}]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, no: {'roll_call_id': rc, 'date': '2026-04-02', 'desc': f'Senate Senate Vote #{no} - 2025-2026 Regular Session', 'bill_url': 'https://legiscan.com/XX/bill/HB1/2025'}
+    json.dump([{'url': 'XX-HB-1-2025|S|2026-04-02|30-22', 'hits': [h(11, 972), h(12, 973)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == ['https://legiscan.com/XX/rollcall/HB1/id/12'], got
+
+
+@check
 def state_legiscan_reads_a_texas_special_session_and_its_third_reading(t):
     """Texas, abortion tx-01 (2026-12-24): HB 144 of the second special session of 2025 is stored as TX-HB-144-S1-2025,
     which was "no bill id"; its LegiScan page ends /X2, as LegSess=892 says. HB 1280 (2021) has "Rules suspended" and

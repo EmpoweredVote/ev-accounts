@@ -525,6 +525,56 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a48236c753a8cbcd018e2e3e7c3a3ecc80bfbd16985195fc8f1c2e1a0c6ab8cd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "yea",
+      "motion": "PASS HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, PASS HB 1, 2026-02-27: yea (tally 33–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0a05000dc6fca39b5aae79b12a696756f6431b6c84b362bee19ae1ba77e994e0",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb1.html",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-1-2026",
+      "act": "yea",
+      "motion": "OVERRIDE VETO FINAL PASSAGE HB 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY Senate, OVERRIDE VETO FINAL PASSAGE HB 1, 2026-03-17: yea (tally 31–5).",
+      "subjects": [
+        "have Kentucky join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
