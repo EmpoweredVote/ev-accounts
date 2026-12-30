@@ -11687,22 +11687,31 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
 
 
 @check
-def auto_yes_lets_three_same_sex_marriage_batches_through_on_one_roll_call(t):
-    """Chris Andrews, 2026-12-30: three small same-sex-marriage batches rest on one vote each. Their one roll call is
-    compared; the exception reaches no other batch, and no act that was not compared."""
+def auto_yes_lets_a_same_sex_marriage_batch_through_on_one_roll_call(t):
+    """Chris Andrews, 2026-12-30: a small same-sex-marriage batch may rest on one vote, when its one roll call is compared.
+    The exception reaches every batch of the topic in that position, no other topic, and no act that was not compared. A
+    person without a position may also cite their own words (they took the vote back): those words place nobody."""
     n = 0; RULE = 'process.same-sex-marriage-one-roll-call'
-    def go(want, word, b=('v2',), **k):
+    def go(want, word, b=('v2',), c=(), c_kind='own-words', **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
-        for pid, ids in {'a': ['v1'], 'b': list(b), 'c': []}.items():
+        for pid, ids in {'a': ['v1'], 'b': list(b), 'c': list(c)}.items():
             json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        os.makedirs(f'{d}/findings')
+        json.dump({'findings': [{'id': 'w1', 'kind': c_kind}, {'id': 'v3', 'kind': 'record', 'act': 'yea'}]}, open(f'{d}/findings/c.json', 'w'))
+        json.dump({'findings': [{'id': 'v2', 'kind': 'record', 'act': 'yea'}, {'id': 'w2', 'kind': 'own-words'}]}, open(f'{d}/findings/b.json', 'w'))
         k = {'topic': 'same-sex-marriage', 'batch': 'ut-01', 'roll_calls_compared': 1, 'member_votes_compared': 2, 'cosponsorships_compared': 0,
              'uncompared_ruling': RULE, 'not_compared': 'no vote was left out: the batch cites one roll call', **k}
-        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env={**env, 'STAGE5_FINDINGS_DIR': f'{d}/findings'})
         assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
         if want: assert [c['name'] for c in ay_log(B, 'batch-write')['conditions'] if not c['held']] == ['desk-check']
     go(0, f'lifted for this batch by {RULE}')
-    go(1, 'does not list the batch same-sex-marriage/ut-02', batch='ut-02')
-    go(1, 'does not list the batch healthcare/ut-01', topic='healthcare')
+    go(0, f'lifted for this batch by {RULE}', batch='zz-09')   # it covers every later batch of the topic in the same position
+    go(1, 'covers same-sex-marriage only', topic='healthcare')
+    go(0, f'lifted for this batch by {RULE}', c=('v3', 'w1'), member_votes_compared=3)   # the vote is compared, the words place nobody
+    go(1, 'the results cite 3 act(s), but 2 vote(s)', c=('v3', 'w1'))                     # the vote of a person without a position counts too
+    go(1, 'the results cite 4 act(s), but 3 vote(s)', c=('v3', 'w1'), c_kind='record', member_votes_compared=3)
+    go(1, 'the results cite 3 act(s), but 2 vote(s)', b=('v2', 'w2'))                     # a placed person's words are never waved through
+    go(1, 'is not in the source store', c=('v3', 'w9'), member_votes_compared=3)
     go(1, 'one roll call', roll_calls_compared=0, member_votes_compared=0)
     go(1, 'the results cite 3 act(s), but 2 vote(s)', b=('v2', 'f1'))
     go(1, 'rests on votes alone', cosponsorships_compared=1)
