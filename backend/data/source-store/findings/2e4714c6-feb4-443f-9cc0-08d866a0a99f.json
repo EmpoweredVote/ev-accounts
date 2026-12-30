@@ -112,6 +112,50 @@
         "fetched_at": "2026-12-27T01:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e4351d1dcccb09df8e71e5db75e1dce45731b01296de6e5a37f95fa84b7113b7",
+      "kind": "own-words",
+      "url": "https://clerk.seattle.gov/~archives/Resolutions/Resn_32074.pdf",
+      "date": "2022-12-06",
+      "date_precision": "day",
+      "passage": "urges federal elected officials to pass Medicare-for-All national legislation",
+      "note": "ACT: text of Resolution 32074, section 3",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/aaf1180c98c6cacca0d6533b77df7ce2f5062cd8965929417d4a3a80a7aea358",
+          "sha256": "aaf1180c98c6cacca0d6533b77df7ce2f5062cd8965929417d4a3a80a7aea358"
+        }
+      }
+    },
+    {
+      "id": "fc738fc07d398d27e03958ed35f6b0aa58996c31f9c58b34017288dd091db256",
+      "kind": "own-words",
+      "url": "https://clerk.seattle.gov/~archives/resolutions/resn_32074_LegSum.pdf",
+      "date": "2022-12-06",
+      "date_precision": "day",
+      "passage": "Councilmember Strauss",
+      "note": "ACT: named \"In Favor\" in the vote on Resolution 32074, adopted 4 to 0 with 2 abstaining",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

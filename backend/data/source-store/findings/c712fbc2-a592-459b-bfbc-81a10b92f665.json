@@ -274,7 +274,11 @@
       "provenance": {
         "fetched_by": "late additions step 12",
         "fetched_at": "2026-12-29T15:10:42.909Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/b6fd4bcd887af3ed2bf98f59f1013fade56f971288cbbf9a7d872b8cffbaf906",
+          "sha256": "b6fd4bcd887af3ed2bf98f59f1013fade56f971288cbbf9a7d872b8cffbaf906"
+        }
       }
     },
     {
@@ -639,7 +643,11 @@
       "provenance": {
         "fetched_by": "late additions step 12",
         "fetched_at": "2026-12-29T15:10:42.909Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/62d1bb1c5012d06f30fc979783aef76bb0c76d9647e8eee3b24503437795512b",
+          "sha256": "62d1bb1c5012d06f30fc979783aef76bb0c76d9647e8eee3b24503437795512b"
+        }
       }
     },
     {
@@ -1049,6 +1057,54 @@
         "saved_copy": {
           "path": "saved-pages/c21deb3177382f4f905c7fbbfcaf18594cdd2de44a031bc897b11616f8b1cb93",
           "sha256": "c21deb3177382f4f905c7fbbfcaf18594cdd2de44a031bc897b11616f8b1cb93"
+        }
+      }
+    },
+    {
+      "id": "02837e5b5148f2fa1da0ab5251a8e4a7ef39b83359a6bc8c3818c679fdb55a6a",
+      "kind": "own-words",
+      "url": "https://longbeach.legistar.com/LegislationDetail.aspx?ID=4976728&GUID=9D8BAD0C-DF2B-476D-8D87-8A5F88F8E543",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "in support of Medicare for All supporting legislation, policies and grants that will establish a national health insurance program to provide every resident of the United States with health insurance through an expanded Medicare program",
+      "note": "ACT: title of resolution RES-21-0059 of the Long Beach City Council (item 21-0518). Page opened in a browser with a person present, 2026-12-30",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/8d0bc83959351f872f45aca82f6c6a530109f8db7db0f163591ee5a04409b1b8",
+          "sha256": "8d0bc83959351f872f45aca82f6c6a530109f8db7db0f163591ee5a04409b1b8"
+        }
+      }
+    },
+    {
+      "id": "5fb74df7e264249822bc4bf7fcea6cf57f29ab3913c7ee9870bcd71e1aa65691",
+      "kind": "own-words",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=22345762&GUID=BDF61314-9076-45FC-94CA-31FC21595828",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "Councilman Austin Yes",
+      "note": "ACT: vote list of the Long Beach City Council on item 21-0518, adopted 8 to 0. Page opened in a browser with a person present, 2026-12-30",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/56a39c09217ad1effa236f223646ab03358e41c576ef803c4f4a410faa47cba4",
+          "sha256": "56a39c09217ad1effa236f223646ab03358e41c576ef803c4f4a410faa47cba4"
         }
       }
     }

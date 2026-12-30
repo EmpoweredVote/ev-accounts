@@ -143,7 +143,11 @@
       "provenance": {
         "fetched_by": "late additions step 15",
         "fetched_at": "2026-12-29T20:06:35.171Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/7c8c30f8814aabb9238e7280fd69615f520df0a956d9ce43ad6d2e853ce98806",
+          "sha256": "7c8c30f8814aabb9238e7280fd69615f520df0a956d9ce43ad6d2e853ce98806"
+        }
       }
     },
     {
@@ -237,7 +241,11 @@
       "provenance": {
         "fetched_by": "late additions step 15",
         "fetched_at": "2026-12-29T20:06:35.172Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/4aacf008fd878e1897395818b95c6c75ad92090967df346ab389964658b6b35a",
+          "sha256": "4aacf008fd878e1897395818b95c6c75ad92090967df346ab389964658b6b35a"
+        }
       }
     },
     {
@@ -259,7 +267,11 @@
       "provenance": {
         "fetched_by": "late additions step 15",
         "fetched_at": "2026-12-29T20:06:35.173Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/054a697618c4a6b7ab9fc8304cc0e6fa43d9449ee6d2dd284b2222c67db9be29",
+          "sha256": "054a697618c4a6b7ab9fc8304cc0e6fa43d9449ee6d2dd284b2222c67db9be29"
+        }
       }
     },
     {
@@ -306,7 +318,11 @@
       "provenance": {
         "fetched_by": "late additions step 15",
         "fetched_at": "2026-12-29T20:06:35.174Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/72cf2695ec2fbc6082c78f02995dc540d623d7892c3baebaafcb7b3a9c779d1a",
+          "sha256": "72cf2695ec2fbc6082c78f02995dc540d623d7892c3baebaafcb7b3a9c779d1a"
+        }
       }
     },
     {
@@ -329,7 +345,11 @@
       "provenance": {
         "fetched_by": "late additions step 15",
         "fetched_at": "2026-12-29T20:06:35.174Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/78fbbdd87af3092962cca17484f8d93bf83b326f1e44d1a2a5bb421b0e847ec5",
+          "sha256": "78fbbdd87af3092962cca17484f8d93bf83b326f1e44d1a2a5bb421b0e847ec5"
+        }
       }
     },
     {
@@ -375,7 +395,83 @@
       "provenance": {
         "fetched_by": "late additions step 15",
         "fetched_at": "2026-12-29T20:06:35.174Z",
-        "method": "api"
+        "method": "api",
+        "saved_copy": {
+          "path": "saved-pages/761e5b53af3c3e42d2480853be1c3a97f98f2f6ae0db858ec341b65ef1ec4208",
+          "sha256": "761e5b53af3c3e42d2480853be1c3a97f98f2f6ae0db858ec341b65ef1ec4208"
+        }
+      }
+    },
+    {
+      "id": "65d1fee0f91235dd3017055e0711d0cc2620c9b28fb5098cc07bc1d86e44ffda",
+      "kind": "own-words",
+      "url": "https://longbeach.legistar.com/View.ashx?M=F&ID=8989404&GUID=AB077BB5-73E6-4205-88D8-CDA30410CA82",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "Support H.R. 1384",
+      "note": "ACT: memo of four council members, this person among them, to the Long Beach City Council",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/74142fe6fb4da9483c7c390e04c36b143406020d910cd5bdceaf90fc4771ae1b",
+          "sha256": "74142fe6fb4da9483c7c390e04c36b143406020d910cd5bdceaf90fc4771ae1b"
+        }
+      }
+    },
+    {
+      "id": "02837e5b5148f2fa1da0ab5251a8e4a7ef39b83359a6bc8c3818c679fdb55a6a",
+      "kind": "own-words",
+      "url": "https://longbeach.legistar.com/LegislationDetail.aspx?ID=4976728&GUID=9D8BAD0C-DF2B-476D-8D87-8A5F88F8E543",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "in support of Medicare for All supporting legislation, policies and grants that will establish a national health insurance program to provide every resident of the United States with health insurance through an expanded Medicare program",
+      "note": "ACT: title of resolution RES-21-0059 of the Long Beach City Council (item 21-0518). Page opened in a browser with a person present, 2026-12-30",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/8d0bc83959351f872f45aca82f6c6a530109f8db7db0f163591ee5a04409b1b8",
+          "sha256": "8d0bc83959351f872f45aca82f6c6a530109f8db7db0f163591ee5a04409b1b8"
+        }
+      }
+    },
+    {
+      "id": "f85d0f139aa939bd61c28526672eab0a48c221acdba5c1ab1f5d7e3f5169b4b2",
+      "kind": "own-words",
+      "url": "https://longbeach.legistar.com/HistoryDetail.aspx?ID=22345762&GUID=BDF61314-9076-45FC-94CA-31FC21595828",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "passage": "Councilwoman Zendejas Yes",
+      "note": "ACT: vote list of the Long Beach City Council on item 21-0518, adopted 8 to 0. Page opened in a browser with a person present, 2026-12-30",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/56a39c09217ad1effa236f223646ab03358e41c576ef803c4f4a410faa47cba4",
+          "sha256": "56a39c09217ad1effa236f223646ab03358e41c576ef803c4f4a410faa47cba4"
+        }
       }
     }
   ],
