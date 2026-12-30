@@ -775,6 +775,53 @@
         "fetched_at": "2026-12-30T08:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "46a72cbb984361795185518dbfbd653f346ac1c24e7b7302c4a4cf931fab0b2e",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: nay (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc9446bad16bf9bcfd639d23148fb9284e87bfeb5502a4ba5058d70bf54fc80b",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb725",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-725-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 725 (2018): An education savings account program for gifted and talented pupils, providing an exemption from emergency rule procedures, granting rule-making authority, and ",
+      "subjects": [
+        "create state-funded accounts for gifted students from low-income families that could pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

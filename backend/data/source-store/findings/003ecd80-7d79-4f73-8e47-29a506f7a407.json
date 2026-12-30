@@ -892,6 +892,31 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d1cfa00c76f1a02881e4b6d2d822b447822106133a4dd520bc2ecac42f21c1b7",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/215715.pdf",
+      "date": "2021-03-04",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-175-2021",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2021-03-04: nay (tally 60–9).",
+      "subjects": [
+        "let more students get private school scholarships paid by donors who receive a state tax credit, for families earning up to one and a half t"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
