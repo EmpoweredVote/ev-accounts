@@ -221,6 +221,9 @@ paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, 
 <openstates-people/data> --roster <tsv> --states <xx>` (tools README). It compares each stored act with the chamber and
 years the person served. Roll calls that print a surname only had given 12 Mississippi members the votes of a namesake;
 the desk check passed them, because the printed name was right. Look up each WRONG by hand: the list has gaps.
+Pass `--ids <member-ids.tsv>`: by name alone, two members who share a name vouch for each other. Run it again on the store before a state's
+first write. 🔴 A printed name joined to a person as "the same person" needs an official page of each, with the same terms and district: two
+Kansas senators with one surname and one initial were taken for one person, and four topics held the wrong votes (school-vouchers step 21).
 
 **Earlier offices (2026-12-24, fossil-fuels step 21).** The pre-fill matches a vote only to the people of its own unit, so
 a member of Congress who sat in a state legislature has none of those votes on file. After each state's bills are in the

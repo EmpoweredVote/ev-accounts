@@ -1,7 +1,7 @@
 """Stored votes and sponsorships that a person cannot have cast: they did not sit in that chamber in that year.
 
   python3 -I scripts/stage5/service_dates.py --topic <key> --people <openstates-people/data> --roster <tsv> --states ms,nc
-      [--store <source-store>] [--out <json>]
+      [--ids <member-ids.tsv>] [--store <source-store>] [--out <json>]
 
 Why (fossil-fuels step 9, 2026-12-24): Mississippi's roll calls print a surname only. Three members held votes of an
 earlier member with the same surname, and five senators held a House vote of a representative. The desk check could not
@@ -9,6 +9,10 @@ see it: the name and the vote on the page were right, the person was not. Run it
 
 --people  a local clone of github.com/openstates/people, its data folder. --roster  tab-separated, with politician_id,
 full_name and state (USPS).
+--ids     tab-separated politician_id, id_type, id_value (the topic's member-ids.tsv). Pass it whenever it exists: a person
+with an `openstates` id is then compared with that member's own file only. By name alone, two members who share a name
+vouch for each other: a Kansas senator held a House vote of a representative with the same name, and it read as a fit
+(school-vouchers step 21, 2026-12-30).
 Compares every act on the topic with the person's roles: the same chamber, and the year of the act inside the role.
 WRONG    the person is in the list, but not in that chamber in that year.
 UNKNOWN  nobody by that name in the list, or a role with no start date. Look the person up by hand; it is not a pass.
@@ -20,18 +24,18 @@ import csv, glob, json, re
 from _args import opt
 from earlier_offices import words
 
-USAGE = 'service_dates.py --topic <key> --people <dir> --roster <tsv> --states <xx,yy> [--store <dir>] [--out <json>]'
+USAGE = 'service_dates.py --topic <key> --people <dir> --roster <tsv> --states <xx,yy> [--ids <tsv>] [--store <dir>] [--out <json>]'
 STORE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'source-store')
 
 
 def person_of(text):
     """The name, given names and roles of one Open States person file (its plain YAML, without a YAML library)."""
-    d, key = {'name': '', 'given_name': '', 'roles': [], 'other_names': []}, None
+    d, key = {'id': '', 'name': '', 'given_name': '', 'roles': [], 'other_names': []}, None
     for line in text.splitlines():
         top = re.match(r'(\w+):\s*(.*)$', line)
         if top:
             key = top[1]
-            if key in ('name', 'given_name'): d[key] = top[2].strip('\'"')
+            if key in ('id', 'name', 'given_name'): d[key] = top[2].strip('\'"')
             continue
         item = re.match(r'(- |  )(\w+):\s*(.*)$', line)
         if item and key in ('roles', 'other_names'):
@@ -58,6 +62,11 @@ def matches(name, listed):
     return [p for p in same if w[0] in given(p)] or [p for p in same if any(g[:3] == w[0][:3] for g in given(p))]
 
 
+def own_person(ids, listed):
+    """The listed people whose own Open States id is one of ids."""
+    return [p for p in listed if p['id'] in ids]
+
+
 def verdict(finding, people):
     """'ok', 'wrong' or 'unknown' for one act of one person."""
     ch, year = chamber(finding), (finding.get('date') or '')[:4]
@@ -73,6 +82,10 @@ def main():
     if not all(need): print(USAGE); return 2
     topic, src, roster, states = need[0], need[1], need[2], [s.lower() for s in need[3].split(',')]
     store, out, seen, n = opt('--store') or STORE, [], 0, {'ok': 0, 'wrong': 0, 'unknown': 0}
+    ids = {}
+    if opt('--ids'):
+        for r in csv.DictReader(open(opt('--ids'), encoding='utf-8'), delimiter='\t'):
+            if r['id_type'] == 'openstates': ids.setdefault(r['politician_id'], set()).add(r['id_value'])
     for st in states:
         files = [f for d in ('legislature', 'retired', 'executive') for f in glob.glob(os.path.join(src, st, d, '*.yml'))]
         if not files: print(f'NO LIST for {st}: {src}/{st} has no person files'); return 2
@@ -80,7 +93,7 @@ def main():
         for r in csv.DictReader(open(roster, encoding='utf-8'), delimiter='\t'):
             f = os.path.join(store, 'findings', r['politician_id'] + '.json')
             if (r.get('state') or '').lower() != st or not os.path.exists(f): continue
-            who = matches(r['full_name'], listed)
+            who = own_person(ids.get(r['politician_id'], ()), listed) or matches(r['full_name'], listed)
             for g in json.load(open(f, encoding='utf-8'))['findings']:
                 if topic not in g['topic_keys'] or g.get('act') not in ('yea', 'nay', 'sponsor') or not (g.get('instrument_id') or '').startswith(st.upper() + '-'): continue
                 v = verdict(g, who); seen += 1; n[v] += 1
