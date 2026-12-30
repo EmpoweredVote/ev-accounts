@@ -822,6 +822,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe49fa11f471014c09dfe8703b560de2c7b4b411054770a244f4d49d64955543",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2015-SB-0571",
+      "date": "2015-12-16",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-571-2015",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 504",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 504, 2015-12-16: yea (tally 58–48).",
+      "subjects": [
+        "that, among other changes, let candidates use new gifts to pay debts from an earlier election without counting them against that election's "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84069b80b58166eab39ddb3b5126f58f43e7be03a520127d0e0de52028188e5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/191",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-191-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.J.Res. 191 (2026): Proposing an amendment to the Constitution of the United States to provide that Congress and the States shall have certain authority to regulate and limit contr",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit money given to campaigns and spent in them"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

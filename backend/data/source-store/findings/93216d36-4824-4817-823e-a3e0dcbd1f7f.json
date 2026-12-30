@@ -1234,6 +1234,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "40bfa1c630cc3b79fd3d3cbef52a94a7157851d043b1a931485172492411221d",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0529.html",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-529-2024",
+      "act": "yea",
+      "motion": "concurs with Senate amendment",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT House, concurs with Senate amendment, 2024-02-29: yea (tally 53–16).",
+      "subjects": [
+        "change the rules of Utah's private school and homeschool scholarships, which every student may apply for, on providers, appeals and income c"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

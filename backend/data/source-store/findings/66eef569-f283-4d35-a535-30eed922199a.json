@@ -3943,6 +3943,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "06cedc2ac8185de46162df13631d9d601a8a0cd2b3a4cf19d6fac7ddc3605344",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/54",
+      "date": "2024-09-09",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-54-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 54 (2023): Proposing an amendment to the Constitution of the United States providing that the rights protected and extended by the Constitution are the rights of natural p",
+      "subjects": [
+        "a proposed constitutional amendment that would tell governments to regulate, limit or ban money given and spent in elections, and would keep"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

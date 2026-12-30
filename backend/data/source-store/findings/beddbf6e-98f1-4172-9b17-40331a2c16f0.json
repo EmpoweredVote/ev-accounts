@@ -505,6 +505,28 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1e8530b25e77dfb6f31a7ae8946e68f1535964e51838962364c394b60d797e4d",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb643",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-643-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 643 (2026): Limit EdChoice expansion scholarship based on income",
+      "subjects": [
+        "bar families earning 500,000 dollars or more from one of Ohio's private school scholarships, which has no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

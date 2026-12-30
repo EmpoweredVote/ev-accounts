@@ -2282,6 +2282,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7e132a0357aab4a8cefef5165b71245d641877ae323e6343a8ea21e03b472d70",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4799",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4799-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4799 (2025): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99d241471262a4bf55f85a44a8cf1deb2cf1937c9133491ac4f16c790a9fcb4c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2692",
+      "date": "2021-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2692-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2692 (2021): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "337eafc2474fa4b1bb4812ce3894609007b6f8fc35abe751f2ba0a306f82b566",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

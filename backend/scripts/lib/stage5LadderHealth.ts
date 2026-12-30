@@ -171,7 +171,7 @@ export function judgePerson(pid: string, unit: string, code: Stage5Code | undefi
  */
 export const DRIFT_THEMES: readonly [string, RegExp][] = [
   ['two-way', /both ways|two-way|opposite direction|moves both|both sides|each a rung act|net (effect )?is not plain|too mixed|mixed/i],
-  ['broad-bill', /multi-subject|one piece of|broad (elections? )?bill|small (piece|part) of a (large|broad)/i],
+  ['broad-bill', /multi-subject|one piece of|broad (elections? )?bill|small (piece|part) of a (large|broad)|\bset the state budget\b/i],
   ['direction-only', /direction only|direction-only|\bside only\b|shows the \w+ing side|shows a direction|direction at most|leans|a direction/i],
   ['restated-or-copy', /restat|a copy|copies|already (the )?law|federal law already|no change|unchanged|brings? forward|reprints?|codif/i],
   ['off-question', /dealer|maker|tax|insurance|storage|report|study|grant|training|programme|program|notice|police|officer|sentence|crime|penalt|court|procedure|ammunition|fee they|business|not about|off (the|this) question|no rung act|sets no|names no|for no ID|no ID rule|fits no rung|neither sets nor|out of scope|outside (the|this) question/i],

@@ -2988,6 +2988,50 @@
       },
       "act": "signed",
       "motion": "Supreme Court brief of 167 House members and 44 senators in Obergefell v. Hodges, for the couples"
+    },
+    {
+      "id": "1076365e8759dee4fb0c02b01a99cdbdccb644189d3260a547c33283354da5d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2515",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-2515-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2515 (2025): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "43223809e49451ec5ea4479b9a6805c02569fcc065a489026c3787e00aa3660a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/43",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-43-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.J.Res. 43 (2025): A joint resolution proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

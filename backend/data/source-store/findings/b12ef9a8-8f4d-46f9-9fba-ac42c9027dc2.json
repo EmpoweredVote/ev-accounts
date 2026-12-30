@@ -1009,6 +1009,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "020ddfe07cae018bdaa723e4f975740c1b6a146dea1b95db760c1d104fbb8584",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb440",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-440-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 440 (2024): Regards special needs scholarship services and service providers",
+      "subjects": [
+        "let students with autism or another disability use their state scholarships, which can pay for private school, for remote services"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45cc9f6c8960d703d1c6d66b03847feb8992e9e4685e97256bb051bfc27c9738",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/hb290",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-290-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 290 (2021): Express intent for school funding formula",
+      "subjects": [
+        "state the aim of a school funding formula in which the state money for each student follows the student, also to a private school, with no i"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

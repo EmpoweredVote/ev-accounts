@@ -851,6 +851,13 @@ export interface VerificationFetchDeps {
    * archived copy. Default none, so a request handler never waits; the verifier script passes some.
    */
   archiveRetryWaitsMs?: number[];
+  /**
+   * Waits, in ms, before asking a live site again after "429 too many requests". Default none. Without them the ladder
+   * falls to an older archived copy, whose text can differ from the live page: the Ohio legislature answers about seven
+   * bill pages in a row, and the same four of 87 people read as unverified on every run (school-vouchers, 2026-12-30).
+   * A host that still answers 429 after every wait is not waited for again in this session.
+   */
+  liveRetryWaitsMs?: number[];
   /** Start with web.archive.org closed: ask it for nothing in this session (it has refused us already today). */
   archiveClosed?: boolean;
   /** Test seam for the waits above. */
@@ -878,6 +885,8 @@ export function createVerificationFetchSession(
   // Once the archive still answers 429 after every wait, it is refusing us ("suspected abusive bot traffic"): the rest
   // of this session asks it for nothing more, neither cited copies nor the tier 3 look-up.
   let archiveClosed = deps.archiveClosed ?? false;
+  /** Hosts that answered 429 after every wait: not waited for again in this session. */
+  const rateLimited = new Set<string>();
   const askWayback = deps.wayback ?? fetchViaWayback;
   const wayback = async (u: string) => (archiveClosed ? null : askWayback(u));
   const congressAdapter = deps.congressAdapter ?? fetchCongressPageText;
@@ -979,13 +988,26 @@ export function createVerificationFetchSession(
       }
 
       // Tier 1 — plain HTTP
-      try {
-        const t = await httpFetch(url);
-        if (looksLikeRealPage(t)) return t;
-        if (t) candidates.push(t);
-      } catch (e) {
-        if (e instanceof ClaudeBarredError) throw e;
-        /* fall through */
+      const host = new URL(url).host;
+      const liveWaits = rateLimited.has(host) ? [] : [...(deps.liveRetryWaitsMs ?? [])];
+      for (;;) {
+        try {
+          const t = await httpFetch(url);
+          if (looksLikeRealPage(t)) return t;
+          if (t) candidates.push(t);
+        } catch (e) {
+          if (e instanceof ClaudeBarredError) throw e;
+          if ((e as Error).message === 'HTTP 429') {
+            const wait = liveWaits.shift();
+            if (wait !== undefined) {
+              await (deps.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms))))(wait);
+              continue;
+            }
+            rateLimited.add(host);
+          }
+          /* fall through */
+        }
+        break;
       }
 
       // Tier 3 — Wayback snapshot (the headless-browser rung that once sat

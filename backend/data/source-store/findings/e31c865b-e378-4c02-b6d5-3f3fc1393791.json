@@ -1486,6 +1486,53 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e5f6bacbcf6100bf8c5fb32f6206e64d74d4ee0dbf7ee7eb6fa15f24f944f6f4",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB5304",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-5304-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 5304 (2025): Relating to campaign contribution limits for certain offices.",
+      "subjects": [
+        "to set a $10,000 limit on a gift to a candidate for statewide office or the legislature"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1bb717a4fce772f1c486d88f322b2b3d0327f1cf47a59a86a480a977d4a31d0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, House passage, 2025-05-14: yea (tally 118–21).",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

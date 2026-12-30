@@ -91,6 +91,8 @@ describe('drift themes', () => {
     expect(whyTheme('restates the pre-emption already in law')).toBe('restated-or-copy');
     expect(whyTheme('something new')).toBe('other');
     expect(whyTheme('stored as multi-subject; one piece of a broad bill')).toBe('broad-bill');
+    // A state budget is a broad bill however its row words it (Ohio HB 33, HB 110 and HB 96: 46 of 91 people read as a ladder gap).
+    expect(whyTheme('Would set the state budget for two years, which also covers private school scholarships.')).toBe('broad-bill');
     const off = offQuestionFrom('voter-list maintenance, drop boxes, same-day, automatic or online registration');
     expect(whyTheme('it changes the rules for drop boxes', off)).toBe('off-question');
     expect(whyTheme('it changes the rules for drop boxes')).toBe('other');

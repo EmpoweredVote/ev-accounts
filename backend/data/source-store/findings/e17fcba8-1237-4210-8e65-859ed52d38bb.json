@@ -490,6 +490,28 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "17be78ef4edcc3e8f895f0412c6d19837118c13cff6f52b2d835c9803fa9df33",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/hb587",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-587-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 587 (2020): Suspend and revise Ed Choice Scholarships",
+      "subjects": [
+        "pause for a year Ohio's private school scholarships for students from low-performing public schools, and stop the yearly growth in the numbe"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 10 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

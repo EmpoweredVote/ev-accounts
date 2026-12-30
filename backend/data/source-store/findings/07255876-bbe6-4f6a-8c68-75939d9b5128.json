@@ -4875,6 +4875,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5e8fd0ca8c7b531d5c111e5e139baf2ed9af65dd9b0984ecc60290bd59b75f45",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10532",
+      "date": "2024-12-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-10532-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 10532 (2024): No PAC Act",
+      "subjects": [
+        "to stop candidates for Congress from taking money from PACs"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "883bbb13138791eb79cd45c028102fd5037ce5e3c732bf05c609791340f936aa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9134",
+      "date": "2022-10-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9134-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 9134 (2022): No PAC Act",
+      "subjects": [
+        "to stop candidates for Congress from taking money from PACs"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "32a907294f9e60088c708fbf87d92a5623b378e2117e78e77e97947ce95147c4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/191",
+      "date": "2026-07-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-191-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 191 (2026): Proposing an amendment to the Constitution of the United States to provide that Congress and the States shall have certain authority to regulate and limit contr",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit money given to campaigns and spent in them"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
