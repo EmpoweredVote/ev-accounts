@@ -1033,6 +1033,56 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "093dd165ca0a4b0404c213837b6bfd06c4cee66935dab449db5ecd790a89e5c1",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "yea",
+      "motion": "3rd Reading AB571 Mullin et al. By Allen",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB571 Mullin et al. By Allen, 2019-09-09: yea (tally 32–8).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "789d08d7792aeebb08b6b61b0b863511e809bcda37577bb1132d713315932ad9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320140AB1728",
+      "date": "2014-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1728-2013",
+      "act": "yea",
+      "motion": "AB 1728 GARCIA Assembly Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, AB 1728 GARCIA Assembly Third Reading, 2014-05-15: yea (tally 56–16).",
+      "subjects": [
+        "to stop officials of local water agencies from taking more than $250 in campaign gifts from people with a contract or permit decision before"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

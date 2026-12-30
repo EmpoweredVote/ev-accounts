@@ -3343,6 +3343,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8966e45b738383e6ede792c10544ec8f82e3b778e48681774b3b1d0c81a307ef",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f088f0abcabd49f417ceefe346e4a2213096516d63bea8311fa2000779bad7c9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/54",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-54-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 54 (2025): Proposing an amendment to the Constitution of the United States providing that the rights protected and extended by the Constitution are the rights of natural p",
+      "subjects": [
+        "a proposed constitutional amendment that would tell governments to regulate, limit or ban money given and spent in elections, and would keep"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

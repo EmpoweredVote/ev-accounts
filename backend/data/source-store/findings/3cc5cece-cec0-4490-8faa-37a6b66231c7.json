@@ -3215,6 +3215,72 @@
       },
       "act": "signed",
       "motion": "Supreme Court brief of 167 House members and 44 senators in Obergefell v. Hodges, for the couples"
+    },
+    {
+      "id": "89e86298d513d6c02d09cc286a9e58d0f0b48ec7689019fc704c8f1afad6a383",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/senate-bill/525",
+      "date": "2013-03-12",
+      "date_precision": "day",
+      "instrument_id": "US-S-525-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 525 (2013): A bill proposing an amendment to the Constitution of the United States to restore the rights of the American people that were taken away by the Supreme Court's ",
+      "subjects": [
+        "a proposed constitutional amendment that would let only people, not companies or other groups, give or spend money to influence elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4420079b7e887d8e6c2940cc4c1a3b3de22f7b0e7798117adad98ee30d1b1b5b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/senate-joint-resolution/11",
+      "date": "2013-03-13",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-11-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S.J.Res. 11 (2013): A joint resolution proposing an amendment to the Constitution of the United States to restore the rights of the American people that were taken away by the Supr",
+      "subjects": [
+        "a proposed constitutional amendment that would let only people, not companies or other groups, give or spend money to influence elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "43223809e49451ec5ea4479b9a6805c02569fcc065a489026c3787e00aa3660a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/43",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-43-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.J.Res. 43 (2025): A joint resolution proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -4988,6 +4988,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bdde74d0d1a495a4f344467d9c2a7f4c4c4a8295bbeb11974a5e636734fa2ce8",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320140AB1728",
+      "date": "2014-08-20",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1728-2013",
+      "act": "yea",
+      "motion": "3rd Reading AB1728 Garcia By Cannella",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1728 Garcia By Cannella, 2014-08-20: yea (tally 27–7).",
+      "subjects": [
+        "to stop officials of local water agencies from taking more than $250 in campaign gifts from people with a contract or permit decision before"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab075599817339db2d2a3d6aec49cb28b4d133910138ad0a1173d1021ad2dfc4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:39:25Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
