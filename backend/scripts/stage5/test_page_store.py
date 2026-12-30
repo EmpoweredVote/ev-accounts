@@ -77,6 +77,20 @@ class T(unittest.TestCase):
         g = F(); codes = iter(['000'] * 4 + ['200'] + ['000'] * 4); g.get = lambda u: ('200' if u.endswith('robots.txt') else next(codes), b'x', u)
         self.assertEqual([g.page(f'https://b.org/{n}')[1] for n in range(9)], ['000'] * 4 + ['200'] + ['000'] * 4)
 
+    def test_a_part_of_a_site_that_leads_to_a_dead_server_is_left_alone(self):
+        """The real case of that day: /directory/<name> led to a port that never answers; curl says 301, not 000. The articles of the same site are fine."""
+        dead = subprocess.CompletedProcess([], 28, b'\n301 http://directory.b.org:3194/x ', b'timed out'); good = subprocess.CompletedProcess([], 0, b'x\n200 https://b.org/2024/a ', b'')
+        with m.patch.object(ps.subprocess, 'run', return_value=dead): self.assertEqual(ps.Fetcher().get('https://b.org/directory/x')[0], 'DEAD END')
+        with m.patch.object(ps.subprocess, 'run', return_value=good): self.assertEqual(ps.Fetcher().get('https://b.org/2024/a')[0], '200')
+        class F(ps.Fetcher): PACE = 0
+        f, asked = F(), []
+        def get(u):
+            asked.append(u); return ('200', b'', u) if u.endswith('robots.txt') and ':3194' not in u else ('DEAD END', b'', 'http://directory.b.org:3194/x') if '/directory/' in u else ('000', b'', u) if ':3194' in u else ('200', b'x', u)
+        f.get = get
+        r = [f.page(f'https://b.org/{p}/{n}') for n in range(9) for p in ('directory', '2024')]
+        self.assertEqual(len([u for u in asked if '/directory/' in u]), 5); self.assertEqual([x[1] for x in r[1::2]], ['200'] * 9)
+        self.assertTrue(all(x[0].startswith('not readable') and x[2] is None for x in r[::2]))
+
     def test_save_keeps_the_page_here_and_in_the_store(self):
         r = self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
         self.assertEqual(r.returncode, 0, r.stderr); p, = self.pages()

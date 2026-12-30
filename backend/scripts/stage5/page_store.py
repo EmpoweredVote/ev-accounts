@@ -184,6 +184,7 @@ class Fetcher:
                                 '-w', '\n%{http_code} %{url_effective} %{redirect_url}', '--', url], capture_output=True)
             body, _, tail = r.stdout.rpartition(b'\n')
             code, eff, to = (tail.decode('utf-8', 'replace').split(' ') + ['', '', ''])[:3]
+            if r.returncode and code[:1] == '3': return 'DEAD END', b'', eff or url   # led to a server that never answered
             if own or not to: break
             if name_for(to) == UA: return '000', b'', url   # leads off the council sites: not followed, no page
             url = to
@@ -193,14 +194,16 @@ class Fetcher:
         host = self.site(url)
         with self.lock: hl = self.hosts.setdefault(host, threading.Lock())
         with hl:
-            if max(self.no.get(host, 0), self.mute.get(host, 0)) >= self.STOP_AFTER: return 'STOP', b'', url
+            if self.no.get(host, 0) >= self.STOP_AFTER or self.is_mute(url): return 'STOP', b'', url
             wait = self.last.get(host, 0) + self.PACE - time.time()
             if wait > 0: time.sleep(wait)
             try: r = self.get(url)
             finally: self.last[host] = time.time()
             if not url.endswith('/robots.txt'):
                 self.no[host] = self.no.get(host, 0) + 1 if r[0] in ('401', '403', '429') else 0
+                part = self.part(url)   # a dead end shuts only its part of the site (/directory/...), the rest may answer
                 self.mute[host] = self.mute.get(host, 0) + 1 if r[0] == '000' else 0
+                self.mute[part] = self.mute.get(part, 0) + 1 if r[0] == 'DEAD END' else 0
             return r
 
     def allowed(self, url):
@@ -216,8 +219,13 @@ class Fetcher:
             out.append(robots_answer(self.robots.get(root), u))
         return next((a for a in out if not a.startswith('allowed')), out[0])
 
+    @classmethod
+    def part(cls, url): return cls.site(url), (urllib.parse.urlsplit(url).path.split('/') + ['', ''])[1]
+
+    def is_mute(self, url): return max(self.mute.get(self.site(url), 0), self.mute.get(self.part(url), 0)) >= self.STOP_AFTER
+
     def stopped(self, url):
-        if self.mute.get(self.site(url), 0) >= self.STOP_AFTER: return f'not readable: the site gave no answer {self.STOP_AFTER} times in a row'
+        if self.is_mute(url): return f'not readable: the site gave no answer {self.STOP_AFTER} times in a row'
         return f'not asked: the site had refused {self.STOP_AFTER} pages in a row'
 
     def page(self, url):
@@ -226,6 +234,7 @@ class Fetcher:
         if not a.startswith('allowed'): return a, '', None, None
         code, body, eff = self._polite(url)
         if code == 'STOP': return self.stopped(url), '', None, None
+        if code == 'DEAD END': return 'not readable (where the address leads)', '', None, None
         if urllib.parse.urlsplit(eff).netloc != urllib.parse.urlsplit(url).netloc:
             b = self.allowed(eff)
             if not b.startswith('allowed'): return b + ' (where the address leads)', '', None, None

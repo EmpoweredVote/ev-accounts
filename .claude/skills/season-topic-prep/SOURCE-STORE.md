@@ -194,7 +194,8 @@ a voter guide questionnaire asks about ten topics at once.
   commands side by side opened about 5,000 house.gov pages, the server shut us out, and 2,000 more requests followed. Give all pages of
   such a server to ONE command. A page not asked is unread, never "nothing found".
 - **A site that never answers is left alone after 5 requests in a row** (`NOT OPENED ... not readable: the site gave no answer`). Before
-  2026-12-29 one site that let every request hang for 60 seconds held up the pages of all other sites in the same run. Such a page is
+  2026-12-29 one site that let every request hang for 60 seconds held up the pages of all other sites in the same run. Where only
+  one part of a site (`/directory/...`) leads to a dead server, only that part is left alone. Such a page is
   unread, never "nothing found".
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
