@@ -1,6 +1,27 @@
 {
   "politician_id": "f383f2fd-77aa-4bad-a924-a0a14a5d0bff",
-  "findings": [],
+  "findings": [
+    {
+      "id": "196a7cb9022a326ef3effad4eba27b5009e1ed6c0d5ec505c90866c8a6c4eb08",
+      "kind": "own-words",
+      "url": "https://themonroetimes.com/local-election-coverage/ben-gruber-1/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I’d like to see, at a minimum, a public option to buy into BadgerCare and expand access to the State Employee Group insurance programs to small business and family farmers.",
+      "note": "Candidate profile on local election coverage page, healthcare section.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

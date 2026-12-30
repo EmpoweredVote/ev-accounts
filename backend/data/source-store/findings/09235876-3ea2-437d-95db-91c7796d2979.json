@@ -77,6 +77,31 @@
           "sha256": "6cbf3667d680618446674cec5a5b784197368f595bccd6e6a5645e3a274ea3f9"
         }
       }
+    },
+    {
+      "id": "5c951ca1516c7f04fd8c13b5aba3eb358e3656f1ab5e9b94e6e3deb5f0d09923",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb416",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-416-2025",
+      "act": "yea",
+      "motion": "Senate Floor: PN2576, Final Passage",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "PA Senate, Senate Floor: PN2576, Final Passage, 2025-11-12: yea (tally 43–6).",
+      "subjects": [
+        "change many of the state's finance laws, including the rules for its Exchange Affordability Assistance Account"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -286,6 +311,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Joe Picozzi of Pennsylvania state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Joe Picozzi Pennsylvania state senate official website issues health care\": finished",
+        "14 pages listed, 7 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:21:10Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -619,6 +619,56 @@
         "fetched_at": "2026-12-27T01:50:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5b4bb79a45424ad36110f4afafd621506942ea546d94df0794504fa47e0f9b36",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0116/",
+      "date": "2025-02-17",
+      "date_precision": "day",
+      "instrument_id": "ID-H-116-2025",
+      "act": "yea",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2025-02-17: yea (tally 68–0).",
+      "subjects": [
+        "end the state program that let insurers share the cost of covering small-business workers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1a044cf3bc1dd04423f3478092811ece24d4e8d948f511a657d5154dafdb8766",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0523/",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "ID-H-523-2024",
+      "act": "yea",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2024-02-28: yea (tally 55–12).",
+      "subjects": [
+        "let people use tax-free medical savings accounts to pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -706,6 +756,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Bruce D. Skaug of Idaho house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Bruce D. Skaug Idaho house of representatives official website issues health care\": finished",
+        "13 pages listed, 4 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:01:08Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

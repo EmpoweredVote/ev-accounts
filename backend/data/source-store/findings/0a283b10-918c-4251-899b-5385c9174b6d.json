@@ -588,6 +588,53 @@
         "fetched_at": "2026-12-27T00:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e6cef94f7fcd6f9f3e5bc55f1e6d7f783b11fbc4c239101427369779e18b9db1",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/47585.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-117-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 117 (2018): revise certain provisions regarding the partners in education tax credit program.",
+      "subjects": [
+        "change the state's tax credit program for private school scholarships, which are for families earning up to one and a half times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fd3f0b67b9770376f1f26748a1f115acf4af7eaf9166807b6cf430bef6502b1",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/47585.pdf",
+      "date": "2018-02-27",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-117-2018",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, Do Pass, 2018-02-27: yea (tally 55–9).",
+      "subjects": [
+        "change the state's tax credit program for private school scholarships, which are for families earning up to one and a half times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -708,6 +755,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Larry Rhoden of South Dakota Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Larry Rhoden South Dakota Governor official website issues health care\": finished",
+        "18 pages listed, 10 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:11:38Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -662,6 +662,78 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "d378fcb40d7383bd078b802bc1f3c65eab52b83bafd2ec7ca455d69ff49393c6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb554",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-554-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 554 (2014): Requiring a private school participating in a parental choice program to employ certain special education staff and to comply with certain provisions of the Ame",
+      "subjects": [
+        "require private schools that take vouchers and enroll children with disabilities to employ licensed special education staff"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7944c2ca99a6e1c796f76c3441a3ae5c9317a59508256cc732c1531096115a79",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/sen/bill/sb615",
+      "date": "2016-02-18",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-615-2015",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in as amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in as amended, 2016-02-18: nay (tally 56–37).",
+      "subjects": [
+        "change the rules of the state's scholarships that help children with disabilities attend private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b3fd44e1035674d218e445d30df98164e549deb1ad04ee107b06616451c97358",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb293",
+      "date": "2017-06-21",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-293-2017",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2017-06-21: yea (tally 67–30).",
+      "subjects": [
+        "change several rules of the state's private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

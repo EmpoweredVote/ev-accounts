@@ -666,6 +666,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "549d368c6e52cbdc14bafbb84c9d1c0e63a48179991dcdf2e835e517a2b709d7",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/263567.pdf",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1207-2024",
+      "act": "yea",
+      "motion": "Deferred to the 41st legislative day",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SD House, Deferred to the 41st legislative day, 2024-02-14: yea (tally 10–1).",
+      "subjects": [
+        "make groups whose members share medical bills report financial information to the state and give information to their members"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -822,6 +847,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has William Shorma of South Dakota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"William Shorma South Dakota house of representatives official website issues health care\": finished",
+        "16 pages listed, 1 opened and read, 15 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:05:31Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

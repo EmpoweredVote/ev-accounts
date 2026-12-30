@@ -309,6 +309,103 @@
         "fetched_at": "2026-12-27T05:40:39.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2ee235781269f5de82eb8532fa275daae75f1e64b0c797040065eaaf7747e7d8",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab915",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-915-2025",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2026-02-19: yea (tally 97–0).",
+      "subjects": [
+        "give small businesses a tax credit when they give workers money to buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "35ddb6ba97512ac4a5e20254206fe8262e2b6700c264fc584a2a53c3fe45e57f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb330",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-330-2023",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and concurred in, 2023-06-14: yea (tally 62–31).",
+      "subjects": [
+        "raise the amount the state pays per student in its private school voucher programs, which have income limits, and in independent charter sch"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "20d87f3e1887a17b5ae567f69e106df391401c41418b969539462f05f24a9417",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 602 (2025): Relating to: participating in the federal tax credit program for contributions to scholarship granting organizations.",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eca4fbff0142d785469e22c9eaa37f32f68dfe76784beb8ea0159edc5fe5d24c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "yea",
+      "motion": "Assembly PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly PASSAGE, 2025-11-19: yea (tally 54–44).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -391,6 +488,22 @@
       "found": 1,
       "at": "2026-12-27T05:40:39.000Z",
       "by": "border-security unread pages opened one by one (step 26)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Bob Donovan of Wisconsin assembly said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Bob Donovan Wisconsin assembly official website issues health care\": finished",
+        "22 pages listed, 20 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:03:59Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -615,6 +615,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7b7d6c69394be9b5efa68cd385551804e302770141235c466584bd628ef607dd",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/202044",
+      "date": "2021-02-26",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-509-2021",
+      "act": "nay",
+      "motion": "House PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "GA House, House PASSAGE, 2021-02-26: nay (tally 121–11).",
+      "subjects": [
+        "make insurers offer at least one reasonably priced plan that covers existing health conditions, if the federal protections end"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -807,6 +832,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Rhonda Taylor of Georgia house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Rhonda Taylor Georgia house of representatives official website issues health care\": finished",
+        "15 pages listed, 2 opened and read, 13 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:30:01Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

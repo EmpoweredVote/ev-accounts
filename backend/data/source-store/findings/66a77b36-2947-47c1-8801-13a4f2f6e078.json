@@ -418,7 +418,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -443,7 +443,7 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T02:00:00Z",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     },
@@ -466,6 +466,28 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-29T02:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "498b35c3b0ec90e0bc5701c7bc676bb80df1bc7492d475211a52eda969beba8b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0222&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-222-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 222 (2017): Minnesota health plan, Minnesota health board, Minnesota health fund, office of health quality and planning, ombudsman for patient advocacy and auditor general ",
+      "subjects": [
+        "create the Minnesota Health Plan, one public plan to cover all necessary care for all residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
     }

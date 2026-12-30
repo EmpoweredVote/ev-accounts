@@ -1377,6 +1377,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2659c0d85f377ecb80f12f3ecf25e34b7d07b4ff6be82af928b9c8b59cda2ba8",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S86",
+      "date": "2019-08-07",
+      "date_precision": "day",
+      "instrument_id": "NC-S-86-2019",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "NC House, Second Reading, 2019-08-07: yea (tally 82–32).",
+      "subjects": [
+        "set standards for health plans that groups of employers offer through associations"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1515,6 +1540,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Edward C. Goodwin of North Carolina house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Edward C. Goodwin North Carolina house of representatives official website issues health care\": finished",
+        "15 pages listed, 5 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:20:52Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

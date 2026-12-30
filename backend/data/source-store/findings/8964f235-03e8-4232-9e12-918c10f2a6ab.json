@@ -806,6 +806,53 @@
         "fetched_at": "2026-12-28T20:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "55d6510b244ccbb0621b6d7a5243c0a6344b3bffff30a8a148aace5bd6ce43ad",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2087&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2087-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2087 (2026): RELATING TO HEALTH INSURANCE.",
+      "subjects": [
+        "start a three-year program that helps some people pay their health insurance deductibles"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aef8fd4620a73d75aa3ab717325ecf9b2bd8d8ade76f44c81f9850cdc63e4d29",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2087&year=2026",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-2087-2026",
+      "act": "yea",
+      "motion": "Report adopted; Passed Third Reading, as amended (SD  2).",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "HI Senate, Report adopted; Passed Third Reading, as amended (SD  2)., 2026-03-10: yea (tally 25–0).",
+      "subjects": [
+        "start a three-year program that helps some people pay their health insurance deductibles"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -931,6 +978,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Rachele Lamosao of Hawaii state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Rachele Lamosao Hawaii state senate official website issues health care\": finished",
+        "20 pages listed, 12 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:29:19Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

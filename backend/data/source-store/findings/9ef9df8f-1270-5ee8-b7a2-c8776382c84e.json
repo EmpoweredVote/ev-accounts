@@ -802,6 +802,31 @@
         "fetched_at": "2026-12-27T02:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e93eb03ec3c0b0383b44aa6f0b895d559d85b193386411e2d37b8db275be4343",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SJR0091&GA=109#house-2015-04-21",
+      "date": "2015-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-SJR-91-2015",
+      "act": "yea",
+      "motion": "House FLOOR VOTE: MOTION TO CONCUR  4/21/2015  Passed",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: MOTION TO CONCUR  4/21/2015  Passed, 2015-04-21: yea (tally 68–20).",
+      "subjects": [
+        "ask the state attorney general to take legal action against federal fines for not having health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with Chris present, 2026-12-29 (healthcare Stage 5 step 15)",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

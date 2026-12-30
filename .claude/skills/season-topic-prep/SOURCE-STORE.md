@@ -189,14 +189,25 @@ a voter guide questionnaire asks about ten topics at once.
 - **`save` looks in the store before it opens a page.** `ON FILE` = we had it: nothing was opened, your people and topic were added to
   our copy, and the line names the text to read and the day it was saved. Use `--again` when the page may have changed since (a
   campaign's issues page, a running list). A step that proves a quote is still on its page always reads the live page.
+- 🔴 **`ON FILE` gives you text, and text has no links.** A script that opens a person's site and follows its links must first bring back the page
+  as it came (`original --url`), and ask for one fresh copy (`save --again`) when the store has no original. Without that the site counts as
+  read after its front page, and nothing says so. Healthcare, 2026-12-30: on 509 of 1,520 own sites in seven searches no link was followed for this reason; on the
+  eighth list the repair opened 39 more pages on 10 of 26 sites, one of them a candidate's "Priorities" page. After a crawl, count the
+  front pages whose links could be read. Never write "nothing found" on a site where they could not.
 - **Members' own sites on one server are one site** (`*.house.gov`, `*.senate.gov`, California's caucus sites): one page at a time across
   all of them, and after 5 refusals in a row the site is asked nothing more (`NOT OPENED ... not asked`). On healthcare (2026-12-29) six
   commands side by side opened about 5,000 house.gov pages, the server shut us out, and 2,000 more requests followed. Give all pages of
   such a server to ONE command. A page not asked is unread, never "nothing found".
+- **A site that never answers is left alone after 5 requests in a row** (`NOT OPENED ... not readable: the site gave no answer`). Before
+  2026-12-29 one site that let every request hang for 60 seconds held up the pages of all other sites in the same run. Where only
+  one part of a site (`/directory/...`) leads to a dead server, only that part is left alone. Such a page is
+  unread, never "nothing found".
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
-  older than 24 hours. Run both when a topic closes. A missing original is normal and never means that the page was not saved. To look at
+  older than 24 hours. Run both when a topic closes. While a topic runs, the topic runner does it: before each step it starts
+  `npm run page -- clean --hours 12 --go` (both commands in one, one at a time on the Mac) in the background, because two topics saved 19 GB of
+  pages in one night (2026-12-30). A topic worked without the runner needs that command by hand, once a day. A missing original is normal and never means that the page was not saved. To look at
   the page itself (a circled answer, a highlight): `npm run page -- original --url "<address>" --out <file>`.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.
   `npm run page -- link --write` adds the pointer `provenance.saved_copy` to each finding whose words stand on our copy; the

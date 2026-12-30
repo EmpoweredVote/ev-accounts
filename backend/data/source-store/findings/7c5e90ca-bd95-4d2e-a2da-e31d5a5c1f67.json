@@ -1573,6 +1573,147 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2b89d772333d9cbdc93a0a509231773583b6503edcd26d212efe49117893ee33",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/212299.pdf",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-87-2021",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2021-02-03: yea (tally 19–15).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health plans that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "50a5275ea949a622d46c9760597c67b14647d007eb1d49229cc30102897e480a",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/215715.pdf",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-175-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2021-02-22: yea (tally 30–5).",
+      "subjects": [
+        "let more students get private school scholarships paid by donors who receive a state tax credit, for families earning up to one and a half t"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bf4eef5dc3883eb4822580068cbd5e32a7fec1f96a77b038d9699b9c36adae64",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/245712.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-100-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 100 (2023): establish the stronger families scholarship program for children in foster care, to make an appropriation therefor, and to declare an emergency.",
+      "subjects": [
+        "create state-funded scholarships for children in foster care that could pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7db485b84115325091ae85b84b9cf61423b9e79b636964929de9ea1f0a301c62",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26424",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-84-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 84 (2026): increase thresholds for the value of and eligibility for the partners in education scholarship. It passed the Senate 34 to 0.",
+      "subjects": [
+        "raise the income limit and the size of private school scholarships in the state's tax credit program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e6cef94f7fcd6f9f3e5bc55f1e6d7f783b11fbc4c239101427369779e18b9db1",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/47585.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-117-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 117 (2018): revise certain provisions regarding the partners in education tax credit program.",
+      "subjects": [
+        "change the state's tax credit program for private school scholarships, which are for families earning up to one and a half times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f847f48f50ecdb29e4691720daf5b2fb6ef1b2b8649d26cf4cc4f293795db37d",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/47585.pdf",
+      "date": "2018-02-07",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-117-2018",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD Senate, Do Pass, 2018-02-07: yea (tally 29–6).",
+      "subjects": [
+        "change the state's tax credit program for private school scholarships, which are for families earning up to one and a half times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

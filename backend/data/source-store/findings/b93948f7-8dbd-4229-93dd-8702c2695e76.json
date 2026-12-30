@@ -2161,6 +2161,31 @@
           "sha256": "00e00368f41518b95ca121d35a2e34616525cbacad628dee5b7967895bb3f647"
         }
       }
+    },
+    {
+      "id": "e90a5fd0875a0c683fa5d34c12f19a06193e207d3a32ac33b97fdc82bab3f6bd",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0214.html",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-214-2025",
+      "act": "yea",
+      "motion": "Senate/ passed 2nd reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "UT Senate, Senate/ passed 2nd reading, 2025-02-24: yea (tally 21–4).",
+      "subjects": [
+        "let more kinds of licensed professionals make the autism diagnosis that insurance covers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -2302,6 +2327,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Scott D. Sandall of Utah state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Scott D. Sandall Utah state senate official website issues health care\": finished",
+        "14 pages listed, 10 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:17:06Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

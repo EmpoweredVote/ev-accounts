@@ -1,6 +1,27 @@
 {
   "politician_id": "fc60690b-3fb6-4e5e-acee-1cf7e101d2e3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c116a8f89ed1a5c4451d16aaa4510b8a764e89e77c981467dd38972377939855",
+      "kind": "own-words",
+      "url": "https://www.change.org/p/support-medicare-for-all-resolution-at-the-indiana-democratic-state-convention",
+      "date": "2026-06-02",
+      "date_precision": "day",
+      "passage": "BE IT RESOLVED that we, the members of INDEMS, enthusiastically support the Medicare for All Act of 2025 (H.R. 3069 and S. 1506) and call on our federal legislators to work toward its swift enactment to ensure equal access to high quality health care for all who reside in the United States.",
+      "note": "ACT: resolution the person wrote or submitted as a convention delegate, and posted as the starter of a petition for it; signed at the end \"Submitted by\" the person",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 29",
+        "fetched_at": "2026-12-30T13:06:41Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

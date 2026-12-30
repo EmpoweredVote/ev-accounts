@@ -1160,6 +1160,106 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c862e4012c60f2612499c8224dbbe6a5861c925e87fc69d0b9ddd67b78d711d3",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/1",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2018",
+      "act": "yea",
+      "motion": "Third Reading RCS#761",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#761, 2018-03-05: yea (tally 71–41).",
+      "subjects": [
+        "let students who were bullied or attacked at school get a state scholarship for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aa39fd2c6fd69d5fc050aa59fabce8ca5020a4d86d0bb1fbac0612161d1a3c65",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/7070",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7070-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#304",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#304, 2019-04-30: yea (tally 76–39).",
+      "subjects": [
+        "change several education rules, including creating state scholarships for private school for families earning up to three times the poverty "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2eb914e09354c90088b14287ec39bd2baaa918888d163942c410280c7b46878",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/7045/ByCategory",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7045-2021",
+      "act": "yea",
+      "motion": "Third Reading RCS#192",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#192, 2021-04-21: yea (tally 79–36).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to about 3.75 times the poverty level, and put the state's scholarships for "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "91d7558286320b7f6a61c1209157640aa00f1f0dfbc6da179731e41010c10512",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS#2",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#2, 2023-03-23: yea (tally 26–12).",
+      "subjects": [
+        "let every student in Florida who can attend public school get a state scholarship that can pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -433,6 +433,28 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4634972d07583305e6018d40139c05af86be7af3c699ffd9d4844f61cfa23443",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26370",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1306-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1306 (2026): authorize the provision of charitable contributions to a scholarship granting organization.",
+      "subjects": [
+        "set up scholarships, paid by donations, for families earning up to three times the local median income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -575,6 +597,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Keri K. Weems of South Dakota house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Keri K. Weems South Dakota house of representatives official website issues health care\": finished",
+        "18 pages listed, 6 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:08:32Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -573,11 +573,102 @@
           "vote": "yea"
         }
       ]
+    },
+    {
+      "date": "2025-03-26",
+      "body": "FL Senate",
+      "motion": "Senate Rules",
+      "kind": "roll-call",
+      "yes": 22,
+      "no": 2,
+      "note": "LegiScan roll call 1527556; members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Don Gaetz",
+          "politician_id": "11dbe473-671f-4f2b-bc6f-7a2377f93375",
+          "vote": "yea"
+        },
+        {
+          "name": "Gayle Harrell",
+          "politician_id": "9dc80dbc-694b-4113-b7b7-ebe8e456622a",
+          "vote": "yea"
+        },
+        {
+          "name": "Colleen Burton",
+          "politician_id": "eeb857ca-0d25-434c-b07d-e39abd28dafd",
+          "vote": "yea"
+        },
+        {
+          "name": "Danny Burgess",
+          "politician_id": "6f4464b5-5567-499d-9de8-354e39ba73a7",
+          "vote": "yea"
+        },
+        {
+          "name": "Jay Trumbull",
+          "politician_id": "53be24b6-030b-426a-af2b-9297f1b50261",
+          "vote": "absent"
+        },
+        {
+          "name": "Blaise Ingoglia",
+          "politician_id": "8c7b61e3-709d-42f5-acf1-0c6a7e328f0a",
+          "vote": "yea"
+        },
+        {
+          "name": "Jim Boyd",
+          "politician_id": "af6eb283-6820-4cd6-9bdb-db17f05792a9",
+          "vote": "yea"
+        },
+        {
+          "name": "Tracie Davis",
+          "politician_id": "efbbfe32-705f-454c-b5ad-2c893a94e1d8",
+          "vote": "nay"
+        },
+        {
+          "name": "Jason W. B. Pizzo",
+          "politician_id": "20c6fffd-e45a-463d-b36b-531a58de253c",
+          "vote": "yea"
+        },
+        {
+          "name": "Ana Maria Rodriguez",
+          "politician_id": "3393ed39-cb14-4861-8277-3a61c4923bed",
+          "vote": "yea"
+        },
+        {
+          "name": "Nick DiCeglie",
+          "politician_id": "6778d422-b972-4be4-bf88-6e39292e328d",
+          "vote": "yea"
+        },
+        {
+          "name": "Ileana Garcia",
+          "politician_id": "c41b3c20-24cc-4396-9520-7ce5fb204bcb",
+          "vote": "yea"
+        },
+        {
+          "name": "Jennifer Bradley",
+          "politician_id": "c006c5d3-c095-4a43-b6b5-43a3bcb4f1f4",
+          "vote": "yea"
+        },
+        {
+          "name": "Rosalind Osgood",
+          "politician_id": "81d8c7da-b56f-4b76-92e4-a5165f421c0b",
+          "vote": "yea"
+        },
+        {
+          "name": "Jonathan Martin",
+          "politician_id": "ecaafba9-cb16-4460-aa54-592b5f5358f4",
+          "vote": "yea"
+        },
+        {
+          "name": "Corey Simon",
+          "politician_id": "17acea85-81e9-4679-8a29-06db76cc7ead",
+          "vote": "yea"
+        }
+      ]
     }
   ],
   "provenance": {
     "fetched_by": "official bill text on file; sponsor lists and roll calls from the datasets on disk (healthcare Stage 5 steps 2 to 7); operative_text holds the parts the readers saw, not the whole bill",
-    "fetched_at": "2026-12-29T18:00:00Z",
+    "fetched_at": "2026-12-30T14:56:51Z",
     "method": "api"
   }
 }

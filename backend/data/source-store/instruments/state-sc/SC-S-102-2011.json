@@ -209,11 +209,87 @@
           "vote": "nay"
         }
       ]
+    },
+    {
+      "date": "2012-03-08",
+      "body": "SC Senate",
+      "motion": "2nd Reading",
+      "kind": "roll-call",
+      "yes": 38,
+      "no": 1,
+      "note": "LegiScan roll call 170457; members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Thomas C. Alexander",
+          "politician_id": "6da277b4-ff35-4147-8f46-cadbc595ea45",
+          "vote": "yea"
+        },
+        {
+          "name": "Lee Bright",
+          "politician_id": "be4fa70c-3094-4720-a275-6fedb146d049",
+          "vote": "yea"
+        },
+        {
+          "name": "George E. \"Chip\" Campsen III",
+          "politician_id": "4b92412d-e472-4a41-a4d9-085ff1a6b22e",
+          "vote": "yea"
+        },
+        {
+          "name": "Ronnie W. Cromer",
+          "politician_id": "56bd35c2-e142-4bbf-b376-70a0222acba5",
+          "vote": "yea"
+        },
+        {
+          "name": "Tom Davis",
+          "politician_id": "c881e2aa-4a03-46f9-b769-24aab81fad65",
+          "vote": "yea"
+        },
+        {
+          "name": "Lawrence K. \"Larry\" Grooms",
+          "politician_id": "a5c02924-84fc-40b5-88db-d6f2a13e9aac",
+          "vote": "yea"
+        },
+        {
+          "name": "Brad Hutto",
+          "politician_id": "9c00f954-b79c-4324-9ef4-3a50b2aae213",
+          "vote": "yea"
+        },
+        {
+          "name": "Darrell Jackson",
+          "politician_id": "9f2780f0-597d-4eda-ab82-0b49f4e96829",
+          "vote": "yea"
+        },
+        {
+          "name": "Shane R. Martin",
+          "politician_id": "0cd44d98-8ccd-4f4f-93d6-e993ff6ba720",
+          "vote": "yea"
+        },
+        {
+          "name": "A. Shane Massey",
+          "politician_id": "59e8ad1f-d1f1-4287-8132-379233189488",
+          "vote": "yea"
+        },
+        {
+          "name": "Harvey S. Peeler, Jr.",
+          "politician_id": "a4a6857a-c952-48f7-91bc-85c108dead56",
+          "vote": "yea"
+        },
+        {
+          "name": "Luke A. Rankin",
+          "politician_id": "954d9212-5c81-450e-8e37-1551f26f8fd7",
+          "vote": "yea"
+        },
+        {
+          "name": "Kent M. Williams",
+          "politician_id": "5bce0637-5cac-4623-ac38-acd152261621",
+          "vote": "yea"
+        }
+      ]
     }
   ],
   "provenance": {
     "fetched_by": "official bill text on file; sponsor lists and roll calls from the datasets on disk (healthcare Stage 5 steps 2 to 7); operative_text holds the parts the readers saw, not the whole bill",
-    "fetched_at": "2026-12-29T20:00:00Z",
+    "fetched_at": "2026-12-30T14:56:51Z",
     "method": "api"
   }
 }

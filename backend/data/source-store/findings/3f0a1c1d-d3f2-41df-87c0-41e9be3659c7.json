@@ -194,6 +194,31 @@
           "sha256": "0adcdab5ef371577fbe5ee8aa27264ddbc3ce5617c240b4e0e3f01f04d1493a1"
         }
       }
+    },
+    {
+      "id": "518ec912328130ea2c75bedd6f0f682823f62e006ae0e0c2f2c7ec6156ed9a3a",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab602",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-602-2025",
+      "act": "nay",
+      "motion": "CONCURRENCE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Senate, CONCURRENCE, 2026-01-21: nay (tally 18–15).",
+      "subjects": [
+        "have Wisconsin join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -406,6 +431,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jamie Wall of Wisconsin state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jamie Wall Wisconsin state senate official website issues health care\": finished",
+        "22 pages listed, 10 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:18:48Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

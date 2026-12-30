@@ -1138,6 +1138,31 @@
           "sha256": "9a02da67f96bfb345152f27456a40412340ac45bd13237c6ee7f8bccd36d5cee"
         }
       }
+    },
+    {
+      "id": "5631f7b282defc03fb407dec1a0992264bfb5caf4327de637e8da5142f742050",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB62",
+      "date": "2025-09-08",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-62-2025",
+      "act": "yea",
+      "motion": "Unfinished Business SB62 Menjivar et al. Concurrence",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CA Senate, Unfinished Business SB62 Menjivar et al. Concurrence, 2025-09-08: yea (tally 39–0).",
+      "subjects": [
+        "TITLE"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1327,6 +1352,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jesse Arreguín of California state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jesse Arreguín California state senate official website issues health care\": finished",
+        "15 pages listed, 14 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:31:56Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

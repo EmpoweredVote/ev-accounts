@@ -1604,6 +1604,103 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b8f0359b65b240f5aefa7a59ea595642b48558c64ca07dd6b6385b73d6d75dfb",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/1",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1-2018",
+      "act": "nay",
+      "motion": "Third Reading RCS#761",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#761, 2018-03-05: nay (tally 71–41).",
+      "subjects": [
+        "let students who were bullied or attacked at school get a state scholarship for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9356de433f3193f766e9ce5d2985892e69d34e984e1547e2475d070ee57d52a5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/7070",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7070-2019",
+      "act": "nay",
+      "motion": "Third Reading RCS#304",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#304, 2019-04-30: nay (tally 76–39).",
+      "subjects": [
+        "change several education rules, including creating state scholarships for private school for families earning up to three times the poverty "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4a02f59d4ec13e1b903f8114747c7a9c4b2b3362e534fb380785a4bc5288c928",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/7045/ByCategory",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7045-2021",
+      "act": "nay",
+      "motion": "Third Reading RCS#192",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#192, 2021-04-21: nay (tally 79–36).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to about 3.75 times the poverty level, and put the state's scholarships for "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb7bf437c0c24e5196e483a2be8ed33546e7d36a9d56d3c455aaa37fd94f145c",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/252/ByCategory",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-252-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 252 (2026): Prohibited Discrimination Based on Hairstyle",
+      "subjects": [
+        "bar discrimination based on hairstyle in public schools and in private schools that take state scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

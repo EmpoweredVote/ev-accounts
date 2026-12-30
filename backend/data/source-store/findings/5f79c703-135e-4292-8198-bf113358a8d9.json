@@ -301,6 +301,51 @@
           "sha256": "f41fea3b2cc7f66a287aab26010cb0eb8391a687eb1e71f818b58f78fdb53859"
         }
       }
+    },
+    {
+      "id": "869d3add2b607123861299c822d0880d0146fd01641a78784e46f410d1626ba9",
+      "kind": "own-words",
+      "url": "https://cbs58.com/news/in-governors-race-rodriguez-proposes-state-run-health-insurance-option-says-police-should-honor-ice-detainers",
+      "date": "2026-02-06",
+      "date_precision": "day",
+      "passage": "Rodriguez released her healthcare plan earlier this week in Madison. The most substantial proposal calls for the creation of a state-run public health option residents could choose if they go to the marketplace to select an insurance plan.",
+      "note": "ACT: released a health care plan as a candidate for governor; news report on it and an interview",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "98adaf1c6a25f39e7e8f3ac12cea00e6c6ab0c8514071c62430b1a923f3ac372",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab970",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-970-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, Assembly: Read a third time and passed, 2022-02-22: nay (tally 59–34).",
+      "subjects": [
+        "end the income limits for the state's private school voucher programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
