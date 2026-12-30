@@ -52,7 +52,7 @@ const voted = new Map([...records.byUrl].flatMap(([u, at]) => at.filter(({ recor
 const ownFile = 'legiscan/sponsor-own-page.json';
 const own = existsSync(join(B, ownFile)) ? read<[string, string, string, string][]>(ownFile) : [];
 const first = takeOfficialLines(withOwnPages(read<Record<string, Need[]>>('legiscan/needs.json'), own, sponsored),
-  read<Record<string, RollCall>>('legiscan/rollcall-map.json'), csv, linesOf, tallies, sponsored);
+  read<Record<string, RollCall>>('legiscan/rollcall-map.json'), csv, linesOf, tallies, sponsored, voted);
 const old = 'legiscan/unmapped.json';
 const second = takeUnmapped(first.needs, existsSync(join(B, old)) ? read<Unmapped[]>(old) : [], linesOf, tallies, voted);
 const needs = second.needs; const added = [...first.added, ...second.added]; const left = first.left;

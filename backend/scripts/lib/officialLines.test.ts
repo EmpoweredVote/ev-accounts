@@ -20,6 +20,10 @@ describe('takeOfficialLines', () => {
     expect(r.needs['Walt Brooks'][0]).toEqual({ ...need, url: J });
     expect(r.left).toBe(0);
   });
+  it("never takes a saved amendment vote of that day and tally for the vote on the bill", () => {
+    const go = (id: string) => takeOfficialLines({ 'Walt Brooks': [need] }, map, head, lines, tallies, new Map(), new Map([[`${J}|SCR8|House|2021-03-05`, id]]));
+    expect(go('UT-SCR-8-AMDT-95-2021').added).toEqual([]); expect(go('UT-SCR-8-2021').added).toHaveLength(1);
+  });
   it('leaves a vote that already has a line', () => {
     const r = take({ csv: `${head}Walt Brooks,t,${V},"x voted Yea.",1\n` });
     expect(r.added).toEqual([]); expect(r.left).toBe(0); expect(r.needs['Walt Brooks'][0].url).toBe(V);

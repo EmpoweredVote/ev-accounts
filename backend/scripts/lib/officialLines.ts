@@ -37,7 +37,7 @@ const VOTES = ['yea', 'nay', 'abstain'];
  * bill number comes back every session, so a sponsorship is matched on that id and never on the number alone.
  */
 export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<string, RollCall>, csv: string,
-  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>()) {
+  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>(), voted = new Map<string, string>()) {
   const calls = new Map(Object.entries(map).map(([k, v]) => [v.legiscan, { chamber: k.split('|')[1], ...v }]));
   // A name can hold a comma or quote marks ("Luther H. Cifers, III"), so a quoted field is read whole.
   const field = (q: string | undefined, bare: string | undefined) => q === undefined ? bare : q.replace(/""/g, '"');
@@ -59,7 +59,9 @@ export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<str
         : !call ? [] : mine.filter(({ url, parsed: p }) => p.act !== 'sponsor'
           && p.bill === `${m[1]}${m[2]}` && p.date === call.date
           && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
-          && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`);
+          && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`
+          // a saved vote on an amendment never stands for the vote on the bill
+          && !/-AMDT-/.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? ''));
       if (hits.length !== 1) { left += 1; return v; }
       // The merge pairs a line with its vote by person and page, so one page can answer only one vote per person.
       if (added.some((a) => a.name === name && a.url === hits[0].url)) throw new Error(`${name}: two votes on one saved page, ${hits[0].url}`);
