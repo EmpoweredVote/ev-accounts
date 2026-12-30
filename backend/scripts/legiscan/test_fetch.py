@@ -189,11 +189,19 @@ class ToProductionArchive(unittest.TestCase):
         self.assertEqual(self.run_with(err)[0], 'failed')
         self.assertEqual(self.run_with(OSError('network down'))[0], 'failed')
 
-    def test_a_zip_over_the_limit_is_not_sent(self):
+    def test_a_zip_over_the_limit_is_repacked_with_the_same_files(self):
+        m = load(); b = io.BytesIO(); files = {'US/s/bill/HB1.json': b'{"a": 1}', 'US/s/vote/' + 'v' * 120 + '.json': b'{"b": 2}'}
+        with zipfile.ZipFile(b, 'w') as z:
+            for n, x in files.items(): z.writestr(n, x)
+        kind, body = m.fit_for_storage(b.getvalue(), 10)
+        self.assertEqual(kind, 'tar.zst')
+        with tarfile.open(fileobj=io.BytesIO(m.unzstd(body)), mode='r:') as t: self.assertEqual({i.name: t.extractfile(i).read() for i in t}, files)
+        self.assertEqual(m.fit_for_storage(b.getvalue()), ('zip', b.getvalue()))
+
+    def test_a_big_file_that_is_no_zip_is_not_sent(self):
         m = load()
         out, seen, _ = self.run_with(b'', size=m.COMPACT_ABOVE_BYTES + 1)
-        self.assertEqual(out, 'too-big')
-        self.assertEqual(seen, [])
+        self.assertEqual((out, seen), ('too-big', []))
 
 
 class Api(unittest.TestCase):

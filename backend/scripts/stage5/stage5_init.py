@@ -19,7 +19,7 @@ Writes into `<research root>/s3-prep-<key>/stage5/`, never over an existing file
   STATE-QUEUE.md      every state with 20 or more sitting state-level people on the roster: states with a
                       legislature profile first (their readers exist), then by roster size. The runner reorders it.
                       Linked from process-efficiency-2026-11/STATE-QUEUE-<key>.md, the path NEXT.md reads.
-  legiscan/ds/        a link for each whole bill session we hold (sessions.tsv), at the place the vote tools look. The
+  legiscan/ds/        a link for each whole bill session we hold, one source a session (sessions.tsv), at the place the vote tools look. The
                       sessions are read packed, so most links point at nothing: that is normal. Again after new sessions came.
 Then prints what the session must still fill. It never writes "set_up_ok": `lint` does, or the runner's own words.
 Nothing is copied from another topic: no settled line, skip rule, side or coder ruling carries over.
@@ -96,11 +96,22 @@ def queue_text(key, roster):
         '| Order | State | xx | Reader | People |', '|---|---|---|---|---|', *rows, ''])
 
 
+# Special sessions that share their years with a LegiScan session and are not in it (compared bill by bill, 2026-12-29). Of the 187
+# Open States sessions with such years, all others are the same session as LegiScan's, California's special ones included.
+OWN_BILLS = {'MN-900141', 'UT-900044', 'UT-900045'}
+
+
 def link_sessions(S, dry):
     """Link every whole bill session of sessions.tsv into S/legiscan/ds. Never over what is there. A partial session (a few
-    bills cut out for one topic) gets no link: its missing votes would read as "no vote". '' when nothing was missing."""
+    bills cut out for one topic) gets no link: its missing votes would read as "no vote". A session we hold from both sources gets
+    one link, LegiScan's unless the folder has the other: with both, every bill counts twice. '' when nothing was missing."""
     ds = os.path.join(S, 'legiscan', 'ds'); L = {n: r for n, r in _door.listed().items() if r['kind'] != 'partial'}
-    new = {n: str(_door.root() / r['home']) for n, r in sorted(L.items()) if not os.path.lexists(os.path.join(ds, n))}
+    ours = lambda r: r['kind'] == 'openstates'
+    same = lambda a, b: a['name'][:2] == b['name'][:2] and ours(a) != ours(b) and not {a['name'], b['name']} & OWN_BILLS and a['year_start'] <= b['year_end'] and b['year_start'] <= a['year_end']
+    there = [r for n, r in L.items() if os.path.lexists(os.path.join(ds, n))]; taken = lambda r, by: any(same(r, x) for x in by)
+    first = [r for n, r in sorted(L.items()) if not ours(r) and r not in there and not taken(r, there)]
+    more = [r for n, r in sorted(L.items()) if ours(r) and r not in there and not taken(r, there + first)]
+    new = {r['name']: str(_door.root() / r['home']) for r in first + more}
     if not new: return ''
     if dry: return f'would link {len(new)} bill sessions in {ds}'
     os.makedirs(ds, exist_ok=True)
