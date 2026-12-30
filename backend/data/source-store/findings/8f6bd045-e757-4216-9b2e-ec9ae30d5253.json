@@ -1,6 +1,55 @@
 {
   "politician_id": "8f6bd045-e757-4216-9b2e-ec9ae30d5253",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5af6ef1a0a59a9156f3d4b591114c62ad7cfce581b3f4eaad5a8162454da525b",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20260603022344/https://www.thienhoca.com/issues/affordable-accessible-health-care",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect and strengthen the Affordable Care Act",
+      "note": "Own campaign site for Congress, page on health care, archive copy of June 2026",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1a997e19da61fac72c4e3fd24f7ca3a3c4d676d03dce1419d053acea496cce50",
+          "sha256": "1a997e19da61fac72c4e3fd24f7ca3a3c4d676d03dce1419d053acea496cce50"
+        }
+      }
+    },
+    {
+      "id": "c2b4f49e570581f75790a5bd6a75d3d1e5308f575bdaca10b626f5406c66cc02",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20260603022344/https://www.thienhoca.com/issues/affordable-accessible-health-care",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Lower prescription drug costs and protect access to affordable health insurance",
+      "note": "The same page",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1a997e19da61fac72c4e3fd24f7ca3a3c4d676d03dce1419d053acea496cce50",
+          "sha256": "1a997e19da61fac72c4e3fd24f7ca3a3c4d676d03dce1419d053acea496cce50"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

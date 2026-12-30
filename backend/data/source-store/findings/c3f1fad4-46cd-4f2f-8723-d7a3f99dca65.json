@@ -335,7 +335,35 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-26T19:31:56.583Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b48a7448371834273cbfcb7142eb1be09c4025b51bc22cf7a0a8ebeaf990506c",
+          "sha256": "b48a7448371834273cbfcb7142eb1be09c4025b51bc22cf7a0a8ebeaf990506c"
+        }
+      }
+    },
+    {
+      "id": "58cc6b65f0a527514d00593d3fe6173e5edc03f86369ad6cc8046ef657a861a6",
+      "kind": "own-words",
+      "url": "https://www.marnivonwilpert.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "protect and expand the Affordable Care Act, restore ACA tax credits, and include a public option that gives families more affordable choices.",
+      "note": "Own campaign site for Congress, issues page. Page opened in a browser with a person present, 2026-12-30",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 31",
+        "fetched_at": "2026-12-30T18:36:01Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/b48a7448371834273cbfcb7142eb1be09c4025b51bc22cf7a0a8ebeaf990506c",
+          "sha256": "b48a7448371834273cbfcb7142eb1be09c4025b51bc22cf7a0a8ebeaf990506c"
+        }
       }
     }
   ],
