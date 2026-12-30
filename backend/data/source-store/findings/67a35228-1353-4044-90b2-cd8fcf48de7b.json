@@ -1164,6 +1164,203 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "84c7e4a10ed6878b7975b4cfb2f79c8576d1cbe51ce3997a2998e1d2298efdd0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=851&Bill=SB2",
+      "date": "2017-07-25",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-S1-2017",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2017-07-25: nay (tally 19–12).",
+      "subjects": [
+        "change school funding and create scholarships that students with disabilities could use for private school, paid by donations that earn a ta"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0204f0e499a2cfa9ee2a456ffecd79345b40e2e810b0c4ca6386a8c227668111",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=SB3",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-3-2017",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2017-03-30: nay (tally 18–13).",
+      "subjects": [
+        "create state-funded accounts and tax-credit scholarships for private school, for families earning up to 1.75 times the limit for reduced-pri"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d18f9b536ffaf15d73dded7581c5716210565c498e8d53002fad2c9ece8098be",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=883&Bill=SB1",
+      "date": "2023-10-12",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1-S3-2023",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-10-12: nay (tally 18–13).",
+      "subjects": [
+        "create state-funded accounts for private school, with places set aside by income and for children with disabilities, and the remaining place"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3535642be612670d84a8ec842865b474725587aba334e019fe2b27b8c102b310",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1832",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1832-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-04-24: nay (tally 19–12).",
+      "subjects": [
+        "let students who were victimized by a public school employee move to another public school or get money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b90dd8a2a2285cad106253dd8436b257449cc83420164376e85dbaadb0426b24",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-02-05: nay (tally 19–12).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96fcfafc289e4f9d0b4ed8f2bb73f743c34a68a3cdd5ddcd6e6d441e0ab41026",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "nay",
+      "motion": "concurs in House amendment(s)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, concurs in House amendment(s), 2025-04-24: nay (tally 19–12).",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d4e0c1f5ef43b4e4c64958e1c31db7bb50a8bb0852e95aa9be01d225bf83666",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB294",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-294-2027",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 294 (2026): Relating to the repeal of the education savings account program.",
+      "subjects": [
+        "end the state's education savings account program, which pays for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2e5d7a33cc0f8e70fd8745845f312fd827f6d10862b26db43c1c6bac8a05f908",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/83R/HTML/83RDAY44FINAL.HTM",
+      "date": "2013-04-04",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1-AMDT-95-2013",
+      "act": "yea",
+      "motion": "Amendment No. 95 to CSSB 1, Record 169 - adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX House, Amendment No. 95 to CSSB 1, Record 169 - adopted, 2013-04-04: yea (tally 103–43).",
+      "subjects": [
+        "bar the use of state education agency money for private school vouchers or tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 21 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
