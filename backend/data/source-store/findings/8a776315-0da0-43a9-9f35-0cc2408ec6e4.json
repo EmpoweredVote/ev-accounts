@@ -4336,6 +4336,50 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "69b0e214cd571fa9fdd387aa95630b253e9aa8d719669982e78fd1cd29bed649",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-joint-resolution/34",
+      "date": "2013-09-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-34-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 34 (2013): Proposing an amendment to the Constitution of the United States to restore the rights of the American people that were taken away by the Supreme Court's decisio",
+      "subjects": [
+        "a proposed constitutional amendment that would let only people, not companies or other groups, give or spend money to influence elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d407b679c498e3c79ba0397bd8c860ea29214ad01263572c3dc23fafd9524f1a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

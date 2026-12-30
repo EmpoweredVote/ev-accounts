@@ -794,6 +794,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "800af07082d276c79bf32a50b6d0abd9cb64824adcfd8106adc7e5c3f4eba4c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4799",
+      "date": "2025-08-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4799-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4799 (2025): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f10b48b19d243a8f73d9b93f8f626a43239643302e6ef578898c547bff60532",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/54",
+      "date": "2025-08-15",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-54-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 54 (2025): Proposing an amendment to the Constitution of the United States providing that the rights protected and extended by the Constitution are the rights of natural p",
+      "subjects": [
+        "a proposed constitutional amendment that would tell governments to regulate, limit or ban money given and spent in elections, and would keep"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

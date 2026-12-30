@@ -3054,6 +3054,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e1d2c4a16119410aaf139093b4379f24252fb1679484bd7eebc2f2c22831e06",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/154",
+      "date": "2015-01-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-154-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 154 (2015): Close the Floodgates Act",
+      "subjects": [
+        "to end the extra amounts that donors may give to national party committees for conventions, headquarters buildings and recounts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba8c945b4707fb3d606b4ef6b195891893fca33d579995e5c2fc95641db95de9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/1",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 1 (2021): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

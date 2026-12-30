@@ -4725,6 +4725,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "30805b6b70f1f67941b2f5215515ee86358eec7e5de719ea185535e271bd03b5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/13",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-13-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 13 (2023): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "474486994a4769a2e3b4cdaeb8da2a9e93ff26dc3000a82c3237a648ec910a8c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/1",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 1 (2021): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -3820,6 +3820,50 @@
       },
       "act": "signed",
       "motion": "Supreme Court brief of 167 House members and 44 senators in Obergefell v. Hodges, for the couples"
+    },
+    {
+      "id": "886c4a5119aeeb26a5ebb3573e992bd75ececc46797530d114fd8ae52974d7d4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/154",
+      "date": "2015-01-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-154-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 154 (2015): Close the Floodgates Act",
+      "subjects": [
+        "to end the extra amounts that donors may give to national party committees for conventions, headquarters buildings and recounts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "358e96969a372f19193e58e0404e74200bac5034f3401c3e0437049ad0312320",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/1",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 1 (2021): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

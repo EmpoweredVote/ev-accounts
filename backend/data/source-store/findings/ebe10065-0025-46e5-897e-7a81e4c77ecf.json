@@ -2230,6 +2230,72 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1076365e8759dee4fb0c02b01a99cdbdccb644189d3260a547c33283354da5d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2515",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "instrument_id": "US-S-2515-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2515 (2025): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f77fdb2a9df043d41dddaf275d822a5a2fcc881987e6dc1db52ac81ec4f12fd3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2692",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2692-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2692 (2021): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "04835eeb493101459247df7ef21c539879ed2557ddc7773b7b73224b23a27056",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/43",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-43-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S.J.Res. 43 (2025): A joint resolution proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

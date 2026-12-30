@@ -2586,6 +2586,50 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "55150c427e1b67a781281e024b74aba140209c12b23edf8281fb94dfdaa51e0f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/54",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-54-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 54 (2025): Proposing an amendment to the Constitution of the United States providing that the rights protected and extended by the Constitution are the rights of natural p",
+      "subjects": [
+        "a proposed constitutional amendment that would tell governments to regulate, limit or ban money given and spent in elections, and would keep"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5d88dac4e667a7a7e4aef5f74d29e3ecbc5df00d685e5a0be8b76b2554f366a4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/121",
+      "date": "2025-10-06",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-121-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 121 (2025): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

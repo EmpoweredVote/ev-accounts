@@ -3731,6 +3731,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bca4d2661899a257afb56f7fa601a123bd3b62a93ebd66761ef1de7e3c15e0c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11547",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-11547-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 11547 (2026): Close the Campaign Cash-for-Contracts Loophole Act",
+      "subjects": [
+        "to widen the ban on campaign gifts from federal contractors, so that it also covers their PACs, officers and large owners"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d232a28eade6335504023a211d46ac85f146eb7555f982b776041d7985d5dbab",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/hb1404",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1404-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1404 (2015): In corporate powers, duties and safeguards, providing for shareholder approval for campaign contributions; and providing for limitations on individual campaign ",
+      "subjects": [
+        "to set limits on how much one person may give to candidates, parties and political committees, and to bar gifts from some corporations whose"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "677ad413c92952d100cccd66b14bc682159c6233a28d7a2038ee9aa20124f8af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/121",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-121-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 121 (2025): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

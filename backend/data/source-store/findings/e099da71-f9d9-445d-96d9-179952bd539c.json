@@ -1635,6 +1635,75 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "68eeac72562271cfd1a8b5ff1aa2f7d3948dbd698058ed388b7728972735eaf0",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB1089",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-1089-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 1089 (2017): Local elective offices: contribution limitations.",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for local office, unless the local government sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "af63b68b2a87375bb8513565020e9ad04677ab5033d58207a2fc8bdcab94cf43",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "yea",
+      "motion": "AB 571 Mullin Assembly Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, AB 571 Mullin Assembly Third Reading, 2019-05-29: yea (tally 65–13).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1aa3298374b6dca519c56125feb8116a8f06c80e0834fe9ac88d34f01096d1b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2026-05-12",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -3693,6 +3693,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3cedc331fd9efccb9b18724ecd4ed32f9477b88773bf0e19c07d5eaf0fe78598",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/154",
+      "date": "2015-01-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-154-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 154 (2015): Close the Floodgates Act",
+      "subjects": [
+        "to end the extra amounts that donors may give to national party committees for conventions, headquarters buildings and recounts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "af6573aa54e6635a88b0d267884b5f7e4389b1cd4b2ce62e01c044f97a4a3757",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-joint-resolution/34",
+      "date": "2013-03-12",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-34-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 34 (2013): Proposing an amendment to the Constitution of the United States to restore the rights of the American people that were taken away by the Supreme Court's decisio",
+      "subjects": [
+        "a proposed constitutional amendment that would let only people, not companies or other groups, give or spend money to influence elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3642318c419cd9356f9905ece9e518c2eac54a502e64c6f791d117580feb7316",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/121",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-121-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 121 (2025): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -4894,6 +4894,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e1d2c4a16119410aaf139093b4379f24252fb1679484bd7eebc2f2c22831e06",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/154",
+      "date": "2015-01-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-154-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 154 (2015): Close the Floodgates Act",
+      "subjects": [
+        "to end the extra amounts that donors may give to national party committees for conventions, headquarters buildings and recounts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "912e35725c766ef1017e2b7487592fc3eaff5101a340ee8668a8a161380d2148",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-joint-resolution/34",
+      "date": "2014-04-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-34-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 34 (2013): Proposing an amendment to the Constitution of the United States to restore the rights of the American people that were taken away by the Supreme Court's decisio",
+      "subjects": [
+        "a proposed constitutional amendment that would let only people, not companies or other groups, give or spend money to influence elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dce445df21c90b6b9294235fe7b5ffc9e2d52cb1bd2d31b9f8f582500e4b2572",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2025-09-17",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -3819,6 +3819,72 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9018a014c8eac38177d2a610dc56981241998c53d62e537e07199d44d4124f24",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8552",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8552-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 8552 (2024): Protect Democracy From Criminal Corporations Act",
+      "subjects": [
+        "to bar companies from giving or spending money in campaigns for 10 years, along with the PACs they run, if they were convicted of felonies t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d14bf5e753383d44b44d8b620e7b427b25a60d2f1019615bd69b6d0bd056cf9d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3004",
+      "date": "2019-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3004-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 3004 (2019): Protect Democracy From Criminal Corporations Act",
+      "subjects": [
+        "to bar companies from giving or spending money in campaigns for 10 years, along with the PACs they run, if they were convicted of felonies t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "697cdd266b2c4c40e7afc8c9c4983b7f454057cf830e51971485bd0a68e5268d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/54",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-54-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 54 (2025): Proposing an amendment to the Constitution of the United States providing that the rights protected and extended by the Constitution are the rights of natural p",
+      "subjects": [
+        "a proposed constitutional amendment that would tell governments to regulate, limit or ban money given and spent in elections, and would keep"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

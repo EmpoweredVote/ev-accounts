@@ -4626,6 +4626,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c3f36935fef6a44cc895b68d39c3d8c641d38af8ca7dff46263abe6ec9ca8b92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-joint-resolution/2",
+      "date": "2019-10-11",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-2-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 2 (2019): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "52d6b676ccfa2e9343e5d6ebe8516c612b571525ef977b81d8f1c686f887166f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-joint-resolution/22",
+      "date": "2015-02-26",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-22-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 22 (2015): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

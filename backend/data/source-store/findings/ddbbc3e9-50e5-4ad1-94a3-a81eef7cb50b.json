@@ -2539,6 +2539,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0118381c814758ea6bee05b805f126b47c52a6144fa94fd983dccc55c124f652",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5207&Year=2023&Initiative=false",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5207-2023",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#17)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#17), 2023-02-15: yea (tally 35–13).",
+      "subjects": [
+        "to count gifts from groups that one person owns or controls together under the limits on giving, and to stop some companies less than a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1a26143e8055cbd7797a7825ff5082b2bb346be9a74d2fc4a513b0fc5bc62b09",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122",
+      "date": "2025-10-17",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-122-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 122 (2025): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

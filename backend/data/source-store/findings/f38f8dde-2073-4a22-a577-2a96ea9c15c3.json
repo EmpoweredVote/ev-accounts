@@ -1589,6 +1589,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "282347f0ad56ac2a331669abf403463dbd2d39377be2fdbda85100bb532a78f6",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2015/S227",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "NC-SB-227-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 227 (2015): Repeal Auto Adjust/Campaign Contributions",
+      "subjects": [
+        "to stop the limits on campaign gifts from rising automatically with inflation"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -2208,6 +2208,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c5b674d6532a7390e943660bd56b2d1e31fb2765acc2b81a98b9756af07307b9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/48",
+      "date": "2021-09-21",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-48-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 48 (2021): Proposing an amendment to the Constitution of the United States providing that the rights extended by the Constitution are the rights of natural persons only.",
+      "subjects": [
+        "a proposed constitutional amendment that would tell governments to regulate, limit or ban money given and spent in elections, and would keep"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ef9d2617d74a4fa12117905383dcf2785d9197a4c4af3d304ece07ca27081651",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-joint-resolution/2",
+      "date": "2019-12-19",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-2-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 2 (2019): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

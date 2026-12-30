@@ -3829,6 +3829,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bca4d2661899a257afb56f7fa601a123bd3b62a93ebd66761ef1de7e3c15e0c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11547",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-11547-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 11547 (2026): Close the Campaign Cash-for-Contracts Loophole Act",
+      "subjects": [
+        "to widen the ban on campaign gifts from federal contractors, so that it also covers their PACs, officers and large owners"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b40a8b0ca8af936ed634298baea1441e5ce9daba3dd92d9b2d8e8bb4b589e2fc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/13",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-13-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 13 (2023): Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures ",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

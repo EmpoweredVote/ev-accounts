@@ -1033,6 +1033,56 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "093dd165ca0a4b0404c213837b6bfd06c4cee66935dab449db5ecd790a89e5c1",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "yea",
+      "motion": "3rd Reading AB571 Mullin et al. By Allen",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB571 Mullin et al. By Allen, 2019-09-09: yea (tally 32–8).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93fff1b21cec60cbd97f6cf42c907422d9ccbccdc72b62379e0fbd143ed6e355",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201520160AB2523",
+      "date": "2016-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2523-2015",
+      "act": "yea",
+      "motion": "3rd Reading AB2523 Mullin By Allen",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB2523 Mullin By Allen, 2016-08-30: yea (tally 25–14).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for local office, unless the local government sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

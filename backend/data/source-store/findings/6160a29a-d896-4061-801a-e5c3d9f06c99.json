@@ -944,6 +944,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "476f317912ba95159300427a5d2af1b6ca68ceefba0f3faef3dc78951b8c44c0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3599",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-3599-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3599 (2024): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e1784c7430b7fd6e6256f62c84ccf9d654a48b412e6c1202f2805545439a3c64",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3528",
+      "date": "2022-01-20",
+      "date_precision": "day",
+      "instrument_id": "US-S-3528-2022",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3528 (2022): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop for-profit companies from running PACs, the committees that collect money and give it to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

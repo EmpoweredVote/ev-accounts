@@ -3645,6 +3645,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d69863e8a2466a16abf1f8633db141924bbbb186e2056c9c0e16d11a8b05e8ff",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/hb175",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-175-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 175 (2013): Further providing for contributions or expenditures by national banks, corporations or unincorporated associations; providing limited campaign funding of Statew",
+      "subjects": [
+        "to limit campaign gifts to candidates for statewide court seats, and to add partnerships to the groups that may not give to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2238b47410ffc9876c8886ca71919d23919553d1fc5e1e07a78444068705d4fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/121",
+      "date": "2026-07-21",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-121-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 121 (2025): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T20:02:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
