@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { groupOf, ownWordsSearch, parseReasons, seatLost, trackerIds } from './no-result.js';
+import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, seatLost, trackerIds } from './no-result.js';
 
 const ID = '13d45047-8183-46bd-a04a-5f5420b710cc';
 
@@ -24,6 +24,12 @@ describe('no-result', () => {
     expect(seatLost(ID, 'o', [w(ID)], new Set([ID]))).toBe(false);
     expect(seatLost(ID, 'o', [w('x')], new Set(['x', ID]))).toBe(false); // won another seat
     expect(seatLost(ID, 'other', [w('x')], new Set(['x']))).toBe(false);
+  });
+  it('names a winner whose record is switched off, once, until a result or a reason stands under that id (2026-12-30)', () => {
+    const w = [{ politician_id: ID, is_active: false }, { politician_id: ID, is_active: false }, { politician_id: 'on', is_active: true }, { politician_id: null, is_active: null }];
+    expect(inactiveWinners(w, new Set(), new Map())).toEqual([w[0]]);
+    expect(inactiveWinners(w, new Set([ID]), new Map())).toEqual([]);
+    expect(inactiveWinners(w, new Set(), new Map([[ID, 'the same person as x, who has a result']]))).toEqual([]);
   });
   it('a reason needs an id and words', () => {
     expect(parseReasons(`politician_id\treason\n${ID}\tcourt office\n`).get(ID)).toBe('court office');

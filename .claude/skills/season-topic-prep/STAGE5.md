@@ -90,6 +90,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
   `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
   to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
+  Ask in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
+  several phrases came back 403 five times and our own guard stopped the run, and the plain form then answered for 20 of 24 cities
+  (same-sex-marriage step 30, 2026-12-30). A 403 on one city name is a gap, never "no resolution". A record with no sponsor may name the mover
+  under `/matters/<id>/histories`: that is how a mayor's motion for a marriage resolution was found.
   **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
   at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
   and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
@@ -1257,6 +1261,10 @@ then stops and names the person: run the verifier's `--apply` again with the fla
 The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
 opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
 Step 5 of the recipe runs the same rehearsal: put `"no_page_requests": true` in `recipe.json` **before the first run** of such a batch.
+With that switch the check on old sources cannot tell a dead page from a page it did not ask for, so a blank must name every page of the old
+answer. When such a page is the opened page under another address, copy the opened page into `fallback/pages` under the old address and give the person
+to `add_fallback.py --seen`; the blank then waits for `approve-batch.ts --unverifiable-blank` by name (school-vouchers step 25, Maine: 24 blanks).
+Maine prints "SURNAME of Town": set `place` on the roster entries of members who share a surname (`officialRecordEvidence.ts`).
 
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
@@ -1365,6 +1373,8 @@ seat somebody else won, and names everyone left without a reason on file (one li
 office, leaving). Never quote "N people have no result" from one step's list. Fossil fuels closed on "about 470"; the
 roster said 913, and ten who stay in office were on no list. Judged, nine of them got a result (2026-12-27). Run it
 **before** the working files go to private storage: the lists it needs had to be brought back.
+It also names a winner whose record is switched off: find the same person's active record and give that one the result
+(healthcare, 2026-12-30: a member-elect of Congress had no result on six topics).
 
 🔴 **A finished topic does not stay finished: repeat the check on all of them** after anyone is seated, and just before the
 season opens: `npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --planning <abs .planning>` (seconds; reads only).
@@ -2037,8 +2047,10 @@ Only when no session uses the topic's folder and no other topic is reading it.
 - Write the topic's two lists in `TOPICS` of `research_copies.py`, with its test. LegiScan and Open States files are never stored and never deleted.
 - `python3 scripts/legiscan/research_copies.py save <topic folder>`: packs, stores, reads back.
 - Commit the changed `research-copies.tsv` and get the PR merged. Without that list nobody finds the pieces. If you may not merge, leave the PR
-  open, print the plan below, and ask for the merge and the deletion in one `NEEDS CHRIS` line.
-- `python3 scripts/legiscan/research_copies.py free <topic folder>` prints the plan. Read it, then send Chris its size and what goes.
-  🛑 `--go` deletes: it needs Chris's yes for this topic. A session with nobody watching ends here with a `NEEDS CHRIS` line.
+  open and stop here: nothing is deleted before the list is on master.
+- `python3 scripts/legiscan/research_copies.py free <topic folder>` prints the plan. Read it, and write its size and what goes in the TRAIL.
+  `--go` deletes. For a finished topic it needs no separate yes (approved 2026-12-30), because it deletes only files whose stored copy was
+  read back equal at that moment. 🛑 Do not use `--go`, and ask, when a check of part 1 or 2 fails, when a piece does not read back equal,
+  or when the plan names a LegiScan or Open States file, a page text, or a file another topic reads.
 - After `--go`: `npm run page -- check --topic <key>` gives the same number as in part 2, and one `restore` of a piece with `--root <test folder>` works.
 - Write at the top of the topic's NEXT file what left the Mac and the `find` and `restore` commands.

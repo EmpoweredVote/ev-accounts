@@ -300,6 +300,22 @@ describe('a state printed beside a name (House Clerk roll calls)', () => {
   it('leaves a bare surname meaning every member of that name', () => expect(membersFor('Davis', house)).toHaveLength(3));
 });
 
+describe('a town printed beside a name (Maine roll calls)', () => {
+  // House roll call 145 of 2025 prints "BOYER of Cape Elizabeth" (Yea) and "BOYER of Poland" (Nay).
+  const m = (first_name: string, last_name: string, district: string, place?: string): OfficialMember => ({ name: `${first_name} ${last_name}`, first_name, last_name, district, ...(place ? { place } : {}) });
+  const house = [m('David', 'Boyer', '87', 'Poland'), m('Michelle', 'Boyer', '123', 'Cape Elizabeth'), m('Stephen', 'Wood', '92', 'Greene'), m('Peter', 'Wood', '81')];
+  it('means the member from that town', () => {
+    expect(membersFor('BOYER of Poland', house).map((x) => x.name)).toEqual(['David Boyer']);
+    expect(membersFor('BOYER of Cape Elizabeth', house).map((x) => x.name)).toEqual(['Michelle Boyer']);
+  });
+  it('fits nobody whose town is another one, and rules out nobody whose town the roster does not hold', () => {
+    expect(membersFor('BOYER of Portland', house)).toEqual([]);
+    expect(membersFor('WOOD of Norway', house).map((x) => x.name)).toEqual(['Peter Wood']);
+    expect(membersFor('WOOD of Greene', house)).toHaveLength(2);
+  });
+  it('leaves a bare surname meaning every member of that name', () => expect(membersFor('Boyer', house)).toHaveLength(2));
+});
+
 describe('printsDate', () => {
   it('reads the date the House Clerk prints on an old roll call, 12-Jul-1996', () => {
     expect(printsDate('<action-date>12-Jul-1996</action-date>', '1996-07-12')).toBe(true);
