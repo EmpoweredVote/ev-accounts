@@ -11,6 +11,7 @@
  *   doesnt-fit  an explanation with at least one source, or beside a passage of their own words, which carries its
  *               source (section 7b writes it; the profile shows only text that passed its checks). A passage alone
  *               is not enough: it does not say why the words fit no rung. The two gaps are counted apart
+ *               Neither this nor no-stance may still have a rung in the draft (one person on healthcare, 2026-12-30).
  *   no-stance   nothing more: the profile prints "We researched <name> and found no public stance" from the outcome
  * Every outcome is also refused while it cites a page, or shows a passage, whose finding was taken out of use in the source
  * store (`set_aside`) and no finding in use has that page: 38 draft rows quoted removed voter-guide answers (2026-12-24).
@@ -51,6 +52,8 @@ export function missing(r: ExplainedRow): string | null {
     if (!((r.quotes ?? 0) > 0)) return 'seated: no stored quote (politician_context_evidence)';
     return officeWords(r.reasoning ?? '') ? 'seated: the explanation uses our working words (a rung, the ladder, "counted act")' : null;
   }
+  // The outcome is written before the blank is approved: a blank left pending keeps the older rung beside a text that denies it.
+  if (r.has_answer && (r.outcome === 'doesnt-fit' || r.outcome === 'no-stance')) return `${r.outcome}: the draft still holds a rung (a blank that waits for approval?)`;
   if (r.outcome === 'doesnt-fit') {
     // A quotation alone does not say why it fits no rung (Chris Andrews, 2026-12-22): 193 people passed on one, 2026-12-23.
     if (!r.has_explanation) return r.passages > 0 ? 'doesnt-fit: a quotation but no reason why it fits no rung (section 7b)' : 'doesnt-fit: no explanation of the evidence (section 7b)';
