@@ -349,8 +349,12 @@ export async function getBillsByPolitician(
  * JOINs legislative_votes → legislative_bills to include bill number and title
  * alongside each vote record.
  *
- * Large table: 121,178 votes. Default limit 50, max 100.
+ * Large table: about 25 million votes. Default limit 50, max 100.
  * Ordered by vote_date DESC (most recent first).
+ *
+ * 🔴 The ORDER BY must match idx_leg_votes_politician_date (politician_id, vote_date DESC NULLS LAST), CA_0867.
+ * With that index Postgres reads the newest votes and stops at the limit. Any other order, or dropping NULLS LAST,
+ * reads and sorts the member's whole career from disk: 4 to 17 s on a first request.
  *
  * Returns [] when no votes exist for this politician.
  * Uses pool.query() — essentials schema is not PostgREST-exposed.
