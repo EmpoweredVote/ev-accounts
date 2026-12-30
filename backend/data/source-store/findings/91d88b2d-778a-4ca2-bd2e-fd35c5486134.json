@@ -198,6 +198,50 @@
         "fetched_at": "2026-12-27T01:51:42Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e478d780e7695ab03d6b60c3e3b6e34f8086c3258459a2486cfa84a8d097aa2b",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2022-SB-0921",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-921-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 921 (2022): Public employees and officers: compensation and benefits; public employee domestic partner benefit restriction act; repeal. Repeals 2011 PA 297 (MCL 15.581 - 15",
+      "subjects": [
+        "a bill to repeal a Michigan law that restricts benefits for domestic partners of public employees"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcc5262e6b967fbc3f3bc5e3235b282fdbce8020dafb5ae39057fbbdce508a0",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2021-SB-0208",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-208-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 208 (2021): Civil rights: general discrimination; sexual orientation and gender identity or expression; include as categories protected under the Elliott-Larsen civil right",
+      "subjects": [
+        "a bill to ban discrimination in Michigan based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

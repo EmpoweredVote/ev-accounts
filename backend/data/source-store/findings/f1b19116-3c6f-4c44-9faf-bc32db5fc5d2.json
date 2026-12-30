@@ -1405,6 +1405,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b6f5871c316270cc4af8a760d5fd2a274938731d2001bcad736e6e30714de57e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84919",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCR-1018-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 1018 (2026): same-sex marriage; constitutional right",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Arizona constitution with a rule that marriage cannot be prohibited beca"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "235d7029a3f9843ea9b11e9b8585e07b4cea989dd0cc8e8b4e2777609afc48c9",
+      "kind": "record",
+      "url": "https://www.azleg.gov/DocumentsForBill.asp?Session_ID=112&Bill_Number=SCR1012",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCR-1012-2014",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 1012 (2014): Same-sex couples; marriage",
+      "subjects": [
+        "a resolution to support the freedom to marry as a fundamental right and the recognition of same-sex marriages in Arizona"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

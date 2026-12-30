@@ -218,7 +218,8 @@ export const printsSignature = (text: string, date: string): boolean => {
   // Massachusetts' bill history is a table of day, branch, action: "8/10/2026 Executive Signed by the Governor, Chapter 188 of the Acts of 2026".
   if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) Executive Signed by the Governor, Chapter \d+ of the Acts of \d{4}/g)].some((m) => printsDate(m[1], date))) return true;
   // Utah's bill history is a table of day, action, owner: "3/24/2022 Governor Signed Lieutenant Governor's office for filing".
-  if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
+  // Colorado's is day, location, action: "04/07/2025 Governor Governor Signed".
+  if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) (?:Governor )?Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
   return [...t.matchAll(/(?<!\bnot )\b(?:signed|approved) by (?:the )?governor(?: on|,)? /gi)].some((m) => {
     const rest = t.slice(m.index + m[0].length);
     const day = /^(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);

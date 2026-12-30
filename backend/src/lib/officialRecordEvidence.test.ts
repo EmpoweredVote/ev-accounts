@@ -241,6 +241,13 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(printsSignature(HB374.replace('Governor Signed', 'Governor Vetoed'), '2022-03-24')).toBe(false);
     expect(printsSignature(HB374.replace('Governor Signed', 'Lieutenant Governor Signed'), '2022-03-24')).toBe(false);
   });
+  it("reads Colorado's history row: the day, the location Governor, then Governor Signed", () => {
+    const SB14 = 'Bill history (14) Date Location Action 04/07/2025 Governor Governor Signed 03/28/2025 Governor Sent to the Governor 03/28/2025 House Signed by the Speaker of the House';
+    expect(printsSignature(SB14, '2025-04-07')).toBe(true);
+    expect(printsSignature(SB14, '2025-03-28')).toBe(false);
+    expect(printsSignature(SB14.replace('Governor Signed', 'Governor Vetoed'), '2025-04-07')).toBe(false);
+    expect(printsSignature(SB14.replace('Governor Governor Signed', 'Lieutenant Governor Governor Signed'), '2025-04-07')).toBe(false);
+  });
   it.each([
     ['a governor of another state', { terms: [{ state: 'TX', start: '2019-01-07', end: null }] }, 'governor-then'],
     ['someone who took office later', { terms: [{ state: 'ID', start: '2024-03-28', end: null }] }, 'governor-then'],

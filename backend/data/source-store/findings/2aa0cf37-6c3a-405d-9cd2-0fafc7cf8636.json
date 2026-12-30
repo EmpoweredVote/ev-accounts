@@ -1257,6 +1257,28 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "722eddda3af458bef9112eeed261769338a2d641d8304cdc81a6b15fa5d471ac",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80916",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1377-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1377 (2024): Employment; housing; public accommodations; antidiscrimination",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

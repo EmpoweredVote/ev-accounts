@@ -827,6 +827,53 @@
           "sha256": "0ed5247598f175a9ae55b3b2711cea2b158b41d3296b2a4ab3bc2e19adf2fe22"
         }
       }
+    },
+    {
+      "id": "dc903f66bc3c14809f5d7a351fa856613eddc43c359b088eafa15157c65febe2",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-014",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-14-2025",
+      "act": "signed",
+      "motion": "signed the bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "Signed SB 14 (2025) into law: Protecting the Freedom to Marry",
+      "subjects": [
+        "a bill to end the old ban on same-sex marriage in Colorado law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99c781748e5c3ed2c8423afc3353717b003338ea75f8f2058c0625ef130d6663",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/2976",
+      "date": "2015-07-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2976-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2976 (2015): Amend the Code for Marriage Equality Act of 2015",
+      "subjects": [
+        "a bill to use words such as \"spouse\" and \"two people\" for marriage in federal law, so that it covers married same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
