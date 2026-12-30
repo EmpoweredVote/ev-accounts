@@ -221,6 +221,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b26082af882387d72259b4e066734a7f76163608fe2d88612001571ca16cb1af",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB2478&year=2024&code=R",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2478-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2478 (2024): Prohibits discrimination based on sexual orientation or gender identity",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

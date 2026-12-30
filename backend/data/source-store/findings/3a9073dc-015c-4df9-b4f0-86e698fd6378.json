@@ -593,6 +593,28 @@
         "fetched_at": "2026-12-24T17:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "691e952fac4e61805ec866149249281308f7e8c3c5f8516157dbbf2343657238",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HCR49&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HCR-49-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 49 (2026): Rejects the Obergefell v. Hodges decision and calls upon the Supreme Court of the United States to reverse Obergefell v. Hodges",
+      "subjects": [
+        "a request to the U.S. Supreme Court to reverse its 2015 marriage ruling and to restore marriage as a union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

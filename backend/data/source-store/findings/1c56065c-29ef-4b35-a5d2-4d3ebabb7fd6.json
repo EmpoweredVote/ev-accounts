@@ -1135,6 +1135,28 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "39aa5fe372666ee07e658c62c05dec36ddc8c6e98265e444a63e2455b339b1c2",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2023/219/ByCategory",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-219-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 219 (2023): Marriage Between Persons of the Same Sex",
+      "subjects": [
+        "a bill to repeal the Florida law that bans same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

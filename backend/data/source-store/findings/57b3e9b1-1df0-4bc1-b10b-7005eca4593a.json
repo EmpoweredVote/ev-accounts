@@ -640,6 +640,50 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "35f063fa03aeddd3fc206d3d13e414cc976e6356aa72ad225178c482c0c9d077",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1244",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1244-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1244 (2019): Equal Dignity for Married Taxpayers Act of 2019",
+      "subjects": [
+        "a bill to apply federal income tax rules to married same-sex couples in the same way as to other married couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c528ccc41bd6917db71bf70d07be362e09d4d6e56f44877b241c38e127c131d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/94",
+      "date": "2019-01-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-94-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 94 (2019): Amend the Code for Marriage Equality Act of 2019",
+      "subjects": [
+        "a bill to use words such as \"spouse\" and \"two people\" for marriage in federal law, so that it covers married same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1012,6 +1012,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "409896deb763a47ac2e98c4d5c2a0f4ca18aaa906fd1e34ab706f59bf907e307",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/votes/Details?BillNumber=SF1308&SessionKey=235",
+      "date": "2011-05-21",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-1308-2011",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN House, Passage, 2011-05-21: yea (tally 70–62).",
+      "subjects": [
+        "an amendment to the Minnesota constitution to recognize only marriage between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

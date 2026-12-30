@@ -126,6 +126,21 @@ describe('a joint resolution Michigan names by letter (HJR U of 2004, 2026-12-30
   it('refuses another letter', () => { expect(go('MI-HJRV-2004').added).toEqual([]); expect(go('MI-HJRV-2004').left).toHaveLength(1); });
 });
 
+describe('a bill a governor signed (Maryland, 2026-12-30)', () => {
+  const P = 'https://mgaleg.maryland.gov/2023RS/Chapters_noln/CH_199_hb0601t.pdf';
+  const L = 'Official record MD 2023 Regular Session HB601: Signed by the Governor on 2023-04-24.';
+  const n = { url: 'https://legiscan.com/MD/bill/HB601/2023', official: P, act: 'signed', instrument: 'MD-HB-601-2023' };
+  const go = (instrument: string, who = 'Ann Able') => takeOfficialLines({ [who]: [n] }, {}, head, new Map(), new Map(), new Map(), new Map(),
+    new Map([[`Ann Able|${instrument}`, { url: P, line: L }]]));
+  it('takes the line for the signature on its own bill', () => {
+    const r = go('MD-HB-601-2023');
+    expect(r.added).toEqual([{ name: 'Ann Able', url: P, line: L }]); expect(r.needs['Ann Able'][0].url).toBe(P); expect(r.left).toBe(0);
+  });
+  it('refuses the signature on another bill, or of another person', () => {
+    expect(go('MD-HB-601-2021').left).toBe(1); expect(go('MD-HB-601-2023', 'Bo Baker').left).toBe(1);
+  });
+});
+
 describe('officialPerson', () => {
   it('takes the surname from the full name, as the verifier does', () => {
     expect(officialPerson('p', 'Gay Lynn Bennion')).toEqual({ fullName: 'Gay Lynn Bennion', lastName: 'Bennion', politicianId: 'p' });

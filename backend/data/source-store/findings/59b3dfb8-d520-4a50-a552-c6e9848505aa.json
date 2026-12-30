@@ -192,6 +192,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7540fb30f31aec971b1372a9f3c6daa82a40f42b3034f057ad423e269df8a7ff",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR183&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HJR-183-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 183 (2026): Proposes a constitutional amendment that changes a valid marriage from a marriage between a man and a woman to two persons regardless of their genders",
+      "subjects": [
+        "a proposed amendment to change the marriage rule in the Missouri constitution from a man and a woman to two persons regardless of their gend"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

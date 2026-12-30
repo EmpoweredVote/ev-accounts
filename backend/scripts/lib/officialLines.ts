@@ -43,9 +43,11 @@ const VOTES = ['yea', 'nay', 'abstain'];
  * `tallies`: "<url>|<bill>|<chamber>|<date>" -> "yea-nay" of the saved record. `csv`: legiscan-evidence.csv as written.
  * `sponsored`: "<url>|<bill>|<chamber>" -> the store's bill id, from the saved record. A sponsor list prints no date and a
  * bill number comes back every session, so a sponsorship is matched on that id and never on the number alone.
+ * `signed`: "<name>|<the store's bill id>" -> a governor's line for signing that bill, already verified against their dated term.
  */
 export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<string, RollCall>, csv: string,
-  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>(), voted = new Map<string, string>()) {
+  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>(), voted = new Map<string, string>(),
+  signed = new Map<string, { url: string; line: string }>()) {
   const calls = new Map(Object.entries(map).map(([k, v]) => [v.legiscan, { chamber: k.split('|')[1], ...v }]));
   // A name can hold a comma or quote marks ("Luther H. Cifers, III"), so a quoted field is read whole.
   const field = (q: string | undefined, bare: string | undefined) => q === undefined ? bare : q.replace(/""/g, '"');
@@ -62,7 +64,8 @@ export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<str
       const one = v.call ? map[v.call] : undefined;
       const call = v.call ? one && { chamber: v.call.split('|')[1], ...one } : calls.get(v.url);
       const bill = billOf(v.instrument ?? '');
-      const hits = !bill ? [] : !VOTES.includes(v.act)
+      const signature = v.act === 'signed' ? signed.get(`${name}|${v.instrument}`) : undefined;
+      const hits: { url: string; line: string }[] = v.act === 'signed' ? (signature ? [signature] : []) : !bill ? [] : !VOTES.includes(v.act)
         ? mine.filter(({ url, parsed: p }) => p.act === 'sponsor' && sponsored.get(`${url}|${p.bill}|${p.chamber}`) === v.instrument)
         : !call ? [] : mine.filter(({ url, parsed: p }) => p.act !== 'sponsor'
           && p.bill === bill && p.date === call.date

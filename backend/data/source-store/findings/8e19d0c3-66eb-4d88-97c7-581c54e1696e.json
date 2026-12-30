@@ -1252,6 +1252,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "064f46a065bb0540e85570448c5ee51e25ce63ca0b9758f34914c742f27dd729",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/HB/0200-0299/HB0251IN.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-251-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 251 (2019): Mississippi Civil Rights Act; create.",
+      "subjects": [
+        "a bill to ban discrimination in Mississippi based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cd7c64e412c8073c43b12b47dc00375674ebd6a006708d56dfb9d36ddb0b4aaf",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/0500-0599/HB0545IN.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-545-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 545 (2018): Mississippi Civil Rights Act; create.",
+      "subjects": [
+        "a bill to ban discrimination in Mississippi based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

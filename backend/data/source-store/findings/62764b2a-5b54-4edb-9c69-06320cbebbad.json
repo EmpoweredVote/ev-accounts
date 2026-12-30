@@ -308,6 +308,56 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6c85adbb26968374c004b6eda1c76cc26f9154d081c38d0b6f9dc1758db7af7c",
+      "kind": "record",
+      "url": "https://malegislature.gov/Journal/House/Joint/185/jhj06142007.pdf",
+      "date": "2007-06-14",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2220-2007",
+      "act": "yea",
+      "motion": "Joint session: agreeing to the amendment (rejected; 50 needed)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MA House and Senate, Joint session: agreeing to the amendment (rejected; 50 needed), 2007-06-14: yea (tally 45–151).",
+      "subjects": [
+        "a proposed amendment to the Massachusetts constitution to define new marriages only as the union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "88dc90274a90047cff32acb2d3de24310a318bef07b5f9efd8ccdd1719881cb5",
+      "kind": "record",
+      "url": "https://malegislature.gov/Journal/House/184/RollCalls/hj01022007_RollCalls.pdf",
+      "date": "2007-01-02",
+      "date_precision": "day",
+      "instrument_id": "MA-H-4617-2006",
+      "act": "yea",
+      "motion": "Joint session: agreeing to the amendment (first of two votes; House members)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MA House, Joint session: agreeing to the amendment (first of two votes; House members), 2007-01-02: yea (tally 54–100).",
+      "subjects": [
+        "a proposed amendment to the Massachusetts constitution to define new marriages only as the union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

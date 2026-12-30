@@ -279,6 +279,50 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f8a620927ac3d5e861c2ad9d2bf746843b36a8e9abcb976576e3b3f509239162",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2580&year=2022&code=R",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2580-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2580 (2022): Modifies provisions relating to unlawful discriminatory practices",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "87a6a2e5aa1ca27f5aa00e062cc9433a9d6ff4714827e0f9207a7a687c6f3a95",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB384&year=2023&code=R",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-384-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 384 (2023): Modifies provisions relating to unlawful discriminatory practices",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

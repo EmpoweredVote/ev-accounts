@@ -1039,6 +1039,28 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "c88cea69518533dc67846357a90037523c8565bdb4d23aaa711cfc21b5692879",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2300-2399/SB2359IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2359-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2359 (2026): Mississippi Civil Rights Act; enact.",
+      "subjects": [
+        "a bill to ban discrimination in Mississippi based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

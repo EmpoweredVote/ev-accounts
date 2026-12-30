@@ -345,6 +345,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "900f7fc4fc97b9cc7c5802b8ca94e0b02cdd724b5467736d5c09286ba94501cf",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB301",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-301-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 301 (2026): An Act relating to and prohibiting discrimination based on sexual orientation or gender identity or expression.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "183d1baa071c04029a09aec5be6a503b219ad3113689111984642064ba08972e",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB99",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-99-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 99 (2023): An Act relating to and prohibiting discrimination based on sexual orientation or gender identity or expression.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

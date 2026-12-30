@@ -625,6 +625,50 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9e8cf58e7fb7d11f9c1b5f69293aa8fdbe81632559d9c20f646326a9d84e8a46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/2025",
+      "date": "2015-04-28",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2025-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2025 (2015): Social Security and Medicare Parity Act of 2015",
+      "subjects": [
+        "a bill to base Social Security benefits for married couples on whether the marriage was valid where it took place, so that same-sex couples "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8731f5521e5a55951c84057cfa0c8751cb38bf8a10a12f521a8902e21fc6980f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/197",
+      "date": "2015-01-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-197-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 197 (2015): Respect for Marriage Act",
+      "subjects": [
+        "a bill to repeal the Defense of Marriage Act and have the federal government recognize same-sex marriages that were legal where they took pl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

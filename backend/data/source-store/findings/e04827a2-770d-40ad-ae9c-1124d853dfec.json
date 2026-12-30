@@ -351,6 +351,50 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7d4685a0c403f565849dc98bd5f2a4909c6b65dde8a9dae71700bd1069f3ad38",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1459&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1459-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1459 (2025): Repeals provisions prohibiting same sex marriages",
+      "subjects": [
+        "a bill to repeal the Missouri law that bans same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e055178af22b06bf3d9880b55fbbf8e396611879bcbb876d0b2cff0e5e37a2a",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1460&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1460-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1460 (2025): Prohibits discrimination based on sexual orientation, gender identity, or veteran status",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

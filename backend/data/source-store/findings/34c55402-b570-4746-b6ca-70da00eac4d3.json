@@ -2035,6 +2035,31 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "71c0792c1cb54ef46201a6706b24cea66571b2c0e68ac2b513ae49a07c4476d9",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2004/status/hbillsta/hjr025.002h.txt",
+      "date": "2004-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HJR-25-2004",
+      "act": "yea",
+      "motion": "House concurs, final",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "UT House, House concurs, final, 2004-03-03: yea (tally 58–14).",
+      "subjects": [
+        "a proposed amendment to the Utah constitution to recognize only marriage between a man and a woman and to bar any similar legal status for o"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

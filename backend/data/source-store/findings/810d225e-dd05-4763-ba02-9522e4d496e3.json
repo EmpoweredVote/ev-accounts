@@ -176,6 +176,53 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ffd634f86130c9af4f98182c5c4e31d05d60c82d6ab30c909051a35877880f9e",
+      "kind": "record",
+      "url": "https://house.mo.gov/billtracking/bills041/jrn/jrn070.htm",
+      "date": "2004-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SJR-29-2004",
+      "act": "yea",
+      "motion": "Truly agreed to and finally passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MO House, Truly agreed to and finally passed, 2004-05-14: yea (tally 130–26).",
+      "subjects": [
+        "a proposed amendment to the Missouri constitution to recognize only marriage between a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61b61c14886567a227c6d292ec4bc206546c22a8d4c243f2919fc3ecdd5c4d64",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/18info/BTS_Web/Bill.aspx?SessionType=R&BillID=75951946",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1022-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1022 (2018): Modifies and creates new provisions relating to unlawful discriminatory practices",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

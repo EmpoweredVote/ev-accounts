@@ -218,6 +218,31 @@
           "sha256": "d186a5c8168c052a1d1fef81a7810360e9cde36212780ed3c8309438f8063d87"
         }
       }
+    },
+    {
+      "id": "9fa30cf3ce0e816e9179b8aa6c2d6d8bde47151815a1ec6bea6089de3fc293fa",
+      "kind": "record",
+      "url": "https://api.oregonlegislature.gov/odata/odataservice.svc/MeasureVotes?$filter=SessionKey%20eq%20'2007R1'%20and%20MeasureNumber%20eq%202007",
+      "date": "2007-04-17",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2007-2007",
+      "act": "yea",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "OR House, Third reading passed, 2007-04-17: yea (tally 34–26).",
+      "subjects": [
+        "a bill to give same-sex couples in Oregon legal recognition through domestic partnerships"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

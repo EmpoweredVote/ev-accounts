@@ -1305,6 +1305,50 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ea0f507de30873fe146ba7cf0240001d9ad1897d2e51bcf142d7f22baa3e0f70",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/sb115.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-115-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 115 (2026): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "73ab5a6e5c2217eb0f6b9ef5c8c227008be34038b39a94988a99629b7b420d1c",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/sb134.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-134-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 134 (2024): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

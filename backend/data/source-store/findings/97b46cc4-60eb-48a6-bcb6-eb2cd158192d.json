@@ -293,6 +293,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "6f96c950503ca44b39676da8f692b92307bd45d8bc93ca33acb2df801cb83cd0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB16",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-SB-16-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 16 (2021): An Act relating to the authority and procedures of the State Commission for Human Rights; requiring an annual report concerning the payment of equal pay for com",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity, to raise the minimum wage and to require reports on e"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d62d482fc521517ee895b636f543b4deb56316a0ab3cd620c1a7b1d469892ef6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=SB108",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AK-SB-108-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 108 (2023): An Act relating to and prohibiting discrimination based on sexual orientation or gender identity or expression.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

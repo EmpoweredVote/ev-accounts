@@ -645,6 +645,50 @@
           "sha256": "0ed5247598f175a9ae55b3b2711cea2b158b41d3296b2a4ab3bc2e19adf2fe22"
         }
       }
+    },
+    {
+      "id": "8731f5521e5a55951c84057cfa0c8751cb38bf8a10a12f521a8902e21fc6980f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/197",
+      "date": "2015-01-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-197-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 197 (2015): Respect for Marriage Act",
+      "subjects": [
+        "a bill to repeal the Defense of Marriage Act and have the federal government recognize same-sex marriages that were legal where they took pl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d3458f0bc9aedf42437bd225eab12450171adf0b35d5aa1cb6ab591dcbbcdd2c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2523",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2523-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 2523 (2013): Respect for Marriage Act",
+      "subjects": [
+        "a bill to repeal the Defense of Marriage Act and have the federal government recognize same-sex marriages that were legal where they took pl"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

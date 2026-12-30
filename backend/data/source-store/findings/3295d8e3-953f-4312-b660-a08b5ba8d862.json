@@ -508,6 +508,31 @@
           "sha256": "05471eab2059bba4e9af4d124efecd9efa9b0e97896502d9131a03722e78ee49"
         }
       }
+    },
+    {
+      "id": "891c90de8e046ae72e0af599a0813ab5f82befb79eacf9b971c929e183b52026",
+      "kind": "record",
+      "url": "https://www.mnsenate.gov/journals/2013-2014/20130513055.pdf",
+      "date": "2013-05-13",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1054-2013",
+      "act": "yea",
+      "motion": "Third reading passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MN Senate, Third reading passed, 2013-05-13: yea (tally 37–30).",
+      "subjects": [
+        "a bill to open civil marriage in Minnesota to any two people, with protections for religious groups"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

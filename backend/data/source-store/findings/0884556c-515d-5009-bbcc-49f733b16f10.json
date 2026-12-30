@@ -491,6 +491,28 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "282b409d63ddb62e1552aaedbf1f53796fef4e1ea9311ed0aed35907cf0c9294",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/558/ByCategory",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-558-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 558 (2021): Marriages Between Persons of the Same Sex",
+      "subjects": [
+        "a bill to repeal the Florida law that bans same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

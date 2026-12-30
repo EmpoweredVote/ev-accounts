@@ -1524,6 +1524,78 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "af42fdbeb2afd0278f5aeed4733ce188711d608666ee509ff5952f5f9c357eba",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2012rs/votes/senate/0287.htm",
+      "date": "2012-02-23",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-438-2012",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2012-02-23: yea (tally 25–22).",
+      "subjects": [
+        "a bill to let same-sex couples marry in Maryland"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3e6f185c2e022bf7c5cd0145c66c187edfe68d01001e7ba58e8609cad172eb04",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2011rs/votes/senate/0213.htm",
+      "date": "2011-02-24",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-116-2011",
+      "act": "yea",
+      "motion": "Third Reading Passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MD Senate, Third Reading Passed, 2011-02-24: yea (tally 25–21).",
+      "subjects": [
+        "a bill to open marriage in Maryland to any two people, while no church has to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "66aee811edfc9d7c94f664e2a49aa9eafb28d0dc91ae36abd6f762c7364223d6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2011rs/bills/sb/sb0116t.pdf",
+      "date": "2011-01-21",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-116-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 116 (2011): Bill to open marriage in Maryland to any two people, while no church has to perform a marriage",
+      "subjects": [
+        "a bill to open marriage in Maryland to any two people, while no church has to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

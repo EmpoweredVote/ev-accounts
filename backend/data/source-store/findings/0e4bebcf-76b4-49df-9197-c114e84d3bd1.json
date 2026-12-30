@@ -343,6 +343,50 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d45ee2b4c6007c013578ba567aacb829ab5c05034686f31c6cf30f46be7bac30",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79568",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2703-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2703 (2023): Antidiscrimination; employment; housing; public accommodations",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4eac83d99da04c6fc890871e632ed7284f522cc175b29f658de20e6fb55b1fce",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/73605",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2716-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2716 (2020): Antidiscrimination; housing; employment; public accommodations",
+      "subjects": [
+        "a bill to ban discrimination in Arizona based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
