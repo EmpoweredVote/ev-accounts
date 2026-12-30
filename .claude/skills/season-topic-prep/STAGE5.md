@@ -185,6 +185,11 @@ npm run topic:stage5-prefill --prefix backend -- --topic <key> --research <abs t
 npm run topic:stage5-prefill --prefix backend -- --topic <key> --research <abs topic folder> --subjects <abs>/stage5/subjects.json --from-table
 ```
 
+🔴 **Federal bills: compare the sponsors with congress.gov before you place anyone.** Our cosponsor table holds only part of the
+cosponsors of many House bills. On same-sex-marriage (2026-12-29) 1,865 were missing, and 126 people had no record or another answer
+because of it. Run `python3 scripts/stage5/federal_cosponsors.py --bills … --acts … --people … --cache … --out …`, add what it finds, and
+run it again until it prints 0. List every version of a bill, one per Congress: six marriage amendments were not in the bill list.
+
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds
 only what is new.
