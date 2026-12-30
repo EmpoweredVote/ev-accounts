@@ -24,7 +24,7 @@ import type { LocaleConfig } from './bloomington-in.js';
  * - ALL officeholder questions MUST have expiresAt set.
  * - No addresses or phone numbers in answer options (quality rule).
  *
- * CURRENT OFFICEHOLDERS (verified 2026-03-24):
+ * CURRENT OFFICEHOLDERS (verified 2026-03-24; State Senate seats updated 2026-12-30):
  * - Borough President: Donovan Richards Jr. (term ends 2030-01-01)
  * - District Attorney: Melinda Katz (term ends 2028-01-01)
  * - NYC Council Districts 20–32 serve Queens (13 districts, 12 Dem + 1 Rep)
@@ -86,7 +86,7 @@ export const queensNyConfig: LocaleConfig = {
       slug: 'state-federal',
       name: 'State & Federal Representation',
       description:
-        'Queens\' representation in state and federal government. New York State Senate Districts 12–17 cover Queens: Michael Gianaris (SD-12, retiring 2026), Jessica Ramos (SD-13), Leroy Comrie (SD-14), Joseph P. Addabbo Jr. (SD-15), John C. Liu (SD-16), Stephen T. Chan (SD-17, Republican). State Assembly Districts 22–37 cover Queens. Notable: Michael Gianaris has served 25+ years in state office (Assembly + Senate), is Deputy Majority Leader, and announced retirement in 2026. Queens has historically produced prominent federal figures. Do NOT write questions about federal officials unless they are specifically from Queens or represent Queens districts. Cap this topic and avoid duplicating borough-government content.',
+        'Queens\' representation in state and federal government. New York State Senate Districts 12–17 cover Queens: Aber Kawas (SD-12, from January 2027), Jessica González-Rojas (SD-13, from January 2027), Leroy Comrie (SD-14), Joseph P. Addabbo Jr. (SD-15), John C. Liu (SD-16), Larry He (SD-17, from January 2027). State Assembly Districts 22–37 cover Queens. Michael Gianaris held SD-12 from 2011 until he resigned in August 2026. Queens has historically produced prominent federal figures. Do NOT write questions about federal officials unless they are specifically from Queens or represent Queens districts. Cap this topic and avoid duplicating borough-government content.',
     },
   ],
 
@@ -112,13 +112,15 @@ export const queensNyConfig: LocaleConfig = {
       termEnd: '2028-01-01T00:00:00Z',
     },
     {
-      name: 'Michael Gianaris',
+      name: 'Aber Kawas',
       role: 'New York State Senator, District 12',
-      termEnd: '2026-12-31T00:00:00Z',
+      termStart: '2027-01-01T00:00:00Z',
+      termEnd: '2028-12-31T00:00:00Z',
     },
     {
-      name: 'Jessica Ramos',
+      name: 'Jessica González-Rojas',
       role: 'New York State Senator, District 13',
+      termStart: '2027-01-01T00:00:00Z',
       termEnd: '2028-12-31T00:00:00Z',
     },
     {
@@ -137,8 +139,9 @@ export const queensNyConfig: LocaleConfig = {
       termEnd: '2028-12-31T00:00:00Z',
     },
     {
-      name: 'Stephen T. Chan',
+      name: 'Larry He',
       role: 'New York State Senator, District 17',
+      termStart: '2027-01-01T00:00:00Z',
       termEnd: '2028-12-31T00:00:00Z',
     },
   ],

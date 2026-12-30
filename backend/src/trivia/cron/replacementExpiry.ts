@@ -16,10 +16,12 @@ export function outlivesMinimum(expiresAt: string | null | undefined, now: Date)
   return new Date(expiresAt).getTime() - now.getTime() >= MIN_REPLACEMENT_LIFE_MS;
 }
 
-/** Officeholders whose term still has at least the minimum life left. */
-export function currentOfficeholders<T extends { termEnd: string }>(
+/** Officeholders who have taken office and whose term still has at least the minimum life left. */
+export function currentOfficeholders<T extends { termEnd: string; termStart?: string }>(
   officeholders: T[] | undefined,
   now: Date,
 ): T[] {
-  return (officeholders ?? []).filter(o => outlivesMinimum(o.termEnd, now));
+  return (officeholders ?? []).filter(
+    o => outlivesMinimum(o.termEnd, now) && (!o.termStart || new Date(o.termStart) <= now),
+  );
 }
