@@ -2333,6 +2333,56 @@
         "fetched_at": "2026-12-30T21:23:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "47c80d9031354bfa99151cab54d1621656ee65acb6ca5a6f823a50d87aeee3d1",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1060",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1060-2022",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO Senate, third reading, passed, 2022-03-28: yea (tally 20–12).",
+      "subjects": [
+        "to set the first limits on gifts to candidates for school boards"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "956e8d86a4123816e37b24b47c7281888e15d100363452758083e94b5c65e91a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1007",
+      "date": "2019-03-22",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1007-2019",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO Senate, third reading, passed, 2019-03-22: yea (tally 19–11).",
+      "subjects": [
+        "to set the first limits on gifts to candidates for county offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

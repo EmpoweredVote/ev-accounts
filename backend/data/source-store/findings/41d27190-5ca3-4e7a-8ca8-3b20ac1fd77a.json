@@ -1926,6 +1926,31 @@
         "fetched_at": "2026-12-30T21:23:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "45724a48176c5bd3810fb28392eacbb81599ac4b77bfc55697aa07c675368545",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1245",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1245-2023",
+      "act": "yea",
+      "motion": "passed again with the Senate changes",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO House, passed again with the Senate changes, 2023-05-04: yea (tally 43–20).",
+      "subjects": [
+        "to set the first limits on gifts to candidates for city and town offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

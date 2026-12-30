@@ -150,6 +150,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "44b9834a3a8ac82e8c7290ea1e99686c830dc2ba1c0a4011bfbb8787e2c422ca",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201120120AB1241",
+      "date": "2011-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1241-2011",
+      "act": "yea",
+      "motion": "3rd Reading AB1241 Norby By Wright",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1241 Norby By Wright, 2011-09-01: yea (tally 19–20).",
+      "subjects": [
+        "to exempt elected officials from a rule that bars officers of an agency from taking more than $250 from people with a license or permit deci"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -63,9 +63,23 @@ const SIGNED_LINE = new RegExp(String.raw`^LegiScan ([A-Z]{2}) (.+) (${BILL_NO})
 /**
  * The bill-history action LegiScan prints for a governor's signature. Arizona prints "Governor Signed"; Utah adds where it was
  * filed; Florida prints "Approved by Governor" and Maryland "Approved by the Governor - Chapter 129" (2026-12-24); Virginia
- * "Approved by Governor-Chapter 1 (effective July 1, 2026)" (2026-12-30).
+ * "Approved by Governor-Chapter 1 (effective July 1, 2026)" (2026-12-30); Oregon "Governor signed." with a full stop, and Kansas
+ * "Approved by Governor on Tuesday, April 8, 2025" (2026-12-30).
  */
-const SIGNED_ACTION = /^(?:signed by (?:the )?governor\.?|approved by (?:the )?governor\.?(?: ?- ?chapter \d+)?(?: \(effective [^()]{4,30}\))?|governor signed(?: in lieutenant governor's office for filing)?)$/i;
+const SIGNED_ACTION = /^(?:signed by (?:the )?governor\.?|approved by (?:the )?governor\.?(?: ?- ?chapter \d+)?(?: \(effective [^()]{4,30}\))?|governor signed\.?|governor signed in lieutenant governor's office for filing)$/i;
+/** Kansas prints the day of the signature in the action itself; the entry's own date is a later one (HB 2054 of 2025: signed April 8, entered April 10). */
+const SIGNED_ON = /^approved by (?:the )?governor on (?:[a-z]+day, )?([a-z]+) (\d{1,2}), (\d{4})\.?$/i;
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+/** The day a history entry says the governor signed, or null when it is not a signature. */
+function signedDay(h: { action?: unknown; date?: unknown }): string | null {
+  const action = String(h.action ?? '').trim();
+  const on = SIGNED_ON.exec(action);
+  if (on) {
+    const month = MONTHS.indexOf(on[1].toLowerCase()) + 1;
+    return month ? `${on[3]}-${String(month).padStart(2, '0')}-${on[2].padStart(2, '0')}` : null;
+  }
+  return SIGNED_ACTION.test(action) ? String(h.date) : null;
+}
 const VOTE_LINE = new RegExp(
   `^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}), roll call (\\d+) \\((\\w+), (\\d{4}-\\d{2}-\\d{2}), "(.*)"\\): (.+) voted (${VOTES.join('|')})\\.$`,
 );
@@ -174,8 +188,7 @@ export function createLegiscanRecordFetcher(query: LegiscanQuery): (url: string)
         session_name: bill.session?.session_name ?? s.session_name,
         sponsors: (bill.sponsors ?? []).filter((sp: Json) => sp.people_id && !sp.committee_sponsor)
           .map((sp: Json) => ({ ...personOf(sp), sponsor_type_id: sp.sponsor_type_id, sponsor_order: sp.sponsor_order })),
-        signed: (bill.history ?? []).filter((h: Json) => SIGNED_ACTION.test(String(h.action ?? '').trim()))
-          .map((h: Json) => ({ date: h.date, action: h.action })),
+        signed: (bill.history ?? []).map((h: Json) => ({ date: signedDay(h), action: h.action })).filter((h: Json) => h.date),
       });
     }
     if (!bills.length) throw new Error(`LegiScan bill ${state} ${number} (${year}) not found`);

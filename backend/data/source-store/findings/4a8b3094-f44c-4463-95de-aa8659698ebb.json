@@ -1034,6 +1034,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "17376020fa0a0a55fa6ac294af70294155e63203fd26bfa827e377e974e674d6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2054/",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2054-2025",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS House, Final Action - Passed as amended, 2025-03-04: yea (tally 77–46).",
+      "subjects": [
+        "to at least double the limits on gifts to candidates, and to raise or end the limits on gifts to political party committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
