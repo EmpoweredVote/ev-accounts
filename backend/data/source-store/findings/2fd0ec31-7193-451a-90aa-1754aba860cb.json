@@ -95,6 +95,56 @@
           "sha256": "b29f8e3ba672cb0d68e7649a7398cc4802ff576770fb3bd208816d2230e8a9bd"
         }
       }
+    },
+    {
+      "id": "7ef11c31470904b8ef1e5f63381764ab41c48ca42bdb5ae3398969cea22e54a1",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/2011/Digest/HB0074.htm",
+      "date": "2011-02-18",
+      "date_precision": "day",
+      "instrument_id": "WY-HB-74-2011",
+      "act": "yea",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WY Senate, 3rd Reading, 2011-02-18: yea (tally 16–14).",
+      "subjects": [
+        "a bill to recognize marriages from other states in Wyoming only when they are between a man and a woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 29 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T20:30:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "10e279e0aa3f5bbd6d23b9fbaacb8171b68fe9df8bb9eece78caa8f7b4f6d035",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/2007/Digest/SF0013.htm",
+      "date": "2007-01-31",
+      "date_precision": "day",
+      "instrument_id": "WY-SF-13-2007",
+      "act": "yea",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "WY Senate, 3rd Reading, 2007-01-31: yea (tally 21–8).",
+      "subjects": [
+        "a bill to make marriages between people of the same sex void in Wyoming"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 29 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T20:30:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

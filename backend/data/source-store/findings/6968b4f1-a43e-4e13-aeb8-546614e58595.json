@@ -981,6 +981,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "10b7e4f7de6d2295b2ae958335c741aabd459f974066a52481bc7bd5b70008fb",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-17.pdf",
+      "date": "2025-01-31",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2264-2025",
+      "act": "yea",
+      "motion": "final passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ND Senate, final passage, 2025-01-31: yea (tally 7–37).",
+      "subjects": [
+        "a bill to change the marriage law of North Dakota from \"one man and one woman\" to \"two individuals\""
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 29 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T20:30:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
