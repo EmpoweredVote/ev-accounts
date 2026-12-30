@@ -90,6 +90,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
   `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
   to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
+  Ask in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
+  several phrases came back 403 five times and our own guard stopped the run, and the plain form then answered for 20 of 24 cities
+  (same-sex-marriage step 30, 2026-12-30). A 403 on one city name is a gap, never "no resolution". A record with no sponsor may name the mover
+  under `/matters/<id>/histories`: that is how a mayor's motion for a marriage resolution was found.
   **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
   at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
   and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
