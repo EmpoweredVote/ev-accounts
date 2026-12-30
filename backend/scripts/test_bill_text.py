@@ -499,6 +499,13 @@ class=UP>new <span style='font-size:10pt'>inner</span> rule</span> and gifts of 
         self.assertEqual((first['state_link'][-4:], first['type']), ('0832', 'Introduced'))
         self.assertEqual(bt.wanted(L, 'amended')['state_link'][-4:], '1284')
 
+    def test_pennsylvania_new_site_amendments_are_not_the_bill(self):   # HB 479 and HB 2632 (2023, 2025): the new site's amendment address stopped the sort, so "introduced" was the newest printing (2026-12-30)
+        u = 'https://www.palegis.us/legislation/'
+        L = [{'type': 'Introduced', 'date': '', 'state_link': u + 'bills/text/PDF/2023/0/HB0479/PN' + n} for n in ('1815', '1804', '0447')]
+        L.append({'type': 'Amended', 'date': '', 'state_link': u + 'amendments/text/2023/0/A01648'})
+        self.assertEqual(bt.wanted(L, 'introduced')['state_link'][-4:], '0447')
+        self.assertEqual(bt.wanted(L, None)['state_link'][-4:], '1815')
+
     def test_maine_lists_amendments_as_introduced(self):   # ME LD 1083, 322, 253 (2021, 2019) and 1365 (2023): a committee amendment was stored as the bill as filed
         u = 'https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0798&item=%d&snum=130'
         L = [{'type': 'Introduced', 'date': '', 'state_link': u % n} for n in (3, 1, 2)]

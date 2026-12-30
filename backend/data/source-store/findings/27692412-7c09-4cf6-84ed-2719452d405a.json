@@ -409,6 +409,106 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aae54f9ac92348d67ad48c43eaedd4afccafed191bba137d9baa692cb4fd351f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0093/",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "instrument_id": "ID-H-93-2025",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID Senate, Third Reading, 2025-02-19: nay (tally 20–15).",
+      "subjects": [
+        "give parents a tax credit for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f38ac08a33f6c19bd1fce446fd5dc284693bdb499ecb7e7b49305adfa072584f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0731/",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "ID-H-731-2026",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID Senate, Third Reading, 2026-03-12: nay (tally 30–5).",
+      "subjects": [
+        "have Idaho join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families earn"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fab220664e461b03305f20a6732c0281384805acb68f3accee0d8d641c736746",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0934/",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "instrument_id": "ID-H-934-2026",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID Senate, Third Reading, 2026-03-31: nay (tally 23–12).",
+      "subjects": [
+        "change some rules of Idaho's tax credit for private school costs and keep it open to families of any income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "50fc0683cdeb3eb98f1a1778773f14c6ac71af008d3bc655008321f93142fd1a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/S1161/",
+      "date": "2023-03-16",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1161-2023",
+      "act": "nay",
+      "motion": "Rules Suspended (2/3 Vote  Read in full as required) –",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "ID Senate, Rules Suspended (2/3 Vote  Read in full as required) –, 2023-03-16: nay (tally 19–15).",
+      "subjects": [
+        "give students state grants of $6,000 for private school tuition, with no income limit but with the lowest-income families first"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

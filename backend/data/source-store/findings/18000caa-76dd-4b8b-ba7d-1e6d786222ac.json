@@ -1537,6 +1537,81 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "32cf94bb0907015c2b5088583f0c7e375954833e93ecb30aeb8ab297e5639216",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=800",
+      "date": "2019-06-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-800-2019",
+      "act": "nay",
+      "motion": "Floor: HB 800 PN 1676, FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: HB 800 PN 1676, FINAL PASSAGE, 2019-06-11: nay (tally 28–21).",
+      "subjects": [
+        "spend more on private school scholarships paid by donors who receive a state tax credit, and raise the family income limit for them from $85"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9f94df0d5181160d47f8b4da4bdc9eadf0881e71db7cf75d4dd92e1c59a5407f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=931",
+      "date": "2021-12-14",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-931-2021",
+      "act": "yea",
+      "motion": "Floor: SB 931 PN 1196, Final Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, Floor: SB 931 PN 1196, Final Passage, 2021-12-14: yea (tally 41–8).",
+      "subjects": [
+        "stop counting pandemic aid as income for private school scholarships paid by donors who receive a state tax credit, which are for families e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b9d4e74098eb3059fcea0aaef93b256914f5dd6b327912a809c9a08d32b26c45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb479",
+      "date": "2023-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-479-2023",
+      "act": "nay",
+      "motion": "FINAL PASSAGE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "PA Senate, FINAL PASSAGE, 2023-06-29: nay (tally 29–21).",
+      "subjects": [
+        "create state-funded scholarships for private school for students who live in the area of a low-achieving public school and whose family earn"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

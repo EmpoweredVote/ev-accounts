@@ -612,7 +612,7 @@ def remake(store, bid):
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
-AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?|house\.mo\.gov/.*/(?:amendpdf|rollcalls)/|senate\.mo\.gov/.*/ShowAmendment\.aspx|leg\.state\.nv\.us/.*/Amendments/|ls\.state\.ms\.us/.*/[hs]am/|oregonlegislature\.gov/.*(?:/ProposedAmendment/|(?: |%20)Amendments(?: |%20)to(?: |%20))|le\.utah\.gov/.*(?:/[hs]billamd/|\.[HS]c?amd\.)|legis\.wisconsin\.gov/document/amends/|azleg\.gov/legtext/.*/adopted/')   # one amendment, never the bill
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?|palegis\.us/legislation/amendments/text/|house\.mo\.gov/.*/(?:amendpdf|rollcalls)/|senate\.mo\.gov/.*/ShowAmendment\.aspx|leg\.state\.nv\.us/.*/Amendments/|ls\.state\.ms\.us/.*/[hs]am/|oregonlegislature\.gov/.*(?:/ProposedAmendment/|(?: |%20)Amendments(?: |%20)to(?: |%20))|le\.utah\.gov/.*(?:/[hs]billamd/|\.[HS]c?amd\.)|legis\.wisconsin\.gov/document/amends/|azleg\.gov/legtext/.*/adopted/')   # one amendment, never the bill
 
 
 HI_NAME = re.compile(r'(?i)capitol\.hawaii\.gov/.*/([HS])[A-Z]*\d+_?(?:([HSC])D(\d+)_?)?\.(?:pdf|htm)$')
