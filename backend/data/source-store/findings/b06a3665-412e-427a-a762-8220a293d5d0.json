@@ -428,6 +428,78 @@
           "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
         }
       }
+    },
+    {
+      "id": "c4cc0ed21a139c61426632f56a862aff74d47f7da34c76b1070e5d21729a3230",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-014",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-14-2025",
+      "act": "yea",
+      "motion": "House: Third Reading Bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "CO House, House: Third Reading Bill, 2025-03-25: yea (tally 45–14).",
+      "subjects": [
+        "a bill to end the old ban on same-sex marriage in Colorado law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8c97bc83a1fbba32f2becc39ddcb7721497cfd8084c4fd82be8dc4fa2e4af1d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-014",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-14-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 14 (2025): Protecting the Freedom to Marry",
+      "subjects": [
+        "a bill to end the old ban on same-sex marriage in Colorado law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bfbf7b4668e906a75c008d72b2f7630e17cf22779e4780fe94b0e6805c342653",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/scr24-003",
+      "date": "2024-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-SCR-3-2024",
+      "act": "yea",
+      "motion": "House: CNCRNT RES",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "CO House, House: CNCRNT RES, 2024-05-04: yea (tally 46–14).",
+      "subjects": [
+        "an amendment to remove the ban on same-sex marriage from the Colorado constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

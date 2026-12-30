@@ -2066,6 +2066,53 @@
         "fetched_at": "2026-12-28T21:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7bbfc91d36d8d9891c5193e27db722e8335b37a6915a7da4f8f01dd04cef9176",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8404",
+      "date": "2022-11-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8404-2022",
+      "act": "yea",
+      "motion": "PASSED SENATE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "US Senate, PASSED SENATE, 2022-11-29: yea (tally 61-36).",
+      "subjects": [
+        "the Respect for Marriage Act, which has the federal government and every state recognize same-sex marriages that were legal where they took "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c59d2454985ad90a486b025da2a94ab1f9a7bc6c4eb3a4d42ef23231a6eae620",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/2608",
+      "date": "2009",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2608-2009",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 2608 (2009): To define marriage for all legal purposes in the District of Columbia to consist of the union of one man and one woman.",
+      "subjects": [
+        "a bill to define marriage in the District of Columbia as the union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

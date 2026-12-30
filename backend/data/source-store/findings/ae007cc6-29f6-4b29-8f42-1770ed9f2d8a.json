@@ -151,6 +151,31 @@
           "sha256": "e63f98cc5260333be8b106d10d3a39b3e58338e553f034d57474308ff1f0cc02"
         }
       }
+    },
+    {
+      "id": "6439d3f35930ff4d831a0bde479f02b8c2817fe91bb189ef1a6e9b6651901852",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2006/legislation/HJR002/",
+      "date": "2006-02-06",
+      "date_precision": "day",
+      "instrument_id": "ID-HJR-2-2006",
+      "act": "yea",
+      "motion": "3rd reading, passed",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ID House, 3rd reading, passed, 2006-02-06: yea (tally 53–17).",
+      "subjects": [
+        "an amendment to the Idaho constitution to make marriage between a man and a woman the only domestic legal union the state recognizes"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

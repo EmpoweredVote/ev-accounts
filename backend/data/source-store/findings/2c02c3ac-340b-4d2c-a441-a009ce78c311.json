@@ -1167,6 +1167,28 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "476538893e53296627fb5c7264e8a06e650ee9c48b7a9dc910886fee9c10de3d",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/HJR002/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ID-HJR-2-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HJR 2 (2025): MARRIAGE – Proposes an amendment to the state constitution to repeal the prohibition on same sex marriage.",
+      "subjects": [
+        "a proposed amendment to end the ban on same-sex marriage in the Idaho constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-30T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
