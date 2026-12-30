@@ -983,6 +983,35 @@ def desk_start_finds_a_reader_proved_under_another_topic(t):
 
 
 @check
+def a_new_topic_reads_the_bill_sessions_we_hold_and_never_the_live_api(t):
+    """2026-12-29: the ds folder of a topic was made by hand. A new topic had none, and onfile_env then left the vote tools on
+    the live LegiScan API. stage5_init.py makes the links; without them the vote tools stop, unless the live API was allowed."""
+    sys.path.insert(0, TOOLS)
+    import importlib; si = importlib.import_module('stage5_init'); importlib.reload(si); of = importlib.import_module('_onfile'); importlib.reload(of)
+    sys.path.remove(TOOLS)
+    S = f'{t}/stage5'; ds = f'{S}/legiscan/ds'; os.makedirs(S)
+    assert of.onfile_env(S, 'yy', env={}) == {}, 'a state we hold nothing of'
+    assert of.onfile_env(S, 'IN', env={'LEGISCAN_LIVE': '1'}) == {}, 'the runner allowed the live API'
+    try: of.onfile_env(S, 'IN', env={})
+    except SystemExit as e: assert 'stage5_init.py sessions' in str(e), e
+    else: raise AssertionError('no ds folder: the vote tools went on to the live API')
+    assert 'would link' in si.link_sessions(S, True) and not os.path.exists(ds), '--print writes nothing'
+    os.makedirs(ds); os.symlink('/somewhere/else', f'{ds}/IN-1'); L = si._door.listed()
+    os.symlink('/chosen/by/hand', f'{ds}/KY-900300')   # a topic that took the Open States copy of 2021: LegiScan's own stays out
+    si.link_sessions(S, False)
+    got = set(os.listdir(ds)) - {'IN-1'}; kind = lambda n: L[n]['kind']
+    assert 450 < len(got) < len(L) and not [n for n in got if kind(n) == 'partial'], 'whole sessions only'
+    twice = [(a, b) for a in got for b in got if a[:2] == b[:2] and kind(a) == 'openstates' != kind(b) and a not in si.OWN_BILLS and L[a]['year_start'] <= L[b]['year_end'] and L[b]['year_start'] <= L[a]['year_end']]
+    assert not twice, f'the same session from both sources, so every bill counts twice: {twice[:3]}'
+    assert {'FL-1469', 'MN-2151', 'MN-900141', 'UT-900044', 'UT-900045', 'KY-900300'} <= got and not {'FL-900309', 'KY-1747', 'CA-900223'} & got
+    years = lambda names: {(n[:2], y) for n in names if kind(n) != 'partial' for y in range(int(L[n]['year_start'] or 0), int(L[n]['year_end'] or 0) + 1)}
+    assert years(got) == years(L), 'no year of a state is lost by leaving the doubles out'
+    assert all(os.readlink(f'{ds}/{n}') == str(si._door.root() / L[n]['home']) for n in got - {'KY-900300'}) and os.readlink(f'{ds}/IN-1') == '/somewhere/else'
+    os.remove(f'{ds}/IN-1'); assert si.link_sessions(S, False) == '', 'a second run changes nothing'
+    assert of._door.held('IN', ds), 'the tools see the sessions through the links'
+
+
+@check
 def stage5_init_links_the_queue_where_next_md_reads_it(t):
     """Voting-rights, 2026-12-03: stage5_init.py wrote the queue to the topic's stage5/STATE-QUEUE.md, while NEXT.md
     reads process-efficiency-2026-11/STATE-QUEUE-<topic>.md and stops when it is missing. The set-up links the one to

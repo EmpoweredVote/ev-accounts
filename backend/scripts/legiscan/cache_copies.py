@@ -137,6 +137,9 @@ def index():
     L = [l.split('\t') for l in INDEX.read_text().splitlines()]; return {x[0]: dict(zip(L[0], x)) for x in L[1:]}
 
 
+def write_index(have): INDEX.write_text('\n'.join('\t'.join(x) for x in [COLS, *([y[c] for c in COLS] for y in have.values())]) + '\n')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('cmd', choices=['save', 'check', 'get', 'restore']); p.add_argument('name', nargs='?'); p.add_argument('--out'); p.add_argument('--only', help='save or check only the pieces whose name starts with this')
@@ -164,7 +167,7 @@ def main():
     todo = {n: f for n, f in pieces(a.cache).items() if mine(n)}
     for said, r in each(a.jobs, save_one, todo, todo.values(), [base_of(a.cache, n) for n in todo], [have.get(n, {}).get('contents_sha256') for n in todo]):
         if said: print(said, flush=True); bad += said.startswith('FAILED')
-        if r: have[r['name']] = r; INDEX.write_text('\n'.join('\t'.join(x) for x in [COLS, *([y[c] for c in COLS] for y in have.values())]) + '\n')
+        if r: have[r['name']] = r; write_index(have)
     return 1 if bad else 0
 
 

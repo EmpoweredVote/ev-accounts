@@ -6,7 +6,7 @@ them when LEGISCAN_DATASETS is set, and nothing set it.
 
 onfile_env(stage5 dir, state): {} when the caller already chose (LEGISCAN_DATASETS is set), when the runner allowed
 the live API for this run (LEGISCAN_LIVE=1), or when <stage5>/legiscan/ds names no session of the state; else the two
-variables to set. A session it names that is not on this computer comes back from our storage first, or the run stops
+variables to set. No ds folder at all while we hold sessions of the state: the run stops (stage5_init.py makes the links). A session it names that is not on this computer comes back from our storage first, or the run stops
 (_door.py): a missing folder never leads to the live API. A dataset is a snapshot: newest_roll_call() gives the date of its last roll call, and a vote after
 that date is not in it."""
 import csv, glob, json, os, re, sys
@@ -23,7 +23,9 @@ def ds_state(recipe):
 def onfile_env(stage5, state, env=os.environ):
     if env.get('LEGISCAN_DATASETS') or env.get('LEGISCAN_LIVE') == '1' or not state: return {}
     root = os.path.join(stage5, 'legiscan', 'ds')
-    if not os.path.lexists(root) and not _door.homes(root): return {}   # a topic that never had a ds folder
+    if not os.path.lexists(root) and not _door.homes(root):   # a topic that never had a ds folder: never on to the live API
+        if not any(n.startswith(state.upper() + '-') for n in _door.listed()): return {}
+        sys.exit(f'{root}: no such folder, and we hold sessions of {state.upper()}. Run: python3 -I scripts/stage5/stage5_init.py sessions --stage5 {stage5}')
     if not _door.files(root, state): return {}
     return {'LEGISCAN_DATASETS': root, 'LEGISCAN_DATASET_STATES': state.upper()}
 
