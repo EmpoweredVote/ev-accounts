@@ -30,7 +30,7 @@ from _args import opt, positional
 from _onfile import newest_roll_call
 from _barred import bars_claude  # a site whose robots.txt shuts Claude out: never requested
 import _door
-import csv, datetime, glob, json, re
+import csv, datetime, functools, glob, json, re
 USAGE = 'state_legiscan.py plan|pairs <batch dir> <findings dir> --state XX --host <host>[,<host>] [--topic <key>] [--bill-pad N] [--year-shift N] [--session-start odd]'
 mode, B, F = positional(3, USAGE)
 if mode not in ('plan', 'pairs'): raise SystemExit('usage: ' + USAGE)
@@ -497,6 +497,7 @@ else:
     hits = {h['url']: h for h in json.load(open(f'{B}/legiscan/rollcall-hits.json'))}
     rmap, needs, unmapped, pairs, own_page, text_lines, text_why = {}, {}, [], [], [], [], []
     late = set()
+    newest = functools.cache(newest_roll_call)   # one read of the datasets, not one per vote without a roll call (tn-01: 7 minutes)
     for r, f, u in acts():
         n, act, ins = r['full_name'], (f.get('act') or '').lower(), f.get('instrument_id') or ''
         if act in VOTE:
@@ -549,7 +550,7 @@ else:
             if len(hs) != 1:
                 why = f'{act}: {len(hs)} LegiScan roll calls on {k["date"]} with {k["yea"]}-{k["nay"]}'
                 # a dataset is a snapshot: say so when the vote is later than its last roll call
-                last_day = newest_roll_call(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
+                last_day = newest(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
                 # Texas SB 1 (2023): the final vote stood under "Amendment withdrawn", and "Read 3rd time" held another vote's names.
                 # The label cannot be trusted there, so the saved journal answers (official-lines.ts), never a guess between the two.

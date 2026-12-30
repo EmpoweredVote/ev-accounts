@@ -1256,6 +1256,7 @@ write leaves `rung-carriers.json` in the batch folder for this). After you read 
 then stops and names the person: run the verifier's `--apply` again with the flag, and the read-back again.
 The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
 opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
+Step 5 of the recipe runs the same rehearsal: put `"no_page_requests": true` in `recipe.json` **before the first run** of such a batch.
 
 **Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
 the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The

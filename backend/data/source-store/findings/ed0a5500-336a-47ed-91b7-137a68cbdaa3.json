@@ -538,28 +538,6 @@
       }
     },
     {
-      "id": "3d6cb71f5ae2db09098acd74e83bddaa1bf0b60f0d33ed1ba888921422319594",
-      "kind": "record",
-      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB3037&year=2026&code=R&style=new",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "MO-HB-3037-2026",
-      "act": "sponsor",
-      "motion": "cosponsored the bill",
-      "note": "Cosponsor of HB 3037 (2026): Modifies provisions of the \"Missouri Empowerment Scholarship Accounts Program\" tax credit",
-      "subjects": [
-        "give donors more ways to use the tax credit behind Missouri's private school scholarships, which are for families earning up to three times "
-      ],
-      "topic_keys": [
-        "school-vouchers"
-      ],
-      "provenance": {
-        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-30T12:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "fd37e54d079cefc3de099029f8221ade701aafe386075aa7b072ed5bf15ba13c",
       "kind": "record",
       "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=54105513",
@@ -582,6 +560,28 @@
         "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "ee57630cfe064cd810b8d09e4db06133713c034f50e70ac38f9f915e5f12a562",
+      "kind": "record",
+      "url": "https://house.mo.gov/CoSponsors.aspx?bill=HB3037&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-3037-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 3037 (2026): Modifies provisions of the \"Missouri Empowerment Scholarship Accounts Program\" tax credit",
+      "subjects": [
+        "give donors more ways to use the tax credit behind Missouri's private school scholarships, which are for families earning up to three times "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T20:32:00Z",
+        "method": "hand-saved"
       }
     }
   ],
