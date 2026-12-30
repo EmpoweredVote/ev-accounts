@@ -313,6 +313,9 @@ Read `<out>.nobody.tsv` too: about 4,700 saved pages name nobody in the list, so
 three of that step's 30 people were found only here, after four searches each. Then look a state's voter guide up by the
 address pattern (Arizona: `azvoterguide.com/candidate/<office>/<last>-<first>/`) and in the web archive for earlier years: a
 person who declined this year may have answered before.
+Look up the topic's own question in every saved questionnaire first, before any reader or web search: in same-sex-marriage step 28 this
+gave 201 of 266 placements, about half of them people whom earlier steps had already searched. Match each page by the candidate's name and state printed ON it: the page index files some
+pages under another person. A page a person saved starts with our own header lines; they are not the page's words (`_anchor.py` drops them).
 
 🔴 **`find` knows only the people a page was saved for. Run `named_elsewhere.py` after it** (homelessness winners step 1, 2026-12-28):
 `python3 -I scripts/stage5/named_elsewhere.py --words "<regex>" --people <tsv: politician_id, full_name> --tied <find's --out> --out <json>`

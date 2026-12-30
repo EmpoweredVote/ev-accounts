@@ -1,6 +1,27 @@
 {
   "politician_id": "7f6ef527-09c0-4fa6-b232-25324bed6322",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3026dd21d2659a2bf8d58db0ffaf6741cdfbdf2fdb248ea48501c55e64ac3eae",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/46539/race/35081/election/1506",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 28",
+        "fetched_at": "2026-12-30T19:00:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
