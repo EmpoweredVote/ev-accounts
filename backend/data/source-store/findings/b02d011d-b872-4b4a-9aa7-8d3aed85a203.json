@@ -385,6 +385,103 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "81ef2f37c1fd64a311b741ee61a9e9f3146c2fb9538c93a20fd2e23654fe90bf",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "HB 349 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO House, HB 349 HBs FOR THIRD READING, 2021-02-25: yea (tally 82–71).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d15ba4cf9ee7b69f2f688e3cc7bdcf979b4acf621e503b9d441901efc8eb0a8d",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=612",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1314-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1314 (2026): Authorizes parents to choose the school that their children attend",
+      "subjects": [
+        "let any parent send the state money for their child's education to a school of their choice, including a private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e273a8dbabb91373b466c8c3b90cc6c4906a8f1764971792e80a0655ed417e4",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=54105513",
+      "date": "2021-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-86-2021",
+      "act": "yea",
+      "motion": "SB 86 BILLS IN CONFERENCE",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO House, SB 86 BILLS IN CONFERENCE, 2021-05-14: yea (tally 100–35).",
+      "subjects": [
+        "limit the total of the state tax credits that pay for private school scholarships, and stop school districts from spending public money on e"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96abcba13c504d7f3d09c536200cb472faf6f4141b9e0a8cfcc775c3e38bfdc3",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=244",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-727-2024",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO Senate, Third Reading, 2024-03-14: yea (tally 19–10).",
+      "subjects": [
+        "raise teacher pay, change many other school laws, and let more families get private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

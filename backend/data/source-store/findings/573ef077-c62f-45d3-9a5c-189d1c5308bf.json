@@ -2058,6 +2058,131 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eb8715917ec11e60d34b2b68c4f585b3181fe7cd0091a3c7a7f5632f324c6d13",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?151+sum+HB2238",
+      "date": "2015-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2238-2015",
+      "act": "nay",
+      "motion": "VOTE: PASSAGE (57-Y 42-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (57-Y 42-N), 2015-02-10: nay (tally 57–42).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6e0aa2da848e85df878437477a028273506be4886fdc20e318e8a60e572a6e72",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1605",
+      "date": "2017-02-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1605-2017",
+      "act": "nay",
+      "motion": "VOTE: PASSAGE (49-Y 47-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (49-Y 47-N), 2017-02-07: nay (tally 49–47).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students who leave public school or start kindergarten, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61fa5210f298dae85ff5817241c40cbb5b3161d3525a34c7618c4f74062cfcb9",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1605",
+      "date": "2017-02-22",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1605-2017",
+      "act": "nay",
+      "motion": "VOTE: ADOPTION (50-Y 49-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: ADOPTION (50-Y 49-N), 2017-02-22: nay (tally 50–49).",
+      "subjects": [
+        "create state-funded accounts for private school costs for students with disabilities in families earning up to three times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c3d90469978b9d70728e1eb02ca545df5abec50f0bcebf765e3d83d883c9f51b",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1365",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1365-2019",
+      "act": "nay",
+      "motion": "VOTE: PASSAGE (52-Y 45-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: PASSAGE (52-Y 45-N), 2019-02-13: nay (tally 52–45).",
+      "subjects": [
+        "pay more to students with disabilities from Virginia's private school scholarships, which are paid by donors who receive a state tax credit "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99b2a34d48f155f0a94136126fe7397f5ce31da2c651768921af0ca0dc73f903",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB294",
+      "date": "2022-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-294-2022",
+      "act": "yea",
+      "motion": "VOTE: Passage (52-Y 48-N)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, VOTE: Passage (52-Y 48-N), 2022-02-04: yea (tally 52–48).",
+      "subjects": [
+        "let students who were bullied or attacked at school get Virginia's private school scholarships, which are paid by donors who receive a state"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
