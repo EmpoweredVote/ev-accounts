@@ -655,10 +655,28 @@ def ohio_order(texts):
     return [dict(t, type=f'{no}_{code}') if code != 'IN' and t.get('type') == 'Introduced' else t for no, code, t in L]
 
 
+MS_CODE = re.compile(r'(?i)ls\.state\.ms\.us/documents/.*/[HS][A-Z]\d+(IN|CS|PS|SG)\.(?:pdf|html?)$')
+MS_STEP = {'IN': (0, 'Introduced'), 'CS': (1, 'Committee substitute'), 'PS': (2, 'Passed first chamber'), 'SG': (3, 'Enrolled, signed act')}
+
+
+def mississippi_names(texts):
+    """Mississippi's file names end in IN as filed, CS committee substitute, PS as passed, SG signed; the list has them in any order, undated, and calls most of them Introduced."""
+    n = [MS_CODE.search(t['state_link']) for t in texts]
+    if not texts or not all(n): return texts
+    L = sorted(((*MS_STEP[m[1].upper()], t) for m, t in zip(n, texts)), key=lambda x: x[0])
+    return [dict(t, type=name) if t.get('type') == 'Introduced' else t for _, name, t in L]
+
+
+def south_dakota_dated(texts):
+    """South Dakota lists amendments among the versions, as Introduced and without a date; every version of the bill has a date."""
+    if not texts or not all('mylrc.sdlegislature.gov/' in t['state_link'] for t in texts): return texts
+    return [t for t in texts if t.get('date')]
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
-    texts = ohio_order(colorado_names(maine_items(by_print(texts))))
+    texts = south_dakota_dated(mississippi_names(ohio_order(colorado_names(maine_items(by_print(texts))))))
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
         texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':
