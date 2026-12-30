@@ -1364,6 +1364,8 @@ seat somebody else won, and names everyone left without a reason on file (one li
 office, leaving). Never quote "N people have no result" from one step's list. Fossil fuels closed on "about 470"; the
 roster said 913, and ten who stay in office were on no list. Judged, nine of them got a result (2026-12-27). Run it
 **before** the working files go to private storage: the lists it needs had to be brought back.
+It also names a winner whose record is switched off: find the same person's active record and give that one the result
+(healthcare, 2026-12-30: a member-elect of Congress had no result on six topics).
 
 🔴 **A finished topic does not stay finished: repeat the check on all of them** after anyone is seated, and just before the
 season opens: `npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --planning <abs .planning>` (seconds; reads only).
