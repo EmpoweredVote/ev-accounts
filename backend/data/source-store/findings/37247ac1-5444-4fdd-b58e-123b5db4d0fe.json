@@ -504,6 +504,50 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a7304e6e00f4a74d5ef892ec5764f27e379df99052252e4884b8bb9f028a2901",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2003",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2003-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2003 (2023): Relating to campaign finance; providing that this Act shall be referred to the people for their approval or rejection.",
+      "subjects": [
+        "to set limits on gifts to candidates and political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:58:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a63c7fac1da51647a62bfc3c84ded8354999af5d2771887ff0e2d0efd81df485",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2680",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2680-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2680 (2021): Relating to campaign finance; declaring an emergency.",
+      "subjects": [
+        "to set limits on gifts to candidates and political committees, with the dollar amounts left blank, and to bar gifts to them from any source "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:58:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

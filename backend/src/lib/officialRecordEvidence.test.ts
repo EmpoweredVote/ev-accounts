@@ -83,6 +83,8 @@ describe('official record lines', () => {
     expect(membersFor('T. Parker', roster(x, 'SB921'))).toHaveLength(2);
     const L = await load(x);
     expect(check(verifyOfficialLine(line(r, m, 'T. Parker'), r.url, L, who))).toBe('verified');
+    // One line, though the page has two entries that fit (Kansas, 2026-12-30): two equal lines read as two answers.
+    expect(officialLinesFor(L, who)).toEqual([{ url: r.url, line: line(r, m, 'T. Parker') }]);
     // Three members the name can be, and two votes: no longer certain.
     roster(x, 'SB921').push({ ...m, name: 'Ted Parker', first_name: 'Ted', nickname: undefined, middle_name: undefined, district: '98', politician_id: undefined });
     expect(check(verifyOfficialLine(line(r, m, 'T. Parker'), r.url, await load(x), who))).toBe('one-member');
@@ -240,6 +242,25 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(printsSignature(HB374, '2022-03-14')).toBe(false);
     expect(printsSignature(HB374.replace('Governor Signed', 'Governor Vetoed'), '2022-03-24')).toBe(false);
     expect(printsSignature(HB374.replace('Governor Signed', 'Lieutenant Governor Signed'), '2022-03-24')).toBe(false);
+  });
+  it('reads two letters after a surname as the given names, in order (Oregon prints "Smith DB")', () => {
+    const m = (first_name: string, middle_name: string, last_name: string): OfficialMember => ({ name: `${first_name} ${last_name}`, first_name, middle_name, last_name, district: 'not listed' });
+    const house = [m('David', 'Brock', 'Smith'), m('Gregory', 'V', 'Smith'), m('Daniel', '', 'Bonham')];
+    expect(membersFor('Rep Smith DB', house)).toEqual([house[0]]);
+    expect(membersFor('Rep Smith BD', house)).toEqual([]);
+    expect(membersFor('Rep Smith GV', house)).toEqual([house[1]]);
+    expect(membersFor('Rep Bonham DB', house)).toEqual([]);
+  });
+  it('reads the weekday Kansas prints before the day, and Oregon\'s list, where the day stands first (2026-12-30)', () => {
+    const HB2054 = 'Thu, Apr 10, 2025 House Approved by Governor on Tuesday, April 8, 2025 House Enrolled and presented to Governor on Monday, March 31, 2025';
+    expect(printsSignature(HB2054, '2025-04-08')).toBe(true);
+    expect(printsSignature(HB2054, '2025-04-10')).toBe(false);
+    expect(printsSignature(HB2054, '2025-03-31')).toBe(false);
+    expect(printsSignature(HB2054.replace('Approved by', 'Vetoed by'), '2025-04-08')).toBe(false);
+    const HB4024 = '{"ActionDate":"2024-03-07T21:05:03","ActionText":"President signed.","VoteText":null},{"ActionDate":"2024-03-20T15:37:54","ActionText":"Governor signed.","VoteText":null}';
+    expect(printsSignature(HB4024, '2024-03-20')).toBe(true);
+    expect(printsSignature(HB4024, '2024-03-07')).toBe(false);
+    expect(printsSignature(HB4024.replace('Governor signed', 'Governor vetoed'), '2024-03-20')).toBe(false);
   });
   it("reads Colorado's history row: the day, the location Governor, then Governor Signed", () => {
     const SB14 = 'Bill history (14) Date Location Action 04/07/2025 Governor Governor Signed 03/28/2025 Governor Sent to the Governor 03/28/2025 House Signed by the Speaker of the House';

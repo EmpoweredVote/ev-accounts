@@ -2348,6 +2348,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c59adc15a881171011f0e6133b7c5a48ad58f59f2cad85065401336bae8ee5da",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1060",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1060-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1060 (2022): Contribution Limits School Dist Dir Candidate",
+      "subjects": [
+        "to set the first limits on gifts to candidates for school boards"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6158751be6abfc3dfb0490193d2a8a0e4daff09797282a6c9a6fa959a85d20f7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb19-1007",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1007-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1007 (2019): Contribution Limits For County Offices",
+      "subjects": [
+        "to set the first limits on gifts to candidates for county offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

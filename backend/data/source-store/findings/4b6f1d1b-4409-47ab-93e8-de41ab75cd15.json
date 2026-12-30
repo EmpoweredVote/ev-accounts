@@ -982,6 +982,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "60ec9d09a79d75043f111ac94c9aaa86fd9130f89c464178dc0bc572af39831d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2054/",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2054-2025",
+      "act": "yea",
+      "motion": "Emergency Final Action Substitute As Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS Senate, Emergency Final Action Substitute As Amended, 2025-03-25: yea (tally 21–17).",
+      "subjects": [
+        "to at least double the limits on gifts to candidates, and to raise or end the limits on gifts to political party committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

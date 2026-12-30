@@ -1015,6 +1015,72 @@
       },
       "act": "signed",
       "motion": "Supreme Court brief of 167 House members and 44 senators in Obergefell v. Hodges, for the couples"
+    },
+    {
+      "id": "96035a0fb2bd56e8fd7164e60a0506fc57e2c25c160ccdb47e4e3384cd2b225a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1245",
+      "date": "2023-06-07",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1245-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed HB 1245 (2023) as governor on 2023-06-07: Campaign Practices For Municipal Elections",
+      "subjects": [
+        "to set the first limits on gifts to candidates for city and town offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8178b0cd2b8f5dfd273148ba4207d7d756fb5654c3830c7a2b24e0fb21312625",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1060",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1060-2022",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed HB 1060 (2022) as governor on 2022-04-13: Contribution Limits School Dist Dir Candidate",
+      "subjects": [
+        "to set the first limits on gifts to candidates for school boards"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6d80de9ede30e5eb105086f64b79c44564cdb675664c41434ac368e1c5a3f6b1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/31",
+      "date": "2017-02-28",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-31-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 31 (2017): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

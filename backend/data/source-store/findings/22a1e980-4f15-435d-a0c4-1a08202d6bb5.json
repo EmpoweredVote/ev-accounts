@@ -935,6 +935,56 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e5debae1f34382a744e804aace5315026d61961a228420e91921b4fb68981815",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/HB4024",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4024-2024",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading.  Carried by Lieber, Knopp.  Passed.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading.  Carried by Lieber, Knopp.  Passed., 2024-03-07: yea (tally 22–6).",
+      "subjects": [
+        "to set limits on gifts to candidates, political parties and political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:58:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0c526624e3a9213068c12e963892402659dcacf6df79898548d573ce8d7f07d",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2714",
+      "date": "2019-06-06",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2714-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Rayfield. Passed.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR House, Third reading. Carried by Rayfield. Passed., 2019-06-06: yea (tally 35–23).",
+      "subjects": [
+        "to set limits on gifts to candidates and political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:58:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

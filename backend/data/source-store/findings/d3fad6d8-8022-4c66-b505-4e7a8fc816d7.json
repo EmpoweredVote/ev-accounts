@@ -2778,6 +2778,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "13170a7affb64ae89ca1339725cd8c78098a9de84ecee4a1273761e0efee7651",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5533&Year=2017&Initiative=false",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5533-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5533 (2017): Prohibiting contributions to gubernatorial candidates by entities that collectively bargain with the state.",
+      "subjects": [
+        "to bar groups that negotiate labor contracts with the governor's office from giving to candidates for governor"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

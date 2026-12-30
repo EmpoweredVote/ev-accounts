@@ -583,6 +583,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "89b9658c6c93820988d699d30024b45e142d53240da531321b035ccc047c5b11",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-10-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed AB 571 (2019) as governor on 2019-10-08: Political Reform Act of 1974: contribution limits.",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

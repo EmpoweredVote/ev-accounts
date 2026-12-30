@@ -2232,6 +2232,28 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a8adb64296eaf223a246f3e1e35c46df5c11a0faf181bc0e047efeebf7592a69",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1891&Year=2017&Initiative=false",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1891-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1891 (2017): Prohibiting contributions to gubernatorial candidates by entities that collectively bargain with the state.",
+      "subjects": [
+        "to bar groups that negotiate labor contracts with the governor's office from giving to candidates for governor"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

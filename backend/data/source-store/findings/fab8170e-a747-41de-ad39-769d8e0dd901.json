@@ -3869,6 +3869,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b90b7169c87481431e447b85990a69821b261acb8697107fa30bd787442a7a45",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1426&Year=2023&Initiative=false",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1426-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1426 (2023): Concerning campaign contributions by controlled entities.",
+      "subjects": [
+        "to count gifts from groups that one person owns or controls together under the limits on giving, and to stop some companies less than a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
