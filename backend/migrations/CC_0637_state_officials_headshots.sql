@@ -61,7 +61,8 @@
 --
 -- OVERWRITTEN VALUES: NONE. All 24 had photo_custom_url NULL, photo_origin_url NULL and no image row (P3 re-checks).
 -- Both photo_custom_url and the 'default' image row are written, because different pages read different ones.
--- STATUS: WRITTEN, NOT APPLIED.
+-- STATUS: APPLIED to prod 2026-12-30. Dry run OK first; two tamper controls watched failing (P4 wrong state, V1 wrong licence).
+--   Read back after: 24 of 24 have the scalar and the default image row agreeing, and an origin page.
 -- Apply with: node scripts/apply-migration-file.mjs migrations/CC_0637_state_officials_headshots.sql
 BEGIN;
 

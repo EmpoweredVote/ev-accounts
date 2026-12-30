@@ -78,7 +78,7 @@ ${rows.map((r) => `--   ${r.name} (${r.state}) ${r.page}\n--     ${r.license}: $
 --
 -- OVERWRITTEN VALUES: NONE. All ${N} had photo_custom_url NULL, photo_origin_url NULL and no image row (P3 re-checks).
 -- Both photo_custom_url and the 'default' image row are written, because different pages read different ones.
--- STATUS: WRITTEN, NOT APPLIED.
+-- STATUS: see the applied migration.
 -- Apply with: node scripts/apply-migration-file.mjs migrations/${slot}_state_officials_headshots.sql
 BEGIN;
 
