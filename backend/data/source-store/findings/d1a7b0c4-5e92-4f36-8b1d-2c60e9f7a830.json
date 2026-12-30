@@ -11,6 +11,9 @@
       "act": "yea",
       "motion": "Adopt Unanimously, Common Council, Legistar file 95645",
       "local_record": true,
+      "gate_by_topic": {
+        "homelessness-response": "near-unanimous"
+      },
       "note": "As a member of the Madison Common Council. The council adopted this resolution unanimously; the minutes print no names for the vote, and the roll call of the meeting lists this alder as present. What it does: a 2027 agreement with the county to run the city's shelter for homeless men, with up to $1,419,502 of county money. File 95647, the same money for 2026, passed the same way on the same day.",
       "subjects": [
         "homeless shelter"
@@ -22,9 +25,6 @@
         "fetched_by": "late additions step 9",
         "fetched_at": "2026-12-29T13:42:25.984Z",
         "method": "api"
-      },
-      "gate_by_topic": {
-        "homelessness-response": "near-unanimous"
       }
     }
   ],
@@ -266,6 +266,21 @@
       "found": 0,
       "at": "2026-12-29T13:42:25.984Z",
       "by": "late additions step 9"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Devine O. Nzegwu Madison Wisconsin alder candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 8 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T17:00:13Z",
+      "by": "healthcare Stage 5 step 8 search"
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "politician_id": "076275ed-de05-5fcb-bf35-b5fe235de086",
+  "findings": [
+    {
+      "id": "ba43c9ba5f560128cace84e495b58a723694596e78ad3232d0c82b744b983ac1",
+      "kind": "own-words",
+      "url": "https://www.juneauindependent.com/post/alaska-governor-s-race-survey-health-care-costs-and-candidates-own-premium-payments",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Policies and approaches I would focus on to bring down Alaska's highest-in-the-nation cost of care: + supporting prevention; + supporting telehealth, incl. for prevention; + supporting care coordination",
+      "note": "Own answer to a newspaper survey of candidates",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T17:33:11Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jonathan Kreiss-Tomkins of Alaska Governor said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jonathan Kreiss-Tomkins Alaska Governor official website issues health care\": finished",
+        "13 pages listed, 7 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-30T16:59:34Z",
+      "by": "healthcare Stage 5 step 8 search"
+    }
+  ]
+}
