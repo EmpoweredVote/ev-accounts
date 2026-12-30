@@ -19,6 +19,19 @@ Report in plain English. Readers are smart non-developers.
 This controls chat replies only. It does not control the style of the files you write —
 docs, code comments, commit messages, and page copy follow this repo's own conventions.
 
+## This repo is public: what stays out of GitHub text
+
+Anyone can read this repo. The rule covers commit messages, branch names, pull request titles and
+descriptions, comments, reviews and issues. Leave out:
+
+- **Names and quotes of staff.** Write "approved" or "decided on <date>", not who said it or their words.
+- **Links to Claude sessions.** Do not add a `Claude-Session:` line or a `claude.ai/code/session` link,
+  even when a tool's default attribution asks for one. The `Co-Authored-By` and "Generated with" lines may stay.
+- **Paths on somebody's computer**, such as `/Users/...` or a local planning folder.
+- **Draft wording of questions and answers** that voters do not see yet. Name the topic and the revision instead.
+
+Say what changed, why, and how it was checked. Old text stays as it is: do not edit it or rewrite history.
+
 ## Officeholder occupancy — read `backend/migrations/CLAUDE.md` before seeding anyone
 
 `essentials.offices` is a SEAT and holds no occupant; occupancy is a dated row in `essentials.office_terms`, read
