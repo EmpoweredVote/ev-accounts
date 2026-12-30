@@ -47,12 +47,14 @@ const tallies = new Map([...records.byUrl].flatMap(([u, at]) => at.map(({ record
   [`${u}|${r.bill}|${r.chamber}|${r.date}`, r.tally ? `${r.tally.yea}-${r.tally.nay}` : ''] as const)));
 const sponsored = new Map([...records.byUrl].flatMap(([u, at]) => at.filter(({ record: r }) => r.act === 'sponsor' && r.instrument)
   .map(({ record: r }) => [`${u}|${r.bill}|${r.chamber}`, r.instrument!] as const)));
+const voted = new Map([...records.byUrl].flatMap(([u, at]) => at.filter(({ record: r }) => r.act !== 'sponsor' && r.instrument)
+  .map(({ record: r }) => [`${u}|${r.bill}|${r.chamber}|${r.date}`, r.instrument!] as const)));
 const ownFile = 'legiscan/sponsor-own-page.json';
 const own = existsSync(join(B, ownFile)) ? read<[string, string, string, string][]>(ownFile) : [];
 const first = takeOfficialLines(withOwnPages(read<Record<string, Need[]>>('legiscan/needs.json'), own, sponsored),
   read<Record<string, RollCall>>('legiscan/rollcall-map.json'), csv, linesOf, tallies, sponsored);
 const old = 'legiscan/unmapped.json';
-const second = takeUnmapped(first.needs, existsSync(join(B, old)) ? read<Unmapped[]>(old) : [], linesOf, tallies);
+const second = takeUnmapped(first.needs, existsSync(join(B, old)) ? read<Unmapped[]>(old) : [], linesOf, tallies, voted);
 const needs = second.needs; const added = [...first.added, ...second.added]; const left = first.left;
 const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
 writeFileSync(join(B, out), csv.replace(/\s*$/, '\n') + added.map((a) => [a.name, topic, a.url, a.line, '1'].map(q).join(',') + '\n').join(''));

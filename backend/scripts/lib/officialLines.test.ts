@@ -98,13 +98,17 @@ describe('takeUnmapped', () => {
     const r = takeUnmapped({}, [vote(over)], lines, tallies); expect(r.added).toEqual([]); expect(r.left).toHaveLength(1); expect(r.needs).toEqual({});
   });
   it("answers a floor amendment's vote from the saved journal, on its own day and tally only (Texas)", () => {
-    const amdt = (when: string) => takeUnmapped({}, [vote({ 2: 'UT-SCR-8-AMDT-95-2021', 3: `yea: an amendment's roll call on ${when}` })], lines, tallies);
+    const key = [...tallies.keys()].find((k) => k.startsWith(J))!; const here = key.split('|')[2]; const other = here === 'Senate' ? 'House' : 'Senate';
+    const amdt = (when: string, ch = here, id = 'UT-SCR-8-AMDT-95-2021') => takeUnmapped({}, [vote({ 2: 'UT-SCR-8-AMDT-95-2021', 3: `yea: an amendment's roll call in the ${ch} on ${when}` })], lines, tallies, new Map([[key, id]]));
     expect(amdt('2021-03-05 with 55-16').needs['Walt Brooks']).toEqual([{ url: J, official: H, act: 'yea', instrument: 'UT-SCR-8-AMDT-95-2021' }]);
     expect(amdt('2021-03-05 with 54-16').added).toEqual([]); expect(amdt('2021-03-04 with 55-16').added).toEqual([]);
+    // the same day and tally in the other chamber, on another amendment, or on the bill itself, is another vote (review, 2026-12-30)
+    expect(amdt('2021-03-05 with 55-16', other).added).toEqual([]); expect(amdt('2021-03-05 with 55-16', here, 'UT-SCR-8-AMDT-96-2021').added).toEqual([]); expect(amdt('2021-03-05 with 55-16', here, 'UT-SCR-8-2021').added).toEqual([]);
   });
   it('answers a final vote whose LegiScan roll calls of that day and tally are all labelled otherwise (Texas SB 1, 2023)', () => {
     const tie = (tail: string) => takeUnmapped({}, [vote({ 3: `yea: 2 LegiScan roll calls on 2021-03-05 with 55-16${tail}` })], lines, tallies);
-    expect(tie(', none on third reading').added).toHaveLength(1); expect(tie('').added).toEqual([]);
+    const here = [...tallies.keys()].find((k) => k.startsWith(J))!.split('|')[2]; const other = here === 'Senate' ? 'House' : 'Senate';
+    expect(tie(`, none on third reading in the ${here}`).added).toHaveLength(1); expect(tie(`, none on third reading in the ${other}`).added).toEqual([]); expect(tie('').added).toEqual([]);
   });
   it('refuses two votes of one person on one page', () => { expect(() => takeUnmapped({}, [vote(), vote()], lines, tallies)).toThrow(/two votes/); });
 });

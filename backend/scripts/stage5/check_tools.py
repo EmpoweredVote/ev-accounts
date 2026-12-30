@@ -10148,7 +10148,7 @@ def state_legiscan_leaves_an_amendment_vote_for_the_saved_journal(t):
     json.dump([{'url': 'XX-SB-1-2013|H|2013-04-04|103-43', 'hits': [{'roll_call_id': 5, 'date': '2013-04-04', 'desc': 'RV#169', 'bill_url': 'https://legiscan.com/XX/bill/SB1/2013'}]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
     run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
     un = {u[2]: u[3] for u in json.load(open(f'{B}/legiscan/unmapped.json'))}
-    assert un == {'XX-SB-1-AMDT-95-2013': "yea: an amendment's roll call on 2013-04-04 with 103-43", 'XX-SB-1-AMDT-8-2013': 'yea: the finding lacks a bill id, chamber, tally or date'}, un
+    assert un == {'XX-SB-1-AMDT-95-2013': "yea: an amendment's roll call in the House on 2013-04-04 with 103-43", 'XX-SB-1-AMDT-8-2013': 'yea: the finding lacks a bill id, chamber, tally or date'}, un
     assert read_csv(f'{B}/legiscan/pairs.csv') == []
 
 
@@ -10159,14 +10159,16 @@ def state_legiscan_marks_a_final_vote_no_roll_call_is_labelled_as(t):
     B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://leg.off.gov/sb1']}])
     os.makedirs(f'{t}/f')
     json.dump({'findings': [{'kind': 'record', 'url': 'https://leg.off.gov/sb1', 'act': 'nay', 'instrument_id': 'XX-SB-1-2023', 'date': '2023-10-12', 'chamber': 'S', 'note': 'tally 18-13', 'motion': 'Read 3rd time'}]}, open(f'{t}/f/a.json', 'w'))
-    def why(*descs):
+    def why(*descs, motion='Read 3rd time'):
+        g = json.load(open(f'{t}/f/a.json')); g['findings'][0]['motion'] = motion; json.dump(g, open(f'{t}/f/a.json', 'w'))
         run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov')
         u = json.load(open(f'{B}/legiscan/vote-pages.json'))[0]['url']
         json.dump([{'url': u, 'hits': [{'roll_call_id': 5 + i, 'date': '2023-10-12', 'desc': d, 'bill_url': 'https://legiscan.com/XX/bill/SB1/2023'} for i, d in enumerate(descs)]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
         run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
         return [x[3] for x in json.load(open(f'{B}/legiscan/unmapped.json'))]
-    assert why('Rules suspended', 'Amendment withdrawn') == ['nay: 2 LegiScan roll calls on 2023-10-12 with 18-13, none on third reading'], why('Rules suspended', 'Amendment withdrawn')
+    assert why('Rules suspended', 'Amendment withdrawn') == ['nay: 2 LegiScan roll calls on 2023-10-12 with 18-13, none on third reading in the Senate'], why('Rules suspended', 'Amendment withdrawn')
     assert not any('none on third' in w for w in why('Read 3rd time', 'Amendment withdrawn'))
+    assert not any('none on third' in w for w in why('Rules suspended', 'Amendment withdrawn', motion='Suspend the rules to allow third reading'))
 
 
 @check
@@ -10189,6 +10191,9 @@ def state_legiscan_cites_legiscan_when_both_copies_hold_the_bill(t):
         return [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
     assert pairs() == [], 'only the converted copy: the page stays'
     ls = ds('S1', 2, False); json.dump(b, open(f'{ls}/HB1.json', 'w'))
+    assert pairs() == ['https://legiscan.com/XX/bill/HB1/2021'], pairs()
+    # cited by the second year of its session, the bill still has the address of the first (review, 2026-12-30)
+    g = json.load(open(f'{t}/f/a.json')); g['findings'][0].update(instrument_id='XX-HB-1-2022', date='2022'); json.dump(g, open(f'{t}/f/a.json', 'w'))
     assert pairs() == ['https://legiscan.com/XX/bill/HB1/2021'], pairs()
 
 

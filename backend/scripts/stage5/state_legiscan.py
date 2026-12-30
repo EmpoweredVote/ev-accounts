@@ -74,9 +74,14 @@ def dataset_bills():
         if not names: continue
         s = json.load(open(os.path.join(d, names[0])))['bill']['session']
         if int(s.get('special') or 0): continue
+        conv = os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(d))), '.openstates.json'))
         for n in names:
             m = re.match(r'([A-Z]+)0*(\d+)\.json$', n)
-            if m: idx.setdefault((m.group(1), int(m.group(2))), []).append((int(s['year_start']), int(s.get('year_end') or s['year_start']), n[:-5]))
+            if m: idx.setdefault((m.group(1), int(m.group(2))), []).append((int(s['year_start']), int(s.get('year_end') or s['year_start']), n[:-5], conv))
+    # A bill held twice, as LegiScan's own copy and as one converted from Open States, is one bill: LegiScan's copy names it.
+    # Counted as two, a bill cited by the second year of its session got an address that does not exist (review, 2026-12-30).
+    for k, es in idx.items():
+        idx[k] = [e[:3] for e in es if not (e[3] and any(not o[3] and o[0] <= e[1] and e[0] <= o[1] for o in es))]
     return idx
 
 
@@ -456,7 +461,7 @@ def amendment_vote(f):
     i = store_id(f.get('instrument_id'))
     if not re.match(ST + r'-[A-Z]+-\d+-AMDT-[A-Z]?\d+-\d{4}$', i): return None
     k = key({**f, 'instrument_id': re.sub(r'-AMDT-[A-Z]?\d+', '', i)})
-    return k and f"{f['act'].lower()}: an amendment's roll call on {k['date']} with {k['yea']}-{k['nay']}"
+    return k and f"{f['act'].lower()}: an amendment's roll call in the {'Senate' if k['chamber'] == 'S' else 'House'} on {k['date']} with {k['yea']}-{k['nay']}"
 
 
 def acts():
@@ -537,8 +542,9 @@ else:
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
                 # Texas SB 1 (2023): the final vote stood under "Amendment withdrawn", and "Read 3rd time" held another vote's names.
                 # The label cannot be trusted there, so the saved journal answers (official-lines.ts), never a guess between the two.
+                # Only a motion that opens with the reading is that vote: "suspend the rules to allow third reading" is another one.
                 third = r'\b(?:third|3rd) reading\b|\bread (?:a )?(?:3rd|third) time\b'
-                if len(hs) > 1 and re.search(third, (f.get('motion') or '').lower()) and not any(re.search(third, (h.get('desc') or '').lower()) for h in hs): why += ', none on third reading'
+                if len(hs) > 1 and re.match(r'(?:(?:house|senate|assembly),? )?(?:' + third + ')', (f.get('motion') or '').lower()) and not any(re.search(third, (h.get('desc') or '').lower()) for h in hs): why += f", none on third reading in the {'Senate' if k['chamber'] == 'S' else 'House'}"
                 unmapped.append([n, u, ins, why]); continue
             if hs[0].get('openstates') or hs[0].get('record'):
                 # No legiscan.com page exists for a roll call converted from Open States data, or for a Maine vote before
