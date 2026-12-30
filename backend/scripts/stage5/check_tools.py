@@ -858,6 +858,27 @@ def evidence_cites_only_this_topics_roll_calls(t):
 
 
 @check
+def evidence_of_a_batch_with_several_states(t):
+    """A batch with people of several states has an empty state in recipe.json, so build_evidence.py ran with --state ''.
+    It then matched no person on the roster, and dropped every passage that is not quoted in the text (2026-12-30)."""
+    import hashlib as _h
+    B = f'{t}/b'; os.makedirs(f'{B}/pages'); os.makedirs(f'{t}/store/findings'); u = 'https://brief.example/a.pdf'
+    json.dump([{'politician_id': 'p1', 'full_name': 'Ann Poe'}], open(f'{B}/politicians.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\np1\tAnn Poe\tstate\tIL\n')
+    filler = 'The house was called to order and the members took up the calendar of the day in the usual way. ' * 12
+    ask = 'The signers ask the court to hold that the right in question applies to every couple in the same way and may not be denied.'
+    open(f'{B}/pages/{_h.sha1(u.encode()).hexdigest()}.txt', 'w').write(filler + ask + ' ' + filler + 'The brief is signed by Mayor Ann Poe of the city of Example and by the other mayors who are named in the list below. ' + filler)
+    json.dump({'politician_id': 'p1', 'findings': [{'id': 'f1', 'kind': 'record', 'act': 'signed', 'url': u, 'passage': ask, 'topic_keys': ['tp']}]}, open(f'{t}/store/findings/p1.json', 'w'))
+    for state in ('IL', ''):
+        write_csv(f'{B}/research.csv', [{'full_name': 'Ann Poe', 'topic_key': 'tp', 'value': '1', 'reasoning': 'Signed a brief.', 'evidence_type': 'record', 'blank_reason': '', 'source_url_1': u}])
+        for f in ('research-pre-evidence.csv', 'research.built.sha256'):
+            if os.path.exists(f'{B}/{f}'): os.remove(f'{B}/{f}')
+        run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings', '--level', 'state', '--state', state)
+        ev = [e['snippet'] for e in csv.DictReader(open(f'{B}/evidence.csv'))]
+        assert any('ask the court to hold' in s for s in ev), (state, ev)
+
+
+@check
 def evidence_never_cites_a_page_menu(t):
     """build_evidence.py added a passage around the FIRST place a page prints the surname: its title, then its menu.
     1,011 draft passages were menus (DE-256, 2026-12-26). It takes the first place that is real text instead."""
