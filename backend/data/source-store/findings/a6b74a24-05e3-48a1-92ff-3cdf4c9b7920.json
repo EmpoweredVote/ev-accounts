@@ -535,7 +535,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-12T21:23:45.824Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/e3fb110f8f38a14f3d451af75042c40df49cb8677e0a2e32add8857338ce0dd1",
+          "sha256": "e3fb110f8f38a14f3d451af75042c40df49cb8677e0a2e32add8857338ce0dd1"
+        }
       }
     },
     {
@@ -812,9 +816,9 @@
       }
     },
     {
-      "id": "7830aad9ecc6ffefedd98aed7632bfeb46a3ddedf59bd296a1056e7b71d9fce7",
+      "id": "79f1bd035d2c95f602ed368788eeafcc8dae36ffa4e88d8d8cdbcb08a10f130a",
       "kind": "record",
-      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1911&year=2024&code=R&style=new",
+      "url": "https://archive.house.mo.gov/CoSponsors.aspx?bill=HB1911&year=2024&code=R",
       "date": "2024",
       "date_precision": "year",
       "instrument_id": "MO-HB-1911-2024",
@@ -828,9 +832,9 @@
         "school-vouchers"
       ],
       "provenance": {
-        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-30T12:00:00Z",
-        "method": "api"
+        "fetched_by": "official page opened and saved by hand with a person present, 2026-12-30 (school-vouchers Stage 5 step 24)",
+        "fetched_at": "2026-12-30T20:32:00Z",
+        "method": "hand-saved"
       }
     }
   ],
