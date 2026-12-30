@@ -13,10 +13,28 @@ import ts from 'typescript';
  * and REQUIRED in scripts/check-blueprint-filters.py), then off this list. Add a file to
  * ALLOWED only when the deployed services never run that read.
  *
- * It checks string literals, so a path built from separate pieces is seen only for
- * source-store, whose name is unusual enough to match alone.
+ * It checks string literals, so a path built from separate pieces is seen only for the
+ * folders in MATCH_ALONE, whose names are unusual enough to match alone.
  */
-const IGNORED = ['migrations', 'scripts', 'data/source-store'];
+const IGNORED = [
+  'migrations',
+  'scripts',
+  'data/source-store',
+  'data/county-banners',
+  'data/in-county-deep-dive',
+  'data/in-municipal-deep-dive',
+  'data/legislative-service',
+  'data/legislatures',
+  'data/office-since',
+  'data/transition-tracker',
+];
+/** `backend/data/*.json`: files directly in data/, not in its subfolders. */
+const IGNORED_TOP_JSON = /^data\/[^/]+\.json$/;
+
+// Not here: county-banners is also a route of the API, and legislatures is an ordinary word.
+const MATCH_ALONE = [
+  'source-store', 'in-county-deep-dive', 'in-municipal-deep-dive', 'legislative-service', 'office-since', 'transition-tracker',
+];
 
 const ALLOWED: Record<string, string> = {
   'src/lib/legiscan/sessionDoor.ts': 'bill sessions on our own computers; the server must not use it',
@@ -25,13 +43,17 @@ const ALLOWED: Record<string, string> = {
 
 const BACKEND = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
+const MAY_NAME_ONE = new RegExp([...IGNORED.map((f) => f.replace('data/', '')), 'data/[^/]+\\.json'].join('|'));
+
 /** The ignored folder a string in `file` (relative to backend/) points into, if any. */
 function ignoredFolder(text: string, file: string): string | undefined {
-  if (/(^|[^\w-])source-store($|[^\w-])/.test(text)) return 'data/source-store';
+  const alone = MATCH_ALONE.find((n) => new RegExp(`(^|[^\\w-])${n}($|[^\\w-])`).test(text));
+  if (alone) return `data/${alone}`;
   // `../x` is taken from the file's own folder; anything else from backend/ or the repo root.
   const target = /^\.\.?\//.test(text)
     ? path.posix.join(path.posix.dirname(file), text)
     : text.replace(/^\/?(backend\/)?/, '');
+  if (IGNORED_TOP_JSON.test(target)) return 'data/*.json';
   return IGNORED.find((f) => target.startsWith(`${f}/`));
 }
 
@@ -65,6 +87,10 @@ describe('src/ does not read a folder that Render ignores', () => {
     ["readFileSync('backend/scripts/a.tsv')"],
     ['new URL(`../../scripts/legiscan/${f}`, import.meta.url)'],
     ["import x from '../../migrations/x.json'"],
+    ["path.join(process.cwd(), 'data', 'office-since')"],
+    ["readFileSync('../../data/county-banners/NE/shipped-assets.json')"],
+    ["readFileSync('data/legislatures/a.csv')"],
+    ["new URL('../../data/stance-source-baseline.json', import.meta.url)"],
   ])('catches %s', (code) => {
     expect(findReads(code, 'src/lib/example.ts')).toHaveLength(1);
   });
@@ -74,6 +100,8 @@ describe('src/ does not read a folder that Render ignores', () => {
     ["/* '../../scripts/a.tsv' */"],
     ["import x from '../trivia/scripts/x.js'"],
     ["readFileSync('../../data/bill-history/a.tsv')"],
+    ["readFileSync('../../data/local-record/cities.json')"],
+    ["router.get('/county-banners/states', h)"],
   ])('leaves alone %s', (code) => {
     expect(findReads(code, 'src/lib/example.ts')).toEqual([]);
   });
@@ -84,7 +112,7 @@ describe('src/ does not read a folder that Render ignores', () => {
     for (const file of files) {
       const source = readFileSync(path.join(BACKEND, file), 'utf8');
       // Parsing is the slow part: skip a file that names no ignored folder at all.
-      if (!/source-store|scripts|migrations/.test(source)) continue;
+      if (!MAY_NAME_ONE.test(source)) continue;
       const found = findReads(source, file);
       if (found.length) hits.set(file, found);
     }
