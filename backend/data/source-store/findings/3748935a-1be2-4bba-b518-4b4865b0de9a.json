@@ -365,6 +365,46 @@
         "fetched_at": "2026-12-28T20:00:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "264f09a4280b75dc4947499467cd5dd758638d5dcf2c9197ceddb3c2d8db47c4",
+      "kind": "own-words",
+      "url": "https://senado.pr.gov/document_vault/medidas_legislativas/ps0843-25.pdf",
+      "date": "2025-11-04",
+      "date_precision": "day",
+      "passage": "Para establecer la política pública sobre el acceso a la salud en Puerto Rico; establecer un Seguro Nacional de Salud con cobertura universal; crear la Corporación del Seguro Nacional de Salud, corporación pública que pondrá en vigor y administrará el Seguro Nacional de Salud",
+      "note": "ACT: Senate bill P. del S. 843 presented by her and another senator, creating a national health insurance with universal coverage",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8dd2d9f9bfecec64f98f5d59bf31b70d04b2cceca29f652ef54a5632930dab92",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/pip-revive-la-idea-de-un-plan-de-salud-universal/",
+      "date": "2025-11",
+      "date_precision": "month",
+      "passage": "En conferencia de prensa los líderes del PIP precisaron que el grupo de medidas presentadas impulsa, entre otros aspectos, una transformación del actual sistema de salud mediante el establecimiento de un Seguro Nacional de Salud con cobertura universal bajo un modelo de pagador único centrado en la salud de los pacientes y no en el lucro de las aseguradoras.",
+      "note": "ACT: news report on the launch of the group of bills by the party's delegation in both chambers, of which the person is the senator",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 23",
+        "fetched_at": "2026-12-30T05:31:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

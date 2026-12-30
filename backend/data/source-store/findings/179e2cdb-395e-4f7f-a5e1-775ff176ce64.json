@@ -1016,6 +1016,28 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f8459c7c43f530a4d49c199391162eb78656b06ab3ad7b51a4ae11c9fbe88ccc",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84830",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1296-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1296 (2026): Health insurance; private employers; coverage",
+      "subjects": [
+        "let private employers and people who do not work for the state join the state's health care plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1263,6 +1285,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Priya Sundareshan of Arizona state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Priya Sundareshan Arizona state senate official website issues health care\": finished",
+        "14 pages listed, 7 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:21:16Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

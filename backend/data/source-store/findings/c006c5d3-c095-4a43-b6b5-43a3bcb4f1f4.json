@@ -653,6 +653,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9116bd5ff70b3ea00505296933a51877ff209229d1ad9af58ef5f578b1315193",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/959",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-959-2022",
+      "act": "yea",
+      "motion": "Senate Third Reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL Senate, Senate Third Reading, 2022-03-04: yea (tally 39–0).",
+      "subjects": [
+        "change many rules of the state's financial services department"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -841,6 +866,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Jennifer Bradley of Florida state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Jennifer Bradley Florida state senate official website issues health care\": finished",
+        "14 pages listed, 9 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:19:41Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

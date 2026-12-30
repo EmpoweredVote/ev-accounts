@@ -790,6 +790,56 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d58c00b05be0da2f37728f35a29de425827da97ff418026ef0209fb5e3a3aea9",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0116/",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "ID-H-116-2025",
+      "act": "yea",
+      "motion": "Senate Read third time in full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Read third time in full –, 2025-03-05: yea (tally 33–0).",
+      "subjects": [
+        "end the state program that let insurers share the cost of covering small-business workers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aa4e8a5fb4ffdb95963691c4c6a9a8db78c411d507703edde0dd89c32e991cac",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2019/legislation/H0275/",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "ID-H-275-2019",
+      "act": "yea",
+      "motion": "House Read third time in full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID Senate, House Read third time in full –, 2019-03-29: yea (tally 34–0).",
+      "subjects": [
+        "let insurers offer a new kind of short-term health plan that people can renew, under standards set by the state insurance director"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -881,6 +931,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Lori Den Hartog of Idaho state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Lori Den Hartog Idaho state senate official website issues health care\": finished",
+        "14 pages listed, 6 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:03:35Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

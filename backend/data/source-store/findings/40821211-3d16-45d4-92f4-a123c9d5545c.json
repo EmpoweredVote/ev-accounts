@@ -1228,6 +1228,31 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "36f1995f8d67697eb034854f4dc075e91c94bde013cca05fd501299a573481f4",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2349.html",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2349-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on SB 2349",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ND House, Motion for Final Passage on SB 2349, 2023-03-22: yea (tally 76–16).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health coverage that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

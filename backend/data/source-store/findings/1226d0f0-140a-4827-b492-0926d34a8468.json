@@ -1426,6 +1426,56 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2fd34c860a05325efd106b8e0ffaa1f3737d50600b63be9577f8494078f0c4cb",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2013/H649",
+      "date": "2013-05-15",
+      "date_precision": "day",
+      "instrument_id": "NC-H-649-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "NC House, Third Reading, 2013-05-15: yea (tally 113–0).",
+      "subjects": [
+        "change the rules for small-business health insurance, including how insurers set premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "41394cabb6e16b6a04b272ca79ca0c9d8c4230ae25682001aacc23843a2b65c0",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2013/H649",
+      "date": "2013-07-11",
+      "date_precision": "day",
+      "instrument_id": "NC-H-649-2013",
+      "act": "yea",
+      "motion": "C RPT Adopted",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "NC House, C RPT Adopted, 2013-07-11: yea (tally 113–1).",
+      "subjects": [
+        "change the rules for small-business health insurance, including how insurers set premiums"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1505,6 +1555,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Kelly E. Hastings of North Carolina house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Kelly E. Hastings North Carolina house of representatives official website issues health care\": finished",
+        "14 pages listed, 9 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:11:26Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

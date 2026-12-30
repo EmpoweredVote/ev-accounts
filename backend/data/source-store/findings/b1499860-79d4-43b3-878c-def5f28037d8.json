@@ -477,6 +477,31 @@
           "sha256": "e56b594409a39e178c9921fde5096146131c1e52e74d94ba97c58645b9fb3e54"
         }
       }
+    },
+    {
+      "id": "578e4690423baec1d6cc79161c28e3bb4d9194095b788e029b5372ba7e508755",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/11987/Overview",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-97-2025",
+      "act": "yea",
+      "motion": "Assembly (1st Reprint)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "NV House, Assembly (1st Reprint), 2025-05-21: yea (tally 42–0).",
+      "subjects": [
+        "TITLE"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -674,6 +699,22 @@
       "found": 0,
       "at": "2026-12-28T11:16:57.849Z",
       "by": "education-library-books Stage 5 step 17 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Rich DeLong of Nevada state assembly said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Rich DeLong Nevada state assembly official website issues health care\": finished",
+        "18 pages listed, 10 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:09:36Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "7a20e912-27ff-45bd-9543-fd0dc9c46639",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9bcc6080e8ba2c4dd84f0e666e37d7082628b02bf5f917db96e220c8e1782fb8",
+      "kind": "own-words",
+      "url": "https://hylonewsmiami.com/2025/12/19/commissioner-oliver-gilbert-introduces-urgent-healthcare-legislation-to-expand-medicaid-and-extend-aca-subsidies",
+      "date": "2025-12-15",
+      "date_precision": "day",
+      "passage": "On December 15, Miami-Dade County Commissioner Oliver G. Gilbert III introduced a critical resolution ( 252451 ) aimed at addressing the healthcare crisis in South Florida. The legislation formally urges the State of Florida to expand Medicaid and calls on the U.S. Congress to extend enhanced Affordable Care Act (ACA) subsidies before they expire.",
+      "note": "ACT: introduced a county resolution urging Medicaid expansion and extension of enhanced ACA subsidies.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 29",
+        "fetched_at": "2026-12-30T13:06:41Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

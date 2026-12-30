@@ -243,6 +243,22 @@
       "found": 0,
       "at": "2026-12-28T17:20:16.129Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Linda Hanks of Utah State Board of Education District 14 said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Linda Hanks Utah State Board of Education District 14 official website issues health care\": finished",
+        "8 pages listed, 2 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:04:22Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

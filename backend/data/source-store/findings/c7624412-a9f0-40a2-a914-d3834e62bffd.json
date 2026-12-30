@@ -1,6 +1,27 @@
 {
   "politician_id": "c7624412-a9f0-40a2-a914-d3834e62bffd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "165fc4e6a3bd1154cb8c9150712521248a57fb0cb93646cde56ae4cc32ac9c70",
+      "kind": "own-words",
+      "url": "https://www.thecharlottepost.com/news/2026/02/03/opinion/medicare-for-all-an-investment-in-mecklenburg-county/",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "Medicare for All would save money, save lives, and strengthen communities.",
+      "note": "Opinion article signed by the person with other county commissioners",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 29",
+        "fetched_at": "2026-12-30T13:06:41Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

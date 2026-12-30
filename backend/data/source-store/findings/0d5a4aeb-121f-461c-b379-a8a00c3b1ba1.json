@@ -131,6 +131,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "be575454fdcbe300250622a98dff8e97ceb2259d26e5aed4e91cb98a588bb542",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB824",
+      "date": "2025-06-27",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-824-2025",
+      "act": "yea",
+      "motion": "Third reading as Special Order of Business. Carried by Valderrama. Passed.",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "OR House, Third reading as Special Order of Business. Carried by Valderrama. Passed., 2025-06-27: yea (tally 38–13).",
+      "subjects": [
+        "change what insurers must report to the state about their coverage of mental health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -299,6 +324,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Sue Rieke Smith of Oregon house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Sue Rieke Smith Oregon house of representatives official website issues health care\": finished",
+        "21 pages listed, 14 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T03:12:21Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

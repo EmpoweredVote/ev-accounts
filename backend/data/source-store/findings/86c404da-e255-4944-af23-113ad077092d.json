@@ -301,6 +301,31 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2ee235781269f5de82eb8532fa275daae75f1e64b0c797040065eaaf7747e7d8",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab915",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-915-2025",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2026-02-19: yea (tally 97–0).",
+      "subjects": [
+        "give small businesses a tax credit when they give workers money to buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -443,6 +468,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Karen Hurd of Wisconsin assembly said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Karen Hurd Wisconsin assembly official website issues health care\": finished",
+        "15 pages listed, 14 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:10:18Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }
