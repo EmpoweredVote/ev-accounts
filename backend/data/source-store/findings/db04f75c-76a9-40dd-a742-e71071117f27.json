@@ -1,6 +1,27 @@
 {
   "politician_id": "db04f75c-76a9-40dd-a742-e71071117f27",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2f5dcc3edd6fda43621b0f8f8db7edb129a7e5c25cf64f18f75761e7c1091260",
+      "kind": "own-words",
+      "url": "https://www.brysonforwisconsin.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Expand market-based reforms that increase competition, reduce regulatory barriers for providers, and help lower costs for families",
+      "note": "Campaign issues page, his commitment on healthcare costs.",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

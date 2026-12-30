@@ -1,6 +1,27 @@
 {
   "politician_id": "6893bbb8-9844-4d3f-8423-506f23d4c3c1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6f6ed7cfc50520f718f9a401c4e5470de18b50908962d893dfcec6040ee0ca42",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/nh-news/2025-08-01/in-reversal-study-on-access-to-womens-health-care-approved-by-executive-council",
+      "date": "2025-08",
+      "date_precision": "month",
+      "passage": "It’s important that our health commissioner hold our health care insurance carriers accountable for meeting certain… aspects of the Affordable Care Act",
+      "note": "Executive Council meeting, on a contract to help state regulators check insurer coverage of Affordable Care Act women's health services",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

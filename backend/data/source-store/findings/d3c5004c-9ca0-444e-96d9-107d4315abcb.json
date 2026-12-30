@@ -1,6 +1,27 @@
 {
   "politician_id": "d3c5004c-9ca0-444e-96d9-107d4315abcb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "be1b5b8f019c527b00ead569c20db74510731baecf5000a4e0cd7adac8fbd4a6",
+      "kind": "own-words",
+      "url": "https://www.sfpublicpress.org/interview-transcript-bilal-mahmood/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "And that’s an example of where the state can play a role in providing guaranteed income, providing universal health care, providing affordable housing, guaranteed shelter, guaranteed from by-right development of supportive housing, you know, and affordable housing.",
+      "note": "Interview transcript, as a candidate for State Assembly; says the state's role includes universal health care",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 8",
+        "fetched_at": "2026-12-30T16:27:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
