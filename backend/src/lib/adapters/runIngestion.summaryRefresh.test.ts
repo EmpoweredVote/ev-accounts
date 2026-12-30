@@ -62,6 +62,13 @@ describe('the summary is recomputed only when it can have changed', () => {
     expect(refresh).toHaveBeenCalledTimes(1);
   });
 
+  it('refreshes when the upsert itself throws, because its first rows may be saved', async () => {
+    const a = adapterWith({});
+    a.upsert = async () => { throw new Error('prune failed'); };
+    await expect(runIngestion(a, ps, '')).rejects.toThrow('prune failed');
+    expect(refresh).toHaveBeenCalledTimes(1);
+  });
+
   it('does not refresh when a run fails before saving any row', async () => {
     await expect(runIngestion(streaming({}, true), ps, '')).rejects.toThrow('lost');
     expect(refresh).not.toHaveBeenCalled();

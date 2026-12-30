@@ -420,7 +420,7 @@ class FolderStore:
     def held(self, topic=None):
         return [[r['address_key'], r['text_key'], r['file_sha256'], r['original_sha256'], r['local_file'], r['address'], r['saved_on'], r['people'], r['usable'], r['list']]
                 for r in self._t('pages').values() if not topic or topic in r['topics']]
-    def held_at(self, keys): return [h for h in self.held() if h[0] in set(keys)]
+    def held_at(self, keys): return [h for h in FolderStore.held(self) if h[0] in set(keys)] if keys else []
     def copies(self, key): return self.held_at([key])
     def on_file(self, keys):
         P = sorted((r for r in self._t('pages').values() if r['usable'] and r['state'] == 'text' and r['address_key'] in keys), key=lambda r: r['saved_on'])

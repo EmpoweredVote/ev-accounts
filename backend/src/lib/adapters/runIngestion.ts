@@ -54,6 +54,8 @@ export async function runIngestion(
   // Rows inserted, refreshed or removed so far. Outside the try, because a run that fails after saving
   // some rows has changed the totals too.
   let changedRows = 0;
+  // An upsert that throws reports no counts, though part of its work may be saved.
+  let upsertUnfinished = false;
   const refreshSummary = async () => {
     try {
       await refreshSummaryAggForSource(ps.id);
@@ -88,7 +90,9 @@ export async function runIngestion(
           { records, totalExpected: 0, totalFetched: records.length },
           ps
         );
+        upsertUnfinished = true;
         const up = await adapter.upsert(norm);
+        upsertUnfinished = false;
         normalizeSkipped += norm.skipped;
         normalizeExcluded += norm.excluded ?? 0;
         normalizeTotalParsed += norm.totalParsed;
@@ -121,7 +125,9 @@ export async function runIngestion(
       // upsert once — unchanged behavior.
       const fetchResult = await adapter.fetch(ps);
       const normalizeResult = await adapter.normalize(fetchResult, ps);
+      upsertUnfinished = true;
       const upsertResult = await adapter.upsert(normalizeResult);
+      upsertUnfinished = false;
       totalFetched = fetchResult.totalFetched;
       totalExpected = fetchResult.totalExpected;
       normalizeSkipped = normalizeResult.skipped;
@@ -237,7 +243,7 @@ export async function runIngestion(
     // Only when something changed. 7,439 of 8,210 runs in the three days to 2026-12-30 changed no row,
     // and recomputing the same totals for them read about 14 GiB a day (ev-cto decision 0038). Errors
     // count as a change: a failed batch may have written part of its work. An old summary is refreshed
-    // anyway (summaryAggIsFresh), so a refresh that failed once cannot stay wrong.
+    // anyway, and so is one whose last refresh failed (summaryAggIsFresh).
     if (changedRows > 0 || upsertErrors > 0 || !(await summaryAggIsFresh(ps.id))) {
       await refreshSummary();
     }
@@ -258,7 +264,7 @@ export async function runIngestion(
     );
 
     // The next run sees the rows saved here as already present, so it would find nothing changed.
-    if (changedRows > 0) await refreshSummary();
+    if (changedRows > 0 || upsertUnfinished) await refreshSummary();
 
     throw err;
   }

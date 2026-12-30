@@ -3,7 +3,7 @@ import { vi, describe, it, expect, beforeEach } from 'vitest';
 const query = vi.hoisted(() => vi.fn());
 vi.mock('./db.js', () => ({ pool: { query } }));
 
-import { summaryAggIsFresh } from './campaignFinanceService.js';
+import { refreshSummaryAggForSource, summaryAggIsFresh } from './campaignFinanceService.js';
 import { totalsAreDue } from './contributionTotals.js';
 
 const NOW = new Date('2026-12-30T12:00:00Z');
@@ -24,6 +24,17 @@ describe('summaryAggIsFresh', () => {
     query.mockResolvedValue({ rows: [{ oldest: null }] });
     expect(await summaryAggIsFresh(SHORT, NOW)).toBe(false);
     query.mockRejectedValue(new Error('down'));
+    expect(await summaryAggIsFresh(SHORT, NOW)).toBe(false);
+  });
+});
+
+describe('a refresh that fails', () => {
+  it('marks the summary old, so the next run refreshes it, and passes the error on', async () => {
+    query.mockRejectedValueOnce(new Error('statement timeout')).mockResolvedValue({ rows: [] });
+    await expect(refreshSummaryAggForSource(SHORT)).rejects.toThrow('statement timeout');
+    expect(query.mock.calls[1][0]).toMatch(/SET refreshed_at = 'epoch'/);
+    expect(query.mock.calls[1][1]).toEqual([SHORT]);
+    query.mockResolvedValue({ rows: [{ oldest: new Date(0) }] });
     expect(await summaryAggIsFresh(SHORT, NOW)).toBe(false);
   });
 });
