@@ -11566,17 +11566,18 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
     """Chris Andrews, 2026-12-30: a same-sex-marriage batch that rests only on people's own words or on a paper they
     signed has no roll call to compare. It may be written, and everybody in it stays in review until the blind check."""
     n = 0; RULE = 'process.same-sex-marriage-own-words'
-    def go(want, word, acts=None, skip='Ann A\nBo B\nCy C\n', which='batch-write', cited=None, **k):
+    def go(want, word, acts=None, skip='Ann A\nBo B\nCy C\n', which='batch-write', cited=None, real_store=False, **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         for pid, ids in {'a': ['f1'], 'b': ['f2'], 'c': [], **(cited or {})}.items():
             json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
         os.makedirs(f'{d}/findings'); F = {'a': {'id': 'f1', 'kind': 'own-words'}, 'b': {'id': 'f2', 'kind': 'record', 'act': 'signed'}, **(acts or {})}
+        store = {} if real_store else {'STAGE5_FINDINGS_DIR': f'{d}/findings'}
         for pid, f in F.items():
             if f: json.dump({'findings': [f]}, open(f'{d}/findings/{pid}.json', 'w'))
         if skip is not None: open(f'{B}/approve-skip.txt', 'w').write(skip)
         k = {'topic': 'same-sex-marriage', 'batch': 'ow-us', 'roll_calls_compared': 0, 'member_votes_compared': 0,
              'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
-        B = _ay_uncompared(d, B, **k); p = ay(which, B, env={**env, 'STAGE5_FINDINGS_DIR': f'{d}/findings'})
+        B = _ay_uncompared(d, B, **k); p = ay(which, B, env={**env, **store})
         assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
         log = ay_log(B, which)
         if want: assert len([c for c in log['conditions'] if not c['held']]) == 1, log['conditions']
@@ -11596,6 +11597,8 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
     go(1, 'is not in the source store', acts={'a': None})
     go(1, 'has a position that cites no act', cited={'a': []})
     go(1, 'has votes', roll_calls_compared=1, member_votes_compared=1)
+    log = go(1, 'a: cited act f1 is not in the source store', real_store=True)   # without the override it reads the repo's own store
+    assert any(f.endswith('data/source-store/findings/a.json') for f in log['files']), log['files']
     # at approval a signed paper is typed `record`, so the own-words condition alone would let Ann (record) through
     go(1, 'not in approve-skip.txt: Ann A', which='batch-approve', skip='Bo B\n')
     go(0, 'every condition holds', which='batch-approve')

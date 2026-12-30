@@ -441,11 +441,10 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   `same-sex-marriage/tx-01`, `same-sex-marriage/az-01`, `same-sex-marriage/sc-01`,
   `same-sex-marriage/ky-01`, `same-sex-marriage/ky-02`, `same-sex-marriage/ks-02`,
   `same-sex-marriage/fl-01`, `same-sex-marriage/hi-01`, `same-sex-marriage/ms-01`,
-  `same-sex-marriage/sd-01`, `same-sex-marriage/tn-01`, `same-sex-marriage/ut-01`,
-  `same-sex-marriage/lf-01`, `same-sex-marriage/co-loc`, `same-sex-marriage/fl-loc`,
-  `same-sex-marriage/hi-loc`, `same-sex-marriage/mi-loc`, `same-sex-marriage/mn-loc`,
-  `same-sex-marriage/mo-loc`, `same-sex-marriage/oh-loc`, `same-sex-marriage/pa-loc`,
-  `same-sex-marriage/tx-loc`, `same-sex-marriage/wa-loc`, `same-sex-marriage/wi-loc`,
+  `same-sex-marriage/sd-01`, `same-sex-marriage/tn-01`, `same-sex-marriage/lf-01`,
+  `same-sex-marriage/fl-loc`, `same-sex-marriage/hi-loc`, `same-sex-marriage/mi-loc`,
+  `same-sex-marriage/mn-loc`, `same-sex-marriage/mo-loc`, `same-sex-marriage/oh-loc`,
+  `same-sex-marriage/pa-loc`, `same-sex-marriage/tx-loc`, `same-sex-marriage/wi-loc`,
   `same-sex-marriage/ga-01`, `same-sex-marriage/mo-01`, `same-sex-marriage/az-loc`.
 - **A sponsorship missing from the printed list** (Georgia prints five names "and others", Missouri the lead sponsor
   only) counts only when LegiScan and Open States both list the person on that bill. `desk-check.json` gives each one
@@ -458,8 +457,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **What it does not lift:** every other condition of the check set. `desk-check.json` names this ruling in
   `uncompared_ruling`, says in `not_compared` what was not compared, and gives `cosponsorships_compared` and
   `cosponsor_names_not_found`. `auto_yes.py` refuses the batch when a name is missing, or when the results cite an act
-  that was not compared. Results that rest on own words or a
-  signed paper have their own ruling, `process.same-sex-marriage-own-words`.
+  that was not compared. Results that rest on own words or a signed paper have
+  their own ruling, `process.same-sex-marriage-own-words`. A batch that cites votes and no sponsorship is not covered.
 - **Date and source:** 2026-12-30, Chris Andrews.
 - **Scope:** same-sex-marriage, Season 3 draft, the batches listed above.
 ### Same-sex-marriage batches that rest on own words or a signed paper may be written, and stay in review

@@ -307,6 +307,7 @@ def signatures_problem(b, d, rid):
 
 def findings_dir():
     """The source store's findings folder. STAGE5_FINDINGS_DIR is honoured only in test mode, like STAGE5_SWITCH_FILE."""
+    import run_recipe as rr
     o = os.environ.get('STAGE5_FINDINGS_DIR')
     return o if o and _switch.test_mode() else rr.FINDINGS
 
