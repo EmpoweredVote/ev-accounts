@@ -2043,8 +2043,10 @@ Only when no session uses the topic's folder and no other topic is reading it.
 - Write the topic's two lists in `TOPICS` of `research_copies.py`, with its test. LegiScan and Open States files are never stored and never deleted.
 - `python3 scripts/legiscan/research_copies.py save <topic folder>`: packs, stores, reads back.
 - Commit the changed `research-copies.tsv` and get the PR merged. Without that list nobody finds the pieces. If you may not merge, leave the PR
-  open, print the plan below, and ask for the merge and the deletion in one `NEEDS CHRIS` line.
-- `python3 scripts/legiscan/research_copies.py free <topic folder>` prints the plan. Read it, then send Chris its size and what goes.
-  🛑 `--go` deletes: it needs Chris's yes for this topic. A session with nobody watching ends here with a `NEEDS CHRIS` line.
+  open and stop here: nothing is deleted before the list is on master.
+- `python3 scripts/legiscan/research_copies.py free <topic folder>` prints the plan. Read it, and write its size and what goes in the TRAIL.
+  `--go` deletes. For a finished topic it needs no separate yes (approved 2026-12-30), because it deletes only files whose stored copy was
+  read back equal at that moment. 🛑 Do not use `--go`, and ask, when a check of part 1 or 2 fails, when a piece does not read back equal,
+  or when the plan names a LegiScan or Open States file, a page text, or a file another topic reads.
 - After `--go`: `npm run page -- check --topic <key>` gives the same number as in part 2, and one `restore` of a piece with `--root <test folder>` works.
 - Write at the top of the topic's NEXT file what left the Mac and the `find` and `restore` commands.
