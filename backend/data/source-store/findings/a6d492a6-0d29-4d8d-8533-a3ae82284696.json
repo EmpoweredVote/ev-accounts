@@ -285,6 +285,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "712cef1589d1b94ca8c50b2e2546c63a1d78ddc90196bfc5a3256571b81cf864",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/54leg/2r/bills/hb2521p.htm",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2521-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2521 (2020): Administrative costs; limit; STOs",
+      "subjects": [
+        "make groups that pay private school scholarships from tax-credit donations spend more of the money on scholarships and less on their own cos"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c7f90fed8a2a2d933ffa81e9b1ccf25cdf0bdcd2e35c6c122716cacbba4b763",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2020%20House%20Journal.pdf#sb1224-2020",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1224-2020",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2020-03-12: nay (tally 31–27).",
+      "subjects": [
+        "change the rules of Arizona's state-funded accounts for private school costs, which were then for students in certain situations, such as a "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

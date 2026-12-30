@@ -41,7 +41,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/10', 2.0   # /10: Arizona's new words; /9: Hawaii's hand-stamped numbers and lost page tops; /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/11', 2.0   # /11: Arizona's plural title words; /10: Arizona's new words; /9: Hawaii's hand-stamped numbers and lost page tops; /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -483,6 +483,13 @@ def missouri_heading(c, f):
     return bool(re.search(session, f[:1500])) and bool(re.search(rf"(?i)\b{98 + (c['start'] - 2015) // 2}(?:ST|ND|RD|TH)\s+GENERAL\s+ASSEMBLY\b", f[:1500]))
 
 
+def one_form_share(title, text):
+    """Arizona's title is a short label in the plural ("Empowerment scholarships; military families"); the law it amends says scholarship and family."""
+    one = lambda s: {re.sub(r'(?<!s)s$', '', re.sub(r'ies$', 'y', w)) for w in re.findall(r'[a-z]{4,}', (s or '').lower()) if w not in ot.STOP}
+    w = one(title)
+    return len(w & one(text)) / len(w) if w else None
+
+
 def check_identity(c, blob, ftype, text, url, session_proof=None):
     """Raise Refusal unless the document is this bill. Returns the evidence in words."""
     f = ot.flat(text); low = f.lower()
@@ -499,6 +506,7 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
         m = re.search(r'(?i)<title>\s*(\d{2})\(([R1-4])\)', raw); leg = (c['start'] - 1847) // 2
         if m and (int(m[1]), m[2].upper()) != (leg, c['special'] or 'R'): raise Refusal('wrong-document', f'the page is session {m[1]}({m[2]}), the bill is {leg}({c["special"] or "R"})')
     shares = [s for s in (ot.title_share(c['title'], f), ot.title_share(c['title2'], f)) if s is not None]
+    if c['state'] == 'AZ': shares += [x for x in (one_form_share(c['title'], f), one_form_share(c['title2'], f)) if x is not None]
     share = max(shares, default=None)
     if share is not None and share < ot.TITLE_SHARE and c['state'] != 'MI' and not missouri_heading(c, f):   # Michigan's title on file is a catchline the text does not print
         raise Refusal('wrong-document', f'only {share:.0%} of the title words are in the text')

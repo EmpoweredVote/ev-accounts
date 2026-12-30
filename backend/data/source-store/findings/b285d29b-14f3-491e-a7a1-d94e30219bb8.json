@@ -291,6 +291,128 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2ff2e7d9444da1d1d766b4ba7abb1663315473584ce6c6cff53188a2acd76ae4",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/51leg/2r/bills/hb2150p.htm",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2150-2014",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2150 (2014): Empowerment scholarships; military families",
+      "subjects": [
+        "let children of parents in the military get Arizona's state-funded accounts for private school costs without going to a public school first,"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1c6bc3d55ccd83be933e88ae045f2e6b6f43f70a4d28e6bc43b7797a991f834",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2014%20House%20Journal.pdf#hb2150-2014",
+      "date": "2014-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2150-2014",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2014-03-04: yea (tally 38–18).",
+      "subjects": [
+        "let children of parents in the military get Arizona's state-funded accounts for private school costs without going to a public school first,"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "954bc25f3a4883c7890d78dc5264d57368c34d7889814421067fafa7d3c14363",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2017%20Senate%20Journal.pdf#sb1431-2017",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1431-2017",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2017-04-06: nay (tally 16–13).",
+      "subjects": [
+        "open Arizona's state-funded accounts for private school costs step by step to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a0a4671798c7e7bab2414cc0da920c094f894f1f97cbfb55525ac508231527db",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2018%20Senate%20Journal.pdf#sb1467-2018",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1467-2018",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2018-02-28: nay (tally 16–14).",
+      "subjects": [
+        "let more students, such as those new to the state or homeschooled before, get private school scholarships paid by company donations that ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2d82533556fcfab888d2b0ef222886aae2dc7eb2e0ff26acb0d1596a79267b6",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2020%20Senate%20Journal.pdf#sb1224-2020",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1224-2020",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2020-02-26: nay (tally 16–14).",
+      "subjects": [
+        "change the rules of Arizona's state-funded accounts for private school costs, which were then for students in certain situations, such as a "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

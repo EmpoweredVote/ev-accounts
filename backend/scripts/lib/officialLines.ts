@@ -118,3 +118,16 @@ export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[]
   });
   return { needs: out, added, left };
 }
+
+/**
+ * Hosts of the saved records that a state batch's `official_host` leaves out. The recipe only asks for the votes cited on a
+ * listed host, so with the journals' host missing the votes cited there get no line from LegiScan or from the saved pages, and
+ * nothing fails (Arizona az-01, 2026-12-30: five people whose only evidence was such votes were sent back to research). `state_legiscan.py` matches a
+ * host as a part of the address, so this does too. Other modes answer such votes from unmapped.json and need no listing.
+ */
+export function unlistedHosts(recordUrls: Iterable<string>, officialHost: string, votes: string): string[] {
+  if (votes !== 'legiscan-plan') return [];
+  const listed = officialHost.split(',').map((h) => h.trim()).filter(Boolean);
+  const hosts = new Set([...recordUrls].map((u) => new URL(u).hostname));
+  return [...hosts].filter((h) => !listed.some((l) => h.includes(l))).sort();
+}

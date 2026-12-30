@@ -332,6 +332,153 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "532fe09659ea1b65db04319092beece99fb2113825faa02376e7a01c1d3cfbf6",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2014%20Senate%20Journal.pdf#hb2150-2014",
+      "date": "2014-04-17",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2150-2014",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2014-04-17: yea (tally 17–10).",
+      "subjects": [
+        "let children of parents in the military get Arizona's state-funded accounts for private school costs without going to a public school first,"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "244661fa7146b3053079c5f272d33516f80f23c8a8075f928bac4082d6c2fe9c",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/51leg/2r/bills/sb1237p.htm",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1237-2014",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1237 (2014): Empowerment scholarship accounts; revisions",
+      "subjects": [
+        "let more children with disabilities, and kindergartners who live near a low-rated public school, get Arizona's state-funded accounts for pri"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "57df15dacb528b13cf8d7334be0c8529f8719b69223892156305f274706cecc5",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2014%20Senate%20Journal.pdf#sb1237-2014",
+      "date": "2014-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1237-2014",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2014-02-24: yea (tally 17–13).",
+      "subjects": [
+        "let more children with disabilities, and kindergartners who live near a low-rated public school, get Arizona's state-funded accounts for pri"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ebae582f2b7687c3ce262b84724c8d3e9bfab62a19a22335042dc702db98df72",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2014%20Senate%20Journal.pdf#sb1237-2014",
+      "date": "2014-04-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1237-2014",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2014-04-23: yea (tally 25–3).",
+      "subjects": [
+        "let more children with disabilities, and kindergartners who live near a low-rated public school, get Arizona's state-funded accounts for pri"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "689c0a3d07116a2ceee564892993a4614d40e56f8a610ce62bacd312abd7b4a4",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2017%20Senate%20Journal.pdf#sb1431-2017",
+      "date": "2017-04-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1431-2017",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2017-04-06: yea (tally 16–13).",
+      "subjects": [
+        "open Arizona's state-funded accounts for private school costs step by step to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f4533294ec44091f21e38930361f63d6a88d2552e8b92aa41a92dde0abb09964",
+      "kind": "record",
+      "url": "https://www.azsenate.gov/SenateJournals/2018%20Senate%20Journal.pdf#sb1467-2018",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1467-2018",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2018-02-28: yea (tally 16–14).",
+      "subjects": [
+        "let more students, such as those new to the state or homeschooled before, get private school scholarships paid by company donations that ear"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
