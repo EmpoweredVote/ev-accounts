@@ -189,6 +189,11 @@ a voter guide questionnaire asks about ten topics at once.
 - **`save` looks in the store before it opens a page.** `ON FILE` = we had it: nothing was opened, your people and topic were added to
   our copy, and the line names the text to read and the day it was saved. Use `--again` when the page may have changed since (a
   campaign's issues page, a running list). A step that proves a quote is still on its page always reads the live page.
+- 🔴 **`ON FILE` gives you text, and text has no links.** A script that opens a person's site and follows its links must first bring back the page
+  as it came (`original --url`), and ask for one fresh copy (`save --again`) when the store has no original. Without that the site counts as
+  read after its front page, and nothing says so. Healthcare, 2026-12-30: about 640 of 1,520 own sites in seven searches had no links to follow; on the
+  eighth list the repair opened 40 more pages on 10 of 26 sites, one of them a candidate's "Priorities" page. After a crawl, count the
+  front pages whose links could be read. Never write "nothing found" on a site where they could not.
 - **Members' own sites on one server are one site** (`*.house.gov`, `*.senate.gov`, California's caucus sites): one page at a time across
   all of them, and after 5 refusals in a row the site is asked nothing more (`NOT OPENED ... not asked`). On healthcare (2026-12-29) six
   commands side by side opened about 5,000 house.gov pages, the server shut us out, and 2,000 more requests followed. Give all pages of
