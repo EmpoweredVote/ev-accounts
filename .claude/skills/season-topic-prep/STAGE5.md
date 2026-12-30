@@ -573,6 +573,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- 🔴 **A bill that only limits a program is not support for it** (school-vouchers, 2026-12-30). Blind readers gave Wisconsin bills with a cap
+  on pupils or lower payments the answer of the program itself, and 11 opponents landed beside its supporters. Such a bill is no rung.
+  Before placing, list everyone who sponsored both a limiting bill and a repeal bill.
 - **A failed amendment can place people when the bill cannot** (gun policy, step 52, 2026-12-26). A bill on many
   subjects shows a direction only, but a roll call on an amendment to delete its topic part is a vote on that part.
   MN SF 4067, amendment A50: 34 senators voted to keep the assault-weapon and magazine sales ban, and 16 moved to
