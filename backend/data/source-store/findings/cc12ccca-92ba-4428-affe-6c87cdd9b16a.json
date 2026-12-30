@@ -915,6 +915,31 @@
       }
     },
     {
+      "id": "406f767b6d3e7fa5206e4c9e2e657ab0cec96f2e8ee708bdeb10863092d4ae55",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/212299.pdf",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-87-2021",
+      "act": "nay",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2021-02-03: nay (tally 19–15).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health plans that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "50a5275ea949a622d46c9760597c67b14647d007eb1d49229cc30102897e480a",
       "kind": "record",
       "url": "https://mylrc.sdlegislature.gov/api/Documents/215715.pdf",

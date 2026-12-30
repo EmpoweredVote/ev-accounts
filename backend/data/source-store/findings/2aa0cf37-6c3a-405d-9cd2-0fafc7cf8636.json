@@ -1254,7 +1254,29 @@
       ],
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-29T20:00:00Z",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5bb5ad777746ac7187adc2fb9f2deae073674efb7bf9e4c7f3e2a5988cd3592",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84830",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1296-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1296 (2026): Health insurance; private employers; coverage",
+      "subjects": [
+        "let private employers and people who do not work for the state join the state's health care plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
     }

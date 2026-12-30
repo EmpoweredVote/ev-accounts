@@ -166,6 +166,31 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d1e0e4034a62cf23d662385a7d87fe8fdd2be2a606b2c7b8c2939a2b9d3ab666",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb18-132",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-132-2018",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "CO Senate, BILL, 2018-04-19: yea (tally 35–0).",
+      "subjects": [
+        "study letting more people aged 30 and older buy catastrophic health plans, and ask for federal approval if the study finds that average prem"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -271,6 +296,21 @@
       "found": 0,
       "at": "2026-12-28T13:08:40.851Z",
       "by": "education-library-books Stage 5 step 19 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"Andy Kerr Jefferson County Colorado commissioner candidate questionnaire health care insurance\": finished",
+        "18 pages listed, 14 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T09:37:10Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

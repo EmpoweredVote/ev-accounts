@@ -1,6 +1,27 @@
 {
   "politician_id": "ec5eefcb-8f41-4bdd-8782-8751f1ed3fb6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "126cf7c882e5f747e3a992ac9cd7e000858ca0f9a771c194fd5ea1cc7c0f5a94",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2020-10-08/a-conversation-with-andy-ruff-democratic-candidate-for-indianas-9th-district",
+      "date": "2020-10",
+      "date_precision": "month",
+      "passage": "I co-sponsored a resolution 15 years ago for what we called \"single-payer universal health care,\" which now basically is called “Medicare for All.”",
+      "note": "ACT: In a 2020 interview as a congressional candidate, he says he co-sponsored a Bloomington council resolution on single-payer care",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 29",
+        "fetched_at": "2026-12-30T13:06:41Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

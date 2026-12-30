@@ -108,6 +108,28 @@
           "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
         }
       }
+    },
+    {
+      "id": "190a89e8a6b096954dd17830ea10dae44881881f51e4530db95423504e694b1a",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=1545",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-925-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 925 (2024): Specifies that certain contracts for health care benefits provided by qualified membership organizations to their members shall not be considered insurance unde",
+      "subjects": [
+        "let the farm bureau and certain other large membership organizations offer their members health coverage that state insurance rules do not a"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

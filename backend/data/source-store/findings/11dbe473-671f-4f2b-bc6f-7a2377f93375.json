@@ -321,6 +321,31 @@
       }
     },
     {
+      "id": "146e8222eec874df979dc337b942c2ca58eec946cc4556cc40d522fd2a7ed336",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/480",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "instrument_id": "FL-S-480-2025",
+      "act": "yea",
+      "motion": "Senate Rules",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL Senate, Senate Rules, 2025-03-26: yea (tally 22–2).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "50ebf574d4fcbf66c97251f42c261d13a695fce7d3b9c8bcc6e1efffe158bb5f",
       "kind": "record",
       "url": "https://flsenate.gov/Session/Bill/2026/318/ByCategory",
@@ -562,6 +587,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Don Gaetz of Florida state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Don Gaetz Florida state senate official website issues health care\": finished",
+        "20 pages listed, 15 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:29:12Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

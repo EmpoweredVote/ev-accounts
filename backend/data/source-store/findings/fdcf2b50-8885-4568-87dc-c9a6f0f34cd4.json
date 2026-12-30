@@ -795,6 +795,31 @@
       }
     },
     {
+      "id": "b2cd76fd608ee89637910fac5e62381f929d4e2e6ff6d7ece5721a54235bd6de",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/141",
+      "date": "2025-12-02",
+      "date_precision": "day",
+      "instrument_id": "FL-H-141-2026",
+      "act": "yea",
+      "motion": "House Health Care Facilities & Systems Subcommittee",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL House, House Health Care Facilities & Systems Subcommittee, 2025-12-02: yea (tally 12–3).",
+      "subjects": [
+        "turn the Florida Health Choices marketplace into one where workers use money from their employers to buy their own health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "f74b9b39d9de2f7e50a5f26241c2991c19142c9fac820d72351975bcf43332a3",
       "kind": "record",
       "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",
@@ -1041,6 +1066,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Kiyan Michael of Florida house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Kiyan Michael Florida house of representatives official website issues health care\": finished",
+        "12 pages listed, 8 opened and read, 4 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:12:51Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

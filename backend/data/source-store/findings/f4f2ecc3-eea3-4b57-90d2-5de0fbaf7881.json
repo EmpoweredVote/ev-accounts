@@ -178,6 +178,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ada052733d4e3c7ce5073636daf35a48606c8334c703a7a30bb38c3fbced592a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2800-2899/SB2868PS.pdf",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2868-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS House, Passage as Amended, 2026-03-17: yea (tally 122–0).",
+      "subjects": [
+        "give small employers a tax credit when they give workers money to buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -396,6 +421,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Justin Crosby of Mississippi house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Justin Crosby Mississippi house of representatives official website issues health care\": finished",
+        "14 pages listed, 7 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:12:34Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

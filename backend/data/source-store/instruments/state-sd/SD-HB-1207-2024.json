@@ -6,7 +6,7 @@
     "https://mylrc.sdlegislature.gov/api/Documents/263567.pdf"
   ],
   "version": "as-filed",
-  "operative_text": "[text sponsor] An Act to create requirements for the disclosure of certain information relating to health care sharing arrangements.\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:\nSection 1. That § 58-1-3.3 be AMENDED: 58-1-3.3. A health care sharing [-ministry-] {+arrangement+} may not be considered to be engaging in the business of insurance under Title 58. For purposes of this section, a health care sharing [-ministry-] {+arrangement+} is a faith- based, nonprofit organization that is tax exempt under  [...]",
+  "operative_text": "[deciding words] To provide services in the state, a health care sharing arrangement, as defined in+} 10 {+§ 58-1-3.3, must:+} 11 {+(1) Annually submit to the division a disclosure of financial and appeals information;+} 12 {+and+} 13 {+(2) Provide to each individual seeking to enroll and to each participant enrolled in the+} 14 {+arrangement a disclosure of information to prospective and current participants.+} 15 Section 3. That a [...] [text sponsor] An Act to create requirements for the disclosure of certain information relating to health care sharing arrangements.\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA:\nSection 1. That § 58-1-3.3 be AMENDED: 58-1-3.3. A health care sharing [-ministry-] {+arrangement+} may not be considered to be engaging in the business of insurance under Title 58. For purposes of this section, a health care sharing [-ministry-] {+arrangement+} is a faith- based, nonprofit organization that is tax exempt under  [...]",
   "sponsors": [
     {
       "name": "Erin Healy",
@@ -16,10 +16,57 @@
     }
   ],
   "single_subject": [],
-  "votes": [],
+  "votes": [
+    {
+      "date": "2024-02-14",
+      "body": "SD House",
+      "motion": "Deferred to the 41st legislative day",
+      "kind": "roll-call",
+      "yes": 10,
+      "no": 1,
+      "note": "dataset roll call 90160037 (converted from Open States); members listed are the officials on this topic's roster",
+      "members": [
+        {
+          "name": "Amber Arlint",
+          "politician_id": "28d373b9-2422-41bc-a165-3fc98fd2f18f",
+          "vote": "yea"
+        },
+        {
+          "name": "Jessica Bahmuller",
+          "politician_id": "5a97fda6-28f3-48f1-b69b-1739ff8ed841",
+          "vote": "absent"
+        },
+        {
+          "name": "Steve Duffy",
+          "politician_id": "5b8aed98-d7e6-47d4-b9db-5e8dc5922c11",
+          "vote": "yea"
+        },
+        {
+          "name": "Tina L. Mulally",
+          "politician_id": "e1d160b4-80c5-4d2d-8ed3-48bcdc4885c6",
+          "vote": "yea"
+        },
+        {
+          "name": "William Shorma",
+          "politician_id": "d156d3a7-6383-4926-8628-713e805c5d42",
+          "vote": "yea"
+        },
+        {
+          "name": "Carl Perry",
+          "politician_id": "65305604-d0ae-4cf9-8e6e-ad26d6982b28",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Weisgram",
+          "politician_id": "770743ba-b029-439a-9dc4-0cad030003a6",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
   "provenance": {
     "fetched_by": "official bill text on file; sponsor lists and roll calls from the datasets on disk (healthcare Stage 5 steps 2 to 7); operative_text holds the parts the readers saw, not the whole bill",
-    "fetched_at": "2026-12-29T20:00:00Z",
+    "fetched_at": "2026-12-30T14:56:51Z",
     "method": "api"
   }
 }

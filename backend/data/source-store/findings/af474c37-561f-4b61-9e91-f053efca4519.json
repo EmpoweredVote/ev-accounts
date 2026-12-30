@@ -500,6 +500,22 @@
       "found": 2,
       "at": "2026-12-28T17:20:16.114Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Kim D. Harless of Washington house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Kim D. Harless Washington house of representatives official website issues health care\": finished",
+        "10 pages listed, 8 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:19:11Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

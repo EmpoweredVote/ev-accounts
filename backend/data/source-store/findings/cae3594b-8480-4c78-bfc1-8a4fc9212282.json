@@ -969,6 +969,53 @@
         "fetched_at": "2026-12-27T07:22:22.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "710f976a7b9ca581ad513bd956cf6d04ba0c44274a569860af7f22a8471c35fe",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb100",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-100-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 100 (2025): Exclude certain agricultural entities from insurance regulations",
+      "subjects": [
+        "let certain long-established farm organizations offer their members health coverage that state insurance rules do not apply to, if members a"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6f937f3a0f375e223075de113ab0d07ba803ced4c6b05d632b6f45e98aa8d55f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb100",
+      "date": "2025-04-02",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-100-2025",
+      "act": "yea",
+      "motion": "Senate Passed",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Passed, 2025-04-02: yea (tally 32–0).",
+      "subjects": [
+        "let certain long-established farm organizations offer their members health coverage that state insurance rules do not apply to, if members a"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

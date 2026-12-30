@@ -657,6 +657,28 @@
       }
     },
     {
+      "id": "d3717c78fdbee4f3048f574c4afeeadd692d1461ee9f361d63d96bcf37509004",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/740",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-740-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 740 (2026): Comprehensive Health Care for Residents",
+      "subjects": [
+        "create the Florida Health Plan, a public plan to cover all residents, and bar the sale of certain private health insurance after a set date"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "066401b8660cfd5d99432c568ea08b68bbbdf97c7fbc98eb3ca672e62b95210c",
       "kind": "record",
       "url": "https://flsenate.gov/Session/Bill/2023/1/ByCategory",

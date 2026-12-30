@@ -1,6 +1,27 @@
 {
   "politician_id": "b098dcd4-55e3-4e74-95b1-1f28c3b479c9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b13653caa5619173fd57ce0dd6ac1664a15350f33db3a7747872912596fa5c80",
+      "kind": "own-words",
+      "url": "https://kimroneyforasheville.com/blog/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Instead of insurance companies profiting from taxpayers, we need Medicare for All!",
+      "note": "Post on her campaign site blog about health resources and ACA subsidies",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 29",
+        "fetched_at": "2026-12-30T13:06:41Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

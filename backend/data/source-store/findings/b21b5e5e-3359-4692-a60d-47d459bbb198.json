@@ -309,6 +309,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "505e94159297dba5d05d6703cd1976a8aaba063b11c61b52d74142ec0e11e982",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB368/",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-368-2026",
+      "act": "nay",
+      "motion": "Final Action Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Final Action Amended, 2026-02-18: nay (tally 33–7).",
+      "subjects": [
+        "let people deduct from state income tax what they pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -497,6 +522,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Patrick Schmidt of Kansas state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Patrick Schmidt Kansas state senate official website issues health care\": finished",
+        "13 pages listed, 6 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:16:32Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

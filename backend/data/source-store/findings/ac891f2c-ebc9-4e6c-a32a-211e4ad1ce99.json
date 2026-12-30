@@ -812,6 +812,56 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7c5b0601d3d3c0f55fe58cf797f5d99b4e74a6a014bc36e8613c6a57e7c5ab14",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2349.html",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2349-2023",
+      "act": "nay",
+      "motion": "Motion for Final Passage on SB 2349",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2349, 2023-02-03: nay (tally 27–17).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health coverage that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d8aedeecc07de3d54db817eec08d7f6eb90443dc33eb8984e99f81da3de6a50a",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2349.html",
+      "date": "2023-04-10",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2349-2023",
+      "act": "nay",
+      "motion": "Motion for Final Passage on SB 2349",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2349, 2023-04-10: nay (tally 35–10).",
+      "subjects": [
+        "let nonprofit farm organizations offer their members health coverage that state insurance rules do not apply to"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-29T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

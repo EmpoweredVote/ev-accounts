@@ -1355,6 +1355,31 @@
       }
     },
     {
+      "id": "78ef277e9db91328d1d3d683ec80b6dc0b4d108ec5c66aa85dcbcf34e8ea6e8c",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/210657.pdf",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-55-2021",
+      "act": "yea",
+      "motion": "House Do Pass Amended",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SD House, House Do Pass Amended, 2021-02-25: yea (tally 68–0).",
+      "subjects": [
+        "let companies test new insurance products for a limited time under a state waiver"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "1041070245b9fdbc404ce25161c9a09f303456a435ac2fc7c0512965f7a8b35b",
       "kind": "record",
       "url": "https://mylrc.sdlegislature.gov/api/Documents/215715.pdf",
@@ -1655,6 +1680,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Chris Karr of South Dakota state senate said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Chris Karr South Dakota state senate official website issues health care\": finished",
+        "13 pages listed, 2 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:10:18Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

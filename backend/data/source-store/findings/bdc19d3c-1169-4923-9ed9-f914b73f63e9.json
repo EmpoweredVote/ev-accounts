@@ -162,6 +162,28 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8287909390dc463e137fc2ee30a16b54907dd40539ac2bc9e92afa0a47ded0a4",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H1165",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1165-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 1165 (2025): Providing for certain health insurance coverage",
+      "subjects": [
+        "make health insurance cover special medical formulas for use at home"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -371,6 +393,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Ryan M. Hamilton of Massachusetts house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Ryan M. Hamilton Massachusetts house of representatives official website issues health care\": finished",
+        "18 pages listed, 13 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:08:11Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

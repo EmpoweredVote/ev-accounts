@@ -419,6 +419,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "34d1e3a536708cd6d09c717dfb2df8705404c9ca2f1086d69c3b9af19b1a7b24",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025-02-17",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2025-02-17: yea (tally 95–0).",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ff29a9251a01aea2cba017ea4e29d47b134d64513657f02135ffe98cf73d60cd",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "yea",
+      "motion": "House - Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN House, House - Rules Suspended. Conference Committee Report 1, 2025-04-23: yea (tally 91–0).",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -580,6 +630,22 @@
       "found": 0,
       "at": "2026-12-28T06:00:59.758Z",
       "by": "education-library-books Stage 5 step 15 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Tim Yocum of Indiana house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Tim Yocum Indiana house of representatives official website issues health care\": finished",
+        "18 pages listed, 11 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T00:31:45Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }

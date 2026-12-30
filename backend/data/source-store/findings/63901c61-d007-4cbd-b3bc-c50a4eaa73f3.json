@@ -878,6 +878,31 @@
         "fetched_at": "2026-12-27T10:14:17.722Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ba3053594efc5bbfd1861645990a4aaf111117234bdc8e75a5d08f1f93c5804b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0255.html",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-255-2026",
+      "act": "yea",
+      "motion": "House/ passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "UT House, House/ passed 3rd reading, 2026-02-18: yea (tally 65–1).",
+      "subjects": [
+        "make groups whose members share medical bills state in writing that they do not offer insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1034,6 +1059,22 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "search 1 \"What has Lisa Shepherd of Utah house of representatives said about health insurance and the Affordable Care Act?\": finished",
+        "search 2 \"Lisa Shepherd Utah house of representatives official website issues health care\": finished",
+        "14 pages listed, 8 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T04:07:42Z",
+      "by": "healthcare Stage 5 steps 17 to 29 search"
     }
   ]
 }
