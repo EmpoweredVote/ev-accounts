@@ -36,6 +36,7 @@ A citation always links the original address. Our copy is private: never cite it
 Originals fill the Mac (10 GB of 11 GB on 2026-12-29), and every search reads the .txt. `tidy` says what it would delete; with --go it
 deletes an original only when its text stands beside it, both are in the store byte for byte, `verify` read both back, nothing of it
 waits to be sent, and it is older than --hours. An original that is not on this Mac is not lost: `original` brings it back.
+`clean` is `verify` and then `tidy` in one command, one at a time on this Mac. The topic runner starts it with --hours 12 --go.
 """
 import argparse, csv, datetime, fcntl, hashlib, json, multiprocessing, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -388,6 +389,15 @@ def tidy(root, research, a):
     return 0
 
 
+def clean(root, research, a):
+    """`verify`, then `tidy`, as one command that several topic runners may start: only one works at a time on this Mac, the others leave at once."""
+    with open(os.path.join(root, 'clean.lock'), 'w') as f:
+        try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError: print('a cleanup is already running: nothing to do'); return 0
+        wrong = verify(a)   # a file that did not come back whole stays unread, so tidy leaves its original here
+        return tidy(root, research, a) or wrong
+
+
 def original(a):
     """Bring back the page as it came: the newest copy that has an original, on whose text --quote stands."""
     store = ps.open_store(); flat = lambda t: re.sub(r'\W+', ' ', t.lower()).strip()
@@ -510,7 +520,7 @@ def check(root, research, a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of', 'link', 'tidy', 'original'])
+    ap.add_argument('cmd', choices=['add', 'find', 'save', 'sync', 'check', 'verify', 'copy-of', 'link', 'tidy', 'clean', 'original'])
     ap.add_argument('--research', default=os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
     ap.add_argument('--root', help='default: <research>/person-pages')
     for o in ('--manifest', '--words', '--people', '--person', '--out', '--urls', '--topic', '--dir', '--quote'):
@@ -521,8 +531,8 @@ def main():
     ap.add_argument('--again', action='store_true', help='save: open the page even when we have a copy (it may have changed)')
     ap.add_argument('--write', action='store_true')
     ap.add_argument('--findings', default=os.path.join(HERE, '..', '..', 'data', 'source-store', 'findings'))
-    ap.add_argument('--go', action='store_true', help='tidy: delete, not only say')
-    ap.add_argument('--hours', type=float, default=24, help='tidy: leave originals younger than this')
+    ap.add_argument('--go', action='store_true', help='tidy, clean: delete, not only say')
+    ap.add_argument('--hours', type=float, default=24, help='tidy, clean: leave originals younger than this')
     ap.add_argument('--limit', type=int)
     ap.add_argument('--context', type=int, default=1)
     a = ap.parse_args()
@@ -539,6 +549,7 @@ def main():
         if a.cmd == 'sync': return sync(root, a.research, a)
         if a.cmd == 'verify': return verify(a)
         if a.cmd == 'tidy': return tidy(root, a.research, a)
+        if a.cmd == 'clean': return clean(root, a.research, a)
         if a.cmd == 'original':
             if not a.url or not a.out: ap.error('original needs --url and --out')
             return original(a)

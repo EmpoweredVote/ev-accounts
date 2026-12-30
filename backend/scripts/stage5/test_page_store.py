@@ -223,6 +223,20 @@ class T(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(open(out, 'rb').read(), whole)
         self.assertEqual(self.run_('original', '--url', self.u + '/zz', '--out', out + '2').returncode, 1)
 
+    def test_clean_reads_back_then_deletes_in_one_go(self):
+        """What the topic runner starts before each step: `verify` and `tidy` together, one at a time on this Mac."""
+        import fcntl
+        self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A)
+        top = os.path.join(self.d, 'saved-pages'); left = lambda *e: [f for _, _, fs in os.walk(top) for f in fs if f.endswith(e)]
+        self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--hours', '0', store='down'); self.assertEqual(r.returncode, 1); self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--hours', '0'); self.assertIn('would delete 1 originals', r.stdout, r.stderr); self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--go'); self.assertIn('deleted 0 originals', r.stdout, r.stderr); self.assertEqual(len(left('.html')), 1)
+        with open(os.path.join(self.d, 'person-pages', 'clean.lock'), 'w') as f:
+            fcntl.flock(f, fcntl.LOCK_EX)
+            r = self.run_('clean', '--hours', '0', '--go'); self.assertEqual(r.returncode, 0); self.assertIn('already running', r.stdout); self.assertEqual(len(left('.html')), 1)
+        r = self.run_('clean', '--hours', '0', '--go'); self.assertIn('deleted 1 originals', r.stdout, r.stderr); self.assertEqual((left('.html'), len(left('.txt'))), ([], 1))
+
     def test_tidy_stops_when_the_store_does_not_answer(self):
         self.run_('save', '--url', self.u + '/a', '--topic', 'lamps', '--people', A); self.run_('verify')
         r = self.run_('tidy', '--hours', '0', '--go', store='down'); self.assertEqual(r.returncode, 1)
