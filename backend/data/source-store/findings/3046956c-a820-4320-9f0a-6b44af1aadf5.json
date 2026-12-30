@@ -119,6 +119,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3eea6872aaf02ad2af1d9e70c104fe94a519863c611626e31cd2323d9af2dcc8",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB3037&year=2026&code=R&style=new",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-3037-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3037 (2026): Modifies provisions of the \"Missouri Empowerment Scholarship Accounts Program\" tax credit",
+      "subjects": [
+        "give donors more ways to use the tax credit behind Missouri's private school scholarships, which are for families earning up to three times "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

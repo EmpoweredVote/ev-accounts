@@ -1042,6 +1042,28 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "70bbda059b5b08ac2e15eb50ceda0d4133f254565c34b72ea0d93790cfd49900",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB558",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-558-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 558 (2024): School choice educational savings accounts; permits parents of qualified students to apply to DOE.",
+      "subjects": [
+        "create state-funded accounts for private school costs, first for students with special circumstances and low-income families, and from 2028 "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
