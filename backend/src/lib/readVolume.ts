@@ -53,6 +53,8 @@ export interface SnapshotRow {
   queryid: string;
   toplevel: boolean;
   sharedBlksRead: number;
+  /** null: saved before the snapshot kept calls. */
+  calls: number | null;
   statsReset: Date | null;
   takenAt: Date;
 }
@@ -63,7 +65,8 @@ export interface ReadVolumeHit {
   queryid: string;
   toplevel: boolean;
   blocks: number;
-  calls: number;
+  /** Calls in the same window as `blocks`; null when the snapshot did not hold them. */
+  calls: number | null;
   rolname: string | null;
 }
 
@@ -88,7 +91,8 @@ export interface ReportedRow {
 export interface ClassifiedHit {
   queryid: string;
   blocks: number;
-  calls: number;
+  /** null when any role's calls in the window are not known. */
+  calls: number | null;
   rolnames: string[];
   dailyBlocks: number;
   kind: 'new' | 'jump' | 'repeat';
@@ -114,14 +118,16 @@ export function readVolumeDeltas(previous: SnapshotRow[], current: ReadCounter[]
   if (previous.length === 0) basis = 'no-snapshot';
   else if (statsReset && (!prevReset || statsReset.getTime() > prevReset.getTime())) basis = 'stats-reset';
 
-  const prev = basis === 'snapshot' ? new Map(previous.map((p) => [keyOf(p), p.sharedBlksRead])) : new Map<string, number>();
+  const prev = basis === 'snapshot' ? new Map(previous.map((p) => [keyOf(p), p])) : new Map<string, SnapshotRow>();
   const hits: ReadVolumeHit[] = [];
   for (const c of current) {
     const before = prev.get(keyOf(c));
-    // A counter below its snapshot was evicted and re-added: everything it holds is new.
-    const blocks = before === undefined || c.sharedBlksRead < before ? c.sharedBlksRead : c.sharedBlksRead - before;
+    // A counter below its snapshot, in blocks or in calls, was evicted and re-added: everything it holds is new.
+    const whole = before === undefined || c.sharedBlksRead < before.sharedBlksRead || (before.calls !== null && c.calls < before.calls);
+    const blocks = whole ? c.sharedBlksRead : c.sharedBlksRead - before.sharedBlksRead;
     if (blocks > thresholdBlocks) {
-      hits.push({ userid: c.userid, dbid: c.dbid, queryid: c.queryid, toplevel: c.toplevel, blocks, calls: c.calls, rolname: c.rolname });
+      const calls = whole ? c.calls : before.calls === null ? null : c.calls - before.calls;
+      hits.push({ userid: c.userid, dbid: c.dbid, queryid: c.queryid, toplevel: c.toplevel, blocks, calls, rolname: c.rolname });
     }
   }
   hits.sort((a, b) => b.blocks - a.blocks);
@@ -134,11 +140,11 @@ export function readVolumeDeltas(previous: SnapshotRow[], current: ReadCounter[]
 /** Split the hits into the ones to email (new, jump) and the ones to log (repeat). Pure. */
 export function classifyReadHits(result: ReadVolumeResult, reported: ReportedRow[], now: Date): ClassifiedHits {
   const windowDays = result.since ? Math.max((now.getTime() - result.since.getTime()) / 86_400_000, MIN_WINDOW_DAYS) : 1;
-  const byQuery = new Map<string, { blocks: number; calls: number; rolnames: Set<string> }>();
+  const byQuery = new Map<string, { blocks: number; calls: number | null; rolnames: Set<string> }>();
   for (const h of result.hits) {
     const g = byQuery.get(h.queryid) ?? { blocks: 0, calls: 0, rolnames: new Set<string>() };
     g.blocks += h.blocks;
-    g.calls += h.calls;
+    g.calls = g.calls === null || h.calls === null ? null : g.calls + h.calls;
     g.rolnames.add(h.rolname ?? `role ${h.userid}`);
     byQuery.set(h.queryid, g);
   }
@@ -163,6 +169,9 @@ export function redactQueryText(text: string, max = READ_VOLUME_TEXT_CHARS): str
   const t = text.replace(/(PASSWORD\s+)'(?:[^']|'')*'/gi, "$1'***'").replace(/\s+/g, ' ').trim();
   return t.length > max ? `${t.slice(0, max)}…` : t;
 }
+
+const callsText = (calls: number | null) =>
+  calls === null ? 'an unknown number of calls' : `${calls.toLocaleString('en-US')} call${calls === 1 ? '' : 's'}`;
 
 const gb = (blocks: number) => ((blocks * 8192) / 1e9).toFixed(1);
 
@@ -193,7 +202,7 @@ export function readVolumeProblems(input: {
         ? `jumped: a query already reported went from ${gb(h.previousDailyBlocks ?? 0)} GB a day to ${gb(h.dailyBlocks)} GB a day ` +
           `(${READ_VOLUME_JUMP_FACTOR}x or more); it read ${gb(h.blocks)} GB`
         : `new: one query read ${gb(h.blocks)} GB from disk (${h.blocks.toLocaleString('en-US')} blocks of 8 kB)`) +
-      ` in ${h.calls} call${h.calls === 1 ? '' : 's'} ${window}, as ${h.rolnames.join(', ')}: ` +
+      ` in ${callsText(h.calls)} ${window}, as ${h.rolnames.join(', ')}: ` +
       `"${redactQueryText(input.texts?.get(h.queryid) ?? '(text not available)')}". Action: find what ran it (a migration, ` +
       'a script, a job or an app query); if it will run again, give it a filter an index LEADS and EXPLAIN it first ' +
       '(CLAUDE.md "Never aggregate the big tables")',
@@ -215,7 +224,7 @@ export function readVolumeProblems(input: {
 export function readVolumeLogLines(classified: ClassifiedHits, texts?: Map<string, string>): string[] {
   return classified.repeat.map((h) =>
     `read volume (already reported ${gb(h.previousDailyBlocks ?? 0)} GB a day; not emailed): ${gb(h.blocks)} GB, ` +
-    `${gb(h.dailyBlocks)} GB a day, ${h.calls} calls, as ${h.rolnames.join(', ')}, queryid ${h.queryid}: ` +
+    `${gb(h.dailyBlocks)} GB a day, ${callsText(h.calls)}, as ${h.rolnames.join(', ')}, queryid ${h.queryid}: ` +
     `"${redactQueryText(texts?.get(h.queryid) ?? '(text not available)', 120)}"`);
 }
 
@@ -239,11 +248,12 @@ export async function fetchReadCounters(db: Queryable): Promise<ReadCounter[]> {
 
 export async function fetchSnapshot(db: Queryable): Promise<SnapshotRow[]> {
   const { rows } = await db.query<{
-    userid: number; dbid: number; queryid: string; toplevel: boolean; shared_blks_read: string; stats_reset: Date | null; taken_at: Date;
-  }>('SELECT userid, dbid, queryid::text AS queryid, toplevel, shared_blks_read, stats_reset, taken_at FROM ops.statement_read_snapshot');
+    userid: number; dbid: number; queryid: string; toplevel: boolean; shared_blks_read: string; calls: string | null; stats_reset: Date | null; taken_at: Date;
+  }>('SELECT userid, dbid, queryid::text AS queryid, toplevel, shared_blks_read, calls, stats_reset, taken_at FROM ops.statement_read_snapshot');
   return rows.map((r) => ({
     userid: Number(r.userid), dbid: Number(r.dbid), queryid: r.queryid, toplevel: r.toplevel,
-    sharedBlksRead: Number(r.shared_blks_read), statsReset: r.stats_reset, takenAt: r.taken_at,
+    sharedBlksRead: Number(r.shared_blks_read), calls: r.calls === null ? null : Number(r.calls),
+    statsReset: r.stats_reset, takenAt: r.taken_at,
   }));
 }
 
@@ -267,12 +277,13 @@ export async function saveSnapshot(pool: PoolLike, counters: ReadCounter[], take
     await client.query('BEGIN');
     await client.query('DELETE FROM ops.statement_read_snapshot');
     await client.query(
-      `INSERT INTO ops.statement_read_snapshot (userid, dbid, queryid, toplevel, shared_blks_read, stats_reset, taken_at)
-       SELECT u, d, q, t, b, $6, $7 FROM unnest($1::oid[], $2::oid[], $3::bigint[], $4::boolean[], $5::bigint[]) AS x(u, d, q, t, b)
+      `INSERT INTO ops.statement_read_snapshot (userid, dbid, queryid, toplevel, shared_blks_read, calls, stats_reset, taken_at)
+       SELECT u, d, q, t, b, n, $7, $8
+         FROM unnest($1::oid[], $2::oid[], $3::bigint[], $4::boolean[], $5::bigint[], $6::bigint[]) AS x(u, d, q, t, b, n)
        ON CONFLICT DO NOTHING`,
       [
         counters.map((c) => c.userid), counters.map((c) => c.dbid), counters.map((c) => c.queryid),
-        counters.map((c) => c.toplevel), counters.map((c) => c.sharedBlksRead),
+        counters.map((c) => c.toplevel), counters.map((c) => c.sharedBlksRead), counters.map((c) => c.calls),
         counters.find((c) => c.statsReset)?.statsReset ?? null, takenAt,
       ],
     );

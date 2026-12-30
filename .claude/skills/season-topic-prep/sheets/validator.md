@@ -145,6 +145,15 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   coder notes and corrected codes, not to a change of rung wording. No own-words seat was new to the checks, so run 6
   shows repeatability after the corrections; the new people are letter signers. The one seat that missed is held.
   Record: the local planning folder `s3-prep-fossil-fuel-policy/stage5/blind-check/run6/`.
+- **Retired for `healthcare`** (2026-12-29, under Chris Andrews' standing rule for this topic that only rung wording and
+  what voters see go to him, and "yes, you have blanket permission for merges"): blind check run 2 agreed on 60 of 61
+  own-words seats (mark 58), and none of 26 blanks was given a rung (limit 1). The marks were set before each reading. Run 1
+  agreed on 61 of 62 seats (mark 59) but gave a rung to 3 of 25 blanks (limit 1), so it released nothing. Two of those 3
+  have votes on file that a words-only pack does not show; the third led to one coder note (words against more help, and
+  help sent another way, are blank). In run 2 every blank is a person without a counted vote or bill, and 10 of the 26
+  were in no earlier run. The seats are the same in both runs, so the check shows repeatability on seats two first
+  readers had already agreed on. One fresh Opus reader per packet. The two misses, one in each run, are held. Record: the
+  local planning folder `s3-prep-healthcare/stage5/blind-check/`.
 ### A vote on the record carries a joint seat (stage5.joint-seat)
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
