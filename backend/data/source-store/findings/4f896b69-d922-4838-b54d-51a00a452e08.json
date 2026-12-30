@@ -2439,6 +2439,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "20cff144ee097f5fa1ad0bb235bb4a379591a7ba5562d79e406b43eef60a2d81",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0214.html",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-214-2025",
+      "act": "yea",
+      "motion": "Senate/ passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "UT Senate, Senate/ passed 3rd reading, 2025-02-25: yea (tally 17–8).",
+      "subjects": [
+        "let more kinds of licensed professionals make the autism diagnosis that insurance covers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

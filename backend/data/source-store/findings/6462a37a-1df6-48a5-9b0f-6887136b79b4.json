@@ -561,6 +561,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4ce6ece68a1e2d3275cf7c90a68c4770af879e4f18e6cd0c78e48ed5a9f054b8",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB368/",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-368-2026",
+      "act": "yea",
+      "motion": "Final Action Amended",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "KS Senate, Final Action Amended, 2026-02-18: yea (tally 33–7).",
+      "subjects": [
+        "let people deduct from state income tax what they pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

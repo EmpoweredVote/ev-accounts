@@ -509,6 +509,31 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1a044cf3bc1dd04423f3478092811ece24d4e8d948f511a657d5154dafdb8766",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0523/",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "ID-H-523-2024",
+      "act": "yea",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2024-02-28: yea (tally 55–12).",
+      "subjects": [
+        "let people use tax-free medical savings accounts to pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

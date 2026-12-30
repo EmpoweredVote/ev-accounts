@@ -854,6 +854,31 @@
           "sha256": "e146fc19aff599a913ed1a13eae13d1525c05d836e1dad436a78e98d489a399a"
         }
       }
+    },
+    {
+      "id": "115a6ed01c5d8360668974ff4dc5ff7b9e8f3f6532271d24bef83343dce73134",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0214.html",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-214-2025",
+      "act": "yea",
+      "motion": "House Comm - Held",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "UT House, House Comm - Held, 2025-02-28: yea (tally 9–3).",
+      "subjects": [
+        "let more kinds of licensed professionals make the autism diagnosis that insurance covers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -103,6 +103,31 @@
         "fetched_at": "2026-12-27T18:22:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "adf79de2c681637a97e8bf2588bdf2b770534eac20dffa3dfc7905927a6f3150",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB328",
+      "date": "2026-04-22",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-328-2026",
+      "act": "nay",
+      "motion": "House concurred in Governor's recommendation (69-Y 31-N 0-A)",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "VA House, House concurred in Governor's recommendation (69-Y 31-N 0-A), 2026-04-22: nay (tally 69–31).",
+      "subjects": [
+        "choose a new standard set of benefits that health plans must cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

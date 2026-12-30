@@ -563,6 +563,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8516199424c9702e5baa3c8717a5bbce5c5245c73ec17e375d90104bc1f91bd2",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb186.html",
+      "date": "2024-03-28",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-186-2024",
+      "act": "yea",
+      "motion": "Third Reading RCS# 420",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "KY House, Third Reading RCS# 420, 2024-03-28: yea (tally 96–2).",
+      "subjects": [
+        "require a report on the cost of any bill that would make health plans cover more"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

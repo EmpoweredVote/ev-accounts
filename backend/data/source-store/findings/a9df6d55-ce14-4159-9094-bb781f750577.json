@@ -1016,6 +1016,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "adc8c80047126ae8a0aefe3b01d53f0eefbcdfdb79cfddfd287ecb70135d27d0",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2017/H295",
+      "date": "2017-05-17",
+      "date_precision": "day",
+      "instrument_id": "NC-H-295-2017",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "NC House, Second Reading, 2017-05-17: yea (tally 114–0).",
+      "subjects": [
+        "let people deduct from state income tax what they pay into groups whose members share medical bills"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

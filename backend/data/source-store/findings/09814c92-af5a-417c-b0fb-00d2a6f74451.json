@@ -882,6 +882,31 @@
           "sha256": "1a55400eb0b19bb234b64081558140dd97844d6c5938f63991788293c93db3b8"
         }
       }
+    },
+    {
+      "id": "ba3053594efc5bbfd1861645990a4aaf111117234bdc8e75a5d08f1f93c5804b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0255.html",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-255-2026",
+      "act": "yea",
+      "motion": "House/ passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "UT House, House/ passed 3rd reading, 2026-02-18: yea (tally 65–1).",
+      "subjects": [
+        "make groups whose members share medical bills state in writing that they do not offer insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

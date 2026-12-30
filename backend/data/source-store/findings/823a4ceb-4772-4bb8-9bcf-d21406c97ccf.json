@@ -330,6 +330,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dc7a99d568a2185c5dca692e82c1d0d3a769c671a5b1928a1bec16679b93bb15",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0600-0699/HB0605PS.pdf",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-605-2026",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS House, Passage as Amended, 2026-02-12: yea (tally 116–0).",
+      "subjects": [
+        "require the insurance commissioner to set up a state health insurance marketplace"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

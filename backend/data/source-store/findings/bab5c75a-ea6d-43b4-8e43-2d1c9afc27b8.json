@@ -975,6 +975,31 @@
           "sha256": "442b629f63e5117d9f088d381e848e09fb85651ee8eaf27e26798d04a4017c68"
         }
       }
+    },
+    {
+      "id": "3ceef964f063786f2ec131370c438f4d4f199dee715bbe906ff33d8f1b6a8fe2",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/959",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-959-2022",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL House, House Passage, Third Reading, 2022-03-04: yea (tally 113–0).",
+      "subjects": [
+        "change many rules of the state's financial services department"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

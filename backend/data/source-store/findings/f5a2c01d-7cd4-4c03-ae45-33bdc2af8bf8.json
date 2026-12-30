@@ -628,6 +628,31 @@
           "sha256": "611a436688d94d6a25d58b1c9721f9137326aa5b45f4307a17e23fe9aea4bd23"
         }
       }
+    },
+    {
+      "id": "aef8fd4620a73d75aa3ab717325ecf9b2bd8d8ade76f44c81f9850cdc63e4d29",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2087&year=2026",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-2087-2026",
+      "act": "yea",
+      "motion": "Report adopted; Passed Third Reading, as amended (SD  2).",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "HI Senate, Report adopted; Passed Third Reading, as amended (SD  2)., 2026-03-10: yea (tally 25–0).",
+      "subjects": [
+        "start a three-year program that helps some people pay their health insurance deductibles"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -515,6 +515,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6918fd40f30e54f1501df33bbfdd8d050b133de94e867daab919e0deff86bc72",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Third reading, 2025-03-25: yea (tally 44–3).",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45a7279f0a268097a8446655012230c600f1ee86ead605fea5a144467d91a2b7",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1604/details",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1604-2025",
+      "act": "yea",
+      "motion": "Senate - Conference Committee Report 1",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Conference Committee Report 1, 2025-04-23: yea (tally 45–2).",
+      "subjects": [
+        "count payments that someone else makes for a patient toward the amount the patient must pay under a health plan"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

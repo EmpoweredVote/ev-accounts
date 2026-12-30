@@ -203,6 +203,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "baa508d5ace999c4bea39b686bc6dfaf70078183ff2b3a08469963f0fa3a7c24",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2800-2899/SB2868PS.pdf",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2868-2026",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2026-02-25: yea (tally 50–0).",
+      "subjects": [
+        "give small employers a tax credit when they give workers money to buy their own health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

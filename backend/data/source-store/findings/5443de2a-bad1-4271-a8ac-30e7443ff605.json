@@ -899,6 +899,28 @@
         "fetched_at": "2026-12-27T17:18:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8b2f8c66b9800b1121b7cb1e992dae64f7cefb3f32c15f6b38bf7fbe880eb010",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/77682",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1687-2022",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1687 (2022): Health insurance; requirements; essential benefits",
+      "subjects": [
+        "bar insurers from refusing people coverage or charging them more because of their health, and require plans to cover basic benefits"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

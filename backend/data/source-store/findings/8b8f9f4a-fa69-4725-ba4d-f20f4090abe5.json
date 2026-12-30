@@ -347,6 +347,31 @@
           "sha256": "5c1be7589e2b0d7f0c62154615243cfd1504a87fe84b2eee4c7568e976271610"
         }
       }
+    },
+    {
+      "id": "32bc704055c3f57aae8726cd6aaebe41bc2c2ae1ddd840f3ab9f91e944df3917",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4464",
+      "date": "2025-06-05",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4464-2025",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call #141",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call #141, 2025-06-05: yea (tally 106–0).",
+      "subjects": [
+        "exempt certain older health plans from some of the state's coverage rules"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

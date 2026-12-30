@@ -1700,6 +1700,56 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "ba3053594efc5bbfd1861645990a4aaf111117234bdc8e75a5d08f1f93c5804b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0255.html",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-255-2026",
+      "act": "yea",
+      "motion": "House/ passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "UT House, House/ passed 3rd reading, 2026-02-18: yea (tally 65–1).",
+      "subjects": [
+        "make groups whose members share medical bills state in writing that they do not offer insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f7c15856e649f7cce754dea7e2e3e92543a1b6bedd5ed5785ba36878400d620",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0425.html",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-425-2024",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "UT House, House passed 3rd reading, 2024-02-22: yea (tally 71–0).",
+      "subjects": [
+        "make health plans use rebates from drug makers to benefit the people they cover"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

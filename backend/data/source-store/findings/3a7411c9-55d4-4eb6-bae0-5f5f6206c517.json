@@ -408,6 +408,28 @@
           "sha256": "7190a03c5b51c857fa03b9abf6161452cc990b5551f9e1dc06cc00bc3137ddbf"
         }
       }
+    },
+    {
+      "id": "38b3cc45b8546a608084ad0135df358a61d546f005d002d7065f199d94f09214",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/933/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-933-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 933 (2025): Minnesota Health Plan establishment",
+      "subjects": [
+        "create the Minnesota Health Plan, one public plan to cover all residents"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

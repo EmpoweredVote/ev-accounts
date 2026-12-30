@@ -692,6 +692,31 @@
         "fetched_at": "2026-12-27T15:43:05Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a400d2c0101d2c9d8a9fd9840e493c352a7234eca9efb5c0f6e5be8551cae674",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/497",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "FL-H-497-2025",
+      "act": "yea",
+      "motion": "House Insurance & Banking Subcommittee",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "FL House, House Insurance & Banking Subcommittee, 2025-03-05: yea (tally 16–0).",
+      "subjects": [
+        "let certain nonprofit farm organizations offer their members health coverage that is not treated as insurance under state law"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

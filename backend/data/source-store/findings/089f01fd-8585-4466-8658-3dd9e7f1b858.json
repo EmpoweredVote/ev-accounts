@@ -205,6 +205,31 @@
         "fetched_at": "2026-12-28T05:31:43.560Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5b4bb79a45424ad36110f4afafd621506942ea546d94df0794504fa47e0f9b36",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0116/",
+      "date": "2025-02-17",
+      "date_precision": "day",
+      "instrument_id": "ID-H-116-2025",
+      "act": "yea",
+      "motion": "House Read Third Time in Full –",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "ID House, House Read Third Time in Full –, 2025-02-17: yea (tally 68–0).",
+      "subjects": [
+        "end the state program that let insurers share the cost of covering small-business workers"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

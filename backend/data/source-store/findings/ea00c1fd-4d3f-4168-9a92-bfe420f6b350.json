@@ -1107,6 +1107,31 @@
         "fetched_at": "2026-12-27T13:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "665bd272c002b804c2b675c0bc8e730307935a30cfa4dad8f195444fc636871a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/hb3",
+      "date": "2019-06-27",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-3-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 3 PN 2211, FINAL PASSAGE",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: HB 3 PN 2211, FINAL PASSAGE, 2019-06-27: yea (tally 50–0).",
+      "subjects": [
+        "set up a state health insurance marketplace and a program that pays part of insurers' large claims"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

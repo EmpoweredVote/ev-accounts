@@ -144,6 +144,31 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "74cad0da14762f33bf626fe8bcf67e63b7036576432e31f91319e5e87b7416d1",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/11987/Overview",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-97-2025",
+      "act": "yea",
+      "motion": "Senate (1st Reprint)",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "NV Senate, Senate (1st Reprint), 2025-04-16: yea (tally 21–0).",
+      "subjects": [
+        "TITLE"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

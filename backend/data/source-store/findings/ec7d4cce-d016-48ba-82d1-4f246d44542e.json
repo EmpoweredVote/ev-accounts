@@ -2090,6 +2090,53 @@
           "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
         }
       }
+    },
+    {
+      "id": "be71db107f2dfbfdc366f030b79a435e16892f774563097a75b226137cf7bb2d",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0255.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-255-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 255 (2026): Health Care Sharing Ministry Amendments",
+      "subjects": [
+        "make groups whose members share medical bills state in writing that they do not offer insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba3053594efc5bbfd1861645990a4aaf111117234bdc8e75a5d08f1f93c5804b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0255.html",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-255-2026",
+      "act": "yea",
+      "motion": "House/ passed 3rd reading",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "UT House, House/ passed 3rd reading, 2026-02-18: yea (tally 65–1).",
+      "subjects": [
+        "make groups whose members share medical bills state in writing that they do not offer insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1071,6 +1071,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a9fe6915c59e2f05793a796a175df69027f6bfcc5de676e45aec9cfd96180da8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/202044",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-509-2021",
+      "act": "yea",
+      "motion": "Senate Passage: Senate Vote #299",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "GA Senate, Senate Passage: Senate Vote #299, 2021-03-29: yea (tally 51–1).",
+      "subjects": [
+        "make insurers offer at least one reasonably priced plan that covers existing health conditions, if the federal protections end"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -875,6 +875,28 @@
         "fetched_at": "2026-12-28T17:20:16.133Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ac9adb8df3951dd65b21190036aab203f58a70dfc774296e96863cbb6e817bcd",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-063",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-63-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 63 (2021): Multiple Employer Welfare Arrangements Offer Insurance",
+      "subjects": [
+        "let more groups of employers offer shared health plans, with a waiver from the state insurance commissioner"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

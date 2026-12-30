@@ -1271,6 +1271,31 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "78ef277e9db91328d1d3d683ec80b6dc0b4d108ec5c66aa85dcbcf34e8ea6e8c",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/210657.pdf",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-55-2021",
+      "act": "yea",
+      "motion": "House Do Pass Amended",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "SD House, House Do Pass Amended, 2021-02-25: yea (tally 68–0).",
+      "subjects": [
+        "let companies test new insurance products for a limited time under a state waiver"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

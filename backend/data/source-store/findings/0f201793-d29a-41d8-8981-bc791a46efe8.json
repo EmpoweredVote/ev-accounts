@@ -753,6 +753,31 @@
         "fetched_at": "2026-12-28T20:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "54be17c2a7d3d6aaaf9f0009d193db2bd54d092906e94470c256dd9adfbf8069",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=50&year=2026",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "instrument_id": "HI-SCR-50-2026",
+      "act": "yea",
+      "motion": "Reconsider: Adopted as amended in HD 1.",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "HI House, Reconsider: Adopted as amended in HD 1., 2026-04-21: yea (tally 51–0).",
+      "subjects": [
+        "set up a working group to design a basic, affordable health plan open to every resident"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -548,6 +548,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "81f22b9f73344852580981f918360374eccbbb7bc20fb908e8f2e38b2de8e7a5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/49655",
+      "date": "2017-02-09",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-64-2018",
+      "act": "yea",
+      "motion": "House Vote #36",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "GA House, House Vote #36, 2017-02-09: yea (tally 172–1).",
+      "subjects": [
+        "require insurers to pay a commission to agents who sell their health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "332caf4798a78bf9404fe5d681b3954c317cba7ea0b0023f554aa5a879500089",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/49655",
+      "date": "2018-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-64-2018",
+      "act": "yea",
+      "motion": "House Vote #890",
+      "gate_by_topic": {
+        "healthcare": "near-unanimous"
+      },
+      "note": "GA House, House Vote #890, 2018-03-30: yea (tally 159–2).",
+      "subjects": [
+        "require insurers to pay a commission to agents who sell their health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1436,6 +1436,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "afb34d047bf5d2d2693a32e9461c78517ba0d928205acd92a54887c9e851a154",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/cgi-bin/web_bh10.exe?bill1=4767&session=118",
+      "date": "2010",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4767-2009",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 4767 (2010): Provide That Citizens Of This State Have The Right To Purchase Private Health Insurance, To Provide That The General Assembly May Not Require Any Person To Purc",
+      "subjects": [
+        "TITLE"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

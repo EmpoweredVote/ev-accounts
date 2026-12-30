@@ -294,6 +294,31 @@
           "sha256": "a75351aae14496b2c5ca6f5e310331499f7c18acd8160e1ca8422f217de6c253"
         }
       }
+    },
+    {
+      "id": "b2cd76fd608ee89637910fac5e62381f929d4e2e6ff6d7ece5721a54235bd6de",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/141",
+      "date": "2025-12-02",
+      "date_precision": "day",
+      "instrument_id": "FL-H-141-2026",
+      "act": "yea",
+      "motion": "House Health Care Facilities & Systems Subcommittee",
+      "gate_by_topic": {
+        "healthcare": "none"
+      },
+      "note": "FL House, House Health Care Facilities & Systems Subcommittee, 2025-12-02: yea (tally 12–3).",
+      "subjects": [
+        "turn the Florida Health Choices marketplace into one where workers use money from their employers to buy their own health plans"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

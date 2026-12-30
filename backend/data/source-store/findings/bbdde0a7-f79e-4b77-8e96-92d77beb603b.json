@@ -576,6 +576,28 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "61822c3926a3a8121a8185497aa75dd07fc06ecc6d705d38b8d6d4c45463f9a5",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1267/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1267-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 1267 (2025): State agency authority repeal to submit a public option waiver application to the federal government",
+      "subjects": [
+        "end the state's authority to ask the federal government to approve a public health insurance option"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

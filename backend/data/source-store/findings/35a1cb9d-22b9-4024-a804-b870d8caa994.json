@@ -107,6 +107,28 @@
           "sha256": "fd09764d5349b8c9378e40e7e239df3ff0ef8008c3fe21f1039789446c9d7d68"
         }
       }
+    },
+    {
+      "id": "1c1cb13321d704d4017d6b4270268b717c0ef994200456b9c105530758da0d79",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0920&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-S-920-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 920 (2026): Health insurance",
+      "subjects": [
+        "set rules for insurers that use artificial intelligence to decide whether to approve care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 7 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T14:56:51Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
