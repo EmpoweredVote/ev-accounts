@@ -75,9 +75,11 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
         elif st.st_size: new.append(rel)
     shas = {}
     for rel in new:
-        with open(os.path.join(research, rel), 'rb') as f: shas[rel] = ps.sha(f.read())
+        try:
+            with open(os.path.join(research, rel), 'rb') as f: shas[rel] = ps.sha(f.read())
+        except FileNotFoundError: continue   # the cleanup deletes originals that the store has, also while this check runs
     have = store.known_files(sorted(set(shas.values()))) if shas else set()
-    new = [r for r in new if shas[r] not in have]
+    new = [r for r in new if r in shas and shas[r] not in have]
     copies = mapped_copies(research, new, {h[0] for h in held}); new = [r for r in new if r not in copies]
     print(f'{topic}: {n} page files in its folders; {len(waits)} wait for the store, {len(lines)} list lines are not in the store, '
           f'{len(new)} files saved since {since} have no saved page; {old} older files are in no list (kept on this computer only)' + (f'; {len(copies)} are working copies of pages in the store' if copies else ''))
