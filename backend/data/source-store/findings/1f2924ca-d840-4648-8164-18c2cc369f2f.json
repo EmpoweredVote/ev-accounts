@@ -1068,6 +1068,56 @@
       }
     },
     {
+      "id": "f4283c29e12c5a93a151f92ba1169662ab7b7f3d8fbfe745c6a18883a93bdd3a",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb2.html",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-2-2024",
+      "act": "nay",
+      "motion": "Third Reading RCS# 281",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY House, Third Reading RCS# 281, 2024-03-13: nay (tally 65–32).",
+      "subjects": [
+        "let voters decide on a change to the state constitution that would allow state money for education outside the public schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b8794f8eff651ab4b6b9538ce087d11ef272f103fb086ca66120dcf331ab8de0",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb563.html",
+      "date": "2021-03-16",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-563-2021",
+      "act": "yea",
+      "motion": "Third Reading RCS# 371",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "KY House, Third Reading RCS# 371, 2021-03-16: yea (tally 48–47).",
+      "subjects": [
+        "give a tax credit for donations to education accounts, which could pay for private school, for families earning up to 1.75 times the limit f"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "d0c8ce256eb95e2e57f2e60040d0eb7d18f2ed1cb981ac63b9efdb68bcb0971b",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/26RS/hb653.html",

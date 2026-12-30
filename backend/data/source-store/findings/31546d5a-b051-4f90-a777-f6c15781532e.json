@@ -320,6 +320,128 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2037d8d67d1fb31a0bfa2369808b04c14c7717e10c534172d05259096f7fd5d6",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "nay",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2022-02-01: nay (tally 37–12).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "855637ab0bc6286eb331638f6cf3993e0f0bc4d3ae357e13875b83de286d8259",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2022/bills/senate/331/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-331-2022",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2022-03-08: nay (tally 35–15).",
+      "subjects": [
+        "change several education rules, including how the state's education accounts for students with disabilities are run"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b8e2a1f1e005fd79a198c8e84f010086f8fad1673800d5c39167d80421c00e2",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1001/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1001-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1001 (2023): State budget.",
+      "subjects": [
+        "set the state budget"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5852cf8b0889195a2ae8cfe2935e07424f7724a0ca0cac9cb44ac6e4ea4fe462",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-18",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "yea",
+      "motion": "- Third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Third reading, 2023-04-18: yea (tally 45–5).",
+      "subjects": [
+        "change many education rules, including letting four-year-olds get tax-credit scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6efaba9cdbec556fd707f091ab93049dfa2c0013060ce7c8ebcc2d412a17974b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1591/",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1591-2023",
+      "act": "nay",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN Senate, - Rules Suspended. Conference Committee Report 1, 2023-04-28: nay (tally 40–10).",
+      "subjects": [
+        "change many education rules, including rules for school scholarships that can pay for education or prekindergarten tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

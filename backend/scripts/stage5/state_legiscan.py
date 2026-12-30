@@ -536,7 +536,7 @@ else:
                 # Texas's Senate takes "Rules suspended" and "Read 3rd time" on one day with one tally (HB 1280, 2021-05-25);
                 # the finding says "third reading, final passage". Only the third-reading roll call can be that vote.
                 elif re.search(r'\b(?:third|3rd) reading\b', mo): hs = [h for h in hs if re.search(r'\bread (?:3rd|third) time\b|\b(?:third|3rd) reading\b', (h.get('desc') or '').lower()) and 'to 3rd reading' not in (h.get('desc') or '').lower()] or hs
-                rc = re.search(r'(?:Roll Call|RSN|RCS) ?#?\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01)
+                rc = re.search(r'(?:(?:Roll Call|RSN|RCS) ?#?|Vote #)\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01); Georgia "Senate Vote #973": two votes of one day with one tally (school vouchers, 2026-12-30)
                 if len(hs) > 1 and rc: hs = [h for h in hs if re.search(r'#\s*' + rc.group(1) + r'\b', h.get('desc') or '')] or hs
                 if len({(h.get('desc') or '').lower() for h in hs}) == 1: hs = sorted(hs, key=lambda h: int(h['roll_call_id']))[:1]
                 # Maine: LegiScan's copy ("Enactment RC #535") and the legislature's own copy (.../RollCalls/041.535.131R2.pdf)

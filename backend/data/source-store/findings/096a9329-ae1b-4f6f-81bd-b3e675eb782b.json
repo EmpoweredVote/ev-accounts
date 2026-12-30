@@ -1180,6 +1180,56 @@
       }
     },
     {
+      "id": "b081f0d21133adf8d1247aa394c8e3825ae819e4973c99be980165ad90080e2c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1200-1299/HB1229SG.pdf",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1229-2024",
+      "act": "nay",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-05-01: nay (tally 35–13).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0c304d855d6044256211b535880a85334a80d8f313754401caa95aba6b14e8ba",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/SB/2500-2599/SB2594SG.pdf",
+      "date": "2020-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2594-2020",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MS Senate, Passage, 2020-03-06: nay (tally 40–9).",
+      "subjects": [
+        "continue the state-funded accounts that students with special needs can use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 6 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "de65978efb097fd4cad8b261d199a938d220f4f959dd2e123b195f0eb736623e",
       "kind": "record",
       "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2900-2999/SB2933IN.pdf",
