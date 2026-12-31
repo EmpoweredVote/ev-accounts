@@ -910,6 +910,50 @@
         "fetched_at": "2026-12-31T01:40:47Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9dcdd7cb01013741b8cc0fdf4a3beaeec326f99c2f4fd77d3339a0398fbe11d6",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1674&year=2022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1674-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1674 (2022): RELATING TO IN VITRO FERTILIZATION INSURANCE COVERAGE.",
+      "subjects": [
+        "a bill to require health insurance in Hawaii that covers pregnancy to pay for in vitro fertilization for all couples, including same-sex cou"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2fbc7f713f8a61e0fd12c8642810c999b227bef8761424bf40ff2157c32029c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=5&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-5-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 5 (2026): REQUESTING THE UNITED STATES CONGRESS TO PASS LEGISLATION TO AMEND THE CIVIL RIGHTS ACT OF 1964 TO PROHIBIT DISCRIMINATION ON THE BASIS OF SEX, SEXUAL ORIENTATI",
+      "subjects": [
+        "a resolution to ask Congress to ban discrimination based on sex, sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

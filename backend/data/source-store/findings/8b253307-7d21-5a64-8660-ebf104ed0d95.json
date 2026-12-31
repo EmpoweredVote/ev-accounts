@@ -1,6 +1,51 @@
 {
   "politician_id": "8b253307-7d21-5a64-8660-ebf104ed0d95",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2d9aade49ff291471556c66a3d3d6bb23a82ad4e72a1e3168ca8f047d1f5d021",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4949&session=122&summary=B",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4949-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4949 (2018): Marriage and Constitution Restoration Act",
+      "subjects": [
+        "a bill to have South Carolina recognize only marriages between one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "22e5a8dec861576a5dbd630a854b262227ead8e5ae1128328f060d3725498729",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3022&session=121&summary=B",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3022-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3022 (2015): Same-sex marriage: prohibit the use of taxpayer funds for licensing and support",
+      "subjects": [
+        "a bill to bar the use of public money in South Carolina to license or support same-sex marriages and to bar government employees from recogn"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

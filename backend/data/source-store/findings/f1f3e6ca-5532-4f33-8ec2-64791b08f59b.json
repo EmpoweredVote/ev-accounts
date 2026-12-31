@@ -740,6 +740,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "47c5356ebf54dddf6e830a8974b1b467437788f15d0153668edc94a7ecb534c9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/3006",
+      "date": "2005-06-29",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3006-2005",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3006 (2005): Permanent Partners Immigration Act",
+      "subjects": [
+        "a bill to let people sponsor a permanent partner whom they could not marry, such as a same-sex partner, for immigration to the United States"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e8fccceda56e016892a9bd86a5417b6793855199b72c01015f1b50e9d72e13ec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/107th-congress/house-bill/690",
+      "date": "2001-06-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-690-2001",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 690 (2001): Permanent Partners Immigration Act of 2001",
+      "subjects": [
+        "a bill to let people sponsor a permanent partner whom they could not marry, such as a same-sex partner, for immigration to the United States"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
