@@ -38,6 +38,11 @@
  * A batch name is not unique: every topic has its own `ut-01`. Under --auto only the rows of the topic in the batch's
  * research.csv (hashed in the log) are approved. Without --auto, pending rows of two topics need --topic <key>
  * (2026-12-23: a library-books run approved the fossil-fuels row that topic's desk had left pending on purpose).
+ *
+ * A row is refused (FAIL) when a later row of the same person, topic and season is already approved: approving the old one
+ * would put its value back over the newer answer. On 2026-12-31 that happened to three people on same-sex-marriage, whose
+ * corrected batch was approved minutes before the batch that had waited for the blind check. Close such a row with
+ * close-answered-reviews.ts.
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
@@ -68,6 +73,15 @@ export function ownTopicRows<R extends { topic_key: string }>(rows: R[], opts: {
   const found = [...new Set(rows.map((r) => r.topic_key))].sort();
   if (!topic && found.length > 1) return { ok: false, problem: `pending rows of ${found.length} topics share this batch name (${found.join(', ')}): name one with --topic <key>` };
   return { ok: true, rows: topic ? rows.filter((r) => r.topic_key === topic) : rows, left: topic ? rows.filter((r) => r.topic_key !== topic) : [] };
+}
+
+export interface ReviewRow { id: string; politician_id: string; topic_key: string; season_id: string | null; batch_id: string; proposed_value: string | number | null; created_at: Date }
+
+/** The already approved row that is newer than this one, for the same person, topic and season; null when there is none. */
+export function newerApproved<R extends ReviewRow>(row: ReviewRow, approved: R[]): R | null {
+  return approved
+    .filter((a) => a.id !== row.id && a.politician_id === row.politician_id && a.topic_key === row.topic_key && a.season_id === row.season_id && a.created_at > row.created_at)
+    .sort((x, y) => y.created_at.getTime() - x.created_at.getTime())[0] ?? null;
 }
 
 /** The arguments, and the whole --auto refusal, with no database. Returns problems (exit 2) or the parsed run. */
@@ -120,9 +134,9 @@ async function main(): Promise<void> {
   const { pool } = await import('../../src/lib/db.js');
   const { resolveResearchReview } = await import('../../src/lib/researchEvidenceService.js');
   const pending = (await pool.query(
-    "SELECT id, full_name_raw, topic_key, batch_id, evidence, season_id::text AS season_id FROM inform.stance_research_review WHERE status = 'pending' AND batch_id = ANY($1) ORDER BY batch_id, full_name_raw",
+    "SELECT id, politician_id::text AS politician_id, full_name_raw, topic_key, batch_id, proposed_value, created_at, evidence, season_id::text AS season_id FROM inform.stance_research_review WHERE status = 'pending' AND batch_id = ANY($1) ORDER BY batch_id, full_name_raw",
     [batches])).rows;
-  const own = ownTopicRows(pending as { id: string; full_name_raw: string; topic_key: string; batch_id: string; evidence: any; season_id: string }[], {
+  const own = ownTopicRows(pending as (ReviewRow & { full_name_raw: string; evidence: any })[], {
     topic, researchCsv: auto ? readFileSync(join(dirname(resolve(auto.log)), 'research.csv'), 'utf8') : undefined });
   if (!own.ok) { console.error(`refused; nothing approved: ${own.problem}`); await pool.end(); process.exit(2); }
   const rows = own.rows;
@@ -142,8 +156,13 @@ async function main(): Promise<void> {
   const missing = [...unverifiable, ...handChecked].filter((n) => !rows.some((r) => r.full_name_raw === n));
   if (missing.length) console.log('NOT PENDING in these batches (--unverifiable-blank / --hand-checked):', missing.join('; '));
   let ok = 0, bad = 0;
+  const approved: ReviewRow[] = (await pool.query(
+    "SELECT id, politician_id::text AS politician_id, topic_key, batch_id, proposed_value, created_at, season_id::text AS season_id FROM inform.stance_research_review WHERE status = 'resolved' AND politician_id = ANY($1::uuid[])",
+    [rows.map((r) => r.politician_id).filter(Boolean)])).rows;
   for (const r of rows) {
     if (skip.includes(r.full_name_raw)) { console.log('SKIP', r.full_name_raw); continue; }
+    const newer = newerApproved(r, approved);
+    if (newer) { bad++; console.log('FAIL', r.batch_id, r.full_name_raw, 'OLDER_ROW', `a later row is approved (batch ${newer.batch_id}, value ${newer.proposed_value}); this one would put ${r.proposed_value} back. Close it with close-answered-reviews.ts`); continue; }
     const note = unverifiable.includes(r.full_name_raw) ? unverifiableNote(r.evidence) : undefined;
     try {
       const hand = handChecked.includes(r.full_name_raw) ? [handCheckedUrl(r.evidence)] : [];
