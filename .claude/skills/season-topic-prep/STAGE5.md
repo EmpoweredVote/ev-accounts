@@ -205,6 +205,11 @@ cosponsors of many House bills. On same-sex-marriage (2026-12-29) 1,865 were mis
 because of it. Run `python3 scripts/stage5/federal_cosponsors.py --bills … --acts … --people … --cache … --out …`, add what it finds, and
 run it again until it prints 0. List every version of a bill, one per Congress: six marriage amendments were not in the bill list.
 
+🔴 **All bills: look for missed sponsors before you explain anyone as "no answer".** The act list knows only the roster of the day it was
+built. On same-sex-marriage (2026-12-31) 42 people had sponsored a bill that places them and had no act on file. Run
+`python3 -B scripts/stage5/missed_sponsors.py --tables … --acts … --roster … --ds … --answered … --out …` when the roster
+is final and again before the explanations. It reads files on disk and names the bills it could not read.
+
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds
 only what is new.
@@ -419,6 +424,13 @@ before you cite it:
   (619 of 1,872) had none of our words, only "McCain-Feingold", "soft money" or "campaign reform" (2026-12-30).
 - 🔴 Test a search on the known person's deciding quotation, not on "has words on the subject". That was true for 624 of 661
   people, so it passed 12 of 12 known people and proved nothing; the quotation test found the gap above.
+- 🔴 **When that test fails, trace each lost quotation before you change anything: the search may be fine and the passage cutter not**
+  (school vouchers step 13, 2026-12-31: 5 of 9 known quotations reached the reader file, mark 80%; raising the size cap changed nothing).
+  Three causes: the person's own answer said only "this program", with no word of the filter; a passage ended in the middle of a quotation;
+  a page about the person held sentences without a filter word. Keep weaker passages of a page that gave a strong one, cut wide, and read a page that
+  names the person at its top whole. After a repair draw NEW known people at random: the first ones are used up. Read each miss: four of 15 random quotations were about something else.
+- **Look for letters to the governor on the newest decision, not only for old bills.** In the same step 15 web searches found two letters
+  of November and December 2026 with 74 officials on our list; 73 of them had no answer yet, 21 of them local officials.
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
@@ -1241,7 +1253,7 @@ run. Read that list.
 **A suit, a signed letter or a signed law must be named by its number** (`record-no-instrument`), and the number must stand in a stored
 passage. A federal suit: `No. 2:21-cv-00778`, from the first page of the ruling, plus the passage that lists the states. A signed
 law: the bill page that says "Signed by Governor" (New York: `S. 8357`). An attorney general's own notice often names the Act they sued under. Never cite a
-number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks.
+number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks. (`unquote.py` moves it out since 2026-12-31; make the same change in the code file. After step 9, look for exact words that lost their marks: a recorded trim passes the check that compares texts with codes.)
 A court ruling often lists only the states ("the Plaintiff States"), so the verifier finds no name on it (`verified=0`). Cite the **filed complaint** too:
 its first page prints "by and through its Attorney General, <name>". For votes of a former House member the store has no instrument for, cite the Clerk's XML
 with the line `houseRollCallLineFor` (`src/lib/rollCallEvidence.ts`) builds by bioguide id. A Federal Register page can load as a 1,000-character stub: cite the

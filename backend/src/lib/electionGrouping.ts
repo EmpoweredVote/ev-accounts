@@ -45,6 +45,14 @@ export interface ElectionRace {
    * null means "field presented as final".
    */
   provisional_until: string | null;
+  /**
+   * The published candidate-filing window (ISO 'YYYY-MM-DD') and the official page it was read
+   * from (CC_0649). A race that carries one is a confirmed seat, so clients may show it before
+   * anyone has filed; an empty race without one may only mean we have not loaded candidates.
+   */
+  filing_opens: string | null;
+  filing_closes: string | null;
+  filing_source_url: string | null;
   candidates: ElectionCandidate[];
 }
 
@@ -71,6 +79,10 @@ export interface ElectionRow {
   district_type: string | null;
   /** ISO date string ('YYYY-MM-DD') or null — cast to text in SQL so pg does not hand back a Date. */
   provisional_until: string | null;
+  /** Cast to text in SQL, like provisional_until. */
+  filing_opens: string | null;
+  filing_closes: string | null;
+  filing_source_url: string | null;
   candidate_id: string | null;
   full_name: string | null;
   first_name: string | null;
@@ -198,6 +210,9 @@ export function groupElectionRows(rows: ElectionRow[]): ElectionResult[] {
         seats: row.seats,
         district_type: row.district_type,
         provisional_until: row.provisional_until ?? null,
+        filing_opens: row.filing_opens ?? null,
+        filing_closes: row.filing_closes ?? null,
+        filing_source_url: row.filing_source_url ?? null,
         candidates: [],
       };
       racesMap.set(row.race_id, race);
