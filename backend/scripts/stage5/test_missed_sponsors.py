@@ -31,8 +31,8 @@ def test_one_bill_in_two_spellings():
 
 
 def run(t, sponsors, year=2024):
-    (t / 'ds/MD-1/bill').mkdir(parents=True, exist_ok=True)
-    (t / 'ds/MD-1/bill/HB1283.json').write_text(json.dumps({'bill': {'title': 'x', 'session': {'year_start': year, 'year_end': year}, 'history': [], 'sponsors': [{'name': s} for s in sponsors]}}))
+    (t / 'ds/MD-900001/MD/s/bill').mkdir(parents=True, exist_ok=True)
+    (t / 'ds/MD-900001/MD/s/bill/HB1283.json').write_text(json.dumps({'bill': {'title': 'x', 'session': {'year_start': year, 'year_end': year}, 'history': [], 'sponsors': [{'name': s} for s in sponsors]}}))
     (t / 'bill-table-md.json').write_text(json.dumps({'bills': {'MD-HB-1283-2024': {'rung': 2}, 'MD-HB-9-2024': {'rung': None}}}))
     (t / 'acts.tsv').write_text('politician_id\tbill\n')
     (t / 'roster.tsv').write_text('politician_id\tfull_name\tlevel\tstate\np1\tHeather Bagnall\tstate\tMD\n')

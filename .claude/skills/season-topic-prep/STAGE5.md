@@ -207,7 +207,7 @@ run it again until it prints 0. List every version of a bill, one per Congress: 
 
 🔴 **All bills: look for missed sponsors before you explain anyone as "no answer".** The act list knows only the roster of the day it was
 built. On same-sex-marriage (2026-12-31) 42 people had sponsored a bill that places them and had no act on file. Run
-`python3 -B scripts/stage5/missed_sponsors.py --tables … --acts … --roster … --ds … --sessions-tool … --answered … --out …` when the roster
+`python3 -B scripts/stage5/missed_sponsors.py --tables … --acts … --roster … --ds … --answered … --out …` when the roster
 is final and again before the explanations. It reads files on disk and names the bills it could not read.
 
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`

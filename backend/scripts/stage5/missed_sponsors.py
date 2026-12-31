@@ -8,13 +8,15 @@ missing, and nothing errors: the person looks like someone with no record. On sa
 
   python3 -B scripts/stage5/missed_sponsors.py --tables '<stage5>/bill-table-??.json' --acts <stage5>/acts.tsv \
       --roster <stage5>/roster.tsv --ds <sessions folder> [--answered <file of ids>] [--states MD,TX] \
-      [--sessions-tool <folder of bill_sessions.py>] --out <leads.tsv>
+      --out <leads.tsv>
 
 Reads files on disk only. A lead is a lead: check the bill (session, title) and the name on the official sponsor list
 before it counts; namesakes are printed too. Bills whose session is not on disk are named, never counted as read.
 Exit 0 = no lead, 1 = leads or bills not on disk, 2 = nothing could be read.
 """
 import argparse, collections, csv, glob, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import _door  # noqa: E402
 
 SUFFIX = {'jr', 'sr', 'ii', 'iii', 'iv'}
 
@@ -76,7 +78,7 @@ def scan(st, bills, by, acts, answered, ds):
         if m:
             want[key(m[1] + m[2])].append((b, int(m[3])))
     seen = collections.defaultdict(list)
-    for f in glob.glob(os.path.join(ds, f'{st}-*', '**', 'bill', '*.json'), recursive=True):
+    for f in _door.files(ds, st, '*', '*', 'bill', '*.json'):
         k = key(os.path.basename(f)[:-5])
         if k in want:
             j = json.loads(open(f).read())['bill']
@@ -95,10 +97,8 @@ def main(argv=None):
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for x in ('--tables', '--acts', '--roster', '--ds', '--out'):
         a.add_argument(x, required=True)
-    a.add_argument('--answered'); a.add_argument('--states'); a.add_argument('--sessions-tool')
+    a.add_argument('--answered'); a.add_argument('--states')
     a = a.parse_args(argv)
-    if a.sessions_tool:   # packed sessions: this module lets open() and glob read inside the packs
-        sys.path.insert(0, a.sessions_tool); import bill_sessions  # noqa: F401
     T = {}
     for f in glob.glob(a.tables):
         T.update({b: v for b, v in json.load(open(f))['bills'].items() if v.get('rung')})
