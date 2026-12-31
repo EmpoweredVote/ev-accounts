@@ -662,6 +662,15 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   Two first readers had already agreed on nearly all of them, and the notes on own words were written after those readings, so
   the check shows repeatability on fairly clear cases. The two misses are held. No rung wording changed. Record: the local
   planning folder `s3-prep-school-vouchers/stage5/blind-check/`.
+- **Retired for `campaign-finance`** (2026-12-31, under the standing rule that only rung wording and what voters see need a
+  decision from outside the run): blind check run 1 agreed on 57 of 60 own-words seats (mark 57, so exactly at the mark).
+  Each of two fresh Opus readers read every person, and a seat counts only when both gave the code's answer. Neither gave a
+  rung to any of 28 blanks (limit 1), and both had all 6 made-up people right. The marks were set before the draw. Because
+  the pass was at the mark, the same setup then read all 39 own-words seats not drawn: 39 of 39, with no rung for any of 12
+  new blanks. Together 96 of 99. Local seats agreed least (9 of 11 in run 1). Before the draw every own-words seat was read
+  again on its page; that corrected or re-labelled 17 people, and the notes on own words were rewritten the same day. Two
+  first readers had already agreed on most seats, so the check shows repeatability on fairly clear cases. The three misses
+  are held. No rung wording changed. Record: the local planning folder `s3-prep-campaign-finance/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
