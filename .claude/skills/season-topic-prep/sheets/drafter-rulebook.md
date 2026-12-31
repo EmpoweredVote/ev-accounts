@@ -307,6 +307,19 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Near-unanimous bills stay gated:** `stage5.sponsorship-near-unanimous` still applies.
 - **Date and source:** 2026-12-30, Chris Andrews.
 - **Scope:** campaign-finance, Season 3 draft, every batch that rests only on bill signatures.
+### Campaign-finance batches that rest on own words or a signed paper may be written without a roll call
+- **Ruling:** a campaign-finance batch whose people rest only on their own words, on a paper they signed, or on a law they
+  signed as governor may be written to the hidden draft without compared roll calls. The checks of the quotes, the
+  signatures and the readers take their place. This covers every batch of this topic that meets the conditions below; no
+  batch needs to be listed. `desk-check.json` names this ruling in `uncompared_ruling` and says in `not_compared` that no
+  vote is cited.
+- **Review:** the topic's own-words blind check passed on 2026-12-31 (`stage5.own-words-hold`), so these people may be
+  approved like any other. If that hold were active again for this topic, everybody placed would have to be named in
+  `approve-skip.txt`, and the tool refuses the batch without it.
+- **What it does not lift:** every other condition of the check set. `auto_yes.py` reads what each cited act is from the
+  source store and refuses the batch when one is a vote or a sponsorship: those belong in a batch of their own.
+- **Date and source:** 2026-12-31, under the standing rule of 2026-12-30 that only rung wording needs a new decision.
+- **Scope:** campaign-finance, Season 3 draft, every batch that rests only on own words or signed papers.
 ## Stage 5 rulings
 
 ### A vote on the record carries a joint seat
