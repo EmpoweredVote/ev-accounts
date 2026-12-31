@@ -8,15 +8,17 @@
   people.tsv  politician_id <tab> full name <tab> bioguide id (essentials.legislative_politician_id_map, id_type bioguide)
 
 Writes <dir>/turns.json: per person the date, page address, speaker label and the words around each match. Pages are kept in
-<dir>/pages, so a second run fetches only what is new. Needs CONGRESS_API_KEY. Exit 1 if a search or a page failed.
+<dir>/pages, so a second run fetches only what is new. turns.json holds the turns of THIS run's searches only; the file of an
+earlier run is kept as turns-1.json, turns-2.json and so on: join them when the searches differ. Needs CONGRESS_API_KEY. Exit 1 if a search or a page failed.
 
 Put about 15 placed people whose Record pages are on file in people.tsv as a control. On asylum (2026-12-26) the first word
 list found 10 of 15: the misses named the bill or said "caught and released", never "asylum". Add such words to both files,
 then run again. "not a Record page" is a page the government has withdrawn or renumbered; a second run does not bring it.
 
-A lead list, never a result: read the whole turn, then use blind readers. Two traps it reports and does not decide:
+A lead list, never a result: read the whole turn, then use blind readers. Traps it does not decide:
   - CHECK SPEAKER: the government's own member id is sometimes wrong. On 2021-01-19 a speech of Tim Ryan (OH) carries the id of
     Patrick Ryan (NY), who took office in 2022. The page heading "HON. TIM RYAN" shows it.
+  - A search by "Mr. LASTNAME" misses pages headed "HON. FIRST M. LAST" (extensions of remarks): when you search by member, use both.
   - INSERTED: words set in by five spaces or more are a letter, an article or a bill put in the Record, not speech.
 """
 import argparse, collections, concurrent.futures as cf, html, json, os, re, sys, time, unicodedata, urllib.request as U
@@ -69,6 +71,13 @@ def find(gid, date, page, mods, people, axis, around=400):
                               words=[dict(text=flat[w['at']:w['to']].strip(), inserted=w['inserted']) for w in win])))
     return out
 
+def set_aside(f):
+    """An earlier run's file gets the next free number; school vouchers lost the turns of a first run to a second one (2026-12-30)."""
+    if not os.path.exists(f): return None
+    b, n = f[:-len('.json')], 1
+    while os.path.exists(f'{b}-{n}.json'): n += 1
+    os.rename(f, f'{b}-{n}.json'); return f'{b}-{n}.json'
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for a in ('queries', 'axis', 'people', 'out'): p.add_argument('--' + a, required=True)
@@ -110,6 +119,8 @@ def main():
         f = f'{a.out}/pages/{g}'
         if os.path.exists(f + '.htm') and os.path.exists(f + '.xml'):
             for i, r in find(g, d, open(f + '.htm', encoding='utf-8', errors='replace').read(), open(f + '.xml', encoding='utf-8', errors='replace').read(), people, axis): P[i].append(r)
+    old = set_aside(a.out + '/turns.json')
+    if old: print(f'the turns of the run before are kept in {old}')
     json.dump(P, open(a.out + '/turns.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False); rows = [r for v in P.values() for r in v]
     who = collections.defaultdict(set)
     for pid, v in P.items():
