@@ -1777,6 +1777,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bf40fc796df5a9ba04b9fbb34f47a353fa1e597b07e2d9e5f8071810efeffd72",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2572",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2572-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2572 (2025): Relating to a prohibition on the receipt of bond proceeds by persons who make a contribution to certain political committees.",
+      "subjects": [
+        "to stop anyone who gives to a committee that supports a public bond from being paid with that bond's money, and to bar those who break this "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17979313ab9bd6bafb2dff966d39a45e2188e1cc340d4b717c211dba3049adb7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB405",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-405-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 405 (2025): Relating to restrictions on political contributions by out-of-state contributors; providing a civil penalty.",
+      "subjects": [
+        "to limit gifts to candidates from donors outside Texas to between $1,000 and $5,000, depending on the office, and to bar gifts from politica"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

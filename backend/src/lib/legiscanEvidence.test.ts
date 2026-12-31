@@ -416,9 +416,11 @@ describe("a governor's signing line", () => {
       // Virginia (HB 612 of 2026): the chapter follows without a space, then the day the law starts
       'Approved by Governor-Chapter 1 (effective July 1, 2026)', 'Approved by Governor-Chapter 819 (effective 7/1/2026)',
       // Oregon (HB 4024 of 2024) ends with a full stop; Kansas (HB 2054 of 2025) prints the day in the action
-      'Governor signed.', 'Approved by Governor on Tuesday, April 8, 2025']) expect(await at(yes)).toBe(1);
+      'Governor signed.', 'Approved by Governor on Tuesday, April 8, 2025',
+      // Georgia (SB 221 of 2021) names the chamber the bill began in
+      'Senate Date Signed by Governor', 'House Date Signed by Governor']) expect(await at(yes)).toBe(1);
     for (const no of ['House/ to Governor in Executive Branch - Governor', "Governor Vetoed in Lieutenant Governor's office for filing",
-      'Governor Did Not Sign', 'Became Law w/o Governor Signature', 'Signed by Officers and presented to Governor',
+      'Senate Sent to Governor', 'Governor Did Not Sign', 'Became Law w/o Governor Signature', 'Signed by Officers and presented to Governor',
       'Vetoed by the Governor (Policy)', 'Vetoed by Governor on Tuesday, April 8, 2025', 'Approved by Governor on Tuesday, April 8, 2025 except line item',
       'Enrolled and presented to Governor on Monday, March 31, 2025', 'Approved by Governor; line item vetoes', 'Approved by Governor-Chapter 1 (effective 7/1/2026); item vetoed']) expect(await at(no)).toBe(0);
   });

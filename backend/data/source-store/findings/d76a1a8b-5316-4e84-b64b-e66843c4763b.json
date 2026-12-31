@@ -620,6 +620,28 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2f01a74e9df6f5bbd517f52631fb452f0a3adb39e83f1ec3366dde1ae2c0e136",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59920",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-221-2021",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed SB 221 (2021) as governor on 2021-05-04: Ethics in Government; leadership committees; chairpersons; such committees may receive contributions and make expenditures; provide",
+      "subjects": [
+        "to let the governor, the lieutenant governor, party nominees for those offices and party caucuses in the legislature run leadership committe"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

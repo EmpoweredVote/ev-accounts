@@ -1685,6 +1685,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dae1f91be78bda0ae62a7ba66acee6e767dbd5d014ecda9968288f85bcfa860c",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2859",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-2859-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2859 (2025): Relating to a prohibition on the receipt of bond proceeds by persons who make a contribution to certain political committees.",
+      "subjects": [
+        "to stop anyone who gives to a committee that supports a public bond from being paid with that bond's money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

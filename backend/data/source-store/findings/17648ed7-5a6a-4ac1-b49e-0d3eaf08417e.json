@@ -1138,6 +1138,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d52103f179301e6483041789f93773a5066de2a1d83fbd5287ecff5bdf359a04",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB774",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-774-2027",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 774 (2026): Relating to campaign contribution limits for certain offices.",
+      "subjects": [
+        "to set limits on gifts to candidates for statewide office and the legislature: $5,000 from a person and $10,000 from a political committee f"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "26dea59984c02af8eaea7f6413538a9d5e870c7db3a83f3e9bc19665a1a73bc3",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1020",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1020-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1020 (2025): Relating to campaign contribution limits for certain offices.",
+      "subjects": [
+        "to set limits on gifts to candidates for statewide office and the legislature: $5,000 from a person and $10,000 from a political committee f"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

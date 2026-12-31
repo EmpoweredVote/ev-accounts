@@ -505,6 +505,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c5e653bf83517784f6a5d11a8b22a89a7db7ce68f850a2099159caae0080febc",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1462",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1462-2027",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1462 (2026): Relating to limitations on political contributions to candidates and officeholders; providing a civil penalty.",
+      "subjects": [
+        "to set a limit of $100,000 on what one donor may give to a candidate or officeholder in an election period"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1bb717a4fce772f1c486d88f322b2b3d0327f1cf47a59a86a480a977d4a31d0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, House passage, 2025-05-14: yea (tally 118–21).",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

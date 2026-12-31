@@ -553,6 +553,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   signed reason beside the vote. education-library-books, Texas, 2026-12-23: one House member was "shown voting yes. I
   intended to vote no", and three senators voted Yes on a content ban beside a signed statement that they oppose book
   bans. LegiScan and Open States carry neither. Hold the person (`one_person.py add`), do not seat on the bare vote.
+  Virginia prints the same notes under the names on the vote's own page (`lis.virginia.gov/vote-details/…`). Look for them on
+  every cited roll call **before** the placements are counted: campaign-finance, 2026-12-30, had 11 such votes in three roll
+  calls, and eight people had no other act.
   A signed statement can also place a person whose only stored vote is a No (voting-rights, South Carolina, 2026-12-27): a
   House member voted No on the House bill, then wrote in the journal that they back the Senate version. Look for
   "Statement for the Journal" on every day the bill was debated, and read the version the statement names. When the row

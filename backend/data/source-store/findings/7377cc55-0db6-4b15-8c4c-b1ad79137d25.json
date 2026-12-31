@@ -2587,6 +2587,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a58945540467e663eb3839a3cb4591bfed583b65d87a7b614f7db2a38a72cc2a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB568",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-568-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 568 (2022): Campaign finance; prohibited contributions to candidates, civil penalty.",
+      "subjects": [
+        "to bar public utilities and their parent companies from giving to any political committee or giving money to influence an election in any ot"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

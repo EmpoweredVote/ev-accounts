@@ -2958,6 +2958,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe3b33accc60c2883927f3903c1370d5337957ee3688b65a92d383382ab2cd65",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB2069",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2069-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2069 (2019): Campaign finance; prohibited contributions to candidates.",
+      "subjects": [
+        "to bar public service corporations (utilities, such as power companies) and the PACs they run from giving to candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ea43042aa07c9e0c8612ad2f3d79abb57231d3ad71f95869aa14748d632819f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB688",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-688-2026",
+      "act": "yea",
+      "motion": "Passed House with substitute (89-Y 10-N 0-A)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "VA House, Passed House with substitute (89-Y 10-N 0-A), 2026-03-04: yea (tally 89–10).",
+      "subjects": [
+        "to limit gifts to any candidate or political committee to $2,500 a year, to bar companies and other groups from giving, and to cap campaign "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

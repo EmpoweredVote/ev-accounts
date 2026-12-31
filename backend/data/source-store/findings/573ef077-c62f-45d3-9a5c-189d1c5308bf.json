@@ -2183,6 +2183,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9c94319eb573ecd843a294c05677b4c711cd5d157a54ac0322bdebc2e081a316",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB174",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-174-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 174 (2022): Campaign finance; out-of-district contribution limits, civil penalty.",
+      "subjects": [
+        "to bar people who live outside Virginia from giving to candidates, and to limit to 75 percent the share of a candidate's money that may come"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ea43042aa07c9e0c8612ad2f3d79abb57231d3ad71f95869aa14748d632819f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB688",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-688-2026",
+      "act": "yea",
+      "motion": "Passed House with substitute (89-Y 10-N 0-A)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "VA House, Passed House with substitute (89-Y 10-N 0-A), 2026-03-04: yea (tally 89–10).",
+      "subjects": [
+        "to limit gifts to any candidate or political committee to $2,500 a year, to bar companies and other groups from giving, and to cap campaign "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

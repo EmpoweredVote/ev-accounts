@@ -466,6 +466,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e078fbcece98fcc07415fb4ad3b8cdac89057aed57bf46b0324b932647bc00cf",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247129",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HR-1861-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HR 1861 (2026): United States Congress; call a convention under Article V of the Constitution of the United States limited to proposing amendments to limit the influence of mon",
+      "subjects": [
+        "that asks Congress to call a convention to propose constitutional amendments limiting the influence of money in elections, after courts stru"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "01823f93d4bf7a106e102498e743a1d55bca1f79d111b103f3061d9dfe3575a4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72383",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1046-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1046 (2026): Corporations, partnerships, and associations; restrict powers to only the powers the General Assembly expressly grants",
+      "subjects": [
+        "to take away the power of corporations, partnerships and limited liability companies to spend money on elections or ballot questions, which "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

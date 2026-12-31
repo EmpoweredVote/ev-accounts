@@ -1241,6 +1241,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "66e323acb3dca4d9ded873fb50d11914c9269b49a41704643fe72605ef9a1119",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59920",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-221-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 221 (2021): Ethics in Government; leadership committees; chairpersons; such committees may receive contributions and make expenditures; provide",
+      "subjects": [
+        "to let the governor, the lieutenant governor, party nominees for those offices and party caucuses in the legislature run leadership committe"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
