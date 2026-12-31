@@ -92,6 +92,56 @@
           "sha256": "8e6735d972a2bcdeb9bf11f080ab5f4db1016ac1c65c9c354c2c0b6b302bb315"
         }
       }
+    },
+    {
+      "id": "a9d3c02b91a12a9352eb17e71477e901075bbd65b749ab17a3afe5c7a3d3ee2b",
+      "kind": "own-words",
+      "url": "https://www.idsnews.com/article/2026/08/beau-bayh-talks-to-bloomington-residents-during-bpc-town-hall",
+      "date": "2026-08-26",
+      "date_precision": "day",
+      "passage": "“I don’t agree within our state to restrict the use of student IDS to vote,” Bayh said. “There’s been no evidence, even alleged, that students are fraudulently voting and I think, given that fact, we ought to let students at schools like IU participate using their student IDs.”",
+      "note": "Said at a town hall in Bloomington, as a candidate for secretary of state. Indiana had ended the use of student ID cards of public universities as photo ID at the polls. Printed by the Indiana Daily Student.",
+      "subjects": [
+        "student ID to vote",
+        "photo ID to vote"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.309Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fafad64bfb306ceb19cc724619e7f2148453ca15070cd6e46e182cbfd7bea24e",
+          "sha256": "fafad64bfb306ceb19cc724619e7f2148453ca15070cd6e46e182cbfd7bea24e"
+        }
+      }
+    },
+    {
+      "id": "bb65e5a0096ed53b5765ef0038dbb4e2a39a62da5e39dce96c4b37e760bc0cec",
+      "kind": "own-words",
+      "url": "https://indianacapitalchronicle.com/voter-guides/contests/secretary-of-state/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Increasing voter participation and keeping our elections secure in Indiana. Our democracy functions best when more people are participating. We have to make sure there is no illegal voting, but at the same time we need to expand participation among eligible voters. We can do this by implementing citizen-led ballot initiatives, protecting early voting, and ending straight ticket voting which emphasizes the negative effects of strident partisanship and increases voter apathy.",
+      "note": "Written answer to the candidate survey of the Indiana Capital Chronicle, as a candidate for secretary of state in the 2026 general election. It does not say what proof voters should show.",
+      "subjects": [
+        "illegal voting",
+        "voter participation"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.309Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/782376330d6374356bbe5ddf36bdb22796fd042a1b55aece160094fbced044a3",
+          "sha256": "782376330d6374356bbe5ddf36bdb22796fd042a1b55aece160094fbced044a3"
+        }
+      }
     }
   ],
   "searches": [
@@ -423,6 +473,22 @@
       "found": 0,
       "at": "2026-12-31T18:31:44.704Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "illegal voting",
+        "photo ID to vote",
+        "student ID to vote",
+        "voter participation"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://indianacapitalchronicle.com/voter-guides/contests/secretary-of-state/; https://www.idsnews.com/article/2026/08/beau-bayh-talks-to-bloomington-residents-during-bpc-town-hall"
+      ],
+      "found": 2,
+      "at": "2026-12-31T22:50:32.309Z",
+      "by": "late additions step 34 (pages opened by a person)"
     }
   ]
 }

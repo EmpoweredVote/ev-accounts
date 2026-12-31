@@ -6,19 +6,28 @@ voted on another text: South Dakota HB 1239 (2025) passed the House as an end to
 bill with an appeal process (education-library-books, 2026-12-28: one explanation gave House members the Senate's text).
 Lists each such vote. "amended": a vote to amend is on file after it, so read the text that chamber had (exit 1). "possible": the other
 chamber voted later and no amendment vote is on file, so compare the two texts before you describe the vote (exit 0).
+Where the state prints the version beside the vote (Nevada, "1st Reprint"), an older one than the other chamber's is "amended", also when the
+text on file is filed as "other": NV AB 291 of 2019 was missed that way, and 11 people were given a part they never voted on (2026-12-31).
 "earlier": the chamber voted again on the final text, but these people voted only the first time, so quote the first text for them. Two
 Georgia senators of 2021 had the words of the 2022 law in their explanation (GA SB 226, 2026-12-28)."""
 import argparse, glob, json, os, re, sys
 
 LATE = re.compile(r"enrolled|chaptered|\bact\b|ratified|final|passed|engrossed", re.I)
 AMEND = re.compile(r'\bamend(ment)?\b(?! *ed)|\bto amend\b', re.I)
+PRINTED = re.compile(r'\((?:As Introduced|(\d+)(?:st|nd|rd|th) Reprint)\)', re.I)
 AGREE = re.compile(r'\bconcur|as amended by the|\bveto|passed in enrolled', re.I)  # a vote on the text the other chamber passed
 
 
 def moved(bill):
     """[(body, date of its last vote, date of the later vote elsewhere, 'amended' | 'possible')]"""
-    if not LATE.search(bill.get('version') or ''): return []
     votes = [(v.get('date') or '', v.get('body') or '', v.get('motion') or '') for v in bill.get('votes') or []]
+    printed = {}  # Nevada prints the version beside each vote: it settles the question, whatever the text on file is called
+    for d, o, m in sorted(votes):
+        if (r := PRINTED.search(m)): printed[o] = (int(r[1] or 0), d)
+    if len(printed) > 1:
+        top, day = max(printed.values())
+        return [(o, d, day, 'amended') for o, (n, d) in sorted(printed.items()) if n < top]
+    if not LATE.search(bill.get('version') or ''): return []
     last = {}
     for d, b, _ in votes: last[b] = max(d, last.get(b, ''))
     out = []

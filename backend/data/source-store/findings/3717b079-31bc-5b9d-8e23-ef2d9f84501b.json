@@ -25,6 +25,31 @@
           "sha256": "c98948afbf4af4762330927fa92f9f4d48540f8cd6587d449025847ff1f78eec"
         }
       }
+    },
+    {
+      "id": "bf1bde15b2c7222006da2e5479eb75e5f2938f62342caa70398d49790122e0c0",
+      "kind": "own-words",
+      "url": "https://www.nbcphiladelphia.com/news/politics/shirley-emehelu-new-jersey-lieutenant-governor/4502395/",
+      "date": "2026-11-24",
+      "date_precision": "day",
+      "passage": "\"I'm confident that our team did everything in our power to ensure that we went through, addressed any issues, and we're singularly focused on making sure that only eligible voters are able to register to vote,\"",
+      "note": "Said to NBC10 Philadelphia, on the removal of people who are not citizens from the voter rolls, work done as secretary of state. Asked whether only eligible voters had cast ballots in the midterm elections. It does not speak of voter ID or of papers that prove citizenship.",
+      "subjects": [
+        "noncitizen voting",
+        "voter registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.309Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/22f2ebadab872d95a54c9a53e483e20673ec900b194a51d06b883a57f1c20585",
+          "sha256": "22f2ebadab872d95a54c9a53e483e20673ec900b194a51d06b883a57f1c20585"
+        }
+      }
     }
   ],
   "searches": [
@@ -418,6 +443,20 @@
       "found": 1,
       "at": "2026-12-31T18:31:44.703Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "noncitizen voting",
+        "voter registration"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://www.nbcphiladelphia.com/news/politics/shirley-emehelu-new-jersey-lieutenant-governor/4502395/"
+      ],
+      "found": 1,
+      "at": "2026-12-31T22:50:32.309Z",
+      "by": "late additions step 34 (pages opened by a person)"
     }
   ]
 }
