@@ -16,6 +16,9 @@
  * search: fills in the search box of a council's own Legistar page (Legislation.aspx) and prints up to 25 files with their addresses.
  *       Use it when the public Legistar API has no such client. The list is a lead, not a page to store: open the file itself.
  * open and pdf add a line to <out>/manifest.tsv (file, address, people, topic, how, date), the list saved_pages.py takes.
+ * A human check, a block page or a short error page is no evidence: open puts it in <out>/refused/, leaves it out of the manifest, prints WALL and
+ *       ends with code 3. Stop there: ask the runner to answer it in the window, then open the same address again. A script that opens more than
+ *       one address must end at the first code 3 (vpap.org, 2026-12-31: three requests had gone out before anybody saw the check).
  * --keep <host>: never use the tab that shows this site (for example a page the runner is working on).
  * It never answers a "prove you are human" page and never loops over a list: that is the runner's to do or to leave.
  */
@@ -24,6 +27,22 @@ const path = require('path');
 
 const THIN = 200;
 const looksUnfinished = (status, chars) => status === 202 || chars < THIN;
+const WALL = /confirm (that )?you are (a )?human|verify(ing)? (that )?you are (a )?human|you are not a (bot|robot)|just a moment|performing security verification|you have been blocked|unusual traffic|access denied/i;
+/** What makes this page a wall and no evidence, or ''. Judged by the words, not the status alone: a site can answer 403 and show the whole article. */
+function wallOf(status, title, text) {
+  const t = text.trim(); if (t.length >= 3000) return '';
+  const m = WALL.exec(`${title} ${t.slice(0, 1500)}`);
+  return m ? m[0] : status >= 400 ? `HTTP ${status}` : '';
+}
+/** The PDF at `u` (or the one the page shows), fetched from inside the page. */
+async function pdfInPage(p, u) {
+  const r = await p.evaluate(async (v) => {
+    const s = v || (document.querySelector('iframe[src]') || {}).src || location.href; const x = await fetch(s); const y = new Uint8Array(await x.arrayBuffer());
+    let t = ''; for (let i = 0; i < y.length; i += 8192) t += String.fromCharCode(...y.subarray(i, i + 8192));
+    return { status: x.status, type: x.headers.get('content-type'), address: s, body: btoa(t) };
+  }, u);
+  const buf = Buffer.from(r.body, 'base64'); return { ...r, buf, ok: buf.slice(0, 4).toString() === '%PDF' };
+}
 
 /** Playwright is not a dependency of backend/: use an installed one, else the newest copy npx keeps (the Playwright browser tool puts it there). */
 function loadPlaywright() {
@@ -103,7 +122,7 @@ async function main() {
     console.log('window open'); c.on('close', () => process.exit(0)); await new Promise(() => {});
   }
   const b = await chromium.connectOverCDP(`http://127.0.0.1:${a.port}`); const c = b.contexts()[0];
-  const p = c.pages().find((x) => !a.keep || !x.url().includes(a.keep)) || (await c.newPage()); const out = path.join(a.out, a.name);
+  const p = c.pages().find((x) => !a.keep || !x.url().includes(a.keep)) || (await c.newPage()); let out = path.join(a.out, a.name);
   if (a.cmd === 'open') {
     let r = null, err = '';
     try { r = await p.goto(a.url, { waitUntil: 'domcontentloaded', timeout: 40000 }); } catch (e) { err = e.message.slice(0, 200); }
@@ -112,26 +131,26 @@ async function main() {
     if (r && /pdf/.test(type)) { try { const x = await r.body(); if (x.slice(0, 4).toString() === '%PDF') fs.writeFileSync(out + '.pdf', x); } catch (e) { err += ' body:' + e.message.slice(0, 100); } }
     let text = await textOf(p), waited = 0;
     while (!/pdf/.test(type) && looksUnfinished(waited ? 200 : r && r.status(), text.trim().length) && waited < 20) { await p.waitForTimeout(4000); waited += 4; text = await textOf(p); }
+    // Chrome's own viewer often keeps the body from us: ask for the paper once more from inside the page
+    if (/pdf/.test(type) && !fs.existsSync(out + '.pdf')) { try { const x = await pdfInPage(p, a.url); if (x.ok) fs.writeFileSync(out + '.pdf', x.buf); } catch (e) { err += ' pdf:' + e.message.slice(0, 100); } }
+    const title = await p.title().catch(() => ''), wall = fs.existsSync(out + '.pdf') ? '' : wallOf(r && r.status(), title, text);
+    if (wall) { fs.mkdirSync(path.join(a.out, 'refused'), { recursive: true }); out = path.join(a.out, 'refused', a.name); }
     fs.writeFileSync(out + '.html', await p.content().catch(() => '')); fs.writeFileSync(out + '.txt', text);
-    if (fs.existsSync(out + '.pdf') || text.trim()) toManifest(fs.existsSync(out + '.pdf') ? out + '.pdf' : out + '.txt', a, a.url);
+    if (!wall && (fs.existsSync(out + '.pdf') || text.trim())) toManifest(fs.existsSync(out + '.pdf') ? out + '.pdf' : out + '.txt', a, a.url);
     await p.screenshot({ path: out + '.png' }).catch(() => {});
-    console.log(JSON.stringify({ status: r && r.status(), type, final: p.url(), title: await p.title().catch(() => ''), chars: text.trim().length, waited, err }));
+    console.log(JSON.stringify({ status: r && r.status(), type, final: p.url(), title, chars: text.trim().length, waited, err }));
+    if (wall) { console.log(`WALL (${wall}): put in refused/, not in the manifest. Stop here; open no other page of this site before the runner has answered it.`); process.exit(3); }
   } else if (a.cmd === 'search') {
     await p.goto(a.url, { waitUntil: 'domcontentloaded', timeout: 40000 }); await p.waitForTimeout(2500);
     const rows = await siteSearch(p, a.words, a.year);
     fs.writeFileSync(out + '.txt', await textOf(p)); console.log(rows.length, 'rows'); console.log(rows.slice(0, 25).join('\n'));
   } else {
-    const r = await p.evaluate(async (u) => {
-      const s = u || (document.querySelector('iframe[src]') || {}).src || location.href; const x = await fetch(s); const y = new Uint8Array(await x.arrayBuffer());
-      let t = ''; for (let i = 0; i < y.length; i += 8192) t += String.fromCharCode(...y.subarray(i, i + 8192));
-      return { status: x.status, type: x.headers.get('content-type'), address: s, body: btoa(t) };
-    }, a.url);
-    const buf = Buffer.from(r.body, 'base64'); console.log(r.status, r.type, buf.length, r.address);
-    if (buf.slice(0, 4).toString() !== '%PDF') { console.log('NOT A PDF, nothing saved:', buf.slice(0, 200).toString()); process.exit(1); }
+    const r = await pdfInPage(p, a.url), buf = r.buf; console.log(r.status, r.type, buf.length, r.address);
+    if (!r.ok) { console.log('NOT A PDF, nothing saved:', buf.slice(0, 200).toString()); process.exit(1); }
     fs.writeFileSync(out + '.pdf', buf); toManifest(out + '.pdf', a, r.address);
   }
   process.exit(0);
 }
 
-module.exports = { parseArgs, manifestLine, looksUnfinished, loadPlaywright, siteSearch };
+module.exports = { parseArgs, manifestLine, looksUnfinished, wallOf, loadPlaywright, siteSearch };
 if (require.main === module) main().catch((e) => { console.log('FAILED', e.message.slice(0, 400)); process.exit(1); });
