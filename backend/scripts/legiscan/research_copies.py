@@ -119,7 +119,17 @@ TOPICS = {'s3-prep-voting-rights': (
     # what a later command makes again from the page texts, and the copies from before step 30. The snapshots of the last write (write32) stay
     only(rf'stage5/step7/units/[^/]+/(?:named-elsewhere\.json$|windows\.json$|before30/)|stage5/write3[3-5]/idx\.json$|(?!stage5/write32/)stage5/{SNAPSHOT}|stage5/(?:step8|write8)/(?:before|after)-write[^/]*\.json$',
     # pages a person opened, official papers and signed letters, and the Congressional Record: scripts of campaign finance read its files here
-    r'stage4/|stage5/read/by-hand/|stage5/(?:words|step7/units/[^/]+)/record/|stage5/step7/letters/|stage5/write[^/]*/(?:[^/]+/)*(?:official|pages|live|xml|pdf|explain)/'))}
+    r'stage4/|stage5/read/by-hand/|stage5/(?:words|step7/units/[^/]+)/record/|stage5/step7/letters/|stage5/write[^/]*/(?:[^/]+/)*(?:official|pages|live|xml|pdf|explain)/')),
+    's3-prep-same-sex-marriage': (
+    # extracts of the Open States tables, bill texts from its copy, and acts, votes and sponsors made from it and from LegiScan
+    r'bill-check-1/(?:os|old)/|bill-check-1/(?:added_os|cand|counted|db-title|diskvotes|groups|later|map|merged|people-by-bill|picked|session-fix|spon|tags|votes)\.json$'
+    r'|stage5/all/(?:dump|disc-texts)/|stage5/all/(?:disc-[^/]*|acts7|key7c|src7)\.json$|stage5/place/(?:service-years|acts|v|va|id|sp|ro|db|added0?)\.json$'
+    r'|stage5/older/(?:match|cand|spon|terms)\.json$|stage5/state-disc\.json$|stage5/read25/(?:os-[^/]*|md_votes)\.json$|stage5/acts29/gap\.tsv$|stage5/(?:[^/]+/)*(?:before\.)?acts(?:[-.][^/]*)?\.tsv$'
+    r'|stage5/search/units/federal/read20/acts20\.json$|stage5/step17/(?:acts-by|chosen|part2/chosen\.before)\.json$|stage5/step17/db-acts\.tsv$|stage5/step17/narrow/votes-[A-Z]+\.json$',
+    # what a later command makes again from the page texts, search records that the source store holds, and the snapshots from before the last write (step34b)
+    only(rf'stage5/search/saved/(?:named|hits|near)-[^/]*\.(?:json|tsv)$|stage5/search/units/[^/]+/windows\.json$|stage5/step17/none(?:-all-first)?/store/|(?!stage5/step34b/)stage5/{SNAPSHOT}',
+    # pages a person opened, official papers and letters, and the Congressional Record (the same bytes as in healthcare's folder)
+    r'stage4/|stage5/opened-1231/|stage5/words/record/|stage5/search/(?:letters|forms)/|stage5/search/units/[^/]+/record/|stage5/step17/(?:me|pg|pr|official)/|stage5/read28/pr/|stage5/(?:write[^/]*|acts29)/(?:[^/]+/)*(?:official|pages|pdf|bt)/'))}
 # Folders where only the files of a list are stored, and may go; everything else is neither stored nor deleted. One path a line, in git.
 LISTS = Path(__file__).resolve().parent / 'research-lists'
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
