@@ -1625,6 +1625,94 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "afb3e3323d7e8ad415d237a01c8dd295d924ea740d9a9bd56fda954cdde29d34",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71487",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2340-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2340 (2019): Campaign finance; repeal; reenactment",
+      "subjects": [
+        "to replace the campaign money law with a new one, under which corporations, limited liability companies and labor unions may not give to can"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b06a7cfb82d5e7b341d0db1f7e471110952fd75be31ee0ad34d59abac978cefc",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/70245",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2417-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2417 (2018): Campaign finance; repeal; reenactment",
+      "subjects": [
+        "to replace the campaign money law with a new one, under which corporations, limited liability companies and labor unions may not give to can"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d775fa33d056b676e0c5e8992d0161e38525ed1f5ff3a2605a651a71da8b3df8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71540",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2410-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2410 (2019): Campaign finance; contribution limits",
+      "subjects": [
+        "to lower the limits on gifts to candidates, for example from $6,250 to $488 from one person to a candidate for the legislature"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "06e229154ecc3dfad206d1ccb113fece8d6b5ad0ed48b44735a99be90dd329a5",
+      "kind": "record",
+      "url": "https://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=HCR2031",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCR-2031-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 2031 (2015): Citizens United decision; repeal",
+      "subjects": [
+        "that supports a ballot question telling Arizona's members of Congress to seek a constitutional amendment to undo the Citizens United court r"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

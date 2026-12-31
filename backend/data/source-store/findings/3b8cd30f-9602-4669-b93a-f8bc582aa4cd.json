@@ -1421,6 +1421,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5bd0c02a03a4c42ab33e1638b171f16b8e37d130d0d6695ff4b6acda4cf01572",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2019/bills/house/1318/details",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1318-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1318 (2019): Campaign finance limits. Provides that a member of the general assembly or a candidate for election to the general assembly may not accept contributions of more",
+      "subjects": [
+        "to set a limit of $100 a year on what one donor may give to a state lawmaker or a candidate for the legislature"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:32Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "213c8c476dca613c8a1e73ef63557c86ac48ebf207499e571d6b106542a6516e",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2017/bills/house/1379/details",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1379-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1379 (2017): Campaign finance limits. Provides that a member of the general assembly or a candidate for election to the general assembly may not accept contributions of more",
+      "subjects": [
+        "to set a limit of $100 a year on what one donor may give to a state lawmaker or a candidate for the legislature"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:32Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

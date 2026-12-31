@@ -1488,6 +1488,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fcaffc58f1e9c9caadce93119c7d38f760f3938c0ca4740c305c2cd189f8ec28",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4271",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4271-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4271 (2025): Campaign finance: committees; independent committees by certain candidates considered 1 committee for certain purposes; provide for. Amends 1976 PA 388 (MCL 169",
+      "subjects": [
+        "to count all political committees that one state lawmaker or candidate for the legislature controls as a single committee, so that together "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "827ad6a92fa4eeb9ca95679ab40dbd02a892ba9620575345c204b83a4bf06e98",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2019-HB-4920",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4920-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4920 (2019): Campaign finance; contributions and expenditures; contributions from partnerships, limited liability companies, and professional limited liability companies; re",
+      "subjects": [
+        "to limit what a political committee formed by a partnership or limited liability company may give to the limit for one person, instead of 10"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

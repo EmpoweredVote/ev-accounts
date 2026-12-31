@@ -983,6 +983,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "633be5b20cfa777b2f754096bf5f95355494bf6779a275245984353b4c1b97b4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83766",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCM-2003-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCM 2003 (2026): Campaign finance; state authority",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment letting the states set their own rules on campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

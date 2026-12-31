@@ -49,6 +49,9 @@ batch-write
                       approve-skip.txt, here and at the approval (own_words_problem).
                       process.same-sex-marriage-one-roll-call lifts the second roll call for every batch of that topic
                       that rests on votes alone, each compared (one_call_problem).
+                      process.campaign-finance-signatures-only does for that topic what the school-vouchers ruling does for
+                      its own. process.campaign-finance-one-roll-call lifts the second roll call for a batch of that topic
+                      that cites one: each cited vote compared, each cited signature found (signatures_problem).
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -128,6 +131,10 @@ SIGNATURES = 'process.healthcare-signatures-only'
 SIGNATURES_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES}.md')
 SIGNATURES_SV = 'process.school-vouchers-signatures-only'
 SIGNATURES_SV_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES_SV}.md')
+SIGNATURES_CF = 'process.campaign-finance-signatures-only'
+SIGNATURES_CF_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SIGNATURES_CF}.md')
+ONE_CALL_CF = 'process.campaign-finance-one-roll-call'
+ONE_CALL_CF_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{ONE_CALL_CF}.md')
 SPONSOR_LISTS = 'process.same-sex-marriage-sponsor-lists'
 SPONSOR_LISTS_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{SPONSOR_LISTS}.md')
 OWN_WORDS_SSM = 'process.same-sex-marriage-own-words'
@@ -281,11 +288,14 @@ def recipe_ok(b):
 def signatures_problem(b, d, rid):
     """'' when every signature the batch cites was found on the official bill and nothing else is uncompared; else what
     is wrong. Healthcare (2026-12-29), school vouchers (2026-12-30): signatures alone, one cited vote fails. Same-sex marriage (2026-12-30): cited
-    votes may stand beside them when each was compared. One signature not found, or one cited statement, fails both."""
-    c = json.loads(read(b, 'recipe.json')); topic = {SIGNATURES: 'healthcare', SIGNATURES_SV: 'school-vouchers', SPONSOR_LISTS: 'same-sex-marriage'}[rid]
+    votes may stand beside them when each was compared. Campaign finance (2026-12-30) has one ruling of each sort; with one
+    roll call the batch may also rest on votes alone. One signature not found, or one cited statement, fails all of them."""
+    c = json.loads(read(b, 'recipe.json')); topic = {SIGNATURES: 'healthcare', SIGNATURES_SV: 'school-vouchers', SPONSOR_LISTS: 'same-sex-marriage',
+                                                               SIGNATURES_CF: 'campaign-finance', ONE_CALL_CF: 'campaign-finance'}[rid]
     if c.get('topic') != topic: return f'{rid} covers {topic} only, not {c.get("topic")}'
     votes = d['member_votes_compared']
-    alone = rid in (SIGNATURES, SIGNATURES_SV)
+    alone = rid in (SIGNATURES, SIGNATURES_SV, SIGNATURES_CF)
+    if rid == ONE_CALL_CF and (d.get('roll_calls_compared') != 1 or votes < 1): return f'{rid} covers a batch whose one roll call was compared'
     if alone and (d.get('roll_calls_compared') != 0 or votes != 0): return f'{rid} covers a batch without votes only: this one has votes, so compare two roll calls'
     miss = d.get('cosponsor_names_not_found')
     if not isinstance(miss, list): return 'desk-check.json: `cosponsor_names_not_found` must be a list (empty when every signature was found)'
@@ -300,7 +310,8 @@ def signatures_problem(b, d, rid):
         miss = [x for x in miss if x not in named]
     if miss: return f'{len(miss)} signature(s) not found on the official bill, hold those people: ' + '; '.join(str(x)[:80] for x in miss[:3])
     n = d.get('cosponsorships_compared')
-    if type(n) is not int or n < 1: return 'desk-check.json: cosponsorships_compared must be the true count, 1 or more'
+    least = 0 if rid == ONE_CALL_CF else 1
+    if type(n) is not int or n < least: return 'desk-check.json: cosponsorships_compared must be the true count, ' + f'{least} or more'
     # Every act the written people's results cite must be one of the signatures compared: a vote, a statement or a
     # person the comparison left out makes the counts differ.
     cited = 0
@@ -378,20 +389,20 @@ def uncompared_allowed(b, d):
     desk-check.json says."""
     rid = d.get('uncompared_ruling')
     path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SIGNATURES_SV: SIGNATURES_SV_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING,
-            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING, ONE_CALL: ONE_CALL_RULING}.get(rid) if isinstance(rid, str) else None
-    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SIGNATURES_SV!r}, {SPONSOR_LISTS!r}, {OWN_WORDS_SSM!r} or {ONE_CALL!r}'
+            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING, ONE_CALL: ONE_CALL_RULING, SIGNATURES_CF: SIGNATURES_CF_RULING, ONE_CALL_CF: ONE_CALL_CF_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SIGNATURES_SV!r}, {SPONSOR_LISTS!r}, {OWN_WORDS_SSM!r}, {ONE_CALL!r}, {SIGNATURES_CF!r} or {ONE_CALL_CF!r}'
     p = watch(path)
     if not os.path.exists(p): return False, f'{rid} is missing'
     t = open(p, encoding='utf-8').read()
     fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
     if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{rid} is not active'
     name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
-    # these three cover every batch of their topic that meets own_words_problem, signatures_problem or one_call_problem; the others name each batch
-    if rid not in (OWN_WORDS_SSM, SIGNATURES_SV, ONE_CALL) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
+    # these five cover every batch of their topic that meets own_words_problem, signatures_problem or one_call_problem; the others name each batch
+    if rid not in (OWN_WORDS_SSM, SIGNATURES_SV, ONE_CALL, SIGNATURES_CF, ONE_CALL_CF) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
     if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
     for k in ('roll_calls_compared', 'member_votes_compared'):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
-    if rid in (SIGNATURES, SIGNATURES_SV, SPONSOR_LISTS):
+    if rid in (SIGNATURES, SIGNATURES_SV, SPONSOR_LISTS, SIGNATURES_CF, ONE_CALL_CF):
         bad = signatures_problem(b, d, rid)
         if bad: return False, bad
     if rid == OWN_WORDS_SSM:

@@ -1094,6 +1094,28 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "447b9028ab1234ba992a8336bff164182a2795ca4f2f8864e74e306ea873ae4e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1993",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1993-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1993 (2025): Relating to restrictions on certain contributions by persons appointed to public office by the governor; creating a criminal offense.",
+      "subjects": [
+        "to limit gifts to the governor from people the governor appoints to $2,500 a year, and to stop those who gave more in the year before from b"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

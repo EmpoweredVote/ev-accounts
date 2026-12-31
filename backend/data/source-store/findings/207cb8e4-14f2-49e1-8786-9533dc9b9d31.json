@@ -937,6 +937,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1f46a83115402b0f323d64ce12bcbedaab78775cf5cf901b99165e84f5ef986b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HCR79",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HCR-79-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HCR 79 (2025): Urging Congress to propose and send to the states for ratification a constitutional amendment to clarify that the states and Congress may reasonably regulate an",
+      "subjects": [
+        "that urges Congress to propose a constitutional amendment letting Congress and the states limit the money spent to influence campaigns and e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

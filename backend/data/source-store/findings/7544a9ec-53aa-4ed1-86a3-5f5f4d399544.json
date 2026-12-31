@@ -1487,6 +1487,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "23ece3fa1d55c3c7a7ec4959fb7d5cc138a14987e2107d01eec747fd44bdd171",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4472",
+      "date": "2023-07-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4472-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 4472 (2023): First Amendment Protection Act",
+      "subjects": [
+        "to end the limit on what one person may give to all federal candidates and committees together, to raise the limit on gifts to state parties"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

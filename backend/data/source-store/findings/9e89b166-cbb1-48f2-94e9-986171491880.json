@@ -1043,6 +1043,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "06bab22c97be996507b3987d33bd90bdbee507dfb83ca30512d3ce096c7b91b4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59920",
+      "date": "2021-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-221-2021",
+      "act": "yea",
+      "motion": "Passage: House Vote #270",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA House, Passage: House Vote #270, 2021-03-18: yea (tally 96–69).",
+      "subjects": [
+        "to let the governor, the lieutenant governor, party nominees for those offices and party caucuses in the legislature run leadership committe"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

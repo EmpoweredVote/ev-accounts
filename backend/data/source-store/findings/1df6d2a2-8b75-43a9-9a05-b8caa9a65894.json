@@ -820,6 +820,50 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a5ad256a8bf07e6a51103545dbea4ca3e0cf32af55ca0af89bea54554a897241",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=891&Bill=HB49",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-49-S1-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 49 (2025): Relating to a prohibition on the receipt of bond proceeds by persons who make a contribution to certain political committees.",
+      "subjects": [
+        "to stop anyone who gives to a committee that supports a public bond from being paid with that bond's money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4ad7998a52083bfffa0c3abb48042f2e7e620fed4e1bf2b081184f4cc144513d",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB110",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-110-S2-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 110 (2025): Relating to a prohibition on the receipt of bond proceeds by persons who make a contribution to certain political committees.",
+      "subjects": [
+        "to stop anyone who gives to a committee that supports a public bond from being paid with that bond's money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

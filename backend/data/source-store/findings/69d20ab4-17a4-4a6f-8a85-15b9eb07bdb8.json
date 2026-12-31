@@ -383,6 +383,56 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fb2f4fc2b2d414ea7231d91ecd052c7954c35589be64c766c2bd4c5634ab64b5",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26650",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1278-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-23: yea (tally 20–47).",
+      "subjects": [
+        "to bar department heads and some other top state employees from giving to the campaign of the elected state official who hired or appointed "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1bd0330823da2b3f40c2223ba9265d516eb039ba56ae502b3c2d5a119cdbb3d1",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25790",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-12-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2025-02-05: yea (tally 38–29).",
+      "subjects": [
+        "to count loans to a candidate or political committee toward the limits on what one donor may give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

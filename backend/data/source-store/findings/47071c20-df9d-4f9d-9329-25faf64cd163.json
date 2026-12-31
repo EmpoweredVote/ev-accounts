@@ -1794,6 +1794,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f37f66d871ca70ee5575f7fc319611f4136e9b64eac97ee9d773270f206c5eca",
+      "kind": "record",
+      "url": "https://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=HB2415",
+      "date": "2015-04-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2415-2015",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2015-04-01: yea (tally 32–27).",
+      "subjects": [
+        "to raise the limit on one person's gifts to a candidate to $6,250 for each election cycle"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "99b702497d7f50bdf9da70557345221e864fa5efbc21caa554755d6e5cc529b2",
+      "kind": "record",
+      "url": "https://www.azleg.gov/DocumentsForBill.asp?Session_ID=110&Bill_Number=HB2593",
+      "date": "2013-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2593-2013",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2013-02-28: yea (tally 32–23).",
+      "subjects": [
+        "to raise the limits on gifts to candidates, for one person from $488 or less to $2,500 in legislative and local races"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -927,6 +927,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bbc6e5c93b952d6c92a187cfa33007f0c1e9ac71f0dfb6b3619eae0b269d7ff3",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1447",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1447-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1447 (2025): Relating to campaign contribution limits for certain offices.",
+      "subjects": [
+        "to limit gifts to candidates for statewide office and the legislature to 50 times the limit for federal candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -635,6 +635,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f2d5d9036abbb08466f6afd4d2b012a44a343894300e3022d81600d053e7ce74",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/8973",
+      "date": "2018-02-13",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1216-2018",
+      "act": "yea",
+      "motion": "House Do Pass",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass, 2018-02-13: yea (tally 35–30).",
+      "subjects": [
+        "to limit what donors from outside South Dakota may give to a committee for or against a statewide ballot question to $100,000 in an election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "56dbf943b144e61c147a44ed0d7678e06a2f7912d3af05159b3a6510a43d9bfa",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25790",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-12-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed SB 12 (2025) as governor on 2025-02-18: limit the amount of money that may be loaned to a candidate or political committee.",
+      "subjects": [
+        "to count loans to a candidate or political committee toward the limits on what one donor may give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

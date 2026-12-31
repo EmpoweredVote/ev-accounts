@@ -2675,6 +2675,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "52c89b622ace53314bea05677f926942a795669c05b6e5ff118e564f77e15bd8",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB688",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-688-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 688 (2026): Campaign finance; establishes campaign contribution limits, contingency, effective clause.",
+      "subjects": [
+        "to limit gifts to any candidate or political committee to $2,500 a year, to bar companies and other groups from giving, and to cap campaign "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

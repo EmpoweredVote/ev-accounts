@@ -484,6 +484,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c2981226046a8d0e7830fb8b227fadb34367a16940e69c465673eb172ad04657",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26207",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-201-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2025-03-05: yea (tally 32–38).",
+      "subjects": [
+        "to bar candidates' campaigns in South Dakota from taking gifts or loans from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

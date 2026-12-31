@@ -1392,6 +1392,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9bcc4cf4b73a6ee40910655ce5feaba75a3310fc5a0be2f84013d933d9439aa2",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb601",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-601-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 601 (2023): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3407d8efb19f21be8ef032f8cd7c8e929a03a71f1665443f7ebe506fb51a66d7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab663",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-663-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 663 (2023): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e474ab35b75722ce15b35ad8724fa5a535a8102332a563e449b166fa7bcfebb4",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab733",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-733-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 733 (2023): Campaign contribution limits.",
+      "subjects": [
+        "to lower limits on gifts to candidates, for example from $20,000 to $10,000 from one person to a candidate for governor, to set the first li"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

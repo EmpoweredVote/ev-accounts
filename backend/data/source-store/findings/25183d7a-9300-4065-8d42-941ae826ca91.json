@@ -1082,6 +1082,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f1bb717a4fce772f1c486d88f322b2b3d0327f1cf47a59a86a480a977d4a31d0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, House passage, 2025-05-14: yea (tally 118–21).",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7cdeffa4145ec3f3999f20a83a16d9ece21ad226a6e079daf9676ccfad97464e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB3305",
+      "date": "2017-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3305-2017",
+      "act": "yea",
+      "motion": "Amended RV#972",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, Amended RV#972, 2017-05-06: yea (tally 91–48).",
+      "subjects": [
+        "that would limit gifts to the governor's campaign from people the governor appoints to $2,500 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

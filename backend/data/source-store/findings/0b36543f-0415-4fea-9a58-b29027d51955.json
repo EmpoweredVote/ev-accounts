@@ -130,6 +130,31 @@
         "fetched_at": "2026-12-28T05:02:30.098Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "47e7e08c3f1bf340f905171e7730cf9c4f8fd48881396c001b69161879cdf5b7",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-SB-0661",
+      "date": "2013-12-11",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-661-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 488",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 488, 2013-12-11: yea (tally 56–52).",
+      "subjects": [
+        "that, among other changes, doubled the limits on gifts to candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

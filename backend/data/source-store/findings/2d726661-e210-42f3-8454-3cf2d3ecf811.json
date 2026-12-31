@@ -2076,6 +2076,75 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "742a9a2c9575f59743e49f52cf84ee629e752e994304b731fe5787b7159e6aca",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB71",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-71-2022",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 71 (2022): Campaign finance; prohibited contributions to candidates, Phase I Utility and Phase II Utility.",
+      "subjects": [
+        "to bar certain electric utilities (named Phase I and Phase II utilities in state law), their parent companies and the PACs they set up from "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "303a666ccb56378f5b9bbbda28a896d07da2f076c469867f2c0ba302b360b240",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB111",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-111-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 111 (2020): Campaign finance; prohibited contributions to candidates.",
+      "subjects": [
+        "to bar public service corporations (utilities, such as power companies) and the PACs they run from giving to candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ac1e35652c6df710bf05938a93ab0c4fba801a0dc9ca8e1f6aba80f96732a844",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB688",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-688-2026",
+      "act": "yea",
+      "motion": "Read third time and passed Senate (21-Y 19-N 0-A)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (21-Y 19-N 0-A), 2026-02-17: yea (tally 21–19).",
+      "subjects": [
+        "to limit gifts to any candidate or political committee to $2,500 a year, to bar companies and other groups from giving, and to cap campaign "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1181,6 +1181,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7999c97a6ab1220cf08cd29b30dc57388fac333da5cc28e88dc502213ee602da",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3305&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3305-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3305 (2019): Candidate contributions",
+      "subjects": [
+        "to bar people who sit on or seek a seat on a board filled by the legislature, their close family and their businesses from giving to state l"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "827f2729bb3833c608c52eb57db515f99854d45ab8f4eb8d6409b9a95a7d3b71",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3005&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3005-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3005 (2011): Contributions",
+      "subjects": [
+        "to bar people who sit on or seek a seat on a board filled by the legislature, their close family and their businesses from giving to state l"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

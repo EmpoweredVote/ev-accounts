@@ -1106,6 +1106,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b2ac1530f84cac992dab5e31c0d1b448a072ec4ac91e1cc3fe3530936ffba8a0",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2024-HB-5520",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5520-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 5520 (2024): Campaign finance: contributions and expenditures; contributions to political action committees by utility companies; prohibit. Amends 1976 PA 388 (MCL 169.201 -",
+      "subjects": [
+        "to bar committees and nonprofits set up by the employees of electric and gas utilities, or by their families, from giving to candidates, par"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4981bf2aa0a429a79cee9a1ea224141b3999a79b083f88bbbbe15594da643b6",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2024-HB-5521",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5521-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 5521 (2024): Public utilities: other; use of revenues as donation to a 501(c)(4) that engages in campaign or lobbying activities; prohibit. Amends 1939 PA 3 (MCL 460.1 - 460",
+      "subjects": [
+        "to bar electric and gas utilities from giving to candidates, parties, political committees and nonprofits tied to state officials"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fcaffc58f1e9c9caadce93119c7d38f760f3938c0ca4740c305c2cd189f8ec28",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4271",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4271-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4271 (2025): Campaign finance: committees; independent committees by certain candidates considered 1 committee for certain purposes; provide for. Amends 1976 PA 388 (MCL 169",
+      "subjects": [
+        "to count all political committees that one state lawmaker or candidate for the legislature controls as a single committee, so that together "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
