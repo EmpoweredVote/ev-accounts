@@ -1,6 +1,27 @@
 {
   "politician_id": "1e8ea8a4-61d5-44f7-84b9-3aa6633a16e6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "274885552b39f8442e28c18b14279c84f1f2f60d414e6f07b271edde0fa83586",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20261108145517/https://www.jasmineforok.com/policies",
+      "date": "2026-11-08",
+      "date_precision": "day",
+      "passage": "Establish Medicare for All to guarantee universal healthcare coverage for every American",
+      "note": "Own campaign site, page on policies, archive copy of November 2026",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

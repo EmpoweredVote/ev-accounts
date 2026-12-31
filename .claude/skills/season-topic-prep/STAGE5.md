@@ -348,6 +348,10 @@ opened, the reader said "no answer", and only the surname found it. Read each hi
 🔴 **A script that cuts passages near a person's name takes the first name from `scripts/stage5/first_names.py`** (campaign finance step 37,
 2026-12-31). The copied `near.py` compared three letters, so a page that prints "Tom" was dropped for a Thomas and "Michael" for a Mike, and
 nothing said so: 340 pages, and 81 people who had seemed to have no page. A known person whose questionnaire was on file showed it.
+🔴 **A cutter that asks for the surname within a few hundred characters drops the second half of a long answer** (campaign finance step 42,
+2026-12-31). On a page where several candidates answer, the name stands once, above the answer. A supervisor's wish to modernize gift limits came
+after 420 characters and was dropped, while the page counted as read. Let a passage that goes straight on from one with the name through (twice at
+most), mark it "goes on, check the speaker", and test it with a long answer. In the units read before, 469 of 6,145 people had such pieces unread.
 🔴 **An early look at a search must not leave a file that the final run takes as its base** (campaign finance step 38, 2026-12-31). The copied
 `saved_sites.py` kept the first list of own sites it saw. It was run once with 40% of the searches done, so 27 own sites that only the later
 searches brought were never opened, and nothing said so. After the crawl, compare: every host of `sites.py` is in `own-links.json` or on the drop list.
@@ -357,6 +361,14 @@ had a passage, among them a bill to bar gifts from contractors and words against
 so of 97 people with an answer from a reader 13 were namesakes (another state, another decade) and 6 were given another speaker's words from the same
 document (a party questionnaire, a printed voter guide, a journal, a colleague's biography). Open the page of every answer before it counts: state,
 year, and whose block it is. If the real speaker is on the roster, the words go to them. A reporter's telling stays a lead, also when all readers agree.
+
+🔴 **Sort own-words passages by voice before the readers, not after the write** (school vouchers step 35, 2026-12-31). 14 of 84 people were placed on a
+reporter's or host's sentence ("X opposes vouchers") and had to be taken out of the draft again; the readers, the word-for-word check and the text check all
+passed them. For each passage ask: does it stand in quotation marks on the page, or on the person's own site, post or written answer? If neither, it is a lead.
+Four more traps of the same reading: a newsletter can carry a guest's article; a joint ticket's answer can be the running mate's; read to the end of
+the statement ("I'm not against helping a family that wants another option" stood below the quotation); and words against a "universal" or wider program
+show only that, not that nobody should get help.
+**Save many pages with one `npm run page -- save --urls <file>`**: one command per page waits behind every other topic's saves (113 pages: one minute in batches).
 🔴 **A page that tells of an act and names no bill: look for the bill before the lead is put aside** (campaign finance step 41, 2026-12-31). A newspaper said
 that a Massachusetts senator had backed a ban on gifts from lobbyists. The state's site had the bill (S 1482 of 2013); our list, made from titles, lacked it,
 because the title speaks of "pay-to-play". It changed three sponsors. `cited_bills.py` cannot find such a bill: the page gives no number.
@@ -1931,6 +1943,14 @@ cannot confirm (`below-threshold`), in this order:
    🔴 First ask whether another topic already opened it with the runner: `npm run page -- save --url "<address>" --topic <key> --people <ids>`.
    `ON FILE` = read that copy and do not ask the runner. (2026-12-27: Chris was asked for two iVoterGuide pages that voting-rights
    had opened with him that morning.) A finding read on such a copy has the method `hand-saved`, never `curl`.
+   - 🔴 **Save the page's whole text, folded parts included.** The visible text of a page misses what sits behind a heading
+     that opens on a click. On healthcare (2026-12-31) four of about 60 opened pages looked like "headings only", and the saved `.html`
+     held the person's words on the question; one of the four placed the person. Before you write "nothing on this page", search
+     the `.html` too, scripts and escaped text included.
+   - 🔴 **A Ballotpedia copy of a campaign site is a lead, never a source** (ruling "Ballotpedia is cited only for a Candidate
+     Connection survey answer"). Its footnote names the original page: read that page, or its archive.org copy, before the readers
+     start. On healthcare the copy and the original differed: the copy gave the older words, and the newest archive copy placed the
+     person on another rung. A site that bars us stays closed in the archive too: open it with the runner.
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
    says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
    never get round one, and never loop over the list by script.
