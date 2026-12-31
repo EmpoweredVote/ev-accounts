@@ -1,6 +1,27 @@
 {
   "politician_id": "ff302220-502e-43c8-8cde-be9198eab460",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1ea7661e81ecd65ceb3b2ac872f786ac4518f6d4179767022b3283e3006b8027",
+      "kind": "own-words",
+      "url": "https://oregoncapitalchronicle.com/voter-guides/contests/2026-general-oregon-hd21/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "access to health care should be a right in Oregon, not something reserved only for people who can afford it.",
+      "note": "Own written answer to a voter guide. The question was about the cost of Medicaid in the state. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 34",
+        "fetched_at": "2026-12-31T23:17:51Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

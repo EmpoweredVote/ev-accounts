@@ -1,6 +1,27 @@
 {
   "politician_id": "fd0658be-1bba-4aad-ae68-fa8fdb62053b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "45258cde1395dbb5b0869bc8122a0b23208b3ccb767276b55c8b1dcc9125e713",
+      "kind": "own-words",
+      "url": "https://tuesdayforumcharlotte.org/2020/09/30/for-human-rights-for-all",
+      "date": "2020-09-30",
+      "date_precision": "day",
+      "passage": "I am voting for our future; for clean air and water; for health care, including pre-existing conditions; for human rights for all.",
+      "note": "Own short article, \"I am voting because\"",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 34",
+        "fetched_at": "2026-12-31T23:17:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

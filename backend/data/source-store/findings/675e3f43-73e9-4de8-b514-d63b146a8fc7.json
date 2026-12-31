@@ -1,6 +1,27 @@
 {
   "politician_id": "675e3f43-73e9-4de8-b514-d63b146a8fc7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "df8e98c599b3ab71ab06f9aa4f1fe592ba00571e6a875b7b89106ab6c6f3fa31",
+      "kind": "own-words",
+      "url": "https://dionnefoster.com/sarasrecord/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Sara refused to support a resolution in support of the Whole Washington State Universal Healthcare Initiative , which would ensure access to affordable healthcare for all Seattle residents.",
+      "note": "Own campaign site, page on the record of the opponent",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 34",
+        "fetched_at": "2026-12-31T23:17:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

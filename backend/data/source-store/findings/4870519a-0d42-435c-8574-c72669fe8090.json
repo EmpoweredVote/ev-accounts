@@ -1,6 +1,27 @@
 {
   "politician_id": "4870519a-0d42-435c-8574-c72669fe8090",
-  "findings": [],
+  "findings": [
+    {
+      "id": "eaf36d712ecef6cd5978dc12e1004db4bd98456c55abedf1764015cded286c89",
+      "kind": "own-words",
+      "url": "https://patch.com/massachusetts/waltham/election-2011-state-rep-candidate-q-a-with-sean-durkee",
+      "date": "2011",
+      "date_precision": "year",
+      "passage": "“I agree with the single payer health care system,”",
+      "note": "Own words in an interview. Question: \"What steps would Durkee take to control health care costs?\". Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 34",
+        "fetched_at": "2026-12-31T23:17:51Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
