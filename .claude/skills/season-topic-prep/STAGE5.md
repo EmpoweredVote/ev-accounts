@@ -357,6 +357,9 @@ had a passage, among them a bill to bar gifts from contractors and words against
 so of 97 people with an answer from a reader 13 were namesakes (another state, another decade) and 6 were given another speaker's words from the same
 document (a party questionnaire, a printed voter guide, a journal, a colleague's biography). Open the page of every answer before it counts: state,
 year, and whose block it is. If the real speaker is on the roster, the words go to them. A reporter's telling stays a lead, also when all readers agree.
+🔴 **A page that tells of an act and names no bill: look for the bill before the lead is put aside** (campaign finance step 41, 2026-12-31). A newspaper said
+that a Massachusetts senator had backed a ban on gifts from lobbyists. The state's site had the bill (S 1482 of 2013); our list, made from titles, lacked it,
+because the title speaks of "pay-to-play". It changed three sponsors. `cited_bills.py` cannot find such a bill: the page gives no number.
 🔴 **An Open States vote labelled "Committee or not placed" is a floor vote when the tally is the size of the chamber** (same step): that
 label stands on every Colorado, Nevada, Maine and Maryland floor vote. And compare bill numbers without the session prefix and
 zeros: Colorado `SB21-242` is `SB242` in one source, Tennessee `HB0978` is `HB978`.
