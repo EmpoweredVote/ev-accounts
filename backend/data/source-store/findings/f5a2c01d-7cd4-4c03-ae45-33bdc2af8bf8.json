@@ -653,6 +653,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9b75f41b229d60f3913f1edd305c92832c565cc95404c91b6bd73cf08870297f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1188&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1188-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1188 (2023): RELATING TO CAMPAIGN CONTRIBUTIONS.",
+      "subjects": [
+        "to widen the ban on gifts from companies with state or county contracts, so that it also covers subcontractors, bidders, groups that apply f"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

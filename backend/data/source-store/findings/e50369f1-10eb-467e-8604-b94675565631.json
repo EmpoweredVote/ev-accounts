@@ -3808,6 +3808,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "cfcffa27c92e92e4a7e1aae63c28b5fef68fb55f02872a759324d825c5b62c2f",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB1040&ga=114",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1040-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1040 (2025): Campaigns and Campaign Finance - As introduced, prohibits out-of-state political campaign committees from making contributions to influence a state or local pri",
+      "subjects": [
+        "to bar political committees based outside Tennessee from giving to candidates in the primary elections of the party that controls the legisl"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "502319b422581b5784b72624bf37000f5d3b5917bfa03bc2784d87d2aa2eb2df",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB0100&GA=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-100-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 100 (2023): Campaigns and Campaign Finance - As introduced, prohibits a candidate or political campaign committee from accepting contributions that exceed 30 percent of the",
+      "subjects": [
+        "to limit gifts from people who live outside Tennessee to 30 percent of all the money a campaign takes in"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

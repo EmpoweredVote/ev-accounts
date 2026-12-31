@@ -755,6 +755,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f6eeb4470ff3d98bd1e71350d7b559468c2ac1e62643387c10722fc498a72dd0",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb279",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-279-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 279 (2023): In primary and election expenses, further providing for definitions and providing for limitations on campaign contributions.",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, at the same amounts as the federal limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

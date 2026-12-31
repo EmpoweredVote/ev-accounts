@@ -311,6 +311,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c15bc892594f82e1c8aea8c85be168caf7adf861c2a307d6137880228898b960",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=HB192",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-192-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 192 (2020): An Act removing certain limitations on campaign contributions made by nonresidents.",
+      "subjects": [
+        "to let people who live outside Alaska give to candidates without the special limits on gifts from nonresidents"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

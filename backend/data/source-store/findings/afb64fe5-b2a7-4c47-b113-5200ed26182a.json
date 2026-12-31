@@ -752,6 +752,50 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "77866ceeb0f29fe0142507affb88874b3e431011eac5ae8a7ec6df4a8d206fc3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H367",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-367-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 367 (2017): An Act relative to campaign finance reform",
+      "subjects": [
+        "to cut the limit on what one person may give to the committees of one political party from $5,000 to $1,000 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49b339380a9e9545d19ec3f14305555bb162f6e033710c69e5648b6f24ea1872",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H3127",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3127-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3127 (2015): For a U.S. Constitutional Amendment and Amendments Convention",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment, or else call a convention to propose one, saying that constitutional rights belong"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

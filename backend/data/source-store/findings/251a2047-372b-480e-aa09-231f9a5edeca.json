@@ -2176,6 +2176,28 @@
         "fetched_at": "2026-12-30T08:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2c75ab72afb2780b86c8b3dd7fdf94b1ca5611941e68f71a851f80844fa4e2b3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1378?ys=2026RS",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1378-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1378 (2026): Corporations and Associations - Limitations on Election and Ballot Issue Activities (Maryland Corporate Power Reset Act)",
+      "subjects": [
+        "to take away the power of corporations and other organizations set up under state law to spend money on elections or ballot questions, which"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

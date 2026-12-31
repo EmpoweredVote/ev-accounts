@@ -918,6 +918,50 @@
         "fetched_at": "2026-12-30T08:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7f2fb949703536c1d76ab698216b161970c23cac382e3d8a17d97df9ad50a6b7",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2130&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2130-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2130 (2026): RELATING TO THE POWERS OF ARTIFICIAL PERSONS.",
+      "subjects": [
+        "to take away the power of corporations and other organizations set up under state law to spend money on elections or ballot questions, which"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9ea06577d240ae134e33cde3ca903533a7512725180466417ccfce6a3ab4e7bb",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=662&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-662-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 662 (2025): RELATING TO CAMPAIGN FINANCE.",
+      "subjects": [
+        "to put gifts from a candidate's close family under the same limits as gifts from other people, instead of a separate limit of $50,000, and t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

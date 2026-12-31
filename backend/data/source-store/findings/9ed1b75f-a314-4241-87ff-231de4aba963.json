@@ -1448,6 +1448,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "77866ceeb0f29fe0142507affb88874b3e431011eac5ae8a7ec6df4a8d206fc3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H367",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-367-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 367 (2017): An Act relative to campaign finance reform",
+      "subjects": [
+        "to cut the limit on what one person may give to the committees of one political party from $5,000 to $1,000 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "60b39dea06a09d08d67353d5fdd88c3b6baba9c1cd84957588e880dc61a2121f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H3768",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3768-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3768 (2023): Resolutions for an application to Congress for an amendment overturning Citizens United",
+      "subjects": [
+        "that urges Congress to propose a constitutional amendment letting Congress and the states limit the money given and spent in campaigns, and "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

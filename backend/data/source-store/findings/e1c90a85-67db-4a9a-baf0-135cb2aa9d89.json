@@ -2242,6 +2242,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "34cbe9c8a0f2da257ad2b57bd22c40e921d2d13ed8c8d169d78cbe1bb1bb8aca",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H1229",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-1229-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 1229 (2026): Strip Corporations of Political Spending",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution, if voters approve, to take away the power of corporations and "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

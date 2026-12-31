@@ -1673,6 +1673,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e31063ef4606eae5b3d320651eb0f0ba8320ec9b17b53361491a85ba7bdc7629",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/4759",
+      "date": "2006-04-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4759-2006",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4759 (2006): Citizen Legislature and Political Freedom Act",
+      "subjects": [
+        "to end the limits on giving to federal campaigns, and to let companies and unions give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

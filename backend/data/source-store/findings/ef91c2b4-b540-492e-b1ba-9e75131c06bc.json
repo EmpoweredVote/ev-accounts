@@ -1413,6 +1413,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e32b3449f31dca9de01c3f9b397318b86fc9b124ad96d7e65242051f1d74cb16",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2015/hr378",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-378-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 378 (2015): A Concurrent Resolution petitioning the Congress of the United States to call a convention to amend the Constitution of the United States on the subject of elec",
+      "subjects": [
+        "that asks Congress to call a convention to propose a constitutional amendment letting Congress and the states limit the money given and spen"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
