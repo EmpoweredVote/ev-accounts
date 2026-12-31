@@ -83,6 +83,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   **Local officials: before anyone is called "nothing found", hold every member of a council or board that voted on the
   question.** The search finds one member's words; the vote belongs to all of them. Fossil-fuels step 23 (2026-12-27):
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
+  🔴 A council record nobody could open yet holds the whole council too, not only the people whose old source it is. On same-sex-marriage
+  (2026-12-31) two closed Los Angeles files held four members; opened with the runner, they showed Yes votes of four colleagues who stood as "nothing found".
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
   **When one member sponsored a council resolution, open its official page: every co-sponsor counts too (LR5).** A search per person
   misses most of them. Healthcare step 29 (2026-12-30): one resolution in one city placed 8 sitting members, 7 of them missed by our searches.
@@ -1916,6 +1918,7 @@ cannot confirm (`below-threshold`), in this order:
      `unread-pages.tsv.on-file.tsv`, with the place of our copy: read those copies. On 2026-12-28 three guide pages opened with the runner for other
      topics stood at the top of a new list, and two results had waited for them.
    - **Before you list a council's old roll call, check who sat then.** A 2017 county resolution was on the list for ten commissioners; none of them was in office in 2017.
+     The same for a legislature: 178 people waited for Maine's roll calls of 2009, and three of them sat in that year (same-sex-marriage, 2026-12-31).
    - **Look also at the unread pages of people who fit no answer.** Their pages come after those of people without any result, but on fossil fuels
      a senator's and a governor's own words on drilling stood among them.
    - 🔴 **When a closed bill, vote or sponsor list opens, check EVERYONE it names, not only the people who waited for it.** On homelessness (2026-12-28)
@@ -1992,6 +1995,14 @@ cannot confirm (`below-threshold`), in this order:
      pages to the store after: `npm run page -- save --manifest <folder>/manifest.tsv`.
    - 🔴 **A page that looks empty may still be loading.** Some sites answer 202 at first and show their text seconds later. Wait and
      read the page again before you write `closed` or `nothing` (`page_window.cjs open` waits up to 20 seconds more).
+   - 🔴 **One page of a site, then look, then the next. Never queue addresses.** `page_window.cjs open` puts a human check, a block page or a
+     short error page in `<out>/refused/`, leaves it out of the manifest and ends with code 3: a script that opens a list must end there. On
+     2026-12-31 three requests had gone to vpap.org before anybody saw its check. The runner answers it in the window; then open the same
+     address again, a few seconds apart. Say which tab waits, and bring that tab to the front.
+   - **Judge a page by its words, not by its status or address.** One site answered 403 and showed the whole article. A candidate's old address
+     answered 200 and was a gambling site: never cite or save such a page, and look for the archive.org copy of the campaign year.
+   - **Council files hide the votes in a folded part.** On lms.lacity.gov the names stand only in the `.html`; the linked "Council Action" PDF
+     prints the same vote, and the resolution PDF prints what was decided. Save all three, and count the names against the printed total.
    - **Try an address you guessed last.** Open the listed address and the links on that page first. On fossil-fuels (2026-12-27) a
      guessed vote sheet address gave "access denied", and the bill's own page linked the right one.
    - 🔴 **Put council and county sites that refused our tools on the list, and do not tell the runner to skip them.** "A local vote alone
@@ -2150,6 +2161,10 @@ From `backend/` of a copy that holds the newest `origin/master`. Each part must 
 
 **3. The files leave the Mac** (SOURCE-STORE.md "Working files of a closed topic": read it first, above all what is left out).
 Only when no session uses the topic's folder and no other topic is reading it.
+- 🔴 **Storing may start at once; deleting waits until 24 hours after the last page was saved.** `save` only adds copies, and a second `save` stores only
+  what is new, so run it the same day. Every page saved later starts the 24 hours again: first finish the list to open with the runner (section 9).
+- 🔴 While it waits, mark the step `[h]` in the topic's NEXT file, with the hour from which it may run. The step runner does not read dates: left at `[ ]`, it
+  used up all three of its sessions on the step within ten minutes and gave it up (same-sex-marriage, 2026-12-31).
 - `npm run page -- verify`, then `npm run page -- tidy --go`: page originals older than 24 hours go, their texts stay. This needs no yes: each was proven in the store.
 - Write the topic's two lists in `TOPICS` of `research_copies.py`, with its test. LegiScan and Open States files are never stored and never deleted.
 - `python3 scripts/legiscan/research_copies.py save <topic folder>`: packs, stores, reads back.
