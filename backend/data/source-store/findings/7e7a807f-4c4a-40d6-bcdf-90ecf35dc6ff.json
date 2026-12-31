@@ -2064,6 +2064,31 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "2d56dc4cb9c7690982a87c105be67f443f1655bb73fb0402e1864bb92a4d23e0",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1363591",
+      "date": "2024-04-08",
+      "date_precision": "day",
+      "instrument_id": "LA-HB-745-2024",
+      "act": "yea",
+      "motion": "FINAL PASSAGE (#322)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "LA House, FINAL PASSAGE (#322), 2024-04-08: yea (tally 72–32).",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, opened in steps to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

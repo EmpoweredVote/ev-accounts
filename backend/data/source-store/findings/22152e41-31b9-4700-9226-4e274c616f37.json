@@ -2067,6 +2067,28 @@
         "fetched_at": "2026-12-30T02:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ce28152e057e73d559a8f6ac2d64690c120adb45133406ef0dae5fa43f2becdb",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB292",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-292-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 292 (2023): Education expenses: Education Savings Account Act of 2024.",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, with no income limit after the first four years"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

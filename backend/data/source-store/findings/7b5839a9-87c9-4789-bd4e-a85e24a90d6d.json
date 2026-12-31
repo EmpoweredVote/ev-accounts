@@ -1650,6 +1650,50 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4b1b9be3d577028fd54c308098e521e2bf2b46a2b107194a9a39da0ac710cc88",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=3010&Year=2017&Initiative=false",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-3010-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 3010 (2018): Creating and funding a school choice scholarship program for foster students.",
+      "subjects": [
+        "create scholarships for private school or a public school in another district, for children in foster care and their brothers and sisters"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b0a6030e82f928e9902538022586be3c3680ce598cc44c2a2d0166055f2400fb",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1969&Year=2019&Initiative=false",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1969-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1969 (2019): Creating and funding a school choice scholarship program for foster students.",
+      "subjects": [
+        "create scholarships for private school or a public school in another district, for children in foster care and their brothers and sisters"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

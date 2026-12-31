@@ -862,6 +862,72 @@
         "fetched_at": "2026-12-30T22:58:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6f6a6d09a1a57aaf563a25a39fb002a99463cf7c9baab828c6e795068c2c3681",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB668",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-668-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 668 (2019): Relating to education savings accounts; declaring an emergency.",
+      "subjects": [
+        "create accounts with public money for private school tuition and other school costs, open to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "291b289ab598bc4b3cd8bb5fe96954fa2adc55166f77f35c91345e0f64a7a7c2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB953",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-953-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 953 (2019): Relating to funding for educational options; declaring an emergency.",
+      "subjects": [
+        "create state-funded scholarships for private school tuition and other school costs, for public school students who qualify for free or reduc"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c69c88d72fc565d26664afd8fd478c835d8c96cf83d32f30d1b45d7c1850cae",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/SB516",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-516-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 516 (2021): Relating to school vouchers for students from low-performing schools; declaring an emergency.",
+      "subjects": [
+        "create vouchers for private school tuition and other school costs, for students from the state's lowest-performing public schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

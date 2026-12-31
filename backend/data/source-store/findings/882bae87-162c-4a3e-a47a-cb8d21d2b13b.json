@@ -1347,6 +1347,100 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d1ac8106c18d738af64c48e062afd24073404fc5f2be62d4aa551de2e65d299b",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2021-HB-5404",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5404-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 5404 (2021): Education: other; student opportunity scholarship accounts; create. Creates new act.",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cfc0b65dca8f9c317eab9608944b35bec65e10631d141424eaf51b2e43fb6b1c",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-10-19-085.htm",
+      "date": "2021-10-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5404-2021",
+      "act": "yea",
+      "motion": "Third Reading: Given Immediate Effect Roll Call # 477",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MI House, Third Reading: Given Immediate Effect Roll Call # 477, 2021-10-19: yea (tally 55–48).",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a86955d4c527d6a0ab14e5aeb66784845126de26d0da67c84b9097ba4c80d7a4",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-10-27-089.htm",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-687-2021",
+      "act": "yea",
+      "motion": "Third Reading: Given Immediate Effect Roll Call # 504",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MI House, Third Reading: Given Immediate Effect Roll Call # 504, 2021-10-27: yea (tally 55–49).",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9bcd5bf43324953f3f50ad0527125d1522ad1fdd8994d6ed65f5ee8dc90132bb",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0020",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HR-20-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 20 (2023): A resolution to declare January 22-28, 2023, as School Choice Week in the state of Michigan.",
+      "subjects": [
+        "declare a week in January 2023 School Choice Week in Michigan"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

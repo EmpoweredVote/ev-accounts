@@ -1255,6 +1255,72 @@
         "fetched_at": "2026-12-30T22:58:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "671841c7b75a6d1614d69cedf2fa8ebad9cecb0fc4ded17011feda0da8ef814b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2711",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2711-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2711 (2021): Relating to school vouchers; declaring an emergency.",
+      "subjects": [
+        "create a voucher program that pays for private school tuition and other school costs, open to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b942c3faf5ef78bfa593bbc571a95d36985254620d5f2ae3742ff40ee6d95225",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1100",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1100-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1100 (2025): Relating to education; prescribing an effective date.",
+      "subjects": [
+        "make many changes to school law, one of them a state tax credit for parents of children in private school or taught at home, with no income "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f051449460b91aa0e9aef14e1677034dcf7240bd0e06cb48dcdaaa8cd7f4cddf",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SJR24",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SJR-24-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SJR 24 (2025): Proposing an amendment to the Oregon Constitution relating to educational choice.",
+      "subjects": [
+        "change the state constitution to give every parent who chooses private school or homeschooling the right to state money for it"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

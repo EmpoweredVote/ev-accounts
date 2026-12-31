@@ -290,6 +290,28 @@
         "fetched_at": "2026-12-28T13:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ff4e4691626cf178d11a9ce7ce1e6c5961ceeeae4809c862b63702072d0a7704",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H3257.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3257-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3257 (2025): An Act to give tax relief to parents with children in private schools",
+      "subjects": [
+        "give homeowners who pay private school tuition for their children a property tax break, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

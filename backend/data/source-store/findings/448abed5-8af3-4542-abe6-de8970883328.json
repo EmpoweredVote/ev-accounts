@@ -1284,6 +1284,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c4d8c54b8fd64f2709c75c4917df901350bc9830c9a17c0563aba7ca72dcfb38",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0320",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-320-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 320 (2025): Education: other; student opportunity scholarship accounts; create. Creates new act.   TIE BAR WITH: SB 321'25",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

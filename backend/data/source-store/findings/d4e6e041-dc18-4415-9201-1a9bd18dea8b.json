@@ -2339,6 +2339,72 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "4b1b9be3d577028fd54c308098e521e2bf2b46a2b107194a9a39da0ac710cc88",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=3010&Year=2017&Initiative=false",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-3010-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 3010 (2018): Creating and funding a school choice scholarship program for foster students.",
+      "subjects": [
+        "create scholarships for private school or a public school in another district, for children in foster care and their brothers and sisters"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58b3002d44279c7b403e4bc35a43c01746cad0549bd696145bd35be032acf8ec",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2933&Year=2019&Initiative=false",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-2933-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2933 (2020): Creating the education choice scholarship program.",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, open to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25dce3b0086a6063ee9b81dc6f337a746f0789693629a3b7160cbb6cb0a5760e",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1615&Year=2023&Initiative=false",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1615-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1615 (2023): Creating the students first program which establishes education savings accounts for students in need of support.",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, open to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
