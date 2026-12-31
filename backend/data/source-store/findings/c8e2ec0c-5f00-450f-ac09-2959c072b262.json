@@ -1,6 +1,27 @@
 {
   "politician_id": "c8e2ec0c-5f00-450f-ac09-2959c072b262",
-  "findings": [],
+  "findings": [
+    {
+      "id": "68b975b7a826aa42b863b1f3dfa08c3c374608934283532110450032df804228",
+      "kind": "own-words",
+      "url": "https://aldrete4az.org/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I am committed to working across the aisle to ensure all Arizonans can access affordable, quality healthcare.",
+      "note": "Own campaign site. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

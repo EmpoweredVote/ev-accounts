@@ -1,6 +1,27 @@
 {
   "politician_id": "237ac7cd-7835-4fb4-a69a-cd6524e40fdc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2d13f2e055bf84b4e511371b7ca48d3c0f28dd2db71bde3d11632046fd05902c",
+      "kind": "own-words",
+      "url": "https://washingtonreporter.news/interview-labor-secretary-keith-sonderling-on-why-trump-is-the-greatest-president-for-american-workers-including-union-workers-in-history/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "a new category of health care benefits related to fertility benefits",
+      "note": "Own words in an interview about a proposed rule of the Department of Labor. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
