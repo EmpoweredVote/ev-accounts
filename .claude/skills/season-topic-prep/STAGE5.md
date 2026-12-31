@@ -596,6 +596,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   replaced it with an appeal process (2026-12-28).
 - **A South Dakota signature has two days** (campaign-finance, 2026-12-30). The dataset gives the day the Senate read the governor's letter. The governor signed on
   `ActionDate2` of `sdlegislature.gov/api/Bills/ActionLog/<bill id>`; save that page for the `signed` record, the verifier reads it.
+- **A bill page can list the authors of both chambers** (campaign-finance, 2026-12-30). A Minnesota page prints "Authors (5) ..." and then
+  "House Authors (25) ...". The Open States copy tied a surname in the House list to a senator, and a search for the surname on the page
+  found it. Look for a signature only in the list of the person's own chamber.
 - 🔴 **A bill that only limits a program is not support for it** (school-vouchers, 2026-12-30). Blind readers gave Wisconsin bills with a cap
   on pupils or lower payments the answer of the program itself, and 11 opponents landed beside its supporters. Such a bill is no rung.
   Before placing, list everyone who sponsored both a limiting bill and a repeal bill.
