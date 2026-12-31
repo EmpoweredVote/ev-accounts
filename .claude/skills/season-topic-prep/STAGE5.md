@@ -429,6 +429,12 @@ before you cite it:
   Three causes: the person's own answer said only "this program", with no word of the filter; a passage ended in the middle of a quotation;
   a page about the person held sentences without a filter word. Keep weaker passages of a page that gave a strong one, cut wide, and read a page that
   names the person at its top whole. After a repair draw NEW known people at random: the first ones are used up. Read each miss: four of 15 random quotations were about something else.
+- 🔴 **After the crawl, read every saved page ABOUT THE SUBJECT for every person of the list, not only the pages opened for them**
+  (school vouchers step 29, 2026-12-31: 4 of 6 known quotations before, 6 of 6 after). Take each place where a person speaks (surname beside
+  "said", "wrote", "told"), with or without a filter word, when the page prints the full name and the state. Two kinds of loss: a page saved after
+  the last scan of the saved pages, and a sentence with words the filter does not know ("these privately-owned schools").
+- 🔴 **Draw the control quotations with a word of the subject INSIDE them, and read each before the search is opened.** A subject word somewhere near
+  the quotation drew 14 of 15 about other subjects, so that control could only fail. Add a second set without such a word, from pages about the subject, chosen by eye.
 - **Look for letters to the governor on the newest decision, not only for old bills.** In the same step 15 web searches found two letters
   of November and December 2026 with 74 officials on our list; 73 of them had no answer yet, 21 of them local officials.
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
@@ -617,6 +623,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   sponsor it.
   Run `python3 -I scripts/stage5/other_bill_votes.py --store data/source-store --topic <key>` too: it lists votes filed under a bill
   whose motion names another one (Missouri's HB 10 of 2023 under HB 464). Such a vote counts for nobody until the state's own history shows it.
+  🔴 **A vote can belong to a namesake in the other chamber, or to a version of the bill without the topic.** Before the texts are written, run
+  `python3 -I scripts/stage5/two_chambers.py --findings <findings> --days 900` and read every pair it lists: a state senator held the No of a
+  House member with the same surname (Open States had linked it), and only a text reader saw it (same-sex-marriage step 17, 2026-12-31). The same
+  readers found 28 people described by an enrolled text when they had voted on an earlier version that lacked half of it, and one person whose
+  chamber voted on a version that did not touch the topic at all: that person is not explained by that vote.
   Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
