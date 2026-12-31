@@ -179,6 +179,9 @@ a voter guide questionnaire asks about ten topics at once.
   Pages that have the words and name nobody go to `<out>.nobody.tsv`: match them by the name on the page or in the address.
   🔴 `N pages were NEVER READ` in its output: under 400 characters came for them, so no hit there is not "nothing found"
   (`<out>.unread.tsv` names the people; STAGE5.md section 9 says what to do with them).
+  🔴 `store:<sha>` in the `file` column means that the page is in the store only. A script of your own must read it with
+  `saved_pages.text_of(os.path.join(saved_pages.CACHE, name[6:]))`. Opened as a file it fails, and a script that catches the
+  error skips it without a word (2026-12-30: 3,378 of 19,115 files).
 - 🔴 **Save every page with one command**, script or session:
   `npm run page -- save --url "<address>" --topic <key> --people "<ids>"` (`--nobody` when it is about no one; `--urls <file>` for a
   list, one `address<TAB>ids` a line). It asks the robots file, waits between pages of one site, keeps the page on this computer
