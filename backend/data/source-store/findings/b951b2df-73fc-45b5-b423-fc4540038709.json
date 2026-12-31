@@ -1386,6 +1386,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bf95259ee6e75e2234ea465c5ccf778193009ddd78ebbd8c0f91f2295d502b21",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb555",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-555-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 555 (2025): In primary and election expenses, further providing for definitions and providing for limitations on campaign contributions; and imposing duties on the Secretar",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, at the same amounts as the federal limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d5f9de629f78151e81a1563f54c1fbf30eff10f234ecf78b9aefdff774c58f84",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb542",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-542-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 542 (2025): An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code,  in the Secretary of the Commonwealth, further providing fo",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, for example $1,500 for each election from one person to a candidate for the legislat"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

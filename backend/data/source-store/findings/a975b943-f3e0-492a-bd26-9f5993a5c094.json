@@ -2406,6 +2406,51 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cfc2f184ab03d8b14d00b352438a025f247496bea8f408e7489d97b2ff073b55",
+      "kind": "own-words",
+      "url": "https://www.usmayors.org/?p=13532",
+      "date": "2022-11-16",
+      "date_precision": "day",
+      "passage": "Quick passage of this legislation is a critical step to defending the right to marry for all our residents.",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "af63b68b2a87375bb8513565020e9ad04677ab5033d58207a2fc8bdcab94cf43",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "yea",
+      "motion": "AB 571 Mullin Assembly Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, AB 571 Mullin Assembly Third Reading, 2019-05-29: yea (tally 65–13).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

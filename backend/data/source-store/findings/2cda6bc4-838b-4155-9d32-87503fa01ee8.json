@@ -1,6 +1,27 @@
 {
   "politician_id": "2cda6bc4-838b-4155-9d32-87503fa01ee8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d54cafee822d35e4765528f650cedea632ac288da2f2dafd6e76f9bdb18c7dea",
+      "kind": "own-words",
+      "url": "https://qnotescarolinas.com/mecklenburg-lgbt-dems-push-mitchell-for-new-charlotte-mayor/",
+      "date": "2014-04-07",
+      "date_precision": "day",
+      "passage": "I have supported, and will continue to support, same sex benefits for City of Charlotte employees, and work to end discrimination in housing and employment in our city.",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

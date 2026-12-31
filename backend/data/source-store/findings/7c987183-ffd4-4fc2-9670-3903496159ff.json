@@ -2781,6 +2781,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "82332090e49bc49921c2f4ce5ae618341939c3f60a98ad827383ff5155f8ca7b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB0344&GA=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-344-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 344 (2019): Campaigns and Campaign Finance - As introduced, increases certain contribution limits from persons and political campaign committees to candidates for public of",
+      "subjects": [
+        "to raise limits on gifts to candidates, for example to $4,200 for each election from one person to a candidate for statewide office and $2,5"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

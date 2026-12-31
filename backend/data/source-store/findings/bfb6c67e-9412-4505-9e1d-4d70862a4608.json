@@ -891,6 +891,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c8a6f8ef77cb5bbc73f6f1816c508c139b44269fdb93bbc26ad8c3a820202d78",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2900-2999/SB2918IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2918-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 2918 (2026): Insurance Commissioner;  prohibit campaign contributions from entities regulated by.",
+      "subjects": [
+        "to bar the owners and agents of insurance companies from giving to the state's Insurance Commissioner or to candidates for that office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:26Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

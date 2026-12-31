@@ -1226,6 +1226,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "60664e65dcd4cbcbd264845d5eee8b4221109589d2d941c4ffcc2077a43e6c1d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/SB/2600-2699/SB2660IN.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2660-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2660 (2025): Corporate contributions; repeal sections which prohibit and penalize when made for political purposes.",
+      "subjects": [
+        "to end the state law that limits what corporations may give to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:26Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

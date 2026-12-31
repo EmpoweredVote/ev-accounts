@@ -2331,6 +2331,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "bf95242f94ba1e2af93629c5559ae7dfc50509286c28e36cf42e6c5d2b5d4e2a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2489&GA=113",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-2489-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2489 (2024): Campaigns and Campaign Finance - As introduced, prohibits a state or local contractor or grantee from, during the period between the execution of the contract o",
+      "subjects": [
+        "to bar people, companies and other groups with state or local contracts, or with state grants, from giving to campaigns while the contract o"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

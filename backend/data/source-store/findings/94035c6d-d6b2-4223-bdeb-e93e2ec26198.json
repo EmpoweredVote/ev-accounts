@@ -1,6 +1,27 @@
 {
   "politician_id": "94035c6d-d6b2-4223-bdeb-e93e2ec26198",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4380be5340d9db1f38bf4fbe47956c8b90ea4a35a402ab1f56490da9e13df6df",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news/san-francisco-celebrates-pride-weekend-over-200-wedding-ceremonies-city-hall",
+      "date": "2024-06-28",
+      "date_precision": "day",
+      "passage": "The journey towards marriage equality began here in San Francisco with a bold act of defiance that culminated in the Supreme Court declaring marriage a constitutional right",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -753,6 +753,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "392e6128b94460cca36c743f4a969696e6cdd268ebe8848765873e2308d104bd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4371&ssn=0&y=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4371-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 4371 (2020): Resolution memorializing Congress to overturn the United States Supreme Court decision Citizens United v. FEC; requesting that Congress clarify that the rights ",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53bd0c7bb3088ed312b02233ac6a2d8ff915f5ad5d2e1e830f275cd1b519edd0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1082&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1082-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 1082 (2017): Resolution requesting that Congress clarify that the rights protected under the Constitution are the rights of natural persons and not the rights of artificial ",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -371,6 +371,50 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fdc9290b7c7e24854e1289902287fb717b4ba72e80289fba4566679754a58cd0",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H848",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-848-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 848 (2025): An Act relative to campaign finance reform",
+      "subjects": [
+        "to raise limits on gifts to campaigns, for example from $1,000 to $1,500 a year from one person to a candidate and from $5,000 to $15,000 a "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0ec2022298efa60b19c5a356182518e7ee28e68283542f1c0fd658cdc88d52c5",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H1926",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1926-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1926 (2017): For a United States constitutional amendment and amendments convention",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment, or else call a convention to propose one, saying that constitutional rights belong"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

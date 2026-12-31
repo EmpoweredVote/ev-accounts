@@ -1,6 +1,27 @@
 {
   "politician_id": "fbb0d440-8838-4965-ad03-ca6cd7d61ef5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3553912cd1f63742f1c5c487edc0d797c7320e7b1539ab7cafd2f3ae6146cbe9",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/amp/miami/news/in-florida-miami-dade-has-been-ground-zero-for-gay-rights-struggle",
+      "date": "2015-01-05",
+      "date_precision": "day",
+      "passage": "Marriage actually allows over 1,000 protections and benefits to individuals and families, so it's a huge step forward for equality",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

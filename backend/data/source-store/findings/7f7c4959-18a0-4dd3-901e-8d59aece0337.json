@@ -1256,6 +1256,50 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "62741d630bbc06a49ad8b1bf4a78139c8e2b31592c912959cd0f06d4f58414d7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1064&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1064-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1064 (2023): Citizens United; a resolution memorializing Congress to overturn the United States Supreme Court decision Citizens United v. FEC; requesting that Congress clari",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e2caf5fd9a9d9983d65aff0f650b3da34618fe0bedcc3bdca1410d532f5df912",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0868&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-868-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 868 (2021): First Amendment; a resolution memorializing Congress to overturn Citizens United v. FEC decision, clarification required from Congress that rights protected und",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

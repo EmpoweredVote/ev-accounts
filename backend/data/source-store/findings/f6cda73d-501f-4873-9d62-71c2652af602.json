@@ -1684,6 +1684,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ed9dce289aa4ac399a5dc3980dc718206e768506b026397c5fcd8fa31b082c23",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/hr457",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-457-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 457 (2019): A Concurrent Resolution calling for a Free and Fair Elections Amendment to the Constitution of the United States via a Convention of States, pursuant to Article",
+      "subjects": [
+        "that calls for a convention of the states to propose a constitutional amendment letting the states regulate the money given and spent in cam"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "65f12f64d714d6b8a0ecc8bb2906365025ba97b6b9adc2db2343429557c95780",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2017/hr357",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-357-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 357 (2017): A Concurrent Resolution calling for a Free and Fair Elections Amendment to the Constitution of the United States via a Convention of States, pursuant to Article",
+      "subjects": [
+        "that calls for a constitutional amendment to let states place reasonable limits on campaign gifts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

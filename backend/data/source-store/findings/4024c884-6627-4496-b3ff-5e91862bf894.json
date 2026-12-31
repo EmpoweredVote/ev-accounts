@@ -442,6 +442,50 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d86291129d7cff81ec683321fd23ec8168c29ca346a655a7d05caea7826cfc0b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H867",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-867-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 867 (2025): An Act relative to bake sales, farmer’s markets, or community festivals by political party committees",
+      "subjects": [
+        "to stop counting what people pay for food or goods at the small sales of local party committees, such as bake sales, as gifts to the party, "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "971e359e76c2ce7d38a1a5849e9365a8988ac25607930d0cf5d7ee1761c7cbd7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H85",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-85-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 85 (2019): Proposal for a Legislative Amendment to the Constitution to Declare that Corporations are Not People, Money is Not Speech",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution to say that corporations do not have the rights of people and t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

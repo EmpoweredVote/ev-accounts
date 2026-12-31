@@ -278,6 +278,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "172ff5be78d29c4f0616597b5ec1d9ffd8c076f97c7d3943ba546d1f490514f8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H3502",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3502-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3502 (2023): Resolutions for a United States constitutional amendment and a limited amendment proposing convention",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment, or else call a convention to propose one, saying that constitutional rights belong"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

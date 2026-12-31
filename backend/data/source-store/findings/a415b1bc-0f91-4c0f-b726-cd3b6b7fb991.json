@@ -1723,6 +1723,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4807344250fe37ede5d2285cf6aabd3b5469ad6ea490abd8b7ce1004ea8ee97f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=257&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-257-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 257 (2025): RELATING TO CAMPAIGN CONTRIBUTIONS.",
+      "subjects": [
+        "to widen the ban on gifts from companies with state or county contracts, so that it also covers their officers and close family, and groups "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ea2452328ba090efb70bbdacbeb7706e190025716abf9bba83faf9fb9760026",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2214&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2214-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2214 (2024): RELATING TO CAMPAIGN CONTRIBUTIONS.",
+      "subjects": [
+        "to widen the ban on gifts from companies with state or county contracts, so that it also covers their officers and close family, and groups "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

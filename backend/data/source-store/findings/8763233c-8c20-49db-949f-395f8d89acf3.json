@@ -1516,6 +1516,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9c997c1b57ac500fbe7493468fa003817d0488c31948f30e49baefe426a7d4d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb542",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-542-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 542 (2025): An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code,  in the Secretary of the Commonwealth, further providing fo",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, for example $1,500 for each election from one person to a candidate for the legislat"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ced6af2bf9660779fc4709df72ea4d1a98598e85714bcd764465e87dbc35ba6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2021/hb1272",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1272-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1272 (2021): An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code,  in primary and election expenses, further providing for de",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, at the same amounts as the federal limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1078,6 +1078,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7ebe75a48340a98c90d97fbb7e0ca53ebd5cb986ea6db8badb0cab7ea5b1622c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0276&ssn=0&y=2013",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-276-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 276 (2013): Constitutional amendments; a resolution requesting Congress to propose a constitutional amendment and if not, applying to Congress to call a constitutional conv",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment, or else call a convention to propose one, saying that constitutional rights belong"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

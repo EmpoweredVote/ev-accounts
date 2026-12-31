@@ -2435,6 +2435,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "3134feb42226ac6f803f6d601fe2bf14a07bd32bd5d6f3930112b8213451a6f1",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB0388&GA=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-388-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 388 (2023): Campaigns and Campaign Finance - As introduced, prohibits a candidate or political campaign committee from accepting contributions that exceed 30 percent of the",
+      "subjects": [
+        "to limit gifts from people who live outside Tennessee to 30 percent of all the money a campaign takes in"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

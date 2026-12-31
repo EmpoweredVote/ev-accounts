@@ -902,6 +902,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "955c455a878ab52ce3c00f9133c6e4ccfc9a0405779ff2611e5b9440be0cab4c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3647&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3647-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 3647 (2024): Entities or organizations that receive state funding prohibited from making campaign expenditures or otherwise expending money for any political purpose.",
+      "subjects": [
+        "to bar organizations that get state money, including nonprofits, from spending any money on campaigns or for other political purposes"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

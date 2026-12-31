@@ -1404,6 +1404,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "a792335d6be6bde498d2abbc23026250b8c4289babd4b1d321251f51b6beb53e",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=413&snum=128",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-413-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of LD 413 (2017): An Act To Limit The Influence Of Lobbyists By Expanding The Prohibition On Accepting Political Contributions",
+      "subjects": [
+        "to bar lobbyists and their employers from giving to the governor, state lawmakers and other top state officials all year, and not only while"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:28Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74277e1f4a1fcba3f7f7b0769ef05bfcb3375d56711a7bbfc58ec09e46b1886a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=780&snum=129",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-780-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of LD 780 (2019): An Act To Change Municipal Campaign Contribution Limits",
+      "subjects": [
+        "to lower the limit on gifts to a candidate for city or town office from $750 to $500"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -918,6 +918,50 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1da5dfdddb246d997310d5d5c101e2b2e94e156d6bba8ef0a51b0e0f2055adac",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H3484",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3484-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3484 (2017): An Act limiting campaign contributions from outside the Commonwealth",
+      "subjects": [
+        "to limit gifts from people who live outside Massachusetts, and from political action committees based outside it, to $500"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "172ff5be78d29c4f0616597b5ec1d9ffd8c076f97c7d3943ba546d1f490514f8",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H3502",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3502-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3502 (2023): Resolutions for a United States constitutional amendment and a limited amendment proposing convention",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment, or else call a convention to propose one, saying that constitutional rights belong"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
