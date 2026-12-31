@@ -1025,6 +1025,28 @@
         "fetched_at": "2026-12-30T20:43:24Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a559f501736f9770c2ddab8ade6103322de06e2d71d562b919c954dd283198c0",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0215.html",
+      "date": "2023-01-28",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-215-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Spencer J. Cox signed HB 215 (2023) on 2023-01-28.",
+      "subjects": [
+        "create state-funded accounts that can pay for private school for any student, with no income limit, and raise teacher pay"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

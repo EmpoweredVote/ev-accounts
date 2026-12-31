@@ -193,6 +193,50 @@
           "sha256": "8653b102224d1abedb03da0a01c80582ab637b05e4a2fc84ddf3dd3edd0f42cb"
         }
       }
+    },
+    {
+      "id": "d7e2ab916b2df0ac9d98a4ca879ffeb01d9f43a15ab2ce77ebe1a1f4040c1852",
+      "kind": "record",
+      "url": "https://www.nebraskalegislature.gov/bills/view_bill.php?DocumentID=50326",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "instrument_id": "NE-LB-753-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Jim Pillen signed LB 753 (2023) on 2023-05-30.",
+      "subjects": [
+        "create a state tax credit for donations to groups that pay private school scholarships, with priority for lower-income families but no incom"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "631f25d8ca8be7cd052e04d967eec1ac164e204023d8acea557622e845008dbd",
+      "kind": "record",
+      "url": "https://www.nebraskalegislature.gov/bills/view_bill.php?DocumentID=55486",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "NE-LB-1402-2024",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Jim Pillen signed LB 1402 (2024) on 2024-04-24.",
+      "subjects": [
+        "replace that tax credit with state-funded private school scholarships, with priority for lower-income families but no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -798,6 +798,28 @@
         "fetched_at": "2026-12-30T20:43:24Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "76fcd6310198bbea1d0215b2e0a2c87e6c07b8521e0ff0253e8bf5ffa0c459c7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2",
+      "date": "2025-05-03",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Greg Abbott signed SB 2 (2025) on 2025-05-03.",
+      "subjects": [
+        "create state-funded accounts for private school, open to children of any income, with an order of priority by disability and income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

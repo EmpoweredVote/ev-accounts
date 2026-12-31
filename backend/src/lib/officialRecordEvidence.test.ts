@@ -269,6 +269,21 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(printsSignature(HB4024, '2024-03-07')).toBe(false);
     expect(printsSignature(HB4024.replace('Governor signed', 'Governor vetoed'), '2024-03-20')).toBe(false);
   });
+  it("reads Iowa's history row: the day, Signed by Governor, the journal page", () => {
+    const HF68 = 'January 24, 2023 Reported correctly enrolled, signed by Speaker and President, and sent to Governor. H.J. 177 . January 24, 2023 Signed by Governor . H.J. 177 . May 24, 2023 Fiscal note .';
+    expect(printsSignature(HF68, '2023-01-24')).toBe(true);
+    expect(printsSignature(HF68, '2023-05-24')).toBe(false);
+    expect(printsSignature(HF68.replace('Signed by Governor', 'Vetoed by Governor'), '2023-01-24')).toBe(false);
+  });
+
+  it("reads Louisiana's history row: month and day, chamber, Signed by the Governor, with the year in the heading", () => {
+    const SB313 = '2024 Regular Session SB313 06/19 S Effective date: See Act. 06/19 S Signed by the Governor. Becomes Act No. 1. 05/31 S 69 Sent to the Governor by the Secretary of the Senate.';
+    expect(printsSignature(SB313, '2024-06-19')).toBe(true);
+    expect(printsSignature(SB313, '2024-05-31')).toBe(false);
+    expect(printsSignature(SB313, '2023-06-19')).toBe(false);
+    expect(printsSignature(SB313.replace('Signed by the Governor. Becomes', 'Vetoed by the Governor. Becomes'), '2024-06-19')).toBe(false);
+  });
+
   it("reads Colorado's history row: the day, the location Governor, then Governor Signed", () => {
     const SB14 = 'Bill history (14) Date Location Action 04/07/2025 Governor Governor Signed 03/28/2025 Governor Sent to the Governor 03/28/2025 House Signed by the Speaker of the House';
     expect(printsSignature(SB14, '2025-04-07')).toBe(true);
