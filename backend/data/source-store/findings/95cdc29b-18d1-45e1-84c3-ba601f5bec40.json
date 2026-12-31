@@ -2432,6 +2432,56 @@
         "fetched_at": "2026-12-30T23:40:22Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d610b9a031451b8a12daa7b68e95581555860aaf77f42e63dcb962a094bc7749",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB612",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-612-2026",
+      "act": "nay",
+      "motion": "Read third time and passed House (66-Y 32-N 0-A)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA House, Read third time and passed House (66-Y 32-N 0-A), 2026-01-29: nay (tally 66–32).",
+      "subjects": [
+        "a bill to have voters decide on an amendment that replaces the same-sex marriage ban in the Virginia constitution with a rule that marriage "
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02b8759c692fe0aa7bd8f48522c8aa94939a59eb6c67a14d57b6fdad5234d32b",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HJ582",
+      "date": "2021-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HJR-582-2021",
+      "act": "yea",
+      "motion": "House: VOTE: Agree To (60-Y 33-N)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "VA House, House: VOTE: Agree To (60-Y 33-N), 2021-02-04: yea (tally 60–33).",
+      "subjects": [
+        "a proposed amendment to replace the same-sex marriage ban in the Virginia constitution with a right to marry"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

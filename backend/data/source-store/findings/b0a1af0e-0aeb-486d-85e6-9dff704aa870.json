@@ -251,6 +251,26 @@
         "fetched_at": "2026-12-29T22:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8ea1a672003165b58e62366ba4450f2d9e2bde56006a5751e18aede221fa643e",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Make sure public dollars stay in public schools. Period.",
+      "note": "own words on public money for private school (step 12)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 12",
+        "fetched_at": "2026-12-31T05:02:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -443,6 +463,22 @@
       "found": 3,
       "at": "2026-12-28T17:20:16.124Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"Sam Forstag Montana Congress same-sex marriage\": finished",
+        "search 2 \"Sam Forstag Montana Congress campaign website issues\": finished",
+        "29 pages listed, 10 opened and read, 19 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:43:00Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

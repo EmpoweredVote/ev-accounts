@@ -90,7 +90,12 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
   `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
   to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
-  Ask in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
+  🔴 That page's `ID` is not the data service's `MatterId`; with a `MatterId` it says "Invalid parameters!". Open
+  `https://<city>.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=<MatterId>`: it leads to the page and links the vote pages
+  (`HistoryDetail.aspx`) and the papers (`View.ashx`). ▶ Also look for a state office that collects local laws (California's ethics
+  agency keeps every city's rules on campaign gifts): the certificate at the end of an ordinance prints who voted how. A scan comes
+  back EMPTY; read the kept PDF with `pdftoppm` and `tesseract`, and look at the page image where old words are struck out.
+  Ask the data service in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
   several phrases came back 403 five times and our own guard stopped the run, and the plain form then answered for 20 of 24 cities
   (same-sex-marriage step 30, 2026-12-30). A 403 on one city name is a gap, never "no resolution". A record with no sponsor may name the mover
   under `/matters/<id>/histories`: that is how a mayor's motion for a marriage resolution was found.
@@ -404,6 +409,13 @@ before you cite it:
 - 🔴 Set-in text (a letter, an article, a bill) is not the member's speech. The tool prints INSERTED.
 - 🔴 Cite words that stand in that member's own turn. The import reads the speaker labels (`src/lib/recordSpeaker.ts`). Three
   border-security findings were another member's words before it did (DE-259).
+- 🔴 The search `member:"Van Orden, Derrick"` finds nothing for some surnames of two words. Ask by the speaker label
+  (`"Mr. VAN ORDEN"`) as well, and check each member who has no page: does the name search find them without the topic words?
+- The service answers 429 after about 1,500 pages in a few minutes. Run the same command again; it fetches only what is missing.
+- 🔴 A list of words made for web pages misses the Record's older words. On campaign money a third of the members' own passages
+  (619 of 1,872) had none of our words, only "McCain-Feingold", "soft money" or "campaign reform" (2026-12-30).
+- 🔴 Test a search on the known person's deciding quotation, not on "has words on the subject". That was true for 624 of 661
+  people, so it passed 12 of 12 known people and proved nothing; the quotation test found the gap above.
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash

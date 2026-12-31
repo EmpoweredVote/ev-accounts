@@ -239,6 +239,26 @@
         "fetched_at": "2026-12-30T20:43:24Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "056718093dc7744990a922553bc6fcdf4bc826b11ddd5bf2c55048584a16adce",
+      "kind": "own-words",
+      "url": "https://couriertexas.com/news/politics/tejano-icon-bobby-pulido-says-trump-duped-south-texas-now-hes-running-for-congress/",
+      "date": "2025-12-23",
+      "date_precision": "day",
+      "passage": "I can’t stand school vouchers.",
+      "note": "own words on public money for private school (step 12)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 12",
+        "fetched_at": "2026-12-31T05:02:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -413,6 +433,22 @@
       "found": 0,
       "at": "2026-12-29T20:28:46Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"Bobby Pulido Texas Congress same-sex marriage\": finished",
+        "search 2 \"Bobby Pulido Texas Congress campaign website issues\": finished",
+        "30 pages listed, 12 opened and read, 18 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:49:39Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

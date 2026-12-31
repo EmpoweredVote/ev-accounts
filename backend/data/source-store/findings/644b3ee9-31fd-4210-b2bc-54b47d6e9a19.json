@@ -629,6 +629,28 @@
         "fetched_at": "2026-12-31T01:27:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "98ae028a85315bd627bfa34039b692b13f7a456b4468b204fc855ae307bb32fd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/501/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-501-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HF 501 (2025): Constitutional amendment providing for equal rights under the law and prohibiting discrimination based on the listed characteristics",
+      "subjects": [
+        "an amendment to the Minnesota constitution to guarantee equal rights and bar the state from discriminating based on sexual orientation, gend"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:35:31Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -731,6 +753,21 @@
       "found": 0,
       "at": "2026-12-28T12:19:46.219Z",
       "by": "education-library-books Stage 5 step 18 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"Kaohly Her Saint Paul Minnesota mayor same-sex marriage\": finished",
+        "23 pages listed, 18 opened and read, 5 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-31T00:09:00Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

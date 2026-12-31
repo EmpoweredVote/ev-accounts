@@ -353,6 +353,48 @@
         "fetched_at": "2026-12-29T22:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d9b9f2701034084951a612dc37e2f585f39311972465521d2324303a972eb39e",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/legislation/BillBook?ga=90&ba=HF509",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IA-HF-509-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HF 509 (2023): A bill for an act relating to eligible parties to a valid marriage.",
+      "subjects": [
+        "a bill to change the marriage law of Iowa so that people can marry regardless of gender, instead of only a male and a female"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:35:31Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5d9c39a0e1dc33514fabc56f67cc2b6ef4739659da141091aa44970ddcfb0a4c",
+      "kind": "own-words",
+      "url": "https://www.joshturek.com/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "End school vouchers that waste taxpayer dollars and benefit the richest.",
+      "note": "own words on public money for private school (step 12)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 12",
+        "fetched_at": "2026-12-31T05:02:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
