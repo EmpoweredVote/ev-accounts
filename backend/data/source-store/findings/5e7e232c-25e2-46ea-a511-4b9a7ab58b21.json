@@ -1121,6 +1121,28 @@
         "fetched_at": "2026-12-31T05:02:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aa90ca1af798c417228f16b8e3e4e8de01ce70b9f47666bd9065294a601569c1",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/senate/228/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-228-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Coauthor of SB 228 (2023): Marriage.",
+      "subjects": [
+        "a bill to repeal the Indiana law that bans same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor list on file), by member id",
+        "fetched_at": "2026-12-31T18:26:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

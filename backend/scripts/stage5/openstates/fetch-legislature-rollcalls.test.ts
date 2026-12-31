@@ -1051,6 +1051,19 @@ describe('the legislature\'s own vote list — Maine', () => {
     expect(() => meRecordFiles(recList('House'), '132', 'House')).toThrow(/holds no day/);
   });
 
+  it('reads the Record\'s older listings, whose days are "_HP_" or "_SP_" and whose indexes are named by volume (118th to 124th)', () => {
+    // names as the listings of the 118th, 121st, 122nd and 124th print them (2026-12-31)
+    const listing = (leg: string, ch: string, ...names: string[]) => `<html><head><title>lldc.mainelegislature.org - /Open/LegRec/${leg}/${ch}/</title></head><body>${names.map((n) => `<A HREF="/Open/LegRec/${leg}/${ch}/${n}">${n}</A><br>`).join('')}</body></html>`;
+    const at = (leg: string, ch: string, n: string) => `https://lldc.mainelegislature.org/Open/LegRec/${leg}/${ch}/${n}`;
+    expect([...meRecordFiles(listing('124', 'House', 'LegRec_2009-05-05_HP_pH0394-0417.pdf', 'LegRec_2009-01-29_HP_pH0070.pdf', 'LegRec124vH3_p1454-1459_Appendix.pdf'), '124', 'House')])
+      .toEqual([['2009-05-05', at('124', 'House', 'LegRec_2009-05-05_HP_pH0394-0417.pdf')], ['2009-01-29', at('124', 'House', 'LegRec_2009-01-29_HP_pH0070.pdf')]]);
+    expect([...meRecordFiles(listing('124', 'Senate', 'LegRec_2009-05-06_SD_pS0569-0585.pdf', 'LegRec124vD_p0001-0368_SenateIndex.pdf'), '124', 'Senate').keys()]).toEqual(['2009-05-06']);
+    expect([...meRecordFiles(listing('118', 'Senate', 'LegRec_1996-12-04_SP_pS0001-0019.pdf', 'LegRec118vS3_pSA0001-0030_Sentiments.pdf', 'LegRec118vS3_pSZ0001-0327_Index.pdf'), '118', 'Senate').keys()]).toEqual(['1996-12-04']);
+    // the other chamber's day is still refused, and so is a file of no known form
+    expect(() => meRecordFiles(listing('124', 'House', 'LegRec_2009-05-05_SP_pS0394-0417.pdf'), '124', 'House')).toThrow(/cannot read: LegRec_2009-05-05_SP/);
+    expect(() => meRecordFiles(listing('124', 'House', 'LegRec_2009-05-05_HP_draft.pdf'), '124', 'House')).toThrow(/cannot read/);
+  });
+
   it('reads a list\'s typed day in each of its forms, and no day that is not one', () => {
     for (const [s, d] of [['06/20/2018', '2018-06-20'], ['6-14-2021', '2021-06-14'], ['06/21/18', '2018-06-21'], ['6-18-25', '2025-06-18']]) expect([s, meListDay(s)]).toEqual([s, d]);
     for (const s of ['02/30/2021', '13/01/2021', '2021-06-14', 'June 14', '']) expect([s, meListDay(s)]).toEqual([s, null]);

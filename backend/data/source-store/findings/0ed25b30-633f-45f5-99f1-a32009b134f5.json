@@ -1629,6 +1629,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "c682b38424ac9edaa32961a020f689a3be49e026d89c08627b4d26b143857e7f",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0464&item=1&snum=132",
+      "date": "2025-03-18",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1136-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of LD 1136 (2025): An Act to Defend the Rights of LGBTQ+ Persons in the State",
+      "subjects": [
+        "a one-sentence draft \"to update certain laws to protect the rights of individuals who identify as LGBTQ+\", without the text of any law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T17:17:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

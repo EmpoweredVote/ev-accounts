@@ -18,7 +18,55 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a358b8d5c2ddc1bcef63b2c929f5d6afdba864690f72f17b6e284db1af687f5f",
+          "sha256": "a358b8d5c2ddc1bcef63b2c929f5d6afdba864690f72f17b6e284db1af687f5f"
+        }
+      }
+    },
+    {
+      "id": "1b59e8cefe35fb2180164ebe53085fabf710d629f3b79b7900bfc2b2c1b8738d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB%20%2017",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-17-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 17 (2021): named on the official sponsor list.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:34:43Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "760c0304cf21a928abdebe6219c9a964a8c5138cfadff48aa422c0a26757c6b1",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/31?Root=HB%20%2082",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-82-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 82 (2019): named on the official sponsor list.",
+      "subjects": [
+        "a bill to ban discrimination in Alaska based on sexual orientation or gender identity"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:34:43Z",
+        "method": "hand-saved"
       }
     }
   ],
