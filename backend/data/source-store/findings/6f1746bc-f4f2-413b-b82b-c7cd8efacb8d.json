@@ -1100,6 +1100,31 @@
         "fetched_at": "2026-12-30T22:39:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b4741b8873a11022c3db9d0e78c6e6331feb74e8b17a36c535df930d837acd5f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/27586",
+      "date": "2018-04-17",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1209-2018",
+      "act": "yea",
+      "motion": "third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CO House, third reading, 2018-04-17: yea (tally 35–28).",
+      "subjects": [
+        "keep Colorado's income tax deduction for college savings accounts from covering elementary and high school costs, such as private school tui"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

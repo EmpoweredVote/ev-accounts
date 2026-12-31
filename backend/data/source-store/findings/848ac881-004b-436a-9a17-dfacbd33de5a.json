@@ -1891,6 +1891,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "508f8a582df0cfb6373b0c825940566cb9fa58abe07d2b12da0e3a57a64e851a",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1300?ys=2021RS",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1300-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1300 (2021): Income Tax - 529 College Investment Plans - Elementary and Secondary Education Expenses",
+      "subjects": [
+        "keep Maryland's income tax break for college savings accounts from covering elementary and high school costs, such as private school tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

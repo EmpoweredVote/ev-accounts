@@ -310,6 +310,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b43002b109c7da4e2697f22deb6fc8a3b7eeedfeafcb72881bb850e0136caa55",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-10-19-085.htm",
+      "date": "2021-10-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5404-2021",
+      "act": "nay",
+      "motion": "Third Reading: Given Immediate Effect Roll Call # 477",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MI House, Third Reading: Given Immediate Effect Roll Call # 477, 2021-10-19: nay (tally 55–48).",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

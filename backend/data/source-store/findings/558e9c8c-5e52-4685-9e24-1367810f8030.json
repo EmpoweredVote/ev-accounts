@@ -528,6 +528,72 @@
         "fetched_at": "2026-12-30T22:58:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ba53fc71d7e01485b7ca4f86b1a0d8d4efb72b5ad53524a8e5985e6b698fee65",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2557",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2557-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2557 (2023): Relating to school choice.",
+      "subjects": [
+        "create accounts with public school money for tuition and other costs of schooling elsewhere, for students who qualify for free or reduced-pr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9ff02b2431675348a1fdbd497572613b4d640d6619c465e76a160ff1c2e6ebbd",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/HB4161",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4161-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4161 (2024): Relating to school choice.",
+      "subjects": [
+        "create accounts with public money for tuition and other costs of schooling elsewhere, for low-income families at first and later for familie"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7fa7a95f22c77a4e1097898aea83d32e353295a3cadbc43fe0814567ae1360c4",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1100",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1100-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1100 (2025): Relating to education; prescribing an effective date.",
+      "subjects": [
+        "make many changes to school law, one of them a state tax credit for parents of children in private school or taught at home, with no income "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

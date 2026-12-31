@@ -741,6 +741,50 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "1f28c1ca76d7783334ac70031073446f23a927b3e3ee521bbe74b701d8fdfe06",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2042&Year=2021&Initiative=false",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-2042-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2042 (2022): Establishing the K-12 education scholarship program.",
+      "subjects": [
+        "create 130,000 state-funded scholarships a year for private school tuition and other school costs, open to every student, with no income lim"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ad2ee415e75f5321e47f7c254338f90a588726b6219ab4d25176ae8b37fc5e1",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1555&Year=2021&Initiative=false",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1555-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1555 (2021): Creating the freedom in education program.",
+      "subjects": [
+        "pay parents back for costs of private school or homeschooling, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

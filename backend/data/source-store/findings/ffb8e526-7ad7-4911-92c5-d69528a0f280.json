@@ -1080,6 +1080,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8d65624f7b3bd317a2df27c6ac52c13d096d8e4552c5312cbbedec512d3cab13",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S1684.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1684-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 1684 (2019): An Act preventing diversion of public revenue to private schools",
+      "subjects": [
+        "keep public money from going to private schools, by taxing college savings that earned a state tax break and are then used for elementary or"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
