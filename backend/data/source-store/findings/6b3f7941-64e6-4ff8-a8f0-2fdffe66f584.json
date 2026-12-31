@@ -723,6 +723,28 @@
         "fetched_at": "2026-12-31T02:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "207b1ccfcb62e203f672d80d9db4174f98d2d5f33e6b350d10f58cfdd9531d47",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=894&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-894-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 894 (2025): RELATING TO GOVERNMENT.",
+      "subjects": [
+        "to bar the owners and top officers of companies with large state contracts, and not only the companies, from giving to campaigns, and to low"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

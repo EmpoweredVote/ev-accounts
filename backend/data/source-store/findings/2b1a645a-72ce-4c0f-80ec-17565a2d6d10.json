@@ -1182,6 +1182,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0d2bcdfddeb35da82481d3f6bc2ee81550b7945a6716fca63ba656acb910b99c",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H664",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-664-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 664 (2019): An Act relative to campaign finance reform",
+      "subjects": [
+        "to cut the limit on what one person may give to the committees of one political party from $5,000 to $1,000 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "971e359e76c2ce7d38a1a5849e9365a8988ac25607930d0cf5d7ee1761c7cbd7",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H85",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-85-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 85 (2019): Proposal for a Legislative Amendment to the Constitution to Declare that Corporations are Not People, Money is Not Speech",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution to say that corporations do not have the rights of people and t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

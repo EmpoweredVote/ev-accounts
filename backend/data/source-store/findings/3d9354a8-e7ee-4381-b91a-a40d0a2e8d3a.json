@@ -469,6 +469,72 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d87b23b5a5866bd5d21be01482e23a018fcd30ab0d1067b026427c8d3a7aa987",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/192/H795",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MA-H-795-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 795 (2021): An Act relative to campaign finance reform",
+      "subjects": [
+        "to cut the limit on what one person may give to the committees of one political party from $5,000 to $1,000 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cefb966a13eb0757689d379d55587722fcb692e5c91efbd9f62d3f6bbcf1e2b3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H664",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-664-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 664 (2019): An Act relative to campaign finance reform",
+      "subjects": [
+        "to cut the limit on what one person may give to the committees of one political party from $5,000 to $1,000 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b75729c61f62846caeb2abe0cf7409d0715c6ea12ffe5128506e71124b0821d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H933",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-933-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 933 (2015): Proposal for a legislative amendment to the Constitution to declare that corporations are not people, money is not speech",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution to say that corporations do not have the rights of people and t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

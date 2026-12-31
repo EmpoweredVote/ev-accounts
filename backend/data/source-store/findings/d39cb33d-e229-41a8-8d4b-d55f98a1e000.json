@@ -1424,6 +1424,50 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7f32923d1df62d9609f5ccac892a2485251ac225371e8eb9355b13f698dd2caa",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=104&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-104-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HR 104 (2021): REQUESTING THE UNITED STATES CONGRESS TO PROPOSE AN AMENDMENT TO THE CONSTITUTION OF THE UNITED STATES OF AMERICA ON CAMPAIGN FINANCE REFORM THAT WILL RESTORE B",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment on campaign money, so that Congress and the states can regulate gifts and spending "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "64079d5c7662007c9e157bd8dfbbb00862b74cec368cc06e6f9d1e47fe875eed",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=128&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-128-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 128 (2021): REQUESTING THE UNITED STATES CONGRESS TO PROPOSE AN AMENDMENT TO THE CONSTITUTION OF THE UNITED STATES OF AMERICA ON CAMPAIGN FINANCE REFORM THAT WILL RESTORE B",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment on campaign money, so that Congress and the states can regulate gifts and spending "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -2037,6 +2037,28 @@
         "fetched_at": "2026-12-30T08:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "10da3fc16cd34ff4eeb5b58d20c59a6ca7d56d0a9e11a7cc8e8094fceb6b47f8",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1130?ys=2019RS",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1130-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1130 (2019): Election Law – Campaign Contributions – Prohibition",
+      "subjects": [
+        "to let only individual people and campaign committees give to campaigns, which would bar gifts from companies and other groups"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

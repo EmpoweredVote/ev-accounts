@@ -1260,6 +1260,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c5c3a7c9af95cb6bc9239ceb657533ad92d52d579e18e55d1777f10f6e97a4b4",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/1216",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-1216-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1216 (2023): Campaign Finance",
+      "subjects": [
+        "to bar political committees from giving money to other political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1536,6 +1536,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "646c29c5aab2f3e04dea98e90b67cef6e02428d7279b13b61363fd743867f65a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/996?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-996-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 996 (2025): Entities or organizations that receive state funding prohibition from making campaign expenditures or otherwise expending money for any political purpose",
+      "subjects": [
+        "to bar organizations that get state money, including nonprofits, from spending any money on campaigns or for other political purposes"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6de36a375be7a97c93b454f1c38abeeb7d609ea1023e1352673c4ed9166c171b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4062&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4062-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 4062 (2024): Entities or organizations that receive state funding prohibition from making campaign expenditures or otherwise spending money for any political purpose",
+      "subjects": [
+        "to bar organizations that get state money, including nonprofits, from spending any money on campaigns or for other political purposes"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -551,6 +551,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0ec2022298efa60b19c5a356182518e7ee28e68283542f1c0fd658cdc88d52c5",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H1926",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1926-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1926 (2017): For a United States constitutional amendment and amendments convention",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment, or else call a convention to propose one, saying that constitutional rights belong"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4b75729c61f62846caeb2abe0cf7409d0715c6ea12ffe5128506e71124b0821d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H933",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-933-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 933 (2015): Proposal for a legislative amendment to the Constitution to declare that corporations are not people, money is not speech",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution to say that corporations do not have the rights of people and t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

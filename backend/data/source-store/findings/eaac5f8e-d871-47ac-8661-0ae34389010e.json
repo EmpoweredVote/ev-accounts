@@ -1158,6 +1158,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8ad475e26b135f5b91815cfc6a2f492420cd1d043d7a579f3a6e98c037070253",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/hb795",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-795-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 795 (2019): In Secretary of the Commonwealth, further providing for powers and duties of the Secretary of the Commonwealth; in primary and election expenses, further provid",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, for example $1,500 for each election from one person to a candidate for the legislat"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5fe9b48bb6857476e84843fa9e373f992498b7377ce14c46ef522cc5b055581a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2013/hr293",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-293-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 293 (2013): A Concurrent Resolution petitioning the Congress of the United States to call a convention to amend the Constitution of the United States on the subject of elec",
+      "subjects": [
+        "that asks Congress to call a convention to propose a constitutional amendment letting Congress and the states limit the money given and spen"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

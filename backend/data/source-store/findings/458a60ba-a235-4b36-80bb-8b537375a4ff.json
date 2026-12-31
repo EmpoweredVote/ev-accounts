@@ -1219,6 +1219,28 @@
           "sha256": "e390ceaa495af37dbcb2ca0d872d6df5c33cba657b4ddf4fe009821cba6229ba"
         }
       }
+    },
+    {
+      "id": "e9941d847daa00801dfd2f2b81d08bd3651297606e506ece7af36d0053365f85",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0509?ys=2026RS",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-509-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 509 (2026): Campaign Finance - Contributions by Gas and Electric Utility Companies - Prohibition",
+      "subjects": [
+        "to bar gas and electric companies from giving to candidates for state and local offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

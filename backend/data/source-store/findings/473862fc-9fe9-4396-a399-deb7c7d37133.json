@@ -1265,6 +1265,72 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a5be6755051e00ffaa09053252cd97c16055d41f6cab320399e43b497bd8bc2e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb266",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-266-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 266 (2025): In primary and election expenses, providing for limitations on contributions.",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates: $10,000 a year from one person and $20,000 a year from a political action committee"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "22d2220535612f87c6229a212b762f9c983b5bc922f7a036330dc05d5c66630e",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1471",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1471-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1471 (2023): In primary and election expenses, providing for limitations on contributions.",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates: $10,000 a year from one person and $20,000 a year from a political action committee"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ed9dce289aa4ac399a5dc3980dc718206e768506b026397c5fcd8fa31b082c23",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/hr457",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-457-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 457 (2019): A Concurrent Resolution calling for a Free and Fair Elections Amendment to the Constitution of the United States via a Convention of States, pursuant to Article",
+      "subjects": [
+        "that calls for a convention of the states to propose a constitutional amendment letting the states regulate the money given and spent in cam"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

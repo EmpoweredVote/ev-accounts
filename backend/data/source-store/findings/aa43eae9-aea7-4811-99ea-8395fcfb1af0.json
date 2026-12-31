@@ -1366,6 +1366,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f20aba1d03cd0b55bfbcd8c377c684c2400863943fbe0281859d6050f4b664ca",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb266",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-266-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 266 (2025): In primary and election expenses, providing for limitations on contributions.",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates: $10,000 a year from one person and $20,000 a year from a political action committee"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cdd978b38454f24cff108245d032b68bca07592585bdc7ef5de7e540dc65c061",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1471",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1471-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1471 (2023): In primary and election expenses, providing for limitations on contributions.",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates: $10,000 a year from one person and $20,000 a year from a political action committee"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

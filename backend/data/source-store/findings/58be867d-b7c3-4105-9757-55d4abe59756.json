@@ -3054,6 +3054,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "656de393299d08a76eabb0fcb6541dd71ed5801aa800c915f418ef365dd88d84",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB0505&GA=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-505-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 505 (2019): Campaigns and Campaign Finance - As introduced, authorizes members of the general assembly and political campaign committees to fundraise during a recess in eve",
+      "subjects": [
+        "to loosen limits on gifts to candidates for the state senate, by starting the limit again every two years instead of every four, and to let "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -875,6 +875,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9443d3080cec0777c3845d474d036b11cc90e1327b493145e9a9d2c7b657bf2",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/sb11",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-11-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 11 (2019): In Secretary of the Commonwealth, further providing for powers and duties of the Secretary of the Commonwealth; in primary and election expenses, further provid",
+      "subjects": [
+        "to set the state's first limits on gifts to candidates, for example $1,500 for each election from one person to a candidate for the legislat"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "47d7bc6f82cafda7938deaba2a41f945902422bc71f1352e00f7b70d1696ec95",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2019/sr192",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-192-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 192 (2019): A Concurrent Resolution calling for a Free and Fair Elections Amendment to the Constitution of the United States via a Convention of the States, pursuant to Art",
+      "subjects": [
+        "that calls for a convention of the states to propose a constitutional amendment letting the states regulate the money given and spent in cam"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:24:07Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
