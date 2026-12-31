@@ -317,6 +317,53 @@
           "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
         }
       }
+    },
+    {
+      "id": "21ea0e697c15ad6cd4e3bc93ac0b04a86f904851bff28a264aef3e023e7754a4",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23069",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1319-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1319 (2022): prohibit contributions from federal campaign committees.",
+      "subjects": [
+        "to bar candidates for state and county offices from taking gifts from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2d5d9036abbb08466f6afd4d2b012a44a343894300e3022d81600d053e7ce74",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/8973",
+      "date": "2018-02-13",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1216-2018",
+      "act": "yea",
+      "motion": "House Do Pass",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass, 2018-02-13: yea (tally 35–30).",
+      "subjects": [
+        "to limit what donors from outside South Dakota may give to a committee for or against a statewide ballot question to $100,000 in an election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

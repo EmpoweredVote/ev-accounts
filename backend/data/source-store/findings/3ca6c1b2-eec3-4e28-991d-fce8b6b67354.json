@@ -611,6 +611,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "60b39dea06a09d08d67353d5fdd88c3b6baba9c1cd84957588e880dc61a2121f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H3768",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3768-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3768 (2023): Resolutions for an application to Congress for an amendment overturning Citizens United",
+      "subjects": [
+        "that urges Congress to propose a constitutional amendment letting Congress and the states limit the money given and spent in campaigns, and "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

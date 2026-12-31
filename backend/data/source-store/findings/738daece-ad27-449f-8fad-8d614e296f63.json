@@ -1132,6 +1132,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0c8e430c4dfc48866e3f86b20407659e2c3283d26082fdd0ff4b2276ff2b8c62",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1033?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1033-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 1033 (2025): A resolution memorializing Congress to overturn the United States Supreme Court Citizens United v. FEC; requesting that Congress clarify that the rights are pro",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -605,6 +605,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b4dcaaa306842979311aa6bf2e2335b588ee021a84a2152952cb643eaa90cf49",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S8",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-8-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S.8 (2025): Proposal for a legislative amendment to the Constitution relative to campaign finance reform",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution to say that corporations do not have the rights of people, and "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "661c68ad9fab0cdc1c6da16c86d4c3a359ad80f9f86d9e66afe39814a1945fd1",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S9",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-S-9-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S.9 (2023): Proposal for a legislative amendment to the Constitution relative to campaign finance reform",
+      "subjects": [
+        "a proposed constitutional amendment that would change the state constitution to say that corporations do not have the rights of people, and "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

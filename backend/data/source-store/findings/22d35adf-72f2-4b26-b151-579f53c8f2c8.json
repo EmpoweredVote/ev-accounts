@@ -962,6 +962,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f02765edaa0c81567422895a76011999c578421abc33390c42655ca10e6b5b13",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0066&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-66-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 66 (2023): Certain types of contributions limitations that grant registered lobbyists or other individuals special access to a space where public officials are likely to g",
+      "subjects": [
+        "to bar gifts from lobbyists and political committees to state candidates in exchange for special access to places where officials gather"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca366799f3102a18fe748c7aec72fbe6ec243e64d6f7dd8c6e1894042938b0c4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/569?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-569-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SF 569 (2025): A resolution memorializing Congress to overturn the United States Supreme Court Citizens United v. FEC; requesting that Congress clarify that the rights are pro",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

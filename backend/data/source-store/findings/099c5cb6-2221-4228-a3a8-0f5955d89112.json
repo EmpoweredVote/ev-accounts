@@ -513,6 +513,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "98c107a2b90099d6cb8bf84c45f7841d5ab6c2c524a2a558691f72e88f7264dc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/72?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-72-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 72 (2025): Entities or organizations that receive state funding prohibited from making campaign expenditures or otherwise expending money for any political purpose.",
+      "subjects": [
+        "to bar organizations that get state money, including nonprofits, from spending any money on campaigns or for other political purposes"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fd7dcc594e81c0a5afefa453e362e58b9fd14679aa861a7c1d5090ccea2d00a3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/996?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-996-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 996 (2025): Entities or organizations that receive state funding prohibition from making campaign expenditures or otherwise expending money for any political purpose",
+      "subjects": [
+        "to bar organizations that get state money, including nonprofits, from spending any money on campaigns or for other political purposes"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -677,6 +677,50 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f71b92a11f8a1824a691e7b7254c0325a2620fb60732ca158188e01dc38bfd8d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2125&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2125-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2125 (2026): RELATING TO ELECTIONS.",
+      "subjects": [
+        "to take away the power of corporations to take part in activity for or against candidates or ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "207b1ccfcb62e203f672d80d9db4174f98d2d5f33e6b350d10f58cfdd9531d47",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=894&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-894-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 894 (2025): RELATING TO GOVERNMENT.",
+      "subjects": [
+        "to bar the owners and top officers of companies with large state contracts, and not only the companies, from giving to campaigns, and to low"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

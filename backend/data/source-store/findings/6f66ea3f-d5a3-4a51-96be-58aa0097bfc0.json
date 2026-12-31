@@ -358,6 +358,28 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "057054bdd22e71a46ca1ad7017eaaed8da04abb408515c0cf3f90d3bddf5ee0a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H3484",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3484-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3484 (2017): An Act limiting campaign contributions from outside the Commonwealth",
+      "subjects": [
+        "to limit gifts from people who live outside Massachusetts, and from political action committees based outside it, to $500"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:47:05Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

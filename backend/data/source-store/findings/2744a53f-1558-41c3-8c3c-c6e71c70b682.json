@@ -1404,6 +1404,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "779a0adedce7a20260c055a0f0fbbbefebf09dd80b13f3e49d049d28aabd1280",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/569?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-569-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 569 (2025): A resolution memorializing Congress to overturn the United States Supreme Court Citizens United v. FEC; requesting that Congress clarify that the rights are pro",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "342224e70a13af7cb903432d4f38a8b5181e4297d9986e1de65c81fa9531a37b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0384&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-384-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SF 384 (2023): A resolution memorializing Congress to overturn the United States Supreme Court decision Citizens United v. FEC",
+      "subjects": [
+        "that asks Congress to propose a constitutional amendment saying that constitutional rights belong to people, not corporations, and having go"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:55:59Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -2948,6 +2948,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "5bc42de814367b3cd9113f27034d5585f22c91428210fe93f5cde35b5a041be8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB0914&GA=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-914-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 914 (2019): Campaigns and Campaign Finance - As introduced, authorizes members of the general assembly and political campaign committees to fundraise during a recess in eve",
+      "subjects": [
+        "to loosen limits on gifts to candidates for the state senate, by starting the limit again every two years instead of every four, and to let "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

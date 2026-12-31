@@ -1436,6 +1436,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "424dfedbad0078ce73f68571857088d09f3a0a620c924206232c84784285fca6",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=100&year=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-100-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 100 (2017): URGING THE HAWAII CONGRESSIONAL DELEGATION TO PROPOSE AND SUPPORT RESOLUTIONS OFFERING AMENDMENTS TO THE UNITED STATES CONSTITUTION TO CLARIFY THAT CORPORATIONS",
+      "subjects": [
+        "that urges Hawaii's members of Congress to propose a constitutional amendment saying that corporations do not have the constitutional rights"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:40:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

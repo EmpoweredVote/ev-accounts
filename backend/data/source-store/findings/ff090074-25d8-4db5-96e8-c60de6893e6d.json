@@ -491,6 +491,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "556ede28f9bfd7e902fe5f2822bf074412b827432bb1c1735464a053df50fef9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5196",
+      "date": "2019-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5196-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 5196 (2019): Save Lives Act",
+      "subjects": [
+        "to bar the political action committees of companies that make opioids from giving to campaigns or spending on them"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8c251409768ea2d2c44d184f6a89f84cf11dcc72ef73ae9c4501da4857295aee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5129",
+      "date": "2019-11-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5129-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 5129 (2019): Ban Corporate PACs Act",
+      "subjects": [
+        "to stop companies, except nonprofits, from having political action committees, which they use to give to candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "500493fbf410022cc2a6f860dc0dba727ae92198815f62bb0fb6fe822b9cd4c8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/1",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 1 (2021): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T01:27:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
