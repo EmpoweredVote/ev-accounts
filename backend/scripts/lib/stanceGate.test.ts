@@ -504,6 +504,8 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(extractInstrumentIdentifiers('signed LB 574 (2023)')).toEqual(['LB 574']);
     expect(canonicalizeInstrumentId('LB574')).toBe(canonicalizeInstrumentId('LB 574'));
     expect(extractInstrumentIdentifiers('150 lb 5 of them, and the LB passed')).toEqual([]);
+    expect(extractInstrumentIdentifiers('cosponsored ACR 229 (2026)')).toEqual(['ACR 229']);
+    expect(canonicalizeInstrumentId('ACR229')).toBe(canonicalizeInstrumentId('ACR 229'));
     expect(extractInstrumentIdentifiers('sponsored AJR 10 (2023)')).toEqual(['AJR 10']);
     expect(canonicalizeInstrumentId('AJR10')).toBe(canonicalizeInstrumentId('AJR 10'));
   });
