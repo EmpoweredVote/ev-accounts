@@ -25,6 +25,32 @@
           "sha256": "8cb702e79d95316dc389368d09d7d0f327c26abdbdd65416a953aeb573cf5703"
         }
       }
+    },
+    {
+      "id": "f8418c8453385f4563698759b50f4dd1c5beae826f95a90d44bd2f6d8d468f3b",
+      "kind": "own-words",
+      "url": "https://www.facebook.com/VoteNOon1631/videos/colin-hastings-across-washington/666897197027408/",
+      "date": "2018-10-08",
+      "date_precision": "day",
+      "passage": "this new energy tax would cost consumers billions in higher prices for gasoline electricity heating fuel and natural gas and it's so poorly written it would exempt many of the largest polluters in our state there's no guarantee it would even help our environment but small businesses and consumers would pay billions in higher cost please look into the facts and vote no on 1631",
+      "note": "Spoken in a 30-second video of the campaign against Washington Initiative 1631 (a state fee on carbon), as director of the Pasco Chamber of Commerce. The words are the transcript the page prints, made by the site from the sound; the page names the speaker. About the price of fuel and electricity. It does not say whether drilling or mining should be easier or harder.",
+      "subjects": [
+        "Initiative 1631",
+        "carbon fee",
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 35",
+        "fetched_at": "2026-12-31T22:57:45.934Z",
+        "method": "browser",
+        "saved_copy": {
+          "path": "saved-pages/8f8ce3843734ff3d6c321b66b9c89ccf6a3b1be77b5232d7aaf3c45d8cc45bf7",
+          "sha256": "8f8ce3843734ff3d6c321b66b9c89ccf6a3b1be77b5232d7aaf3c45d8cc45bf7"
+        }
+      }
     }
   ],
   "searches": [
@@ -349,6 +375,21 @@
       "found": 0,
       "at": "2026-12-31T21:37:41.760Z",
       "by": "late additions step 32 search"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "carbon fee",
+        "Initiative 1631",
+        "fuel prices"
+      ],
+      "places": [
+        "the 2018 video of the campaign against Initiative 1631, on a page a person opened on 2026-12-31: the transcript that the page itself prints, read whole"
+      ],
+      "found": 1,
+      "at": "2026-12-31T22:57:45.934Z",
+      "by": "late additions step 35"
     }
   ]
 }
