@@ -1,6 +1,27 @@
 {
   "politician_id": "347c367c-ec8c-44c5-8b92-85ac13c8986a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5437fb210b5f59d1d682db7cc4d55520610376b315ddd967a067fe9c9bfbac20",
+      "kind": "own-words",
+      "url": "https://votenickneal.com/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Oppose efforts that divert funding away from public schools under the label of \"choice\"",
+      "note": "own words on public money for private school (step 35)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 35",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

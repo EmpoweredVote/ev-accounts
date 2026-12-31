@@ -1,6 +1,47 @@
 {
   "politician_id": "bed1d56a-f6fc-462a-a305-19d02d11e783",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b74e406614541ed99e625fdd0ce2e0a57647b08d78db7d55e47dc7364ccea2d7",
+      "kind": "own-words",
+      "url": "https://www.cookfordelegate.com/the-issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "The opposition would rather take your tax money and give it to private schools in the name of \"school choice\".",
+      "note": "own words on public money for private school (step 35)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 35",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c104685646d293d1498799bf82b2585e0f1f0ad5eab249dbd4b101df03f8fdca",
+      "kind": "own-words",
+      "url": "https://www.cookfordelegate.com/the-issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Once we give our money to their rich donors, there won't be a public education system left for our children.",
+      "note": "own words on public money for private school (step 35)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 35",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

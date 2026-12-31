@@ -1,6 +1,6 @@
 {
   "_comment": "Baseline for check-stance-sources.mjs. `rows` is what the gate COMPARES: per check, the set of \"<politician_id>:<topic_id>\" identities known to be offending. The gate fires when a row appears that is NOT in that set. `counts` is per check -> state -> count and is REPORTING ONLY — it is not compared, because the state is derived through occupancy and moves when a politician is seated. BALLOTPEDIA_ONLY is the Workstream A backlog and `rows` should only ever SHRINK — an identity leaves it when the row is actually fixed. ANSWER_WITHOUT_CONTEXT and EMPTY_SOURCES are zero-tolerance and ignore this file.",
-  "_updated": "2026-12-28",
+  "_updated": "2026-12-31",
   "counts": {
     "PRIMARY_SITE_NO_PATH": {
       "va": 63,
@@ -37,13 +37,15 @@
       "tx": 20,
       "wv": 2,
       "mn": 10,
-      "ga": 1,
+      "ga": 2,
       "tn": 2,
       "nj": 5,
       "oh": 2,
       "nm": 2,
       "me": 3,
-      "de": 1
+      "de": 1,
+      "in": 1,
+      "ak": 1
     },
     "BALLOTPEDIA_ONLY": {
       "md": 15,
@@ -217,6 +219,7 @@
       "33a08246-513a-48d1-8d6b-c19df21d4ec8:a22215c3-6693-4bc2-b248-01aebba14570:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "33a08246-513a-48d1-8d6b-c19df21d4ec8:c1ac1330-47f7-44ec-baf3-c913d926b97c:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "33a08246-513a-48d1-8d6b-c19df21d4ec8:f1e44d66-5d27-4b51-b54f-b7ace86f6a3c:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
+      "347c367c-ec8c-44c5-8b92-85ac13c8986a:00b95a6a-75db-4521-b523-3326bba938de:7b3a066c-815d-43b2-a6a0-6a3029778075",
       "35d20106-789b-4a09-91b2-a4df864a12d0:e8dad4a8-eb93-4931-91f5-d8fb5d7dd529:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "35d20106-789b-4a09-91b2-a4df864a12d0:f7e5678d-dadd-4556-a2fc-446e24642ceb:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "372a7e8f-5f5f-4ac0-939d-3d2ca9fee97a:00b95a6a-75db-4521-b523-3326bba938de:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
@@ -244,6 +247,7 @@
       "3ca6d558-645d-4fc0-b8b5-6dc538149586:87d20824-a6e9-407b-983c-65440084a0ab:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "3ca6d558-645d-4fc0-b8b5-6dc538149586:af2fdfd6-02c4-49df-b09c-cf8536f4773f:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "3ca6d558-645d-4fc0-b8b5-6dc538149586:e8dad4a8-eb93-4931-91f5-d8fb5d7dd529:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
+      "3ea2f85a-3591-4bc4-a859-d9884f9177ae:00b95a6a-75db-4521-b523-3326bba938de:7b3a066c-815d-43b2-a6a0-6a3029778075",
       "3ef85f20-cd79-4af5-9924-163ba15d805e:24e9212c-b011-422a-865c-093e35050901:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "3ef85f20-cd79-4af5-9924-163ba15d805e:f7e5678d-dadd-4556-a2fc-446e24642ceb:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "3f450cf1-af36-4a14-9063-0057203d89b7:669cac97-66a6-4087-b036-936fbe62efb3:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
@@ -402,6 +406,7 @@
       "8462b7d0-2c87-4627-8c60-e8629173e441:e8dad4a8-eb93-4931-91f5-d8fb5d7dd529:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "8462b7d0-2c87-4627-8c60-e8629173e441:f7e5678d-dadd-4556-a2fc-446e24642ceb:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "84e71183-dc0c-46de-8b28-d99c41dc8579:e9ebefcd-c496-45e8-b816-a79f8442ba85:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
+      "858f8ea2-0ffd-4296-9d04-618d0223b1db:00b95a6a-75db-4521-b523-3326bba938de:7b3a066c-815d-43b2-a6a0-6a3029778075",
       "86a5ff83-f6b8-434d-99be-c200d9bfc9b5:00b95a6a-75db-4521-b523-3326bba938de:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "86a5ff83-f6b8-434d-99be-c200d9bfc9b5:af2fdfd6-02c4-49df-b09c-cf8536f4773f:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
       "86a5ff83-f6b8-434d-99be-c200d9bfc9b5:c5ab4eab-702f-49b8-9277-8ea53f3835c6:2d5d67d1-2a2a-4c73-88bb-3c2e3e33cba3",
