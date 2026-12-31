@@ -1327,6 +1327,7 @@ check passes with such rows, and once the others are approved the check set cann
 cause is a sponsor list whose saved words do not match the page as the checker reads it (`span_too_short`), save the list as a `sponsor` record in
 `official-records.json` and run again from step 7.
 A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
+`approve-batch.ts` refuses such a row (`OLDER_ROW`) since 2026-12-31: three people had got their old rung back that way.
 After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
 closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
 others. Each person it keeps, and each `MISSING ... seated: no answer row` of step 16, needs a result or a reason on file: one

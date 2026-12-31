@@ -6,7 +6,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ownTopicRows, parseApproveArgs } from './approve-batch.js';
+import { newerApproved, ownTopicRows, parseApproveArgs } from './approve-batch.js';
 
 const AE = '99999999-8888-7777-6666-555555555555';
 const ED = '11111111-2222-3333-4444-555555555555';
@@ -110,5 +110,18 @@ describe('approve-batch: a batch name is shared by topics', () => {
     expect(ownTopicRows([rows[0]], {})).toEqual({ ok: true, rows: [rows[0]], left: [] });
     expect(parseApproveArgs([ED, 'a', '--topic', 'fossil-fuels'])).toMatchObject({ ok: true, args: { topic: 'fossil-fuels' } });
     expect(parseApproveArgs([ED, 'a', '--topic'])).toMatchObject({ ok: false });
+  });
+});
+
+describe('newerApproved: an old row that waited never replaces a newer approved answer (2026-12-31, three people)', () => {
+  const row = (o: object) => ({ id: 'a', politician_id: 'p', topic_key: 't', season_id: 's', batch_id: 'ow-us', proposed_value: 4, created_at: new Date('2026-12-30T10:00:00Z'), ...o });
+  const later = row({ id: 'b', batch_id: 'ow-f5', proposed_value: 5, created_at: new Date('2026-12-31T02:58:00Z') });
+  it('finds the later approved row, the newest first', () => {
+    const newest = row({ id: 'c', batch_id: 'ow-r1', proposed_value: 5, created_at: new Date('2026-12-31T03:20:00Z') });
+    expect(newerApproved(row({}), [later, newest])?.batch_id).toBe('ow-r1');
+  });
+  it('lets the newer row through when only an older one is approved', () => expect(newerApproved(later, [row({})])).toBeNull());
+  it('looks at the same person, topic and season only', () => {
+    for (const o of [{ politician_id: 'q' }, { topic_key: 'u' }, { season_id: 'z' }]) expect(newerApproved(row({}), [{ ...later, ...o }])).toBeNull();
   });
 });
