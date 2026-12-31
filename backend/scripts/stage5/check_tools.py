@@ -931,6 +931,41 @@ def recipe_asks_no_page_for_a_batch_of_hand_opened_pages(t):
 
 
 @check
+def step_7_reads_the_votes_of_a_batch_of_several_states(t):
+    """School vouchers os-07 (2026-12-31): 18 people of twelve states, and step 7 could read one state only."""
+    import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr); sm = importlib.import_module('state_votes_multi'); importlib.reload(sm)
+    vs = [{'state': 'AA', 'official_host': 'a.gov'}, {'state': 'BB', 'official_host': 'b.gov,b2.gov', 'legiscan_args': '--session-start odd'}]
+    c = {'stage5': t, 'topic': 'tp', 'unit': 'state:aa,state:bb', 'level': 'state', 'state': 'AA', 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'legiscan-plan', 'official_host': 'a.gov'}
+    one, many = rr.steps(c, f'{t}/b')[7][1], rr.steps({**c, 'vote_states': vs}, f'{t}/b')[7][1]
+    assert 'state_legiscan.py plan' in one[0] and not any('state_votes_multi' in x for x in one), one
+    assert 'state_votes_multi.py' in many[0] and not any('state_legiscan.py' in x for x in many), many
+    assert many[-1].endswith('--host a.gov,b.gov,b2.gov') and any('legiscan-evidence-lines.ts' in x for x in many), many
+    try: rr.steps({**c, 'vote_states': vs, 'votes': 'federal'}, f'{t}/b')
+    except SystemExit as e: assert 'legiscan-plan' in str(e)
+    else: raise AssertionError('vote_states with another kind of votes')
+    # a state of the unit that is not listed stops the run before anything is read
+    assert sm.unlisted({**c, 'vote_states': vs}) == [] and sm.unlisted({**c, 'vote_states': vs[:1]}) == ['BB']
+    os.makedirs(f'{t}/b/legiscan'); json.dump({**c, 'vote_states': vs[:1]}, open(f'{t}/b/recipe.json', 'w'))
+    p = run('state_votes_multi.py', f'{t}/b', f'{t}/f', '--topic', 'tp', ok=False); assert p.returncode and 'does not name BB' in p.stderr, (p.returncode, p.stderr)
+    # each state keeps its own host and flags, and the joined files hold every state's rows
+    w = sm.commands('/d', '/f', 'tp', vs[1]); assert w[0][-6:] == ['--state', 'BB', '--host', 'b.gov,b2.gov', '--session-start', 'odd'] and w[1][4] == 'BB', w
+    for st, rows in (('aa', [['Ann', 'u1']]), ('bb', [['Bo', 'u2'], ['Cy', 'u3']])):
+        os.makedirs(f'{t}/{st}'); write_csv(f'{t}/{st}/pairs.csv', [{'full_name': n, 'source_url': u} for n, u in rows])
+        json.dump([[n, u] for n, u in rows], open(f'{t}/{st}/unmapped.json', 'w')); json.dump({u: 1 for _, u in rows}, open(f'{t}/{st}/rollcall-map.json', 'w'))
+    os.makedirs(f'{t}/o'); n = sm.join([f'{t}/aa', f'{t}/bb'], f'{t}/o')
+    assert (n['pairs.csv'], n['unmapped.json'], n['rollcall-map.json']) == (3, 3, 3), n
+    assert [r['full_name'] for r in csv.DictReader(open(f'{t}/o/pairs.csv'))] == ['Ann', 'Bo', 'Cy']
+    # a session gap in the second state stops the run too: only the first state used to be asked
+    seen = []; keep = rr.state_gap_stop, {k: os.environ.get(k) for k in ('LEGISCAN_DATASETS', 'LEGISCAN_DATASET_STATES')}
+    try:
+        rr.state_gap_stop = lambda b, resume, root, st: seen.append(st); os.environ.update(LEGISCAN_DATASETS=t, LEGISCAN_DATASET_STATES='AA,BB'); rr.gap_stop(c, f'{t}/b', 8)
+    finally:
+        rr.state_gap_stop = keep[0]
+        for k, v in keep[1].items(): os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
+    assert seen == ['AA', 'BB'], seen
+
+
+@check
 def evidence_never_cites_a_page_menu(t):
     """build_evidence.py added a passage around the FIRST place a page prints the surname: its title, then its menu.
     1,011 draft passages were menus (DE-256, 2026-12-26). It takes the first place that is real text instead."""

@@ -268,9 +268,13 @@ const LEGISCAN_SURNAME_MISSPELLINGS: Readonly<Record<string, readonly string[]>>
  * People a record made before a change of name lists under the earlier one, each checked by hand (one member number in
  * LegiScan for both names): our full name → the whole name the record prints. Exact entries only.
  * - CA, 2026-12-26: Akilah Weber Pierson (member 22918) is printed "Akilah Weber" in the sessions before 2025.
+ * And a given name the record gets wrong, checked against the legislature's own printed roll call:
+ * - KY, 2026-12-31: Cassie Chambers Armstrong is printed "Casey Chambers Armstrong" (HB 1 of 2026, Senate roll call
+ *   1665079, 31-5; the Senate's page prints one "ChambersArmstrong", with the same vote).
  */
 const LEGISCAN_FORMER_NAMES: Readonly<Record<string, readonly string[]>> = {
   'akilah weber pierson': ['akilah weber'],
+  'cassie chambers armstrong': ['casey chambers armstrong'],
 };
 
 /** A title before the name ("Dr. Darshana R. Patel", CA 2026-11-13) is not a given name. */
