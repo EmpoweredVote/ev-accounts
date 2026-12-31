@@ -1810,6 +1810,10 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    session with a person present. Fossil-fuels step 50 fetched one such page by mistake.
    (m) **Take our own header lines off a page a person saved** ("Opened: ..., <name> present") before it goes into `<batch>/pages/`: the
    evidence step copied that line, with a staff name, into a row meant for the draft (fossil-fuels step 50; caught before the write).
+   (n) **For every own-words answer, ask first who is speaking**, on the page itself, before the draw. Campaign-finance step 46
+   (122 people read again) corrected or re-labelled 17: a reporter's telling, a third party's portrait, the next letter in a file of
+   many letters, and acts filed as own words. **After a pass exactly at the mark, have everyone who was not drawn read too**
+   (39 more people, 132,000 tokens), and hold every miss.
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
    `evidence_basis: own-words`, and every seat at a level in the profile's `own_words_levels`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
    Stage 1. Then draw at least 30, or every one if there are fewer. Record the drawn ids in the same file.
