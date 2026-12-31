@@ -219,7 +219,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   `same-sex-marriage/pa-loc`, `same-sex-marriage/tx-loc`, `same-sex-marriage/wi-loc`,
   `same-sex-marriage/ga-01`, `same-sex-marriage/mo-01`, `same-sex-marriage/az-loc`,
   `same-sex-marriage/nd-02`, `same-sex-marriage/sc-02`,
-  `same-sex-marriage/us-07`, `same-sex-marriage/us-08`, `same-sex-marriage/md-02`.
+  `same-sex-marriage/us-07`, `same-sex-marriage/us-08`, `same-sex-marriage/md-02`,
+  `same-sex-marriage/mn-02`, `same-sex-marriage/mn-03`, `same-sex-marriage/id-02`,
+  `same-sex-marriage/mo-02`, `same-sex-marriage/us-09`, `same-sex-marriage/us-10`.
 - **A sponsorship missing from the printed list** (Georgia prints five names "and others", Missouri the lead sponsor
   only) counts only when LegiScan and Open States both list the person on that bill. `desk-check.json` gives each one
   under `found_in_both_collections`, with the reason it is not printed. A name in one collection only is held.

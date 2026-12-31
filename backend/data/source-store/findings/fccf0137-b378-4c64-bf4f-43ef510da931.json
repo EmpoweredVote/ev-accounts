@@ -243,6 +243,28 @@
         "fetched_at": "2026-12-30T20:43:24Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "79de04454af12b04f2eb4b7b1f101619a682138deb2588980c9051795aca32d1",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/20info/BTS_Web/Bill.aspx?SessionType=R&BillID=30635173",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-945-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 945 (2020): Bars discrimination based on sexual orientation or gender identity",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:35:31Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
