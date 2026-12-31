@@ -1,6 +1,55 @@
 {
   "politician_id": "f4b17b8d-893b-40c2-a885-1f0355edfb5c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "528ae719594f50baed415c17b9ffdd91cb395f44b936b7be0d7ebc6ba62b9dff",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2026/dec/01/union-leader-picked-to-fill-vacated-nevada-assembl/",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "passage": "(Immigration and Customs Enforcement) has created havoc in our community",
+      "note": "Said to the Clark County Commission on the morning of the appointment to the Nevada Assembly, 2026-12-01, in a list of problems the community faces. About immigration enforcement inside the country; it does not mention asylum or the border.",
+      "subjects": [
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 33 search",
+        "fetched_at": "2026-12-31T21:47:48.892Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/40d19a790ab0a5cc07ff97dacb45eb72375bcaa05c2d73ac190b4d10e52598c9",
+          "sha256": "40d19a790ab0a5cc07ff97dacb45eb72375bcaa05c2d73ac190b4d10e52598c9"
+        }
+      }
+    },
+    {
+      "id": "c2e353b185b2d677eea3c9bdc8fdebe73f8be5fce3d36f7e942e77669df3b100",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/on-the-agenda-for-nevadas-first-gen-z-legislator-affordability/",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "If there's anything that I can do to support that, I'm 100 percent in",
+      "note": "Interview given before the appointment of 2026-12-01 and printed in December 2026. The reporter says just before, in the reporter's own words, that this person thinks ICE should not be in the communities of Nevada and hopes to meet with colleagues on immigration enforcement; the quoted words answer that. It does not mention asylum or the border.",
+      "subjects": [
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 33 search",
+        "fetched_at": "2026-12-31T21:47:48.892Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2fa6229f8ae9dd5b9ec17e3d08d2a91585383bff76fac34adb66f1f12aaa599d",
+          "sha256": "2fa6229f8ae9dd5b9ec17e3d08d2a91585383bff76fac34adb66f1f12aaa599d"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -228,6 +277,24 @@
       "found": 0,
       "at": "2026-12-31T21:37:41.761Z",
       "by": "late additions step 32 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "two saved pages that quote this person on immigration enforcement, both read whole: lasvegassun.com, 2026-12-01, and the first interview in thenevadaindependent.com, December 2026",
+        "the pages of step 32 that name this person, searched for asylum, border and immigration: no words on asylum at the border",
+        "read and not filed: what the reporter of the interview says in own words about this person and ICE",
+        "gap: the Nevada legislature's site bars our tools, so committee minutes were not read"
+      ],
+      "found": 2,
+      "at": "2026-12-31T21:47:48.892Z",
+      "by": "late additions step 33 search"
     }
   ]
 }
