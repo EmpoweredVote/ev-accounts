@@ -1238,7 +1238,7 @@ run. Read that list.
 **A suit, a signed letter or a signed law must be named by its number** (`record-no-instrument`), and the number must stand in a stored
 passage. A federal suit: `No. 2:21-cv-00778`, from the first page of the ruling, plus the passage that lists the states. A signed
 law: the bill page that says "Signed by Governor" (New York: `S. 8357`). An attorney general's own notice often names the Act they sued under. Never cite a
-number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks.
+number you only saw in a search result. A quote that ends with your own full stop is not on the page: put the full stop outside the quote marks. (`unquote.py` moves it out since 2026-12-31; make the same change in the code file. After step 9, look for exact words that lost their marks: a recorded trim passes the check that compares texts with codes.)
 A court ruling often lists only the states ("the Plaintiff States"), so the verifier finds no name on it (`verified=0`). Cite the **filed complaint** too:
 its first page prints "by and through its Attorney General, <name>". For votes of a former House member the store has no instrument for, cite the Clerk's XML
 with the line `houseRollCallLineFor` (`src/lib/rollCallEvidence.ts`) builds by bioguide id. A Federal Register page can load as a 1,000-character stub: cite the
