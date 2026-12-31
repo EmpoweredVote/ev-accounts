@@ -209,6 +209,9 @@ run it again until it prints 0. List every version of a bill, one per Congress: 
 built. On same-sex-marriage (2026-12-31) 42 people had sponsored a bill that places them and had no act on file. Run
 `python3 -B scripts/stage5/missed_sponsors.py --tables … --acts … --roster … --ds … --answered … --out …` when the roster
 is final and again before the explanations. It reads files on disk and names the bills it could not read.
+Add `--twins <file>`: it lists bills nobody sorted that carry the title of a bill that places people. On the same topic six such
+bills placed 12 people who stood as "nothing found", "fits no answer" or without a result. Sort each twin from its own text first.
+A member page on malegislature.gov does not show the bills the member co-signed: a saved page without them proves nothing.
 
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds

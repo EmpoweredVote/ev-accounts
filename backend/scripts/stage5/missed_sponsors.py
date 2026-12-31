@@ -8,7 +8,11 @@ missing, and nothing errors: the person looks like someone with no record. On sa
 
   python3 -B scripts/stage5/missed_sponsors.py --tables '<stage5>/bill-table-??.json' --acts <stage5>/acts.tsv \
       --roster <stage5>/roster.tsv --ds <sessions folder> [--answered <file of ids>] [--states MD,TX] \
-      --out <leads.tsv>
+      --out <leads.tsv> [--twins <twins.tsv>]
+
+--twins also lists the bills nobody sorted that carry the title of a bill that places people (the other chamber, an
+earlier session), with their sponsors on the roster who have no answer. The first list cannot see them: it reads only
+bills in the table. A twin places nobody until its own text is read and sorted; a shared title can hide another text.
 
 Reads files on disk only. A lead is a lead: check the bill (session, title) and the name on the official sponsor list
 before it counts; namesakes are printed too. Bills whose session is not on disk are named, never counted as read.
@@ -93,32 +97,73 @@ def scan(st, bills, by, acts, answered, ds):
     return sorted(set(rows)), set(seen)
 
 
+def title_key(t):
+    """A title in plain words; '' when it is too short to name one bill ("Elections", "Relating to marriage")."""
+    n = re.sub(r'\W+', ' ', (t or '').lower()).strip()
+    return n if len(n) > 24 else ''
+
+
+def twins(st, bills, sorted_bills, by, answered, ds):
+    """[(unsorted bill, twin in the table, id, name, level, printed, title)]: same title as a bill that places people."""
+    num = lambda b: re.match(r'[A-Z]{2}-([A-Z]+)-?0*(\d+)-(\d{4})$', b)
+    known = collections.defaultdict(list)
+    for b in sorted_bills:
+        if num(b):
+            known[key(num(b)[1] + num(b)[2])].append((b, int(num(b)[3])))
+    titles, rest = {}, []
+    for f in _door.files(ds, st, '*', '*', 'bill', '*.json'):
+        n = os.path.basename(f)[:-5]
+        j = json.loads(open(f).read())['bill']
+        t, mine = title_key(j.get('title')), [b for b, y in known.get(key(n), []) if fit(y, j) == 2]
+        for b in mine:
+            if t and b in bills:
+                titles[t] = b
+        if t and not mine:
+            rest.append((n, t, j))
+    rows = set()
+    for n, t, j in rest:
+        if t in titles:
+            m = re.match(r'([A-Z]+?)0*(\d+)$', n.upper())
+            b = f"{st}-{m[1]}-{m[2]}-{j['session']['year_start']}" if m else n
+            rows |= {(b, titles[t], p['politician_id'], p['full_name'], p['level'], s, (j.get('title') or '')[:120])
+                     for p, s in missed(b, [x['name'] for x in j.get('sponsors', [])], by, set(), answered)}
+    return sorted(rows)
+
+
 def main(argv=None):
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for x in ('--tables', '--acts', '--roster', '--ds', '--out'):
         a.add_argument(x, required=True)
-    a.add_argument('--answered'); a.add_argument('--states')
+    a.add_argument('--answered'); a.add_argument('--states'); a.add_argument('--twins')
     a = a.parse_args(argv)
-    T = {}
+    every = {}
     for f in glob.glob(a.tables):
-        T.update({b: v for b, v in json.load(open(f))['bills'].items() if v.get('rung')})
+        every.update(json.load(open(f))['bills'])
+    T = {b: v for b, v in every.items() if v.get('rung')}
     RO = list(csv.DictReader(open(a.roster), delimiter='\t'))
     acts = {(r['politician_id'], r['bill']) for r in csv.DictReader(open(a.acts), delimiter='\t', quoting=3)}
     ok = set(open(a.answered).read().replace(',', ' ').split()) if a.answered else set()
     sts = a.states.split(',') if a.states else sorted({b[:2] for b in T})
-    rows, found, bills = [], set(), []
+    rows, found, bills, tw = [], set(), [], []
     for st in sts:
         b = [x for x in T if x[:2] == st]; bills += b
         by = surname_index([r for r in RO if r['state'] == st or (st == 'US' and r['level'] == 'federal')])
         r, f = scan(st, b, by, acts, ok, a.ds); rows += r; found |= f
+        if a.twins:
+            tw += twins(st, set(b), [x for x in every if x[:2] == st], by, ok, a.ds)
     with open(a.out, 'w') as w:
         w.write('bill\tpolitician_id\tfull_name\tlevel\tprinted\ttitle\n')
         w.writelines('\t'.join(r) + '\n' for r in rows)
+    if a.twins:
+        with open(a.twins, 'w') as w:
+            w.write('bill\ttwin\tpolitician_id\tfull_name\tlevel\tprinted\ttitle\n')
+            w.writelines('\t'.join(r) + '\n' for r in tw)
+        print(f'{len({r[0] for r in tw})} unsorted bills share a title with one that places people; {len({r[2] for r in tw})} people')
     gone = sorted(set(bills) - found)
     print(f'{len(bills)} bills that place people, {len(found)} read; {len(rows)} leads, {len({r[1] for r in rows})} people')
     if gone:
         print(f'NOT READ, no session on disk: {len(gone)}: ' + ' '.join(gone[:40]))
-    return 2 if not found else 1 if rows or gone else 0
+    return 2 if not found else 1 if rows or tw or gone else 0
 
 
 if __name__ == '__main__':

@@ -1792,6 +1792,28 @@
         "fetched_at": "2026-12-31T15:15:27Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4610ecd78a84b032fe0e094a8a3db5d4e2fa432eefda72567acc13faab03f736",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/Senate/2017/SJ_01-20-2017_Day_03.pdf",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-502-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 502 (2017): RELATING TO IN VITRO FERTILIZATION INSURANCE COVERAGE.",
+      "subjects": [
+        "a bill to extend required health insurance coverage in Hawaii for one-time in vitro fertilization to all couples, including same-sex couples"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 42 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T19:08:41Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
