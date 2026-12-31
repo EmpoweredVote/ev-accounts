@@ -508,6 +508,9 @@ def find(root, research, words, people, ctx, out):
     if unread:
         print(f'🔴 {len({x[1] for x in unread})} pages were NEVER READ (under {ps.SHORT} characters came), about {len({x[0] for x in unread})} of these people: '
               f'no hit there is not "nothing found"' + (f'; see {out}.unread.tsv' if out else '; --out lists them'), file=sys.stderr)
+    far = len({x[2] for x in lines if x[2].startswith('store:')})
+    if far:
+        print(f'🔴 {far} pages with hits are not files here (`store:` in the file column): a script of your own reads them with saved_pages.text_of(os.path.join(saved_pages.CACHE, name[6:])), or it skips them', file=sys.stderr)
     print(f'{len(people)} people asked, {len({t[0] for t in todo})} have saved pages, {len({t[2] for t in todo})} pages read, '
           f'{len({x[0] for x in lines})} people with the words, {len(gone)} files gone; '
           f'{len({x[1] for x in apart})} pages with the words name nobody' + (f', see {out}.nobody.tsv' if out else ''), file=sys.stderr)
