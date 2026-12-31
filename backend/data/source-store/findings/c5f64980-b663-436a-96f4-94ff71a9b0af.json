@@ -1,6 +1,27 @@
 {
   "politician_id": "c5f64980-b663-436a-96f4-94ff71a9b0af",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c265ac6b70033d475ceae7280aacca67a88c6e9f320c8745862ca8555193c4f3",
+      "kind": "own-words",
+      "url": "https://larryinfishers.com/2016/06/13/fishers-mayor-scott-fadness-reacts-to-orlando-mass-shooting",
+      "date": "2016-06-13",
+      "date_precision": "day",
+      "passage": "It’s the right thing to do before this happened, and it’s still the right thing to do",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

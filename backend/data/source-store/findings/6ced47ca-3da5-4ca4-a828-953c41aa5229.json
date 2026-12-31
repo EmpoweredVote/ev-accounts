@@ -1,6 +1,27 @@
 {
   "politician_id": "6ced47ca-3da5-4ca4-a828-953c41aa5229",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ce10565b35206cec6fbf6f72f756a6d6afdfd56e258e67abb16927cd6fc8e423",
+      "kind": "own-words",
+      "url": "https://www.cityofmadison.com/council/district16/about",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "He has been leading the organization’s policy efforts to increase Wisconsin’s nondiscrimination protections",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

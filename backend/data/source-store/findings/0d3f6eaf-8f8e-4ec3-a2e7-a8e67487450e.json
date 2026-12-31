@@ -1,6 +1,27 @@
 {
   "politician_id": "0d3f6eaf-8f8e-4ec3-a2e7-a8e67487450e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "65d8837c5f6dd39422de3d5522a73c1ca0001a4f58121f75c4f36b7d4a6b0813",
+      "kind": "own-words",
+      "url": "https://pasadenanow.com/main/?p=553019",
+      "date": "2024-10-22",
+      "date_precision": "day",
+      "passage": "Guaranteeing marriage equality will contribute to the economic and emotional well-being of LGBTQ couples and their children in Pasadena.",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

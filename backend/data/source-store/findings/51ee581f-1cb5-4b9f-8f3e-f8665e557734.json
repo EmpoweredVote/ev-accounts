@@ -1,6 +1,27 @@
 {
   "politician_id": "51ee581f-1cb5-4b9f-8f3e-f8665e557734",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5caa9aa2180f62f4a4b785716fbe7117da5a140f82d8337ab2086deabe08c1e8",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/61662/race/15380/election/891",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2022-05-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
