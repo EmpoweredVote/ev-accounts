@@ -228,6 +228,11 @@ export const printsSignature = (text: string, date: string): boolean => {
   // Utah's bill history is a table of day, action, owner: "3/24/2022 Governor Signed Lieutenant Governor's office for filing".
   // Colorado's is day, location, action: "04/07/2025 Governor Governor Signed".
   if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) (?:Governor )?Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
+  // Iowa's bill history is a table of day, action, journal page: "January 24, 2023 Signed by Governor . H.J. 177 .".
+  if ([...t.matchAll(/(?<![\w,])([A-Z][a-z]+ \d{1,2}, \d{4}) Signed by Governor ?\. ?[HS]\.J\. \d+/g)].some((m) => printsDate(m[1], date))) return true;
+  // Louisiana's is month and day, chamber, action, and the year stands in the page's heading: "06/19 S Signed by the Governor. Becomes Act No. 1.".
+  if ([...t.matchAll(/(?<![\d/])(\d{2}\/\d{2}) [HS] Signed by the Governor\. Becomes Act No\. \d+/g)].some((m) => m[1] === `${date.slice(5, 7)}/${date.slice(8)}`)
+    && printsDate(t, date)) return true;
   // Oregon's bill history is the open data service's list: "ActionDate":"2024-03-20T15:37:54","ActionText":"Governor signed.".
   if ([...t.matchAll(/"ActionDate": ?"(\d{4}-\d{2}-\d{2})T[\d:.]*", ?"ActionText": ?"Governor signed\.?"/g)].some((m) => m[1] === date)) return true;
   // South Dakota's action log gives two days for a signature: ActionDate is the day the Senate read the governor's letter, ActionDate2 the day the governor signed.

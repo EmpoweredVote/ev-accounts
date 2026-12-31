@@ -594,6 +594,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- **Governors: what counts as an act** (school-vouchers, 2026-12-30). A signature counts for the group the law reaches. **Read the law as signed:** a governor
+  can sign a bill and strike part of it (Wyoming HB 166 of 2024: the bill reached five times the poverty level, the law one and a half; the legislature's bill data
+  prints the struck words). A veto of a bill is like a No vote: explained, no answer. An announcement without an official instrument is the governor's own words, and so is a
+  veto message. The verifier reads the signature line of the bill histories of Iowa, Louisiana, Utah, Nebraska, Wyoming, Texas and Idaho from an `official-records.json` with act `signed`;
+  where only a news page names the governor, cite the page's own sentence (25 words or more), never a cut from our saved copy with its header lines.
 - **A South Dakota signature has two days** (campaign-finance, 2026-12-30). The dataset gives the day the Senate read the governor's letter. The governor signed on
   `ActionDate2` of `sdlegislature.gov/api/Bills/ActionLog/<bill id>`; save that page for the `signed` record, the verifier reads it.
 - **A bill page can list the authors of both chambers** (campaign-finance, 2026-12-30). A Minnesota page prints "Authors (5) ..." and then
@@ -1327,6 +1332,7 @@ check passes with such rows, and once the others are approved the check set cann
 cause is a sponsor list whose saved words do not match the page as the checker reads it (`span_too_short`), save the list as a `sponsor` record in
 `official-records.json` and run again from step 7.
 A row skipped for a blind check stays pending after a later batch answers the person, and somebody could approve its old value.
+`approve-batch.ts` refuses such a row (`OLDER_ROW`) since 2026-12-31: three people had got their old rung back that way.
 After the write that ends such a hold, run `close-answered-reviews.ts --topic <key> --stage5 <abs>/stage5` (a dry run; `--apply`
 closes): it closes a row only when the draft holds a newer approved answer equal to the code file, and prints why it keeps the
 others. Each person it keeps, and each `MISSING ... seated: no answer row` of step 16, needs a result or a reason on file: one

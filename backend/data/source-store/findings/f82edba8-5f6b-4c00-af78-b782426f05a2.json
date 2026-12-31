@@ -1,6 +1,27 @@
 {
   "politician_id": "f82edba8-5f6b-4c00-af78-b782426f05a2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2df89dd55c916eda76e6bdf77ed0db9794c6f9a99d97293a3fefc88ca73207b0",
+      "kind": "own-words",
+      "url": "https://www.sf.gov/news--san-francisco-celebrates-pride-weekend-over-200-wedding-ceremonies-city-hall",
+      "date": "2024-06-28",
+      "date_precision": "day",
+      "passage": "We also recognize the long hard-fought road to marriage equality and continued fight for equal rights",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

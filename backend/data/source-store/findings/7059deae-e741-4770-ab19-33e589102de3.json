@@ -1,6 +1,27 @@
 {
   "politician_id": "7059deae-e741-4770-ab19-33e589102de3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2e7838040fb94fd4b105ac49fc33c0d29366f1153ee92e91581b41323f49d7af",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/2021-02-03/mecklenburg-commissioners-approve-resolution-backing-equality-for-lgbtq-community",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "passage": "I personally have never been excluded or harassed because of the person I love or how I view myself or describe myself",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

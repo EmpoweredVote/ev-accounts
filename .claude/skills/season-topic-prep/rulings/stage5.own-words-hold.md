@@ -97,3 +97,12 @@ ruled:
   were in no earlier run. The seats are the same in both runs, so the check shows repeatability on seats two first
   readers had already agreed on. One fresh Opus reader per packet. The two misses, one in each run, are held. Record: the
   local planning folder `s3-prep-healthcare/stage5/blind-check/`.
+- **Retired for `same-sex-marriage`** (2026-12-30, under Chris Andrews' standing rule that only rung wording and what voters
+  see go to him): blind check run 2 agreed on 57 of 60 own-words seats (mark 57, so exactly at the mark) and on 20 of 20
+  seats that rest on a signed paper or a plain questionnaire answer (mark 19). Each of two fresh Opus readers read every
+  person, and a seat counts only when both gave the code's answer. One reader gave a rung to 1 of 25 blanks, the other to
+  none (limit 1). The marks were set before each reading. Run 1 agreed on 55 of 60 (mark 57), so it released nothing; its
+  misses led to three coder notes, three corrected codes and three more held seats, not to a change of rung wording.
+  Everyone scored in run 2 was new to the check. Because the pass was at the mark, one more reader then read all 185
+  own-words seats that neither run had covered: 176 agreed. Every seat that differed in any reading, and is not
+  corrected, is held (16). Record: the local planning folder `s3-prep-same-sex-marriage/stage5/blind-check/`.
