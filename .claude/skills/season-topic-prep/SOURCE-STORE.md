@@ -209,6 +209,9 @@ a voter guide questionnaire asks about ten topics at once.
   Its lines say `NOT OPENED ... not readable`, the same words as for a closed site. School vouchers, 2026-12-31: a short outage in step 30
   put 748 addresses of a second search on the "closed" list, and no later round asked for them; asked again an hour later, 437 of them gave text.
   Search the logs of every search for `NOT A RESULT` before anyone is called "nothing found". Ask once more, then leave it.
+  ⚠ The message can also be a false alarm: it counts sites, not addresses. Healthcare, 2026-12-31: 347 of 353 addresses stood on two sites
+  that refuse our tool, and two small sites that answered set it off twice. If it comes again on the second round, look at what each
+  site's robots file answers: 401, 403, 429 or an empty 202 is a refusal, so the site is closed. Ask a third time only for sites that answer 200.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
