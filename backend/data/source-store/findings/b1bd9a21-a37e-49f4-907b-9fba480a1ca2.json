@@ -712,6 +712,28 @@
         "fetched_at": "2026-12-31T01:47:05Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5668c4fbd9b9a45ca08cf4f5a2a98c843a4631c10bd94266050ec830192a6cb4",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S1984.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1984-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 1984 (2025): An Act establishing an empowerment scholarship tax credit to expand educational opportunities",
+      "subjects": [
+        "create a state tax credit for donations to private school scholarships for students from low- and moderate-income families or in foster care"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

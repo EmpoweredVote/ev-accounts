@@ -504,6 +504,72 @@
         "fetched_at": "2026-12-30T22:58:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ba53fc71d7e01485b7ca4f86b1a0d8d4efb72b5ad53524a8e5985e6b698fee65",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2557",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2557-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2557 (2023): Relating to school choice.",
+      "subjects": [
+        "create accounts with public school money for tuition and other costs of schooling elsewhere, for students who qualify for free or reduced-pr"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2b3ca0eefa1c6a41497e7df23d73f0ab8728371adc78339b770160d4091a31d2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2560",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2560-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2560 (2023): Relating to education savings accounts; declaring an emergency.",
+      "subjects": [
+        "create accounts with public money for private school tuition and other school costs, open to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3e358f6bf590eb2b2f8810ca0f76fdf922de6c1104f177dc748f38ecc3488bd1",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/HB4161",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4161-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4161 (2024): Relating to school choice.",
+      "subjects": [
+        "create accounts with public money for tuition and other costs of schooling elsewhere, for low-income families at first and later for familie"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

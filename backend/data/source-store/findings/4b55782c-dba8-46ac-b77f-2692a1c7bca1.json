@@ -691,6 +691,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6c8cc10183a011ca3a02c16d66a9967d99003c06612ceb17b8a3fc429cd4d790",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=273&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-273-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 273 (2025): RELATING TO SCHOOL CHOICE SCHOLARSHIP PROGRAM.",
+      "subjects": [
+        "create state-funded scholarships for private school tuition, for families earning up to four times the poverty level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

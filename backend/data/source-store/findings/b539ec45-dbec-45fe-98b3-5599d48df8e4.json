@@ -668,6 +668,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bc800293324aacc8b352720c00ccd1c1981e9b59ea26130c6b83958da95cc4a9",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/26800",
+      "date": "2018-04-17",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-83-2018",
+      "act": "yea",
+      "motion": "third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CO Senate, third reading, 2018-04-17: yea (tally 18–17).",
+      "subjects": [
+        "create a state tax credit for people who pay private school tuition for a child who was in public school or is just starting school, with no"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

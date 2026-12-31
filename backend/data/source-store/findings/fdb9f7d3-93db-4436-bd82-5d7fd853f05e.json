@@ -2080,6 +2080,28 @@
         "fetched_at": "2026-12-30T08:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3547556828bd2923a6f6392450c5cba7f37de92e7ab2fc3151f0bb92a8530fe9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1066?ys=2020RS",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1066-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1066 (2020): Income Tax - 529 College Investment Plans - Elementary and Secondary Education Expenses",
+      "subjects": [
+        "keep Maryland's income tax break for college savings accounts from covering elementary and high school costs, such as private school tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

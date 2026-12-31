@@ -2386,6 +2386,50 @@
         "fetched_at": "2026-12-30T22:39:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "333fe46b88194a58feb78ddcdc03d94b9bc3809ce5fe48873e39be800268c3b4",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5200&Year=2021&Initiative=false",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5200-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 5200 (2021): Establishing a tax credit for contributions to student scholarship organizations.",
+      "subjects": [
+        "create a state tax credit for donations to private school scholarships for students who get special education or are in foster care"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c29a25d8e88fa3dfaf56af0d680054a54eef53aff12352a75b15bb479c5c0cd7",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5205&Year=2021&Initiative=false",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5205-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 5205 (2021): Establishing a K-12 education voucher program.",
+      "subjects": [
+        "give every child whose parent asks for it a state voucher that can pay for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
