@@ -7,7 +7,9 @@
  * Fossil fuels, 2026-12-27: the notes said "about 470 people have no result"; the tracker page said 913. The 470 was one
  * step's own list. Ten officials who stay in office were on no list; judged, eight got a result and a ninth soon after.
  *
- *   leaving    somebody else won the seat in the last 120 days, and this person won no seat: not written (ruling 2026-11-04)
+ *   leaving    somebody else won the seat in the last 120 days, and this person won no seat: not written (ruling 2026-11-04).
+ *              Not a person appointed after the election because the winner gave the seat up: they stay, so they need a result.
+ *              (A Washington state representative was hidden on every topic for a day, 2026-12-31)
  *   reason     the reasons file has a line for the person: <politician_id> TAB <reason>. One line each; "a page we could not
  *              read" names the page. An office the topic is not asked of (courts, education boards) is a reason too
  *   searched   the store records a search of their own words for this topic and season, and no reason is on file
@@ -33,14 +35,23 @@ export function ownWordsSearch(searches: Search[], topic: string, season: number
 }
 
 /** Seats somebody else took: as many winners on file as the race has seats, and none of them is the person. */
-export function seatLost(id: string, officeId: string | null, winners: { office_id: string; politician_id: string | null; seats: number }[], won: Set<string>): boolean {
-  if (won.has(id) || !officeId) return false;
+export function seatLost(id: string, officeId: string | null, winners: { office_id: string; politician_id: string | null; seats: number }[], won: Set<string>, stay = new Set<string>()): boolean {
+  if (won.has(id) || !officeId || stay.has(`${id} ${officeId}`)) return false;
   const here = winners.filter((w) => w.office_id === officeId);
   return here.length > 0 && here.length >= Math.max(1, ...here.map((w) => w.seats));
 }
 
-export function groupOf(p: { lost: boolean; reason: string | undefined; searched: boolean }): Group {
-  if (p.reason) return 'reason';
+export type Term = { office_id: string; politician_id: string; after_election: boolean; term_end: string | null; successor: boolean };
+/** Who holds a seat that somebody else won, and keeps it: they took it after that election, with no end date and no later term on file. */
+export function stayers(terms: Term[]): Set<string> {
+  return new Set(terms.filter((t) => t.after_election && !t.term_end && !t.successor).map((t) => `${t.politician_id} ${t.office_id}`));
+}
+
+/** A line that says the person is leaving or lost the seat is no reason for somebody who keeps it. */
+const SAYS_LOST = /^(leaving\b|lost the seat|left out of the search: seat won)/i;
+
+export function groupOf(p: { lost: boolean; reason: string | undefined; searched: boolean; stays?: boolean }): Group {
+  if (p.reason && !(p.stays && SAYS_LOST.test(p.reason))) return 'reason';
   if (p.lost) return 'leaving';
   return p.searched ? 'searched' : 'unsearched';
 }
@@ -94,15 +105,24 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       from essentials.race_candidates rc join essentials.races r on r.id = rc.race_id join essentials.elections e on e.id = r.election_id
       left join essentials.politicians p on p.id = rc.politician_id
      where rc.result = 'won' and e.election_type <> 'primary' and e.election_date <= current_date and e.election_date >= current_date - 120`)).rows;
+  const terms = (await pool.query(`select ot.office_id::text office_id, ot.politician_id::text politician_id, ot.term_end::text term_end,
+           ot.term_start > (select max(e.election_date) from essentials.races r join essentials.elections e on e.id = r.election_id
+              join essentials.race_candidates rc on rc.race_id = r.id and rc.result = 'won'
+             where r.office_id = ot.office_id and e.election_type <> 'primary' and e.election_date <= current_date) after_election,
+           exists (select 1 from essentials.office_terms x where x.office_id = ot.office_id and x.politician_id is distinct from ot.politician_id and x.term_start > ot.term_start) successor
+      from essentials.office_terms ot
+     where ot.office_id = any($1::uuid[]) and ot.politician_id is not null and ot.term_start <= current_date and (ot.term_end is null or ot.term_end >= current_date)`,
+    [[...new Set(winners.map((w) => w.office_id).filter(Boolean))]])).rows as Term[];
   await pool.end();
   if (!roster.length || !have.size || !season) { console.error(`${topic}: roster ${roster.length}, results ${have.size}, season ${season}: nothing was checked`); process.exit(2); }
   const won = new Set<string>(winners.filter((w) => w.politician_id).map((w) => w.politician_id));
+  const stay = stayers(terms);
   const store = storePaths(join(fileURLToPath(new URL('../../', import.meta.url)), 'data', 'source-store'));
   const left = roster.filter((r) => !have.has(r.politician_id)).map((r) => {
     const f = store.findings(r.politician_id);
     const searched = existsSync(f) && ownWordsSearch(JSON.parse(readFileSync(f, 'utf8')).searches ?? [], topic, season);
-    const lost = r.leaving === 'yes' || seatLost(r.politician_id, r.office_id, winners, won);
-    return { ...r, searched, group: groupOf({ lost, reason: reasons.get(r.politician_id), searched }) };
+    const lost = r.leaving === 'yes' || seatLost(r.politician_id, r.office_id, winners, won, stay);
+    return { ...r, searched, group: groupOf({ lost, reason: reasons.get(r.politician_id), searched, stays: stay.has(`${r.politician_id} ${r.office_id}`) }) };
   });
   const n = (g: Group) => left.filter((r) => r.group === g).length;
   console.log(`${topic}: ${roster.length} on today's roster, ${left.length} without a result: ${n('leaving')} leaving, ${n('reason')} with a reason on file, ${n('searched')} searched without a reason, ${n('unsearched')} neither`);

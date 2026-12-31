@@ -1465,6 +1465,9 @@ roster said 913, and ten who stay in office were on no list. Judged, nine of the
 **before** the working files go to private storage: the lists it needs had to be brought back.
 It also names a winner whose record is switched off: find the same person's active record and give that one the result
 (healthcare, 2026-12-30: a member-elect of Congress had no result on six topics).
+🔴 **A person appointed after the election because the winner gave the seat up stays in office and needs a result.** Until
+2026-12-31 the check called them "leaving": three state legislators (two in Nevada, one in Washington) were hidden, or had a
+reason line that said somebody else won the seat. The check now names them and does not accept such a line for them.
 
 🔴 **A finished topic does not stay finished: repeat the check on all of them** after anyone is seated, and just before the
 season opens: `npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --planning <abs .planning>` (seconds; reads only).
