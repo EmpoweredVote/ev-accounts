@@ -101,7 +101,8 @@ opens the best of these by hand at the end (STAGE5.md section 9), and the title 
   ordinance number in `instrument_id` form if you know it (`IN-SB-483-2011`), the motion for a vote, and the
   official URL. Set `local_record: true` for a city, county or school-board ordinance or resolution. With no
   `instrument_id`, `motion` must name the act ("Ordinance 2024-7, clinic buffer zone"), so two acts on one
-  minutes page stay apart.
+  minutes page stay apart. The same holds for two bills in one day's journal ("HB171, House passed 3rd reading"):
+  the import refuses records that would replace each other.
 - **The date** of the act or the words (not the date you fetched it), with its precision.
 - **A short plain note** of what it says, in your own words, with no judgement of the person. 🔴 Never name a
   party, in notes, subjects or places (an import refuses it). That includes a bare site name in `places` that

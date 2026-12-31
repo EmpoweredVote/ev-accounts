@@ -122,6 +122,28 @@ export function reporterWords(findings: Pick<Finding, 'kind' | 'passage'>[]): st
   }).map((f) => f.passage!);
 }
 
+/** The first bill number a note names ("HB171 of 2011", "S.B. 60"), without dots and spaces. */
+const billInNote = (note: string) =>
+  /\b(?:[HSA]\.? ?(?:J|C)?\.? ?[BRFP]|L\.? ?D)\.? ?\d+\b/i.exec(note)?.[0].replace(/[. ]/g, '').toUpperCase();
+
+/**
+ * Records that would vanish without a word: the store keeps one finding per id, and the id of a record with no
+ * instrument_id is its page, act, date and motion. Two bills voted on the same day in one journal then have one id.
+ * Five of 42 votes were lost so, while the import printed all 42 (late additions, 2026-12-31).
+ */
+export function lostRecords(findings: Finding[], onFile: Finding[]): string[] {
+  const out: string[] = [];
+  findings.forEach((f, i) => {
+    if (f.kind !== 'record') return;
+    const twin = findings.slice(0, i).find((x) => x.id === f.id);
+    const stored = onFile.find((x) => x.id === f.id);
+    const [a, b] = [billInNote(f.note), stored && billInNote(stored.note)];
+    const other = twin ?? (a && b && a !== b ? stored : undefined);
+    if (other) out.push(`"${f.note.slice(0, 80)}" has the same page, act, date and motion as "${other.note.slice(0, 80)}"; name the bill in motion, or the store keeps one of the two`);
+  });
+  return out;
+}
+
 export function importFindFile(
   json: unknown, topicKey: string, season: number, by: { by: string; at: string },
   expect?: { fileId: string; onRoster: Set<string> },
