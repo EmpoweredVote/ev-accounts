@@ -28,9 +28,9 @@ import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 import { CliFlagError, flag as readFlag, loadBackendEnv } from './lib/cliEnv.js';
 import { resolveSeasonTarget, seasonSpecFromArgv, SeasonTargetError } from './lib/seasonTarget.js';
-import { upsertFindings } from './lib/sourceStore.js';
+import { PersonFindingsSchema, storePaths, upsertFindings } from './lib/sourceStore.js';
 import { formatRosterTsv, parseRosterTsv } from './lib/stage5Roster.js';
-import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit, reporterWords } from './lib/stage5Find.js';
+import { importFindFile, lostRecords, nextBatch, noteOnlyQuotes, parseUnit, reporterWords } from './lib/stage5Find.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
@@ -75,6 +75,8 @@ async function main(): Promise<number> {
         // topic and season do not change what is refused; the roster check is the import's own (it needs the roster)
         const pf = importFindFile(JSON.parse(readFileSync(abs('check', file), 'utf8')), 'check', 0, { by: 'check', at: new Date(0).toISOString() },
           { fileId: name.replace(/\.json$/, ''), onRoster: new Set([name.replace(/\.json$/, '')]) });
+        const lost = lostRecords(pf.findings, []);
+        if (lost.length) throw new Error(lost.join('; '));
         console.log(`OK ${name}: ${pf.findings.length} finding(s)`);
         lookAt(name, pf.findings);
       } catch (e) {
@@ -116,6 +118,9 @@ async function main(): Promise<number> {
     try {
       const pf = importFindFile(JSON.parse(readFileSync(file, 'utf8')), topic, season, { by, at: statSync(file).mtime.toISOString() },
         { fileId: name.replace(/\.json$/, ''), onRoster });
+      const at = storePaths(store).findings(pf.politician_id);
+      const lost = lostRecords(pf.findings, existsSync(at) ? PersonFindingsSchema.parse(JSON.parse(readFileSync(at, 'utf8'))).findings : []);
+      if (lost.length) throw new Error(lost.join('; '));
       upsertFindings(store, pf);
       lookAt(name, pf.findings);
       people++;
