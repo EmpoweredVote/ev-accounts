@@ -889,6 +889,50 @@
         "fetched_at": "2026-12-31T01:40:47Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9d534bbae34df9e901dce8834499685ea54f7e91d5b44e1040c95ea97ed01e98",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1268&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1268-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1268 (2025): RELATING TO FAMILY LEAVE.",
+      "subjects": [
+        "a bill to let workers in Hawaii take family leave to care for a domestic partner, or a domestic partner's child, regardless of gender"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "84f4d4a58c728fa5141d7c3934466cd6c48e312831bddef0f77be81fcbbe89f5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=758&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-758-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 758 (2025): RELATING TO SEX-BASED DISCRIMINATION.",
+      "subjects": [
+        "a bill to strengthen protections in Hawaii education programs against sex discrimination, including discrimination based on sexual orientati"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 41 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T05:38:50Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
