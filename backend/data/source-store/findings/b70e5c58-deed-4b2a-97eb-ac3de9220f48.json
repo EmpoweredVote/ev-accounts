@@ -1,6 +1,29 @@
 {
   "politician_id": "b70e5c58-deed-4b2a-97eb-ac3de9220f48",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d59d182da9ef6ea52aa2a2980d6b8dfeb7297f837d3bafbe172fa19cf54ad06d",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=84R&Bill=SB673",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-673-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 673 (2015): Relating to the funding and issuing of marriage licenses and certifications and the recognition of certain marriages.",
+      "subjects": [
+        "a bill to stop state and local governments in Texas from licensing or recognizing marriages that do not fit the definition in the state cons"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T06:51:44Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "healthcare",
