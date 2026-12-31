@@ -348,6 +348,18 @@ opened, the reader said "no answer", and only the surname found it. Read each hi
 🔴 **A script that cuts passages near a person's name takes the first name from `scripts/stage5/first_names.py`** (campaign finance step 37,
 2026-12-31). The copied `near.py` compared three letters, so a page that prints "Tom" was dropped for a Thomas and "Michael" for a Mike, and
 nothing said so: 340 pages, and 81 people who had seemed to have no page. A known person whose questionnaire was on file showed it.
+🔴 **An early look at a search must not leave a file that the final run takes as its base** (campaign finance step 38, 2026-12-31). The copied
+`saved_sites.py` kept the first list of own sites it saw. It was run once with 40% of the searches done, so 27 own sites that only the later
+searches brought were never opened, and nothing said so. After the crawl, compare: every host of `sites.py` is in `own-links.json` or on the drop list.
+🔴 **Puerto Rico needs Spanish in the search text, in the word filter AND in the kinds of statement** (same step). With all three, 51 of 80 officials
+had a passage, among them a bill to bar gifts from contractors and words against such a ban, which the English patterns would have passed over.
+🔴 **Two blind readers who agree do not know whose words they read** (campaign finance step 39, 2026-12-31). Names are taken out before the reading,
+so of 97 people with an answer from a reader 13 were namesakes (another state, another decade) and 6 were given another speaker's words from the same
+document (a party questionnaire, a printed voter guide, a journal, a colleague's biography). Open the page of every answer before it counts: state,
+year, and whose block it is. If the real speaker is on the roster, the words go to them. A reporter's telling stays a lead, also when all readers agree.
+🔴 **A page that tells of an act and names no bill: look for the bill before the lead is put aside** (campaign finance step 41, 2026-12-31). A newspaper said
+that a Massachusetts senator had backed a ban on gifts from lobbyists. The state's site had the bill (S 1482 of 2013); our list, made from titles, lacked it,
+because the title speaks of "pay-to-play". It changed three sponsors. `cited_bills.py` cannot find such a bill: the page gives no number.
 🔴 **An Open States vote labelled "Committee or not placed" is a floor vote when the tally is the size of the chamber** (same step): that
 label stands on every Colorado, Nevada, Maine and Maryland floor vote. And compare bill numbers without the session prefix and
 zeros: Colorado `SB21-242` is `SB242` in one source, Tennessee `HB0978` is `HB978`.

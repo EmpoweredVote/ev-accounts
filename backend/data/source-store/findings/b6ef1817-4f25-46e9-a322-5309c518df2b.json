@@ -344,6 +344,26 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0aa1bc5730506ff68b36b24b2b50795256ea380af8971c2888c711928c1ca6e5",
+      "kind": "own-words",
+      "url": "https://www.branch.vote/races/2024-georgia-general-elections-ga-state-state-representative-ga-house-43/candidates/solomon-adesanya",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "wants segregated schools through a systematic process called 'school vouchers.'",
+      "note": "own words on public money for private school (step 35)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 35",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
