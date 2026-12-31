@@ -11610,6 +11610,54 @@ def auto_yes_lets_a_signatures_only_school_vouchers_batch_through_without_a_list
 
 
 @check
+def auto_yes_lets_a_campaign_finance_batch_through_on_one_roll_call_or_on_signatures(t):
+    """Chris Andrews, 2026-12-30: a campaign-finance batch may be written with one roll call when every cited vote was
+    compared, and without any when it rests on signatures alone; every cited signature must be on the official bill page.
+    Two roll calls that were not both compared, a missing name, an act nobody compared or another topic is refused."""
+    n = 0; ONE = 'process.campaign-finance-one-roll-call'; SIG = 'process.campaign-finance-signatures-only'
+    def go(want, word, codes=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        sig = k.get('uncompared_ruling') == SIG
+        for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'] if sig else ['f3', 'v1'], 'c': [], **(codes or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'campaign-finance', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 3, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+        k = {'topic': 'campaign-finance', 'batch': 'in-01', 'roll_calls_compared': 0 if sig else 1, 'member_votes_compared': 0 if sig else 1, 'cosponsorships_compared': 3,
+             'cosponsor_names_not_found': [], 'uncompared_ruling': ONE, 'not_compared': 'nothing: one roll call is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    for rule in (ONE, SIG):
+        log = go(0, f'lifted for this batch by {rule}', uncompared_ruling=rule)
+        for end in (f'rulings/{rule}.md', 'codes/a.json', 'pids-write.txt'):
+            assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+        go(0, f'lifted for this batch by {rule}', uncompared_ruling=rule, batch='zz-01')   # later states need no listing
+        go(1, 'covers campaign-finance only', uncompared_ruling=rule, topic='healthcare')
+        go(1, '1 signature(s) not found on the official bill', uncompared_ruling=rule, cosponsor_names_not_found=['Ann A IN-HB-1-2025'])
+        go(1, 'found_in_both_collections is for', uncompared_ruling=rule, cosponsor_names_not_found=['Ann A IN-HB-1-2025'], found_in_both_collections=[{}])
+        go(1, '`cosponsor_names_not_found` must be a list', uncompared_ruling=rule, cosponsor_names_not_found=None)
+        go(1, 'has a position that cites no act', uncompared_ruling=rule, codes={'b': []})
+        go(1, 'differences is 1', uncompared_ruling=rule, differences=1)
+        go(1, 'Russo is coded twice', uncompared_ruling=rule, odd=['Russo is coded twice'])
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    # one roll call: votes alone pass too (Kentucky); none or an uncompared act does not
+    go(0, f'lifted for this batch by {ONE}', codes={'a': ['v1'], 'b': ['v2']}, member_votes_compared=2, cosponsorships_compared=0)
+    go(1, 'whose one roll call was compared', roll_calls_compared=0, member_votes_compared=0)
+    go(1, 'the results cite 5 act(s), but 3 signature(s) and 1 vote(s)', codes={'a': ['f1', 'f2', 'v2']})
+    # signatures alone: a vote belongs under the other ruling
+    go(1, 'this one has votes', uncompared_ruling=SIG, roll_calls_compared=1, member_votes_compared=40)
+    go(1, 'the results cite 4 act(s), but 3 signature(s)', uncompared_ruling=SIG, codes={'b': ['f3', 'a-vote']})
+    go(1, 'cosponsorships_compared must be the true count', uncompared_ruling=SIG, cosponsorships_compared=0)
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    for i, attr in ((1, 'ONE_CALL_CF_RULING'), (10, 'SIGNATURES_CF_RULING')):
+        B = glob.glob(f'{t}/{i}/s3-prep-tp/stage5/write/in-01')[0]; assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+        text = open(getattr(a, attr)).read(); assert 'status: active' in text
+        open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); setattr(a, attr, f'{t}/off.md')
+        assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
+@check
 def auto_yes_lets_a_same_sex_marriage_batch_through_when_every_sponsorship_is_on_the_official_list(t):
     """Chris Andrews, 2026-12-30: a same-sex-marriage batch may be written with fewer than two roll calls compared when
     every cited sponsorship is on the official sponsor list. Unlike healthcare's ruling it may cite votes too, but each

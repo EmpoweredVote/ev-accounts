@@ -1709,7 +1709,8 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    waiting and say so; do not add a person with votes only to pass it. Healthcare has Chris's yes for batches that rest on
    signatures alone (`process.healthcare-signatures-only`), school-vouchers for every such batch, unlisted
    (`process.school-vouchers-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
-   (`process.same-sex-marriage-sponsor-lists`). Healthcare and same-sex-marriage list each batch there, after every signature
+   (`process.same-sex-marriage-sponsor-lists`), and campaign-finance for every batch with signatures alone
+   (`process.campaign-finance-signatures-only`) or with one roll call (`process.campaign-finance-one-roll-call`), unlisted. Healthcare and same-sex-marriage list each batch there, after every signature
    was found on the official bill.
    Same-sex-marriage batches of own words or signed papers have `process.same-sex-marriage-own-words`; they stay in review.
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
