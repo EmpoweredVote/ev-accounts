@@ -528,6 +528,67 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "44f27b58891724c01b4b9f01640fde00a835ecc6fabe3cd216af5b1f262822f4",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB897.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "relating to prior authorization of health care services.",
+      "note": "ACT: title of Senate Bill 897 (Missouri, 2026)",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d20efbb70d66466808fe3e28ee1be371fe907fc0b4792b8d9ad90df4345ce5f",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB897.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "A health carrier or utilization review entity shall not require a health care provider to obtain prior authorization for any health care services unless the health carrier or utilization review entity makes a determination that in the most recent evaluation period the health carrier or utilization review entity has approved or would have approved less than ninety percent of all prior authorization requests submitted by that provider for health care services.",
+      "note": "ACT: what Senate Bill 897 (Missouri, 2026) does",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4c07d9f30be867e4d89a6032d26237c7a20adabcb09289dc284f6cdcf6f2c6e4",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB897.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "Senate Bill 897 (Missouri, 2026), relating to prior authorization of health care services",
+      "note": "ACT: introduced Senate Bill 897 (Missouri, 2026). The bill prints \"INTRODUCED BY SENATOR BROWN (26).\"",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
