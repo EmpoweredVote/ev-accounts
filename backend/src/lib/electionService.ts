@@ -18,12 +18,13 @@ import {
 //
 // Visibility (UTC-safe):
 //   - Primaries / other: 30 days after election_date
-//   - General elections: through Dec 31 of the election year (until Jan 1)
+//   - General elections: through Jan 31 of the following year (until Feb 1), so the
+//     last ballot stays readable while the people it elected take office
 // ---------------------------------------------------------------------------
 
 const ELECTION_VISIBILITY_WINDOW = `(
   (e.election_type != 'general' AND e.election_date >= CURRENT_DATE - INTERVAL '30 days')
-  OR (e.election_type = 'general' AND e.election_date >= DATE_TRUNC('year', CURRENT_DATE::date))
+  OR (e.election_type = 'general' AND e.election_date >= DATE_TRUNC('year', CURRENT_DATE - INTERVAL '31 days'))
 )`;
 
 /**
