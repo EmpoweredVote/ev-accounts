@@ -1,6 +1,27 @@
 {
   "politician_id": "ca00474a-2ab6-479f-9012-582a84f97087",
-  "findings": [],
+  "findings": [
+    {
+      "id": "402d2d1461aba31263ff98315efd411a49c2552a2335521dff788c7a8e046690",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/amanda-b-bollinger",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "public taxpayer dollars should stay in public schools",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
