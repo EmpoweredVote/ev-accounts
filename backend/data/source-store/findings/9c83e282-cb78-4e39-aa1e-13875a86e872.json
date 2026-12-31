@@ -2353,6 +2353,31 @@
         "fetched_at": "2026-12-31T01:40:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eeefbbe7bd5a06bd2c435a0b6afecc4311c38e46c25e3fb324970be8cb6ba4c0",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0878&ga=113",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-878-2023",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2024-02-12: nay (tally 27–5).",
+      "subjects": [
+        "a bill to let a person refuse to perform a marriage that goes against the person's conscience or religious beliefs"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

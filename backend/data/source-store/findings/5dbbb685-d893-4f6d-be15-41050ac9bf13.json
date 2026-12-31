@@ -1514,6 +1514,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "75793c705cc48e6fe26d85336c50b72f3c59b122155eca8b39667db7361d3020",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/2016/pdf/votes/senate/0860026.pdf",
+      "date": "2016-04-01",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1523-2016",
+      "act": "yea",
+      "motion": "House concurred in the Senate amendment",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MS House, House concurred in the Senate amendment, 2016-04-01: yea (tally 69–44).",
+      "subjects": [
+        "a bill to bar the state from penalizing people and groups that act on certain religious or moral beliefs, such as that marriage is between o"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

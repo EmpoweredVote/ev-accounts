@@ -1409,6 +1409,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "88a52235939fe2744ff13be1b75cf7e27580885da9dae2629a1cafa4686ed2c7",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0004",
+      "date": "2023-03-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-4-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 32",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 32, 2023-03-01: nay (tally 23–15).",
+      "subjects": [
+        "a bill to ban discrimination in Michigan based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "17b1a3d60ed5a8d2694fb194cf4af2a3ca4b9f7822307837f58f2e5c05a4418d",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/doc.aspx?2015-HCR-0017",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HCR-17-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 17 (2015): A concurrent resolution to express the sense of the Michigan Legislature that the United States Supreme Court’s decision in Obergefell v. Hodges is illegitimate",
+      "subjects": [
+        "a resolution to call the 2015 U.S. Supreme Court ruling for same-sex marriage illegitimate and to urge Michigan officials not to recognize o"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
