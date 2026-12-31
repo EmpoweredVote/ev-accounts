@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit, reporterWords } from './stage5Find.js';
+import { importFindFile, lostRecords, nextBatch, noteOnlyQuotes, parseUnit, reporterWords } from './stage5Find.js';
 import { findingId, upsertFindings } from './sourceStore.js';
 import type { RosterRow } from './stage5Roster.js';
 
@@ -197,5 +197,25 @@ describe('reporterWords', () => {
     expect(reporterWords([f('I said last year that this plan would fail the people of our coastal district, and it did.')])).toEqual([]);
     expect(reporterWords([f('As I said at the hearing last week in front of all of you, the "gun show loophole" is real and must close.')])).toEqual([]);
     expect(reporterWords([f(long, 'record')])).toEqual([]);
+  });
+});
+
+describe('lostRecords', () => {
+  const vote = (note: string, over: object = {}) => {
+    const f = { kind: 'record' as const, url: 'https://x.example/journal.pdf', date: '2011-03-07', date_precision: 'day' as const,
+      act: 'yea' as const, motion: 'House passed 3rd reading', note, subjects: ['x'], topic_keys: ['abortion'], provenance: prov, ...over };
+    return { id: findingId(f), ...f };
+  };
+  it('names two bills of one day in one journal, in one file or against the store', () => {
+    const [a, b] = [vote('UT House, HB171 of 2011: yea'), vote('UT House, H.B. 353 of 2011: yea')];
+    expect(a.id).toBe(b.id);
+    expect(lostRecords([a, b], [])).toHaveLength(1);
+    expect(lostRecords([b], [a])).toHaveLength(1);
+  });
+  it('is silent when the motion names the bill, and when the same act is filed again for another topic', () => {
+    const a = vote('UT House, HB171 of 2011: yea', { motion: 'HB171, House passed 3rd reading' });
+    const b = vote('UT House, HB353 of 2011: yea', { motion: 'HB353, House passed 3rd reading' });
+    expect(lostRecords([a, b], [])).toEqual([]);
+    expect(lostRecords([a], [{ ...a, note: 'H.B. 171 (2011), another wording', topic_keys: ['gun-policy'] }])).toEqual([]);
   });
 });
