@@ -2181,6 +2181,8 @@ From `backend/` of a copy that holds the newest `origin/master`. Each part must 
 Only when no session uses the topic's folder and no other topic is reading it.
 - 🔴 **Storing may start at once; deleting waits until 24 hours after the last page was saved.** `save` only adds copies, and a second `save` stores only
   what is new, so run it the same day. Every page saved later starts the 24 hours again: first finish the list to open with the runner (section 9).
+  The runner may waive the 24 hours when present (2026-12-31), never the proof: no session uses the folder, a new `save`, the list on master, `page -- check` and
+  `verify` clean, and a `free` plan that says 0 files "are not stored in this form".
 - 🔴 While it waits, mark the step `[h]` in the topic's NEXT file, with the hour from which it may run. The step runner does not read dates: left at `[ ]`, it
   used up all three of its sessions on the step within ten minutes and gave it up (same-sex-marriage, 2026-12-31).
 - `npm run page -- verify`, then `npm run page -- tidy --go`: page originals older than 24 hours go, their texts stay. This needs no yes: each was proven in the store.
