@@ -1,6 +1,47 @@
 {
   "politician_id": "93863a9f-6dc8-4693-87b4-c11078464d76",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ae570b791451d060b0d718f5f35c7f8115825ebf3b24db39521c85c076396ef2",
+      "kind": "own-words",
+      "url": "https://www.thomasraygarciatx.com/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I am against our state's school voucher program.",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0c19dbf01df7f7c0e96993d89f2a683256da721e25a5563d74823fbc8d83c4c2",
+      "kind": "own-words",
+      "url": "https://www.thomasraygarciatx.com/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "The solution to improving our public schools is to invest more, not to defund them through voucher programs.",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

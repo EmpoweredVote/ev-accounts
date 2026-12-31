@@ -299,6 +299,48 @@
         "fetched_at": "2026-12-30T05:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "60ba6c8ee1756ffd4bfab357e472ff913619c8271aeb755bc5c9f8b99e4ba6d5",
+      "kind": "own-words",
+      "url": "https://docs.legis.wisconsin.gov/document/vetomessages/2025/AB460.pdf",
+      "date": "2026-04-03",
+      "date_precision": "day",
+      "passage": "Public funds should go to public schools. Period.",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c41de11a23285b487992d849e3f115092f4f900bdf64c8c5575dbff718af78ee",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/sb330",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-330-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Tony Evers signed SB 330 (2023) on 2023-06-20.",
+      "subjects": [
+        "raise what the state pays per student in its private school voucher programs, which have income limits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14 (official page saved with the page tool)",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

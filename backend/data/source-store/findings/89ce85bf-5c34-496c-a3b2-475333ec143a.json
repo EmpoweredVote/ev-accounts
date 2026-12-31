@@ -1,6 +1,27 @@
 {
   "politician_id": "89ce85bf-5c34-496c-a3b2-475333ec143a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8c766eda578c36af002183641a528949719a97fc0a4bfe585648d93609f6b1e1",
+      "kind": "own-words",
+      "url": "https://votecarolblear.com/#why-carol",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Public funds for public schools—no vouchers, tax credits or other schemes that deplete PUBLIC education funding",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

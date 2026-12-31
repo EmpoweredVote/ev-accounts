@@ -1,6 +1,27 @@
 {
   "politician_id": "1749deee-006a-4c01-aa39-fb356c76fe4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "da80d933224581acf4014cfd9b8e275d79f5cfe816b1ff3faf15cb2d4dce9155",
+      "kind": "own-words",
+      "url": "https://sanantonioreport.org/some-san-antonio-voters-will-decide-on-a-new-state-board-of-education-member/",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "deeply opposed to vouchers and the use of public funding to support private education",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
