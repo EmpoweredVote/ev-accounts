@@ -187,7 +187,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // Nebraska's one chamber numbers every bill "LB 574", and its pages print "LB574" (abortion, 2026-12-24).
   /\bLB\s?\d{1,4}\b/,
   // An Assembly joint resolution: "AJR 10" (reasoning), "AJR10" (LegiScan) (Wisconsin, abortion, 2026-12-27).
-  /\bAJR\s?\d{1,4}\b/,
+  // And an Assembly concurrent resolution, California's "ACR 229" (school-vouchers, 2026-12-31).
+  /\bA[CJ]R\s?\d{1,4}\b/,
   // A California constitutional amendment: "ACA 5" (reasoning), "ACA5" (LegiScan) (same-sex-marriage, 2026-12-30).
   /\b[AS]CA\s?\d{1,3}\b/,
   // A law proposed by a voters' petition: "Initiative Petition 1 (2026)" (reasoning), "IP1" (our official-record line)
