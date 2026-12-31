@@ -320,6 +320,12 @@ person who declined this year may have answered before.
 Look up the topic's own question in every saved questionnaire first, before any reader or web search: in same-sex-marriage step 28 this
 gave 201 of 266 placements, about half of them people whom earlier steps had already searched. Match each page by the candidate's name and state printed ON it: the page index files some
 pages under another person. A page a person saved starts with our own header lines; they are not the page's words (`_anchor.py` drops them).
+Write those answers into the search unit's own list of passages as well. In same-sex-marriage step 31 they stood only in a side file, and
+5 of 12 known people came back as "nothing found" (control 7 of 12; 12 of 12 once the answers were in). Take the known people of a control from
+more than one channel: own words on a page, a questionnaire, and an official vote or paper.
+🔴 **For local officials, look for the councils' own resolutions and ordinances before the search per person.** About ten searches by the head
+("<state> city council resolution <subject> <year of the state fight>") found an official 9-0 vote with three people still in office and
+two mayors' statements; of these five, the searches per person missed one completely and showed only general words for another.
 
 🔴 **`find` knows only the people a page was saved for. Run `named_elsewhere.py` after it** (homelessness winners step 1, 2026-12-28):
 `python3 -I scripts/stage5/named_elsewhere.py --words "<regex>" --people <tsv: politician_id, full_name> --tied <find's --out> --out <json>`
