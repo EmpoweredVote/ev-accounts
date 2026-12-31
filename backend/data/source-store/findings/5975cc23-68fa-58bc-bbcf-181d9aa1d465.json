@@ -1,6 +1,27 @@
 {
   "politician_id": "5975cc23-68fa-58bc-bbcf-181d9aa1d465",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7a2ea5ea621da1bcfc7845de804453d207bebc06e7b1b1a8409d2f618d37e1eb",
+      "kind": "own-words",
+      "url": "https://www.wbaa.org/general-news/2014-06-27/warren-county-among-a-handful-still-not-issuing-gay-marriage-certificates",
+      "date": "2014-06-27",
+      "date_precision": "day",
+      "passage": "you’re going to be married for three days and then it’s going to go into limbo",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

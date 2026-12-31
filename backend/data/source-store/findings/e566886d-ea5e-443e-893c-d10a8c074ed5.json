@@ -1,6 +1,27 @@
 {
   "politician_id": "e566886d-ea5e-443e-893c-d10a8c074ed5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7e3974fa1ca0c899ebfb21e0ad8a4033c52adca442cee30af05c1047c29ef9e0",
+      "kind": "own-words",
+      "url": "https://www.tarrantcountytx.gov/content/dam/main/justices-of-the-peace/JP3/updated-2026-justice-of-the-peace-forms/JP3-Wedding-Application.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "while he respects every person as made in God’s image, he does not perform weddings for same-sex couples.",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

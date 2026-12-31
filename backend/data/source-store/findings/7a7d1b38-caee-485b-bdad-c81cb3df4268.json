@@ -1,6 +1,27 @@
 {
   "politician_id": "7a7d1b38-caee-485b-bdad-c81cb3df4268",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ae492db7facf2ca9ccf938fcea680a563ee810462ecb698df4fcc26c88471dc5",
+      "kind": "own-words",
+      "url": "https://www.kbia.org/politics/2015-09-07/missouri-attorney-general-candidate-pledges-to-aid-officials-who-oppose-same-sex-marriage",
+      "date": "2015-09-07",
+      "date_precision": "day",
+      "passage": "Marriage equality is the law of the land. If you don't understand that, you shouldn't be running for attorney general.",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
