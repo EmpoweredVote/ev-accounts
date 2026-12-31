@@ -305,6 +305,56 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2ddbc1b5b406641a4f7d1405f7802d8d0c5e82431ce8be56c18b18f1c7852a76",
+      "kind": "record",
+      "url": "https://malegislature.gov/Journal/House/185/RollCalls/hj07292008_RollCalls.pdf",
+      "date": "2008-07-29",
+      "date_precision": "day",
+      "instrument_id": "MA-S-800-2008",
+      "act": "yea",
+      "motion": "Passed to be engrossed or enacted (House members)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MA House, Passed to be engrossed or enacted (House members), 2008-07-29: yea (tally 119–36).",
+      "subjects": [
+        "a bill to repeal old laws that kept some people from other states from marrying in Massachusetts"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4888c4e8e419b78dce7fd7cdd4072e34c027f5055a759734b3404fa07bdc7a3f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Journal/House/Joint/185/jhj06142007.pdf",
+      "date": "2007-06-14",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2220-2007",
+      "act": "nay",
+      "motion": "Joint session: agreeing to the amendment (rejected; 50 needed)",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "MA House and Senate, Joint session: agreeing to the amendment (rejected; 50 needed), 2007-06-14: nay (tally 45–151).",
+      "subjects": [
+        "a proposed amendment to the Massachusetts constitution to define new marriages only as the union of one man and one woman"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

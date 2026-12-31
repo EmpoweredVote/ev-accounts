@@ -1452,6 +1452,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a0ee177bdaafa9e023744e7e84dd7fb543194ad56dece2c003dda6c033f9bee3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-36",
+      "date": "2018-06-27",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-36-2017",
+      "act": "yea",
+      "motion": "pass_300",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "OH House, pass_300, 2018-06-27: yea (tally 61–30).",
+      "subjects": [
+        "a bill to let clergy and religious societies refuse to perform a marriage, or to host one on their property, when it goes against their beli"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

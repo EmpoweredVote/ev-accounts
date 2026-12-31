@@ -1679,6 +1679,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7b91c600361db309b108fe11ea1ec3699aad4f89af7aa1695135b59b4f52a53f",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb2269",
+      "date": "2024-07-02",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2269-2024",
+      "act": "nay",
+      "motion": "House Floor: HB 2269 PN 3321, FINAL PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "PA House, House Floor: HB 2269 PN 3321, FINAL PASSAGE, 2024-07-02: nay (tally 133–68).",
+      "subjects": [
+        "a bill to change the marriage law of Pennsylvania from one man and one woman to two individuals, and to end its ban on same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
