@@ -787,6 +787,52 @@
         "fetched_at": "2026-12-31T05:02:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f25ee0dd07d2003d023c2c7c4a4caaf9e9109ce76a1ae43ffa5ad9de9ed416e0",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=622&year=2019&sessiontype=RS",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "passage": "Approved by Governor 3/27/19",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Jim Justice signed SB 622 (2019) on 2019-03-27 (official history of the bill).",
+      "instrument_id": "WV-SB-622-2019",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 47",
+        "fetched_at": "2026-12-31T22:06:32Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "97ee2cc9fd45126ef9e292c0d3e4faee7a7c61a0dbd59545c9e973c86fbe7b68",
+      "kind": "record",
+      "url": "https://woub.org/?p=233979",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "passage": "The bill almost triples the amount that individuals can donate to candidates from $1,000 to $2,800.",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "A report on the signing of SB 622 (2019), with the two limits.",
+      "instrument_id": "WV-SB-622-2019",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 47",
+        "fetched_at": "2026-12-31T22:06:32Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

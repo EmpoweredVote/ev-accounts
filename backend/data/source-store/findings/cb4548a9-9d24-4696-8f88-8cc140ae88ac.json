@@ -1289,6 +1289,26 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "80e730168d53d093d8325d7ce38827979396e2253a60d6ce4fc6e3a1bf33bb4c",
+      "kind": "own-words",
+      "url": "https://tre.wa.gov/sites/default/files/2023-10/Annual-Report-2021-FINAL-Web-Version.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "Washington State Treasurers are prohibited from accepting any campaign contributions from the entities in which the Office of the State Treasurer invests",
+      "note": "own words on who may give to campaigns and how much (step 47)",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 47",
+        "fetched_at": "2026-12-31T22:06:52Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
