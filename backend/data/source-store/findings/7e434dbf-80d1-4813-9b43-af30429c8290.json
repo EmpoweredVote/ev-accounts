@@ -765,6 +765,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8dbb2f6f92b361b33eb8222093b2e664612893ac96d38b18b1600bcc0b1dca85",
+      "kind": "record",
+      "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=2013&year=2021&sessiontype=RS",
+      "date": "2021-03-27",
+      "date_precision": "day",
+      "instrument_id": "WV-HB-2013-2021",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Jim Justice signed HB 2013 (2021) on 2021-03-27.",
+      "subjects": [
+        "create state-funded accounts that can pay for private school, open to students at any family income"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 12 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-31T08:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

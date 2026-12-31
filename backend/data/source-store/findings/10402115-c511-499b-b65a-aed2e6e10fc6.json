@@ -168,25 +168,23 @@
       }
     },
     {
-      "id": "3114b670e5e8e822c334646b2660901347ba075b64ebbbda837176ff2ca20c42",
-      "kind": "record",
-      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=800",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "PA-HB-800-2019",
-      "act": "sponsor",
-      "motion": "cosponsored the bill",
-      "note": "Cosponsor of HB 800 (2019): In educational tax credits, further providing for definitions and for limitations.",
+      "id": "fd5b6be82c0d300af0a3f1a4c0341cefc20fdc6ba0551d6f4fb5dba9a4f52f4f",
+      "kind": "own-words",
+      "url": "https://brooksforcongress.com/on-the-issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will not support using federal money to hand vouchers to private schools while public schools are being starved.",
+      "note": "own words on public money for private school (step 12)",
       "subjects": [
-        "spend more on private school scholarships paid by donors who receive a state tax credit, and raise the family income limit for them from $85"
+        "public money for private school"
       ],
       "topic_keys": [
         "school-vouchers"
       ],
       "provenance": {
-        "fetched_by": "school-vouchers Stage 5 step 8 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-30T12:00:00Z",
-        "method": "api"
+        "fetched_by": "school-vouchers Stage 5 step 12",
+        "fetched_at": "2026-12-31T08:00:00Z",
+        "method": "curl"
       }
     }
   ],

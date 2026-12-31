@@ -637,6 +637,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   Everyone scored in run 2 was new to the check. Because the pass was at the mark, one more reader then read all 185
   own-words seats that neither run had covered: 176 agreed. Every seat that differed in any reading, and is not
   corrected, is held (16). Record: the local planning folder `s3-prep-same-sex-marriage/stage5/blind-check/`.
+- **Retired for `school-vouchers`** (2026-12-31, under Chris Andrews' standing rule that only rung wording and what voters
+  see go to him): blind check run 1 agreed on 50 of 52 seats (mark 50, so exactly at the mark), of which 46 of 48 rest on own
+  words (mark 46) and 4 of 4 on one signed letter. Each of two fresh Opus readers read every person, and a seat counts only
+  when both gave the code's answer. None of 25 blanks was given a rung (limit 1). The marks were set before the reading. The
+  52 are everyone in Congress or federal office, or running for it, who was placed on words so far; 39 of them are rung 1.
+  Two first readers had already agreed on nearly all of them, and the notes on own words were written after those readings, so
+  the check shows repeatability on fairly clear cases. The two misses are held. No rung wording changed. Record: the local
+  planning folder `s3-prep-school-vouchers/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does

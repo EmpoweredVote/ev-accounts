@@ -18,7 +18,7 @@
    - Not 3: family income alone does not qualify anyone.
 3. **"Students with special circumstances, and students from low-income families."**
    - Low-income families qualify, with or without situations _(head)_.
-   - Proposed line, not settled: an income limit at or below the reduced-price school lunch limit (185 percent of the poverty level) is 3, a higher one is 4 _(head)_. 🔴 Readers mix up 3 and 4; write the limit in the record.
+   - Income limit _(head)_: at or below 200 percent of the poverty level is 3, above it is 4. The school lunch limit (185 percent) is 3; 200 percent of the school lunch limit is 370 percent of the poverty level, so 4. 🔴 Readers mix up 3 and 4; write the limit in the record.
 4. **"Students with special circumstances, and students from low- and middle-income families."**
    - Middle-income families qualify too, and an income limit remains. "Middle class" or "working families" in own words is 4 _(head)_.
    - Not 5: families above the limit do not qualify.
@@ -37,4 +37,11 @@
 - `nay-only`: a No vote alone, also on a program only for students with a disability _(head)_.
 - `direction-only`: "should not be expanded" alone; a freeze or a smaller total; "school choice" with no detail; a money total with no word on who qualifies; a budget bill with many subjects, unless a separate vote on the program exists.
 - `adjacent`: charter schools; transfers between public schools; tests, admission or other rules for private schools; whether religious schools may take part; school buses or books for private pupils; a study.
-- Not decided: whether a state opting in to the federal tax credit shows 4. Tag it, do not place.
+
+**The federal scholarship tax credit** _(head)_: backing it, or a state joining it, is 4. The law (26 USC 25F) has an income limit of three times the local median. This holds for own words too, also when they name only tutoring or public school students.
+
+**Own words** _(head)_
+- "The money should follow the child", "fund students, not systems" and "universal school choice", said of schools in general with no limit, are 5. "The freedom to choose" with no money in it is no rung.
+- Criticism of one plan is 1 when the reason is that public money goes to private schools. It is no rung when the reason is only the plan's details.
+- "Prevent the expansion" alone is no rung. Together with rejecting a plan because it would pay for private school vouchers it is 1.
+- Words on both sides: the newer decide when they are about the same program or say the view changed. Otherwise no rung.
