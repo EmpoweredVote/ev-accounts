@@ -609,6 +609,26 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6ca7a59a5462f89f4fa50ba221705a13781d053b3239effd335976242820acad",
+      "kind": "own-words",
+      "url": "https://branch.vote/races/2024-nc-general-election-nc-state-state-representative-nc-state-house-32/candidates/bryan-cohn",
+      "date": "2024-06-14",
+      "date_precision": "day",
+      "passage": "Opposes the voucher program, stating, \"Public dollars should stay in public schools,\" and plans to repeal the program to prevent loss of resources for public schools.",
+      "note": "own words on public money for private school (step 36)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 36",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
