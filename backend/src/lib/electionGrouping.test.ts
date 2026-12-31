@@ -13,6 +13,9 @@ const row = (over: Partial<ElectionRow> = {}): ElectionRow => ({
   seats: 1,
   district_type: null,
   provisional_until: null,
+  filing_opens: null,
+  filing_closes: null,
+  filing_source_url: null,
   candidate_id: 'c1',
   full_name: 'Jane Doe',
   first_name: 'Jane',
@@ -66,6 +69,22 @@ describe('groupElectionRows', () => {
     const out = groupElectionRows([row({ candidate_id: null, full_name: null })]);
     expect(out[0].races).toHaveLength(1);
     expect(out[0].races[0].candidates).toHaveLength(0);
+  });
+
+  it('carries the filing window onto a race nobody has filed for, defaulting to null', () => {
+    const out = groupElectionRows([
+      row({
+        race_id: 'r1', candidate_id: null, full_name: null,
+        filing_opens: '2027-01-13', filing_closes: '2027-02-12', filing_source_url: 'https://city.example/elections',
+      }),
+      row({ race_id: 'r2', candidate_id: 'c2', position_name: 'Mayor' }),
+    ]);
+    const [r1, r2] = ['r1', 'r2'].map((id) => out[0].races.find((r) => r.race_id === id)!);
+    expect(r1).toMatchObject({
+      filing_opens: '2027-01-13', filing_closes: '2027-02-12',
+      filing_source_url: 'https://city.example/elections', candidates: [],
+    });
+    expect(r2).toMatchObject({ filing_opens: null, filing_closes: null, filing_source_url: null });
   });
 
   it('infers district_type from position_name when the row has none', () => {
