@@ -290,6 +290,17 @@ describe('verifyLegiscanLine', () => {
     expect(fits(rec, 'Akilah Weber', 'Akilah Jones Pierson', 'Pierson')).toBe('name_not_present');
   });
 
+  it('takes a given name the record gets wrong only for the person checked by hand (Cassie Chambers Armstrong, printed "Casey", KY 2026)', () => {
+    const sess = '89th Legislature Regular Session';
+    const rec = JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, signed: [],
+      sponsors: [{ ...person(1, 'Casey', 'Chambers Armstrong'), sponsor_type_id: 2, sponsor_order: 1 }] }] });
+    const fits = (fullName: string, lastName: string) =>
+      verifyLegiscanLine(`LegiScan TX ${sess} HB5337: Casey Chambers Armstrong is listed as a cosponsor.`, BILL_URL, rec, { fullName, lastName }).verdict;
+    expect(fits('Cassie Chambers Armstrong', 'Armstrong')).toBe('verified');
+    expect(fits('Kelly Armstrong', 'Armstrong')).toBe('name_not_present');
+    expect(fits('Cassie Armstrong', 'Armstrong')).toBe('name_not_present');
+  });
+
   it('fits a first name the record splits in two, or prints after an initial, only when no one else of that surname fits (PA 2026-12-26)', () => {
     const sess = '89th Legislature Regular Session';
     const sp = (id: number, first: string, last: string, extra: Record<string, unknown> = {}) =>

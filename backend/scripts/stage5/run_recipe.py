@@ -10,7 +10,9 @@ The batch folder holds `recipe.json`, written once by hand:
    "roster": "<abs>/stage5/roster.tsv", "codes": "<abs>/stage5/codes", "saved_root": "<abs>/.planning/research",
    "votes": "legiscan" | "legiscan-plan" | "iga" | "ma" | "federal" | "none", "official_host": "house.mo.gov",
    "max_urls": 20, "legiscan_args": "--session-start odd"}     (legiscan_args optional: extra state_legiscan.py flags;
-   "no_page_requests": true for a batch whose pages were opened by hand and stay closed)
+   "no_page_requests": true for a batch whose pages were opened by hand and stay closed;
+   "vote_states": [{"state", "official_host", "legiscan_args"}, ...] with votes "legiscan-plan", for a batch whose people
+   sit in several states: step 7 reads each state's votes with its own host and flags, state_votes_multi.py)
 
 LegiScan is read from the datasets on disk (`<stage5>/legiscan/ds/<ST>-*`) whenever they exist for the state: the run
 sets LEGISCAN_DATASETS itself and spends no API call. The live API is used only when there are none, or when the
@@ -122,6 +124,10 @@ def steps(c, b):
         'federal': [f"{TSX} scripts/stage5/federal-votes.ts {b} {FINDINGS} --topic {key}"],
         'none': [],
     }[c.get('votes', 'legiscan-plan')]
+    if c.get('vote_states'):
+        if c.get('votes', 'legiscan-plan') != 'legiscan-plan': raise SystemExit('"vote_states" goes with "votes": "legiscan-plan" only')
+        votes = [f"{PY} scripts/stage5/state_votes_multi.py {b} {FINDINGS} --topic {key}"]
+        host = ','.join(v['official_host'] for v in c['vote_states'])
     if c.get('votes') in ('legiscan', 'legiscan-plan', 'federal'):
         votes += [f"{TSX} scripts/legiscan-evidence-lines.ts --in {b}/legiscan/pairs.csv --out {b}/legiscan/legiscan-evidence.csv"]
         # Votes whose roll-call page is closed to crawlers, read from saved official pages such as a journal (Utah ut-01).
@@ -427,8 +433,12 @@ def gap_stop(c, b, resume):
     """Stop when the batch cites a LegiScan roll call or bill page the datasets on disk do not hold. With
     LEGISCAN_DATASETS set the verifier fails such a line and says nothing, so the row rests on its other pages
     (federal-07-held, 2026-12-02: a 2013 Senate roll call, datasets from 2017). Nothing to check on the live API."""
-    root, st = os.environ.get('LEGISCAN_DATASETS'), (os.environ.get('LEGISCAN_DATASET_STATES', '').split(',') or [''])[0]
-    if not root or not st: return
+    root = os.environ.get('LEGISCAN_DATASETS')
+    for st in os.environ.get('LEGISCAN_DATASET_STATES', '').split(','):   # a batch of several states: each one's own sessions
+        if root and st.strip(): state_gap_stop(b, resume, root, st.strip())
+
+
+def state_gap_stop(b, resume, root, st):
     gaps = dataset_gaps(root, st, os.path.join(b, 'evidence.csv'))
     if not gaps: return
     held = ', '.join(f'{a}-{z}' if a != z else str(a) for a, z, _ in sessions_on_disk(root, st)) or 'none'
@@ -445,7 +455,8 @@ def source_note():
     """Where step 7 read LegiScan from, and how old the datasets are."""
     root, st = os.environ.get('LEGISCAN_DATASETS'), os.environ.get('LEGISCAN_DATASET_STATES', '')
     if not root: return '; LegiScan read from the LIVE API (every call counts against the monthly cap)'
-    day, n = newest_roll_call(root, st.split(',')[0]) if st else (None, 0)
+    got = [newest_roll_call(root, s.strip()) for s in st.split(',') if s.strip()]
+    day, n = max((d for d, _ in got if d), default=None), sum(k for _, k in got)
     return f'; LegiScan read from the datasets on disk, 0 API calls ({st}: {n} session(s), newest roll call {day or "none"}: a later vote is not in them)'
 
 
