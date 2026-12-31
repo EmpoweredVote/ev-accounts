@@ -1306,6 +1306,97 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5ae2f13a756d9b991d8d448c44002ca4bd3bec63641f9a83fa5d9eef16a96690",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB4787",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4787-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4787 (2023): Relating to the acceptance of political contributions by a member of the Railroad Commission of Texas and of political contributions made in connection with the",
+      "subjects": [
+        "to bar anyone with a case before the Texas Railroad Commission, which regulates oil and gas, from giving to its members while the case is op"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c46c8c6db7dab778e263fdb1864eea46e1f5f5f1e5fe9681d7063dcce2e0906e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB1041",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1041-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1041 (2021): Relating to the acceptance of political contributions by a member of the Railroad Commission of Texas and of political contributions made in connection with the",
+      "subjects": [
+        "to bar anyone with a case before the Texas Railroad Commission, which regulates oil and gas, from giving to its members while the case is op"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1bb717a4fce772f1c486d88f322b2b3d0327f1cf47a59a86a480a977d4a31d0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, House passage, 2025-05-14: yea (tally 118–21).",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "21a92c9724fb1a841a4f5c035e0bbc89d7b0ad6f0c393e5ecf8f5096540f716e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HCR53",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HCR-53-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HCR 53 (2021): Urging Congress to propose and submit to the states for ratification an amendment to the U.S. Constitution addressing campaign fundraising and spending limits.",
+      "subjects": [
+        "that urges Congress to propose a constitutional amendment letting Congress and the states set reasonable limits on raising and spending mone"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

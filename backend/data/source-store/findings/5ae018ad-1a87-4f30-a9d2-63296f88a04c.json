@@ -1205,6 +1205,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2746fb0f6e213f21932f59d4146a30837fffca04ddb742167992ae26fa156668",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64929",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-276-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 276 (2023): Campaign Contributions; leadership committees; abolish",
+      "subjects": [
+        "to end leadership committees, which are run by state leaders and party caucuses and may take gifts of any size to help candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

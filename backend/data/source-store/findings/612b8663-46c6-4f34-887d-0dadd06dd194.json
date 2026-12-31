@@ -1559,6 +1559,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4dfe4c5d582d052506e1aa9210528649be0d83c15083839d1ad4631a96df7a69",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB874",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-874-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 874 (2024): Campaign finance; campaign contribution limits, civil penalty.",
+      "subjects": [
+        "to set the first limits on gifts to candidates for statewide office and the legislature, and on gifts to political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

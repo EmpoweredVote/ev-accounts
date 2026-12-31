@@ -1270,6 +1270,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7b623234bc282858ec6fa49d1fa792f99993d66b4570550ae1ba2abd4cb226ea",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB3305",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-3305-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3305 (2017): Relating to restrictions on certain contributions by persons appointed to public office by the governor; creating a criminal offense.",
+      "subjects": [
+        "that would limit gifts to the governor's campaign from people the governor appoints to $2,500 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
