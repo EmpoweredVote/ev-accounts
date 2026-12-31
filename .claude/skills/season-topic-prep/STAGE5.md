@@ -133,6 +133,9 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   "Never alone" is about the vote. A member who introduced, seconded or signed a resolution made its text their own statement (`local.lr5`),
   also on a topic whose local basis is own words: two blind readers read that text, and it may place the person. Members who only voted get an
   explanation. Healthcare and same-sex-marriage both did this for Los Angeles (2026-12-31); a text that only marks an anniversary asks for nothing.
+  Rest the row on that one act and cite one page that prints the name with the subject: usually the council's file page, because seconders often
+  stand on the paper only as signatures. A page that shows just the plain vote does not carry the placement, even when the checker confirms it.
+  Quote the file page's full title: the recipe adds every page of the person that holds the quoted words, and `--hand-checked` takes one page only.
 - 🔴 **A city or county vote known only from a news page is not a record (codebook H15): do not cite it in a code or a
   text.** Look for the body's own journal, minutes, ordinance or legislation page first; a signed ordinance often ends with
   every roll call (Honolulu, `hnldoc.ehawaii.gov`). Store that page as the `local_record`. Not found: leave the vote out and
