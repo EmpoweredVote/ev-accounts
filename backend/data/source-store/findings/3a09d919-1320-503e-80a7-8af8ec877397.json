@@ -1,6 +1,27 @@
 {
   "politician_id": "3a09d919-1320-503e-80a7-8af8ec877397",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1c1b1da138a35bf277394249387ec834e8e3bfe8cf86c4c78943fe5b02b579fb",
+      "kind": "own-words",
+      "url": "https://matthewszalaj.com/schools-that-work",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "No vouchers. Full funding for Shelby County Schools",
+      "note": "own words on public money for private school (step 36)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 36",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
