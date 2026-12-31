@@ -1,6 +1,27 @@
 {
   "politician_id": "f0a9d2a5-e885-5f2d-a1ee-7cf286f91332",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fc9176c2ba7ff51a089967a7c3cd6d1e921aeefacf86f904dd36be76b8b016ca",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2019-10-03/bartholomew-county-clerk-ordered-marry-gay-couples",
+      "date": "2019-10-03",
+      "date_precision": "day",
+      "passage": "My concern was the software that the state of Indiana has for us to use has a man and a woman and so there were some concerns about the legality of altering that document",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

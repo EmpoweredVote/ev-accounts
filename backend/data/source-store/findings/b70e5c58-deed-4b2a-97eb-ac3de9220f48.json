@@ -22,6 +22,53 @@
         "fetched_at": "2026-12-31T06:51:44Z",
         "method": "api"
       }
+    },
+    {
+      "id": "77c22b92341a3dd7d63ada47e4e43ac7f836133ee8b1b9768f5ab3a244680a89",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=SB3",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-3-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 3 (2017): Relating to the establishment of an education savings account program and a tax credit scholarship and educational expense assistance program.",
+      "subjects": [
+        "create state-funded accounts for private school open to children of any family income, with larger payments for families that earn less, and tax-credit scholarships (the bill as introduced)"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 36 (official page and roll call on file)",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6dfb9a71b146fff44869efd132d1d3d0c019f3a874f672f4cbbe6a6da28d3e98",
+      "kind": "record",
+      "url": "https://journals.senate.texas.gov/sjrnl/85r/pdf/85RSJ03-30-F.PDF",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-3-2017",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2017-03-30: yea (tally 18–13).",
+      "subjects": [
+        "create state-funded accounts and tax-credit scholarships for private school, for families earning up to 1.75 times the limit for reduced-pri"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 36 (official page and roll call on file)",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

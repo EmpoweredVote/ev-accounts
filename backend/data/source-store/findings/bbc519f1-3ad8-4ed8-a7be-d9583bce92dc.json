@@ -1,6 +1,27 @@
 {
   "politician_id": "bbc519f1-3ad8-4ed8-a7be-d9583bce92dc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e6542f6b9ddf46976183cebeca8c596ffb3bf503b9c229c0f1a214cdf9891dd6",
+      "kind": "own-words",
+      "url": "https://margatetalk.com/judge-clears-way-for-same-sex-marriages-8052",
+      "date": "2015-01-01",
+      "date_precision": "day",
+      "passage": "As many of you know, on January 6, 2015, marriage will be available to all folks.",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "f0fbc9f4-7db6-4afe-8dd4-f0daf711b1e0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2200ea6752cb0aafd2691ac0009781f3f29927696eae189e45c4486a6209d032",
+      "kind": "own-words",
+      "url": "https://www.mcgillforindiana.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Every Hoosier deserves healthcare that is affordable, accessible, and centered on patients, not paperwork.",
+      "note": "Own campaign site. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

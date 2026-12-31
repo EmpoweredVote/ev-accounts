@@ -717,6 +717,26 @@
         "fetched_at": "2026-12-31T00:41:39Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b75561e55e7aef970f9b80ad67524d34225f1f982aadd8fb3ae9da1f863b587c",
+      "kind": "own-words",
+      "url": "https://dakotawarcollege.com/week-4-legislative-report-by-rep-tim-reisch/",
+      "date": "2025-02-09",
+      "date_precision": "day",
+      "passage": "having to fight off attempts to force South Dakota taxpayers to begin paying for kids to attend private schools",
+      "note": "own words on public money for private school (step 36)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 36",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -885,6 +905,22 @@
       "found": 0,
       "at": "2026-12-30T04:08:30Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"Tim Reisch South Dakota house of representatives same-sex marriage\": finished",
+        "search 2 \"Tim Reisch South Dakota house of representatives campaign website issues\": finished",
+        "20 pages listed, 9 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T18:16:22Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

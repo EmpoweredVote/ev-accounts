@@ -177,6 +177,46 @@
           "sha256": "1d6865a70fc9b82ee7fd8c2e0dae3853b6f3698942a5690fe407b8b747171e25"
         }
       }
+    },
+    {
+      "id": "31deb23cab26921f95eb430b9726b53ca07ea5fe089fc8e70cb9ef0a5f0038cc",
+      "kind": "own-words",
+      "url": "https://docs.lms.lacity.gov/OnlineDocs/2025/25-0002-S43_misc_5-16-25.pdf",
+      "date": "2025-05-16",
+      "date_precision": "day",
+      "passage": "any legislation that cuts or denies access to healthcare coverage for immigrants",
+      "note": "ACT: text of the resolution in council file 25-0002-S43, Los Angeles City Council; the full line puts \"opposition of any legislation that cuts or denies access to healthcare coverage for immigrants\" in the city's program, and its reasons speak of Medi-Cal, the state's public health program for low-income residents. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "257e2e229f90f5e6b71d82476cc61e3b728fa92f40a524f1bafc94a3a29d4b89",
+      "kind": "own-words",
+      "url": "https://docs.lms.lacity.gov/OnlineDocs/2025/25-0002-S43_CAF_09-02-25.pdf",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "YES Park",
+      "note": "ACT: vote on council file 25-0002-S43, adopted 12 to 0 with 3 absent. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -338,6 +378,21 @@
       "found": 0,
       "at": "2026-12-30T09:45:47Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"Traci Park Los Angeles California city council same-sex marriage\": finished",
+        "18 pages listed, 8 opened and read, 10 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T22:06:24Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

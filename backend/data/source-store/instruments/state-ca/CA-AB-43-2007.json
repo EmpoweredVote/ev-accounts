@@ -43,39 +43,18 @@
   "votes": [
     {
       "date": "2007-06-05",
-      "body": "CA",
-      "motion": "AB 43 LENO Assembly Third Reading",
+      "body": "CA Assembly",
+      "motion": "Third Reading",
       "kind": "roll-call",
-      "yes": 45,
-      "no": 36,
-      "note": "os:ocd-vote/9be4c508-d45e-4cd2-bad2-a76b6588de62; members listed are the officials on this topic's roster",
+      "yes": 42,
+      "no": 34,
+      "note": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=200720080AB43; members listed are the officials on this topic's roster",
       "members": [
         {
           "name": "Fiona Ma",
           "politician_id": "41ef8aaa-b604-4725-b46d-dab1656cc198",
           "vote": "yea"
         },
-        {
-          "name": "Mike Eng",
-          "politician_id": "c5a50b55-281f-5e6a-81aa-b0e44e2ff5d7",
-          "vote": "yea"
-        },
-        {
-          "name": "Roger Niello",
-          "politician_id": "22152e41-31b9-4700-9226-4e274c616f37",
-          "vote": "nay"
-        }
-      ]
-    },
-    {
-      "date": "2007-06-05",
-      "body": "CA House",
-      "motion": "AB 43 LENO Assembly Third Reading",
-      "kind": "roll-call",
-      "yes": 46,
-      "no": 36,
-      "note": "os:ocd-vote/9be4c508-d45e-4cd2-bad2-a76b6588de62; members listed are the officials on this topic's roster",
-      "members": [
         {
           "name": "Jared Huffman",
           "politician_id": "960e5acd-c847-4c8b-9a00-980483647849",
@@ -89,6 +68,21 @@
         {
           "name": "Mark DeSaulnier",
           "politician_id": "bc29096f-63ce-41f7-8d51-c4e6cfa87f8c",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Eng",
+          "politician_id": "c5a50b55-281f-5e6a-81aa-b0e44e2ff5d7",
+          "vote": "yea"
+        },
+        {
+          "name": "Roger Niello",
+          "politician_id": "22152e41-31b9-4700-9226-4e274c616f37",
+          "vote": "nay"
+        },
+        {
+          "name": "Sally J. Lieber",
+          "politician_id": "049f5243-99f7-4a83-a2e5-fd8a471f1c73",
           "vote": "yea"
         },
         {

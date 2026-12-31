@@ -1,6 +1,67 @@
 {
   "politician_id": "f709a7e4-8963-408d-90f2-be4e2f4e3456",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b26c74b1b3553b704774a4517576c7d1540c94e60ea051f5ef2d83a58a237538",
+      "kind": "own-words",
+      "url": "https://www.johnformaine.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "lower prescription drug costs, and protecting those with pre-existing conditions",
+      "note": "Own campaign site",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "be1bb75f0e7ae0021fb8a4215d4c807fbf9dcab1ff707e1da2c21357f4ba7363",
+      "kind": "own-words",
+      "url": "https://www.johnformaine.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Healthcare for All is not just a slogan",
+      "note": "The same page",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d1bb03f17113f6df3c42217410f97922c74128347aa655efed5e728088179ed",
+      "kind": "own-words",
+      "url": "https://www.johnformaine.com/healthcare",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will support expanding MaineCare eligibility to bridge coverage gaps for low-income workers and small-business employees",
+      "note": "Own campaign site, page on health care",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -1,6 +1,27 @@
 {
   "politician_id": "8f3acca8-456d-495a-b3f5-d2dd1669213d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1beb4af9fad84167843c0e877716cf8524e892f3cce20972ec01bf3aceedf907",
+      "kind": "own-words",
+      "url": "https://www.andersonforutah.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "State level action can be taken to enforce anti-trust laws that would break up the big health insurance companies that extract wealth from our communities.",
+      "note": "Own campaign site. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

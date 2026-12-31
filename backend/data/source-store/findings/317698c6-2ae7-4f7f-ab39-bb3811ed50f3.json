@@ -129,6 +129,46 @@
           "sha256": "1d6865a70fc9b82ee7fd8c2e0dae3853b6f3698942a5690fe407b8b747171e25"
         }
       }
+    },
+    {
+      "id": "31deb23cab26921f95eb430b9726b53ca07ea5fe089fc8e70cb9ef0a5f0038cc",
+      "kind": "own-words",
+      "url": "https://docs.lms.lacity.gov/OnlineDocs/2025/25-0002-S43_misc_5-16-25.pdf",
+      "date": "2025-05-16",
+      "date_precision": "day",
+      "passage": "any legislation that cuts or denies access to healthcare coverage for immigrants",
+      "note": "ACT: text of the resolution in council file 25-0002-S43, Los Angeles City Council; the full line puts \"opposition of any legislation that cuts or denies access to healthcare coverage for immigrants\" in the city's program, and its reasons speak of Medi-Cal, the state's public health program for low-income residents. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "e2a2ec6242ac6203200cc1e05d89ce9f002d60dc9cc8084181abe461b3c18a08",
+      "kind": "own-words",
+      "url": "https://docs.lms.lacity.gov/OnlineDocs/2025/25-0002-S43_CAF_09-02-25.pdf",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "YES Hernandez",
+      "note": "ACT: vote on council file 25-0002-S43, adopted 12 to 0 with 3 absent. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -290,6 +330,21 @@
       "found": 0,
       "at": "2026-12-30T09:57:54Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"Eunisses Hernandez Los Angeles California city council same-sex marriage\": finished",
+        "20 pages listed, 7 opened and read, 13 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T21:59:39Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

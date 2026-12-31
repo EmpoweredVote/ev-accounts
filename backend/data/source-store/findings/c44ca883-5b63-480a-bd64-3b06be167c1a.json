@@ -655,5 +655,31 @@
       "at": "2026-12-30T03:20:39Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
     }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "56612ec750d4ebed846850f18d35721d834d2c6292192c5272f645bbb414271b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/77990/race/11443/election/1090",
+        "date": "2024-03-05",
+        "date_precision": "day",
+        "passage": "I agree that government should not dictate to religious organizations how they should define marriage.",
+        "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+        "subjects": [
+          "same-sex marriage"
+        ],
+        "topic_keys": [
+          "same-sex-marriage"
+        ],
+        "provenance": {
+          "fetched_by": "same-sex-marriage Stage 5 step 17",
+          "fetched_at": "2026-12-31T15:00:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Not evidence as it stands: a tool opened this page on a site that bars automated tools. The words may be used once a person has opened the page.",
+      "at": "2026-12-31T15:58:26Z"
+    }
   ]
 }

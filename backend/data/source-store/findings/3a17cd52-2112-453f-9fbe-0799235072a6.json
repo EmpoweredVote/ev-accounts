@@ -713,6 +713,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8aed021d224378990d55bb352d5d56b4638696fc0516ae1ec7d5868f62976027",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4807/Votes",
+      "date": "2017-03-09",
+      "date_precision": "day",
+      "instrument_id": "NV-AJR-2-2017",
+      "act": "yea",
+      "motion": "Final Passage",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "NV Assembly, Final Passage, 2017-03-09: yea (tally 27–14).",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Nevada constitution with a duty to recognize marriages and issue marriag"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T15:48:38Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ac4d396e99e3d6a43f9186f4429e13ea34b764bd3bda7c9251a6c6b9a6ac4826",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4807/Votes",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "NV-AJR-2-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AJR 2 (2017): Proposes to amend the Nevada Constitution to require the recognition of all marriages regardless of gender. (BDR C-690)",
+      "subjects": [
+        "a proposed amendment to replace the ban on same-sex marriage in the Nevada constitution with a duty to recognize marriages and issue marriag"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T15:48:38Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

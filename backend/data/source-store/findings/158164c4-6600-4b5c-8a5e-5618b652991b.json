@@ -1,6 +1,27 @@
 {
   "politician_id": "158164c4-6600-4b5c-8a5e-5618b652991b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d4abcd144907cd8c292b37147f073d4f5e207f93cad8be0300231b7b3fb653ef",
+      "kind": "own-words",
+      "url": "https://www.gohammond.com/document_library/city_council_ordinances_and_resolutions/ordinances/2015/Ordinance_9293.pdf",
+      "date": "2015",
+      "date_precision": "year",
+      "passage": "AN ORDINANCE TO CREATE A NEW SECTION OF CHAPTER 37 (CITY POLICY) PROHIBITING DISCRIMINATION BASED UPON SEXUAL ORIENTATION AND GENDER IDENTITY",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17). The first page of the ordinance reads: \"SPONSOR: Janet Venecz, Councilwoman at Large\".",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

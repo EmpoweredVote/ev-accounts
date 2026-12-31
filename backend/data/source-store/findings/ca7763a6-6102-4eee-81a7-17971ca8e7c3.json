@@ -1,6 +1,27 @@
 {
   "politician_id": "ca7763a6-6102-4eee-81a7-17971ca8e7c3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5f05b9341b0370d853a189e9a4f907ed183e9c00b3161a3501ba2ad678e22fbe",
+      "kind": "own-words",
+      "url": "https://www.munroforwestbrook.com/issues-1",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Love is love and love always wins.",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

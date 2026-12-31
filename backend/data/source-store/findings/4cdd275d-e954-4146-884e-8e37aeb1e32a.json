@@ -1,6 +1,32 @@
 {
   "politician_id": "4cdd275d-e954-4146-884e-8e37aeb1e32a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "89858b861ee74cf2b93b9bd141ed7df34f423090e62602bc57ae420477b98d45",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200520060AB849",
+      "date": "2005-09-06",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-849-2005",
+      "act": "nay",
+      "motion": "Concurrence in Senate amendments",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "CA, Concurrence in Senate amendments, 2005-09-06: nay (tally 41–35).",
+      "subjects": [
+        "a bill to open marriage to same-sex couples in California law, while no clergy have to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T15:15:27Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

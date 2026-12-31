@@ -1,6 +1,27 @@
 {
   "politician_id": "1e8ea8a4-61d5-44f7-84b9-3aa6633a16e6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "274885552b39f8442e28c18b14279c84f1f2f60d414e6f07b271edde0fa83586",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20261108145517/https://www.jasmineforok.com/policies",
+      "date": "2026-11-08",
+      "date_precision": "day",
+      "passage": "Establish Medicare for All to guarantee universal healthcare coverage for every American",
+      "note": "Own campaign site, page on policies, archive copy of November 2026",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 32",
+        "fetched_at": "2026-12-31T14:45:39Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -187,6 +208,22 @@
       "found": 0,
       "at": "2026-12-29T20:25:00Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "rights of same-sex couples"
+      ],
+      "places": [
+        "search 1 \"N'Kiyla Thomas Oklahoma U.S. Senate same-sex marriage\": finished",
+        "search 2 \"N'Kiyla Thomas Oklahoma U.S. Senate campaign website issues\": finished",
+        "24 pages listed, 11 opened and read, 13 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-30T01:53:59Z",
+      "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
     }
   ]
 }

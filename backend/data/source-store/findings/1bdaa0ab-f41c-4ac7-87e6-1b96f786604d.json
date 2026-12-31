@@ -1,6 +1,27 @@
 {
   "politician_id": "1bdaa0ab-f41c-4ac7-87e6-1b96f786604d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4060f8125641dc08e71fd2adfe2e254a91a41f05e9da3e3fd6efa71077a9052e",
+      "kind": "own-words",
+      "url": "https://www.advocate.com/news/2004/02/13/south-carolina-couples-are-denied-same-sex-marriage-rights-11310",
+      "date": "2004-02-13",
+      "date_precision": "day",
+      "passage": "right now the law in South Carolina is, we can't issue a license",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

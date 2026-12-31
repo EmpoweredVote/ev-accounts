@@ -179,5 +179,31 @@
       "at": "2026-12-30T00:24:15Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
     }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "9c39d6debfc2d9211a9d79b6ef74a96f388a3b293453a97bda17929f04e2e06a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/66262/race/17730/election/950",
+        "date": "2022-11-08",
+        "date_precision": "day",
+        "passage": "I do not believe that government should have any involvement in marriage whatsoever.",
+        "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+        "subjects": [
+          "same-sex marriage"
+        ],
+        "topic_keys": [
+          "same-sex-marriage"
+        ],
+        "provenance": {
+          "fetched_by": "same-sex-marriage Stage 5 step 17",
+          "fetched_at": "2026-12-31T15:00:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Not evidence as it stands: a tool opened this page on a site that bars automated tools. The words may be used once a person has opened the page.",
+      "at": "2026-12-31T15:58:26Z"
+    }
   ]
 }

@@ -1943,6 +1943,14 @@ cannot confirm (`below-threshold`), in this order:
    🔴 First ask whether another topic already opened it with the runner: `npm run page -- save --url "<address>" --topic <key> --people <ids>`.
    `ON FILE` = read that copy and do not ask the runner. (2026-12-27: Chris was asked for two iVoterGuide pages that voting-rights
    had opened with him that morning.) A finding read on such a copy has the method `hand-saved`, never `curl`.
+   - 🔴 **Save the page's whole text, folded parts included.** The visible text of a page misses what sits behind a heading
+     that opens on a click. On healthcare (2026-12-31) four of about 60 opened pages looked like "headings only", and the saved `.html`
+     held the person's words on the question; one of the four placed the person. Before you write "nothing on this page", search
+     the `.html` too, scripts and escaped text included.
+   - 🔴 **A Ballotpedia copy of a campaign site is a lead, never a source** (ruling "Ballotpedia is cited only for a Candidate
+     Connection survey answer"). Its footnote names the original page: read that page, or its archive.org copy, before the readers
+     start. On healthcare the copy and the original differed: the copy gave the older words, and the newest archive copy placed the
+     person on another rung. A site that bars us stays closed in the archive too: open it with the runner.
    `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
    says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
    never get round one, and never loop over the list by script.

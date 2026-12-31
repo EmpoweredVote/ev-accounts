@@ -1,6 +1,27 @@
 {
   "politician_id": "106bd9ff-a2bd-4d78-bac9-eb10fae5f52c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ca56020899915ef6fce3a8e7e54fc76e2619bcb3e69d4a723755b66b53a313a9",
+      "kind": "own-words",
+      "url": "https://www.cbs58.com/news/protesters-rally-outside-racine-county-courthouse",
+      "date": "2014",
+      "date_precision": "year",
+      "passage": "Its a matter of whether or not we legally should be taking applications or not.",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
