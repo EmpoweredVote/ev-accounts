@@ -205,6 +205,10 @@ a voter guide questionnaire asks about ten topics at once.
   2026-12-29 one site that let every request hang for 60 seconds held up the pages of all other sites in the same run. Where only
   one part of a site (`/directory/...`) leads to a dead server, only that part is left alone. Such a page is
   unread, never "nothing found".
+- 🔴 **A run that ends with `NOT A RESULT ... the network was down` (exit 3) has to be asked again, and a script that reads its log must know that.**
+  Its lines say `NOT OPENED ... not readable`, the same words as for a closed site. School vouchers, 2026-12-31: a short outage in step 30
+  put 748 addresses of a second search on the "closed" list, and no later round asked for them; asked again an hour later, 437 of them gave text.
+  Search the logs of every search for `NOT A RESULT` before anyone is called "nothing found". Ask once more, then leave it.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
