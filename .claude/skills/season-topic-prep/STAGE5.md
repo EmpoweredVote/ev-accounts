@@ -594,6 +594,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- **Governors: what counts as an act** (school-vouchers, 2026-12-30). A signature counts for the group the law reaches. **Read the law as signed:** a governor
+  can sign a bill and strike part of it (Wyoming HB 166 of 2024: the bill reached five times the poverty level, the law one and a half; the legislature's bill data
+  prints the struck words). A veto of a bill is like a No vote: explained, no answer. An announcement without an official instrument is the governor's own words, and so is a
+  veto message. The verifier reads the signature line of the bill histories of Iowa, Louisiana, Utah, Nebraska, Wyoming, Texas and Idaho from an `official-records.json` with act `signed`;
+  where only a news page names the governor, cite the page's own sentence (25 words or more), never a cut from our saved copy with its header lines.
 - **A South Dakota signature has two days** (campaign-finance, 2026-12-30). The dataset gives the day the Senate read the governor's letter. The governor signed on
   `ActionDate2` of `sdlegislature.gov/api/Bills/ActionLog/<bill id>`; save that page for the `signed` record, the verifier reads it.
 - 🔴 **A bill that only limits a program is not support for it** (school-vouchers, 2026-12-30). Blind readers gave Wisconsin bills with a cap

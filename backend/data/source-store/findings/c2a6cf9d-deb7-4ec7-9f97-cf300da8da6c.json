@@ -790,6 +790,28 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "0a7871aae1a4b75d88f63f998ef620b0bfee49f1635acdfa31816bdabb8b1655",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=24RS&b=SB313",
+      "date": "2024-06-19",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-313-2024",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Jeff Landry signed SB 313 (2024) on 2024-06-19.",
+      "subjects": [
+        "create state-funded accounts that can pay for private school, opened in steps to every student"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

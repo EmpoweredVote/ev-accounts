@@ -642,6 +642,51 @@
         "fetched_at": "2026-12-31T00:01:17Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6c35fe16f166d3b27fe40b5f673106ee5268d9a5eaa123a3097def13f548ff6a",
+      "kind": "record",
+      "url": "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth",
+      "date": "2026-05-11",
+      "date_precision": "day",
+      "passage": "HB 328 , sponsored by Representative Kasey Carpenter, increases the tax credit for student scholarship organizations (SSO), expands student eligibility, and increases accountability measures for program providers.",
+      "instrument_id": "GA-HB-328-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Brian Kemp signed HB 328 (2025) on 2026-05-11.",
+      "subjects": [
+        "raise the yearly limit on state tax credits for donations that pay for private school scholarships, which have no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acde5cee9ab22b479fa81abc3bbd17dd9963a85dd53fb42dc4e242b2399db1f8",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64762",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-233-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Brian Kemp signed SB 233 (2023) on 2024-04-23.",
+      "subjects": [
+        "create state-funded accounts for private school for students who live in the zone of a low-performing public school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
