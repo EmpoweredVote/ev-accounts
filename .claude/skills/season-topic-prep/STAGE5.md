@@ -416,6 +416,13 @@ before you cite it:
   (619 of 1,872) had none of our words, only "McCain-Feingold", "soft money" or "campaign reform" (2026-12-30).
 - 🔴 Test a search on the known person's deciding quotation, not on "has words on the subject". That was true for 624 of 661
   people, so it passed 12 of 12 known people and proved nothing; the quotation test found the gap above.
+- 🔴 **When that test fails, trace each lost quotation before you change anything: the search may be fine and the passage cutter not**
+  (school vouchers step 13, 2026-12-31: 5 of 9 known quotations reached the reader file, mark 80%; raising the size cap changed nothing).
+  Three causes: the person's own answer said only "this program", with no word of the filter; a passage ended in the middle of a quotation;
+  a page about the person held sentences without a filter word. Keep weaker passages of a page that gave a strong one, cut wide, and read a page that
+  names the person at its top whole. After a repair draw NEW known people at random: the first ones are used up. Read each miss: four of 15 random quotations were about something else.
+- **Look for letters to the governor on the newest decision, not only for old bills.** In the same step 15 web searches found two letters
+  of November and December 2026 with 74 officials on our list; 73 of them had no answer yet, 21 of them local officials.
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
