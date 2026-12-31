@@ -14731,6 +14731,11 @@ def check_record_speeches_gives_each_turn_to_its_speaker(t):
     assert 'too' in mc['words'][0]['text'] and not any('they lost' in w['text'] for w in ryan['words']), got
     assert ryan['url'] == 'https://www.govinfo.gov/content/pkg/CREC-2021-01-19/html/CREC-2021-01-19-pt1-PgE46.htm'
     assert [q for q, _ in rs.turns('<pre>\n  Mrs. McCLAIN DELANEY. Mr. Speaker, no.\n</pre>')] == ['Mrs. McCLAIN DELANEY']   # a prefix in the first of two surnames
+    os.makedirs(t, exist_ok=True)
+    for k in 'abc':   # 2026-12-30: a second run with other searches overwrote the turns of the first
+        rs.set_aside(f'{t}/turns.json'); open(f'{t}/turns.json', 'w').write(k)
+    assert [open(f'{t}/turns{n}.json').read() for n in ('-1', '-2', '')] == ['a', 'b', 'c'], os.listdir(t)
+    src = open(f'{TOOLS}/record_speeches.py').read(); assert 0 < src.index("set_aside(a.out + '/turns.json')") < src.index("json.dump(P, open(a.out + '/turns.json'"), 'the run must set the old file aside before it writes'
     env = {k: v for k, v in os.environ.items() if k != 'CONGRESS_API_KEY'}
     p = subprocess.run([sys.executable, '-I', f'{TOOLS}/record_speeches.py', '--queries', 'q', '--axis', 'a', '--people', 'p', '--out', t], capture_output=True, text=True, env=env)
     assert p.returncode == 1 and 'not a pass' in p.stderr, p.stderr
