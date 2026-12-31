@@ -211,5 +211,31 @@
       "at": "2026-12-30T03:24:06Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
     }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c0d67c890360f8ac606dac495da43f8cd3e0b80ff2d0094c2aeba7f9a615e48e",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/89596/race/24508/election/1371",
+        "date": "2026-03-03",
+        "date_precision": "day",
+        "passage": "This is my personal belief ,however as a citizen I will follow the law of the individual state as legally it should be",
+        "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+        "subjects": [
+          "same-sex marriage"
+        ],
+        "topic_keys": [
+          "same-sex-marriage"
+        ],
+        "provenance": {
+          "fetched_by": "same-sex-marriage Stage 5 step 17",
+          "fetched_at": "2026-12-31T15:00:00Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Not evidence as it stands: a tool opened this page on a site that bars automated tools. The words may be used once a person has opened the page.",
+      "at": "2026-12-31T15:58:26Z"
+    }
   ]
 }

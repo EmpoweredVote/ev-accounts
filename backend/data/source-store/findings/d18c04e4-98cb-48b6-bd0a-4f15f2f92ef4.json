@@ -1,6 +1,27 @@
 {
   "politician_id": "d18c04e4-98cb-48b6-bd0a-4f15f2f92ef4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "708a016469eb12fa9f926e98ce00cb3894fdfa1c22bd6efb9009958a8911baa7",
+      "kind": "own-words",
+      "url": "https://sbj.net/stories/city-beat-council-affirms-support-for-lgbtqplus-springfieldians,85007?",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I wholeheartedly want to protect the rights of the LGBTQ+ community as well as every other community in Springfield.",
+      "note": "own words or signed act on same-sex couples that fit no answer (step 17)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

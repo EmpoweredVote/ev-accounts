@@ -1656,6 +1656,31 @@
         "fetched_at": "2026-12-31T01:40:47Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d0286f46aae7f704f244e825350d8af46e1699b15f1628ca6ed41222c1723653",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/House/2013/HJournal_Final_2SS_11-08-13_Day10_p91_.pdf",
+      "date": "2013-11-12",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2013",
+      "act": "nay",
+      "motion": "Final Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "HI, Final Reading, 2013-11-12: nay (tally 19–4).",
+      "subjects": [
+        "a bill to open marriage to same-sex couples in Hawaii law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T15:15:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
