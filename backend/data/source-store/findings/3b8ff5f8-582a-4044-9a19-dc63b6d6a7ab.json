@@ -1938,6 +1938,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "12d1403a5f2ff9369965cbdd5e0d441a7d3854187c2c06df8866e1eb8234b3e2",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB21-1080",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1080-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1080 (2021): Nonpublic Education And COVID-19 Relief Act",
+      "subjects": [
+        "create a state tax credit for people who pay private school tuition for a child who was in public school or is just starting school, with no"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

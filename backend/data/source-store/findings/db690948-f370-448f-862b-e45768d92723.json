@@ -1798,6 +1798,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f3fefc64c47a033f3c4de840f14c481fc20adb3f95ea0890463113f3ddf3ce1c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB22-039",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-39-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 39 (2022): Funding For Educational Opportunities",
+      "subjects": [
+        "create state-funded scholarships for private school tuition and other school costs, for students leaving public school or starting kindergar"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be4754ee41de2f239af57527485ccf2086b891ce2cc77940fbcf4e2c313e7529",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB24-122",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-122-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 122 (2024): Empowerment Scholarship Accounts",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, for students in certain situations, such as a disability or "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

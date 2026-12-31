@@ -970,6 +970,28 @@
         "fetched_at": "2026-12-30T22:58:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0e460400f68bbdd4fb7649603a66150d5b9ae6fdc784722b207d14f3c008e99b",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2415",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2415-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2415 (2017): Relating to tax credits for educational expenses; prescribing an effective date.",
+      "subjects": [
+        "give parents a state tax credit for private school tuition and special education costs for a child with a disability"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

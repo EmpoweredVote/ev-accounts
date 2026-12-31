@@ -2077,6 +2077,50 @@
         "fetched_at": "2026-12-30T22:39:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "87c1ddd917e4462f1ecbb389036ffaec106c1ffe0ce2881a8e14f32ba6b62615",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5200&Year=2021&Initiative=false",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5200-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5200 (2021): Establishing a tax credit for contributions to student scholarship organizations.",
+      "subjects": [
+        "create a state tax credit for donations to private school scholarships for students who get special education or are in foster care"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7301f6bb0014cb6d76f55758ff79fd50665a4473b54e00d176bdcda490d28ca9",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5257&Year=2021&Initiative=false",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5257-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 5257 (2021): Exempting homeowners from the state and local enrichment property tax levies if their children attend private or home school.",
+      "subjects": [
+        "exempt homeowners from state and some local school property taxes if all their school-age children are in private school or homeschooled"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

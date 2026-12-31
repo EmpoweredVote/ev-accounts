@@ -1400,6 +1400,28 @@
         "fetched_at": "2026-12-30T02:10:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ec6045239525d0adfa39d3576441fd66d3ad44dad0e3da8b0ac49d1fc0ea7d7d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB19",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-19-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 19 (2025): Education expenses: Education Choice and Parental Empowerment Act of 2025.",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, with no income limit after the first four years"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

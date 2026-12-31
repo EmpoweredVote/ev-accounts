@@ -312,6 +312,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eaa0d1689741dd2484e38943fdbead86b4c8e146493cbad8621e34b7e4d69f1a",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2719&Year=2025&Initiative=false",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-2719-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2719 (2026): Establishing empowerED scholarships for foster care students using educational savings accounts.",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, for students in foster care"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

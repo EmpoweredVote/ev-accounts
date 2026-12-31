@@ -243,6 +243,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3930e9c9b00c1115d9b2c92829b660e4ce2fd22126d40814b478c1378b56428a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SJR24",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SJR-24-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SJR 24 (2025): Proposing an amendment to the Oregon Constitution relating to educational choice.",
+      "subjects": [
+        "change the state constitution to give every parent who chooses private school or homeschooling the right to state money for it"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

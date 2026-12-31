@@ -189,6 +189,56 @@
         "fetched_at": "2026-12-28T17:20:16.118Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "033cce8b67a57934c16c11eb5e6855951efdde83e7f95e80366650523ce67f4c",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1091528",
+      "date": "2018-04-30",
+      "date_precision": "day",
+      "instrument_id": "LA-HB-487-2018",
+      "act": "yea",
+      "motion": "FINAL PASSAGE (#650)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "LA House, FINAL PASSAGE (#650), 2018-04-30: yea (tally 49–44).",
+      "subjects": [
+        "create a state savings program for tuition at private and public schools, with added state money, open to families at every income level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2d56dc4cb9c7690982a87c105be67f443f1655bb73fb0402e1864bb92a4d23e0",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1363591",
+      "date": "2024-04-08",
+      "date_precision": "day",
+      "instrument_id": "LA-HB-745-2024",
+      "act": "yea",
+      "motion": "FINAL PASSAGE (#322)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "LA House, FINAL PASSAGE (#322), 2024-04-08: yea (tally 72–32).",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, opened in steps to every student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

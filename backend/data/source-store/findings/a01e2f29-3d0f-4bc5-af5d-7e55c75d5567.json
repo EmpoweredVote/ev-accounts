@@ -174,6 +174,53 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "37be7812a0c2fae2f163990717cb10ef6d33beaa3a47592a011c16eb458d4e29",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/BillInfo.aspx?i=233918",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "LA-HB-487-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 487 (2018): STUDENT/TUITION:  Creates a program for education savings accounts for tuition expenses for elementary and secondary schools (RR INCREASE GF EX See Note)",
+      "subjects": [
+        "create a state savings program for tuition at private and public schools, with added state money, open to families at every income level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "033cce8b67a57934c16c11eb5e6855951efdde83e7f95e80366650523ce67f4c",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1091528",
+      "date": "2018-04-30",
+      "date_precision": "day",
+      "instrument_id": "LA-HB-487-2018",
+      "act": "yea",
+      "motion": "FINAL PASSAGE (#650)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "LA House, FINAL PASSAGE (#650), 2018-04-30: yea (tally 49–44).",
+      "subjects": [
+        "create a state savings program for tuition at private and public schools, with added state money, open to families at every income level"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

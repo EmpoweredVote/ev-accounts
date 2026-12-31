@@ -2208,6 +2208,53 @@
         "fetched_at": "2026-12-30T22:39:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "15c1e8af6d6d17c0f62554a12a5f547534461c3b3111f2f8b79c1ec304d09745",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/SB20-073",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-73-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 73 (2020): No 529 Account Income Tax Deduction for K-12 Expenses",
+      "subjects": [
+        "keep Colorado's income tax deduction for college savings accounts from covering elementary and high school costs, such as private school tui"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6ee95cc7593c3ced198df4c42fccb4ea605d4fcf551582038a0c8bbd5f8f16f2",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/15582",
+      "date": "2020-02-28",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-73-2020",
+      "act": "yea",
+      "motion": "third reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CO Senate, third reading, 2020-02-28: yea (tally 19–15).",
+      "subjects": [
+        "keep Colorado's income tax deduction for college savings accounts from covering elementary and high school costs, such as private school tui"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

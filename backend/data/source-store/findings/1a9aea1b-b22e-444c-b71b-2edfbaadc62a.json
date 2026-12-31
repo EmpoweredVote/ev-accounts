@@ -2062,6 +2062,56 @@
         "fetched_at": "2026-12-31T00:39:49Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c44beccc3e3e6d31e6467080e68a0d1ef8710c4b81e17595325a30d1d932683a",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2021-2022/Journal/Senate/htm/2021-SJ-10-26-085.htm",
+      "date": "2021-10-26",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5404-2021",
+      "act": "nay",
+      "motion": "Third Reading: Passed Roll Call # 409",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MI Senate, Third Reading: Passed Roll Call # 409, 2021-10-26: nay (tally 19–15).",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d1f1814daca46a56bb5d294f796f8dc4b443232eddef2962a117f2baa232f35b",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2021-2022/Journal/Senate/htm/2021-SJ-10-19-082.htm",
+      "date": "2021-10-19",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-687-2021",
+      "act": "nay",
+      "motion": "Third Reading: Passed Roll Call # 388",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MI Senate, Third Reading: Passed Roll Call # 388, 2021-10-19: nay (tally 20–16).",
+      "subjects": [
+        "create scholarship accounts for private school tuition and other school costs, paid by donations that earn tax credits, for families earning"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
