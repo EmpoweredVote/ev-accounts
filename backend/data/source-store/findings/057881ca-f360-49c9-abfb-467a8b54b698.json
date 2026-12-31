@@ -613,6 +613,58 @@
         "fetched_at": "2026-12-30T20:30:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5e5834429b02b7b07223cc493eee20ea46c90762049962cf3bfb92ee6fba0490",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/2025/Digest/HB0199.pdf",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "passage": "Nays: Senator(s) Anderson, Barlow, Case, Cooper, Crago, Crum, Gierau, Landen, Pappas, Rothfuss, Schuler Ayes 20 Nays 11",
+      "instrument_id": "WY-HB-199-2025",
+      "act": "nay",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WY Senate, 3rd Reading, 2025-02-19: nay (tally 20–11).",
+      "subjects": [
+        "end the income limit on state-funded accounts that can pay for private school, for students from kindergarten to grade 12"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "22c665169e9f8dc024f94be6bebf10c79d4482fa0547ff19f28a5b5baeb9f883",
+      "kind": "record",
+      "url": "https://wyoleg.gov/2024/Digest/HB0166.pdf",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "Nays: Senator(s) Anderson, Barlow, Case, Furphy, Gierau, Landen, Nethercott, Pappas, Rothfuss, Schuler Excused: Senator Ellis Ayes 20 Nays 10",
+      "instrument_id": "WY-HB-166-2024",
+      "act": "nay",
+      "motion": "3rd Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WY Senate, 3rd Reading, 2024-03-07: nay (tally 20–10).",
+      "subjects": [
+        "create state-funded accounts that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

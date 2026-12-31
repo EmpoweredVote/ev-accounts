@@ -65,6 +65,10 @@ batch-write
   plain-words         no placed person's reasoning in research.csv holds one of our working words ("rung", "ladder",
                       "counted act") outside a quotation. Voters read that text. Blanks are not judged: their explanation
                       (section 7b) replaces it.
+  texts-are-the-codes every placed person's reasoning in research.csv is the reasoning of their code file, or the change
+                      is recorded in overrides.json / overrides-applied.json. A rebuild that failed half way left four old
+                      texts in research.csv while every other check passed (school-vouchers os-03, 2026-12-30). A row with
+                      no code file (hand-rows.json) is counted, not judged; blanks are not judged.
 batch-approve
   write-and-readback  today's standing_yes.py approve conditions, unchanged. examined = rows of the newest read-back.
   draft-season        as above.
@@ -664,6 +668,34 @@ def c_plain(x):
                                 + '; '.join(bad[:6])) if bad else f'none of {len(seated)} placed text(s) uses our working words'
 
 
+def c_same_text(x):
+    import csv
+    p, q = os.path.join(x.b, 'research.csv'), os.path.join(x.b, 'politicians.json')
+    for f in (p, q):
+        if not os.path.exists(f): blind(f'{os.path.basename(f)} is missing.')
+    ids = {}
+    for r in json.load(open(q)): ids.setdefault(r['full_name'], set()).add(r['politician_id'])
+    changed = set()
+    for f in ('overrides.json', 'overrides-applied.json'):
+        g = os.path.join(x.b, f)
+        if not os.path.exists(g): continue
+        o = json.load(open(g))
+        rows = o.get('trims', []) + o.get('applied', []) if isinstance(o, dict) else o
+        changed |= {(t.get('name') if isinstance(t, dict) else t[1]) for t in rows}
+    rows = list(csv.DictReader(open(p, newline='')))
+    seated = [r for r in rows if (r.get('value') or '').strip() not in ('', '0', '0.0')]
+    bad, none = [], 0
+    for r in seated:
+        n = r.get('full_name', '')
+        codes = [c for c in (os.path.join(x.stage5, 'codes', f'{i}.json') for i in ids.get(n, ())) if os.path.exists(c)]
+        if not codes: none += 1; continue
+        if n in changed: continue
+        if not any((json.load(open(c)).get('reasoning') or '').strip() == (r.get('reasoning') or '').strip() for c in codes): bad.append(n)
+    return not bad, len(rows), (f'{len(bad)} placed text(s) in research.csv are not the text of the code file, and no override says why '
+                                '(did a rebuild stop half way? read recipe-*.log for FAILED): ' + '; '.join(bad[:6])) if bad else (
+        f'{len(seated)} placed text(s): each is its code file\'s text or a recorded override' + (f'; {none} without a code file' if none else ''))
+
+
 def c_own_words(x):
     import csv
     p = os.path.join(x.b, 'research.csv')
@@ -815,7 +847,7 @@ def c_audit(x):
 CONDITIONS = {
     'batch-write': [('switch', c_switch), ('recipe-checks', c_recipe), ('desk-check', c_desk), ('draft-season', c_draft),
                     ('early-check-passed', c_early), ('no-held-person', c_held),
-                    ('plain-words', c_plain)],
+                    ('plain-words', c_plain), ('texts-are-the-codes', c_same_text)],
     'batch-approve': [('switch', c_switch), ('write-and-readback', c_approve), ('draft-season', c_draft),
                       ('own-words-skipped-unless-blind-check-passed', c_own_words)],
     'summary-write': [('switch', c_switch), ('check-db-after-assemble', c_check_db_after), ('check-db-counts-match-preview', c_counts),

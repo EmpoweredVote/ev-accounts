@@ -495,6 +495,50 @@
         "fetched_at": "2026-12-30T20:43:24Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f5bf3f3e67fd839d594c0828406d80b409477992d245e567dcaa28f998dbc4ed",
+      "kind": "record",
+      "url": "https://www.wyoleg.gov/2025/Digest/HB0199.pdf",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "instrument_id": "WY-HB-199-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Mark Gordon signed HB 199 (2025) on 2025-03-04.",
+      "subjects": [
+        "end the income limit on state-funded accounts that can pay for private school, for students from kindergarten to grade 12"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "48bddd44529a9b8764495ec7fe84850cdf1386bac02babd70ec2d6fd3c71b0fa",
+      "kind": "record",
+      "url": "https://wyoleg.gov/2024/Digest/HB0166.pdf",
+      "date": "2024-03-21",
+      "date_precision": "day",
+      "instrument_id": "WY-HB-166-2024",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Mark Gordon signed HB 166 (2024) on 2024-03-21.",
+      "subjects": [
+        "create state-funded accounts that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

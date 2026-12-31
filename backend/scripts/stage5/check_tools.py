@@ -11298,6 +11298,7 @@ def ay_switch_off(t, B):
     return {'STAGE5_SWITCH_FILE': f'{t}/switch-off.md'}
 
 
+AY_SAYS = {'a': 'voted yes', 'b': 'said so in a speech'}   # the placed texts of research.csv, as the code files hold them
 def ay_batch(t):
     """The standing-yes fixture batch (standing_yes_holds_only_when_every_condition_does), placed where a real one sits:
     <research>/stage5/write/xx-01, with what batch-write and batch-approve read besides."""
@@ -11323,7 +11324,7 @@ def ay_batch(t):
     W('pids-write.txt', 'a\nb\nc\n')
     W('evidence.csv', 'full_name,topic_key,source_url,snippet,snippet_index\nAnn A,tp,https://x/1,voted yes,1\n')
     os.makedirs(f'{S}/codes')
-    for pid in ('a', 'b', 'c', 'z'): json.dump({'politician_id': pid, 'topic_key': 'tp', 'outcome': 'seated', 'value': 3}, open(f'{S}/codes/{pid}.json', 'w'))
+    for pid in ('a', 'b', 'c', 'z'): json.dump({'politician_id': pid, 'topic_key': 'tp', 'outcome': 'seated', 'value': 3, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
     open(f'{S}/early-check-xx1.md', 'w').write("# Stage 5 early check — tp (state:xx)\n\n**Continue.** Doesn't fit is 1 of 10 people with on-topic evidence (10%); no theme is over 1 in 10.\n")
     # a held person who is NOT in this batch, a closed bill split of a person who is, an open one of another person,
     # and an open item of another kind naming a person in the batch: none of them holds anyone here
@@ -11427,6 +11428,7 @@ def auto_yes_verify_log_refuses_a_log_that_skips_the_sets_own_files(t):
 
 
 def ay_w(path, text): open(path, 'w').write(text)
+def ay_says(B, pid, text): f = f'{B}/../../codes/{pid}.json'; c = {**json.load(open(f)), 'reasoning': text}; json.dump(c, open(f, 'w'))
 def ay_has(path, text): return os.path.exists(path) and text in open(path).read()
 
 
@@ -11456,7 +11458,7 @@ ay_tamper('auto_yes_batch_write_fails_a_person_in_an_open_bill_split', 'batch-wr
           lambda t, B: ay_has(f'{t}/s3-prep-tp/waiting.jsonl', '"people": ["c"]'))
 # Fossil fuels, 2026-12-24: a placed person's text said "shows no other rung"; only check-explained.ts, after the write, saw it.
 ay_tamper('auto_yes_batch_write_fails_a_placed_text_with_our_working_words', 'batch-write', ay_batch, 'plain-words',
-          lambda t, B: ay_w(f'{B}/research.csv', open(f'{B}/research.csv').read().replace('voted yes,', 'voted yes and shows no other rung,')),
+          lambda t, B: (ay_w(f'{B}/research.csv', open(f'{B}/research.csv').read().replace('voted yes,', 'voted yes and shows no other rung,')), ay_says(B, 'a', 'voted yes and shows no other rung')),
           lambda t, B: ay_has(f'{B}/research.csv', 'Ann A,tp,3,voted yes and shows no other rung,'))
 
 
@@ -11466,12 +11468,32 @@ def auto_yes_batch_write_plain_words_skips_blanks_and_quotations(t):
     same word outside the quotation fails (the tamper above). The two lists of words, here and in TypeScript, are one."""
     B, env = ay_batch(t); s = open(f'{B}/research.csv').read()
     ay_w(f'{B}/research.csv', s.replace('voted yes,', '"wrote ""the first rung of the ladder"" and voted yes",').replace('nothing found,', 'fits no rung,'))
+    ay_says(B, 'a', 'wrote "the first rung of the ladder" and voted yes')
     assert ay_has(f'{B}/research.csv', '""the first rung') and ay_has(f'{B}/research.csv', 'fits no rung,'), 'both edits are in place'
     p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout + p.stderr
     c = next(c for c in ay_log(B, 'batch-write')['conditions'] if c['name'] == 'plain-words'); assert c['examined'] == 3 and '2 placed' in c['detail'], c
     ts = re.search(r'const OFFICE_WORDS = /(.+)/i;', open(os.path.join(TOOLS, '..', 'lib', 'stage5RecordRule.ts')).read()).group(1)
     py = re.search(r"OFFICE_WORDS = re.compile\(r'(.+)', re.I\)", open(os.path.join(TOOLS, 'auto_yes.py')).read()).group(1)
     assert ts == py, (ts, py)
+
+
+# School vouchers os-03, 2026-12-30: a rebuild stopped at step 4, the old research.csv stayed, and every other check passed on it.
+ay_tamper('auto_yes_batch_write_fails_a_text_that_is_not_the_code_files', 'batch-write', ay_batch, 'texts-are-the-codes',
+          lambda t, B: ay_says(B, 'a', 'voted yes in 2025'),
+          lambda t, B: ay_has(f'{B}/research.csv', 'Ann A,tp,3,voted yes,') and ay_has(f'{B}/../../codes/a.json', 'voted yes in 2025'))
+
+
+@check
+def auto_yes_batch_write_takes_a_recorded_override_and_a_blanks_own_text(t):
+    """A trim recorded in overrides.json is a decision, and a blank's text is replaced by its explanation: neither fails. Control:
+    the same change with another person's name in the file fails."""
+    B, env = ay_batch(t); ay_says(B, 'a', 'voted yes, twice'); ay_says(B, 'c', 'another blank text')
+    for who, code in (('Ann A', 0), ('Bo B', 1)):
+        json.dump({'trims': [{'name': who, 'removed': 'voted yes, twice', 'now': 'voted yes', 'why': 'w'}]}, open(f'{B}/overrides.json', 'w'))
+        p = ay('batch-write', B, env=env); assert p.returncode == code, (who, p.stdout + p.stderr)
+        c = next(c for c in ay_log(B, 'batch-write')['conditions'] if c['name'] == 'texts-are-the-codes') if code == 0 else None
+        assert code or (c['examined'] == 3 and '2 placed' in c['detail']), c
+        assert not code or ('texts-are-the-codes' in p.stdout and 'Ann A' in p.stdout and 'Cy C' not in p.stdout), p.stdout
 
 
 ay_tamper('auto_yes_batch_write_fails_an_open_season', 'batch-write', ay_batch, 'draft-season',
@@ -11539,7 +11561,7 @@ def auto_yes_lets_a_signatures_only_healthcare_batch_through_and_no_other(t):
     def go(want, word, codes=None, **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'], 'c': [], **(codes or {})}.items():
-            json.dump({'politician_id': pid, 'topic_key': 'healthcare', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+            json.dump({'politician_id': pid, 'topic_key': 'healthcare', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
         k = {'topic': 'healthcare', 'batch': 'ma-01', 'roll_calls_compared': 0, 'member_votes_compared': 0, 'cosponsorships_compared': 3,
              'cosponsor_names_not_found': [], 'uncompared_ruling': 'process.healthcare-signatures-only', 'not_compared': 'no vote exists on these bills', **k}
         B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
@@ -11578,7 +11600,7 @@ def auto_yes_lets_a_signatures_only_school_vouchers_batch_through_without_a_list
     def go(want, word, codes=None, **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'], 'c': [], **(codes or {})}.items():
-            json.dump({'politician_id': pid, 'topic_key': 'school-vouchers', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 4, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+            json.dump({'politician_id': pid, 'topic_key': 'school-vouchers', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 4, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
         k = {'topic': 'school-vouchers', 'batch': 'mn-01', 'roll_calls_compared': 0, 'member_votes_compared': 0, 'cosponsorships_compared': 3,
              'cosponsor_names_not_found': [], 'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
         B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
@@ -11619,7 +11641,7 @@ def auto_yes_lets_a_campaign_finance_batch_through_on_one_roll_call_or_on_signat
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         sig = k.get('uncompared_ruling') == SIG
         for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3'] if sig else ['f3', 'v1'], 'c': [], **(codes or {})}.items():
-            json.dump({'politician_id': pid, 'topic_key': 'campaign-finance', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 3, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+            json.dump({'politician_id': pid, 'topic_key': 'campaign-finance', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 3, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
         k = {'topic': 'campaign-finance', 'batch': 'in-01', 'roll_calls_compared': 0 if sig else 1, 'member_votes_compared': 0 if sig else 1, 'cosponsorships_compared': 3,
              'cosponsor_names_not_found': [], 'uncompared_ruling': ONE, 'not_compared': 'nothing: one roll call is cited', **k}
         B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
@@ -11666,7 +11688,7 @@ def auto_yes_lets_a_same_sex_marriage_batch_through_when_every_sponsorship_is_on
     def go(want, word, codes=None, **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         for pid, ids in {'a': ['f1', 'f2'], 'b': ['f3', 'v1'], 'c': [], **(codes or {})}.items():
-            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
         k = {'topic': 'same-sex-marriage', 'batch': 'tx-01', 'roll_calls_compared': 1, 'member_votes_compared': 1, 'cosponsorships_compared': 3,
              'cosponsor_names_not_found': [], 'uncompared_ruling': RULE, 'not_compared': 'nothing: one roll call is cited', **k}
         B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
@@ -11713,7 +11735,7 @@ def auto_yes_lets_a_same_sex_marriage_own_words_batch_be_written_but_keeps_every
     def go(want, word, acts=None, skip='Ann A\nBo B\nCy C\n', which='batch-write', cited=None, real_store=False, **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         for pid, ids in {'a': ['f1'], 'b': ['f2'], 'c': [], **(cited or {})}.items():
-            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
         os.makedirs(f'{d}/findings'); F = {'a': {'id': 'f1', 'kind': 'own-words'}, 'b': {'id': 'f2', 'kind': 'record', 'act': 'signed'}, **(acts or {})}
         store = {} if real_store else {'STAGE5_FINDINGS_DIR': f'{d}/findings'}
         for pid, f in F.items():
@@ -11757,7 +11779,7 @@ def auto_yes_lets_a_same_sex_marriage_batch_through_on_one_roll_call(t):
     def go(want, word, b=('v2',), c=(), c_kind='own-words', **k):
         nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
         for pid, ids in {'a': ['v1'], 'b': list(b), 'c': list(c)}.items():
-            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids}, open(f'{S}/codes/{pid}.json', 'w'))
+            json.dump({'politician_id': pid, 'topic_key': 'same-sex-marriage', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
         os.makedirs(f'{d}/findings')
         json.dump({'findings': [{'id': 'w1', 'kind': c_kind}, {'id': 'v3', 'kind': 'record', 'act': 'yea'}]}, open(f'{d}/findings/c.json', 'w'))
         json.dump({'findings': [{'id': 'v2', 'kind': 'record', 'act': 'yea'}, {'id': 'w2', 'kind': 'own-words'}]}, open(f'{d}/findings/b.json', 'w'))

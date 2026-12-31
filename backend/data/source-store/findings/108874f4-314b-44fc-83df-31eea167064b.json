@@ -245,6 +245,28 @@
           "sha256": "321ca4e604f17f2d143f66686398726d06a50461b6cdc233b97c6f3427a70753"
         }
       }
+    },
+    {
+      "id": "143c37400e0f557b1e463bad4c0f0467364a36c0a928a9f2dc0d658b71283487",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?ga=90&billName=HF68",
+      "date": "2023-01-24",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-68-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Governor Kim Reynolds signed HF 68 (2023) on 2023-01-24.",
+      "subjects": [
+        "create state-funded accounts for private school, open to every student from the 2025-26 school year"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 27 (official pages saved with the page tool)",
+        "fetched_at": "2026-12-30T20:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
