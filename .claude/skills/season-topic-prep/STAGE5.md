@@ -90,7 +90,12 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
   `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
   to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
-  Ask in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
+  🔴 That page's `ID` is not the data service's `MatterId`; with a `MatterId` it says "Invalid parameters!". Open
+  `https://<city>.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=<MatterId>`: it leads to the page and links the vote pages
+  (`HistoryDetail.aspx`) and the papers (`View.ashx`). ▶ Also look for a state office that collects local laws (California's ethics
+  agency keeps every city's rules on campaign gifts): the certificate at the end of an ordinance prints who voted how. A scan comes
+  back EMPTY; read the kept PDF with `pdftoppm` and `tesseract`, and look at the page image where old words are struck out.
+  Ask the data service in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
   several phrases came back 403 five times and our own guard stopped the run, and the plain form then answered for 20 of 24 cities
   (same-sex-marriage step 30, 2026-12-30). A 403 on one city name is a gap, never "no resolution". A record with no sponsor may name the mover
   under `/matters/<id>/histories`: that is how a mayor's motion for a marriage resolution was found.
