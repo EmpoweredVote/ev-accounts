@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, seatLost, trackerIds } from './no-result.js';
+import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, seatLost, stayers, trackerIds } from './no-result.js';
 
 const ID = '13d45047-8183-46bd-a04a-5f5420b710cc';
 
@@ -25,11 +25,26 @@ describe('no-result', () => {
     expect(seatLost(ID, 'o', [w('x')], new Set(['x', ID]))).toBe(false); // won another seat
     expect(seatLost(ID, 'other', [w('x')], new Set(['x']))).toBe(false);
   });
+  it('a seat is not lost by the person appointed after the winner gave it up (Washington House 16, 2026-12-31)', () => {
+    const w = [{ office_id: 'o', politician_id: 'x', seats: 1 }], won = new Set(['x']), t = (o: object) => ({ office_id: 'o', politician_id: ID, after_election: true, term_end: null, successor: false, ...o });
+    expect(seatLost(ID, 'o', w, won, stayers([t({})]))).toBe(false);
+    expect(seatLost(ID, 'o', w, won, stayers([t({ after_election: false })]))).toBe(true);     // sat before the election and lost it
+    expect(seatLost(ID, 'o', w, won, stayers([t({ term_end: '2027-01-03' })]))).toBe(true);    // fills in until the winner starts
+    expect(seatLost(ID, 'o', w, won, stayers([t({ successor: true })]))).toBe(true);           // somebody's next term is on file
+    expect(seatLost(ID, 'o', w, won, stayers([t({ office_id: 'other' })]))).toBe(true);
+  });
   it('names a winner whose record is switched off, once, until a result or a reason stands under that id (2026-12-30)', () => {
     const w = [{ politician_id: ID, is_active: false }, { politician_id: ID, is_active: false }, { politician_id: 'on', is_active: true }, { politician_id: null, is_active: null }];
     expect(inactiveWinners(w, new Set(), new Map())).toEqual([w[0]]);
     expect(inactiveWinners(w, new Set([ID]), new Map())).toEqual([]);
     expect(inactiveWinners(w, new Set(), new Map([[ID, 'the same person as x, who has a result']]))).toEqual([]);
+  });
+  it('a line that says "leaving" is no reason for a person who keeps the seat (two Nevada members, 2026-12-31)', () => {
+    const g = (reason: string, stays: boolean) => groupOf({ lost: false, reason, searched: false, stays });
+    expect(g('leaving, or the seat was won by somebody else (step 23 list)', true)).toBe('unsearched');
+    expect(g('left out of the search: seat won by X', true)).toBe('unsearched');
+    expect(g('leaving, or the seat was won by somebody else (step 23 list)', false)).toBe('reason');
+    expect(g('a page that may hold own words would not open', true)).toBe('reason');
   });
   it('a reason needs an id and words', () => {
     expect(parseReasons(`politician_id\treason\n${ID}\tcourt office\n`).get(ID)).toBe('court office');
