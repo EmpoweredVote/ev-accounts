@@ -761,6 +761,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cbd6055caea83a7f03fda414e8fbcba4af3405212ce45ae8d742ea029a470afd",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bill_votes/21237",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-14-2025",
+      "act": "nay",
+      "motion": "House: Third Reading Bill",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "CO House, House: Third Reading Bill, 2025-03-25: nay (tally 45–14).",
+      "subjects": [
+        "a bill to end the old ban on same-sex marriage in Colorado law"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

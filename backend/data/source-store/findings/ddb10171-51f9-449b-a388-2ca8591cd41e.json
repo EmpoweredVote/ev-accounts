@@ -1106,6 +1106,31 @@
         "fetched_at": "2026-12-31T00:01:17Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7cf4e67531e5cf2aa475b97e7203541d553ee7f7666140183c55e4e0a22b731b",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/47388",
+      "date": "2016-02-11",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-757-2016",
+      "act": "yea",
+      "motion": "PASSAGE",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "GA, PASSAGE, 2016-02-11: yea (tally 149–0).",
+      "subjects": [
+        "a bill to protect religious freedom, for example by letting clergy refuse to perform marriages and letting faith-based groups refuse to hire"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T04:52:45Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
