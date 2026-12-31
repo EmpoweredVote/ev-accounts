@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
-import { officialPerson, takeOfficialLines, takeUnmapped, withOwnPages, type PersonLine, type Unmapped } from './officialLines.js';
+import { officialPerson, takeOfficialLines, takeUnmapped, withOwnPages, type PersonLine, type Unmapped, unlistedHosts } from './officialLines.js';
 
 const J = 'https://le.utah.gov/~2021/journal/h0045.pdf';
 const V = 'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2021GS&voteid=1298&house=H';
@@ -145,5 +145,18 @@ describe('officialPerson', () => {
   it('takes the surname from the full name, as the verifier does', () => {
     expect(officialPerson('p', 'Gay Lynn Bennion')).toEqual({ fullName: 'Gay Lynn Bennion', lastName: 'Bennion', politicianId: 'p' });
     expect(officialPerson('p', 'R. Neil Walter Jr.').lastName).toBe('Walter');
+  });
+});
+
+describe('unlistedHosts', () => {
+  const journals = ['https://www.azhouse.gov/HouseJournals/2026.pdf#sb1142-2026', 'https://www.azsenate.gov/SenateJournals/2017.pdf#sb1431-2017'];
+  it('names the journal hosts a state recipe leaves out (Arizona az-01)', () => {
+    expect(unlistedHosts(journals, 'apps.azleg.gov,www.azleg.gov', 'legiscan-plan')).toEqual(['www.azhouse.gov', 'www.azsenate.gov']);
+  });
+  it('is quiet when every host is listed, also by a part of its name', () => {
+    expect(unlistedHosts(journals, 'www.azhouse.gov, azsenate.gov', 'legiscan-plan')).toEqual([]);
+  });
+  it('is quiet for a federal batch, which answers state votes from unmapped.json', () => {
+    expect(unlistedHosts(journals, 'www.congress.gov', 'federal')).toEqual([]);
   });
 });

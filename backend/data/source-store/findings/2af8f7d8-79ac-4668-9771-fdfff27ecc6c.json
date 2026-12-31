@@ -922,6 +922,103 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "f1c6bc3d55ccd83be933e88ae045f2e6b6f43f70a4d28e6bc43b7797a991f834",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2014%20House%20Journal.pdf#hb2150-2014",
+      "date": "2014-03-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2150-2014",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2014-03-04: yea (tally 38–18).",
+      "subjects": [
+        "let children of parents in the military get Arizona's state-funded accounts for private school costs without going to a public school first,"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c7edd1e094794266e8945a87a3bedc0d4f853e585a3560ac8c1f51a3a356299a",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/52leg/2r/bills/hb2482p.htm",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2482-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2482 (2016): Empowerment scholarships; expansion; phase-in.",
+      "subjects": [
+        "open Arizona's state-funded accounts for private school costs step by step to every public school student, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c6e403ce4e61767ce9324b64c7cb918b73374377f507aada2f5bea67ad5ff29",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2026%20House%20Journal.pdf#hb2500-2026",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2500-2026",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2026-02-23: yea (tally 32–25).",
+      "subjects": [
+        "spend one million dollars more in state money to run Arizona's state-funded accounts for private school costs, which are open to every stude"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "58eaa2b8d7fcad9a8227887f315092c3b7e436f1eb29adb93d973f5ab77715c8",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2026%20House%20Journal.pdf#sb1142-2026",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1142-2026",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2026-04-07: yea (tally 33–26).",
+      "subjects": [
+        "have Arizona join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

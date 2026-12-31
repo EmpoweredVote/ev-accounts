@@ -320,6 +320,12 @@ person who declined this year may have answered before.
 Look up the topic's own question in every saved questionnaire first, before any reader or web search: in same-sex-marriage step 28 this
 gave 201 of 266 placements, about half of them people whom earlier steps had already searched. Match each page by the candidate's name and state printed ON it: the page index files some
 pages under another person. A page a person saved starts with our own header lines; they are not the page's words (`_anchor.py` drops them).
+Write those answers into the search unit's own list of passages as well. In same-sex-marriage step 31 they stood only in a side file, and
+5 of 12 known people came back as "nothing found" (control 7 of 12; 12 of 12 once the answers were in). Take the known people of a control from
+more than one channel: own words on a page, a questionnaire, and an official vote or paper.
+🔴 **For local officials, look for the councils' own resolutions and ordinances before the search per person.** About ten searches by the head
+("<state> city council resolution <subject> <year of the state fight>") found an official 9-0 vote with three people still in office and
+two mayors' statements; of these five, the searches per person missed one completely and showed only general words for another.
 
 🔴 **`find` knows only the people a page was saved for. Run `named_elsewhere.py` after it** (homelessness winners step 1, 2026-12-28):
 `python3 -I scripts/stage5/named_elsewhere.py --words "<regex>" --people <tsv: politician_id, full_name> --tied <find's --out> --out <json>`
@@ -1063,7 +1069,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 |---|---|---|
 | WI | Assembly roll calls print a party letter by each name | LegiScan lines |
 | NC | roll calls print party headings and surnames only | LegiScan lines, matched by bill, date and motion |
-| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); the Senate Journal likewise at `azsenate.gov/SenateJournals/<year> Senate Journal.pdf` (2026-12-27); `apps.azleg.gov` bars them |
+| AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); the Senate Journal likewise at `azsenate.gov/SenateJournals/<year> Senate Journal.pdf` (2026-12-27); `apps.azleg.gov` bars them. The Senate Journal of a running year comes out late: its address then answers HTTP 200 with the home page (2026: not out on 2026-12-30). Bills: a floor amendment can replace the whole text ("strike everything"). The filed text then says nothing about the sponsors' view, the first chamber's vote may be on another subject, and `--version engrossed` gives the second chamber's text; ask for the first chamber's by name (`--version hb2095h`, `sb1332s`). The filed text prints the introducers (`www.azleg.gov/legtext/<leg>/<session>/bills/<bill>p.htm`, open to bots). When the journals are cited, `official_host` in `recipe.json` must name `www.azhouse.gov,www.azsenate.gov` as well, or the votes cited there are not looked up at all (`official-lines.ts` now stops there) |
 | KS | the bill page gives tallies without names | the permanent journal of the year, one PDF a chamber, linked from `kslegislature.gov/b2023_24/house/journals-calendars/`: surnames, explanations of vote with their signers, and the full text of floor amendments (2026-12-27) |
 | GA | a plain fetch gets an empty page | open the bill page in a browser and click "Senate Vote #…": surname, district and vote, no party. Find the page with the search form's document number (2026-12-27) |
 | TN | robots.txt bars our tools on `capitol.tn.gov` and `wapp.capitol.tn.gov` | none found: leave the vote out |
