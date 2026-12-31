@@ -1227,6 +1227,100 @@
           "sha256": "ae7b3f75ddbc1e1ce9b03c329496bd190de115900ffb6b1cae1f92bcf75d4226"
         }
       }
+    },
+    {
+      "id": "32abfc0edcefb98dadf72dbae7ef567adec607758b5fef13d7d1f3fbb0c96824",
+      "kind": "own-words",
+      "url": "https://thisisreno.com/2024/10/nevada-democrats-say-they-are-prepared-for-repeat-of-2020-post-election-chaos/",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "“to deny election results again as Donald Trump and JD Vance continue to do.”",
+      "note": "Said as chair of the state party, in October 2024, on what members of the other party in Nevada were getting ready to do. Printed by This Is Reno.",
+      "subjects": [
+        "election denial",
+        "2020 election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.309Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/70e14c0e70200da91ce9a984557f20d0f0458476e22bfe23c1e2c3612e8d6b4d",
+          "sha256": "70e14c0e70200da91ce9a984557f20d0f0458476e22bfe23c1e2c3612e8d6b4d"
+        }
+      }
+    },
+    {
+      "id": "720d2e2b0e2b08995b952652dc0157d4b9e18eb09a046554a15df7073523f68a",
+      "kind": "own-words",
+      "url": "https://thisisreno.com/2024/10/nevada-democrats-say-they-are-prepared-for-repeat-of-2020-post-election-chaos/",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "“There is nothing patriotic about a disregard for all law and order,”",
+      "note": "Said as chair of the state party in a call with reporters in October 2024. In the article these words follow the reporter's own sentence on the attack on the U.S. Capitol of January 6, 2021. Printed by This Is Reno.",
+      "subjects": [
+        "January 6",
+        "election denial"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.309Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/70e14c0e70200da91ce9a984557f20d0f0458476e22bfe23c1e2c3612e8d6b4d",
+          "sha256": "70e14c0e70200da91ce9a984557f20d0f0458476e22bfe23c1e2c3612e8d6b4d"
+        }
+      }
+    },
+    {
+      "id": "1c18fb9de34b8ee144df5a2fce2d39188fd29c1c49ecf942bfffa969c3b45d88",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/9800/Votes",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-131-2023",
+      "act": "yea",
+      "motion": "Assembly final passage (As Introduced)",
+      "note": "Nevada Assembly, SB 131 of 2023, 2023-05-22: yea (tally 27–14), as a member. SB 131 of 2023 keeps Nevada from helping other states to punish people for abortion and other reproductive care that is legal in Nevada, and protects the licences of those who give it. It sets no rule on how late in pregnancy abortion is allowed.",
+      "subjects": [
+        "protection of abortion providers and patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "901167a164a50472fb09c3762ab66aa273c9898011646510c29fc6bd4ea52af9",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/9800/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-131-2023",
+      "act": "sponsor",
+      "motion": "named on the list of co-sponsors",
+      "note": "Co-sponsor, as a member of the Nevada Assembly. SB 131 of 2023 keeps Nevada from helping other states to punish people for abortion and other reproductive care that is legal in Nevada, and protects the licences of those who give it. It sets no rule on how late in pregnancy abortion is allowed.",
+      "subjects": [
+        "protection of abortion providers and patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
@@ -1601,6 +1695,34 @@
       "found": 2,
       "at": "2026-12-31T18:31:44.705Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 election",
+        "January 6",
+        "election denial"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://thisisreno.com/2024/10/nevada-democrats-say-they-are-prepared-for-repeat-of-2020-post-election-chaos/"
+      ],
+      "found": 2,
+      "at": "2026-12-31T22:50:32.309Z",
+      "by": "late additions step 34 (pages opened by a person)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "protection of abortion providers and patients"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/9800/Overview; https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/9800/Votes"
+      ],
+      "found": 2,
+      "at": "2026-12-31T22:50:32.310Z",
+      "by": "late additions step 34 (pages opened by a person)"
     }
   ]
 }

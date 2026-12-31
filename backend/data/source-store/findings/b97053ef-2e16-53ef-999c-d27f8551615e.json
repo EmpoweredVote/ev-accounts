@@ -1,6 +1,31 @@
 {
   "politician_id": "b97053ef-2e16-53ef-999c-d27f8551615e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3960a17612b183df2658c4dfee0439734b9f8c782bf49c94bf10cadb813b8b8c",
+      "kind": "own-words",
+      "url": "https://assets.nationbuilder.com/lwvmaryland/pages/15592/attachments/original/1790187520/St_Marys_County_2026_General_VG.pdf",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "PRIORITIES: Do better for our seniors, veterans and homeless.",
+      "note": "Written answer in the voter guide of the League of Women Voters of Maryland, as a candidate for president of the county commissioners of St. Mary's County in 2026. It names no measure.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/8362d54da9b16004e9f1d6943a01ff1bf34202312477512eb4a4c8e913138695",
+          "sha256": "8362d54da9b16004e9f1d6943a01ff1bf34202312477512eb4a4c8e913138695"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "healthcare",
@@ -288,6 +313,19 @@
       "found": 0,
       "at": "2026-12-31T20:37:24.190Z",
       "by": "late additions step 29 (Haiku searches, pages read by the head)"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://assets.nationbuilder.com/lwvmaryland/pages/15592/attachments/original/1790187520/St_Marys_County_2026_General_VG.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-31T22:50:32.310Z",
+      "by": "late additions step 34 (pages opened by a person)"
     }
   ]
 }
