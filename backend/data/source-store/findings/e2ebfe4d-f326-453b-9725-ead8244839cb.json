@@ -1515,6 +1515,56 @@
       }
     },
     {
+      "id": "fe49fa11f471014c09dfe8703b560de2c7b4b411054770a244f4d49d64955543",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2015-SB-0571",
+      "date": "2015-12-16",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-571-2015",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 504",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 504, 2015-12-16: yea (tally 58–48).",
+      "subjects": [
+        "that, among other changes, let candidates use new gifts to pay debts from an earlier election without counting them against that election's "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "47e7e08c3f1bf340f905171e7730cf9c4f8fd48881396c001b69161879cdf5b7",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-SB-0661",
+      "date": "2013-12-11",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-661-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 488",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 488, 2013-12-11: yea (tally 56–52).",
+      "subjects": [
+        "that, among other changes, doubled the limits on gifts to candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "296ce676971806eefe5591ed63850743b9ecf90f32ab6a2ab4870dfe643e6ceb",
       "kind": "record",
       "url": "https://legislature.mi.gov/documents/2021-2022/Journal/Senate/htm/2021-SJ-10-26-085.htm",

@@ -235,6 +235,11 @@ describe('NAMES_INSTRUMENT — what it must keep refusing', () => {
     for (const x of ['was a sponsor of ACA 5 (2023), an amendment', 'ACA5', 'SCA 1 (2023)']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
     for (const x of ['the ACA was repealed', 'ACA 2010', 'aca 5', 'SCA rules']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
   });
+
+  it('sees a law proposed by a voters\' petition (twenty-first widening, 2026-12-30, campaign-finance step 31)', () => {
+    expect(NAMES_INSTRUMENT.test('was for Initiative Petition 1 (2026), a law proposed by voters')).toBe(true);
+    for (const x of ['signed the initiative petition', 'Initiative Petition 1', 'an initiative petition 1 (2026)']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
+  });
 });
 
 describe('INSTRUMENT_SRC', () => {

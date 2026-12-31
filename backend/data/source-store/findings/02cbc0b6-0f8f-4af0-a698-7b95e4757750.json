@@ -872,6 +872,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "36172b4ccf1e1970b2135322248545be3d51f71338d6d0f004c53eecae299d50",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6216",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-6216-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 6216 (2026): Businesses: limited liability companies; power of limited liability companies to spend in elections or ballot issues; revoke. Amends secs. 105, 210, 211 & 1008 ",
+      "subjects": [
+        "to take away the power of limited liability companies to spend money on elections or ballot questions, which includes giving to candidates, "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aa75ac4a381e6ef4a7cfb45e5d6738adc307ee1779c1155fdfcf20ba31ffb0e1",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6217",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-6217-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 6217 (2026): Businesses: nonprofit corporations; power of nonprofit corporations to spend in elections or ballot issues; revoke. Amends secs. 261, 271, 821, 1012 & 1041 of 1",
+      "subjects": [
+        "to take away the power of nonprofit corporations to spend money on elections or ballot questions, which includes giving to candidates, parti"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "74aca19956a6d0540fe746f4506a8cd216c2ee4132a480c802687a95ff792eb1",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4271",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4271-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4271 (2025): Campaign finance: committees; independent committees by certain candidates considered 1 committee for certain purposes; provide for. Amends 1976 PA 388 (MCL 169",
+      "subjects": [
+        "to count all political committees that one state lawmaker or candidate for the legislature controls as a single committee, so that together "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

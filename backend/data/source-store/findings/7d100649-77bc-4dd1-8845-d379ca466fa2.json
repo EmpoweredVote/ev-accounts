@@ -1187,6 +1187,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7fd805c4c3243e6318b6e4fae2450024703c3ca44eb1dfbc6a7e7ded42a17cae",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SCR27",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SCR-27-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 27 (2021): Urging Congress to propose and submit to the states for ratification an amendment to the U.S. Constitution addressing campaign fundraising and spending limits.",
+      "subjects": [
+        "that urges Congress to propose a constitutional amendment letting Congress and the states set reasonable limits on raising and spending mone"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

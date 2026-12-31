@@ -1344,6 +1344,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f3cae9326ac50376f96ba0d249c5d823b6812c555b285c05d3d55bfbac6cd150",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1447",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1447-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1447 (2026): Corporations and other entities; authority to engage in election activity or ballot-issue activity.",
+      "subjects": [
+        "to take away the power of corporations and other business entities to spend money on elections or ballot questions, which includes giving to"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8ea43042aa07c9e0c8612ad2f3d79abb57231d3ad71f95869aa14748d632819f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB688",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-688-2026",
+      "act": "yea",
+      "motion": "Passed House with substitute (89-Y 10-N 0-A)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "VA House, Passed House with substitute (89-Y 10-N 0-A), 2026-03-04: yea (tally 89–10).",
+      "subjects": [
+        "to limit gifts to any candidate or political committee to $2,500 a year, to bar companies and other groups from giving, and to cap campaign "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:22Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

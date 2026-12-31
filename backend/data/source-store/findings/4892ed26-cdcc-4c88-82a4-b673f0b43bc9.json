@@ -778,6 +778,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fd6b6f30c2c2815325d2e81dfccef9bc8804f2481fcae3014192aea300994a64",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/sen/bill/sb80",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-80-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 80 (2019): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cdde9befaf1ac4aee89991b1add53795cd923bae2b1c52b6537a9753d82a26e7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/asm/bill/ab459",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-459-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 459 (2017): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7c3b947584ed122aa076af519ed738d071832362f151c4202ac7af9ebc85ee56",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/asm/bill/ab158",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-158-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 158 (2019): Reducing limits for contributions from political action committees.",
+      "subjects": [
+        "to cut in half the limits on what political action committees may give to candidates, for example from $86,000 to $43,000 for governor"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -435,6 +435,28 @@
         "fetched_at": "2026-12-30T21:23:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "26bffb388e9f3fa3aff1d79a6205f3b7315e4076f5c33a2d1cef691dfd0ca59d",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB3396&year=2026&code=R&style=new",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-3396-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3396 (2026): Establishes the Missouri corporate power reset act that prohibits political spending power by artificial persons",
+      "subjects": [
+        "to take away the power of companies and other organizations created under state law to give money to candidates, parties and political commi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

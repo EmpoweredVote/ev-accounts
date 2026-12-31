@@ -919,6 +919,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8fc3c3d50d9d204fbaa84ebe151b7979aef7d5145fd1602f9b0fa916b9487e70",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4333&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4333-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4333 (2019): Campaign contribution limits",
+      "subjects": [
+        "to raise the state's limits on gifts to candidates by tying them to the higher federal limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

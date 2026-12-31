@@ -190,6 +190,10 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bAJR\s?\d{1,4}\b/,
   // A California constitutional amendment: "ACA 5" (reasoning), "ACA5" (LegiScan) (same-sex-marriage, 2026-12-30).
   /\b[AS]CA\s?\d{1,3}\b/,
+  // A law proposed by a voters' petition: "Initiative Petition 1 (2026)" (reasoning), "IP1" (our official-record line)
+  // (Michigan, campaign-finance, 2026-12-30). Folds to "ip1" through SPELLED_OUT.
+  /\bInitiative Petition \d{1,3}\b/,
+  /\bIP\d{1,3}\b/,
   // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
   // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
   /\bLegislative Document No\.\s?\d{1,4}\b/,
@@ -336,7 +340,7 @@ export function extractInstrumentIdentifiers(text: string): string[] {
 const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
   [/^senateresolution/, 'sr'], [/^houseresolutionno/, 'hr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
-  [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'],
+  [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'], [/^initiativepetition(?=\d)/, 'ip'],
   [/^(?:pdelac|proyectodelac[aá]?mara(?:pc)?)(?=\d)/, 'hb'], [/^(?:pdels|proyectodelsenado(?:ps)?)(?=\d)/, 'sb'],
 ];
 

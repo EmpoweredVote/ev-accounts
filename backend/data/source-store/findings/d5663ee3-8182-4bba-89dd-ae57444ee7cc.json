@@ -1262,6 +1262,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8ee329196f1499943c46a237226c1b6dc1a00adc83ac8a42541cc0dbbb27f748",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1085",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-1085-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1085 (2026): Businesses: business corporations; power of corporations to spend in elections or ballot issues; revoke. Amends secs. 261, 271, 821, 1012 & 1041 of 1972 PA 284 ",
+      "subjects": [
+        "to take away the power of business corporations to spend money on elections or ballot questions, which includes giving to candidates, partie"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "de9bec10d0473ad0a86229a3d34672e51f54567715baf220686448aab0200092",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1086",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-1086-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1086 (2026): Businesses: nonprofit corporations; power of nonprofit corporations to spend in elections or ballot issues; revoke. Amends secs. 261, 271, 821, 1012 & 1041 of 1",
+      "subjects": [
+        "to take away the power of nonprofit corporations to spend money on elections or ballot questions, which includes giving to candidates, parti"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

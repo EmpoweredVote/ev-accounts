@@ -1155,6 +1155,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "93436af483a864e1f51624cd49bf6b0244910653a789e9c173575a0fdfcd6496",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1447",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1447-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1447 (2025): Relating to campaign contribution limits for certain offices.",
+      "subjects": [
+        "to limit gifts to candidates for statewide office and the legislature to 50 times the limit for federal candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f1bb717a4fce772f1c486d88f322b2b3d0327f1cf47a59a86a480a977d4a31d0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "yea",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, House passage, 2025-05-14: yea (tally 118–21).",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

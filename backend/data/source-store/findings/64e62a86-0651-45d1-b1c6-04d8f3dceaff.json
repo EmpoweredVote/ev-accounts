@@ -480,6 +480,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "78814e9cc3f3bbb531a841c6b80d91560f57c159b4c5eb6d58577b3ad14bc7a4",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=6618185",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1791-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1791 (2026): Establishes contribution limits for self-funded candidates",
+      "subjects": [
+        "to stop candidates for state office from giving their own campaigns more than the limit for gifts to that office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

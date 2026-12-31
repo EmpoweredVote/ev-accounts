@@ -1017,6 +1017,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e812d34dd70c0d0e0d85f70a0156713af519399b4637e43c88316526d5a8fa28",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb511",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-511-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 511 (2021): Political expenditures by corporations and cooperative associations.",
+      "subjects": [
+        "to bar corporations and cooperatives from giving or spending money to influence state and local elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "924fdb03b6866639c0e67b18cf146abb9749a1e253402cdfe23965029c5d476c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2017/proposals/reg/sen/bill/sb413",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-413-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 413 (2017): Political expenditures by corporations and cooperative associations.",
+      "subjects": [
+        "to bar corporations and cooperatives from giving or spending money to influence state and local elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1121,6 +1121,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "895529582b9dc4679e5129ab7f48ec4d2dcb48ff18f8df2a6fb7f6143373676a",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=5548873",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SCR-20-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 20 (2026): Petitions Congress to submit a constitutional amendment to the states relating to campaign finance",
+      "subjects": [
+        "that urges Congress to propose a constitutional amendment letting the states limit the money spent to influence campaigns and elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:33Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

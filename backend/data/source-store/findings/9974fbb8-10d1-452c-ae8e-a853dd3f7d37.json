@@ -773,6 +773,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "129ccd5717a419bf62ba7f1e83bcbee6d5e2b707198a78dfb23123b1ad590c63",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 3592 (2025): Relating to restrictions on political contributions by out-of-state contributors; providing a civil penalty.",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9560c187369e3eadcfccfdf265756633e538c39a7e2d3157485c4176433ec84e",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=891&Bill=HB141",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-141-S1-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 141 (2025): Relating to restrictions on political contributions by out-of-state contributors; providing a civil penalty.",
+      "subjects": [
+        "to limit gifts to candidates from donors outside Texas to between $1,000 and $5,000, depending on the office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:27Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

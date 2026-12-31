@@ -230,6 +230,8 @@ export const printsSignature = (text: string, date: string): boolean => {
   if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) (?:Governor )?Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
   // Oregon's bill history is the open data service's list: "ActionDate":"2024-03-20T15:37:54","ActionText":"Governor signed.".
   if ([...t.matchAll(/"ActionDate": ?"(\d{4}-\d{2}-\d{2})T[\d:.]*", ?"ActionText": ?"Governor signed\.?"/g)].some((m) => m[1] === date)) return true;
+  // South Dakota's action log gives two days for a signature: ActionDate is the day the Senate read the governor's letter, ActionDate2 the day the governor signed.
+  if (t.split('"StatusText":').slice(1).some((x) => /^ ?"Signed by the Governor"/.test(x) && new RegExp(`"ActionDate2": ?"${date}"`).test(x))) return true;
   return [...t.matchAll(/(?<!\bnot )\b(?:signed|approved) by (?:the )?governor(?: on|,)? /gi)].some((m) => {
     const rest = t.slice(m.index + m[0].length);
     const day = /^(?:(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day, (?=[A-Z]))?(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);

@@ -251,6 +251,13 @@ describe('a governor\'s signature on a saved official page', () => {
     expect(membersFor('Rep Smith GV', house)).toEqual([house[1]]);
     expect(membersFor('Rep Bonham DB', house)).toEqual([]);
   });
+  it('reads the day South Dakota\'s governor signed, not the day the Senate read the letter (2026-12-30)', () => {
+    const SB12 = '{"StatusText":"Delivered to the Governor","ActionDate":"2025-02-12T14:00:00-06:00","ActionDate2":"2025-02-12"},{"StatusText":"Signed by the Governor","ActionCommittee":{"Name":"Senate"},"ActionDate":"2025-02-19T14:00:00-06:00","ActionDate2":"2025-02-18","Vote":null}';
+    expect(printsSignature(SB12, '2025-02-18')).toBe(true);
+    expect(printsSignature(SB12, '2025-02-19')).toBe(false);
+    expect(printsSignature(SB12, '2025-02-12')).toBe(false);
+  });
+
   it('reads the weekday Kansas prints before the day, and Oregon\'s list, where the day stands first (2026-12-30)', () => {
     const HB2054 = 'Thu, Apr 10, 2025 House Approved by Governor on Tuesday, April 8, 2025 House Enrolled and presented to Governor on Monday, March 31, 2025';
     expect(printsSignature(HB2054, '2025-04-08')).toBe(true);

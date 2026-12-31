@@ -973,6 +973,53 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6dd480fe86d56597ca8de25a9ddc638ee513710f11138fca8778054665bd639d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26207",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-201-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-02-24: yea (tally 31–4).",
+      "subjects": [
+        "to bar candidates' campaigns in South Dakota from taking gifts or loans from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "329809ec0dd02c157a94de2bdc58ea094a49b341265a6369b8b0ba4f3fee5952",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25417",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-11-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 11 (2025): limit the amount of money that a political committee may accept from an inactive candidate campaign committee.",
+      "subjects": [
+        "to limit how much old campaign committees, whose candidates have lost or are no longer running, may give: $4,000 a year to a statewide candi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

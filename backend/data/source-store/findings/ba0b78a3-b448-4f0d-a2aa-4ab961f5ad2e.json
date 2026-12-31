@@ -487,6 +487,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e18bb11eec1928c239df68fd9183157260a23e75f19b2c585873ee870a16df08",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72392",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-423-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 423 (2026): Government Transparency; campaign committees, independent committees, political action committees, and leadership committees from accepting contributions or don",
+      "subjects": [
+        "to limit the share of a candidate's money that may come from people and companies outside Georgia to half"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:01:17Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

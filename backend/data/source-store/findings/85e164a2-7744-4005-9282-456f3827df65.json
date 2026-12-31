@@ -1310,6 +1310,75 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b6a3bffaa495fd3c7ef7a274945d8f8c5a2ed033d40689d1b7c74ffe22f56aaa",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26207",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-201-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 201 (2025): prohibit contributions and loans from an authorized committee of a candidate for federal office.",
+      "subjects": [
+        "to bar candidates' campaigns in South Dakota from taking gifts or loans from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bde747fb5a4072200465dc85ca959df393b3fbed6e275483a05fab5dc414d2dd",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23069",
+      "date": "2022-02-09",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1319-2022",
+      "act": "yea",
+      "motion": "House Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass Amended, 2022-02-09: yea (tally 40–28).",
+      "subjects": [
+        "to bar candidates for state and county offices from taking gifts from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8252be98981ca3695c257a878b0a1ee3a804ee741034cbc316e95f348e18cc53",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26239",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1242-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1242 (2025): limit the amount of money that a political action committee may accept from an authorized committee of a candidate for federal office.",
+      "subjects": [
+        "to limit what a candidate, political action committee or party in South Dakota may take from the campaign of a candidate for federal office "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1457,6 +1457,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c880d69fb42de76854ac64a394c5fe73ce527276babb0e794e818c12b831b0b9",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2017/bills/house/1035/details",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1035-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1035 (2017): School board candidate contributions. Provides that a candidate of a school board office may not accept a contribution from a contributor if the contributor: (1",
+      "subjects": [
+        "to bar people who live outside Indiana, and PACs that give to candidates outside Indiana, from giving to school board candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:40:32Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

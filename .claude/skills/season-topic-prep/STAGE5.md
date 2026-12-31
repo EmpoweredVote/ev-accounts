@@ -320,6 +320,12 @@ person who declined this year may have answered before.
 Look up the topic's own question in every saved questionnaire first, before any reader or web search: in same-sex-marriage step 28 this
 gave 201 of 266 placements, about half of them people whom earlier steps had already searched. Match each page by the candidate's name and state printed ON it: the page index files some
 pages under another person. A page a person saved starts with our own header lines; they are not the page's words (`_anchor.py` drops them).
+Write those answers into the search unit's own list of passages as well. In same-sex-marriage step 31 they stood only in a side file, and
+5 of 12 known people came back as "nothing found" (control 7 of 12; 12 of 12 once the answers were in). Take the known people of a control from
+more than one channel: own words on a page, a questionnaire, and an official vote or paper.
+🔴 **For local officials, look for the councils' own resolutions and ordinances before the search per person.** About ten searches by the head
+("<state> city council resolution <subject> <year of the state fight>") found an official 9-0 vote with three people still in office and
+two mayors' statements; of these five, the searches per person missed one completely and showed only general words for another.
 
 🔴 **`find` knows only the people a page was saved for. Run `named_elsewhere.py` after it** (homelessness winners step 1, 2026-12-28):
 `python3 -I scripts/stage5/named_elsewhere.py --words "<regex>" --people <tsv: politician_id, full_name> --tied <find's --out> --out <json>`
@@ -553,6 +559,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   signed reason beside the vote. education-library-books, Texas, 2026-12-23: one House member was "shown voting yes. I
   intended to vote no", and three senators voted Yes on a content ban beside a signed statement that they oppose book
   bans. LegiScan and Open States carry neither. Hold the person (`one_person.py add`), do not seat on the bare vote.
+  Virginia prints the same notes under the names on the vote's own page (`lis.virginia.gov/vote-details/…`). Look for them on
+  every cited roll call **before** the placements are counted: campaign-finance, 2026-12-30, had 11 such votes in three roll
+  calls, and eight people had no other act.
   A signed statement can also place a person whose only stored vote is a No (voting-rights, South Carolina, 2026-12-27): a
   House member voted No on the House bill, then wrote in the journal that they back the Senate version. Look for
   "Statement for the Journal" on every day the bill was debated, and read the version the statement names. When the row
@@ -585,6 +594,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- **A South Dakota signature has two days** (campaign-finance, 2026-12-30). The dataset gives the day the Senate read the governor's letter. The governor signed on
+  `ActionDate2` of `sdlegislature.gov/api/Bills/ActionLog/<bill id>`; save that page for the `signed` record, the verifier reads it.
 - 🔴 **A bill that only limits a program is not support for it** (school-vouchers, 2026-12-30). Blind readers gave Wisconsin bills with a cap
   on pupils or lower payments the answer of the program itself, and 11 opponents landed beside its supporters. Such a bill is no rung.
   Before placing, list everyone who sponsored both a limiting bill and a repeal bill.
@@ -1706,7 +1717,8 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    waiting and say so; do not add a person with votes only to pass it. Healthcare has Chris's yes for batches that rest on
    signatures alone (`process.healthcare-signatures-only`), school-vouchers for every such batch, unlisted
    (`process.school-vouchers-signatures-only`), and same-sex-marriage for batches with fewer than two roll calls
-   (`process.same-sex-marriage-sponsor-lists`). Healthcare and same-sex-marriage list each batch there, after every signature
+   (`process.same-sex-marriage-sponsor-lists`), and campaign-finance for every batch with signatures alone
+   (`process.campaign-finance-signatures-only`) or with one roll call (`process.campaign-finance-one-roll-call`), unlisted. Healthcare and same-sex-marriage list each batch there, after every signature
    was found on the official bill.
    Same-sex-marriage batches of own words or signed papers have `process.same-sex-marriage-own-words`; they stay in review.
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site

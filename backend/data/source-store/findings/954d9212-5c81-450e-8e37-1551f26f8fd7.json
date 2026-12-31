@@ -759,6 +759,53 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe871f3f73dc7c1fa23e374e497b2ce49a3f5c359344e8a746c7d332d91e028c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0630&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-S-630-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 630 (2011): Senate Rule: Prohibit Leadership PACs",
+      "subjects": [
+        "that would change the Senate's own rules to bar senators from running political committees that give money to other candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7fb3b90c9fe3e386e6318f7ea3c46caffe6c8be141346598197adf49fe009ba1",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0633&session=119&summary=B",
+      "date": "2011-03-16",
+      "date_precision": "day",
+      "instrument_id": "SC-S-633-2011",
+      "act": "yea",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2011-03-16: yea (tally 32–8).",
+      "subjects": [
+        "to bar political committees run by or for statewide officials, state lawmakers and heads of state agencies, which they could use to give mon"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
