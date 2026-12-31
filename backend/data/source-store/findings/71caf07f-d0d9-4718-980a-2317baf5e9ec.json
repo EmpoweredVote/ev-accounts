@@ -823,6 +823,26 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b9fa879fda1a00240a715f6c0a07afec3ef0dc796bf2ff91ab01a994ede80eb8",
+      "kind": "own-words",
+      "url": "https://choicetracker.org/ga/people/betsy-holland/136052736",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "passage": "The next time you vote in a local election, please remember the state GOP is prioritizing an all-out ban on abortion, protecting confederate monuments & funneling tax dollars to private schools via school vouchers.",
+      "note": "own words on public money for private school (step 35)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 35",
+        "fetched_at": "2026-12-31T12:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

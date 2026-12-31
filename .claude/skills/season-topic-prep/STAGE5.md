@@ -361,6 +361,14 @@ had a passage, among them a bill to bar gifts from contractors and words against
 so of 97 people with an answer from a reader 13 were namesakes (another state, another decade) and 6 were given another speaker's words from the same
 document (a party questionnaire, a printed voter guide, a journal, a colleague's biography). Open the page of every answer before it counts: state,
 year, and whose block it is. If the real speaker is on the roster, the words go to them. A reporter's telling stays a lead, also when all readers agree.
+
+🔴 **Sort own-words passages by voice before the readers, not after the write** (school vouchers step 35, 2026-12-31). 14 of 84 people were placed on a
+reporter's or host's sentence ("X opposes vouchers") and had to be taken out of the draft again; the readers, the word-for-word check and the text check all
+passed them. For each passage ask: does it stand in quotation marks on the page, or on the person's own site, post or written answer? If neither, it is a lead.
+Four more traps of the same reading: a newsletter can carry a guest's article; a joint ticket's answer can be the running mate's; read to the end of
+the statement ("I'm not against helping a family that wants another option" stood below the quotation); and words against a "universal" or wider program
+show only that, not that nobody should get help.
+**Save many pages with one `npm run page -- save --urls <file>`**: one command per page waits behind every other topic's saves (113 pages: one minute in batches).
 🔴 **A page that tells of an act and names no bill: look for the bill before the lead is put aside** (campaign finance step 41, 2026-12-31). A newspaper said
 that a Massachusetts senator had backed a ban on gifts from lobbyists. The state's site had the bill (S 1482 of 2013); our list, made from titles, lacked it,
 because the title speaks of "pay-to-play". It changed three sponsors. `cited_bills.py` cannot find such a bill: the page gives no number.
