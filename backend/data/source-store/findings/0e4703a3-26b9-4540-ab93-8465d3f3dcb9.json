@@ -1285,6 +1285,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd09490d861da727c280f4707ca8177807ec0276ebe9ad890c43fd33c6e8af2d",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-IP-0001",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "instrument_id": "MI-IP-1-2026",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, third reading, passed, 2026-08-25: yea (tally 77–26).",
+      "subjects": [
+        "to bar electric and gas utilities, companies with more than $250,000 a year in government contracts, and people and groups closely tied to t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

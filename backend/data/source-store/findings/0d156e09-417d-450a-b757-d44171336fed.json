@@ -1438,6 +1438,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e812d34dd70c0d0e0d85f70a0156713af519399b4637e43c88316526d5a8fa28",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb511",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-511-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 511 (2021): Political expenditures by corporations and cooperative associations.",
+      "subjects": [
+        "to bar corporations and cooperatives from giving or spending money to influence state and local elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5ccbc24a9809cdd974518e9f609db1c048b7c5f9667079fc47e8f26c80554946",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2019/proposals/reg/sen/bill/sb80",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-80-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 80 (2019): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d1fbf85a5b5ee9de111a5238d403d005fc50c98f0492aec12f39fa44e8b3b24",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb1153",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-1153-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1153 (2026): Campaign contribution limits.",
+      "subjects": [
+        "to lower limits on gifts to candidates, for example from $20,000 to $10,000 from one person to a candidate for governor, to set the first li"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

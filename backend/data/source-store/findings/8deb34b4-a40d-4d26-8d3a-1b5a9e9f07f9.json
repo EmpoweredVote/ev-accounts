@@ -1181,6 +1181,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "72a1b08eef2af12f78b50c4c6a982c96e7b4f3a36ca702879fc7733e142251fb",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79539",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2682-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2682 (2023): Lobbyists; campaign contributions; prohibition",
+      "subjects": [
+        "to bar lobbyists and the people and groups that pay them from giving to state lawmakers and the governor at any time of the year, not only w"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e785e2dfb9051d15e5f80fdb11e903c0a08b9112d90aee873290ac7819035eb6",
+      "kind": "record",
+      "url": "https://www.azleg.gov/DocumentsForBill.asp?Session_ID=110&Bill_Number=HCR2018",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCR-2018-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HCR 2018 (2013): Citizens United decision; repeal",
+      "subjects": [
+        "that supports a ballot question telling Arizona's members of Congress to seek a constitutional amendment to undo the Citizens United court r"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -341,6 +341,53 @@
         "fetched_at": "2026-12-28T07:30:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "451b36724bc3e2545dd6d37805bce8d4a863e179d1c330c810cf75f0300599ba",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26650",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1278-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1278 (2026): prohibit certain political committees from accepting contributions by certain officers or employees of this state.",
+      "subjects": [
+        "to bar department heads and some other top state employees from giving to the campaign of the elected state official who hired or appointed "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d8f8219a92db2f6afef852aef92f1621180d29ff584c7cd4f797b6df8e519622",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26239",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1242-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2025-02-25: yea (tally 36–34).",
+      "subjects": [
+        "to limit what a candidate, political action committee or party in South Dakota may take from the campaign of a candidate for federal office "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

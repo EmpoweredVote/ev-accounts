@@ -123,6 +123,13 @@ describe('checkStanceRow — every planted defect is caught (positive controls)'
       expect(say('1790')).toContain('instrument-not-cited');
       expect(say('179', short, 'https://example.com/votes/1')).toContain('instrument-not-cited');
     });
+    it('reads a voters\' petition by its number', () => {
+      const mi = 'Official record MI 2025-2026 Regular Session IP1 (House, 2026-08-25): "Doe" (Jane Doe, District 1) voted Yea.';
+      const u = 'https://www.legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-08-25-062.htm';
+      const say = (reasoning: string) => ids({ ...good, source_urls: [u], reasoning }, { evidence: [{ ...ev[0], source_url: u, snippet: mi }] });
+      expect(say('Voted for Initiative Petition 1 (2026).')).toEqual([]);
+      expect(say('Voted for Initiative Petition 2 (2026).')).toContain('instrument-not-cited');
+    });
     it('reads a Massachusetts docket number, and never a bare "HD 815", which is also a House district', () => {
       const ma = 'Official record MA 191st General Court HD815 (House): "Jane Doe" (Jane Doe, First Essex, District 1) is listed as a sponsor.';
       const u = 'https://malegislature.gov/Bills/191/HD815';

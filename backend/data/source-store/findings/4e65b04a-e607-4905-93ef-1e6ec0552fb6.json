@@ -1359,6 +1359,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "00fbdbff4bac89042ee40f348ff562ca4547be982b9588ddde01c958a24bbc09",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb511",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-511-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 511 (2021): Political expenditures by corporations and cooperative associations.",
+      "subjects": [
+        "to bar corporations and cooperatives from giving or spending money to influence state and local elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f5449e046ed0b00060feda27ada726da39e95feb4c006c5b23657fbfda641c8",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab534",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-534-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 534 (2021): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bcc9d0e4d5800564e80d860b5f3c8954cf801837e1b00a5b9f20e367957f04f5",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab531",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-531-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 531 (2021): Campaign contribution limits.",
+      "subjects": [
+        "to lower limits on gifts to candidates, for example from $20,000 to $10,000 from one person to a candidate for governor, to set the first li"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

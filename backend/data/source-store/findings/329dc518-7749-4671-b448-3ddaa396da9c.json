@@ -1096,6 +1096,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "11e6cdb26bd5c91cdfaa22e51b0e48b1a1914c208112e7aa1ef5616cf6a61778",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85579",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-4061-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 4061 (2026): Clean elections; statewide; legislative candidates",
+      "subjects": [
+        "to put all candidates for statewide office and the legislature under the rules of the state's public campaign money program, which limit the"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

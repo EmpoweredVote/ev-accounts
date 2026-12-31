@@ -1400,6 +1400,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "795897a4b04fcd03e3ee3342e69af86557fcaf89e365f562f6a33ea21a0457b6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75973",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2783-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2783 (2021): Campaign finance; contribution limits",
+      "subjects": [
+        "to lower the limits on gifts to candidates, for example from $6,250 to $488 from one person to a candidate for the legislature"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

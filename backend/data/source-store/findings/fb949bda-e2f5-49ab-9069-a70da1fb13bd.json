@@ -1330,6 +1330,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f04a5253b9becdd91aee63230b5d7ec12f4f0ac3eeeee42e96a7993e999c98bc",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79539",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2682-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2682 (2023): Lobbyists; campaign contributions; prohibition",
+      "subjects": [
+        "to bar lobbyists and the people and groups that pay them from giving to state lawmakers and the governor at any time of the year, not only w"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

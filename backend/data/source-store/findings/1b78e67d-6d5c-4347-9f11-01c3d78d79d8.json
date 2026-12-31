@@ -772,6 +772,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "07bf81737c1d9fd635c448103404d9e5ed57d52b875c354f8ed577984a2f620b",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3474&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3474-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3474 (2023): Campaign contribution limits",
+      "subjects": [
+        "to double the limits on gifts to candidates, for example from $3,500 to $7,000 for statewide offices and from $1,000 to $2,000 for other off"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

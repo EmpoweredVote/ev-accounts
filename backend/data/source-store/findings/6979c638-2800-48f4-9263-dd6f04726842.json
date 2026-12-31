@@ -1454,6 +1454,81 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6dd480fe86d56597ca8de25a9ddc638ee513710f11138fca8778054665bd639d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26207",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-201-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-02-24: yea (tally 31–4).",
+      "subjects": [
+        "to bar candidates' campaigns in South Dakota from taking gifts or loans from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bde747fb5a4072200465dc85ca959df393b3fbed6e275483a05fab5dc414d2dd",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23069",
+      "date": "2022-02-09",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1319-2022",
+      "act": "yea",
+      "motion": "House Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass Amended, 2022-02-09: yea (tally 40–28).",
+      "subjects": [
+        "to bar candidates for state and county offices from taking gifts from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3420613937ddcb898da1935e4c5e94fe250d804cb29691ff7ef77a0d79dcaee6",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25417",
+      "date": "2025-01-27",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-11-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-01-27: yea (tally 30–4).",
+      "subjects": [
+        "to limit how much old campaign committees, whose candidates have lost or are no longer running, may give: $4,000 a year to a statewide candi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
