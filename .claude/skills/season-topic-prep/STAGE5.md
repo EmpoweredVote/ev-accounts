@@ -409,6 +409,13 @@ before you cite it:
 - 🔴 Set-in text (a letter, an article, a bill) is not the member's speech. The tool prints INSERTED.
 - 🔴 Cite words that stand in that member's own turn. The import reads the speaker labels (`src/lib/recordSpeaker.ts`). Three
   border-security findings were another member's words before it did (DE-259).
+- 🔴 The search `member:"Van Orden, Derrick"` finds nothing for some surnames of two words. Ask by the speaker label
+  (`"Mr. VAN ORDEN"`) as well, and check each member who has no page: does the name search find them without the topic words?
+- The service answers 429 after about 1,500 pages in a few minutes. Run the same command again; it fetches only what is missing.
+- 🔴 A list of words made for web pages misses the Record's older words. On campaign money a third of the members' own passages
+  (619 of 1,872) had none of our words, only "McCain-Feingold", "soft money" or "campaign reform" (2026-12-30).
+- 🔴 Test a search on the known person's deciding quotation, not on "has words on the subject". That was true for 624 of 661
+  people, so it passed 12 of 12 known people and proved nothing; the quotation test found the gap above.
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
