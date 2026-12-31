@@ -1976,6 +1976,9 @@ cannot confirm (`below-threshold`), in this order:
    🔴 First ask whether another topic already opened it with the runner: `npm run page -- save --url "<address>" --topic <key> --people <ids>`.
    `ON FILE` = read that copy and do not ask the runner. (2026-12-27: Chris was asked for two iVoterGuide pages that voting-rights
    had opened with him that morning.) A finding read on such a copy has the method `hand-saved`, never `curl`.
+   - 🔴 **Before the list is shown, take off everyone who has an answer on file.** Search all saved pages by person first (`find --person`, voter
+     guides above all: the same guide is saved by many topics). On healthcare (2026-12-31) three people stood on the list for a news story while their
+     answer to the voter guide's own health care question was already saved by another topic.
    - 🔴 **Save the page's whole text, folded parts included.** The visible text of a page misses what sits behind a heading
      that opens on a click. On healthcare (2026-12-31) four of about 60 opened pages looked like "headings only", and the saved `.html`
      held the person's words on the question; one of the four placed the person. Before you write "nothing on this page", search
@@ -2009,6 +2012,9 @@ cannot confirm (`below-threshold`), in this order:
      pages to the store after: `npm run page -- save --manifest <folder>/manifest.tsv`.
    - 🔴 **A page that looks empty may still be loading.** Some sites answer 202 at first and show their text seconds later. Wait and
      read the page again before you write `closed` or `nothing` (`page_window.cjs open` waits up to 20 seconds more).
+   - 🔴 **A site whose security check comes back after it was passed goes to the person's own browser at once.** Do not try it again in our
+     window, and do not open its other pages there. Put its addresses on a separate list for the person's normal browser. (healthcare, 2026-12-31:
+     four sites sent the check round and round; the other sites did not have to wait for them.)
    - 🔴 **One page of a site, then look, then the next. Never queue addresses.** `page_window.cjs open` puts a human check, a block page or a
      short error page in `<out>/refused/`, leaves it out of the manifest and ends with code 3: a script that opens a list must end there. On
      2026-12-31 three requests had gone to vpap.org before anybody saw its check. The runner answers it in the window; then open the same
@@ -2172,6 +2178,11 @@ From `backend/` of a copy that holds the newest `origin/master`. Each part must 
   each address once more (`npm run page -- save --urls <tsv>`), rank what stays closed, and offer the whole list. A reason on file explains the gap; it does not
   close it. Healthcare (2026-12-31) was closed twice, and its last list named one site, because each list was made from that step's own people;
   274 people still waited for 194 closed pages, among them opinion pieces on health insurance under the person's own name.
+- 🔴 **Search the pages that other topics saved after your own search, once more, right before the topic closes.** Run
+  `npm run page -- find --words "<the topic's words>" --people <everyone without a result or with "nothing found">`, and read the hits on pages whose
+  file is newer than your last search, by anybody. "Nothing found" is true only for the day of the search. On healthcare (2026-12-31) pages that
+  other topics had saved, most of them after our search, held own words of 12 people. Eight were placed, and four of those eight had been written as
+  "nothing found". A whole-roster run takes about six minutes: start it early and in the background.
 
 **2. Every page is in the store.**
 - List and save the cited pages that have no copy (SOURCE-STORE.md "Web pages": the `link --out` block).
