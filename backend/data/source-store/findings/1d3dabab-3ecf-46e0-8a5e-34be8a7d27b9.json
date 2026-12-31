@@ -1,6 +1,27 @@
 {
   "politician_id": "1d3dabab-3ecf-46e0-8a5e-34be8a7d27b9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "183cbd401ec005ae3bac58dfd3c1eede535172829661721aed693ba4ce035069",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93872/race/34259/election/1497",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "passage": "Marriage is a God-ordained, sacred and legal union of one man and one woman. No government has the authority to alter this definition. Agree I do believe that same sex partnerships can have a union but I don't view that as a marriage.",
+      "note": "Answer to the voter guide's candidate questionnaire. First the statement, then the answer. Dated by that election (2026-11-03); the day of the answer is not printed. Page opened and saved with the runner present for an earlier topic.",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

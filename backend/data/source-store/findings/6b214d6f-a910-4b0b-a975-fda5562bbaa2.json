@@ -1,6 +1,27 @@
 {
   "politician_id": "6b214d6f-a910-4b0b-a975-fda5562bbaa2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ecd115eab8bf9626e880bd4f91395ce513e8a841a57d959dba8dc6c3777473c1",
+      "kind": "own-words",
+      "url": "https://carolinapublicpress.org/16920/buncombe-register-of-deeds-to-issue-same-sex-marriage-licenses/",
+      "date": "2013-10-14",
+      "date_precision": "day",
+      "passage": "I will let each couple know that it is my hope to grant them a license",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

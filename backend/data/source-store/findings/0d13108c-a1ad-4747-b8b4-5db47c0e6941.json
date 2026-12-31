@@ -1,6 +1,27 @@
 {
   "politician_id": "0d13108c-a1ad-4747-b8b4-5db47c0e6941",
-  "findings": [],
+  "findings": [
+    {
+      "id": "aa20d5e8abd093070f577cd34c8e530449ac1d629f1b348e2bfc493f48815d12",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/576134-florida-democratic-leaders-react-to-joe-biden-signing-bill-protecting-same-sex-interracial-marriage/",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "passage": "More aspects of marriage equality will now be the law of the land, as it should be.",
+      "note": "own words on same-sex couples (step 33)",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 33",
+        "fetched_at": "2026-12-31T02:35:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
