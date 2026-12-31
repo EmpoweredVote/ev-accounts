@@ -101,7 +101,8 @@ export function formatOfficialLine(l: OfficialLine): string {
 }
 
 /** A legislature's or government's own site: .gov, a state's .us host, or a named exception. */
-const OFFICIAL_HOSTS = ['mainelegislature.org', 'palegis.us'];
+// sutra.oslpr.org: Puerto Rico's bill tracker. Its /medidas/<id> pages are open; its robots file closes /SutraFiles/, where the /osl/ file links redirect.
+const OFFICIAL_HOSTS = ['mainelegislature.org', 'palegis.us', 'sutra.oslpr.org'];
 export function isOfficialHost(url: string): boolean {
   let u: URL;
   try { u = new URL(url); } catch { return false; }

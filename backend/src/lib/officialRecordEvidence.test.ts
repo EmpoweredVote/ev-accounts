@@ -148,6 +148,8 @@ describe('official record lines', () => {
   it('knows an official address', () => {
     expect(isOfficialHost('https://journals.senate.texas.gov/x')).toBe(true);
     expect(isOfficialHost('https://billstatus.ls.state.ms.us/x')).toBe(true);
+    expect(isOfficialHost('https://sutra.oslpr.org/medidas/138577')).toBe(true); // Puerto Rico's Office of Legislative Services
+    for (const u of ['https://sutra.oslpr.org.example.com/x', 'https://xoslpr.org/x', 'https://www.oslpr.org/x']) expect(isOfficialHost(u)).toBe(false);
     for (const u of ['http://capitol.texas.gov/x', 'https://texas.gov.example.com/x', 'https://openstates.org/x']) expect(isOfficialHost(u)).toBe(false);
   });
 });

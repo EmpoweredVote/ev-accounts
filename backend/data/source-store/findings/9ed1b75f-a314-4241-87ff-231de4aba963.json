@@ -1467,7 +1467,7 @@
       ],
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-31T01:47:05Z",
+        "fetched_at": "2026-12-31T22:44:08Z",
         "method": "api"
       }
     },
@@ -1489,7 +1489,7 @@
       ],
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
-        "fetched_at": "2026-12-31T01:47:05Z",
+        "fetched_at": "2026-12-31T22:44:08Z",
         "method": "api"
       }
     },
@@ -1511,6 +1511,28 @@
         "fetched_by": "school-vouchers Stage 5 step 35",
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
+      }
+    },
+    {
+      "id": "cee5711574fb841289f4fb1b7025df1f696ae0aaf5a79c7d1708c49a6af5d2fb",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/S1482",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-S-1482-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 1482 (2013): An Act restoring public confidence in government by eliminating \"pay-to-play\" opportunities",
+      "subjects": [
+        "to bar lobbyists, who could give up to $200 a year to a candidate, from giving to candidates for state office, and to bar anyone who seeks o"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T22:44:08Z",
+        "method": "api"
       }
     }
   ],

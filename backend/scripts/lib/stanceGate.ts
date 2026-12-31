@@ -287,6 +287,10 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // say "House Bill 1084". Bills only: a joint resolution ("R. C. de la C. 353") is another measure and is not read.
   /\bP\. ?(?:de la C|del S)\. ?\d{1,4}\b/,
   /\bProyecto (?:de la C[aá]mara|del Senado) (?:\(P[CS])?\d{1,4}\b/,
+  // Our official-record line writes the id of the bill's page closed up: "PS341", "PC699" (campaign-finance pr-01,
+  // 2026-12-31). Closed up only: "PC 699" is also a section of a penal code. Not "(PC1084)",
+  // which the pattern above has read.
+  /(?<!\()\bP[CS]\d{1,4}\b/,
 ];
 
 /**
@@ -342,7 +346,7 @@ const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
   [/^senateresolution/, 'sr'], [/^houseresolutionno/, 'hr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
   [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'], [/^initiativepetition(?=\d)/, 'ip'],
-  [/^(?:pdelac|proyectodelac[aá]?mara(?:pc)?)(?=\d)/, 'hb'], [/^(?:pdels|proyectodelsenado(?:ps)?)(?=\d)/, 'sb'],
+  [/^(?:pdelac|proyectodelac[aá]?mara(?:pc)?|pc)(?=\d)/, 'hb'], [/^(?:pdels|proyectodelsenado(?:ps)?|ps)(?=\d)/, 'sb'],
 ];
 
 /**
