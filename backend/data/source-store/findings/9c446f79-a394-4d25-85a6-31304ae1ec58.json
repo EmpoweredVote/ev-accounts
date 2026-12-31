@@ -881,6 +881,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "04207a674bd4ac78eb124a505197f8b31c0c5f3c8d68a9b66837fcebc923b2e1",
+      "kind": "record",
+      "url": "https://lldc.mainelegislature.org/Open/LegRec/121/House/LegRec_2004-04-12_HP_pH1585-1614.pdf",
+      "date": "2004-04-12",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1579-2004",
+      "act": "yea",
+      "motion": "Enactment",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ME House, Enactment, 2004-04-12: yea (tally 84–58).",
+      "subjects": [
+        "a bill to set up a state registry of domestic partners in Maine, of any sex, and to give registered partners rights such as inheritance with"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T16:50:47Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1edbd0fa381aa64f47c25773e7b42fc8766a426e64e9f68e71d808be0894c2e7",
+      "kind": "record",
+      "url": "https://lldc.mainelegislature.org/Open/LegRec/122/House/LegRec_2005-03-30_HP_pH0334-0342.pdf",
+      "date": "2005-03-30",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1196-2005",
+      "act": "yea",
+      "motion": "Passage to be Enacted",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ME House, Passage to be Enacted, 2005-03-30: yea (tally 91–58).",
+      "subjects": [
+        "a bill to ban discrimination in Maine based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T16:50:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

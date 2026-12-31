@@ -1494,6 +1494,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "3ba07268789b5fd7c69de7db103189cf291859b26a30a199e762af93fb2bd08f",
+      "kind": "record",
+      "url": "https://lldc.mainelegislature.org/Open/LegRec/118/House/LegRec_1997-03-25_HP_pH0297-0333.pdf",
+      "date": "1997-03-25",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1017-1997",
+      "act": "yea",
+      "motion": "Acceptance of the Majority Ought to Pass Report",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ME House, Acceptance of the Majority Ought to Pass Report, 1997-03-25: yea (tally 106–39).",
+      "subjects": [
+        "a bill to ban same-sex marriage in Maine and to refuse to recognize such marriages from other states"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T16:50:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

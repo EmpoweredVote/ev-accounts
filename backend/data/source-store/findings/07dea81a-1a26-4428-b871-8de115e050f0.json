@@ -442,6 +442,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "31d8a993e579a331ac2794f8485725281d22e2964e8ad33b3baa94bc9d3ac6e9",
+      "kind": "record",
+      "url": "https://lldc.mainelegislature.org/Open/LegRec/124/Senate/LegRec_2009-05-06_SD_pS0569-0585.pdf",
+      "date": "2009-05-06",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1020-2009",
+      "act": "yea",
+      "motion": "Enactment",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ME Senate, Enactment, 2009-05-06: yea (tally 21–13).",
+      "subjects": [
+        "a bill to let same-sex couples marry in Maine, while religious groups and clergy do not have to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T16:50:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

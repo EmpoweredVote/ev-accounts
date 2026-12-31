@@ -574,50 +574,6 @@
       }
     },
     {
-      "id": "6ca46edb25f14f2b3ffb73f8da0c263802322d2a50b334e2c97279421c1b0978",
-      "kind": "record",
-      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB208&year=2019&code=R",
-      "date": "2018",
-      "date_precision": "year",
-      "instrument_id": "MO-HB-208-2019",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of HB 208 (2019): Modifies provisions relating to complaints filed with the Missouri Commission on Human Rights regarding discrimination based upon a person's sexual orientation ",
-      "subjects": [
-        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
-      ],
-      "topic_keys": [
-        "same-sex-marriage"
-      ],
-      "provenance": {
-        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
-        "fetched_at": "2026-12-30T08:00:00Z",
-        "method": "api"
-      }
-    },
-    {
-      "id": "7f0f37896a497ed67d88ae6f39f160d14bd7bf57d71d9094a03a3bb67d46af3b",
-      "kind": "record",
-      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2100&year=2018&code=R",
-      "date": "2018",
-      "date_precision": "year",
-      "instrument_id": "MO-HB-2100-2018",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of HB 2100 (2018): Modifies provisions relating to complaints filed with the Missouri Commission on Human Rights regarding discrimination based upon a person's sexual orientation ",
-      "subjects": [
-        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
-      ],
-      "topic_keys": [
-        "same-sex-marriage"
-      ],
-      "provenance": {
-        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
-        "fetched_at": "2026-12-30T08:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "a452b3b8f6b8ac94fb0ad95119fc6ef9fb7c56896205f75a0a364e74b4d63907",
       "kind": "record",
       "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=244",
@@ -665,6 +621,50 @@
         "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "6447ddac6a5223762a81c5b1a3770631c20db84e87eba88690f7d55c62281a6d",
+      "kind": "record",
+      "url": "https://archive.house.mo.gov/CoSponsors.aspx?bill=HB208&year=2019&code=R",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-208-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 208 (2019): named on the official sponsor list.",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:34:43Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "f650a60a8cf79912582c5ebf0b1c8b27443e4e90ad43c8c7700df7b35cb6b287",
+      "kind": "record",
+      "url": "https://archive.house.mo.gov/CoSponsors.aspx?bill=HB2100&year=2018&code=R",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2100-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2100 (2018): named on the official sponsor list.",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:34:43Z",
+        "method": "browser"
       }
     }
   ],

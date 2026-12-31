@@ -1,6 +1,87 @@
 {
   "politician_id": "04151fc7-25f1-4fe5-8cfe-4713d1125f8d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c0f05c17b27c2331c88f299a2fb92522bfd941bd703643b9f606dce1c543a2a2",
+      "kind": "own-words",
+      "url": "https://www.gohammond.com/document_library/meeting_minutes_and_agendas/city_council/2014/01-27-14_minutes.pdf",
+      "date": "2014-01-27",
+      "date_precision": "day",
+      "passage": "The opposition to HJR3 in my view hinges on unfair treatment of specific groups violating their due process and equal protection principles.",
+      "note": "own words in the council minutes",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0e27e0601b4e1a2003a27d7cbd14381380ebe388e4bf86bafe5ddaf76fbbf38f",
+      "kind": "own-words",
+      "url": "https://www.gohammond.com/document_library/city_council_ordinances_and_resolutions/resolutions/2014/r14-04.pdf",
+      "date": "2014-01-27",
+      "date_precision": "day",
+      "passage": "House Joint Resolution 3 (HJR 3) proposes to add an amendment to the Indiana Constitution that would ban same sex marriages and civil unions",
+      "note": "text of the resolution",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce5d95f2b51f255b127a3d6076537c133205c47bbb8743206ecd276f199c8cef",
+      "kind": "own-words",
+      "url": "https://www.gohammond.com/document_library/city_council_ordinances_and_resolutions/resolutions/2014/r14-04.pdf",
+      "date": "2014-01-27",
+      "date_precision": "day",
+      "passage": "the City of Hammond wishes to express its opposition to the passage of House Joint Resolution 3",
+      "note": "text of the resolution",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:41:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2869aee822e142b38ff1e39e1de5022232db4961eca547341c2683539eb42ffd",
+      "kind": "own-words",
+      "url": "https://www.gohammond.com/document_library/city_council_ordinances_and_resolutions/resolutions/2014/r14-04.pdf",
+      "date": "2014-01-27",
+      "date_precision": "day",
+      "passage": "SPONSOR: Bill Emerson, Sr. 4th District Councilman RESOLUTION NO. R04 A RESOLUTION IN OPPOSITION TO HOUSE JOINT RESOLUTION 3",
+      "note": "sponsor line of the resolution",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:51:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
