@@ -823,6 +823,22 @@ def unquote_never_touches_own_words(t):
 
 
 @check
+def unquote_moves_our_own_full_stop_out(t):
+    # school-vouchers us-15, 2026-12-31: exact words on a row with a vote lost their marks because we had put our full stop inside
+    B = batch(t, [('Ann A', 'a'), ('Bob B', 'b')], [
+        {'full_name': 'Ann A', 'topic_key': 'tp', 'evidence_type': 'record', 'reasoning': 'Ann A wrote: "vouchers do not help our schools." Ann A also voted for HB 1 "to license dealers."'},
+        {'full_name': 'Bob B', 'topic_key': 'tp', 'evidence_type': 'statement', 'reasoning': 'Said "a fair rule."'}])
+    with open(f'{B}/evidence.csv', 'w', newline='') as f:
+        w = csv.writer(f); w.writerow(['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index'])
+        w.writerow(['Ann A', 'tp', 'https://x/1', '\u201cVouchers? I say vouchers do not\nhelp our schools,\u201d she wrote', 1]); w.writerow(['Bob B', 'tp', 'https://x/2', 'It is a fair rule and more', 1])
+    open(f'{B}/gate.txt', 'w').write('\n'.join(f'  high  quote-not-in-snippet  {n} / tp: not in any snippet: "{q}"' for n, q in
+                                               (('Ann A', 'vouchers do not help our schools.'), ('Ann A', 'to license dealers.'), ('Bob B', 'a fair rule.'))) + '\n')
+    run('unquote.py', B, f'{B}/gate.txt')
+    assert [(x['name'], x['now']) for x in json.load(open(f'{B}/overrides.json'))['trims']] == [
+        ('Ann A', '"vouchers do not help our schools".'), ('Ann A', 'to license dealers.'), ('Bob B', '"a fair rule".')]
+
+
+@check
 def quote_fix_splits_an_edited_quote(t):
     B = batch(f'{t}/b', [('Ann A', 'a')], [{'full_name': 'Ann A', 'topic_key': 'tp', 'evidence_type': 'record',
                                             'reasoning': 'Sponsored HB 1 "requires a permit ... issued by the department".'}])
