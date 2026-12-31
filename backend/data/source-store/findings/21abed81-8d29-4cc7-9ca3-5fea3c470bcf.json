@@ -1,6 +1,27 @@
 {
   "politician_id": "21abed81-8d29-4cc7-9ca3-5fea3c470bcf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3d16b64f00283a970c99529e1e737446376f03fa7e81540971f8ab5148c2a1e9",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/10/18/amendment-80-a-backdoor-attempt-to-create-colorado-voucher-system-opinion/",
+      "date": "2024-10-18",
+      "date_precision": "day",
+      "passage": "Our taxpayer dollars should be utilized to strengthen public schools in rural regions of the state, not subsidize private schools.",
+      "note": "own words on public money for private school (step 14)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 14",
+        "fetched_at": "2026-12-31T11:48:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
