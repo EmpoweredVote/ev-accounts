@@ -1,6 +1,107 @@
 {
   "politician_id": "08605839-e0bf-521b-9483-52b2102e866e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0d2e4b0aae222d7680d920db04f2e85f17098df414ec21e85cc8b07964148c23",
+      "kind": "own-words",
+      "url": "https://www.energy.gov/sites/default/files/2024-02/2022-04-28_grid-talk-christine-harada-transcript-508.pdf",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "passage": "That if we don’t make this transition now, I don’t want my children and my grandchildren to have those kinds of negative ex- periences, so it is absolutely imperative that we help every which way possible to make sure that infrastructure and the tran- sition to a clean energy economy actually happens.",
+      "note": "Podcast interview for the U.S. Department of Energy, printed as a transcript, as head of the federal council that coordinates permits for large projects. It does not say what should happen to oil, gas or coal.",
+      "subjects": [
+        "clean energy",
+        "climate change"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-31T18:31:44.702Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/91668c7eb8f8ad12a400453fafb7e41d085e9e79a83a2bada8212e8e1bc02dc0",
+          "sha256": "91668c7eb8f8ad12a400453fafb7e41d085e9e79a83a2bada8212e8e1bc02dc0"
+        }
+      }
+    },
+    {
+      "id": "a9cb59f5deb658a7b7ccd1ccfdd62d55fbd7cd7f002d16e7770b8e0cfb136ab6",
+      "kind": "own-words",
+      "url": "https://www.epw.senate.gov/wp-content/uploads/meetings/E5E222F6-935A-4365-9845-0CECAF750553/05-17-2023%20Harada%20Testimony.pdf",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "passage": "Using clean, energy-efficient, and safe production methods, this project will provide Alaskans with a stable, long-term, and affordable source of natural gas for home heating, power generation, and industrial needs.",
+      "note": "Written testimony to a U.S. Senate committee as head of the federal permitting council, on the Alaska LNG gas project, one of the projects the council covered. Said for the office held then.",
+      "subjects": [
+        "natural gas",
+        "gas pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-31T18:31:44.702Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b5019f443767fd27b9ae5bfbcbef2a569c24620645dcb527750c5e2a8d42719c",
+          "sha256": "b5019f443767fd27b9ae5bfbcbef2a569c24620645dcb527750c5e2a8d42719c"
+        }
+      }
+    },
+    {
+      "id": "843a0010c7d90f37e8673c7ccd032a361575ec5679d92abe70ee441a650736af",
+      "kind": "own-words",
+      "url": "https://www.verdexchange.org/vxnews/christine-harada-on-deploying-public-amp-private-investment-in-grid-infrastructure",
+      "date": "2024-09-23",
+      "date_precision": "day",
+      "passage": "We need to continue to act with that urgency to strengthen our aging grid and expand on the existing infrastructure and technologies that we're able to deploy.",
+      "note": "Interview as a federal official, on the electric grid. The sentence before it says that climate change is here. It does not name oil, gas or coal.",
+      "subjects": [
+        "clean energy",
+        "electric grid"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-31T18:31:44.702Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b4cb38c344e3478a067a2f1b8fbd0101837a3bb3bfd8a34f460bdf8ad0c6ff6e",
+          "sha256": "b4cb38c344e3478a067a2f1b8fbd0101837a3bb3bfd8a34f460bdf8ad0c6ff6e"
+        }
+      }
+    },
+    {
+      "id": "1171efbc61601066ceb4689d6c014aa41e51ff1ee8d4194b8b74bfe02cc38c80",
+      "kind": "own-words",
+      "url": "https://trellis.net/article/white-house-cso-christine-harada-leads-example/",
+      "date": "2016-02-18",
+      "date_precision": "day",
+      "passage": "placing priority first on reducing energy use and cost, and then on finding renewable or alternative energy solutions.",
+      "note": "Interview as chief sustainability officer of the federal government, on energy for federal buildings and vehicles. The sentence starts with the goal to reduce greenhouse gas emissions.",
+      "subjects": [
+        "renewable energy",
+        "federal buildings"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-31T18:31:44.702Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9d057a144a060d318e8c8d017352870cef32b52c331741ada2492e3f46a47619",
+          "sha256": "9d057a144a060d318e8c8d017352870cef32b52c331741ada2492e3f46a47619"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "healthcare",
@@ -32,6 +133,250 @@
       "found": 0,
       "at": "2026-12-31T03:33:29Z",
       "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California the 2020 presidential election result statement interview; What has California Public Utilities Commissioner Christine Harada said about the 2020 presidential election result?; Christine Harada California 2020 election Biden stolen",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.cpp.edu/cba/news-events/events/items/dlf-harada.shtml",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://news.bloomberglaw.com/environment-and-energy/new-biden-permitting-boss-looks-to-rebuild-interagency-muscle",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://dailyrepublic.com/opinion/the-right-stuff-musings-on-jan-6-keeping-course-on-election-misgivings/article_d8108f80-63d5-41fe-84e7-c03aa8889f62.html",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California abortion statement interview; What has California Public Utilities Commissioner Christine Harada said about abortion?; Christine Harada California abortion pro-life pro-choice",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California asylum seekers at the border statement interview; What has California Public Utilities Commissioner Christine Harada said about asylum seekers at the border?; Christine Harada California border asylum immigration",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California school library books and book bans statement interview; What has California Public Utilities Commissioner Christine Harada said about school library books and book bans?; Christine Harada California school library books ban harmful to minors",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.703Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California oil and gas drilling statement interview; What has California Public Utilities Commissioner Christine Harada said about oil and gas drilling?; Christine Harada California oil drilling fossil fuels",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "read and not filed: a statement on an order about electric cars and home power",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 4,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California gun laws and concealed carry statement interview; What has California Public Utilities Commissioner Christine Harada said about gun laws and concealed carry?; Christine Harada California guns Second Amendment concealed carry",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California homelessness statement interview; What has California Public Utilities Commissioner Christine Harada said about homelessness?; Christine Harada California homeless encampments shelter housing first",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.703Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California ranked-choice voting statement interview; What has California Public Utilities Commissioner Christine Harada said about ranked-choice voting?; Christine Harada California ranked choice voting",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web searches for this topic, all answered: Christine Harada California voter ID statement interview; What has California Public Utilities Commissioner Christine Harada said about voter ID?; Christine Harada California voter ID election integrity",
+        "searches for a campaign site, interviews and questionnaires, answered: Christine Harada Permitting Council executive director testimony Congress; Christine Harada interview podcast energy permitting transcript; Christine Harada CPUC commissioner statement remarks 2026",
+        "50 saved pages that name the person, from this and earlier topics, all searched for the words of the topic",
+        "never sat in a legislature; federal posts 2015 to 2024 (sustainability, permits, purchasing) and the state utilities commission since March 2026: testimony, interviews and own newsletter read",
+        "gap: the votes on single decisions of the state utilities commission were not read one by one",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://patch.com/california/montrose/newsom-reappoints-la-crescenta-montrose-s-christine-harada-state-utilities",
+        "closed to our tools: https://gsmglobalnews.com/article/d20261229-bfrb23.html",
+        "closed to our tools: https://www.permits.performance.gov/fpisc-content/biden-appointee-christine-harada-joins-permitting-council-executive-director",
+        "closed to our tools: https://www.iheart.com/podcast/256-the-global-energy-environm-31136641/",
+        "closed to our tools: https://x.com/CAGovOps/status/1965158035615363194",
+        "closed to our tools: https://www.truthfinder.com/people-search/christine-harada/",
+        "closed to our tools: https://www.instantcheckmate.com/people/christine-harada/",
+        "closed to our tools: https://subscriber.politicopro.com/article/eenews/2023/07/14/former-permitting-official-joins-white-house-budget-shop-00106383",
+        "closed to our tools: https://www.herald-dispatch.com/news/federal-permitting-officials-want-more-staff-capacity-wvs-senators-want-more-fossil-fuel-capacity/article_84172851-eb9b-5f6f-ba9c-8107b01dfa4c.html",
+        "closed to our tools: https://x.com/californiapuc/status/2075308282177003848"
+      ],
+      "found": 0,
+      "at": "2026-12-31T18:31:44.702Z",
+      "by": "source-collector"
     }
   ]
 }

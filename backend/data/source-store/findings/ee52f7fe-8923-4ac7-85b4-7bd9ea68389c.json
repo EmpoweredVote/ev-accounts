@@ -142,6 +142,46 @@
         "fetched_at": "2026-12-30T13:39:14Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9663e97079d4e7c44d0d79dde4fb54949093317d78411fdce12f4803fc48418a",
+      "kind": "own-words",
+      "url": "https://webapi.legistar.com/v1/dane/matters/24353",
+      "date": "2022-12-15",
+      "date_precision": "day",
+      "passage": "RECOGNIZING THE HISTORIC PASSAGE AND SIGNING OF THE RESPECT FOR MARRIAGE ACT",
+      "note": "title of the county resolution",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "36a0318bb6dfaca910b99fd8ddac92c68aa6ef1eaaad7430ad0cc7093b798e23",
+      "kind": "own-words",
+      "url": "https://webapi.legistar.com/v1/dane/matters/24353/sponsors",
+      "date": "2022-12-15",
+      "date_precision": "day",
+      "passage": "\"MatterSponsorName\":\"PATRICK MILES\"",
+      "note": "official sponsor list",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

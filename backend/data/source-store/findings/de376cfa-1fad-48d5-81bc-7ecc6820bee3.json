@@ -516,6 +516,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4f2be33e9392e488697ba47c7625aee9c18cfd9b5cd222aa8df6b95599b028d5",
+      "kind": "record",
+      "url": "https://www.ilga.gov/Documents/legislation/votehistory/98/house/09800SB0010_11052013_003000T.pdf",
+      "date": "2013-11-05",
+      "date_precision": "day",
+      "instrument_id": "IL-SB-10-2013",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "House, Third Reading, 2013-11-05: yea (tally 61–54).",
+      "subjects": [
+        "a bill to open marriage in Illinois to same-sex couples, while no church has to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:34:43Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [

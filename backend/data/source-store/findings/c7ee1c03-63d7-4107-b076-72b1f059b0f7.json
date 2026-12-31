@@ -27,6 +27,46 @@
           "sha256": "ae6d773a95acc1cb273f2e0586cd6ea3d1794f24e9c435f4ce20a62cf0e8fab3"
         }
       }
+    },
+    {
+      "id": "cdfc14840ddc85488f7069ad727bee6dcbe3eb453fe52d9c46755919251f966c",
+      "kind": "own-words",
+      "url": "https://webapi.legistar.com/v1/madison/matters/27312",
+      "date": "2012-02-28",
+      "date_precision": "day",
+      "passage": "to require contractors to provide benefits to employees with domestic partners that are equal to the benefits offered and provided to married employees",
+      "note": "title of the ordinance",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cfd85961088f9048fb3af529f768943d7163dec833a9870c63436c8c4f6195de",
+      "kind": "own-words",
+      "url": "https://webapi.legistar.com/v1/madison/matters/27312/sponsors",
+      "date": "2012-02-28",
+      "date_precision": "day",
+      "passage": "\"MatterSponsorName\":\"Michael E. Verveer\"",
+      "note": "official sponsor list",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

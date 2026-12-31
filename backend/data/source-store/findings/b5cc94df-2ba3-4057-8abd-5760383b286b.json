@@ -441,6 +441,50 @@
         "fetched_at": "2026-12-29T22:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5970866065b4df72c9b44660f726e5267a0a0c4ec3d83bf24bd7272336185b51",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20rs/hb225.html",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-225-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 225 (2020): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 42 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T19:08:41Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49ec043530967be2d89986f57661f9d6ed00f219955a96e5b6c0c47f5b85171a",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19rs/hb164.html",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-164-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 164 (2019): AN ACT relating to civil rights.",
+      "subjects": [
+        "a bill to ban discrimination in Kentucky based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 42 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T19:08:41Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

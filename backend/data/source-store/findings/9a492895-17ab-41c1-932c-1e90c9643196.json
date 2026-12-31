@@ -344,28 +344,6 @@
       }
     },
     {
-      "id": "f8a620927ac3d5e861c2ad9d2bf746843b36a8e9abcb976576e3b3f509239162",
-      "kind": "record",
-      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2580&year=2022&code=R",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "MO-HB-2580-2022",
-      "act": "sponsor",
-      "motion": "sponsored the bill",
-      "note": "Sponsor of HB 2580 (2022): Modifies provisions relating to unlawful discriminatory practices",
-      "subjects": [
-        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
-      ],
-      "topic_keys": [
-        "same-sex-marriage"
-      ],
-      "provenance": {
-        "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
-        "fetched_at": "2026-12-30T08:00:00Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "80fe27f61047dbb7771d60f45b8b183eb4625b646cdf8325e7d75394d21d5c3b",
       "kind": "record",
       "url": "https://www.house.mo.gov/Bill.aspx?bill=HB349&year=2021&code=R",
@@ -413,6 +391,28 @@
         "fetched_by": "school-vouchers Stage 5 step 9 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "a53761965c91fb120651cb238561ccf6635084409216973045e8697c3d494c3f",
+      "kind": "record",
+      "url": "https://archive.house.mo.gov/CoSponsors.aspx?bill=HB2580&year=2022&code=R",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2580-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 2580 (2022): named on the official sponsor list.",
+      "subjects": [
+        "a bill to ban discrimination in Missouri based on sexual orientation or gender identity, for example in jobs and housing"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:34:43Z",
+        "method": "browser"
       }
     }
   ],

@@ -1,6 +1,47 @@
 {
   "politician_id": "7a103cbc-b299-4a99-9068-7a2ff5636d9b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "88ad0d7463e4a2db03b24a307903a1f17a0a93a534f0b214ad950be6b92f87c0",
+      "kind": "own-words",
+      "url": "https://councilwatch.pamphleteer.co/legislation/RS2025-1319",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "passage": "Co-sponsors (9) Delishia Porterfield Jacob Kupin Terry Vo Quin Evans-Segall Kyonzte Toombs Burkley Allen Brenda Gadd Olivia Hill Russ Bradford",
+      "note": "sponsor list of the council resolution",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "65de04e348e877b6a51f16ea24ca60031281c33290d562d26eabb0d1d6da1a55",
+      "kind": "own-words",
+      "url": "https://councilwatch.pamphleteer.co/legislation/RS2025-1319",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "passage": "Recognizing the tenth anniversary of the U.S. Supreme Court’s opinion in Obergefell v. Hodges, which legalized marriage equality in Tennessee and across the United States.",
+      "note": "title of the resolution",
+      "subjects": [
+        "same-sex marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17",
+        "fetched_at": "2026-12-31T17:16:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

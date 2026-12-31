@@ -209,6 +209,9 @@ run it again until it prints 0. List every version of a bill, one per Congress: 
 built. On same-sex-marriage (2026-12-31) 42 people had sponsored a bill that places them and had no act on file. Run
 `python3 -B scripts/stage5/missed_sponsors.py --tables … --acts … --roster … --ds … --answered … --out …` when the roster
 is final and again before the explanations. It reads files on disk and names the bills it could not read.
+Add `--twins <file>`: it lists bills nobody sorted that carry the title of a bill that places people. On the same topic six such
+bills placed 12 people who stood as "nothing found", "fits no answer" or without a result. Sort each twin from its own text first.
+A member page on malegislature.gov does not show the bills the member co-signed: a saved page without them proves nothing.
 
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`
 (official member lists, never surname alone), set the ids on the instruments, and run the pre-fill again; it adds
@@ -1149,6 +1152,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
+| NV, AK | `leg.state.nv.us` with `archive.leg.state.nv.us`, and `akleg.gov`, bar Claude by name in robots.txt | 🔴 no `curl`, script or browser either, also not to look up a vote number: the verifier refuses them (`robots_disallowed`), and on 2026-12-31 a session had already sent about 300 plain requests before it ran the verifier. Use a page saved earlier or opened by a person, through `official-records.json`; votes in the data on file tell you which page to ask for. Without a page, hold the placement, put a reason in `no-result-reasons.tsv` and list the page |
 | UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |
 | NE | the site's search form refuses tools; the PDFs do not | the session journal (`FloorDocs/<legislature>/PDF/Journal/r<1 or 2>journal.pdf`) for roll calls, the floor debate transcripts (`…/PDF/Transcripts/FloorDebate/r2day54.pdf`) for a senator's own words (2026-12-27). A vote to end debate is no vote on the bill |

@@ -114,20 +114,21 @@ export function meFollow(_list: string, session: string): string[] {
  * The Legislative Record's listing of one chamber: sitting day -> its file, or null when the listing holds two files for
  * the day (which holds the vote is not known, so neither is read). The day's files are "LegRec_2018-07-09_HD_pH1790-1837.pdf"
  * (the 130th's later ones "LegRec_2022-04-07_SD_p1785-1817.pdf"); the volume's indexes and appendices
- * ("LegRec128vHD_p2041-2052_RollCallNumberIndex.pdf") are not days and are passed over. Throws when the listing is not
+ * ("LegRec128vHD_p2041-2052_RollCallNumberIndex.pdf") are not days and are passed over. The older volumes name a day
+ * "LegRec_2009-05-05_HP_pH0394-0417.pdf" and an index "LegRec124vH3_p1454-1459_Appendix.pdf" or "LegRec124vD_p0001-0368_SenateIndex.pdf". Throws when the listing is not
  * this chamber's of this Legislature, or links a dated file of another form.
  */
 export function meRecordFiles(html: string, session: string, chamber: 'House' | 'Senate'): Map<string, string | null> {
   const dir = `/Open/LegRec/${session}/${chamber}/`;
   if (!html.includes(`<title>lldc.mainelegislature.org - ${dir}</title>`)) throw new Error(`Maine: not the Legislative Record's ${chamber} listing of the ${meOrdinal(Number(session))}`);
   const out = new Map<string, string | null>();
-  const hd = chamber === 'House' ? 'HD' : 'SD';
+  const hd = chamber === 'House' ? 'H[DP]' : 'S[DP]'; // "_HP_" and "_SP_" in the older volumes
   for (const m of html.matchAll(/HREF="([^"]+)"/gi)) {
     const href = m[1];
     if (href === dir.replace(/[^/]+\/$/, '')) continue; // the parent directory
     if (!href.startsWith(dir)) throw new Error(`Maine: the Record's ${chamber} listing links outside itself: ${href}`);
     const name = href.slice(dir.length);
-    if (/^LegRec\d{3}v[HS]D_/.test(name)) continue;
+    if (/^LegRec\d{3}v(?:[HS]?D|[HS]\d)_p/.test(name)) continue;
     const f = new RegExp(`^LegRec_(\\d{4}-\\d{2}-\\d{2})_${hd}_p[HS]?\\d{3,4}(?:-\\d{3,4})?\\.pdf$`).exec(name);
     if (!f) throw new Error(`Maine: a file of the Record's ${chamber} listing the fetch cannot read: ${name}`);
     out.set(f[1], out.has(f[1]) ? null : `https://lldc.mainelegislature.org${href}`);

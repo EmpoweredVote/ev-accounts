@@ -1313,6 +1313,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "a70e9635ea2b589af8fb020475fc41469d9bb0d90b10542ca8ceb31d2624f8cb",
+      "kind": "record",
+      "url": "https://lldc.mainelegislature.org/Open/Laws/2009/2009_PL_c082.pdf",
+      "date": "2009-05-05",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1020-2009",
+      "act": "nay",
+      "motion": "Acceptance of Report A, Ought to Pass as Amended",
+      "gate_by_topic": {
+        "same-sex-marriage": "none"
+      },
+      "note": "ME, Acceptance of Report A, Ought to Pass as Amended, 2009-05-05: nay (tally 87–61).",
+      "subjects": [
+        "a bill to let same-sex couples marry in Maine, while religious groups and clergy do not have to perform a marriage"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T17:17:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
