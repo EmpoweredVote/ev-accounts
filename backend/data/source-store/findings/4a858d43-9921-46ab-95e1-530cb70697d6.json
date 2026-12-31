@@ -1143,6 +1143,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "32a823dd0f5ead469446bd6c417734f6ca8276ad37041cfa56bcddcae0fdf65e",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/8973",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1216-2018",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1216 (2018): provide for limits on certain out-of-state contributions to ballot question committees.",
+      "subjects": [
+        "to limit what donors from outside South Dakota may give to a committee for or against a statewide ballot question to $100,000 in an election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

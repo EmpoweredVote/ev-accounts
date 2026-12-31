@@ -1728,6 +1728,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "afb3e3323d7e8ad415d237a01c8dd295d924ea740d9a9bd56fda954cdde29d34",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71487",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2340-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2340 (2019): Campaign finance; repeal; reenactment",
+      "subjects": [
+        "to replace the campaign money law with a new one, under which corporations, limited liability companies and labor unions may not give to can"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -961,6 +961,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "729363120a83305e371a3dae274be8876e6d4d493c8679edf18087c9886670a9",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4381",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4381-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4381 (2025): Public utilities: other; use of revenues as donation to a 501(c)(4) that engages in campaign or lobbying activities; prohibit. Amends 1939 PA 3 (MCL 460.1 - 460",
+      "subjects": [
+        "to bar electric and gas utilities, and people closely tied to them such as their top officers, from giving to candidates, parties, political"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9fd35fcbb25f8ad2a000f5886d5a09f295983450d83752df3f141bbe965d71bc",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4382",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4382-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4382 (2025): Campaign finance: contributions and expenditures; contributions to political action committees by utility companies; prohibit. Amends 1976 PA 388 (MCL 169.201 -",
+      "subjects": [
+        "to bar people and groups closely tied to electric and gas utilities, such as their top officers, from giving to candidates, parties, politic"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

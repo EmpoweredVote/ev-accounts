@@ -1179,6 +1179,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4ae2b804a76427b9d5d059f44ffdfec79031a8014fb782568b6a597324a090e4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80721",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1222-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1222 (2024): Campaign finance; public service corporations",
+      "subjects": [
+        "to bar electric, gas, water and other utilities, the companies tied to them and their leaders from giving to candidates for the Corporation "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "76c5a19a07d2b3e69d258fd18fd1ad792df82f510bb16df8c9691c384e3b98c2",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79188",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1510-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1510 (2023): Campaign finance; public service corporations",
+      "subjects": [
+        "to bar electric, gas, water and other utilities, the companies tied to them and their leaders from giving to candidates for the Corporation "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

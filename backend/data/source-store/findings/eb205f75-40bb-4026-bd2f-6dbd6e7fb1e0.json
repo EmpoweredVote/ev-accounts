@@ -1513,6 +1513,72 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8ee329196f1499943c46a237226c1b6dc1a00adc83ac8a42541cc0dbbb27f748",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1085",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-1085-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1085 (2026): Businesses: business corporations; power of corporations to spend in elections or ballot issues; revoke. Amends secs. 261, 271, 821, 1012 & 1041 of 1972 PA 284 ",
+      "subjects": [
+        "to take away the power of business corporations to spend money on elections or ballot questions, which includes giving to candidates, partie"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a0b135f7b6a2361af30112bfcea116ec73c38248aa91a3395942ef8349f14978",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0458",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-458-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 458 (2025): Campaign finance: contributions and expenditures; acceptance of certain contributions by judge or justice; prohibit. Amends 1976 PA 388 (MCL 169.201 - 169.282) ",
+      "subjects": [
+        "to bar anyone with a case before a judge or justice, and political committees closely tied to such a person, from giving to that judge or ju"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6e6053ef68b0b9ebedaba127564396b96d442612d5ffd1f0d7915138a5d0b5d6",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2019-SB-0411",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-411-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 411 (2019): Campaign finance; other; certain campaign contribution limits; reduce. Amends secs. 52, 52a & 69 of 1976 PA 388 (MCL 169.252 et seq.) & repeals sec. 46 of 1976 ",
+      "subjects": [
+        "to cut the limits on gifts to candidates about in half, for example from $6,800 to $3,400 for statewide offices, and to stop the limits from"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

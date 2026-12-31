@@ -1035,6 +1035,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "692f73308861ca9308447df68cb08434566df58f4ecde7ceb93101089c1a61e5",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/sen/bill/sb655",
+      "date": "2014-03-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-655-2013",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2014-03-20: yea (tally 54–37).",
+      "subjects": [
+        "that, among other changes, loosened a cap on how much of a candidate's money may come from political committees, by leaving out transfers fr"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

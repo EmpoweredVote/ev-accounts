@@ -332,6 +332,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "14ac04a3000232ae2fa86cc0e5b01a3b7a86aab0212d0f2d79be0edef083ba94",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74102",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2815-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2815 (2020): Campaign finance; public service corporations.",
+      "subjects": [
+        "to bar electric, gas, water and other utilities, the companies tied to them and their leaders from giving to candidates for the Corporation "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

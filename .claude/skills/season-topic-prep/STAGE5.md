@@ -594,6 +594,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- **A South Dakota signature has two days** (campaign-finance, 2026-12-30). The dataset gives the day the Senate read the governor's letter. The governor signed on
+  `ActionDate2` of `sdlegislature.gov/api/Bills/ActionLog/<bill id>`; save that page for the `signed` record, the verifier reads it.
 - 🔴 **A bill that only limits a program is not support for it** (school-vouchers, 2026-12-30). Blind readers gave Wisconsin bills with a cap
   on pupils or lower payments the answer of the program itself, and 11 opponents landed beside its supporters. Such a bill is no rung.
   Before placing, list everyone who sponsored both a limiting bill and a repeal bill.

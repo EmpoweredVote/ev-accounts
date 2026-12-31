@@ -587,6 +587,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ca778d9cbb70c23aa67af26ecc6c7153dd3e1c3108dbdddf0ded212b70e48a25",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb1156",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-1156-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1156 (2026): Contributions by corporations, cooperative associations, labor organizations, and federally recognized American Indian Tribes.",
+      "subjects": [
+        "to bar corporations, cooperatives, labor unions and American Indian tribes from giving to the special funds of political parties, to which e"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8dc90eb3cb0adfd24a8f7f3c61d092cb41398ef7a66df73444e0890e6c19a377",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb1153",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-1153-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1153 (2026): Campaign contribution limits.",
+      "subjects": [
+        "to lower limits on gifts to candidates, for example from $20,000 to $10,000 from one person to a candidate for governor, to set the first li"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:52Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

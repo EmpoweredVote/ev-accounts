@@ -733,6 +733,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "329809ec0dd02c157a94de2bdc58ea094a49b341265a6369b8b0ba4f3fee5952",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25417",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-11-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 11 (2025): limit the amount of money that a political committee may accept from an inactive candidate campaign committee.",
+      "subjects": [
+        "to limit how much old campaign committees, whose candidates have lost or are no longer running, may give: $4,000 a year to a statewide candi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a638e85d7ae87971abaee3f1b641b5686c89c645900bae8f75f2e46d0db220b9",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25790",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-12-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 12 (2025): limit the amount of money that may be loaned to a candidate or political committee.",
+      "subjects": [
+        "to count loans to a candidate or political committee toward the limits on what one donor may give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

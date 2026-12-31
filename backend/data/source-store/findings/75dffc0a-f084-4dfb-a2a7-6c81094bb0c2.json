@@ -1590,6 +1590,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0dcb2488d5636211cdd1d2a2be054a313fb961c99fb5c65bec1a617b7743c5f0",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4969&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4969-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4969 (2026): Campaign Contributions",
+      "subjects": [
+        "to raise the limit on gifts to candidates for offices below statewide level from $1,000 to $2,000"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:55Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -388,6 +388,50 @@
         "fetched_at": "2026-12-30T17:33:11Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "451b36724bc3e2545dd6d37805bce8d4a863e179d1c330c810cf75f0300599ba",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26650",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1278-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1278 (2026): prohibit certain political committees from accepting contributions by certain officers or employees of this state.",
+      "subjects": [
+        "to bar department heads and some other top state employees from giving to the campaign of the elected state official who hired or appointed "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a638e85d7ae87971abaee3f1b641b5686c89c645900bae8f75f2e46d0db220b9",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25790",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-12-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 12 (2025): limit the amount of money that may be loaned to a candidate or political committee.",
+      "subjects": [
+        "to count loans to a candidate or political committee toward the limits on what one donor may give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:41:39Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

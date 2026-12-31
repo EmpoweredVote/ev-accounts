@@ -1656,6 +1656,72 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "29ed56aa7be2b30fc60cba30e397a39321cc1638c19940d99b0b5fb327ec2249",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75822",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1689-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1689 (2021): Campaign finance; public service corporations",
+      "subjects": [
+        "to bar electric, gas, water and other utilities, the companies tied to them and their leaders from giving to candidates for the Corporation "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "be6708bf900a3956f0894d837af876323e588415f9259b8553af4e09821880c0",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/73986",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1613-2020",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1613 (2020): Campaign finance; repeal; reenactment.",
+      "subjects": [
+        "to replace the campaign money law with a new one, under which corporations, limited liability companies and labor unions may not give to can"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "54f0c2e569624b2a7a3dd0acb1f3802e1cec4164505768df238d331829cd9897",
+      "kind": "record",
+      "url": "https://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=HCR2031",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCR-2031-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HCR 2031 (2015): Citizens United decision; repeal",
+      "subjects": [
+        "that supports a ballot question telling Arizona's members of Congress to seek a constitutional amendment to undo the Citizens United court r"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

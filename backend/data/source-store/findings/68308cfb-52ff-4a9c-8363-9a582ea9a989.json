@@ -1118,6 +1118,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "29beb8c56e9def84ae43d43625bad26751ecda665027da21ff293b4a8e8b31f6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/85465",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCR-1053-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SCR 1053 (2026): Corporations; entities; political spending; prohibitions",
+      "subjects": [
+        "a proposed constitutional amendment to take away the power of corporations and similar organizations to give or spend money to influence ele"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30dd571b6db6becf428a184c641c686e27c2e3ecf096029e763f2019e5e8f07b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82813",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1408-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1408 (2025): Campaign finance; public service corporations",
+      "subjects": [
+        "to bar electric, gas, water and other utilities, the companies tied to them and their leaders from giving to candidates for the Corporation "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T00:39:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
