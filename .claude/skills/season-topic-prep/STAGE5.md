@@ -617,6 +617,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   sponsor it.
   Run `python3 -I scripts/stage5/other_bill_votes.py --store data/source-store --topic <key>` too: it lists votes filed under a bill
   whose motion names another one (Missouri's HB 10 of 2023 under HB 464). Such a vote counts for nobody until the state's own history shows it.
+  🔴 **A vote can belong to a namesake in the other chamber, or to a version of the bill without the topic.** Before the texts are written, run
+  `python3 -I scripts/stage5/two_chambers.py --findings <findings> --days 900` and read every pair it lists: a state senator held the No of a
+  House member with the same surname (Open States had linked it), and only a text reader saw it (same-sex-marriage step 17, 2026-12-31). The same
+  readers found 28 people described by an enrolled text when they had voted on an earlier version that lacked half of it, and one person whose
+  chamber voted on a version that did not touch the topic at all: that person is not explained by that vote.
   Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
