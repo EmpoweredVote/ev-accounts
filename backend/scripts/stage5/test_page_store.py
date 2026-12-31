@@ -182,8 +182,10 @@ class T(unittest.TestCase):
         """2026-12-27: 42,945 stored files were deleted here to free the disk. The list line stayed, hid the store's copy, and find saw nothing."""
         self.file('p1.txt', 'the lamp is mine'); self.file('p2.txt', 'a lamp for all'); self.lists(self.line('https://a.org/1', 'p1.txt'), self.line('https://a.org/2', 'p2.txt', people=''))
         self.run_('sync', '--lists'); out = os.path.join(self.d, 'o.tsv'); find = lambda **k: self.run_('find', '--words', 'lamp', '--person', A, '--out', out, **k)
+        self.assertNotIn('not files here', find().stderr)
         for n in '12': os.remove(os.path.join(self.d, f'p{n}.txt'))
-        r = find(); self.assertIn(' 0 files gone', r.stderr); self.assertIn('the lamp is mine', open(out).read()); self.assertIn('a lamp for all', open(out + '.nobody.tsv').read())
+        r = find(); self.assertIn(' 0 files gone', r.stderr); self.assertIn('the lamp is mine', open(out).read()); self.assertIn('1 pages with hits are not files here', r.stderr)   # 2026-12-30: a scan skipped 3,378 of them without a word
+        self.assertIn('a lamp for all', open(out + '.nobody.tsv').read())
         self.assertIn(' 2 files gone', find(store='down').stderr)   # still said when nothing else has the page
 
     def test_check_names_a_file_nobody_gave_an_address(self):
