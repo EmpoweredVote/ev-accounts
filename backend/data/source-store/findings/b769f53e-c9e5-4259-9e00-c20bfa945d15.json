@@ -405,6 +405,31 @@
           "sha256": "a0ccfad97efd63e7c69d07e4c2bb8ca7ba2da43f742d7fdde586022a54f8a9d3"
         }
       }
+    },
+    {
+      "id": "0089e71c25eaae20074a46be61011f5fed01c7827fc9a5ba5bdf0ef81cd1ba1c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83925",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1142-2026",
+      "act": "yea",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ Senate, - Third Reading, 2026-02-25: yea (tally 16–11).",
+      "subjects": [
+        "have Arizona join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

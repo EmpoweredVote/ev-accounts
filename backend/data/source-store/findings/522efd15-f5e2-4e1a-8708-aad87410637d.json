@@ -2550,6 +2550,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e3b8a8160b84af62c54ac91b93482c9c0129ddb653f2c6550d3ca2a69910959d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB351",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-351-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 351 (2025): Campaign contributions: agency officers.",
+      "subjects": [
+        "to raise the limit on gifts to officers of an agency from people with a license or permit decision before that agency, from $500 to $1,500"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ace0e4a35173ef284897b814f18ada8d7366568e782f65d9bccabd6dc1d738bc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SJR18",
+      "date": "2026-08-17",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-18-2025",
+      "act": "yea",
+      "motion": "SJR 18 McNerney Senate Third Reading By Rogers",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, SJR 18 McNerney Senate Third Reading By Rogers, 2026-08-17: yea (tally 55–15).",
+      "subjects": [
+        "that urges states to limit the power of corporations to give to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

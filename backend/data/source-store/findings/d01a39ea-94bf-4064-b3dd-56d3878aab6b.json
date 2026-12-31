@@ -567,6 +567,28 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9bfe7c2b096ab1ac93419e3813973c0dd8917e80646d5f09104e2f1b93da779f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2054/",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2054-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed HB 2054 (2025) as governor on 2025-04-08: Senate Substitute for HB 2054 by Committee on Federal and State Affairs - Increasing the limits on certain campaign contributions under the campaign finance act",
+      "subjects": [
+        "to at least double the limits on gifts to candidates, and to raise or end the limits on gifts to political party committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

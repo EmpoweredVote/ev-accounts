@@ -2439,6 +2439,72 @@
       },
       "act": "signed",
       "motion": "Supreme Court brief of 167 House members and 44 senators in Obergefell v. Hodges, for the couples"
+    },
+    {
+      "id": "f3d1c68db63b6369933d9c4bfb1d7df6c885c77b82c86c201ef029ce8a339a3f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1984",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-1984-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of AB 1984 (2026): Corporate powers: political spending power.",
+      "subjects": [
+        "to take away corporations' power to give or spend money in elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8bef78e195af485255405e89bd75a70b0f89c0845bc396f4163379a5f3d385c7",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SJR18",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CA-SJR-18-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SJR 18 (2026): Relative to campaign finance reform.",
+      "subjects": [
+        "that urges states to limit the power of corporations to give to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d7b62f63ab0b240d06a5f0a64ce0c5b51d1441a10b11bb2f76c80b84e0254219",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/1",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-1-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.J.Res. 1 (2021): Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "subjects": [
+        "a proposed constitutional amendment that would let Congress and the states limit the money candidates and others raise and spend in election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

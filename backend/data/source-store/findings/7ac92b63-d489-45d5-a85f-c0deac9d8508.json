@@ -2858,6 +2858,53 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0118381c814758ea6bee05b805f126b47c52a6144fa94fd983dccc55c124f652",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5207&Year=2023&Initiative=false",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5207-2023",
+      "act": "yea",
+      "motion": "Senate 3rd Reading & Final Passage (#17)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#17), 2023-02-15: yea (tally 35–13).",
+      "subjects": [
+        "to count gifts from groups that one person owns or controls together under the limits on giving, and to stop some companies less than a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6489cc943e0eac504309b60f79fb1132ce202b35b3c22075e2ad277a0eb7acf0",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8002&Year=2021&Initiative=false",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SJM-8002-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SJM 8002 (2021): Requesting an amendment to the United States Constitution on campaign finance reform.",
+      "subjects": [
+        "that asks Congress for a constitutional amendment giving Congress and the states the power to regulate the size and timing of campaign gifts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

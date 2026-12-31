@@ -1138,6 +1138,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2e77ff2de2ea0747ae52aafe14b8f6ee160d86e78766f9d8848e7bb91587b52d",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb595.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-595-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 595 (2024): AN ACT relating to elections and declaring an emergency.",
+      "subjects": [
+        "to let one candidate give another candidate's fundraising events as much as the normal limit on one person's gifts, instead of $200 for each"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

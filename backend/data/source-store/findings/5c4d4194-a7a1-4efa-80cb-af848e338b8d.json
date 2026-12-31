@@ -951,6 +951,31 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2a81df37f264c79dfa2e0072c4812ace0d620d382ab13367022eaa79fe879d9e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SJR18",
+      "date": "2026-06-11",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-18-2025",
+      "act": "yea",
+      "motion": "3rd Reading SJR18 McNerney et al.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading SJR18 McNerney et al., 2026-06-11: yea (tally 28–8).",
+      "subjects": [
+        "that urges states to limit the power of corporations to give to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

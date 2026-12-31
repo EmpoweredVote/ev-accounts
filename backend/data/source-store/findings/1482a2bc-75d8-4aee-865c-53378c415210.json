@@ -1027,6 +1027,122 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e47ffaa4334067d78d957ded5ef347d366df97596ef27afbf0f84dc3471e5d0b",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/56leg/2r/bills/hb2795p.htm",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2795-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2795 (2024): ESAs; qualified schools; personnel qualifications.",
+      "subjects": [
+        "set staff qualification rules for private schools that get money from Arizona's state-funded school accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4928ea54559d4b8ca458774fe29a525649fbac9b50941c339acd26c6a4c1b826",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2026%20House%20Journal.pdf#hb2500-2026",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2500-2026",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2026-02-23: nay (tally 32–25).",
+      "subjects": [
+        "spend one million dollars more in state money to run Arizona's state-funded accounts for private school costs, which are open to every stude"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8f724e4d43fce2c235938c8e6ec366ec147ab5e53a9500c900e544a2a53afaaa",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/57leg/2r/bills/hb2577p.htm",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2577-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2577 (2026): ESAs; assessments; standards; accreditation.",
+      "subjects": [
+        "require private schools that get money from Arizona's state-funded school accounts to meet testing, standards and accreditation rules"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0835f824746e1c10f9807d44d10f177e89f34fb24841a0546d5f65d4afdce81f",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/57leg/2r/bills/hb2583p.htm",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2583-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2583 (2026): ESAs; teacher qualifications; fingerprinting requirements",
+      "subjects": [
+        "set teacher qualification and fingerprinting rules for private schools that get money from Arizona's state-funded school accounts"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc6e14c3bf2295038e2a8b84969a4a657747428c599d56e85afb5594e222204c",
+      "kind": "record",
+      "url": "https://www.azhouse.gov/HouseJournals/2026%20House%20Journal.pdf#sb1142-2026",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1142-2026",
+      "act": "nay",
+      "motion": "- Third Reading",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "AZ House, - Third Reading, 2026-04-07: nay (tally 33–26).",
+      "subjects": [
+        "have Arizona join the federal tax credit for donations to groups that pay school scholarships, including for private school, for families ea"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 26 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T12:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

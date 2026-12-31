@@ -1340,6 +1340,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cd3d72a7685e829b676138b2bed8b980dc15999925a0c785226d2773e0940235",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6341&Year=2025&Initiative=false",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6341-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 6341 (2026): Establishing campaign contribution limits for state employees.",
+      "subjects": [
+        "to limit what a state employee may give to a candidate or a political committee to $250"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

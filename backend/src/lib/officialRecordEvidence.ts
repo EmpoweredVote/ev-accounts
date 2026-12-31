@@ -152,6 +152,9 @@ function givenFits(rest: string[], m: OfficialMember): boolean {
     : g === w || getNameVariants(g).includes(w) || getNameVariants(w).includes(g)));
   // "Maloy, A. Cory" goes by the name after the initial.
   const goesBySecond = rest.length > 1 && rest[0].length === 1 && rest[1].length > 1 && one(rest[1]);
+  // "Smith DB" (Oregon, David Brock Smith): two or three letters that are the first letters of the given names, in order.
+  const given = [m.first_name, m.middle_name ?? ''].flatMap((n) => fold(n).split(' ')).filter(Boolean);
+  if (rest.length === 1 && /^[a-z]{2,3}$/.test(rest[0]) && given.length === rest[0].length && given.map((g) => g[0]).join('') === rest[0]) return true;
   return rest.every((w, i) => one(w) || (i === 0 && goesBySecond) || (i > 0 && w.length === 1 && !fold(m.middle_name ?? '')));
 }
 
@@ -225,10 +228,12 @@ export const printsSignature = (text: string, date: string): boolean => {
   // Utah's bill history is a table of day, action, owner: "3/24/2022 Governor Signed Lieutenant Governor's office for filing".
   // Colorado's is day, location, action: "04/07/2025 Governor Governor Signed".
   if ([...t.matchAll(/(?<![\d/])(\d{1,2}\/\d{1,2}\/\d{4}) (?:Governor )?Governor Signed\b/g)].some((m) => printsDate(m[1], date))) return true;
+  // Oregon's bill history is the open data service's list: "ActionDate":"2024-03-20T15:37:54","ActionText":"Governor signed.".
+  if ([...t.matchAll(/"ActionDate": ?"(\d{4}-\d{2}-\d{2})T[\d:.]*", ?"ActionText": ?"Governor signed\.?"/g)].some((m) => m[1] === date)) return true;
   return [...t.matchAll(/(?<!\bnot )\b(?:signed|approved) by (?:the )?governor(?: on|,)? /gi)].some((m) => {
     const rest = t.slice(m.index + m[0].length);
-    const day = /^(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);
-    return !!day && printsDate(day[0], date);
+    const day = /^(?:(?:Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day, (?=[A-Z]))?(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);
+    return !!day && printsDate(day[0], date); // Kansas prints the weekday first: "Approved by Governor on Tuesday, April 8, 2025"
   });
 };
 
@@ -354,5 +359,6 @@ export function officialLinesFor(records: OfficialRecords, who: OfficialPerson):
       }
     }
   }
-  return out;
+  // Two entries of one printed name (Kansas, "Sen. J. Claeys" twice) give the same line: one line is enough.
+  return out.filter((o, i) => out.findIndex((x) => x.url === o.url && x.line === o.line) === i);
 }

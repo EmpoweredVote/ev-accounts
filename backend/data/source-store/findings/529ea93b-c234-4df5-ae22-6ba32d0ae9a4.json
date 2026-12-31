@@ -494,6 +494,31 @@
         "fetched_at": "2026-12-30T21:23:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e5debae1f34382a744e804aace5315026d61961a228420e91921b4fb68981815",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/HB4024",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4024-2024",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading.  Carried by Lieber, Knopp.  Passed.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR Senate, Rules suspended. Third reading.  Carried by Lieber, Knopp.  Passed., 2024-03-07: yea (tally 22–6).",
+      "subjects": [
+        "to set limits on gifts to candidates, political parties and political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:58:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

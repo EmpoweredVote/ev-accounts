@@ -1634,6 +1634,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "22cfd104c9aacd909b82ec26ec3f64f09b5a896d4d176dc429c75de2505364a6",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/17RS/SB75.htm",
+      "date": "2017-03-14",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-75-2017",
+      "act": "yea",
+      "motion": "3rd reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KY House, 3rd reading, passed, 2017-03-14: yea (tally 52–43).",
+      "subjects": [
+        "to double the limit on one donor's gifts to a candidate from $1,000 to $2,000 for each election, to raise the limits on gifts to party and p"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:39:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
