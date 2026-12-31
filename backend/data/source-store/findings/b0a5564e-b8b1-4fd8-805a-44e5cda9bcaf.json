@@ -1430,6 +1430,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0bae9f1ff9d57d415bf768c84b19786ad9d19dd65a8519d0a55c0ea05b7a9402",
+      "kind": "record",
+      "url": "https://data.capitol.hawaii.gov/sessions/journal/Senate/2018/SJ_01-19-2018_Day_03.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2353-2018",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 2353 (2018): RELATING TO DISCRIMINATION IN EDUCATION.",
+      "subjects": [
+        "a bill to ban discrimination in Hawaii's public and state-funded education programs based on sex, including gender identity, or on sexual or"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "same-sex-marriage Stage 5 step 42 (sponsor lists and roll calls on file), by member id",
+        "fetched_at": "2026-12-31T19:08:41Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

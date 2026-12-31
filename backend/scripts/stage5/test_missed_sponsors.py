@@ -49,3 +49,29 @@ def test_exit_codes(tmp_path, capsys):
 def test_next_years_bill_of_the_same_number_is_left_out():   # Kentucky HB 130 of 2022 stood in for HB 130 of 2021
     a, b = ({'session': {'year_start': y, 'year_end': y}, 'history': []} for y in (2021, 2022))
     assert (m.fit(2021, a), m.fit(2021, b), m.fit(2019, a)) == (2, 1, 0)
+
+
+LONG = 'An Act to ensure legal parentage equality'
+
+
+def twin_run(t, title, table_extra=None):   # S 947 stood unsorted beside its House bill of the same title (same-sex-marriage step 42)
+    d = t / 'ds/MD-900001/MD/s/bill'
+    d.mkdir(parents=True, exist_ok=True)
+    for n, ti, sp in (('HB1283', LONG, 'Somebody Else'), ('SB947', title, 'Heather Bagnall')):
+        (d / f'{n}.json').write_text(json.dumps({'bill': {'bill_number': n, 'title': ti, 'session': {'year_start': 2024, 'year_end': 2024}, 'history': [], 'sponsors': [{'name': sp}]}}))
+    (t / 'bill-table-md.json').write_text(json.dumps({'bills': {'MD-HB-1283-2024': {'rung': 2}, **(table_extra or {})}}))
+    (t / 'acts.tsv').write_text('politician_id\tbill\n')
+    (t / 'roster.tsv').write_text('politician_id\tfull_name\tlevel\tstate\np1\tHeather Bagnall\tstate\tMD\n')
+    return m.main(['--tables', str(t / 'bill-table-??.json'), '--acts', str(t / 'acts.tsv'), '--roster', str(t / 'roster.tsv'), '--ds', str(t / 'ds'), '--out', str(t / 'o.tsv'), '--twins', str(t / 'tw.tsv')])
+
+
+def test_a_bill_of_the_same_title_that_nobody_sorted_is_a_lead(tmp_path, capsys):
+    assert twin_run(tmp_path, LONG.upper() + '.') == 1
+    row = (tmp_path / 'tw.tsv').read_text().splitlines()[1]
+    assert 'MD-SB-947-2024' in row and 'MD-HB-1283-2024' in row and 'Heather Bagnall' in row
+    assert '1 unsorted' in capsys.readouterr().out
+
+
+def test_another_title_or_a_sorted_bill_is_no_twin(tmp_path):
+    assert twin_run(tmp_path, 'An Act about something else entirely, at length') == 0
+    assert twin_run(tmp_path, LONG, {'MD-SB-947-2024': {'rung': None}}) == 0, 'already read and sorted as placing nobody'
