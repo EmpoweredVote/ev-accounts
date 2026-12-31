@@ -37,7 +37,12 @@ ruled:
   `same-sex-marriage/hi-03`, `same-sex-marriage/ma-02`, `same-sex-marriage/md-03`,
   `same-sex-marriage/mi-02`, `same-sex-marriage/mi-l2`, `same-sex-marriage/nd-05`,
   `same-sex-marriage/sc-03`, `same-sex-marriage/tx-l2`, `same-sex-marriage/wi-02`,
-  `same-sex-marriage/us-11`, `same-sex-marriage/us-12`.
+  `same-sex-marriage/us-11`, `same-sex-marriage/us-12`,
+  and, from step 17 (sponsors our act list had missed), `same-sex-marriage/fl-03`, `same-sex-marriage/hi-04`,
+  `same-sex-marriage/ma-03`, `same-sex-marriage/md-04`, `same-sex-marriage/ks-03`, `same-sex-marriage/ms-02`,
+  `same-sex-marriage/id-03`, `same-sex-marriage/oh-02`, `same-sex-marriage/sc-04`, `same-sex-marriage/tx-02`,
+  `same-sex-marriage/pa-l2`, `same-sex-marriage/us-13`, `same-sex-marriage/us-14`, `same-sex-marriage/tx-03`,
+  `same-sex-marriage/tx-04`, `same-sex-marriage/ma-04`.
 - **A sponsorship missing from the printed list** (Georgia prints five names "and others", Missouri the lead sponsor
   only) counts only when LegiScan and Open States both list the person on that bill. `desk-check.json` gives each one
   under `found_in_both_collections`, with the reason it is not printed. A name in one collection only is held.

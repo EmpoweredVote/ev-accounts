@@ -1,0 +1,51 @@
+"""pytest for missed_sponsors.py: sponsors our act list had missed stood in line to be explained as "no answer"."""
+import json
+import missed_sponsors as m
+
+HB = dict(politician_id='p1', full_name='Heather Bagnall', level='state', state='MD')
+JG = dict(politician_id='p2', full_name='Johnny Garcia', level='federal', state='TX')
+BY = m.surname_index([HB, JG, dict(politician_id='p3', full_name='Cassandra Garcia Hernandez', level='state', state='TX')])
+
+
+def ids(*a, **k):
+    return [p['politician_id'] for p, _ in m.missed(*a, **k)]
+
+
+def test_a_surname_that_grew_a_second_word_is_found():   # the real fault
+    assert ids('MD-HB-1283-2024', ['Heather Bagnall Tudball'], BY, set()) == ['p1']
+
+
+def test_an_act_on_file_or_an_answer_clears_the_person():
+    assert ids('B', ['Heather Bagnall'], BY, {('p1', 'B')}) == []
+    assert ids('B', ['Heather Bagnall'], BY, {('p1', 'another')}) == ['p1']
+    assert ids('B', ['Heather Bagnall'], BY, set(), {'p1'}) == []
+
+
+def test_another_first_letter_is_another_person_and_a_namesake_stays_a_lead():
+    assert ids('B', ['Ana Garcia'], BY, set()) == []
+    assert ids('B', ['Josey Garcia'], BY, set()) == ['p2'], 'printed for a person to settle, never dropped in silence'
+
+
+def test_one_bill_in_two_spellings():
+    assert m.key('HB0055') == m.key('H55') and m.key('SB55') != m.key('H55') and m.key('HR55') != m.key('H55')
+
+
+def run(t, sponsors, year=2024):
+    (t / 'ds/MD-1/bill').mkdir(parents=True, exist_ok=True)
+    (t / 'ds/MD-1/bill/HB1283.json').write_text(json.dumps({'bill': {'title': 'x', 'session': {'year_start': year, 'year_end': year}, 'history': [], 'sponsors': [{'name': s} for s in sponsors]}}))
+    (t / 'bill-table-md.json').write_text(json.dumps({'bills': {'MD-HB-1283-2024': {'rung': 2}, 'MD-HB-9-2024': {'rung': None}}}))
+    (t / 'acts.tsv').write_text('politician_id\tbill\n')
+    (t / 'roster.tsv').write_text('politician_id\tfull_name\tlevel\tstate\np1\tHeather Bagnall\tstate\tMD\n')
+    return m.main(['--tables', str(t / 'bill-table-??.json'), '--acts', str(t / 'acts.tsv'), '--roster', str(t / 'roster.tsv'), '--ds', str(t / 'ds'), '--out', str(t / 'o.tsv')])
+
+
+def test_exit_codes(tmp_path, capsys):
+    assert run(tmp_path, ['Heather Bagnall Tudball']) == 1 and 'Bagnall' in (tmp_path / 'o.tsv').read_text()
+    assert run(tmp_path, ['Somebody Else']) == 0
+    assert run(tmp_path, ['Heather Bagnall'], year=2019) == 2, 'another session of the same number is not a pass'
+    assert 'NOT READ' in capsys.readouterr().out
+
+
+def test_next_years_bill_of_the_same_number_is_left_out():   # Kentucky HB 130 of 2022 stood in for HB 130 of 2021
+    a, b = ({'session': {'year_start': y, 'year_end': y}, 'history': []} for y in (2021, 2022))
+    assert (m.fit(2021, a), m.fit(2021, b), m.fit(2019, a)) == (2, 1, 0)
