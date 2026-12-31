@@ -145,7 +145,8 @@ const LONG: Record<string, string> = {
 /** Does this text (an address, or a line of evidence) name the bill `<ST>-<KIND>-<NUMBER>-…-<YEAR>`? The year is not compared; Colorado prints it before the number ("HB23-1242"). */
 export function namesBill(text: string, billId: string): boolean {
   // `CO-SB25-003-2025` holds the year in the kind; `PR-P-del-S-693-2022` holds words before it.
-  const m = /^[A-Za-z]+-(?:[A-Za-z]+-)*?([A-Za-z]+)(?:\d{2})?-0*(\d+)-/.exec(billId);
+  // An older id has no hyphen before the number: `UT-HB349-2017`.
+  const m = /^[A-Za-z]+-(?:[A-Za-z]+-)*?([A-Za-z]+)(?:\d{2})?-0*(\d+)-/.exec(billId) ?? /^[A-Za-z]{2}-([A-Za-z]+)0*(\d+)-\d{4}$/.exec(billId);
   if (!m) return false;
   const kind = m[1].toLowerCase();
   // A state may drop or add the B (Ohio "HB 9" is "H. B. No. 9", Massachusetts "HB 5" is "H.5").

@@ -136,5 +136,9 @@ describe('rungProven', () => {
     expect(namesBill('https://leg.colorado.gov/bill_votes/22096#SB25-003', 'CO-SB25-003-2025')).toBe(true);
     expect(namesBill('https://legiscan.com/US/bill/HB12/2023', 'US-HR-12-2023')).toBe(true);
     expect(namesBill('https://leg.example/bills/hb23-1242', 'CO-HB-23-2023')).toBe(false);
+    // An older id has no hyphen before the number (ranked-choice voting, 2026-12-31).
+    expect(namesBill('Official record UT 2017 General Session HB349 (House, 2017-03-03): "Peterson, J." voted Yea.', 'UT-HB349-2017')).toBe(true);
+    expect(namesBill('Official record UT 2017 General Session HB348 (House, 2017-03-03): "Peterson, J." voted Yea.', 'UT-HB349-2017')).toBe(false);
+    expect(namesBill('Official record UT 2017 General Session SB349 (Senate, 2017-03-03): "Hillyard" voted Yea.', 'UT-HB349-2017')).toBe(false);
   });
 });
