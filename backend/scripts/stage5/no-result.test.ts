@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, seatLost, stayers, trackerIds } from './no-result.js';
+import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, seatLost, stayers, trackerIds, waitingPages } from './no-result.js';
 
 const ID = '13d45047-8183-46bd-a04a-5f5420b710cc';
 
@@ -55,5 +55,11 @@ describe('no-result', () => {
     const left = [{ politician_id: 'b', searched: true }, { politician_id: 'a', searched: false }, { politician_id: 'c', searched: false }];
     expect(trackerIds(left, ['a', 'has-a-result-now'])).toEqual(['a', 'b']);
     expect(trackerIds(left, [])).toEqual(['b']);
+  });
+  it('lists every page the reasons name, with all who wait for it (healthcare closed with a list of 1 site and 194 closed pages, 2026-12-31)', () => {
+    const pages = waitingPages([['a', 'G a page would not open: https://x.org/guide?race=(1)'], ['b', 'H no votes searched'],
+      ['c', 'G https://y.org/q-a; also https://x.org/guide?race=(1).']]);
+    expect(pages).toEqual([['https://x.org/guide?race=(1)', ['a', 'c']], ['https://y.org/q-a', ['c']]]);
+    expect(waitingPages([['b', 'court office']])).toEqual([]);
   });
 });

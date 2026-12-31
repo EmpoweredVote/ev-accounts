@@ -1491,6 +1491,8 @@ the first real state still stopped four times):
   `--auto` the topic of the batch's own `research.csv`; by hand, `--topic <key>` when two topics have pending rows. On
   2026-12-23 it still picked rows by batch name, and a library-books run approved a fossil-fuels row held for its blind
   check. After an approval, compare "approved N" with the read-back's count: they must be equal.
+  Within a topic, look first whether the batch folder is there (`setup_batch.py` writes into an existing one without a word) and take a new name:
+  a second `ex37st` overwrote the working files behind an explanation of the day before (healthcare, 2026-12-31).
 - **Read the page behind each group of record seats, not only the names on it.** Six school board seats said the minutes
   tied the vote to no state duty; the minutes said the removal rested on state law, so all six fit no rung
   (`coding.higher-law-duty`). A finding's "census gate: none" is not proof. (education-library-books, 2026-12-23)
@@ -2154,6 +2156,10 @@ From `backend/` of a copy that holds the newest `origin/master`. Each part must 
 - `check-explained.ts --topic <key> --codes <stage5>/codes` exits 0.
 - `no-result.ts --topic <key> --reasons <stage5>/no-result-reasons.tsv --out <tsv>` names nobody without a reason. It reads working
   files, so it runs before part 3.
+- 🔴 **Its line `PAGES NOBODY READ` is the start of the last list of pages to open with a person (section 9).** Add `--pages <tsv>`, ask our own tool for
+  each address once more (`npm run page -- save --urls <tsv>`), rank what stays closed, and offer the whole list. A reason on file explains the gap; it does not
+  close it. Healthcare (2026-12-31) was closed twice, and its last list named one site, because each list was made from that step's own people;
+  274 people still waited for 194 closed pages, among them opinion pieces on health insurance under the person's own name.
 
 **2. Every page is in the store.**
 - List and save the cited pages that have no copy (SOURCE-STORE.md "Web pages": the `link --out` block).
@@ -2168,6 +2174,7 @@ Only when no session uses the topic's folder and no other topic is reading it.
 - `npm run page -- verify`, then `npm run page -- tidy --go`: page originals older than 24 hours go, their texts stay. This needs no yes: each was proven in the store.
 - Write the topic's two lists in `TOPICS` of `research_copies.py`, with its test. LegiScan and Open States files are never stored and never deleted.
 - `python3 scripts/legiscan/research_copies.py save <topic folder>`: packs, stores, reads back.
+- A topic opened again for a step gets this command again when it closes: `save` stores only what is new or changed.
 - Commit the changed `research-copies.tsv` and get the PR merged. Without that list nobody finds the pieces. If you may not merge, leave the PR
   open and stop here: nothing is deleted before the list is on master.
 - `python3 scripts/legiscan/research_copies.py free <topic folder>` prints the plan. Read it, and write its size and what goes in the TRAIL.

@@ -2,7 +2,7 @@
  * no-result: who on TODAY's roster has no result on a topic, and is there a reason on file for each of them? Run it before a
  * topic closes (STAGE5 step 7). check-explained.ts starts from the people WITH a result or a code file, so it cannot see these.
  *
- *   npx tsx --env-file=.env scripts/stage5/no-result.ts --topic <key> [--reasons <tsv>] [--tracker <s3-tracker>/searched/<key>.json] [--out <tsv>]
+ *   npx tsx --env-file=.env scripts/stage5/no-result.ts --topic <key> [--reasons <tsv>] [--tracker <s3-tracker>/searched/<key>.json] [--out <tsv>] [--pages <tsv>]
  *
  * Fossil fuels, 2026-12-27: the notes said "about 470 people have no result"; the tracker page said 913. The 470 was one
  * step's own list. Ten officials who stay in office were on no list; judged, eight got a result and a ninth soon after.
@@ -19,6 +19,8 @@
  *              here. (J.D. Ford, U.S. House, had none on six topics: the roster's gaps file named the row, nobody read it. 2026-12-30)
  * --tracker writes everybody without a result who was searched, for the tracker page ("searched, result not written yet").
  * It keeps the people the file already names who still have no result: older searches are not all in the store.
+ * --pages writes every address that a reason names, with everyone who waits for it: the start of the list of pages to open with a
+ * person (STAGE5 section 9). Healthcare closed twice with a list of one site while the reasons of 274 people named 194 closed pages (2026-12-31).
  * Reads the database and the store. Exit 0: everybody is leaving or has a reason. Exit 1: the others are named. Exit 2: nothing checked.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -85,12 +87,22 @@ export function parseReasons(text: string): Map<string, string> {
   return m;
 }
 
+/** address -> everyone whose reason names it, the address most people wait for first. */
+export function waitingPages(reasons: Iterable<[string, string]>): [string, string[]][] {
+  const m = new Map<string, string[]>();
+  for (const [id, why] of reasons) {
+    const urls = (why.match(/https?:\/\/[^\s"<>]+/g) ?? []).map((u) => u.replace(/[.,;]+$/, ''));
+    for (const url of new Set(urls)) m.set(url, [...(m.get(url) ?? []), id]);
+  }
+  return [...m].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const args = process.argv.slice(2), known = ['--topic', '--reasons', '--tracker', '--out'];
+  const args = process.argv.slice(2), known = ['--topic', '--reasons', '--tracker', '--out', '--pages'];
   const val = (k: string) => { const i = args.indexOf(k); return i < 0 ? undefined : args[i + 1]; };
   const bad = args.filter((a, i) => (i % 2 ? a.startsWith('--') : !known.includes(a)));
   const topic = val('--topic');
-  if (bad.length || args.length % 2 || !topic) { console.error(`no-result.ts --topic <key> [--reasons <tsv>] [--tracker <json>] [--out <tsv>]${bad.length ? `; not understood: ${bad.join(' ')}` : ''}`); process.exit(2); }
+  if (bad.length || args.length % 2 || !topic) { console.error(`no-result.ts --topic <key> [--reasons <tsv>] [--tracker <json>] [--out <tsv>] [--pages <tsv>]${bad.length ? `; not understood: ${bad.join(' ')}` : ''}`); process.exit(2); }
   const { topicId, draftSeasonId } = await import('./batch-db.js');
   const { pool } = await import('../../src/lib/db.js');
   const { loadRoster } = await import('../lib/stage5Roster.js');
@@ -133,6 +145,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(`tracker: ${ids.length} searched without a result (${left.filter((r) => r.searched).length} from the store, the rest already in the file)`);
     writeFileSync(file, JSON.stringify({ _readme: "Officials a finished search batch covered, from the source store. Only these may be called 'searched' on the page; anyone else without a result is 'no result yet'.", asOf: new Date().toISOString().slice(0, 10), ids }));
   }
+  const here = left.filter((r) => r.group === 'reason').map((r) => [r.politician_id, reasons.get(r.politician_id)!] as [string, string]);
+  const pages = waitingPages(here);
+  if (pages.length) console.log(`PAGES NOBODY READ: ${new Set(pages.flatMap(([, ids]) => ids)).size} of these people wait for ${pages.length} addresses. ${val('--pages') ? `Written to ${val('--pages')}` : '--pages <tsv> writes them'}: they belong on the list of pages to open with a person (STAGE5 section 9)`);
+  if (val('--pages')) writeFileSync(val('--pages')!, pages.map(([url, ids]) => `${url}\t${ids.join(' ')}\n`).join(''));
   const open = left.filter((r) => r.group === 'searched' || r.group === 'unsearched');
   for (const r of open.slice(0, 40)) console.log(`  NO REASON  ${r.politician_id}  ${r.full_name} (${r.state ?? 'US'}, ${r.office ?? ''}) ${r.group}`);
   if (open.length > 40) console.log(`  and ${open.length - 40} more: --out <tsv> writes them all`);
