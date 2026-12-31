@@ -111,7 +111,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
              where r.office_id = ot.office_id and e.election_type <> 'primary' and e.election_date <= current_date) after_election,
            exists (select 1 from essentials.office_terms x where x.office_id = ot.office_id and x.politician_id is distinct from ot.politician_id and x.term_start > ot.term_start) successor
       from essentials.office_terms ot
-     where ot.office_id = any($1::uuid[]) and ot.politician_id is not null and ot.term_start <= current_date and (ot.term_end is null or ot.term_end >= current_date)`,
+     where ot.office_id = any($1::uuid[]) and ot.politician_id is not null and (ot.term_start is null or ot.term_start <= current_date) and (ot.term_end is null or ot.term_end >= current_date)`,
     [[...new Set(winners.map((w) => w.office_id).filter(Boolean))]])).rows as Term[];
   await pool.end();
   if (!roster.length || !have.size || !season) { console.error(`${topic}: roster ${roster.length}, results ${have.size}, season ${season}: nothing was checked`); process.exit(2); }
