@@ -85,6 +85,8 @@ export const LEGACY_BROWSER_UA =
  * scripts, snapshot-sources.ts / pdf-snapshot.ts) can reuse the exact same timeout rather than
  * re-guessing a value; this module's own tiers are unaffected. */
 export const HTTP_TIMEOUT_MS = 12_000;
+/** A PDF of a council packet can be 20 MB: it gets more time than a web page. */
+export const httpTimeoutFor = (url: string): number => (/\.pdf$/i.test(new URL(url).pathname) ? 45_000 : HTTP_TIMEOUT_MS);
 const ROBOTS_TIMEOUT_MS = 8_000;
 /** How long a parsed robots.txt is trusted before we re-fetch it. */
 const ROBOTS_TTL_MS = 30 * 60 * 1000; // 30 minutes
@@ -453,7 +455,7 @@ async function refuseBarredLanding(res: Response, url: string, barsClaude: (url:
 export async function fetchViaHttp(url: string, barsClaude: (url: string) => Promise<boolean> = async () => false): Promise<string> {
   const res = await liveFetch(url, {
     redirect: 'follow',
-    signal: AbortSignal.timeout(HTTP_TIMEOUT_MS),
+    signal: AbortSignal.timeout(httpTimeoutFor(url)),
     headers: {
       'user-agent': EMPOWERED_VOTE_UA,
       accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',

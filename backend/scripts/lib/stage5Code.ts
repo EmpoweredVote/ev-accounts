@@ -68,7 +68,7 @@ export const signedLetter = (f: Finding): boolean => f.kind === 'record' && f.ac
  * alone (ruling local.lr1, which narrows stage5.local-records-own-words). Add a topic only when its local row in
  * inform.compass_topic_roles has evidence_basis `record`.
  */
-export const LOCAL_LEVER_TOPICS: ReadonlySet<string> = new Set(['fossil-fuels']);
+export const LOCAL_LEVER_TOPICS: ReadonlySet<string> = new Set(['fossil-fuels', 'campaign-finance']);
 /** The body's own numbered ordinance, voted Yes. A resolution that states a position never passes (local.lr5). */
 export const ownOrdinance = (f: Finding): boolean =>
   f.kind === 'record' && f.local_record === true && f.act === 'yea' && /\bordinance no\. ?\S*\d/i.test(f.motion ?? '') && !/\bresolution\b/i.test(f.motion ?? '');
