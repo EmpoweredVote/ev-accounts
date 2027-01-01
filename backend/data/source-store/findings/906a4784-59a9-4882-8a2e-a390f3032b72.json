@@ -442,6 +442,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3ac157567d905b250f55f2366e960a30b0549d35d441b49c36890435c471d4e6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3045/",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3045-2025",
+      "act": "nay",
+      "motion": "Third Reading Repassed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MN Senate, Third Reading Repassed, 2025-05-19: nay (tally 36–31).",
+      "subjects": [
+        "to pay for state agencies and change many state rules; one part changes when some candidates must report their campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -487,6 +487,31 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7fca49b272979fc0198f3cdccbbe2815b005c052d6703b63ce1f1b848772c3a1",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1538",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1538-2024",
+      "act": "yea",
+      "motion": "Senate concurred in House amendments and repassed bill.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR Senate, Senate concurred in House amendments and repassed bill., 2024-03-06: yea (tally 22–7).",
+      "subjects": [
+        "to change many election rules; one part raises the amount of money at which a small campaign must start to report, from $750 to $1,500 a yea"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

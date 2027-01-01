@@ -1443,6 +1443,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5e80048467e61ed1d84ea94f54ff26d7a7d1735ab6e216b60841540db3587fe6",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H388",
+      "date": "2023-08-16",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-388-2023",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "NC House, Second Reading, 2023-08-16: yea (tally 93–26).",
+      "subjects": [
+        "to raise the amount that a campaign may take or spend in cash from $50 to $100"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1038,6 +1038,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f5c7bcbe20262d68bced8f84e9fb72a8f07209afc0d52db1d7dbfedb575feca5",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=121&summary=B",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 1 (2015): 2015 Ethics Reform Act",
+      "subjects": [
+        "to change many ethics rules for officials and lobbyists; some parts are about campaign bank accounts and about gifts to candidates and commi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

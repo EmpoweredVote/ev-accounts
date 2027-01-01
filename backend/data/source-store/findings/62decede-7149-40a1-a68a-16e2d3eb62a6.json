@@ -507,6 +507,31 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4461d5d0401e451bd235cf4199094ed34e9a1ff91387f57a168dafb4aa49c56a",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4018",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4018-2026",
+      "act": "nay",
+      "motion": "House Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR House, House Third Reading, 2026-03-05: nay (tally 39–19).",
+      "subjects": [
+        "to change many parts of the state's campaign money law, such as its start dates and the rules on gifts other than money; one part lets compa"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

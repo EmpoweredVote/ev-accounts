@@ -972,6 +972,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "39aa0fc8ed1824a8c68b4ffaa52edb07ebd21d09e46ffeeef03521aca7ae362b",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1643/details",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1643-2025",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "IN House, House - Third reading, 2025-02-06: yea (tally 61–27).",
+      "subjects": [
+        "to change the rules on reporting campaign money; one part makes every political action committee file its reports by computer"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

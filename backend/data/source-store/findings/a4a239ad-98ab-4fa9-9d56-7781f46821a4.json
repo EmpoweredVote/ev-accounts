@@ -269,6 +269,28 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "88287025a123e12bacfdff8b84c9da48f3029d36a4760c723899c144668554ab",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4234",
+      "date": "2023-12-31",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4234-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed HB 4234 (2023) as governor on 2023-12-31: Campaign finance: other; automatic payroll deductions for PAC contributions; allow. Amends secs. 4, 6, 11, 54, 55 & 57 of 1976 PA 388 (MCL 169.204 et seq.).",
+      "subjects": [
+        "to let workers give to a political fund of their union or employer straight from their pay, including public workers"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

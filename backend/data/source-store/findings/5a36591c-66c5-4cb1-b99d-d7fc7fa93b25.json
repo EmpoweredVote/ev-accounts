@@ -1004,6 +1004,28 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f2d10631dbe756fac1a41eaa91101b2b99592995d84fb5b14f834ea10908536a",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1885&Year=2023&Initiative=false",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1885-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1885 (2023): Strengthening campaign finance disclosure by prohibiting campaign contributions and expenditures by foreign-influenced corporations.",
+      "subjects": [
+        "to ban companies with some foreign owners from giving or spending money on elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

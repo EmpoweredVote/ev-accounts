@@ -633,6 +633,28 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c16eeac08de7546d0897cfcb8cdb79c1132bf609c82674427f4b42d774a42642",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=330",
+      "date": "2025-07-09",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-152-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed SB 152 (2025) as governor on 2025-07-09: Creates new provisions relating to foreign spending in state ballot measure elections",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

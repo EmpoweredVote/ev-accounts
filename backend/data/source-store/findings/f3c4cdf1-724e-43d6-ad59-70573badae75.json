@@ -2300,6 +2300,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "87bedb6acdb6e794c9f09b6435c73818e63fb40ec0db53349d87277cf5c4c5da",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0258.html",
+      "date": "2022-02-16",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-258-2022",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "UT House, House passed 3rd reading, 2022-02-16: nay (tally 62–3).",
+      "subjects": [
+        "to punish political committees, and people who form one, that do not register with the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

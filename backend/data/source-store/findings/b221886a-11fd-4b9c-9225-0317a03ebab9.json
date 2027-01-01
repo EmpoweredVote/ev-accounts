@@ -751,6 +751,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "91fd0d22f702f5bb4e0c820b6250179e94323b9915f2c50bbb57b4cb06dbaf1f",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb497",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-497-2025",
+      "act": "yea",
+      "motion": "House Floor: PN0486, FINAL PASSAGE",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "PA House, House Floor: PN0486, FINAL PASSAGE, 2026-06-09: yea (tally 146–56).",
+      "subjects": [
+        "to ban companies with some foreign owners from giving or spending money on elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

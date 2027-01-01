@@ -1083,6 +1083,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "055cc9cd84995bcc11ee24a195aebd04d7b1dd5ad3c9fbcb412dc3c01cdb47d6",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2021/hb1300",
+      "date": "2021-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1300-2021",
+      "act": "yea",
+      "motion": "House Floor: HB 1300 PN 1869, FP",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "PA House, House Floor: HB 1300 PN 1869, FP, 2021-06-22: yea (tally 110–91).",
+      "subjects": [
+        "to change many election rules; one part stops county election offices from taking private gifts to run elections, unless the state hands out"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -229,6 +229,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1748ce449e2db0c44cabb252aa08125c744cd03c48217115ef586f356faca7c1",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2010&GA=112",
+      "date": "2022-03-18",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2010-2021",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed SB 2010 (2022) as governor on 2022-03-18: Judges and Chancellors - As enacted, authorizes a judicial candidate to personally solicit and accept campaign contributions. - Amends TCA Title 2 and Title 17.",
+      "subjects": [
+        "to let people who run for judge ask for and accept campaign gifts themselves"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

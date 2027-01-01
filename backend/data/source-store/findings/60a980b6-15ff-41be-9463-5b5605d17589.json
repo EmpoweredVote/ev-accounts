@@ -1617,6 +1617,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8906f6219adbc9cfbfd3fbb0feff85a5a9a63b0ba753a115710b35db490f11a2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2050&year=2026",
+      "date": "2026-05-06",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-2050-2026",
+      "act": "yea",
+      "motion": "Passed Final Reading as amended in CD 1.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "HI House, Passed Final Reading as amended in CD 1., 2026-05-06: yea (tally 43–8).",
+      "subjects": [
+        "to give more public money to candidates who agree to limit their spending, and to raise those spending limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

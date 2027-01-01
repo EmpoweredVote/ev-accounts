@@ -982,6 +982,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1c3e6025e12238ba099a0bd457f667d5d261b6f9c34727c9e8b7e76363a9cd19",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1251/",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1251-2024",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed S 1251 (2024) as governor on 2024-04-03: ELECTIONS – Amends existing law to remove entities registered with the federal election commission from the definition of  a “political committee.”",
+      "subjects": [
+        "to stop counting groups registered with the Federal Election Commission as political committees under state law"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -372,6 +372,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2eb69c79a1b9ec16a9cc5a10ae0c8c8a801297857741d0efab593a880c1e8d6a",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H4087",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "MA-H-4087-2019",
+      "act": "yea",
+      "motion": "House On Engrossment Yea and Nay No. 107",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MA House, House On Engrossment Yea and Nay No. 107, 2019-09-25: yea (tally 121–35).",
+      "subjects": [
+        "to change how and when candidates and political committees report the gifts they get and the money they spend"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

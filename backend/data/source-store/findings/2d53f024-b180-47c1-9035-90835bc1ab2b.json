@@ -2614,6 +2614,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c5975df2e8c94bfeecde5aa4da015f1f29806379ea937587db60c1529739bd42",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SB0092.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "UT-SB-92-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 92 (2021): S.B. 92 Elections Amendments",
+      "subjects": [
+        "to change what campaigns must put in their reports on gifts and spending"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

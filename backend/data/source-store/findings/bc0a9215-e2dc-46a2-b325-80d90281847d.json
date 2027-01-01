@@ -876,6 +876,31 @@
         "fetched_at": "2026-12-31T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "022623ab409b776c1ee49a6a12716a3a02f8bfc12e13f3d968051e2e6e6f1457",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=458",
+      "date": "2017-05-25",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-4-2017",
+      "act": "yea",
+      "motion": "Assembly Final Passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "NV House, Assembly Final Passage, 2017-05-25: yea (tally 26–14).",
+      "subjects": [
+        "that asks Congress for a constitutional amendment to undo court decisions on election spending by companies and to allow rules on that spend"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

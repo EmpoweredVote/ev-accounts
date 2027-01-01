@@ -3339,6 +3339,31 @@
         "fetched_at": "2026-12-31T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "42b60749245d952897b422391647e05b4bac762ecca20d389d207df1430446f7",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB42",
+      "date": "2025-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-42-2025",
+      "act": "yea",
+      "motion": "SB 42 Umberg Senate Third Reading By Lee",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, SB 42 Umberg Senate Third Reading By Lee, 2025-09-13: yea (tally 59–20).",
+      "subjects": [
+        "to let public money be given to candidates who accept spending limits, if voters agree"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

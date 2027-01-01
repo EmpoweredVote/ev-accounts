@@ -589,6 +589,28 @@
         "fetched_at": "2026-12-31T14:45:39Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "37289e82c9496d3ab3eb95b685e6ad1f2991b9dd6e1468dd25611744bb4f08da",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=330",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-152-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 152 (2025): Creates new provisions relating to foreign spending in state ballot measure elections",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

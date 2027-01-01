@@ -413,6 +413,31 @@
         "fetched_at": "2026-12-31T04:35:31Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b66f8234ac97cddc0a6bf8ea9677305e6e402f49d6ce92b5ecfa02072a0326a2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3045/",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3045-2025",
+      "act": "yea",
+      "motion": "S.F. NO. 3045",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MN House, S.F. NO. 3045, 2025-05-19: yea (tally 116–18).",
+      "subjects": [
+        "to pay for state agencies and change many state rules; one part changes when some candidates must report their campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

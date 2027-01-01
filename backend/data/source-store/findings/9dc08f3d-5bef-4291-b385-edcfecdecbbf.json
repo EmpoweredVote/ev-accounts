@@ -2868,6 +2868,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9dfc60f7f180aa3fa970f6cb29449d589216325976c172859f71cf11c8180d6e",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SB0092.html",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-92-2021",
+      "act": "nay",
+      "motion": "House failed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "UT House, House failed, 2021-02-24: nay (tally 33–37).",
+      "subjects": [
+        "to change what campaigns must put in their reports on gifts and spending"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

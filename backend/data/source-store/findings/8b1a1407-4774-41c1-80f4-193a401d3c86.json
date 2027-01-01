@@ -820,6 +820,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c539b417d5b82d231ff9bcf1fab6480c60255a6f9400a7b3021ad9d5a3f29c51",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB18",
+      "date": "2025-09-17",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-18-S2-2025",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed HB 18 (2025) as governor on 2025-09-17: Relating to a restriction on the acceptance of political contributions and the making of certain political expenditures by a member of the legislature and certa",
+      "subjects": [
+        "to limit the political gifts that lawmakers may take from one person while they stay away from the legislature to block its work, and to kee"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

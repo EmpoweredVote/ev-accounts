@@ -771,6 +771,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "84cb6106bb8fd2cc08b6dfc3349882e531bf17a67b3f0e30e65d4354219d7dbe",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H788",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-788-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 788 (2025): Fix Our Democracy",
+      "subjects": [
+        "to change many election and ethics rules, such as how districts are drawn; some parts make groups name who first gave large gifts and give p"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1009,6 +1009,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6029d8a4163e25404b79b4aeb6a1351cffea0e007dbe69f6ad54a2ecd35cbebc",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/921",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-921-2022",
+      "act": "nay",
+      "motion": "House Passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "FL House, House Passage, 2022-03-10: nay (tally 80–40).",
+      "subjects": [
+        "to change rules on campaign money: people in Florida could give more than $3,000 to groups for or against changes to the state constitution "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

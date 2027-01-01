@@ -565,6 +565,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8b1b86fdbb33ab469b2b428e1e918d64d6f0d9092fa9eb0aeb7c9165a121b29c",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135-s1/hb1",
+      "date": "2024-05-30",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-1-2024",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OH House, House Pass, 2024-05-30: yea (tally 64–31).",
+      "subjects": [
+        "to ban foreign money in campaigns for candidates and ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -586,6 +586,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "95648426c161a48482f3cb598e0d101054e48f947df45611dbccf28cb886f8fe",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1611/",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1611-2025",
+      "act": "yea",
+      "motion": "Emergency Final Action - Adopted by required 2/3 majority",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS House, Emergency Final Action - Adopted by required 2/3 majority, 2025-03-19: yea (tally 84–40).",
+      "subjects": [
+        "that would ask voters to let the public elect the justices of the state supreme court; one part would end a rule that keeps justices from gi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
