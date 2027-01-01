@@ -4,7 +4,9 @@
  * Everyone in scope, one row per person: sitting officials at the levels the topic is asked at
  * (`inform.compass_topic_roles`), plus active candidates in upcoming races at those levels, plus the winners of
  * the last general election who do not sit yet: after election day they are no longer live candidates, and until they
- * take office they hold no seat, so both lists missed them (333 people on border-security, 2026-12-27). A person who
+ * take office they hold no seat, so both lists missed them (333 people on border-security, 2026-12-27). Also everyone whose
+ * term on file starts within TERM_AHEAD_DAYS: many offices have no race on file, or were filled by appointment. Without them
+ * 416 people had no result on any finished topic the moment their terms began (2027-01-01). A person who
  * holds two offices, or who sits and also runs, is ONE row (office_current_holder is politician-rooted
  * here and fans out, so the highest-level office is chosen in code). Nothing is dropped silently: an
  * active candidate with no politician record, an office whose level is unknown, and a level the topic is
@@ -18,6 +20,9 @@
  * Read-only.
  */
 import { levelForDistrict, type Level, rolesForSeason, type TopicRoleRow } from '../../src/lib/topicApplicability.js';
+
+/** How far ahead a term on file counts. January oaths run until late in the month, and research takes weeks. */
+export const TERM_AHEAD_DAYS = 45;
 
 type Query = (sql: string, params?: unknown[]) => Promise<{ rows: any[] }>;
 
@@ -110,6 +115,17 @@ export async function loadRoster(
         AND e.election_date < $1::date AND e.election_date >= $1::date - 120`,
     [asOf],
   );
+  const starting = await q(
+    `-- stage5:starting
+     SELECT ot.politician_id::text AS politician_id, p.full_name, ot.term_start::text AS term_start, ${officeCols}
+       FROM essentials.office_terms ot
+       JOIN essentials.politicians p ON p.id = ot.politician_id
+       JOIN essentials.offices o ON o.id = ot.office_id
+       ${officeJoins}
+      WHERE p.is_active AND ot.term_start > $1::date AND ot.term_start <= $1::date + $2::int -- @term-start-ok: only terms still to begin; undated terms are already in the sitting query
+      ORDER BY ot.term_start, ot.politician_id`,
+    [asOf, TERM_AHEAD_DAYS],
+  );
   const upcoming = await q(
     `-- stage5:upcoming
      SELECT r.office_id::text AS office_id,
@@ -179,6 +195,19 @@ export async function loadRoster(
     const level = place(r.politician_id, r.full_name, r);
     if (!level) continue;
     won.set(r.politician_id, new Set([r.race_id]));
+    byPerson.set(r.politician_id, {
+      politician_id: r.politician_id, full_name: r.full_name, office_id: r.office_id, level, state: r.state || null,
+      scope: 'candidate', leaving: 'no', race_ids: [], office: titleOf(r), _rank: LEVEL_RANK[level],
+    });
+  }
+
+  const early = new Set<string>();
+  for (const r of starting.rows) {
+    const old = byPerson.get(r.politician_id);
+    if (old && !early.has(r.politician_id)) continue;
+    const level = place(r.politician_id, r.full_name, r);
+    if (!level || (old && old._rank >= LEVEL_RANK[level])) continue;
+    early.add(r.politician_id);
     byPerson.set(r.politician_id, {
       politician_id: r.politician_id, full_name: r.full_name, office_id: r.office_id, level, state: r.state || null,
       scope: 'candidate', leaving: 'no', race_ids: [], office: titleOf(r), _rank: LEVEL_RANK[level],

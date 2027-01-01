@@ -1491,6 +1491,8 @@ season opens: `npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --pla
 It checks the topics at stage 7 of the tracker and names the others as `NOT CHECKED`. A closed topic on that line has a wrong stage: correct it and run again.
 Two officials seated on 2026-12-28 had no result on six and seven finished topics. Search a missing person on every topic
 that names them in one run: `.planning/todos/late-additions-NEXT.md` holds the steps.
+The roster counts a term on file from 45 days before it starts. Before 2027-01-01 it waited for the day itself: on that day 416 people, most
+of them county officials with no race on file, had no result on any finished topic. New terms are loaded before January, so run the check then.
 
 It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
 file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
