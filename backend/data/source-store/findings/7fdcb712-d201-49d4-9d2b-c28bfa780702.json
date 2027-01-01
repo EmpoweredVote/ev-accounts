@@ -1020,6 +1020,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "28620b30880cc942ff9c672c49b20974a8ca13dfe4f2393dbb6aaa63ee4b1577",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb741",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-741-2023",
+      "act": "yea",
+      "motion": "Senate PASSAGE",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "WI Senate, Senate PASSAGE, 2024-02-20: yea (tally 32–0).",
+      "subjects": [
+        "to change many rules on campaign committees and their reports, lobbying and open records"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

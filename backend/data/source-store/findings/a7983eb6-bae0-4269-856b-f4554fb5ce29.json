@@ -955,6 +955,31 @@
       }
     },
     {
+      "id": "cfe3668088f2743fe1432e13de88ebc3da02187bc2c905d93c02b3a51975ab0f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8314",
+      "date": "2024-09-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8314-2024",
+      "act": "yea",
+      "motion": "On motion to suspend the rules and pass, as amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On motion to suspend the rules and pass, as amended, 2024-09-17: yea (tally 218-181).",
+      "subjects": [
+        "to punish tax-exempt groups that take gifts from foreign donors and then give money to political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "c49780b6d1de12d9c71bdfb2a230383a7b06db59ddd5dc4db97334a18dd61e01",
       "kind": "record",
       "url": "https://clerk.house.gov/evs/2025/roll190.xml",

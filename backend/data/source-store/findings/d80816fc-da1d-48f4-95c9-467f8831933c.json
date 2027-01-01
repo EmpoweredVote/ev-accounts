@@ -1401,6 +1401,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a09fa2213a79a37af2e4cf3f0270b5e079ded522d9a373561ff75cbd633fefa6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1612?ys=2026RS",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1612-2026",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MD House, On Third Reading, 2026-03-10: yea (tally 130–2).",
+      "subjects": [
+        "to end a ban on campaign gifts from people who own or apply for casinos, and to order a study about sports betting"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

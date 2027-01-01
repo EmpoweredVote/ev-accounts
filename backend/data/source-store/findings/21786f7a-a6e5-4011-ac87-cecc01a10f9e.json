@@ -1783,6 +1783,31 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d9a93630729e1af803a1a40d104c9588109f0002e20a6b5e44d69fd6aadfff98",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0321.html",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-321-2026",
+      "act": "yea",
+      "motion": "Senate/ passed 3rd reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "UT Senate, Senate/ passed 3rd reading, 2026-03-03: yea (tally 26–0).",
+      "subjects": [
+        "to make candidates for city and town office file a money report every year until they close their campaign account"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

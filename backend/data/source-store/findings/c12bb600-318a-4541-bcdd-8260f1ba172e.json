@@ -962,6 +962,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e09f8ced5aa8217c65e792d99c732ab49d07c579547a93f0576a0c5bab1f5c63",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1503?ys=2024RS&search=True",
+      "date": "2024-03-09",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1503-2024",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MD House, On Third Reading, 2024-03-09: yea (tally 136–0).",
+      "subjects": [
+        "to stop the state treasurer from raising campaign money while lawmakers hold their yearly session"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

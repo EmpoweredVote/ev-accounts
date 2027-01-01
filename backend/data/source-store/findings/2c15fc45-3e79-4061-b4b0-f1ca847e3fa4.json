@@ -549,6 +549,31 @@
         "fetched_at": "2026-12-29T18:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "127151029fcbb1528e3129c5b43465b195fe667747b84524167ac96215087942",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1",
+      "date": "2019-03-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2019",
+      "act": "nay",
+      "motion": "On agreeing to the Raskin amendment (H.Amdt. 56)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On agreeing to the Raskin amendment (H.Amdt. 56), 2019-03-07: nay (tally 219-215). The official purpose of the amendment: \"to prevent corporate expenditures for campaign purposes unless the corporation has established a process for determining the political will of its shareholders.\"",
+      "subjects": [
+        "to change many rules on voting, campaign money and ethics; one part would give House candidates who join a voluntary program six dollars for"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1448,6 +1448,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5f36e07135aa9428b59bf3f98827e88c1e126d41ef0f523550e1dc130d4b73d2",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4260&session=123&summary=B",
+      "date": "2019-03-28",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4260-2019",
+      "act": "yea",
+      "motion": "House Passage of Bill",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "SC House, House Passage of Bill, 2019-03-28: yea (tally 105–1).",
+      "subjects": [
+        "to change how the state oversees utility companies; one part keeps people off a review committee if they gave to the campaign of the lawmake"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

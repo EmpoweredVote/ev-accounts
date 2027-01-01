@@ -1210,6 +1210,31 @@
       }
     },
     {
+      "id": "a54da2cd8919174aa0896fb2489f8ce9ea5bef5209dddeb0077dd6ad6f4683a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7006",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7006-2026",
+      "act": "yea",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On passage, 2026-01-14: yea (tally 341-79).",
+      "subjects": [
+        "to pay for the Treasury, the State Department and other agencies for a year; one part stops agencies from making companies that bid for fede"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "fcc2002a65fe7b9e9d1a63a7ec510937bd5b7ed9e128b46df08a4d478f5a1df7",
       "kind": "own-words",
       "url": "https://akvoter.com/wp-content/uploads/2024/08/US-House-Survey-Responses-with-Comments.pdf",
