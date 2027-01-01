@@ -1,6 +1,27 @@
 {
   "politician_id": "07d5b626-484b-4e14-bc9e-f52f72ef7724",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e2f7df19467ddeba7e19f042f02e44995d8de0ac27b759de0479cca24db3efc3",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/96832/race/31115/election/1460",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Children have the right to be protected from sexual grooming including drag shows, explicit materials in schools and libraries, and other public venues. Agree Protecting children from harmful, sexually explicit material is an important responsibility shared by parents, educators, and communities. Age-appropriate guidelines in public spaces, schools, and libraries help ensure that young people are exposed to media and events that match their developmental readiness.",
+      "note": "Answer to a voter guide questionnaire for candidates (iVoterGuide). First the question or statement, then the person's own answer, then any comment the person wrote. The words of the question or statement are the guide's.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 37, page opened with Chris Andrews",
+        "fetched_at": "2027-01-01T12:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

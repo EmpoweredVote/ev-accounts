@@ -2078,6 +2078,9 @@ cannot confirm (`below-threshold`), in this order:
      `&#x27;` for an apostrophe (O'Brien looked like somebody else), and a surname alone matches anybody (one Hunter Smith page was
      listed for five people). The reverse trap: a guide page for a whole race ("House District 24") names nobody in its title and is
      still that person's questionnaire. Match it by race, or its people are filed as "nothing found" beside an unread page.
+   - 🔴 **Read an opened questionnaire whole, and match its name against all our people.** The answer can stand in the comment under
+     another statement. The page can belong to an official it was not listed for, also one who already stands as "nothing found"
+     (library books, step 37: four answers that a search of single lines had missed).
    - 🔴 **A guide page with an answer has sister pages for the other races. Look them up at once, against the roster.** The guide asked
      every candidate the same question. On 2020-election (2026-12-26) three guides had 12 sister pages with the answers of 8 more people:
      6 of them stood as "nothing found" and 2 as explained. Start from the guide's own index page or its address pattern, open the pages
