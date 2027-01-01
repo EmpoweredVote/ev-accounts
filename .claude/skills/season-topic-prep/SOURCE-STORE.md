@@ -205,6 +205,7 @@ a voter guide questionnaire asks about ten topics at once.
   which bars us (the same kind of address and number; not proved page by page). Healthcare, 2026-12-31: 205 such addresses had counted as read, and a person whose own page
   spoke about the topic stood as "nothing found". `find` now lists them under `NEVER READ`. Put them on the list of pages to open with a
   person, and check whose page it is: Vote Smart titles name no speaker, and three of the pages opened that day were another person's.
+  Then follow the `Source:` link at the end of the statement: that page is what we read and cite, never Vote Smart's copy (STAGE5.md, "A Vote Smart page is a pointer").
 - **A site that never answers is left alone after 5 requests in a row** (`NOT OPENED ... not readable: the site gave no answer`). Before
   2026-12-29 one site that let every request hang for 60 seconds held up the pages of all other sites in the same run. Where only
   one part of a site (`/directory/...`) leads to a dead server, only that part is left alone. Such a page is
