@@ -2034,6 +2034,10 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **A site whose security check comes back after it was passed goes to the person's own browser at once.** Do not try it again in our
      window, and do not open its other pages there. Put its addresses on a separate list for the person's normal browser. (healthcare, 2026-12-31:
      four sites sent the check round and round; the other sites did not have to wait for them.)
+     `scripts/stage5/save-from-own-browser.sh <out dir> <url>` does one such page in the person's own Vivaldi (macOS): it opens the address, saves
+     it with the browser's own save command and closes only that tab. Only with the person present and their yes for those pages, one page at a
+     time; exit 3 is a human check or a block: stop there. It also serves archive.org copies of sites that no longer exist, which our tool
+     refuses because there is no robots file left to read.
    - 🔴 **One page of a site, then look, then the next. Never queue addresses.** `page_window.cjs open` puts a human check, a block page or a
      short error page in `<out>/refused/`, leaves it out of the manifest and ends with code 3: a script that opens a list must end there. On
      2026-12-31 three requests had gone to vpap.org before anybody saw its check. The runner answers it in the window; then open the same
