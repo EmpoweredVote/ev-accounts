@@ -221,6 +221,10 @@ built. On same-sex-marriage (2026-12-31) 42 people had sponsored a bill that pla
 is final and again before the explanations. It reads files on disk and names the bills it could not read.
 Add `--twins <file>`: it lists bills nobody sorted that carry the title of a bill that places people. On the same topic six such
 bills placed 12 people who stood as "nothing found", "fits no answer" or without a result. Sort each twin from its own text first.
+A lawmaker who joins a bill after it was filed can stand only in the bill's history ("Representative … added as a coauthor",
+Wisconsin and Indiana), not in its sponsor list. The tool reads those lines too, and leaves out a name taken off again.
+Before a vote counts as an act, read which text it was on and what the motion was. On school library books (step 32) one vote was
+on a version without the library rule, and another was only to postpone the bill: neither is an act.
 A member page on malegislature.gov does not show the bills the member co-signed: a saved page without them proves nothing.
 
 Members with no politician id land in `stage5/prefill/unmatched.json`. Match them with `npm run census:identity`

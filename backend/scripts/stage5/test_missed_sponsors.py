@@ -30,9 +30,9 @@ def test_one_bill_in_two_spellings():
     assert m.key('HB0055') == m.key('H55') and m.key('SB55') != m.key('H55') and m.key('HR55') != m.key('H55')
 
 
-def run(t, sponsors, year=2024):
+def run(t, sponsors, year=2024, history=()):
     (t / 'ds/MD-900001/MD/s/bill').mkdir(parents=True, exist_ok=True)
-    (t / 'ds/MD-900001/MD/s/bill/HB1283.json').write_text(json.dumps({'bill': {'title': 'x', 'session': {'year_start': year, 'year_end': year}, 'history': [], 'sponsors': [{'name': s} for s in sponsors]}}))
+    (t / 'ds/MD-900001/MD/s/bill/HB1283.json').write_text(json.dumps({'bill': {'title': 'x', 'session': {'year_start': year, 'year_end': year}, 'history': list(history), 'sponsors': [{'name': s} for s in sponsors]}}))
     (t / 'bill-table-md.json').write_text(json.dumps({'bills': {'MD-HB-1283-2024': {'rung': 2}, 'MD-HB-9-2024': {'rung': None}}}))
     (t / 'acts.tsv').write_text('politician_id\tbill\n')
     (t / 'roster.tsv').write_text('politician_id\tfull_name\tlevel\tstate\np1\tHeather Bagnall\tstate\tMD\n')
@@ -75,3 +75,18 @@ def test_a_bill_of_the_same_title_that_nobody_sorted_is_a_lead(tmp_path, capsys)
 def test_another_title_or_a_sorted_bill_is_no_twin(tmp_path):
     assert twin_run(tmp_path, 'An Act about something else entirely, at length') == 0
     assert twin_run(tmp_path, LONG, {'MD-SB-947-2024': {'rung': None}}) == 0, 'already read and sorted as placing nobody'
+
+
+def hist(*lines):
+    return [{'date': f'2023-11-{i + 1:02d}', 'action': a} for i, a in enumerate(lines)]
+
+
+def test_a_name_added_after_filing_stands_only_in_the_bill_history(tmp_path):   # Wisconsin AB 657 of 2023 (school library books step 32)
+    assert m.added(hist('Introduced by Representatives Clancy and Hong', 'Representative Billings added as a coauthor')) == ['Billings']
+    assert m.added(hist('Representatives Moed, Candelaria Reardon and Smith, V. added as coauthors', 'Senators R. Young and Brown, C. added as cosponsors.')) == ['Moed', 'Reardon', 'V. Smith', 'R. Young', 'C. Brown']
+    assert m.added(hist('Senator Lassa added as a coauthor', 'Senator Lassa withdrawn as a coauthor')) == [], 'a name taken off again is no sponsor'
+    assert m.added(hist('Representative Brown, T. added as coauthor', 'Representative Brown, T. removed as coauthor', 'Representative Brown, T. added as coauthor')) == ['T. Brown']
+    assert m.added(hist('Representatives Miller D, Baird J and T. Brown added as coauthors')) == ['D. Miller', 'J. Baird', 'T. Brown'], 'a lone letter is never a surname'
+    assert m.added(hist('Amendment 1 added', 'Read first time and referred')) == [] == m.added([])
+    assert run(tmp_path, ['Somebody Else'], history=hist('Representative Bagnall added as a cosponsor')) == 1
+    assert 'Bagnall' in (tmp_path / 'o.tsv').read_text()

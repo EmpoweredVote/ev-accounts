@@ -1362,6 +1362,50 @@
         "fetched_at": "2026-12-31T00:39:52Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f5d9cca697ac11ba14f449fb939439904ece34b016b0292f2fbbe40f3afc1e59",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab657",
+      "date": "2023-11-29",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-657-2023",
+      "act": "sponsor",
+      "motion": "Representative Billings added as a coauthor",
+      "note": "Billings was added to the bill after it was filed (the bill's history, 2023-11-29: \"Representative Billings added as a coauthor\"). The legislature's page of this member for 2023 lists the bill under \"Co-authored Proposals\" (docs.legis.wisconsin.gov/2023/legislators/assembly/2448).",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "42a943d9df4e3503795f434f39fd4f58ed243e3a0278d46ce063efe1731585d1",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb615",
+      "date": "2023-11-29",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-615-2023",
+      "act": "sponsor",
+      "motion": "Representative Billings added as a cosponsor",
+      "note": "Billings was added to the bill after it was filed (the bill's history, 2023-11-29: \"Representative Billings added as a cosponsor\"). The legislature's page of this member for 2023 lists the bill under \"Cosponsored Proposals\" (docs.legis.wisconsin.gov/2023/legislators/assembly/2448).",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -728,6 +728,31 @@
         "fetched_at": "2026-12-31T23:40:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5f5d21636550252ccfa2fbbb6367054f6345d4f2253440212a75f9389cf7436b",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025-04-14",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "nay",
+      "motion": "Third Reading Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CO House, Third Reading Bill, 2025-04-14: nay (tally 42–22); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
