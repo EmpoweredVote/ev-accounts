@@ -1,6 +1,27 @@
 {
   "politician_id": "93d73d6a-d22b-4fa2-9dd5-a39f023bfd17",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ac4b2606e98435443eef255003e25310fd08b5dee8424e874dae605fece95b9b",
+      "kind": "own-words",
+      "url": "https://www.madvoters.org/candidateelectedoffice/211",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I oppose the use of taxpayer dollars for private school vouchers. Public money should fund public schools.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 43",
+        "fetched_at": "2027-01-01T05:20:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
