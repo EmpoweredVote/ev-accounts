@@ -1,6 +1,31 @@
 {
   "politician_id": "c4844e6a-8463-4611-86c5-fc3b418e8307",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7dc92a6c0e2ddd0af5c8ab45a75775a36dcf1c9e76dbeb9257ab1578d4f73a19",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/ld-16-house-candidate-julia-romero-gusse-wants-to-fight-for-strong-schools-safe-communities-and-leaders-who-put-people-over-politics/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We can’t afford to go another year with this abuse of these vouchers.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0245b14c4aa7c18e9ffb3f8bc7821823bb123f0e6fe976b378ce8762537d116a",
+          "sha256": "0245b14c4aa7c18e9ffb3f8bc7821823bb123f0e6fe976b378ce8762537d116a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

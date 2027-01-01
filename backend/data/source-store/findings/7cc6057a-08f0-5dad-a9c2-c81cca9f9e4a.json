@@ -140,7 +140,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/30fa2f3409ea82703727b1f9af2d4a0f17e65cf0858a5e587ee808b5a90687be",
+          "sha256": "30fa2f3409ea82703727b1f9af2d4a0f17e65cf0858a5e587ee808b5a90687be"
+        }
+      }
+    },
+    {
+      "id": "8780f2e236c8223de370046dddddf683d752dae290fa5625b584c9f85d180099",
+      "kind": "own-words",
+      "url": "https://www.humbleforhouse.com/issues-1",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Promote educational freedom so every child has access to high-quality schools, regardless of their zip code.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eda2d8dbbd3180b41d00478b1239e05b146c3cc45feea1d60ebcdd5a5fdcce90",
+          "sha256": "eda2d8dbbd3180b41d00478b1239e05b146c3cc45feea1d60ebcdd5a5fdcce90"
+        }
       }
     }
   ],

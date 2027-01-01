@@ -92,7 +92,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T17:16:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/47c2f9cb876d1dce7d967b9002dfe3a98ba4f9dc2236f9b272cb4fe283b4ea08",
+          "sha256": "47c2f9cb876d1dce7d967b9002dfe3a98ba4f9dc2236f9b272cb4fe283b4ea08"
+        }
       }
     },
     {
@@ -112,7 +116,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T17:16:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/47c2f9cb876d1dce7d967b9002dfe3a98ba4f9dc2236f9b272cb4fe283b4ea08",
+          "sha256": "47c2f9cb876d1dce7d967b9002dfe3a98ba4f9dc2236f9b272cb4fe283b4ea08"
+        }
+      }
+    },
+    {
+      "id": "1ec22b74bd4b58365bde854adde2c7e0cffd6a4da04e8d9e2ff92bf3b7d7fcd1",
+      "kind": "own-words",
+      "url": "https://chalkbeat.org/posts/in/2014/12/10/joe-hogsett-looks-to-forge-his-own-path-on-education",
+      "date": "2014-12",
+      "date_precision": "month",
+      "passage": "I wouldn’t seek to expand vouchers",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c19e5e0a97f28c383cb79de5caff1c2f6c0ab29d1d18f31f11c2c9a82642a57",
+          "sha256": "2c19e5e0a97f28c383cb79de5caff1c2f6c0ab29d1d18f31f11c2c9a82642a57"
+        }
       }
     }
   ],

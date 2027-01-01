@@ -335,7 +335,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.133Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/a472a551faf48e5a51f355182d2c3572ce00cff14e6e0b6b97b6c5c9ea9aa48e",
+          "sha256": "a472a551faf48e5a51f355182d2c3572ce00cff14e6e0b6b97b6c5c9ea9aa48e"
+        }
       }
     },
     {
@@ -355,7 +359,11 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 12",
         "fetched_at": "2026-12-31T05:02:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d5db667e929064c24b6cba64384203c7d3b4f566713074342cd1d77539a81441",
+          "sha256": "d5db667e929064c24b6cba64384203c7d3b4f566713074342cd1d77539a81441"
+        }
       }
     },
     {
@@ -375,7 +383,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 34",
         "fetched_at": "2026-12-31T23:41:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/dfb9b4a2a875035b6ee192bc4e2eddbb5e0f30d73c994e977282a83b2dcb5ca6",
+          "sha256": "dfb9b4a2a875035b6ee192bc4e2eddbb5e0f30d73c994e977282a83b2dcb5ca6"
+        }
+      }
+    },
+    {
+      "id": "98262cb0762412a794c1f341f7070a2de5617259103c3b3abbee891968b60fc9",
+      "kind": "own-words",
+      "url": "https://www.alfonsoforwisconsin.com/media/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We need to let the dollars follow the student.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d5db667e929064c24b6cba64384203c7d3b4f566713074342cd1d77539a81441",
+          "sha256": "d5db667e929064c24b6cba64384203c7d3b4f566713074342cd1d77539a81441"
+        }
       }
     }
   ],

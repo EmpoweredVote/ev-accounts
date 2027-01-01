@@ -369,7 +369,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a61188928861f9a220ece7f21de215b6c63253238c2cfdc06de493ee35945a63",
+          "sha256": "a61188928861f9a220ece7f21de215b6c63253238c2cfdc06de493ee35945a63"
+        }
       }
     },
     {
@@ -395,6 +399,30 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "e29bdce4ccc6bda1e35d5edfe6d2a1cbec17bf6e9265cd33b104a57c0584a4a7",
+      "kind": "own-words",
+      "url": "https://thebeaconnews.org/stories/2025/04/15/missouri-legislators-consider-50-million-moscholars-program/",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "passage": "maybe people want to see their funds invested in public education, and they’re not so excited about moving down this private school voucher pathway",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a4c4fbc0de9c8de73e1bad2c2daddb01214e076713c0399ffbe0f2b288611826",
+          "sha256": "a4c4fbc0de9c8de73e1bad2c2daddb01214e076713c0399ffbe0f2b288611826"
+        }
       }
     }
   ],

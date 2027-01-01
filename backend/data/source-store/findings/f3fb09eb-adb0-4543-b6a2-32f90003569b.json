@@ -228,7 +228,11 @@
       "provenance": {
         "fetched_by": "abortion Stage 5 step 40 (database bills matched to people who have a result)",
         "fetched_at": "2026-12-27T19:35:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e",
+          "sha256": "5b4728f2283ca9297ff1c2802dd2bf85bfb127a38ad58ffb5fc5cebbc6fa792e"
+        }
       }
     },
     {
@@ -304,6 +308,30 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "4a00031f6147a3a496c43ef68f0c00f80f18256e7f85ce0e0b0badbb5fdd6f78",
+      "kind": "own-words",
+      "url": "https://www.harbickfororegon.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Expanding school choice options will allow them to pick the best education resource: public, private, or homeschool and will provide healthy competition to improve our schools.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/340fb2a4dad22c80d4c135b2058a8b5798d8b398d00295827a9a870eae643885",
+          "sha256": "340fb2a4dad22c80d4c135b2058a8b5798d8b398d00295827a9a870eae643885"
+        }
       }
     }
   ],

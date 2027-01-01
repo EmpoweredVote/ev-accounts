@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-24T08:57:12.571Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9",
+          "sha256": "9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9"
+        }
       }
     },
     {
@@ -114,6 +118,30 @@
         "saved_copy": {
           "path": "saved-pages/9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9",
           "sha256": "9a7be4471ea0831008cb46134574ba6f0a0e79e8ca4c4e2ff75785bb663850e9"
+        }
+      }
+    },
+    {
+      "id": "7997f5f6faf8d48acd0ef61ab1c66e100f230130aeed2d235c373492b2cf9d37",
+      "kind": "own-words",
+      "url": "https://dianeravitch.net/2024/10/15/colorado-vote-to-save-public-education-from-voucher-vultures/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "part of a nationally coordinated master plan to go around voters in states where voucher proponents have been unsuccessful in passing state voucher laws",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a134d3edd16263d169d95c810244d0c0ac6a4fc787b5f91e9a56c30be44e31d3",
+          "sha256": "a134d3edd16263d169d95c810244d0c0ac6a4fc787b5f91e9a56c30be44e31d3"
         }
       }
     }

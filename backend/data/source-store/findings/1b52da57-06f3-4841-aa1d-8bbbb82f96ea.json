@@ -292,7 +292,11 @@
       "provenance": {
         "fetched_by": "person-pages, re-read of saved pages (step 9)",
         "fetched_at": "2026-12-23T17:48:54Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/05918ca250c7e6468c7f761c8fa5de885b5acd05ad3e5ee2874a977d0214a4e3",
+          "sha256": "05918ca250c7e6468c7f761c8fa5de885b5acd05ad3e5ee2874a977d0214a4e3"
+        }
       }
     },
     {
@@ -650,7 +654,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:03:16.472Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ce91b1de9ab81611e95fbba22f9623302d490121d905c200d9e1a7084cb7f54c",
+          "sha256": "ce91b1de9ab81611e95fbba22f9623302d490121d905c200d9e1a7084cb7f54c"
+        }
       }
     },
     {
@@ -671,7 +679,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:03:21.190Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7893f821794692e703bb94b34c488efc70e1f95f77ac7095f4061d1a6f9399f7",
+          "sha256": "7893f821794692e703bb94b34c488efc70e1f95f77ac7095f4061d1a6f9399f7"
+        }
       }
     },
     {
@@ -692,7 +704,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:03:18.839Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/30da36377ea6665efc62620a81812240023f26ec9c76dc44351490710820efe9",
+          "sha256": "30da36377ea6665efc62620a81812240023f26ec9c76dc44351490710820efe9"
+        }
       }
     },
     {
@@ -712,7 +728,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:09:39.734Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0",
+          "sha256": "8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0"
+        }
       }
     },
     {
@@ -732,7 +752,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b",
+          "sha256": "e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b"
+        }
       }
     },
     {
@@ -752,7 +776,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b",
+          "sha256": "e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b"
+        }
       }
     },
     {
@@ -773,6 +801,32 @@
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
         "method": "curl"
+      }
+    },
+    {
+      "id": "f7dab3e02f8da0ef826a412652417ca754c2cd1a4eefefaefdd777a571e31311",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-680/438723/20261228131303476_Crosspoint%20States%20Amicus.pdf",
+      "date": "2026-12-28",
+      "date_precision": "day",
+      "passage": "including religious schools in such programs serves students and families, religious and nonreligious alike",
+      "act": "signed",
+      "motion": "Brief of 16 states in Crosspoint Church v. Makin, No. 26-680",
+      "note": "Signed: brief of 16 states at the U.S. Supreme Court in Crosspoint Church v. Makin, No. 26-680, 2026-12-28.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38",
+          "sha256": "82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38"
+        }
       }
     }
   ],

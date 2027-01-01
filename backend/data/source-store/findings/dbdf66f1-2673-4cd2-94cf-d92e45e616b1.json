@@ -1,6 +1,31 @@
 {
   "politician_id": "dbdf66f1-2673-4cd2-94cf-d92e45e616b1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d64d13b8a46ab3e9d7c90d24575f4a3bd5de80a9e1a6f8d9c79a8692f8a0e457",
+      "kind": "own-words",
+      "url": "https://www.kevinknoke.com/about",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I have serious concerns about private school vouchers undermining funding equity and evading accountability.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b69ab58e9fa5fba4059805d6af992cbe1027b08c2dd57035f94c4837c54eb253",
+          "sha256": "b69ab58e9fa5fba4059805d6af992cbe1027b08c2dd57035f94c4837c54eb253"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

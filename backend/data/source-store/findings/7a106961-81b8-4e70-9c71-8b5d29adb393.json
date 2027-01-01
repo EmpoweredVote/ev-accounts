@@ -1,6 +1,31 @@
 {
   "politician_id": "7a106961-81b8-4e70-9c71-8b5d29adb393",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c1cf9be2760beb6fbb1e4536f16a51ef9cff2ae8b6e8771f894d01b92f045114",
+      "kind": "own-words",
+      "url": "https://www.walshforarizona.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Requiring accountability in Arizona’s ESA voucher program and reining in the rapidly growing costs of a program now exceeding $1 billion in state spending.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5d13d97e7029b6ec57aadaab644b6ef51d149b3320fd9019b3a08eb629c40cf3",
+          "sha256": "5d13d97e7029b6ec57aadaab644b6ef51d149b3320fd9019b3a08eb629c40cf3"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

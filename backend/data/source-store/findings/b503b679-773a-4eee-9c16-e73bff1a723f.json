@@ -92,7 +92,11 @@
       "provenance": {
         "fetched_by": "statewide search 2026-12-23",
         "fetched_at": "2026-12-23T13:48:20.057Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6aff4b3bebf9b9d5ec84f7e62d60a369905c6df66393e0387b6ba436e81b4c5a",
+          "sha256": "6aff4b3bebf9b9d5ec84f7e62d60a369905c6df66393e0387b6ba436e81b4c5a"
+        }
       }
     },
     {
@@ -510,7 +514,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 23",
         "fetched_at": "2026-12-30T05:31:20Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bfdb640f371122dd90e1c7b076ec23d0236aebad1076e33bd51680124612693c",
+          "sha256": "bfdb640f371122dd90e1c7b076ec23d0236aebad1076e33bd51680124612693c"
+        }
       }
     },
     {
@@ -530,7 +538,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/57fe059007344b26c40cf519024f8ece7dbff1e4aeaa04b5eecd460a7a7d83a7",
+          "sha256": "57fe059007344b26c40cf519024f8ece7dbff1e4aeaa04b5eecd460a7a7d83a7"
+        }
       }
     },
     {
@@ -550,7 +562,35 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 14",
         "fetched_at": "2026-12-31T12:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5884accbffa205849b0b0cda3bc00ea9e9ef75044741b35d2743d40a23ea1900",
+          "sha256": "5884accbffa205849b0b0cda3bc00ea9e9ef75044741b35d2743d40a23ea1900"
+        }
+      }
+    },
+    {
+      "id": "91bd948868fc1480b1116b812195aca40edff346a560501616708a6b8bf2f92a",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2026/06/10/wyoming-u-s-house-candidates-face-christian-lobby-swap-war-stories/",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "there’s a role for the federal government to support (school choice) education savings account programs",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b9c95160cdbe07a26e23018aa6896e7fd93cf07081cc00ed5337653557f3b30a",
+          "sha256": "b9c95160cdbe07a26e23018aa6896e7fd93cf07081cc00ed5337653557f3b30a"
+        }
       }
     }
   ],
