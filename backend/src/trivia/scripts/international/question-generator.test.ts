@@ -76,7 +76,8 @@ describe('QUESTION_GENERATION_SYSTEM_PROMPT', () => {
 describe('toQuestionInput', () => {
   const placed = {
     text: 'In what year did the treaty enter into force?',
-    options: ['2019', '2021', '2024', '2027'],
+    // The last option must be a year that has not arrived, whenever the test runs: a fixed 2027 went stale on 2027-01-01 (UTC).
+    options: ['2019', '2021', '2024', String(new Date().getUTCFullYear() + 2)],
     correctAnswer: 1,
     explanation: 'It entered into force in 2021.',
     difficulty: 'medium' as const,
