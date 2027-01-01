@@ -1,6 +1,47 @@
 {
   "politician_id": "d71a4b7c-c7e3-4990-9d43-3cb1b2e65e3d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0926d678af9460d84a3e34a3a110da8f582fa1cf1e7720faba6495e09c4c5c23",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/politics/elections/mike-lee-dps-board-education-district-1/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "the state general assembly has made a choice to expand the school choice program, further causing harm to traditional public schools by reducing money to the districts",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9d3465f2c5d01bfc63ff3110f4d711d83437840ec4d42519e435630408b7089",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/politics/elections/mike-lee-dps-board-education-district-1/",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "Traditional public schools also face the growth of unlimited charter schools and vouchers.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

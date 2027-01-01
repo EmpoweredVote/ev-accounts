@@ -11865,6 +11865,52 @@ def auto_yes_lets_a_campaign_finance_own_words_batch_through_and_keeps_review_on
 
 
 @check
+def auto_yes_lets_a_school_vouchers_batch_of_own_words_and_sponsored_resolutions_through(t):
+    """2026-12-31: a school-vouchers batch may rest on own words, signed papers or council resolutions a person sponsored, which are
+    the sponsor's own statement (local.lr5). A sponsored bill, a resolution filed without its words and a vote are refused."""
+    n = 0; RULE = 'process.school-vouchers-own-words'
+    real = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(TOOLS))), '.claude/skills/season-topic-prep/rulings/stage5.own-words-hold.md'); hold = open(real).read()
+    assert '**Retired for `school-vouchers`**' in hold
+    os.makedirs(t, exist_ok=True)
+    open(f'{t}/held.md', 'w').write(hold.replace('**Retired for `school-vouchers`**', '**Not retired**'))
+    def go(want, word, acts=None, skip=None, held=False, cited=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        for pid, ids in {'a': ['f1'], 'b': ['f2'], 'c': [], **(cited or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'school-vouchers', 'outcome': 'doesnt-fit' if pid == 'c' else 'seated', 'value': 1, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
+        os.makedirs(f'{d}/findings')
+        for pid, f in {'a': {'id': 'f1', 'kind': 'own-words'}, 'b': {'id': 'f2', 'kind': 'record', 'act': 'signed'}, **(acts or {})}.items():
+            if f: json.dump({'findings': [f]}, open(f'{d}/findings/{pid}.json', 'w'))
+        if skip is not None: open(f'{B}/approve-skip.txt', 'w').write(skip)
+        env = {**env, 'STAGE5_FINDINGS_DIR': f'{d}/findings', 'STAGE5_OWN_WORDS_FILE': f'{t}/held.md' if held else real}
+        k = {'topic': 'school-vouchers', 'batch': 'ow-us', 'roll_calls_compared': 0, 'member_votes_compared': 0,
+             'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'rulings/stage5.own-words-hold.md', 'codes/a.json', 'findings/b.json'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(0, f'lifted for this batch by {RULE}', batch='ow-zz')
+    go(1, 'not in approve-skip.txt', held=True)
+    go(0, f'lifted for this batch by {RULE}', held=True, skip='Ann A\nBo B\nCy C\n')
+    go(1, 'covers school-vouchers only', topic='same-sex-marriage')
+    go(1, 'covers same-sex-marriage only', uncompared_ruling='process.same-sex-marriage-own-words')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    res = {'id': 'f2', 'kind': 'record', 'act': 'sponsor', 'passage': 'public funds should stay in public schools'}
+    go(0, f'lifted for this batch by {RULE}', acts={'b': res})
+    go(1, "cites 'sponsor'", acts={'b': {**res, 'passage': ' '}})
+    go(1, "cites 'sponsor'", acts={'b': {**res, 'instrument_id': 'TN-HB-1-2025'}})
+    go(1, "cites 'yea'", acts={'b': {**res, 'act': 'yea'}})
+    go(1, "cites 'yea'", acts={'a': {'id': 'f1', 'kind': 'record', 'act': 'yea'}})
+    go(1, 'is not in the source store', acts={'a': None})
+    go(1, 'has a position that cites no act', cited={'a': []})
+    go(1, 'has votes', roll_calls_compared=1, member_votes_compared=1)
+    go(1, 'differences is 1', differences=1)
+
+
+@check
 def auto_yes_lets_a_same_sex_marriage_batch_through_on_one_roll_call(t):
     """Chris Andrews, 2026-12-30: a small same-sex-marriage batch may rest on one vote, when its one roll call is compared.
     The exception reaches every batch of the topic in that position, no other topic, and no act that was not compared. A
