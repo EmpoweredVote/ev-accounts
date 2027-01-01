@@ -575,7 +575,11 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 36",
         "fetched_at": "2026-12-31T12:55:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f0d2fe1c82c46cf8faabfe70594f97c610b9c50ce0484494e0472e4a4bb17a42",
+          "sha256": "f0d2fe1c82c46cf8faabfe70594f97c610b9c50ce0484494e0472e4a4bb17a42"
+        }
       }
     },
     {
@@ -601,6 +605,54 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2027-01-01T05:32:28Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "1535669cd79dec8d1d9028d04c58cbf368373edbf8a04883e9223d028e5d4c96",
+      "kind": "own-words",
+      "url": "https://www.maggieformo.com/mo-priorities",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "After Missouri voters passed Medicaid expansion in 2021, Maggie fought to ensure Medicaid was properly implemented and funded. As your State Senator, Maggie will continue to push to expand access to healthcare and mental health services and work to eliminate the barriers that keep families from receiving the care they need.",
+      "note": "Own campaign site for the state senate, issues page",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 36",
+        "fetched_at": "2027-01-01T15:33:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/326e0df98c289dbd27e648577c57a8f08f4ad2d663908c3d25972d546460aecd",
+          "sha256": "326e0df98c289dbd27e648577c57a8f08f4ad2d663908c3d25972d546460aecd"
+        }
+      }
+    },
+    {
+      "id": "c0cb1842b0a4759b9f75b584d0e4fb4a5ee268ecf16cfced290a3345d1e95ed4",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20191212040954/https://maggieformo.com/issues.html",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "Missouri must expand Medicaid. We have too many Missourians who are uninsured or underinsured. Medicaid expansion would provide more affordable health care to those who fall between the gaps, saving taxpayers money and lowering healthcare premiums for all.",
+      "note": "Own campaign site, issues page \"Health Care\", archived copy of December 2019",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 36",
+        "fetched_at": "2027-01-01T15:33:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e03e62c12cb033c1e3272cee6c55403be85532249b15bc817a82f5533bb60c31",
+          "sha256": "e03e62c12cb033c1e3272cee6c55403be85532249b15bc817a82f5533bb60c31"
+        }
       }
     }
   ],

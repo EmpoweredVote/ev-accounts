@@ -2056,6 +2056,8 @@ cannot confirm (`below-threshold`), in this order:
      not take its copy at its word. Look for the words themselves: the live page may have changed since (healthcare, 2027-01-01: of
      three originals tried, two were gone and the third no longer held the sentence on Medicaid). If neither the original nor an
      archive copy can be read, the words are not used; the person's page is one nobody could read, not "nothing found".
+     `source-store validate` refuses a new finding on a Vote Smart address and `check:stance-sources` a row that cites one.
+     An original can lead to a picture (a placeholder of a closed site): `page save` now says EMPTY, and nothing was read.
    - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
      use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
      Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.

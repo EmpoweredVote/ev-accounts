@@ -1508,8 +1508,8 @@
         "healthcare"
       ],
       "provenance": {
-        "fetched_by": "healthcare Stage 5 step 35",
-        "fetched_at": "2027-01-01T01:45:11Z",
+        "fetched_by": "healthcare Stage 5 step 36",
+        "fetched_at": "2027-01-01T15:33:54Z",
         "method": "curl",
         "saved_copy": {
           "path": "saved-pages/0df4e751ecc0b1cbbca224f8fbd33481a980662214606a227c7d3ab5e32fecd6",
@@ -1518,13 +1518,13 @@
       }
     },
     {
-      "id": "c35e4b418ef1f26dd57163fc55c672e627517fbb9b8774427430cb3380230f6f",
+      "id": "6e37565ec21f1dcffaa0ddf9564158a4da4a4bf872fa9054bdd73ff901a1f82c",
       "kind": "own-words",
-      "url": "https://justfacts.votesmart.org/public-statement/1460836/issue-position-quality-healthcare-for-all",
-      "date": "undated",
-      "date_precision": "unknown",
-      "passage": "As your State Representative, I will prioritize policies that can help lower the cost of prescription drugs for Arizonans. I will also protect our state's Medicaid expansion, a vital program to many seniors and families.",
-      "note": "Own campaign site, page \"Quality Healthcare for All\" (sandovalforaz.com/healthcare, no longer there), copied word for word by Vote Smart. Page opened in a browser with a person present, 2026-12-31",
+      "url": "https://web.archive.org/web/20220729200157/https://www.sandovalforaz.com/healthcare",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "As your State Representative, I will prioritize policies that can help lower the cost of prescription drugs for Arizonans. I will also protect our state’s Medicaid expansion, a vital program to many seniors and families.",
+      "note": "Own campaign site, page \"Quality Healthcare for All\", archived copy of July 2022",
       "subjects": [
         "health insurance"
       ],
@@ -1532,12 +1532,12 @@
         "healthcare"
       ],
       "provenance": {
-        "fetched_by": "healthcare Stage 5 step 35",
-        "fetched_at": "2027-01-01T01:45:11Z",
-        "method": "hand-saved",
+        "fetched_by": "healthcare Stage 5 step 36",
+        "fetched_at": "2027-01-01T15:33:54Z",
+        "method": "curl",
         "saved_copy": {
-          "path": "saved-pages/cfc78a0360be13d4fa59b68dd9380849dd71dd273a79256a349d9decd698b65b",
-          "sha256": "cfc78a0360be13d4fa59b68dd9380849dd71dd273a79256a349d9decd698b65b"
+          "path": "saved-pages/7b823fe99c9bafc51a48c90ef26d74087bb86dea3d4537c4ad6f45499956c0b5",
+          "sha256": "7b823fe99c9bafc51a48c90ef26d74087bb86dea3d4537c4ad6f45499956c0b5"
         }
       }
     }
@@ -1783,6 +1783,36 @@
       "found": 0,
       "at": "2026-12-30T00:31:08Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c35e4b418ef1f26dd57163fc55c672e627517fbb9b8774427430cb3380230f6f",
+        "kind": "own-words",
+        "url": "https://justfacts.votesmart.org/public-statement/1460836/issue-position-quality-healthcare-for-all",
+        "date": "undated",
+        "date_precision": "unknown",
+        "passage": "As your State Representative, I will prioritize policies that can help lower the cost of prescription drugs for Arizonans. I will also protect our state's Medicaid expansion, a vital program to many seniors and families.",
+        "note": "Own campaign site, page \"Quality Healthcare for All\" (sandovalforaz.com/healthcare, no longer there), copied word for word by Vote Smart. Page opened in a browser with a person present, 2026-12-31",
+        "subjects": [
+          "health insurance"
+        ],
+        "topic_keys": [
+          "healthcare"
+        ],
+        "provenance": {
+          "fetched_by": "healthcare Stage 5 step 35",
+          "fetched_at": "2027-01-01T01:45:11Z",
+          "method": "hand-saved",
+          "saved_copy": {
+            "path": "saved-pages/cfc78a0360be13d4fa59b68dd9380849dd71dd273a79256a349d9decd698b65b",
+            "sha256": "cfc78a0360be13d4fa59b68dd9380849dd71dd273a79256a349d9decd698b65b"
+          }
+        }
+      },
+      "reason": "Vote Smart is a pointer, never a source (ruling 2027-01-01). The same words were read on the archived original page and stored from there.",
+      "at": "2027-01-01T15:33:54Z"
     }
   ]
 }
