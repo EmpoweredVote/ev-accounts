@@ -1039,6 +1039,31 @@
         "fetched_at": "2026-12-31T06:19:58Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3e527f7af2b170296c3295bbd233a4a21ea6e0c9fda0e0740021eb1624f9d5c8",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/1325",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "instrument_id": "FL-HJR-1325-2020",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "FL House, House Passage, Third Reading, 2020-03-04: yea (tally 100–15).",
+      "subjects": [
+        "a proposed constitutional amendment to end public money for candidates for statewide office who agree to spending limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

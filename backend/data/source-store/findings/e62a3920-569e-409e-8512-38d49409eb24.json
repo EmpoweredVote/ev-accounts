@@ -1421,6 +1421,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8731c266151649eb0b22f4e8a40fcc4366c0016904d118d66bbf7e55d79df0da",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/0900-0999/HB0922SG.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-922-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 922 (2024): Election commissioner; revise office to be nonpartisan.",
+      "subjects": [
+        "to make election commissioner an office without party labels; one part stops political parties from raising money for people who run for it"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

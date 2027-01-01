@@ -2808,6 +2808,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5207924eff92b51e85c6b599feaf78ab875f88df004af2c5b512a7c354b45f2e",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0065?ys=2026RS",
+      "date": "2026-03-30",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-65-2026",
+      "act": "yea",
+      "motion": "On Third Reading                                    (Emerg/Amend)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MD House, On Third Reading                                    (Emerg/Amend), 2026-03-30: yea (tally 99–35).",
+      "subjects": [
+        "to set rules for committees that raise money to test whether a person should run for office; most campaign money rules would apply to them, "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

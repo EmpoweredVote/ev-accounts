@@ -3151,6 +3151,28 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fc7285db187d7904938f23afd66aefa3e3d5d63e92301047c092d24af432f350",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0065?ys=2026RS",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-65-2026",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 65 (2026): Election Law - Campaign Finance - Exploratory Committees",
+      "subjects": [
+        "to set rules for committees that raise money to test whether a person should run for office; most campaign money rules would apply to them, "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -689,6 +689,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c7bdf579b4d0a9898e5c833a2bd9b4793f1c973e74ab2f64e443c7b2a792fd1c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/joint_resolution/ajr141",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WI-AJR-141-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AJR 141 (2024): Urging support for a constitutional amendment to provide states with authority to regulate campaign financing.",
+      "subjects": [
+        "that supports a constitutional amendment to let states limit spending on federal elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

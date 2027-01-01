@@ -2286,6 +2286,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8b1f9b4b5c482e6e3899625c584aff677383da85cca44baf034ec2a1ce0de2f8",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2123&Year=2025&Initiative=false",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-2123-2025",
+      "act": "nay",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-01-29: nay (tally 68–29).",
+      "subjects": [
+        "to loosen a check for foreign money: a campaign would need a promise from a company or group that its gifts are not foreign money only once "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

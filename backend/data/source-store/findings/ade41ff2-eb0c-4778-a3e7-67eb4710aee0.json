@@ -963,6 +963,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6e08aeff4eb8d6171af6c917565ffeee9b1faf7f52c689922048a58649e76cab",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sr93",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-93-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 93 (2025): Support amendment: abolish corporate personhood, money as speech",
+      "subjects": [
+        "that supports a constitutional amendment to say that companies do not have the rights of people and that money is not speech"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

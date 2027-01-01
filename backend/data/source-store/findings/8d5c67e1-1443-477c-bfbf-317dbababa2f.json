@@ -932,6 +932,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "24a6c74658e28320c290d629e7f039d374243bf021f12797213b62d1cdb79879",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3045/",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-3045-2025",
+      "act": "yea",
+      "motion": "Passage, as amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MN House, Passage, as amended, 2025-05-01: yea (tally 113–21).",
+      "subjects": [
+        "to pay for state agencies and change many state rules; one part changes when some candidates must report their campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

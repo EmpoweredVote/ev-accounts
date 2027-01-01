@@ -603,6 +603,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e08287b39294d767a279c2e02486107a8a9e1b332674b5c09624f52cf4ca5aeb",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb25-1315",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1315-2025",
+      "act": "yea",
+      "motion": "passed again with the Senate changes",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO House, passed again with the Senate changes, 2025-05-02: yea (tally 53–8).",
+      "subjects": [
+        "to change how empty seats in the legislature are filled; one part applies the limit on gifts from one donor to people who seek such a seat"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

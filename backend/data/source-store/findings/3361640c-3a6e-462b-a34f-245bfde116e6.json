@@ -1457,6 +1457,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "65eee35842322f7edbb7ee3f185ef984e52a68df731d005bd0a1d3b96dcdad2b",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb24-210",
+      "date": "2024-05-06",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-210-2024",
+      "act": "yea",
+      "motion": "passed again with the Senate changes",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO Senate, passed again with the Senate changes, 2024-05-06: yea (tally 28–6).",
+      "subjects": [
+        "to change many election rules; one part bars people, governments and companies from other countries from spending money on ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

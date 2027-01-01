@@ -1180,6 +1180,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "06875f904ac4b917ac9acb70d4a4ad850e0118d04ad6c888aa58874c814c6e3f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82053",
+      "date": "2025-05-07",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1129-2025",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2025-05-07: yea (tally 34–24).",
+      "subjects": [
+        "to let a candidate for city or town office move the money they raised to their own campaign for a state office, up to the limit for each don"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

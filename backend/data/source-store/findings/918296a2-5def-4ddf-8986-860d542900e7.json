@@ -326,6 +326,28 @@
         "fetched_at": "2026-12-30T01:50:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "11e9723aa73f1e2cad115748a172dc5f37095a2d97b6d67b79e4eacaad1c328b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H806",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-806-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 806 (2025): An Act relative to dark money in local government",
+      "subjects": [
+        "to make people and companies that spend money to influence votes on town meeting questions report it to the town clerk"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

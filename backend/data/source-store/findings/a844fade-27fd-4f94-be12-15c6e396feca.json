@@ -288,6 +288,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7da78f74f9bdc86b5d4a840e1d52ce9aac343c982e83e4c0781afeff4420e977",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1611/",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1611-2025",
+      "act": "yea",
+      "motion": "Final Action Resolution As Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS Senate, Final Action Resolution As Amended, 2025-03-06: yea (tally 27–13).",
+      "subjects": [
+        "that would ask voters to let the public elect the justices of the state supreme court; one part would end a rule that keeps justices from gi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

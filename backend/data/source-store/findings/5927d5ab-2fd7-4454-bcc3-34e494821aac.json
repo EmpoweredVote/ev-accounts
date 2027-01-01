@@ -3419,6 +3419,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a72db43f9abc0aa03384458af01851628327555af6ee939b94b1ce5e395ecf02",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0282?ys=2020RS&search=True",
+      "date": "2020-03-13",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-282-2020",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2020-03-13: yea (tally 38–6).",
+      "subjects": [
+        "to end a ban on gifts to the campaign of the county executive of Prince George's County from people who are waiting for the county to decide"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

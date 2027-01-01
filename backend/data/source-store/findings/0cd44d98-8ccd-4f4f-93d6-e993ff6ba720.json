@@ -1000,6 +1000,31 @@
         "fetched_at": "2026-12-31T02:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "161437c96f7d708fab4ceae2aed0c91ba189d6fe261cf1e27d7176b66c7a0eef",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0630&session=119&summary=B",
+      "date": "2011-06-01",
+      "date_precision": "day",
+      "instrument_id": "SC-S-630-2011",
+      "act": "nay",
+      "motion": "To Adopt The Resolution",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SC Senate, To Adopt The Resolution, 2011-06-01: nay (tally 31–9).",
+      "subjects": [
+        "that would change the Senate's own rules to bar senators from running political committees that give money to other candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -343,6 +343,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3339ef73f86620b89b7a094721cf7794788f50c6da4c1e5dfdb92be1079fe5e8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1538",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1538-2024",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Fahey. Passed.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "OR House, Rules suspended. Third reading. Carried by Fahey. Passed., 2024-03-05: yea (tally 45–6).",
+      "subjects": [
+        "to change many election rules; one part raises the amount of money at which a small campaign must start to report, from $750 to $1,500 a yea"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

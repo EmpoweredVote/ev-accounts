@@ -2579,6 +2579,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "73f2679c691512bb48535f75116c2cfb2e410ff4ab09b8f6564ec4fa2000b7ef",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0393.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-393-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 393 (2025): Banning Foreign Funding in Ballot Propositions and Elections",
+      "subjects": [
+        "to ban foreign money in campaigns for candidates and ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

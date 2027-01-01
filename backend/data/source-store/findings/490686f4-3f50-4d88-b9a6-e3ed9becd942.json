@@ -673,6 +673,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "817f64e4b65a729908501108416b2f4c8fecc03fbeb4f6c85b606e7b87fb56b9",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb250",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-250-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 250 (2025): Enact the Ohio Anti-Corruption Act",
+      "subjects": [
+        "to widen the ban on foreign money in elections, for example to companies with some foreign owners, and to change which groups must follow th"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
