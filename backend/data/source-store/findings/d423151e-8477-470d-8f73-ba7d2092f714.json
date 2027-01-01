@@ -3279,6 +3279,56 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b2e3bff90bb29b0e2f41b2b4ec8331d899d7cd08d81cf09e14fba4251bd771c6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2016RS/votes/Senate/0554.htm",
+      "date": "2016-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-706-2016",
+      "act": "nay",
+      "motion": "SB 706, third reading",
+      "note": "MD Senate, SB 706, third reading, 2016-03-16: nay (tally 25–19).",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "23e98f000e762e14c6add4d4be3f1ce06c4e3374b06ee58bd10139dec7e6808c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2017RS/votes/Senate/0875.htm",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-978-2017",
+      "act": "yea",
+      "motion": "HB 978, third reading",
+      "note": "MD Senate, HB 978, third reading, 2017-03-28: yea (tally 32–15).",
+      "subjects": [
+        "plans for struggling public schools; no private school vouchers as a way to improve them"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

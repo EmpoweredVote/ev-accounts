@@ -2760,6 +2760,175 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eb5a2c76bb9c4beb9611c453619badb849c22361cd07d464054a9afc665ff8e4",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0487?ys=2015RS",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-487-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 487 (2015): Maryland Education Credit",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "05761eb0672c7068ce729088383360173ae077c3a48dcb2759720764dae28905",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0978?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-978-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 978 (2017): Education - Accountability - Consolidated State Plan and Support and Improvement Plans (Protect Our Schools Act of 2017)",
+      "subjects": [
+        "plans for struggling public schools; no private school vouchers as a way to improve them"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1572c215f8c070a79df410065eaa0d5adcc1b3e2a7daed44a3f04d7d9f0e75ff",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2017RS/votes/House/0371.htm",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-978-2017",
+      "act": "yea",
+      "motion": "HB 978, third reading",
+      "note": "MD House, HB 978, third reading, 2017-03-10: yea (tally 91–46).",
+      "subjects": [
+        "plans for struggling public schools; no private school vouchers as a way to improve them"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "cbd41b05ddf2e02abf2232364941004186adb58f0c64cc16f3c662bf0190910e",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2018RS/votes/house/0796.pdf",
+      "date": "2018-03-22",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-185-AMDT-783823-2018",
+      "act": "nay",
+      "motion": "SB 185 (budget bill), floor amendment 783823/1 (Szeliga)",
+      "note": "MD House, SB 185 (budget bill), floor amendment 783823/1 (Szeliga), 2018-03-22: nay (tally 55–80).",
+      "subjects": [
+        "3.85 million dollars more for state scholarships for low-income students at private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "3839cf7f53b0ab49b6b9f093189d352bfb26f92614480c6ce3c0674fe164aae7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/votes/house/0385.pdf",
+      "date": "2023-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-200-AMDT-603028-2023",
+      "act": "nay",
+      "motion": "HB 200 (budget bill), floor amendment 603028/1 (Munoz)",
+      "note": "MD House, HB 200 (budget bill), floor amendment 603028/1 (Munoz), 2023-03-16: nay (tally 43–89).",
+      "subjects": [
+        "2 million dollars more for state scholarships for low-income students at private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "33e95fc2967efe5f2c220877acbbf5b4dff53335ea44cf8f8a3755237cd329e7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/votes/house/0386.pdf",
+      "date": "2023-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-200-AMDT-973121-2023",
+      "act": "nay",
+      "motion": "HB 200 (budget bill), floor amendment 973121/1 (Kipke)",
+      "note": "MD House, HB 200 (budget bill), floor amendment 973121/1 (Kipke), 2023-03-16: nay (tally 42–90).",
+      "subjects": [
+        "let new students apply for state scholarships for low-income students at private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "32a0f81e7804e2fe3f16f7da0f650a2fe61b80c15fb1007b7a4e45a81cc143ae",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0911.pdf",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-284-AMDT-923621-2026",
+      "act": "nay",
+      "motion": "SB 284 (budget financing bill), floor amendment 923621/1 (Miller)",
+      "note": "MD House, SB 284 (budget financing bill), floor amendment 923621/1 (Miller), 2026-03-25: nay (tally 38–91).",
+      "subjects": [
+        "have the state join the federal tax credit for donations to school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

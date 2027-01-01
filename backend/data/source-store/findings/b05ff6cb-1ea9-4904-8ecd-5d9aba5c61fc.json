@@ -3611,6 +3611,31 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "23e98f000e762e14c6add4d4be3f1ce06c4e3374b06ee58bd10139dec7e6808c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2017RS/votes/Senate/0875.htm",
+      "date": "2017-03-28",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-978-2017",
+      "act": "yea",
+      "motion": "HB 978, third reading",
+      "note": "MD Senate, HB 978, third reading, 2017-03-28: yea (tally 32–15).",
+      "subjects": [
+        "plans for struggling public schools; no private school vouchers as a way to improve them"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [
