@@ -886,6 +886,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e1b0a79fdcd78c2fcfc71f2a2a1812b8af438b4cfa612c690fd679579a6404e7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/committee_meeting_hearing_items/2190/votes/3175",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-SR-9-2025",
+      "act": "nay",
+      "motion": "Refer Senate Resolution 25-009 to the full Senate",
+      "note": "CO Senate, Refer Senate Resolution 25-009 to the full Senate, 2025-05-01: nay (tally 2–3).",
+      "subjects": [
+        "a statement in support of school choice"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 42 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T07:13:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [
