@@ -3263,6 +3263,81 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ddd2f918d6e78885963890e8f1c43b3a85cf405ff6c6dc89b004ad65c91aa178",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2008rs/votes/senate/0738.htm",
+      "date": "2008-03-26",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-373-2008",
+      "act": "nay",
+      "motion": "SB 373, third reading",
+      "note": "MD Senate, SB 373, third reading, 2008-03-26: nay (tally 30–17).",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "69babd0cf09d48916a9ae61d8a2566c0f65494c88d16b2716651561db75fd97c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2010rs/votes/senate/0470.htm",
+      "date": "2010-03-17",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-385-2010",
+      "act": "nay",
+      "motion": "SB 385, third reading",
+      "note": "MD Senate, SB 385, third reading, 2010-03-17: nay (tally 30–17).",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "b2e3bff90bb29b0e2f41b2b4ec8331d899d7cd08d81cf09e14fba4251bd771c6",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2016RS/votes/Senate/0554.htm",
+      "date": "2016-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-706-2016",
+      "act": "nay",
+      "motion": "SB 706, third reading",
+      "note": "MD Senate, SB 706, third reading, 2016-03-16: nay (tally 25–19).",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

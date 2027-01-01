@@ -303,6 +303,8 @@ roll call whole with the Clerk's XML, then file the acts. Also:
   `python3 -I scripts/stage5/cited_bills.py --windows '<search folder>/u*/windows.json' --tables '<stage5>/bill-table-*.json' --near '<topic words>' --out <tsv>`:
   it lists every bill the saved pages name beside the topic's words that no table holds. It is a lead list; look up each real one before "nothing found".
   Add `--roster <stage5>/roster.tsv`: it names each state with ten or more state officials and no bill table (exit 3). On school library books Kansas had none, with 169.
+- **The state's own subject index, and budget floor amendments.** A list made from titles missed 13 yearly copies of one Maryland tax credit bill (2007 to 2016). Read the legislature's subject index for
+  every year a sitting official served. Look at the floor amendments of each budget bill too: the budget covers many subjects, but an amendment on one subject is a vote on that subject.
 - 🔴 **Close the bill list BEFORE the searches, not after.** On school library books it was closed last (2026-12-28), and 107 people who had voted stood as "nothing found", 93 of them on one
   Massachusetts law. Three things hid the bills: (a) the list was never made again after the first weeks, so a law passed since then was missing; (b) a redraft or a companion with a new number
   (H 3594, S 2696, S 2726, S 3241 for one Massachusetts law) counts as another bill: follow "substituted by", "see" and "accompanied by" in the history; (c) a title that names the wider law:
