@@ -704,6 +704,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
   before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
   which, for example "house committee printing"), never the enrolled bill, whose lines differ.
+- 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
+  verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
+  `dry-run-1.txt` counts no passages and the read-back holds the batch.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.

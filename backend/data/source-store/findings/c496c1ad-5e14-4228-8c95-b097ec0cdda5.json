@@ -1,6 +1,27 @@
 {
   "politician_id": "c496c1ad-5e14-4228-8c95-b097ec0cdda5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4126615bbf7ae710548613c04011de273ad0c3585079716cb3dc5ddf085f14d2",
+      "kind": "own-words",
+      "url": "https://reflector.uindy.edu/2026/10/05/rosberg26/",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "My top priority is to take a look at our school funding. I believe that they made a couple mistakes with the school choice and the voucher program and it’s hurting our public school systems. I do think parents should have a choice, but I believe they went way too far. I would definitely be looking at repealing some of the voucher programs and finding better ways to fund those public schools for the services that a lot of Hoosiers use in our public school system.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 53)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 53",
+        "fetched_at": "2027-01-01T14:55:39Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
