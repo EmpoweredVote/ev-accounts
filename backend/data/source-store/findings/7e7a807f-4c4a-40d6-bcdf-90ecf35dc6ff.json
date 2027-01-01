@@ -2129,6 +2129,28 @@
         "fetched_at": "2026-12-31T23:41:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "bf14e409732da91c93375524aaae385d2e5ef589a7c2f7f4f91d7471b143b19a",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/BillInfo.aspx?i=248636",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "LA-HB-590-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 590 (2025): ELECTIONS: Provides relative to foreign funding for elections and election campaigns (RE1 SEE FISC NOTE GF EX)",
+      "subjects": [
+        "to stop private or foreign gifts from being used to run elections unless election law allows it, and to ban foreign money for or against can"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

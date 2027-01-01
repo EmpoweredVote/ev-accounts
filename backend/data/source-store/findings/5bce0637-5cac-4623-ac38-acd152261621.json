@@ -732,6 +732,50 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe871f3f73dc7c1fa23e374e497b2ce49a3f5c359344e8a746c7d332d91e028c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0630&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-S-630-2011",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 630 (2011): Senate Rule: Prohibit Leadership PACs",
+      "subjects": [
+        "that would change the Senate's own rules to bar senators from running political committees that give money to other candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b1e353be30c090103234fc6dd6f094a24122d6e1c30b8cd608586b678e7717e6",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=800&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-S-800-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 800 (2019): Campaign contribution limits",
+      "subjects": [
+        "to raise the state's limits on gifts to candidates by tying them to the higher federal limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

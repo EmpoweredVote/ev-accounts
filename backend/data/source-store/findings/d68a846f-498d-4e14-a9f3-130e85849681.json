@@ -1459,6 +1459,50 @@
         "fetched_at": "2026-12-31T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "adaf956d1a5abddcb15635c3442290e06c711d85619ae594a516c1cd66c093c9",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb270.html",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-270-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 270 (2020): AN ACT relating to executive branch ethics.",
+      "subjects": [
+        "to ban people who lobby the executive branch, and those who employ them, from giving to statewide elected officials and candidates for those"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "668dbda6b6e116d8fe21c03abd766ab7de173000076f1327b4b8719697ff5aa0",
+      "kind": "record",
+      "url": "http://www.lrc.ky.gov/record/17RS/SB75.htm",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "KY-SB-75-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 75 (2017): AN ACT relating to campaign finance. Amend KRS 121.180 to create a single threshold of $3,000 for campaign finance reports; require state executive committees t",
+      "subjects": [
+        "to double the limit on one donor's gifts to a candidate from $1,000 to $2,000 for each election, to raise the limits on gifts to party and p"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -3480,6 +3480,53 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "944f324dfab7d016d636e81824e19cb2c36ef461743e2f6650d4f898c2053437",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/111th-congress/house-bill/2038",
+      "date": "2010-03-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2038-2009",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2038 (2009): CLEAR Act",
+      "subjects": [
+        "to stop members of Congress from taking campaign gifts from groups for which they sought earmarks (money set aside for one project), and fro"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1fe7a5a780b8cd7babf8bea57f6bd8be573bea0bb5817e24b9878f63e79bb924",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=200720080AB1430",
+      "date": "2007-09-06",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1430-2007",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1430 Garrick By Calderon",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1430 Garrick By Calderon, 2007-09-06: yea (tally 28–9).",
+      "subjects": [
+        "to stop cities and counties from limiting what a group may pay for messages to its own members about an election, or the gifts that pay for "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

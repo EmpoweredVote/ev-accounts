@@ -662,6 +662,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6dd480fe86d56597ca8de25a9ddc638ee513710f11138fca8778054665bd639d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26207",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-201-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-02-24: yea (tally 31–4).",
+      "subjects": [
+        "to bar candidates' campaigns in South Dakota from taking gifts or loans from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e2c24917128f4acf0968902c3c3ab37211c220dcf19160f29319947d78a55e2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23816",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1111-2023",
+      "act": "yea",
+      "motion": "House Do Pass",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass, 2023-01-31: yea (tally 31–37).",
+      "subjects": [
+        "to raise the yearly limits on what a person or organization may give to a candidate, from $4,000 to $5,000 for statewide offices and from $1"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

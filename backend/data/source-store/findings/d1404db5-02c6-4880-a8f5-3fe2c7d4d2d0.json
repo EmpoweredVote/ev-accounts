@@ -444,6 +444,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0e467b4e1066f06e13ce98a74c95e43ec24ea73553d47dd867e33ff289029d09",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2021/1160",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-1160-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 1160 (2021): Florida Housing Finance Corporation",
+      "subjects": [
+        "to change rules for the state's housing finance agency; one part would end a $100 limit on campaign gifts from some firms that work for it t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

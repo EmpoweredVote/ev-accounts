@@ -2326,6 +2326,31 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1b307ff133de24cf0345e3615941af6fc8a39d57ae0bcf8998273b151074b729",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/senate-joint-resolution/19",
+      "date": "2014-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-19-2013",
+      "act": "nay",
+      "motion": "On the cloture motion",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US Senate, On the cloture motion, 2014-09-11: nay (tally 54-42).",
+      "subjects": [
+        "a proposed constitutional amendment to let Congress and the states set limits on the money raised and spent in elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

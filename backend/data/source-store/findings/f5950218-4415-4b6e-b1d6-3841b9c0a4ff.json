@@ -133,6 +133,31 @@
           "sha256": "a57be8e34128af79f72841d1977e8d198b41db7121bc6a3e1d9eb5d9e7c948cc"
         }
       }
+    },
+    {
+      "id": "d2387e286c569ab55bad935ed42eb67e897bfba384620f985d8c44290a7fb8a7",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2017/legislation/H0270/",
+      "date": "2017-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-H-270-2017",
+      "act": "yea",
+      "motion": "Legislature Rules Suspended: Ayes 69 Nays 0 Abs/Excd 1, read three times –",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ID House, Legislature Rules Suspended: Ayes 69 Nays 0 Abs/Excd 1, read three times –, 2017-03-14: yea (tally 53–16).",
+      "subjects": [
+        "to stop local governments from using public money to push for or against a bond or tax vote"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

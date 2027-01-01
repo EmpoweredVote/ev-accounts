@@ -557,6 +557,28 @@
         "fetched_at": "2026-12-31T02:35:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "da88cb0d0cfcf613c382d91db5f940798c91cf1c91fada67e220012108d72222",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/7061",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-7061-2024",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 7061 (2024): Campaign Finance",
+      "subjects": [
+        "to end public money for candidates for statewide office who agree to spending limits, if voters approve"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

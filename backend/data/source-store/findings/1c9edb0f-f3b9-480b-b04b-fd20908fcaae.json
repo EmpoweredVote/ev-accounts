@@ -1656,6 +1656,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "64c5fe92f246ea663129678c0dd41f8c8342724aac3e96c33562c0facd3ed629",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/BillInfo.aspx?i=244208",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "LA-HB-311-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 311 (2023): CONSTITUTION/AMENDMENT: (Constitutional Amendment) Prohibits the use of monies from a foreign government or nongovernmental source to fund elections",
+      "subjects": [
+        "a proposed constitutional amendment to stop private or foreign gifts from being used to run elections unless election law allows it"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

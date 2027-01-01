@@ -2767,6 +2767,56 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bdde74d0d1a495a4f344467d9c2a7f4c4c4a8295bbeb11974a5e636734fa2ce8",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320140AB1728",
+      "date": "2014-08-20",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1728-2013",
+      "act": "yea",
+      "motion": "3rd Reading AB1728 Garcia By Cannella",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1728 Garcia By Cannella, 2014-08-20: yea (tally 27–7).",
+      "subjects": [
+        "to stop officials of local water agencies from taking more than $250 in campaign gifts from people with a contract or permit decision before"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "44b9834a3a8ac82e8c7290ea1e99686c830dc2ba1c0a4011bfbb8787e2c422ca",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201120120AB1241",
+      "date": "2011-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1241-2011",
+      "act": "yea",
+      "motion": "3rd Reading AB1241 Norby By Wright",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1241 Norby By Wright, 2011-09-01: yea (tally 19–20).",
+      "subjects": [
+        "to exempt elected officials from a rule that bars officers of an agency from taking more than $250 from people with a license or permit deci"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

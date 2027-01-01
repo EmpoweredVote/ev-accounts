@@ -379,6 +379,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe214d6667a5ff45cffe307a714726c1a218088af6fa3cc956cdf067608e0680",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/senate-bill/3471",
+      "date": "2008-09-17",
+      "date_precision": "day",
+      "instrument_id": "US-S-3471-2008",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3471 (2008): A bill to prohibit government-sponsored enterprises from making lobbying expenditures, political contributions, or other certain contributions.",
+      "subjects": [
+        "to ban the home loan companies Fannie Mae and Freddie Mac from lobbying and from giving to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1959,6 +1959,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d8a5f1113f98b50ace9bfa0e9e7ea3514aa1964e4aafa278c74ebb1670970e8d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4705",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4705-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4705 (2023): Stopping Teachers Unions from Damaging Education Needs Today Act",
+      "subjects": [
+        "to set new rules for the National Education Association, a teachers' union, including a ban on giving to or taking part in political campaig"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

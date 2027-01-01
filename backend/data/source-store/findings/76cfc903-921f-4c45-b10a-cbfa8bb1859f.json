@@ -516,6 +516,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c1fd2cf344ac01f457d9b63e5ae974008f57bef39308a381298548245fb19f81",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1384",
+      "date": "2026-07-09",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1384-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.Res. 1384 (2026): Expressing the sense of the House of Representatives that Congress must urgently take all appropriate measures to guarantee civil rights and fair political repr",
+      "subjects": [
+        "that calls for action on voting rights, fair representation and the courts, and criticizes court decisions on voting and campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

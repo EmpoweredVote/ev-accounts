@@ -2089,6 +2089,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "62d026ddd06dbdcb82ee7962b8c7df5fe25d52b1c8126d0f214d67df0407077a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/senate-bill/2702",
+      "date": "2004-07-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-2702-2004",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2702 (2004): First Amendment Restoration Act",
+      "subjects": [
+        "to let companies and unions pay for ads that name a candidate close to an election, to end a rule that such spending be reported, and to sto"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

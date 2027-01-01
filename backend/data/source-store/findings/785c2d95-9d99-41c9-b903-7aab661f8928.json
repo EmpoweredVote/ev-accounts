@@ -581,6 +581,50 @@
         "fetched_at": "2026-12-31T19:08:41Z",
         "method": "api"
       }
+    },
+    {
+      "id": "36af2597cf202d7fb6eb7ac50c1177d5ebe8f68091ee12ff92b72031eb518c7f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H3230",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3230-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3230 (2015): Limiting campaign contributions of non-natural persons",
+      "subjects": [
+        "to limit what a company, union or other group may give to a candidate or political committee to $1,000 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "043c7188c263481365c24489c6ac41a283ffbfccfbb38b4e73d6f49c3241b4d2",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/S390",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-S-390-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 390 (2015): Relative to campaign finance during special elections",
+      "subjects": [
+        "to let donors give up to the yearly limit again for each election when a special election and a general election fall in the same year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

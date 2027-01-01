@@ -2241,6 +2241,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "21e9687c81962b0df8e34fe61774949314e0b9ccd4f05427bdb17e274bb9c1ac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/110th-congress/senate-bill/3698",
+      "date": "2008-12-08",
+      "date_precision": "day",
+      "instrument_id": "US-S-3698-2008",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3698 (2008): Accountability for Economic Rescue Assistance Act of 2008",
+      "subjects": [
+        "to stop companies that took federal rescue money in the 2008 financial crisis from using that money for lobbying or political gifts"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

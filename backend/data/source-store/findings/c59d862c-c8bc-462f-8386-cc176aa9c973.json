@@ -2699,6 +2699,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c96b98f79d8d868cf79a70be934f2892a0e30ab172bf560608981b1414f44a56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1399",
+      "date": "2026-09-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1399-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 1399 (2025): Prior Approval Reform Act",
+      "subjects": [
+        "to let trade associations ask the owners and managers of their member companies for political gifts without getting each company's approval "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -3117,6 +3117,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8c830b474170331438451f4d75d58164da6300b5a3f5a25e851079583b9b0738",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/4975",
+      "date": "2006-03-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4975-2006",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4975 (2006): 527 Reform Act of 2006",
+      "subjects": [
+        "to make lobbyists report more about their work and gifts, to put limits on money given to political groups known as 527s, and to end limits "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

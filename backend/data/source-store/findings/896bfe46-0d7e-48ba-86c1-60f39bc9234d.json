@@ -1804,6 +1804,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e936b1871db35fc0f45e0179035ffe26714c6882f0416d9b6bee1fd0d3f176fc",
+      "kind": "record",
+      "url": "http://www.scstatehouse.gov/billsearch.php?billnumbers=4501&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4501-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4501 (2017): A BILL TO AMEND SECTION 8-13-1332, AS AMENDED, CODE OF LAWS OF SOUTH CAROLINA, 1976, RELATING TO UNLAWFUL CONTRIBUTIONS AND EXPENDITURES, TO PROHIBIT MEMBERS OF",
+      "subjects": [
+        "to ban state lawmakers, statewide officials and candidates for those offices from taking campaign gifts from utilities"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8fc3c3d50d9d204fbaa84ebe151b7979aef7d5145fd1602f9b0fa916b9487e70",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4333&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4333-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4333 (2019): Campaign contribution limits",
+      "subjects": [
+        "to raise the state's limits on gifts to candidates by tying them to the higher federal limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
