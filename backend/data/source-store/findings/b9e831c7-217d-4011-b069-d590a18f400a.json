@@ -430,6 +430,56 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd09490d861da727c280f4707ca8177807ec0276ebe9ad890c43fd33c6e8af2d",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-IP-0001",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "instrument_id": "MI-IP-1-2026",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, third reading, passed, 2026-08-25: yea (tally 77–26).",
+      "subjects": [
+        "to bar electric and gas utilities, companies with more than $250,000 a year in government contracts, and people and groups closely tied to t"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe49fa11f471014c09dfe8703b560de2c7b4b411054770a244f4d49d64955543",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2015-SB-0571",
+      "date": "2015-12-16",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-571-2015",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 504",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 504, 2015-12-16: yea (tally 58–48).",
+      "subjects": [
+        "that, among other changes, let candidates use new gifts to pay debts from an earlier election without counting them against that election's "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

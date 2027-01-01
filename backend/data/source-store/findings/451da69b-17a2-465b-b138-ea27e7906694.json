@@ -1614,6 +1614,50 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e18bb11eec1928c239df68fd9183157260a23e75f19b2c585873ee870a16df08",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72392",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-423-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 423 (2026): Government Transparency; campaign committees, independent committees, political action committees, and leadership committees from accepting contributions or don",
+      "subjects": [
+        "to limit the share of a candidate's money that may come from people and companies outside Georgia to half"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3933555a12a499291e59ef176519cbc63dee2f43371b841869f8e2dd52fabbc2",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59920",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-221-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 221 (2021): Ethics in Government; leadership committees; chairpersons; such committees may receive contributions and make expenditures; provide",
+      "subjects": [
+        "to let the governor, the lieutenant governor, party nominees for those offices and party caucuses in the legislature run leadership committe"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

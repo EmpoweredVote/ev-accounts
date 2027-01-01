@@ -1041,6 +1041,28 @@
         "fetched_at": "2026-12-31T05:38:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2308ffc4fc7817eed7b76f77d0c99739711db122938b10807fe34d7bb6e3b176",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/4177",
+      "date": "2015-12-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4177-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4177 (2015): Stop Foreign Donations Affecting Our Elections Act",
+      "subjects": [
+        "to make campaigns check the security code and the United States billing address of donors who give online by card"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

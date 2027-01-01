@@ -1165,6 +1165,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1bd0330823da2b3f40c2223ba9265d516eb039ba56ae502b3c2d5a119cdbb3d1",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25790",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-12-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2025-02-05: yea (tally 38–29).",
+      "subjects": [
+        "to count loans to a candidate or political committee toward the limits on what one donor may give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e2c24917128f4acf0968902c3c3ab37211c220dcf19160f29319947d78a55e2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23816",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1111-2023",
+      "act": "yea",
+      "motion": "House Do Pass",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass, 2023-01-31: yea (tally 31–37).",
+      "subjects": [
+        "to raise the yearly limits on what a person or organization may give to a candidate, from $4,000 to $5,000 for statewide offices and from $1"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

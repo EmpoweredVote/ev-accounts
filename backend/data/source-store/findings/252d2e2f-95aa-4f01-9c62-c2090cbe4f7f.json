@@ -335,6 +335,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b3a1e1d35b61784dec9e304f3b5dfea90247498c25afd6cd708869a757d242f3",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2019-HB-4446",
+      "date": "2019-06-20",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4446-2019",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 175",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 175, 2019-06-20: nay (tally 85–24).",
+      "subjects": [
+        "to let companies and unions pay to ship prizes and items bought from their political funds, and to change rules on how political committees "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

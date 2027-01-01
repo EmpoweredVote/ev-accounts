@@ -75,6 +75,28 @@
         "fetched_at": "2026-12-26T23:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fd479fdf7ce964a06bb16fb9200c08c8d4bda7d392aec6a570de5327046fdaa5",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab225",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-225-2013",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 225 (2013): Various changes in the campaign finance laws; exemption of certain electors from the requirement to present proof of identification when voting in an election; ",
+      "subjects": [
+        "to change many election rules; some parts would let companies spend on elections apart from campaigns, and give lobbyists more time each ele"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

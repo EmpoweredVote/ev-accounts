@@ -72,6 +72,31 @@
         "fetched_at": "2026-12-31T14:25:18Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0276b902618bcf272d62226e054fadc6ce72ef14e94f2709326370f16d1adf82",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201120120AJR22",
+      "date": "2012-03-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AJR-22-2011",
+      "act": "yea",
+      "motion": "AJR 22 WIECKOWSKI Assembly Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, AJR 22 WIECKOWSKI Assembly Third Reading, 2012-03-22: yea (tally 48–22).",
+      "subjects": [
+        "that asks Congress for a constitutional amendment to undo the Citizens United court decision, which let companies spend freely on elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

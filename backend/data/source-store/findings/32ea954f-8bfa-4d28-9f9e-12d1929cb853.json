@@ -840,6 +840,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3a7fd11c90287f5e9c5c3fc9be0e7de791b9bedd5675ee9b74637c20862604ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7802",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7802-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 7802 (2026): DISCLOSE Act of 2026",
+      "subjects": [
+        "to make groups that spend more than $10,000 on elections name their large donors, and to tighten the ban on foreign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

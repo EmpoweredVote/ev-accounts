@@ -897,6 +897,28 @@
         "fetched_at": "2026-12-31T05:38:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d5707a519b93b81372a89cb2a4d8a627b9bb7d57f5b5f8940e79158dd7757116",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/1816",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "FL-SM-1816-2020",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SM 1816 (2020): Free and Fair Elections",
+      "subjects": [
+        "that asks Congress to call a convention for a constitutional amendment on free and fair elections, in answer to Citizens United, a court dec"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

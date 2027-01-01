@@ -1440,6 +1440,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a163be79ea85aa20037a06fa5e39c9f3c97de29a4cf7d1e00e7ff4cc887a4e21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3345",
+      "date": "2021-12-08",
+      "date_precision": "day",
+      "instrument_id": "US-S-3345-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S. 3345 (2021): Protecting Ballot Measures from Foreign Influence Act",
+      "subjects": [
+        "to ban people and groups from other countries from giving money for or against state and local ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

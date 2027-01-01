@@ -456,6 +456,28 @@
         "fetched_at": "2026-12-28T12:50:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b03bcce30c8889eb94a9aa3e47b33cc3bf68020cb28f89611581134e17377fb3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0258.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-258-2022",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 258 (2022): Political Action Committee Amendments",
+      "subjects": [
+        "to punish political committees, and people who form one, that do not register with the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -534,6 +534,50 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5d2879b2a0f073d1c8f9677c53b732bfaf83c5a744aabba469fa309a4354bb38",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H678",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-678-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 678 (2019): An Act relative to prohibiting pay-to-play schemes",
+      "subjects": [
+        "to stop investment advisers from doing paid work for a government for two years after they, or their partners or top officers, gave to an of"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ff5218a689fd2f69d13ad6597125c47954781da7eee3154cd1a53ef262468cde",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H672",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-672-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 672 (2019): An Act relative to the administration of political action committees",
+      "subjects": [
+        "to let a nonprofit corporation, union, trade association or chamber of commerce pay some of the running costs of its political committee wit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

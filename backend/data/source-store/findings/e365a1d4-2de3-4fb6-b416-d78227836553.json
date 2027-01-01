@@ -2147,6 +2147,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c46c81643077e97721791f0ee899b0b4a5d9ded55f83b1bb0c8e0e3ef6e80148",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "nay",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On passage, 2021-03-03: nay (tally 220-210).",
+      "subjects": [
+        "to change many rules on voting, campaign money and ethics; one part would give House candidates who join a voluntary program six dollars fro"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1073,6 +1073,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "711e357b7ca1c1092d6d3fb97c18ee2e6121a870e3fe7b3cf73b60342fc9a322",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9771",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9771-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 9771 (2026): Stopping Foreign Influence in Elections Act of 2026",
+      "subjects": [
+        "to punish tax-exempt groups that take gifts from foreign donors and then give money to political committees or to some other nonprofits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

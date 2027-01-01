@@ -1960,6 +1960,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2156d84f0bfadb22f38243fad12090ae5c1a9b758c9a064927c7acc446f6f0e7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/127",
+      "date": "2013-06-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-127-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 127 (2013): To restore the Free Speech and First Amendment rights of churches and exempt organizations by repealing the 1954 Johnson Amendment.",
+      "subjects": [
+        "to let churches and other tax-exempt groups take part in political campaigns without losing their tax exemption"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

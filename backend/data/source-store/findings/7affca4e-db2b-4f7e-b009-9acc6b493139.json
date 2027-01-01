@@ -1390,6 +1390,28 @@
         "fetched_at": "2026-12-31T05:02:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1573af490871a915a8d48260812eb970a4b9921b5093a53c4b8295e3156177ce",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1597",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "instrument_id": "US-S-1597-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 1597 (2025): Paycheck Protection Act",
+      "subjects": [
+        "to stop the federal government from taking union dues and political gifts out of its workers' pay"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -786,6 +786,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "378be61c4834fef67c0045061ca5f248e786132cb0d9fa15a0ab95bab2f2875b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB3903",
+      "date": "2017-05-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3903-2017",
+      "act": "nay",
+      "motion": "Amended RV#835",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, Amended RV#835, 2017-05-04: nay (tally 107–40).",
+      "subjects": [
+        "to let judges and candidates for judge give more campaign money to party committees and party groups"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
