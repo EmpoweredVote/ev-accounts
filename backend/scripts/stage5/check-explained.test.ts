@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pagesProblem, codeMismatch, missing, unreadWords, laterWords, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft, wordsNotStored } from './check-explained.js';
+import { pagesProblem, codeMismatch, missing, unreadWords, laterWords, pagesLeftOut, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft, wordsNotStored } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, quotes: 1, ...o });
@@ -122,6 +122,21 @@ describe('laterWords', () => {
     expect(laterWords({ findings: [f({ kind: 'record' })] }, 'abortion', code)).toBe(false);
     expect(laterWords({ findings: [f()] }, 'abortion', { ...code, outcome: 'no-stance' })).toBe(false);
     expect(laterWords(null, 'abortion', code)).toBe(false);
+  });
+});
+
+describe('pagesLeftOut', () => {
+  const f = (id: string, url: string, kind = 'own-words') => ({ id, url, kind, topic_keys: ['healthcare'] });
+  const store = { findings: [f('old', 'https://archive.example/2020'), f('new', 'https://site.example/now'), f('bill', 'https://leg.example/b', 'record'), f('other', 'https://x.example')] };
+  const code = { outcome: 'seated', value: 2, finding_ids: ['old', 'new', 'bill'] };
+  it('names the page of cited own words that is not among the sources, also when another quote is stored (healthcare, 2027-01-01)', () => {
+    expect(pagesLeftOut({ outcome: 'seated', source_urls: ['https://site.example/now'] }, store, code)).toEqual(['https://archive.example/2020']);
+  });
+  it('passes when every cited page is a source, for a blank, for a bill record, and for words the code does not cite', () => {
+    expect(pagesLeftOut({ outcome: 'seated', source_urls: ['https://site.example/now', 'https://archive.example/2020'] }, store, code)).toEqual([]);
+    expect(pagesLeftOut({ outcome: 'doesnt-fit', source_urls: [] }, store, code)).toEqual([]);
+    expect(pagesLeftOut({ outcome: 'seated', source_urls: [] }, store, { ...code, finding_ids: ['bill'] })).toEqual([]);
+    expect(pagesLeftOut({ outcome: 'seated', source_urls: [] }, null, code)).toEqual([]);
   });
 });
 
