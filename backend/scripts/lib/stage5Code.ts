@@ -69,9 +69,21 @@ export const signedLetter = (f: Finding): boolean => f.kind === 'record' && f.ac
  * inform.compass_topic_roles has evidence_basis `record`.
  */
 export const LOCAL_LEVER_TOPICS: ReadonlySet<string> = new Set(['fossil-fuels', 'campaign-finance']);
-/** The body's own numbered ordinance, voted Yes. A resolution that states a position never passes (local.lr5). */
-export const ownOrdinance = (f: Finding): boolean =>
-  f.kind === 'record' && f.local_record === true && f.act === 'yea' && /\bordinance no\. ?\S*\d/i.test(f.motion ?? '') && !/\bresolution\b/i.test(f.motion ?? '');
+/**
+ * Resolutions that set the local rule themselves, as an ordinance does: a `policy` item (rulings local.lr1 and local.lr2).
+ * California lets a city set its limit on gifts "by ordinance or resolution" (Government Code 85702.5). Add one by topic,
+ * body and number, and only after its whole text was read. A resolution that states a position never belongs here (local.lr5).
+ */
+export const RULE_RESOLUTIONS: Readonly<Record<string, readonly RegExp[]>> = {
+  'campaign-finance': [/^Carson Resolution No\. 20-175(?!\d)/],
+};
+/** The body's own numbered ordinance, voted Yes or sponsored, or a Yes on a listed resolution that sets the rule. A resolution that states a position never passes (local.lr5). */
+export const ownOrdinance = (f: Finding): boolean => {
+  if (f.kind !== 'record' || f.local_record !== true) return false;
+  const motion = f.motion ?? '';
+  if (f.act === 'yea' && (f.topic_keys ?? []).some((k) => RULE_RESOLUTIONS[k]?.some((r) => r.test(motion)))) return true;
+  return (f.act === 'yea' || f.act === 'sponsor') && /\bordinance no\. ?\S*\d/i.test(motion) && !/\bresolution\b/i.test(motion);
+};
 
 /** Problems with one code, in plain words; an empty list means it passes. */
 export function checkCode(code: Stage5Code, pf: PersonFindings, now: Date = new Date()): string[] {

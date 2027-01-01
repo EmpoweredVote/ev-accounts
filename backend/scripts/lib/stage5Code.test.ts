@@ -73,7 +73,7 @@ describe('checkCode', () => {
   });
 
   it("lets the body's own numbered ordinance seat alone only where the body sets the rules (ruling local.lr1)", () => {
-    const f = (motion: string, act: 'yea' | 'nay' = 'yea', topic = 'fossil-fuels') => ({ ...local, motion, act, topic_keys: [topic] }) as Finding;
+    const f = (motion: string, act: 'yea' | 'nay' | 'sponsor' = 'yea', topic = 'fossil-fuels') => ({ ...local, motion, act, topic_keys: [topic] }) as Finding;
     const try1 = (x: Finding, topic = 'fossil-fuels') => checkCode(code({ topic_key: topic, value: 1, finding_ids: [x.id] }), person([x])).join();
     expect(try1(f('Los Angeles Ordinance No. 187709: no new oil or gas wells'))).toBe('');
     expect(try1(f('Resolution R-314089 on Ordinance No. 12'))).toMatch(/never seats alone/);
@@ -81,7 +81,14 @@ describe('checkCode', () => {
     expect(try1(f('Los Angeles Ordinance No. 187709', 'nay'))).toMatch(/never seats alone/);
     expect(try1(f('Los Angeles Ordinance No. 187709', 'yea', 'voting-rights'), 'voting-rights')).toMatch(/never seats alone/);
     expect(try1(f('San Fernando Ordinance No. 1727: limit on gifts raised', 'yea', 'campaign-finance'), 'campaign-finance')).toBe('');
-    expect(try1(f('Carson Resolution No. 20-175: no limit on gifts', 'yea', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
+    // Sponsoring the body's own ordinance is an act of theirs like a Yes; sponsoring a position is not.
+    expect(try1(f('St. Louis Ordinance No. 71922 (Board Bill 95): limits on gifts for one more office', 'sponsor', 'campaign-finance'), 'campaign-finance')).toBe('');
+    expect(try1(f('Berkeley Resolution No. 71700-N.S.: support for a state bill', 'sponsor', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
+    // A resolution counts only when it is on the list of those that set the rule themselves (local.lr2), each read in full.
+    expect(try1(f('Carson Resolution No. 20-175: no limit on gifts to candidates for city office', 'yea', 'campaign-finance'), 'campaign-finance')).toBe('');
+    expect(try1(f('Carson Resolution No. 20-1750: support for a state bill', 'yea', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
+    expect(try1(f('Carson Resolution No. 20-175: no limit on gifts', 'nay', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
+    expect(try1(f('Carson Resolution No. 20-175: no limit on gifts'))).toMatch(/never seats alone/);
   });
 
   it('needs own words beside any local record a seat cites', () => {
