@@ -17,8 +17,8 @@ for base in ('research', 'evidence'):
     src, keep = f'{B}/{base}.csv', f'{B}/{base}-with-held.csv'
     if not os.path.exists(src): continue
     if not os.path.exists(keep): shutil.copy(src, keep)
-    rows = list(csv.DictReader(open(src)))
-    cols = list(rows[0].keys())
+    rd = csv.DictReader(open(src)); rows = list(rd)
+    cols = list(rd.fieldnames or [])   # from the header: a batch of explained people can have an evidence.csv without rows
     out = [r for r in rows if r['full_name'] not in names]
     with open(src, 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(out)

@@ -739,6 +739,18 @@ def drop_held_keeps_first_full_copy(t):
 
 
 @check
+def drop_held_with_header_only_evidence(t):
+    """A batch of explained people can have an evidence.csv with a header and no rows: the held person still leaves research.csv, and the header stays."""
+    B = batch(t, [('Ann A', 'a'), ('Bob B', 'b')], [{'full_name': n, 'topic_key': 't', 'evidence_type': 'record'} for n in ('Ann A', 'Bob B')],
+              [{'full_name': 'Ann A', 'topic_key': 't', 'source_url': 'https://x', 'snippet': 's', 'snippet_index': '1'}])
+    head = open(f'{B}/evidence.csv').readline(); open(f'{B}/evidence.csv', 'w').write(head)
+    open(f'{B}/held.txt', 'w').write('b\n')
+    run('drop_held.py', B)
+    assert [r['full_name'] for r in read_csv(f'{B}/research.csv')] == ['Ann A']
+    assert open(f'{B}/evidence.csv').read().split() == head.split(), 'the header must stay as it was'
+
+
+@check
 def uncite_packs_left_and_drops_snippets(t):
     B = batch(t, [('Ann A', 'a')], [{'full_name': 'Ann A', 'topic_key': 't', 'evidence_type': 'record', 'urls': ['https://x/1', 'https://x/2']}],
               [{'full_name': 'Ann A', 'topic_key': 't', 'source_url': u, 'snippet': 's', 'snippet_index': '1'} for u in ('https://x/1', 'https://x/2')])
