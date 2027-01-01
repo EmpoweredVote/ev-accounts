@@ -1745,6 +1745,56 @@
         "fetched_at": "2026-12-30T20:39:25Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e878021daf2d72626542e35cb2538dc298a5417711a373e9abce92347ef3fce",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-110",
+      "date": "2021-06-28",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-110-2021",
+      "act": "nay",
+      "motion": "conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH House, conference report agreed to, 2021-06-28: nay (tally 84–13).",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 48",
+        "fetched_at": "2027-01-01T06:25:02Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a8dcec978e534b1f0b7f828e7cd382c1dc17147394cc7f0051303bb7d4942817",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment",
+      "gate_by_topic": {
+        "school-vouchers": "multi-subject"
+      },
+      "note": "US House, On Motion to Concur in the Senate Amendment, 2025-07-03: nay (tally 218-214).",
+      "subjects": [
+        "set taxes and spending for many programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 48",
+        "fetched_at": "2027-01-01T06:25:02Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
