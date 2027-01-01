@@ -1920,6 +1920,10 @@ cannot confirm (`below-threshold`), in this order:
 - **Only a Ballotpedia page as the source:** a survey answer is linked as `<page>#Campaign_themes`, in the finding too. A
   placement on the plain page alone turns master red, so the approval gate and `summary-write.ts` refuse it. Add the
   ending only after `check-survey-passages.ts` says the words are a survey answer.
+  🔴 **The gate says `ballotpedia-only` for a real survey answer until the batch holds `survey-sections.json`** (the address without its
+  ending → the text of the whole "Campaign themes" section, from our saved page; `stance-gate.ts` header). It is a missing file, not a
+  refusal: library books held a placement for it (2027-01-01). Give a second passage that says the person completed the
+  survey in that year. A person still reviews a placement that rests only on a survey (ruling `stage5.candidate-connection`).
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
   A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
   allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
@@ -1930,6 +1934,10 @@ cannot confirm (`below-threshold`), in this order:
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
   give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
+  For a batch whose page a person's browser opened, give the verifier `--no-page-requests --rung-page-checked "Name"` in the
+  rehearsal and in the write; without the first it asks the closed site again and can hang (library books, 2027-01-01).
+- **The name check refuses a reprint: look for the original first.** A voter guide printed a middle name that our record lacks; the
+  person's own archived page had the same words and the name as we have it. Never add a name to our record to pass a check.
 - 🔴 **VOTE411 guides** (`onyourballot.vote411.org`) answer "Forbidden" to everyone, and the terms of the site forbid automated
   queries and copying without the League's written permission. Do not open them one by one: ask archive.org once, then list the
   people. The way in is a request to the League of Women Voters for a data export, one request for all topics
@@ -2057,6 +2065,8 @@ cannot confirm (`below-threshold`), in this order:
      it with the browser's own save command and closes only that tab. Only with the person present and their yes for those pages, one page at a
      time; exit 3 is a human check or a block: stop there. It also serves archive.org copies of sites that no longer exist, which our tool
      refuses because there is no robots file left to read.
+     **When archive.org answers "suspected bot traffic" (429, also on its robots file), stop asking by script** and, with the person present
+     and their yes, open the page this way (2027-01-01). No person present: list the page as waiting. Run the script itself or with `zsh`, never `bash`.
    - 🔴 **One page of a site, then look, then the next. Never queue addresses.** `page_window.cjs open` puts a human check, a block page or a
      short error page in `<out>/refused/`, leaves it out of the manifest and ends with code 3: a script that opens a list must end there. On
      2026-12-31 three requests had gone to vpap.org before anybody saw its check. The runner answers it in the window; then open the same
