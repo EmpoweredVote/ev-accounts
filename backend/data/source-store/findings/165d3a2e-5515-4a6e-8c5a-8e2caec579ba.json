@@ -1,6 +1,31 @@
 {
   "politician_id": "165d3a2e-5515-4a6e-8c5a-8e2caec579ba",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a7b41f3bc9d2d7ef5ce34dc190d26daf8201f720c4b3949c6c654e5e73eebd4d",
+      "kind": "own-words",
+      "url": "https://wicklundforassembly.com/#:~:text=Steve%20will%20protect%20the%20Wisconsin%20Parental%20Choice",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Steve will protect the Wisconsin Parental Choice Program, push for full curriculum transparency, and require that 70 percent of school operating dollars reach the classroom rather than administration.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28d55bf9ff5cc32e9b70057bc16f8fabbf9799e7cc420cb2d35cbc63dbaf8ce3",
+          "sha256": "28d55bf9ff5cc32e9b70057bc16f8fabbf9799e7cc420cb2d35cbc63dbaf8ce3"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

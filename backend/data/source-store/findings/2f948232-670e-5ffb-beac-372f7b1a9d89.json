@@ -42,7 +42,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/f29aff5822029730710d5aecc3d76bfa5cfb874b44daa6fb5089c4f3eff29db6",
+          "sha256": "f29aff5822029730710d5aecc3d76bfa5cfb874b44daa6fb5089c4f3eff29db6"
+        }
+      }
+    },
+    {
+      "id": "1fba41dd4115c50f4bc9ea995f10455d30c1519bf9b7352c2f3b4940df142cec",
+      "kind": "own-words",
+      "url": "https://www.nickyforstaterep.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Nicky supports educational choice, strong academic standards, and removing unnecessary state barriers so families can choose public, private, charter, cyber, or homeschool education without being penalized.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b43b5c7691f672b04fd89a58cc868fe7dfc9e836fbf0e06c5ecd5afe20246e34",
+          "sha256": "b43b5c7691f672b04fd89a58cc868fe7dfc9e836fbf0e06c5ecd5afe20246e34"
+        }
       }
     }
   ],

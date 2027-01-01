@@ -1,6 +1,31 @@
 {
   "politician_id": "707642a2-2ed6-5622-ae33-5fb96f7ecc3e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bb904cb590df0fc884a38fd0651dba34dde65e7ed0acfa4811317722e08ccd45",
+      "kind": "own-words",
+      "url": "https://ilohi.ihb.in.gov/wp-content/uploads/2022/09/Dave-Cheatham-Transcript.pdf",
+      "date": "2022-09",
+      "date_precision": "month",
+      "passage": "And I didn't have a problem with giving money to private schools, I had a problem taking away from public schools",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c70a6831c2de21b8e5b09c1518bff715fdfa7d74751cd529d101841cec665006",
+          "sha256": "c70a6831c2de21b8e5b09c1518bff715fdfa7d74751cd529d101841cec665006"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

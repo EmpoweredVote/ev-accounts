@@ -1,6 +1,31 @@
 {
   "politician_id": "494202b1-2cf0-4780-b164-7ae84a1c5185",
-  "findings": [],
+  "findings": [
+    {
+      "id": "77e9be4905d2625d9814195698422c02a9731529e1c7a80b001a947cf8efe1c4",
+      "kind": "own-words",
+      "url": "https://votemichelleromero.com/priorities/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We recognize that school choice should be a right that every family enjoys.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/28fcd39f256ef9699e5c8562ca591517518bf4053b3ffea426126831823a4a3b",
+          "sha256": "28fcd39f256ef9699e5c8562ca591517518bf4053b3ffea426126831823a4a3b"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

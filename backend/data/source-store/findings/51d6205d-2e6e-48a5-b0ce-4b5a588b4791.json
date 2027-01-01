@@ -1,6 +1,31 @@
 {
   "politician_id": "51d6205d-2e6e-48a5-b0ce-4b5a588b4791",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a77314eb5c728597fcc3a727a6fa840489faf7a9ce1758185bc5fb471ac196e1",
+      "kind": "own-words",
+      "url": "https://www.drruizforarizona.com/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Rein in the universal ESA program that defunded $1B from public education.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/986457433e57bb90f33edcc435ec7ecd3ccafef384bca3932c625f491fba099b",
+          "sha256": "986457433e57bb90f33edcc435ec7ecd3ccafef384bca3932c625f491fba099b"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

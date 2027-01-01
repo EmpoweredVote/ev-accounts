@@ -1,6 +1,31 @@
 {
   "politician_id": "2a529101-10ae-5480-86ef-f9c5b270532b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "27f25ac16d02b3d99aea5b844200dbb7adf99aafe6325e045d2c20f9e144f2b2",
+      "kind": "own-words",
+      "url": "https://tnfirefly.com/news/house-district-80-challengers-divided-over-support-of-public-charter-schools-and-accountability",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Before expanding Education Freedom Scholarship Programs, we should assess the academic outcomes, financial impact, and accountability measures",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/017b93e144e12d780823061225a032461c12cbf7ee386ac89d85b17e527a5003",
+          "sha256": "017b93e144e12d780823061225a032461c12cbf7ee386ac89d85b17e527a5003"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

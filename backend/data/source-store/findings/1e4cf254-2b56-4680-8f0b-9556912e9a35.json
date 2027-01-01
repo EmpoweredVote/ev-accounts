@@ -1199,7 +1199,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (fossil-fuels step 24)",
         "fetched_at": "2026-12-24T11:04:44Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/79cb8134ce45f588ab5b75c6acafe4ded78f0df3769312927421d595eb4d4cff",
+          "sha256": "79cb8134ce45f588ab5b75c6acafe4ded78f0df3769312927421d595eb4d4cff"
+        }
       }
     },
     {
@@ -1376,6 +1380,30 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2027-01-01T05:32:28Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "303ab6806b1613811d0a831a1b73d95052a62924399831f94fc1fe5c67545bd5",
+      "kind": "own-words",
+      "url": "https://www.pastorscottforhd15.com/#:~:text=School%20choice%20parental%20rights",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "School choice & parental rights",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fac92c11b0c998ad28ca16d0df7c90a041aed353dce2fb8e0932684911e84c11",
+          "sha256": "fac92c11b0c998ad28ca16d0df7c90a041aed353dce2fb8e0932684911e84c11"
+        }
       }
     }
   ],

@@ -188,7 +188,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:27:38Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04653c5b1d0f176106411a2fc2efedcc50fe9acac37ae345067edc15b4f3e0f8",
+          "sha256": "04653c5b1d0f176106411a2fc2efedcc50fe9acac37ae345067edc15b4f3e0f8"
+        }
       }
     },
     {
@@ -208,7 +212,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a4c170fbc7739e2d530afc5f368ed664486d62810d784444659d2be87d77c803",
+          "sha256": "a4c170fbc7739e2d530afc5f368ed664486d62810d784444659d2be87d77c803"
+        }
+      }
+    },
+    {
+      "id": "ac39f241ed6275012438e40362556204551e4e43d8aec2919b105e7dac119459",
+      "kind": "own-words",
+      "url": "https://elijahforcongress.com/index.html",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Ryan champions parental rights and school choice, empowering families to make the best decisions for their kids and have transparency on curriculum.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/29d9b8a6c49515fb0f7fd8b0229964e41a327c1622bf3f5d7d3fe29d16946654",
+          "sha256": "29d9b8a6c49515fb0f7fd8b0229964e41a327c1622bf3f5d7d3fe29d16946654"
+        }
       }
     }
   ],

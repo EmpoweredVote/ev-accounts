@@ -1,6 +1,31 @@
 {
   "politician_id": "05c0fc4a-bbfd-4a9f-a8ae-94032596908f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "97e67db9327aabc251a6bfaa7ab249b37053220c6645d283c1babe78a30bcc6e",
+      "kind": "own-words",
+      "url": "https://michelefor72.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "It is time to rein in the voucher program and require any school receiving taxpayer funds to meet the same accountability, transparency, and student protections that public schools follow.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6f8c746be3b507b13acff72a114d074b432b23308343d292c4b3a712a74ccc91",
+          "sha256": "6f8c746be3b507b13acff72a114d074b432b23308343d292c4b3a712a74ccc91"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
