@@ -468,11 +468,12 @@ def amendment_vote(f):
     """The reason line of a vote on a floor amendment (TX-SB-1-AMDT-95-2013), with its day and tally; None for any other
     finding. A LegiScan roll-call page names the bill and not the amendment, so it is no proof of what was voted on: the
     vote waits for the chamber's saved journal (official-lines.ts, takeUnmapped). Texas, school vouchers, 2026-12-30:
-    50 people rest on a House vote on a budget amendment, and each was held as "lacks a bill id"."""
+    50 people rest on a House vote on a budget amendment, and each was held as "lacks a bill id". The same for a vote on one vetoed item of a budget
+    (OH-HB-96-ITEM-27-2025, Ohio House, 2026-12-16)."""
     i = store_id(f.get('instrument_id'))
-    if not re.match(ST + r'-[A-Z]+-\d+-AMDT-[A-Z]?\d+-\d{4}$', i): return None
-    k = key({**f, 'instrument_id': re.sub(r'-AMDT-[A-Z]?\d+', '', i)})
-    return k and f"{f['act'].lower()}: an amendment's roll call in the {'Senate' if k['chamber'] == 'S' else 'House'} on {k['date']} with {k['yea']}-{k['nay']}"
+    if not (m := re.match(ST + r'-[A-Z]+-\d+-(?:(AMDT)-[A-Z]?\d+|ITEM-\d+)-\d{4}$', i)): return None
+    k = key({**f, 'instrument_id': re.sub(r'-(?:AMDT-[A-Z]?|ITEM-)\d+', '', i)})
+    return k and f"{f['act'].lower()}: {'an amendment' if m.group(1) else 'a vetoed item'}'s roll call in the {'Senate' if k['chamber'] == 'S' else 'House'} on {k['date']} with {k['yea']}-{k['nay']}"
 
 
 def acts():

@@ -856,6 +856,31 @@
         "fetched_at": "2026-12-31T22:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ce88d458568018a868bbfd9cae816cc162dd718f513c6bbe2211528c43b5c874",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/journals/journal_h_20261612/pdf/",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-96-ITEM-27-2025",
+      "act": "yea",
+      "motion": "Item 27 passed notwithstanding the objections of the Governor? (60 needed)",
+      "note": "OH House, Shall item 27 of HB 96 pass notwithstanding the objections of the Governor?, 2026-12-16: yea (tally 48–47; 60 needed).",
+      "subjects": [
+        "create state-funded accounts for tuition at private schools without a state charter, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 42 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T07:13:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [
