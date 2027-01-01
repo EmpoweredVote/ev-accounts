@@ -1076,6 +1076,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "460001895102e564fcd1355cea9ea987cae424de06106b43dd02acf0f94b8432",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2013/H589",
+      "date": "2013-07-25",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-589-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "NC Senate, Third Reading, 2013-07-25: nay (tally 33–14).",
+      "subjects": [
+        "to change many election rules, such as requiring photo ID to vote; one part would raise the limit on gifts to candidates from $4,000 to $5,0"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1991,6 +1991,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "63e40ac8220582850dc30f8a2564ded7117c8403ccf8ae67d2bd4811f6dc317b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2101",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2101-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2101 (2017): Prior Approval Reform Act",
+      "subjects": [
+        "to let trade associations ask the owners and managers of their member companies for political gifts without getting each company's approval "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

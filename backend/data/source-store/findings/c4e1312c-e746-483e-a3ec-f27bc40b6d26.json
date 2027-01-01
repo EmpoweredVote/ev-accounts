@@ -2446,6 +2446,28 @@
       }
     },
     {
+      "id": "39ae56d4d4fed729170e1d04f3e9bc2e7eb19ac9b689c114a9c9808c3b47e279",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1375&Year=2019&Initiative=false",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1375-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 1375 (2019): Applying campaign contribution limits to candidates for all port districts.",
+      "subjects": [
+        "to put the limits on campaign gifts in place for candidates in all local districts that run ports"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "a661dffaf2170a342e97d96f5c59f549633d09278593966693b68fa330fef78e",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/24005/race/3964/election/899",

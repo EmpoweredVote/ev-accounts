@@ -667,6 +667,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "79bfa3b53e88d4b23c8b0d6a3e13aefbf799d6fc25014eea5d88d97e0c8fb3b1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/66138",
+      "date": "2024-03-21",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-368-2023",
+      "act": "yea",
+      "motion": "Passage: House Vote #733",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "GA House, Passage: House Vote #733, 2024-03-21: yea (tally 161–2).",
+      "subjects": [
+        "to ban people who are not U.S. citizens from giving to campaigns, and to make people who work for foreign governments or groups register wit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

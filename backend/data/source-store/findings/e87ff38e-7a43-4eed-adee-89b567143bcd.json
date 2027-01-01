@@ -702,6 +702,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "41d65ba23374ab04799041c5e6ab7d9aa7a93d2450daf7c557247c361cc0469c",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1019&year=2025&code=R&style=new",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1019-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1019 (2025): Modifies provisions relating to campaign finance",
+      "subjects": [
+        "to make clear that nonprofit corporations must report when they spend $500 or more for or against candidates or ballot measures, and to put "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

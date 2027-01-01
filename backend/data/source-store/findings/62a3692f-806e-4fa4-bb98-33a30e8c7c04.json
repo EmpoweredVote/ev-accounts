@@ -1424,6 +1424,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7183698d3aa95a437e69fe8032d8ecf548277c8ac7b7ebea2dcd93b5d4738965",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb139.html",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-139-2026",
+      "act": "yea",
+      "motion": "Veto Override RSN# 4165",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KY Senate, Veto Override RSN# 4165, 2026-04-14: yea (tally 32–6).",
+      "subjects": [
+        "to change many election rules, such as how voter lists are kept; some parts raise the limit on gifts of cash from $100 to $200 and tie the l"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

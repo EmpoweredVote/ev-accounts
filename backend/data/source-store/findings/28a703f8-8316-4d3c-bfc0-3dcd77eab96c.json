@@ -565,6 +565,28 @@
         "fetched_at": "2026-12-31T05:38:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b40457acceb2b10d6acc231bd202e4bc5c9911321753947f4ac6c10d2f2c1840",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H722",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-722-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 722 (2023): An Act to limit political spending by foreign-influenced corporations",
+      "subjects": [
+        "to keep companies with some foreign owners from spending money on elections apart from campaigns, and from giving to political committees th"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1081,6 +1081,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b47dc9a3f3d4103076b19a9ee7fbe811c61406088c6e13a02519890ae63788be",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2015/H125",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-125-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 125 (2015): Amend Constitution/Citizens United",
+      "subjects": [
+        "that asks Congress for a constitutional amendment to undo Citizens United, a court decision on election spending"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -967,6 +967,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "298bafda2a2c1ec44bc14b06489e43dd65bf0ef773e0e6595ce0236e148bb2da",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4669&session=119&summary=B",
+      "date": "2012",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4669-2011",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4669 (2012): Clean Elections Act",
+      "subjects": [
+        "to give public money to candidates for state offices who agree to take only small gifts from private donors, and to have all gifts to candid"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

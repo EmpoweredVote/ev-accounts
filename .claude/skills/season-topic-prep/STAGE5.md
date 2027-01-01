@@ -2054,6 +2054,11 @@ cannot confirm (`below-threshold`), in this order:
      three weeks after the meeting. Its first page answered 403 and loaded when opened once more in the same window. Try once more, then stop.
    - 🔴 **On Vote Smart, read the "By:" line before anybody gets the text.** The page stands on one official's list and can still be
      somebody else's article. On fossil-fuels (2026-12-27) both Vote Smart texts that were read were by another person than our list said.
+   - 🔴 **A Vote Smart page is a pointer, never a source** (ruling 2027-01-01). Each statement ends with a `Source:` link to the page the
+     words came from. Open that page, or an archive.org copy of that same address, and read and cite it. Do not cite Vote Smart and do
+     not take its copy at its word. Look for the words themselves: the live page may have changed since (healthcare, 2027-01-01: of
+     three originals tried, two were gone and the third no longer held the sentence on Medicaid). If neither the original nor an
+     archive copy can be read, the words are not used; the person's page is one nobody could read, not "nothing found".
    - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
      use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
      Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.

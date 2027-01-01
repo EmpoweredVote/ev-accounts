@@ -1467,6 +1467,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "de50e781f2327b0920af46c8dab1934bda68c65481c6e1f61dcda03b2aa0f4e3",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1500-1599/HB1504IN.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-1504-2024",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1504 (2024): Campaign finance; revise various provisions of laws related to.",
+      "subjects": [
+        "to change many campaign money rules, such as online reports, fines and audits; some parts set limits on gifts from corporations and stop pol"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
