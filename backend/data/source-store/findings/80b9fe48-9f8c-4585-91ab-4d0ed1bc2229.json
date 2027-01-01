@@ -1184,6 +1184,31 @@
         "fetched_at": "2026-12-30T23:40:22Z",
         "method": "api"
       }
+    },
+    {
+      "id": "034267d6962f5b388b5e88606a49ef929631f4fd4c680eb4b76f71a05150a166",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2639",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2639-2025",
+      "act": "yea",
+      "motion": "subcommittee: recommend reporting",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, subcommittee: recommend reporting, 2025-01-28: yea (tally 3–4).",
+      "subjects": [
+        "give parents tax credits for private school tuition and homeschool costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

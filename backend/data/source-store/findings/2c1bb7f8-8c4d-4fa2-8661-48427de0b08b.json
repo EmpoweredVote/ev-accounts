@@ -746,6 +746,51 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5a1074e885ea8739786240a61358fa79026acbd3afec6c5cc05fa49011144221",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/committee_meeting_hearing_items/30648/votes/45051",
+      "date": "2026-04-30",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1292-2026",
+      "act": "yea",
+      "motion": "committee: postpone indefinitely",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CO House, committee: postpone indefinitely, 2026-04-30: yea (tally 11–0).",
+      "subjects": [
+        "set rules, such as on discrimination, for schools that get scholarship money from groups funded with public money or tax credits"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4f5dd2aa7bba586c39479273e3422289cde85741fc729a43a7fae3970438209e",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/jacqueline-phillips",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I also stood up against discriminatory voucher programs that left students with disabilities behind",
+      "note": "own words on public money for private school (step 47)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
