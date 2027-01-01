@@ -2067,6 +2067,12 @@ cannot confirm (`below-threshold`), in this order:
      one race only. Before you write "did not answer", open the page of every other race the person ran in
      (`/race/<n>/election/<n>`), primaries too. On abortion (2026-12-27) one member of Congress had left three questionnaires
      empty and had answered the fourth, and that answer gave the placement.
+   - 🔴 **A page found by a name search belongs to a person only after its title was compared with the name.** Compare full name, state
+     and office. On school library books (2027-01-01) 2 of 4 guide pages and 5 of 5 news pages opened in a trial were not about the
+     person they were listed for, and 14 of 17 doubtful guide addresses were somebody else's. Two traps in a script: a title holds
+     `&#x27;` for an apostrophe (O'Brien looked like somebody else), and a surname alone matches anybody (one Hunter Smith page was
+     listed for five people). The reverse trap: a guide page for a whole race ("House District 24") names nobody in its title and is
+     still that person's questionnaire. Match it by race, or its people are filed as "nothing found" beside an unread page.
    - 🔴 **A guide page with an answer has sister pages for the other races. Look them up at once, against the roster.** The guide asked
      every candidate the same question. On 2020-election (2026-12-26) three guides had 12 sister pages with the answers of 8 more people:
      6 of them stood as "nothing found" and 2 as explained. Start from the guide's own index page or its address pattern, open the pages
