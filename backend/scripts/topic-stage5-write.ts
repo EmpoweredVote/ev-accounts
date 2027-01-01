@@ -2,7 +2,7 @@
  * topic-stage5-write.ts — Stage 5 step 7: write a batch's research outcomes and checked passages to the DRAFT season.
  *
  *   npm run topic:stage5-write --prefix backend -- --topic <key> --research <abs topic folder> --season draft
- *        --csv-out <abs research.csv> [--units federal,state:in,…] [--skip-ids <abs file>] [--store <abs store root>]
+ *        --csv-out <abs research.csv> [--units federal,state:in,…] [--skip-ids <abs file>] [--batch-ids <abs file>] [--store <abs store root>]
  *   npm run topic:stage5-write … (same flags, without --csv-out) --apply
  *
  * Reads `<research>/stage5/roster.tsv`, every `<research>/stage5/codes/<politician_id>.json`, the people's saved
@@ -30,6 +30,8 @@
  * Opens its own pg Pool from DATABASE_URL, loaded by lib/cliEnv.ts; never prints it.
  * `--skip-ids` names a file of politician ids (one per line, blanks ignored) that this run leaves out, as if their
  * codes were not on file: the held and moved people of a batch (`write-batch.sh` passes them). Nothing is moved.
+ * `--batch-ids` names the file of the people the batch is for. Somebody coded in the unit after the skip list was made is on
+ * neither list: a dry run names them, and `--apply` writes nothing (8 people were written that way, 2026-12-31).
  *
  * Exit 0 = planned (or written); 3 = some codes or passages were refused (listed); 2 = a usage or input error.
  */
@@ -45,7 +47,7 @@ import { parseUnit } from './lib/stage5Find.js';
 import { readQuoteChecks } from './lib/stage5QuoteCheck.js';
 import { parseRosterTsv } from './lib/stage5Roster.js';
 import { loadRungContext } from './lib/stage5RungCheck.js';
-import { applyBatch, applyBlocker, assertDraftSeason, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
+import { applyBatch, applyBlocker, assertDraftSeason, outsideBatch, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
 import { olderSeasonUnread } from './lib/stage5OlderSeason.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
 import { refusingBarred } from './lib/barredSites.js';
@@ -108,6 +110,13 @@ async function main(): Promise<number> {
   for (const name of existsSync(dir) ? readdirSync(dir).filter((n) => n.endsWith('.json')).sort() : []) {
     const code = Stage5CodeSchema.parse(JSON.parse(readFileSync(join(dir, name), 'utf8')));
     if (code.topic_key === topic && names.has(code.politician_id)) codes.push(code);
+  }
+  const batchFile = flag('--batch-ids');
+  const outside = batchFile ? outsideBatch(codes.map((c) => c.politician_id), readFileSync(abs('--batch-ids', batchFile), 'utf8')) : [];
+  if (outside.length) {
+    const say = `OLD SKIP LIST: ${outside.length} coded after this batch's lists were made, and not in ${batchFile}: ${outside.join(' ')}. Put them in moved.txt, or build the batch again from step 0.`;
+    if (apply) throw new Error(`NOT WRITTEN: ${say}`);
+    console.log(say);
   }
   const findings = new Map<string, PersonFindings>();
   for (const c of codes) {
