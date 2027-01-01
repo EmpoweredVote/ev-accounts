@@ -1,6 +1,53 @@
 {
   "politician_id": "556e4303-9d45-4540-8bba-617da6641bfe",
-  "findings": [],
+  "findings": [
+    {
+      "id": "06387234fa4310e7129a7440f71529e989f35d79fc3fd821d419f922446de038",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_claremont.pdf",
+      "date": "2006-01-10",
+      "date_precision": "day",
+      "passage": "Each candidate seeking election to the Claremont City Council shall file a statement disclosing the receipt of any campaign contribution in excess of Ninety- Nine Dollars ($99.00) during any calendar year",
+      "act": "yea",
+      "motion": "Claremont Ordinance No. 2006-01: reports of campaign gifts",
+      "local_record": true,
+      "note": "Claremont City Council, 2006-01-10: Calaycay yes, one member no. The rule of 2001 asked for reports of gifts above $50.00. The limit on gifts itself ($250 a year) did not change.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b4995c51b11f2cf01e4dedd063e15afb7cc2df74a1fe25d617a940ba7c354c7a",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_claremont.pdf",
+      "date": "2006-01-10",
+      "date_precision": "day",
+      "passage": "Calaycay, Taylor, Yao, Mayor Baldonado McHenry None None",
+      "act": "yea",
+      "motion": "Claremont Ordinance No. 2006-01: reports of campaign gifts",
+      "local_record": true,
+      "note": "The certified vote, read from a scan: the four names stand in the Yes line, McHenry in the No line.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

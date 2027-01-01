@@ -742,3 +742,18 @@ describe('checkNameProximity: congress.gov cosponsor lists', () => {
     expect(at('Ivey, Glenn [MD-4], Hernández, Pablo Jose [PR-At Large]', 'Pablo José Hernández', 'Hernández')).toBe('name_not_present');
   });
 });
+
+describe('checkNameProximity: a double surname with a stray space at its hyphen (scanned pages)', () => {
+  const check = (fullName: string, lastName: string, page: string) =>
+    checkNameProximity({ fullName, lastName, pageText: page, matchOffsetInNormalized: 0 }).verdict;
+  it('reads "Davis -Holmes" and "Davis- Holmes" as Davis-Holmes', () => {
+    expect(check('Lula Davis-Holmes', 'Davis-Holmes', 'AYES: COUNCIL MEMBERS- Dear, Davis -Holmes, Hilton, Hicks')).toBe('verified');
+    expect(check('Lula Davis-Holmes', 'Davis-Holmes', 'AYES: Dear, Davis- Holmes, Hilton')).toBe('verified');
+  });
+  it('does not join two people, a list, or part of a longer name', () => {
+    expect(check('Lula Davis-Holmes', 'Davis-Holmes', 'AYES: Davis - Holmes, Hilton')).toBe('name_not_present');
+    expect(check('Lula Davis-Holmes', 'Davis-Holmes', 'AYES: Davis, Holmes, Hilton')).toBe('name_not_present');
+    expect(check('Lula Davis-Holmes', 'Davis-Holmes', 'AYES: Davis -Holmesley, Hilton')).toBe('name_not_present');
+    expect(check('Ann Holmes', 'Holmes', 'AYES: Davis, Hilton')).toBe('name_not_present');
+  });
+});

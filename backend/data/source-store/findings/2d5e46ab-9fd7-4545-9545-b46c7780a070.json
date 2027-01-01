@@ -1,6 +1,53 @@
 {
   "politician_id": "2d5e46ab-9fd7-4545-9545-b46c7780a070",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4d60d0290d9554db388e522334802863dac692e9783f312b82a96d8da8f708b7",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_temple_city.pdf",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "shall accept from any such person a contribution or contributions totaling more than $4,900 for any single election",
+      "act": "yea",
+      "motion": "Temple City Ordinance No. 22-1063: limit on gifts to council candidates, $4,900",
+      "local_record": true,
+      "note": "The state limit for cities without their own was also $4,900 in 2021 and 2022 (San Gabriel Resolution No. 20-66 prints it: \"set at $4,900 for elections held in calendar years 2021 and 2022\").",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "91ebc27ba0b1eb6d9390e7b1a68ddc1100c07dc084764a3245021675d320afff",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_temple_city.pdf",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "AYES: Councilmember - Chavez, Vizcarra, Man, Sternquist, Yu",
+      "act": "yea",
+      "motion": "Temple City Ordinance No. 22-1063: limit on gifts to council candidates, $4,900",
+      "local_record": true,
+      "note": "The vote as certified by the city clerk.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

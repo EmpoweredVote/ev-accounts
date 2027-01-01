@@ -1,6 +1,76 @@
 {
   "politician_id": "d1b1bc73-575f-444e-a2f8-46c04b07d3f8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8a5ca8bc9a6eb429e82c38527c7778c095e2724c5b3e6fc9bfb9535276c2149f",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_carson.pdf",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "passage": "the limits imposed by the State do not adequately consider local factors and unique circumstances found within the City",
+      "act": "yea",
+      "motion": "Carson Resolution No. 20-175: no limit on gifts to candidates for city office",
+      "local_record": true,
+      "note": "Carson City Council, 2020-11-17: yes (4 to 0, 1 abstained), its own item with a named vote. A state law put a default limit on cities without one of their own from January 1, 2021.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9fdea22f766b9331e03379422c40e68787bf8d4e6f7578bbf67b188cfcf57c4e",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_carson.pdf",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "passage": "desires and intends to establish \" no limit\" as the local limit on campaign contributions to elections for City office",
+      "act": "yea",
+      "motion": "Carson Resolution No. 20-175: no limit on gifts to candidates for city office",
+      "local_record": true,
+      "note": "What the resolution sets.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8503512953209777e40e19149f30804c04f63abb97a3cdb8c8511121ce430041",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_carson.pdf",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "passage": "AYES: COUNCIL MEMBERS- Dear, Davis -Holmes, Hilton, Hicks",
+      "act": "yea",
+      "motion": "Carson Resolution No. 20-175: no limit on gifts to candidates for city office",
+      "local_record": true,
+      "note": "The vote as certified by the city clerk.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

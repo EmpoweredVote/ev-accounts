@@ -1,6 +1,76 @@
 {
   "politician_id": "a4ff4532-57d7-49e1-8eea-9313ce347d53",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3bcaa295e3c0342856ce647d2d0c90e0b1e6be3c7e2150982e99062eef01be75",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_bellflower.pdf",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "passage": "In the absence of local regulations, Government Code § 85702. 5 establishes default campaign contribution limits. This is currently $ 5, 500 per election",
+      "act": "yea",
+      "motion": "Bellflower Resolution No. 24-12: city rules on campaign gifts, with the state's limit",
+      "local_record": true,
+      "note": "The resolution says what the state limit was at the time.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1debb15f5cecd6ca979e3b1385edb0386bd06c26b33e76fc982f2f957378d843",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_bellflower.pdf",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "passage": "is the same as established by the Political Reform Act, as implemented by the FPPC, less $ 1",
+      "act": "yea",
+      "motion": "Bellflower Resolution No. 24-12: city rules on campaign gifts, with the state's limit",
+      "local_record": true,
+      "note": "The limit in the policy attached to the resolution: the state limit less $1.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8a0da9e6cee8d7598ed590003719026788029d8bebbfa82de5202ae451ffb20f",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_bellflower.pdf",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "passage": "AYES: Council Members - Morse, Sanchez, Santa Ines, Dunton, and Mayor Koops",
+      "act": "yea",
+      "motion": "Bellflower Resolution No. 24-12: city rules on campaign gifts, with the state's limit",
+      "local_record": true,
+      "note": "The vote as certified by the city clerk.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

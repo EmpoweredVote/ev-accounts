@@ -1,6 +1,76 @@
 {
   "politician_id": "7e14a7c0-50dc-43ee-81b6-b86ae1ed10dc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7d70f2f27a1c5dd5ee61f723745feb7b6b33c44150a35afa5a8307c6a2d37ab9",
+      "kind": "record",
+      "url": "https://southpasadenaca.gov/files/assets/public/v/1/city-council/documents/2017-agendas/agenda-packet-10182017.pdf",
+      "date": "2017-10-04",
+      "date_precision": "day",
+      "passage": "MOTION BY COUNCILMEMBER KHUBESRlAN, SECOND BY COUNCILMEMBER JOE, CARRIED 5-0, to approve the Consent Calendar Item Nos. 10-15 and 18",
+      "act": "yea",
+      "motion": "South Pasadena Ordinance No. 2317: limit on campaign gifts, $1,000",
+      "local_record": true,
+      "note": "South Pasadena City Council, 2017-10-04: the ordinance was item 12, one of the items approved together. All five members voted yes; Mayor Cacciotti was one of them. The ordinance says that gifts from one person may not \"exceed the sum of one thousand dollars ($1,000)\" for one election, and its certificate lists \"AYES: Joe, Khubesrian, Mahmud, Schneider, and Mayor Cacciotti\".",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1792f99f980c328a1c1785950f6493f72a0ddea26fd61cf5dc743a61c24e792c",
+      "kind": "record",
+      "url": "https://southpasadenaca.gov/files/assets/public/v/1/city-council/documents/2017-agendas/agenda-packet-10182017.pdf",
+      "date": "2017-10-04",
+      "date_precision": "day",
+      "passage": "to adopt Ordinance No. 2317 entitled \"An Ordinance of the City Council of the City of South Pasadena, California, adding a new Article XIV to Chapter 2 (Administration) to the South Pasadena Municipal Code establishing City Campaign Contribution Regulations",
+      "act": "yea",
+      "motion": "South Pasadena Ordinance No. 2317: limit on campaign gifts, $1,000",
+      "local_record": true,
+      "note": "Item 12.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9707008a9f7880bad7e8fd24df8a8928dcb8ca65722b93275bd15f694806ed39",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_south_pasadena.pdf",
+      "date": "2017-10-04",
+      "date_precision": "day",
+      "passage": "to exceed the sum of one thousand dollars ($1,000)",
+      "act": "yea",
+      "motion": "South Pasadena Ordinance No. 2317: limit on campaign gifts, $1,000",
+      "local_record": true,
+      "note": "The limit for one giver and one election. Read from a scan.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
