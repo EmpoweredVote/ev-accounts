@@ -405,6 +405,7 @@ class FolderStore:
     def put(self, files):
         for s, (k, b) in files.items():
             if b:
+                if len(b) > int(os.environ.get('SAVED_PAGES_TEST_LIMIT') or MAX_FILE): raise Refused(f'storage refused {s[:12]}: 400 Payload too large')
                 with open(os.path.join(self.root, 'files', f'{s}.{EXT[k]}'), 'wb') as f: f.write(pack(k, b))
     def add(self, pages, files):
         F, P, fresh = self._t('files'), self._t('pages'), 0

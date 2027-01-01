@@ -48,6 +48,51 @@
           "sha256": "9d76f5d307df2a2381edcf3a884bc16b27a25d7fb2438cbc0c1037b39576fdf4"
         }
       }
+    },
+    {
+      "id": "8c35b48bdb16961438431892327c21ac443c2bfe30c54d61f5933614be8fbde3",
+      "kind": "record",
+      "url": "https://www.education.ne.gov/wp-content/uploads/2024/03/Draft-Minutes-March-7-8-2024.pdf",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "instrument_id": "NE-SBE-RULE10-2024",
+      "act": "yea",
+      "motion": "State Board of Education: direct the Commissioner to propose revisions to Rule 10 on the content of library, media, and technology resources",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Nebraska State Board of Education, 2024-03-08: yea (tally 3–5, motion lost). The motion does not say what the revisions would be.",
+      "subjects": [
+        "rules on school library resources"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 36, minutes on the state education department's own site",
+        "fetched_at": "2027-01-01T12:00:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "657d4ec54fcd443a9a4cbf2492d875d2f155f2e8d5c20627470008c24ce4e6a5",
+      "kind": "own-words",
+      "url": "https://nebraskapublicmedia.org/en/news/news-articles/board-of-education-votes-no-on-rule-impacting-content-in-school-libraries/",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "\"If we truly care about the mental health crises, and I know we do, I know each one of us do, and it's affecting youth,\" Tegtmeier said. \"I feel like it's imperative that we follow the professional knowledge and expertise of the mental health specialists.\"",
+      "note": "Quoted in a Nebraska Public Media report on the state board meeting of March 8, 2024. The report says this was the reason given for supporting the proposal on sexually explicit materials in school libraries. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 36, page saved in the shared store",
+        "fetched_at": "2027-01-01T12:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1,6 +1,32 @@
 {
   "politician_id": "18c822a5-51af-47cb-85bc-0dfe51911701",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f5bc6383c7297c3c390f040fdc711635f982453c17385a7548b6f862218e757f",
+      "kind": "record",
+      "url": "https://www.education.ne.gov/wp-content/uploads/2024/03/Draft-Minutes-March-7-8-2024.pdf",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "instrument_id": "NE-SBE-RULE10-2024",
+      "act": "nay",
+      "motion": "State Board of Education: direct the Commissioner to propose revisions to Rule 10 on the content of library, media, and technology resources",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Nebraska State Board of Education, 2024-03-08: nay (tally 3–5, motion lost). The motion does not say what the revisions would be.",
+      "subjects": [
+        "rules on school library resources"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 36, minutes on the state education department's own site",
+        "fetched_at": "2027-01-01T12:00:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
