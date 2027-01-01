@@ -12,6 +12,7 @@
  *              (A Washington state representative was hidden on every topic for a day, 2026-12-31)
  *   reason     the reasons file has a line for the person: <politician_id> TAB <reason>. One line each; "a page we could not
  *              read" names the page. An office the topic is not asked of (courts, education boards) is a reason too
+ *              A reason that says "leaving" in any wording counts only for a person whom our records do not show staying
  *   searched   the store records a search of their own words for this topic and season, and no reason is on file
  *   unsearched no search, no reason
  *   inactive   won a general election in the last 120 days, but the winner row names a record that is switched off, so no roster
@@ -49,11 +50,17 @@ export function stayers(terms: Term[]): Set<string> {
   return new Set(terms.filter((t) => t.after_election && !t.term_end && !t.successor).map((t) => `${t.politician_id} ${t.office_id}`));
 }
 
-/** A line that says the person is leaving or lost the seat is no reason for somebody who keeps it. */
-const SAYS_LOST = /^(leaving\b|lost the seat|left out of the search: seat won)/i;
+/**
+ * Does the reason say, in any wording, that the person is leaving or lost the seat? Broad on purpose: the records decide, not the
+ * words. The first version knew three openings, and "leaves office; ..." hid three people who stay (same-sex-marriage, 2026-12-31).
+ */
+export function saysGone(reason: string): boolean {
+  const said = reason.replace(/https?:\/\/\S+/g, '').replace(/^left out of the search:/i, '');
+  return /\bleav(e|es|ing)\b|\bleft (or leaving )?((the|their|his|her) )?(office|seat|house|senate)\b|\b(lost|outgoing|departing)\b|\bseat (was )?won\b|\bretir(es|ed|ing)\b|\bresign(s|ed|ing)\b|\bterm ends?\b|\bdid not run\b|\bnot on (the|a) .*(ballot|ticket)\b/i.test(said);
+}
 
 export function groupOf(p: { lost: boolean; reason: string | undefined; searched: boolean; stays?: boolean }): Group {
-  if (p.reason && !(p.stays && SAYS_LOST.test(p.reason))) return 'reason';
+  if (p.reason && !(p.stays && saysGone(p.reason))) return 'reason';
   if (p.lost) return 'leaving';
   return p.searched ? 'searched' : 'unsearched';
 }
@@ -134,11 +141,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const f = store.findings(r.politician_id);
     const searched = existsSync(f) && ownWordsSearch(JSON.parse(readFileSync(f, 'utf8')).searches ?? [], topic, season);
     const lost = r.leaving === 'yes' || seatLost(r.politician_id, r.office_id, winners, won, stay);
-    return { ...r, searched, group: groupOf({ lost, reason: reasons.get(r.politician_id), searched, stays: stay.has(`${r.politician_id} ${r.office_id}`) }) };
+    return { ...r, searched, lost, group: groupOf({ lost, reason: reasons.get(r.politician_id), searched, stays: stay.has(`${r.politician_id} ${r.office_id}`) }) };
   });
   const n = (g: Group) => left.filter((r) => r.group === g).length;
   console.log(`${topic}: ${roster.length} on today's roster, ${left.length} without a result: ${n('leaving')} leaving, ${n('reason')} with a reason on file, ${n('searched')} searched without a reason, ${n('unsearched')} neither`);
-  if (val('--out')) writeFileSync(val('--out')!, ['group\tpolitician_id\tname\toffice\tstate\tlevel\tsearched', ...left.map((r) => [r.group, r.politician_id, r.full_name, r.office ?? '', r.state ?? '', r.level, r.searched].join('\t'))].join('\n') + '\n');
   if (val('--tracker')) {
     const file = val('--tracker')!, before: string[] = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).ids ?? [] : [];
     const ids = trackerIds(left, before);
@@ -146,6 +152,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     writeFileSync(file, JSON.stringify({ _readme: "Officials a finished search batch covered, from the source store. Only these may be called 'searched' on the page; anyone else without a result is 'no result yet'.", asOf: new Date().toISOString().slice(0, 10), ids }));
   }
   const here = left.filter((r) => r.group === 'reason').map((r) => [r.politician_id, reasons.get(r.politician_id)!] as [string, string]);
+  const unbacked = left.filter((r) => r.group === 'reason' && !r.lost && saysGone(reasons.get(r.politician_id)!));
+  if (unbacked.length) console.log(`LEAVING BY THE REASON ALONE: ${unbacked.length} people. No race result on file shows it, so look each up on an official page before the topic closes${val('--out') ? ': "reason only" in the last column of --out' : ' (--out <tsv> marks them)'}`);
+  if (val('--out')) writeFileSync(val('--out')!, ['group\tpolitician_id\tname\toffice\tstate\tlevel\tsearched\tleaving_shown_by', ...left.map((r) => [r.group, r.politician_id, r.full_name, r.office ?? '', r.state ?? '', r.level, r.searched, r.lost ? 'records' : unbacked.includes(r) ? 'reason only' : ''].join('\t'))].join('\n') + '\n');
   const pages = waitingPages(here);
   if (pages.length) console.log(`PAGES NOBODY READ: ${new Set(pages.flatMap(([, ids]) => ids)).size} of these people wait for ${pages.length} addresses. ${val('--pages') ? `Written to ${val('--pages')}` : '--pages <tsv> writes them'}: they belong on the list of pages to open with a person (STAGE5 section 9)`);
   if (val('--pages')) writeFileSync(val('--pages')!, pages.map(([url, ids]) => `${url}\t${ids.join(' ')}\n`).join(''));
