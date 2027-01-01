@@ -702,6 +702,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9f3168f932a5b56882c52133311a2182f80586a3fa92d3d3ded48e365a4dad0b",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=960&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-S-960-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 960 (2026): Campaign Practices",
+      "subjects": [
+        "to make groups that pay for election messages on their own report who gave them $1,000 or more"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

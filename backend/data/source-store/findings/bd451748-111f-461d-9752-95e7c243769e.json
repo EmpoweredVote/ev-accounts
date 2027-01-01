@@ -902,6 +902,28 @@
         "fetched_at": "2026-12-31T06:19:58Z",
         "method": "api"
       }
+    },
+    {
+      "id": "45e186839d3d5b422e4fc1250ab1d35f2b6835f1d061e3acbf05062c950380df",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S2801",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2801-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 2801 (2024): An Act relative to dark money in local government",
+      "subjects": [
+        "to make people and groups that give or spend $1,000 or more to influence votes on town meeting questions report it to the town clerk"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

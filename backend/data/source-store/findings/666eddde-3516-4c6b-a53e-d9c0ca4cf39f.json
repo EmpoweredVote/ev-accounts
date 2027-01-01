@@ -1426,6 +1426,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "28ba4a3f017e42648b6c16a1448282c63e97dd12b756d09f05fc9e18bc988768",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0001-0099/HB0016PS.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-16-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 16 (2023): Election commissioner; revise office of to be nonpartisan.",
+      "subjects": [
+        "to make election commissioner an office without party labels; one part stops political parties from giving money to people who run for it"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

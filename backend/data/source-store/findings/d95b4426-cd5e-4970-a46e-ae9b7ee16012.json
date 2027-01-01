@@ -482,6 +482,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6624d0e27d9453d2b31999aa6f0217cf78987ae3d68943f778e0cfa0811e8680",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1953&ssn=0&y=2014",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1953-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HF 1953 (2014): Political contributions made from funds derived from revenues of a corporation or LLC required to be subject to the individual income tax.",
+      "subjects": [
+        "to let money that comes from a company be used for political gifts and election spending only if it has been, or will have to be, reported a"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

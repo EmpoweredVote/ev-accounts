@@ -2100,6 +2100,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "86626c52db07fa528232559146157d73e5e98959d0902a1a0934ea3f84d46dc7",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sb215",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-215-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 215 (2024): Prohibit foreign national contributions for ballot issues",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot questions, and to make more groups report the gifts they get"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

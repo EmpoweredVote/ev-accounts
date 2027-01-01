@@ -695,6 +695,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1c047e28e8de4349b251425c40af5fef629deae8b215217e6a5cf46589a912d3",
+      "kind": "record",
+      "url": "http://www.scstatehouse.gov/billsearch.php?billnumbers=4498&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4498-2017",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 4498 (2017): A BILL TO AMEND THE CODE OF LAWS OF SOUTH CAROLINA, 1976, BY ADDING CHAPTER 16 TO TITLE 8 SO AS TO ENACT THE \"SOUTH CAROLINA JUDICIAL INDEPENDENCE ACT\", TO PROV",
+      "subjects": [
+        "to give public money to candidates for state attorney general who agree to take only small gifts from private donors, and to have all gifts "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

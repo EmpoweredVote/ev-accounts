@@ -1003,6 +1003,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d55388e8c3e6b45193a637330f92b55d5610d344b0a1439fa1ca4bd436538f67",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1330&Year=2023&Initiative=false",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-1330-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1330 (2023): Adjusting the threshold for requiring candidate contribution certifications relating to foreign nationals.",
+      "subjects": [
+        "to loosen a check for foreign money: a campaign would need a promise from a company or group that its gifts are not foreign money only once "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1114,6 +1114,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1d854a0e09635853797902462fea773ba9eb33532ed2d070740f5084baa247e7",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB208/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-208-2023",
+      "act": "yea",
+      "motion": "Concurred with amendments;",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS Senate, Concurred with amendments;, 2023-03-29: yea (tally 27–12).",
+      "subjects": [
+        "to change how the state ethics commission looks into campaign money cases, change the yearly fees of political committees, and widen what ca"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

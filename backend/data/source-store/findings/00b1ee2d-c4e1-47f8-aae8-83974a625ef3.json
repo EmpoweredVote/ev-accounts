@@ -1565,6 +1565,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "71ab211dcff6203becf941c0c8a9d3782ecc16ec8c83a74ff2e6fb2385d6ecc1",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0888&ga=114",
+      "date": "2025-04-21",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-888-2025",
+      "act": "yea",
+      "motion": "Senate FLOOR VOTE: Third Consideration  4/21/2025  Passed",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  4/21/2025  Passed, 2025-04-21: yea (tally 28–1).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
