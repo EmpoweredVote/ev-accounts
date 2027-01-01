@@ -2,11 +2,12 @@
   "politician_id": "443d18e8-cf75-5f4d-b72d-efd9bd0678d9",
   "findings": [
     {
-      "id": "f0abe89f7b8f942da6b9937f32cab64ca423e9913bb56f735ba0b3dd44a8a7d0",
+      "id": "6ddbc4e0899727d9845125a572b5e42b0011d0ebf16ff8684fab92beaa2620f4",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/100/house/10000HB0040_04252017_007000T.pdf",
       "date": "2017-04-25",
       "date_precision": "day",
+      "instrument_id": "IL-HB-40-2017",
       "act": "yea",
       "motion": "HB40, House: Third Reading",
       "note": "IL House, Third Reading, HB40 of the 100th General Assembly, 2017-04-25: yea (tally 62–55), as a member. Title: Abortion-Various. The bill lets state employee health insurance and the state medical assistance program cover abortion.",
@@ -159,11 +160,12 @@
       }
     },
     {
-      "id": "aaf168153b9e58e9df6578ce5ab893b7446a08ee45253c2497c80d555183ca91",
+      "id": "2ee1756e8dd337f514983d6cc642266e9dab9c07bacbfc060262ae42dc2c3cc7",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/98/house/09800HR0782_05302014_035000.pdf",
       "date": "2014-05-30",
       "date_precision": "day",
+      "instrument_id": "IL-HR-782-2013",
       "act": "yea",
       "motion": "HR782, House: Third Reading",
       "note": "IL House, Third Reading, HR782 of the 98th General Assembly, 2014-05-30: yea (tally 66–36), as a member. Title: EPA-Carbon Dioxide Regulations. A resolution that asks the federal agency to respect the state's energy needs and mix in carbon rules. On 2014-05-28 this person voted nay on an earlier motion on it (71–40).",
@@ -180,11 +182,12 @@
       }
     },
     {
-      "id": "a5667e08207e867d1f25dcf24b89bef94e20def2ae49ab3e2ce189ee091795a5",
+      "id": "056a550948b0163ba222877fc12591305dbf8add7e5b5e3ddf380bb4a89dab64",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/99/house/09900HR0560_05302015_024000M.pdf",
       "date": "2015-05-30",
       "date_precision": "day",
+      "instrument_id": "IL-HR-560-2015",
       "act": "yea",
       "motion": "HR560, House: Motion",
       "note": "IL House, Motion, HR560 of the 99th General Assembly, 2015-05-30: yea (tally 66–47), as a member. Title: Ill Coal - Utilization Study. The official list gives the motion as failed. A resolution that asks state agencies to promote the use of Illinois coal.",
@@ -223,11 +226,12 @@
       }
     },
     {
-      "id": "5198f0ec73de5ddaeeff549155953e541831c1748f59eed787925d6e55c7a0a2",
+      "id": "a59ce67b5e0fca25634384a76bc7070e4bc09d9362e81c78eab62cc9a4c07429",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/100/house/10000HR0490_06262017_014000.pdf",
       "date": "2017-06-26",
       "date_precision": "day",
+      "instrument_id": "IL-HR-490-2017",
       "act": "yea",
       "motion": "HR490, House: Third Reading",
       "note": "IL House, Third Reading, HR490 of the 100th General Assembly, 2017-06-26: yea (tally 54–29), as a member. Title: U.S. Climate Alliance - Join. A resolution that urges the governor to join the alliance of states on climate.",
@@ -832,6 +836,27 @@
       }
     },
     {
+      "id": "0adad9346e9db3e97ba79c8de19d0b1f21403bca8e4ebbfcc8e94f11c74fa316",
+      "kind": "own-words",
+      "url": "https://jbpritzker.com/meet-christian-mitchell/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "After being elected as a State Representative, I fought for a fairer and more equitable Illinois by standing up for a woman’s right to choose",
+      "note": "Own biography on the campaign site of 2026, as candidate for lieutenant governor, about the years in the Illinois House. No point in pregnancy is named.",
+      "subjects": [
+        "abortion",
+        "right to choose"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 42",
+        "fetched_at": "2027-01-01T16:23:53.000Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "8abec6264c8a6a262805be68a2532cc7e62118f716b499cdd48b77b5f7c36d4b",
       "kind": "record",
       "url": "https://ilga.gov/ftp/legislation/98/BillStatus/HTML/09800SB0026.html",
@@ -895,11 +920,12 @@
       }
     },
     {
-      "id": "197dde726a2773bb7c538ece0168e2630a8fb9ce22302159214f564531eafd01",
+      "id": "9451138c3301a6370ff0eec521a65b7d37b926c74a0b99a24bcd52968bc9af63",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/100/house/10000HB2624_04262017_005000T.pdf",
       "date": "2017-04-26",
       "date_precision": "day",
+      "instrument_id": "IL-HB-2624-2017",
       "act": "yea",
       "motion": "HB2624, House: Third Reading",
       "note": "IL House, Third Reading, HB2624 of the 100th General Assembly, 2017-04-26: yea (tally 65–49), as a member. Title: Health Ins Rate Review Act. The bill sets up a state board that reviews health insurance prices. Also yea on the Senate version on 2018-05-31 (62–45).",
@@ -917,11 +943,12 @@
       }
     },
     {
-      "id": "7b294ecdc8a837322c4f82915633dfb3da3766779b3f76e8f9cc2de4a0b231ab",
+      "id": "13838b8a7f7a6de4cf96d7a720b7a1b85f942eb034d43d5f9d3b75b3a28caafa",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/100/house/10000HB2959_04282017_009000T.pdf",
       "date": "2017-04-28",
       "date_precision": "day",
+      "instrument_id": "IL-HB-2959-2017",
       "act": "yea",
       "motion": "HB2959, House: Third Reading",
       "note": "IL House, Third Reading, HB2959 of the 100th General Assembly, 2017-04-28: yea (tally 75–33), as a member. Title: Ins Cd-Preexisting Condition. The bill bars health insurers from excluding preexisting conditions. Also yea on the Senate version on 2017-05-31 (87–26).",
@@ -939,11 +966,12 @@
       }
     },
     {
-      "id": "20db5bb8cbf8262d7088cc8a607d3f0a2e3a9e08d2a697f7d2d51e1892d38697",
+      "id": "4555966bc21b38eeb3760fb508ab1bd5cdb1c92fa46887574bb694ba408048a7",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/100/house/10000HB4165_05292018_021000.pdf",
       "date": "2018-05-29",
       "date_precision": "day",
+      "instrument_id": "IL-HB-4165-2017",
       "act": "yea",
       "motion": "HB4165, House: Third Reading",
       "note": "IL House, Third Reading, HB4165 of the 100th General Assembly, 2018-05-29: yea (tally 67–48), as a member. Title: Cms-Dhfs-Aca Protections. The bill bars the state from asking for a federal waiver that would cut protections of the Affordable Care Act.",
@@ -1004,11 +1032,12 @@
       }
     },
     {
-      "id": "d8384d06e9a27c1b756ff3f1e130ca707a16e3bae5718b16ab77f2b3a2daf063",
+      "id": "732fea77d4cf667cfd14747d42e2d34e1a9bb428c9d63e1bd44c6b00bc08b064",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/98/house/09800SB1210_05102013_009000T.pdf",
       "date": "2013-05-10",
       "date_precision": "day",
+      "instrument_id": "IL-SB-1210-2013",
       "act": "yea",
       "motion": "SB1210, House: Third Reading",
       "note": "IL House, Third Reading, SB1210 of the 98th General Assembly, 2013-05-10: yea (tally 76–33), as a member. Title: Homeless Bill of Rights-New. The bill lists rights of homeless people and lets them sue if these are broken.",
@@ -1026,11 +1055,12 @@
       }
     },
     {
-      "id": "77e0ab3f80ed6c7a6c5151ab2f79ef835f49aa71d63bf2658d1a59dcd15ca36b",
+      "id": "5b5345f24b0da7e7a283fbb754031679385281508e4abdad04f15ae434164119",
       "kind": "record",
       "url": "https://www.ilga.gov/Documents/legislation/votehistory/100/house/10000HB3212_03302017_022000T.pdf",
       "date": "2017-03-30",
       "date_precision": "day",
+      "instrument_id": "IL-HB-3212-2017",
       "act": "yea",
       "motion": "HB3212, House: Third Reading",
       "note": "IL House, Third Reading, HB3212 of the 100th General Assembly, 2017-03-30: yea (tally 71–40), as a member. Title: Homeless Minor-Consent;Housing. The bill is about housing and services for homeless minors.",
@@ -1357,7 +1387,7 @@
         "closed to our tools: https://www.jurist.org/news/2018/03/illinois-house-sets-in-motion-stricter-gun-control-laws",
         "closed to our tools: https://www.jurist.org/paperchase/2013/08/illinois-governor-signs-gun-control-bill-into-law.php"
       ],
-      "found": 3,
+      "found": 4,
       "at": "2027-01-01T16:09:17.792Z",
       "by": "late additions step 41"
     },
