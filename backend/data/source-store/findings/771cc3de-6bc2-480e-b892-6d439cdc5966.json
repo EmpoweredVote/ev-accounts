@@ -439,6 +439,56 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "953b7b44773233f3faddcd5444e5a31ebdc4407a8abf415b9843b988d623161a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Votes/80686",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1009-2025",
+      "act": "nay",
+      "motion": "committee: defer to the 41st legislative day",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, committee: defer to the 41st legislative day, 2025-01-29: nay (tally 8–7).",
+      "subjects": [
+        "create state-funded accounts for private school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5a04bc8f091d779cb6ef5eee9178dcacf831176e9f3b413a3a1e55f7c97f20a0",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Votes/80697",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1020-2025",
+      "act": "nay",
+      "motion": "committee: defer to the 41st legislative day",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, committee: defer to the 41st legislative day, 2025-01-29: nay (tally 9–6).",
+      "subjects": [
+        "create state-funded accounts for private school costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

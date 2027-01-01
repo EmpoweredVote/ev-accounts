@@ -468,6 +468,56 @@
       }
     },
     {
+      "id": "f932a8b6ee23747ad083df560978597ea494fa67d75e61239627c224ff71748b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/journal/h0034.pdf",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2026",
+      "act": "yea",
+      "motion": "passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT House, passed, 2026-02-23: yea (tally 60–6).",
+      "subjects": [
+        "add oversight and consumer protection rules to Utah's Fits All scholarships, which can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "797bbc6ecfe110ac6dae835f5c421395dd2f4e3f18089c0af7b204073601bc29",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/journal/h0044.pdf",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-54-2026",
+      "act": "nay",
+      "motion": "passed",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "UT House, passed, 2026-03-05: nay (tally 67–2).",
+      "subjects": [
+        "end the income limits in Utah's scholarships for students with disabilities, which can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "efe20e39ddffbed7b6d25c1730a459f181b3859f548792ffd8d9b8fdbc3149ea",
       "kind": "record",
       "url": "https://le.utah.gov/~2026/bills/static/SB0321.html",

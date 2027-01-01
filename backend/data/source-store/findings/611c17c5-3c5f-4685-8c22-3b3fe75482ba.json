@@ -854,6 +854,51 @@
         "fetched_at": "2026-12-30T22:42:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e51accef6bffa9643376e53e57d5035443aebc23b2d53c77573d174fb8754b19",
+      "kind": "record",
+      "url": "https://sedn.senate.ca.gov/media/1529",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-64-2025",
+      "act": "nay",
+      "motion": "committee: do pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CA Senate, committee: do pass, 2025-03-19: nay (tally 2–5).",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, with no income limit after the first four years"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e5b8409ff365e6469becd1e2d51b132b6fcbdc549ff87707a672c37f0eb4133a",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/california-senate-education-committee-votes-down-school-choice-bill-5828448",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "it does not cover the full cost, leaving low-income families with few real choices, while wealthier families benefit most",
+      "note": "own words on public money for private school (step 47)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

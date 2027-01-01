@@ -132,6 +132,31 @@
       }
     },
     {
+      "id": "106fc20efd949378b2bf7e6d7d2b328c58481daf6126eab6c6f5414ee381eac8",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Votes/82895",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-84-2026",
+      "act": "yea",
+      "motion": "do pass amended",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD Senate, do pass amended, 2026-01-23: yea (tally 34–0).",
+      "subjects": [
+        "raise the income limit and the size of private school scholarships in the state's tax credit program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "66a13138417656f6a49af8b6c7f31e12b82f6041064cb5f41d05c4e8747d1349",
       "kind": "record",
       "url": "https://sdlegislature.gov/Session/Bill/26795",

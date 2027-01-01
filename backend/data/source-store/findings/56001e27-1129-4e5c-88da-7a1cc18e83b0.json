@@ -573,6 +573,31 @@
         "fetched_at": "2026-12-30T23:40:22Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c54f1ec19195642f000f8431813b271071c1f8d87f6f6aacf15da651784fb7fd",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB359",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-359-2026",
+      "act": "yea",
+      "motion": "committee: report with substitute",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, committee: report with substitute, 2026-02-09: yea (tally 13–7).",
+      "subjects": [
+        "set testing, reporting and civil rights rules for private schools that take public money for tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -3025,6 +3025,56 @@
         "fetched_at": "2026-12-30T22:42:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0f85e537df128f80dde55563ce86b4e45a409e1d12dc4eb8fc48892f603e0e57",
+      "kind": "record",
+      "url": "https://sedn.senate.ca.gov/sites/sedn.senate.ca.gov/files/roll_call_1.10.24.docx.pdf",
+      "date": "2024-01-10",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-292-2023",
+      "act": "nay",
+      "motion": "committee: do pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CA Senate, committee: do pass, 2024-01-10: nay (tally 2–4).",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, with no income limit after the first four years"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e51accef6bffa9643376e53e57d5035443aebc23b2d53c77573d174fb8754b19",
+      "kind": "record",
+      "url": "https://sedn.senate.ca.gov/media/1529",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-64-2025",
+      "act": "nay",
+      "motion": "committee: do pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CA Senate, committee: do pass, 2025-03-19: nay (tally 2–5).",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, with no income limit after the first four years"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
