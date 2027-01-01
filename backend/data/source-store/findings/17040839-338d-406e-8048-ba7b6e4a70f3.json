@@ -1,6 +1,27 @@
 {
   "politician_id": "17040839-338d-406e-8048-ba7b6e4a70f3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0021a9c5873ce3fb4ef93b7c62a5f3d7f088e433a23ab6947f371f9e24af0335",
+      "kind": "own-words",
+      "url": "https://www.bpr.org/bpr-news/2024-07-17/last-night-at-commission-locals-try-to-appeal-the-closure-of-popular-river-bar",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "Those school vouchers redirect state dollars that are allocated for our public education. And that would then be used to subsidize tuition at private schools, no matter how wealthy the family is",
+      "note": "own words on public money for private school (step 16)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
