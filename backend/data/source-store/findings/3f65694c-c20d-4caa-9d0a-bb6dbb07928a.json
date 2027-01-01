@@ -1,6 +1,27 @@
 {
   "politician_id": "3f65694c-c20d-4caa-9d0a-bb6dbb07928a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dacfe11e0372070c7e45d2825425dffb7404da1077ef163dc92888e695ebb91a",
+      "kind": "own-words",
+      "url": "https://www.jesseforindy.com/emailarchives/2425nevertheless-we-persist",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Pay careful attention: we are fighting for public housing, public education, and campaign finance reform.",
+      "note": "Own words about campaign money (step 53). The page opens: \"Nevertheless, we persist! &mdash; Jesse for Indy 0 Skip to Content About Jesse Committees Email List Issues Weekly Emails English Donate to Build Power Open Menu Close Menu About Jesse Committees Ema\". Just before these words: \"transparent and publicly accessible. Over forty volunteers attended to pore over and transcribe the campaign finance reports of dozens of elected officials.That’s three strikes—three times in a month I embarrassed the powerful by standing up for the oppressed.\". Just after: \"What hope can we have for the future when the Democratic Party denounces its supporters’ demands for basic social goods and public transpar\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

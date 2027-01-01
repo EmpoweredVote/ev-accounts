@@ -1,6 +1,27 @@
 {
   "politician_id": "c70d6462-0dbc-467f-b56b-9b341a845c70",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f05efe50cc1193d96c11dff6338db88d7321f47ba06ed65603aa86b14895ab3f",
+      "kind": "own-words",
+      "url": "https://ukenreport.com/john-greenwood-may-make-palm-desert-history/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I believe campaign spending should be transparent and responsible. All contributions and expenditures are publicly reported, and I welcome that level of accountability throughout the campaign.",
+      "note": "Own words about campaign money (step 53). The page opens: \"Address: https://ukenreport.com/john-greenwood-may-make-palm-desert-history/ Opened: 2026-12-28 by saved_pages.py; ended on https://ukenreport.com/john-greenwood-may-make-palm-desert-history/; HTTP 20\". Just before these words: \"your campaign? John Greenwood: I expect to spend approximately $50,000 on this campaign. My goal is to run a thoughtful and efficient campaign focused on meeting residents, listening to their concerns, and clearly communicating my priorities for Palm Desert.\". Just after: \"UR: If a data center was proposed in Palm Desert, would you approve or reject it, and why? John Greenwood: Based on Palm Desert’s available\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "abortion",

@@ -1,6 +1,27 @@
 {
   "politician_id": "8f1b66d0-68ef-4e21-9f66-45fced3d0b90",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e3fceb0a809d25b14734577800312d0b914535f3a1837012040a0388bb731da7",
+      "kind": "own-words",
+      "url": "https://thebradentontimes.com/stories/dr-robert-mccann-files-to-run-for-district-5,64882",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I didn't know back then how much dark money and PAC influence there was during my first race in 2010, and how much of that influence is going into who gets elected into these seats",
+      "note": "Own words about campaign money (step 53). The page opens: \"200 Dr. Robert McCann Files to Run for District 5 - The Bradenton Times Skip to main content Donate Subscribe Now Contact us Advertise with us E-news archives Advanced search Newsletter signup Log in\". Just before these words: \"andidate for Florida House, he pledged to value the people over “PACs, special interests, or lobbyists.” In his Manatee County District 5 campaign announcement, McCann seemed to strike on similar commitments he made to voters during his previous House races. “\". Just after: \",” McCann said. McCann says that when it comes to the current Manatee County Commission, it seems that all the money comes from special inte\". Terms: dark money is election money whose donors are not shown.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

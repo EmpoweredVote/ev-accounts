@@ -1,6 +1,27 @@
 {
   "politician_id": "40769774-6c39-42bd-8f4d-4f26a6c36770",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2f3ef40fce4ba43778c195919b27051e0497c63f676fbd3079858f4a3dc90806",
+      "kind": "own-words",
+      "url": "https://www.quincyvotes.org/2023mahoney",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I have pledged to not accept donations from businesses or developers contracting with the City currently.",
+      "note": "Own words about campaign money (step 53). The page opens: \"Mayoral Candidate Anne Mahoney &mdash; QuincyVotes! 0 Skip to Content About us Our mission Join Quincy Votes! Sign-up for our Newsletter Donate Events Quincy Votes Calendar Election Information and R\". Just before these words: \"se student well-being. What fraction of your political donations comes from developers? And what fraction from companies that do business with the city? Over 98% of my efforts in fundraising has come from individual donors and residents of the city of Quincy.\". Just after: \"More information Anne Mahoney’s websitevotemahoney.com QATV interviews with Anne MahoneyYouTube Watch candidate events Campaign contributio\". Also on the page: \"ube Watch candidate events Campaign contribution data, Mass. Office of Campaign and Political Finance Back to 2023 Election page Patriot-Ledger stories mentioning Anne MahoneyRead Comparison of 2023 financial contributio\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "9170233d-a01b-4fd0-bd68-6c961948ab79",
-  "findings": [],
+  "findings": [
+    {
+      "id": "463c1f029185884e4c24640e34d0068ae665670ee83c9d65ac000fbbac91892f",
+      "kind": "own-words",
+      "url": "https://azcapitoltimes.com/news/2026/07/15/corp-comm-incumbents-accept-prohibited-donations-despite-claims-to-the-contrary/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "Because (Clean Elections) is set up to be a fair process and no money can be taken from corporations, it is fair to say that I have never taken any money from the entities that we regulate",
+      "note": "Own words about campaign money (step 53). The page opens: \"200 --> Corp Comm incumbents accept 'prohibited donations' despite claims to the contrary | Arizona Capitol Times --> --> Skip to content Select Region or Brand --> Sign In Subscribe Now Free Newslett\". Just before these words: \"e I was on (Mesa) City Council, receiving traditional campaign donations. I believe my track record proves it on both counts.” Myers said the two candidates participate in the Clean Elections system to avoid taking large donations from PACs and corporations. “\". Just after: \",” Myers said. In his statement, Myers deflected criticism to his opponents, claiming one of the two Democrats in the race is not running as\". Terms: these programs give public money to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

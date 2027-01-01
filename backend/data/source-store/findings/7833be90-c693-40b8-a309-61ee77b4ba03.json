@@ -1,6 +1,27 @@
 {
   "politician_id": "7833be90-c693-40b8-a309-61ee77b4ba03",
-  "findings": [],
+  "findings": [
+    {
+      "id": "088edf60cdae00072cad9a4c5fc119155a45218077caa7cd17f5f07724f1b721",
+      "kind": "own-words",
+      "url": "https://markhumbert.com/corridors-zoning-update-faq",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Ballot box zoning exacerbates the role of money in politics. The majority of Berkeley elected officials use public campaign financing and cannot accept corporate or large individual political donations.",
+      "note": "Own words about campaign money (step 53). The page opens: \"Corridors Zoning Update FAQ | Mark Humbert Home Corridors Zoning Update FAQ Newsletter Sign Up Newsletter Archive Get Service Select Page Corridors Zoning Update (CZU) Frequently Asked Questions Offic\". Just before these words: \"ommunities into specific zoning language, making it impossible to make technical fixes, close loopholes, and/or adapt to fast-changing economic circumstances. Making changes to ballot box zoning requires additional expensive elections and political campaigns.\". Just after: \"Ballot measure campaigns, on the other hand, often receive the majority of their funding from wealthy individuals, special-interest groups,\". Terms: these programs give public money to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

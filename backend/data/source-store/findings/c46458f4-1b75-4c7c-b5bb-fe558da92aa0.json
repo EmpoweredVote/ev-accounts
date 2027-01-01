@@ -1,6 +1,27 @@
 {
   "politician_id": "c46458f4-1b75-4c7c-b5bb-fe558da92aa0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1405609e144115ee52ca282be79aac30fdcc93e15433bd9c326ed64b2a7b7c94",
+      "kind": "own-words",
+      "url": "https://flugelhorn-mouse-tkh3.squarespace.com/clean-elections",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "The Clean Elections fund provides financial resources to qualified candidates to run for local office. It’s intended to help keep corporate and out-of-state money out of local politics, so candidates can focus on what’s best for constituents",
+      "note": "Own words about campaign money (step 53). The page opens: \"200 Re-Elect Anna Bullett for Portland, Maine City Council, District 4 0 Skip to Content Priorities About Contact Clean Elections Open Menu Close Menu Priorities About Contact Clean Elections Open Men\". Just before these words: \"he City of Portland in 2023. It was passed as part of the 2022 Charter Commission recommendations and the November 7th election was the first in Portland’s history in which candidates had the opportunity to run as clean-election certified in a municipal race.\". Just after: \"and avoid time-intensive fundraising that all-to-often makes candidates feel beholden to the demands big donors. Every election season movi\". Terms: these programs give public money to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

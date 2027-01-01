@@ -1,6 +1,27 @@
 {
   "politician_id": "0f62dd50-d9df-4b08-bcda-705e1e0501ee",
-  "findings": [],
+  "findings": [
+    {
+      "id": "28fb2d05fde9b7c557d9d472a2d52cc7b1803f56a841fabcd7be20be2dd69f65",
+      "kind": "own-words",
+      "url": "https://wdet.org/2025/09/08/progressive-mccampbell-runs-for-detroit-city-council/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "I’ve been pushing to make sure that corporations and their interests are out of our government, that would get money out of politics.",
+      "note": "Own words about campaign money (step 53). The page opens: \"200 200 Progressive McCampbell runs for Detroit City Council - WDET 101.9 FM WDET Listen Donate Detroit Public Radio Listen Live Donate Skip to content WDET 101.9 FM Primary Menu Listen Live WDET Live\". Just before these words: \"duck session ended early. McCampbell says it needs to be brought back. “I have been advocating for solutions that address affordable housing. I’ve been advocating for solutions to address water affordability, because water is a human right,” McCampbell said. “\". Just after: \"” McCampbell says Whitsett isn’t “showing up” for people in her House district by working with Republicans to kill Democratic priorities. Wh\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
