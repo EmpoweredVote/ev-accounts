@@ -417,6 +417,51 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9cebd24c2bfa1f5572fddcfde1fd22ac69ab5702432c64524e500ba565482235",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb96",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-96-2025",
+      "act": "nay",
+      "motion": "conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH House, conference report agreed to, 2025-06-25: nay (tally 59–38).",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 41 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T22:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e45bf02664dd04008330ddb9b3a5dac98eabffe66adceb4ef75083b3d5a3781",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/meredith-r-lawson-rowe/news/rep-lawson-rowe-announces-no-vote-on-house-bill-96-130534",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "dump more taxpayer money into vouchers for charter non-public and private schools that benefit the wealthiest Ohioans",
+      "note": "official press release of the member (step 41)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 41",
+        "fetched_at": "2026-12-31T22:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -647,6 +692,21 @@
       "found": 0,
       "at": "2026-12-31T07:53:35Z",
       "by": "campaign-finance Stage 5 steps 35 to 45 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Meredith R. Lawson-Rowe of Ohio house of representatives said about school vouchers and public money for private schools?\": finished",
+        "9 pages listed, 7 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-31T09:18:51Z",
+      "by": "school-vouchers Stage 5 steps 11 to 39 search"
     }
   ]
 }

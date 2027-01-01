@@ -523,6 +523,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9cebd24c2bfa1f5572fddcfde1fd22ac69ab5702432c64524e500ba565482235",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb96",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-96-2025",
+      "act": "nay",
+      "motion": "conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH House, conference report agreed to, 2025-06-25: nay (tally 59–38).",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 41 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T22:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -726,6 +751,21 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Eric Synenberg of Ohio house of representatives said about school vouchers and public money for private schools?\": finished",
+        "9 pages listed, 8 opened and read, 1 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-31T09:18:16Z",
+      "by": "school-vouchers Stage 5 steps 11 to 39 search"
     }
   ]
 }
