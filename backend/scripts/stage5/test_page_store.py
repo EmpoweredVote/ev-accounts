@@ -186,6 +186,22 @@ class T(unittest.TestCase):
         r = self.run_('sync', '--lists'); self.assertIn('REFUSED, still waiting', r.stderr); self.assertEqual(r.returncode, 1)
         self.assertIn('https://a.org/1', [x['address'] for x in self.pages()])
 
+    def test_a_file_the_store_refuses_does_not_hold_back_the_other_lists_pages(self):
+        """2027-01-01: one 50 MB download of campaign-finance was refused as too large, `sync --lists` died there, and no page of any other topic went in."""
+        from unittest import mock
+        self.file('p1.txt', 'the lamp one'); self.file('big.txt', 'the lamp is big ' * 50); self.file('p2.txt', 'the lamp two')
+        self.lists(self.line('https://a.org/1', 'p1.txt'), self.line('https://a.org/big', 'big.txt'), self.line('https://a.org/2', 'p2.txt'))
+        with mock.patch.dict(os.environ, SAVED_PAGES_TEST_LIMIT='300'): r = self.run_('sync', '--lists')
+        self.assertEqual(sorted(x['address'] for x in self.pages()), ['https://a.org/1', 'https://a.org/2'], r.stderr[-300:])
+        self.assertEqual(r.returncode, 1); self.assertIn('NOT SENT', r.stdout); self.assertIn('https://a.org/big', r.stdout); self.assertIn('too large', r.stdout)
+
+    def test_a_page_over_the_limit_also_as_text_is_never_sent(self):
+        import unittest.mock as mock, saved_pages as sp
+        item = lambda n, b: (dict(address=f'https://a.org/{n}', local_file=n), [], {n: ('text', b)}); sent = []
+        with mock.patch.object(ps, 'MAX_FILE', 100), mock.patch.object(ps, 'send', lambda s, i: sent.extend(x[0]['local_file'] for x in i) or len(i)):
+            new, bad = sp.send_apart(None, [item('one', b'x'), item('big', b'x' * 101), item('two', b'x')])
+        self.assertEqual((new, sent), (2, ['one', 'two'])); self.assertEqual(len(bad), 1); self.assertIn('https://a.org/big', bad[0])
+
     def test_a_vote_smart_404_is_a_moved_page_not_a_gone_one(self):
         """2026-12-31: votesmart.org answers 404 for its old addresses; the statement stands on justfacts.votesmart.org. 205 addresses had counted as read."""
         import saved_pages as sp

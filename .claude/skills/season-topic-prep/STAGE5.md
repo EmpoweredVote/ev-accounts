@@ -85,6 +85,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   🔴 A council record nobody could open yet holds the whole council too, not only the people whose old source it is. On same-sex-marriage
   (2026-12-31) two closed Los Angeles files held four members; opened with the runner, they showed Yes votes of four colleagues who stood as "nothing found".
+  **The same holds for a state board and a library board. File every roster member in the minutes, not only the person you opened them for.**
+  On school library books (2027-01-01) a state board's minutes had been filed for one member; its chair, on the same page, stood without a
+  result for three days. Minutes that name only the No votes still give the Yes votes, when they also list who was present and the count
+  closes (7 present, 4 to 3, three No votes named). Say so in the finding's note.
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
   **When one member sponsored a council resolution, open its official page: every co-sponsor counts too (LR5).** A search per person
   misses most of them. Healthcare step 29 (2026-12-30): one resolution in one city placed 8 sitting members, 7 of them missed by our searches.
