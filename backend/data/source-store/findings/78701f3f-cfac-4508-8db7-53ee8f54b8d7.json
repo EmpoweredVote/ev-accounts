@@ -681,11 +681,12 @@
       }
     },
     {
-      "id": "0480e34103b5147049ae572fe0a33232104393ade628ccdc0b2d275dba22463e",
+      "id": "591b1339227fda53260d93b94855a707014281e8d622cb381a9c4e64fa177ef4",
       "kind": "record",
       "url": "https://www.flsenate.gov/Session/Bill/2023/543",
       "date": "2023-03-30",
       "date_precision": "day",
+      "instrument_id": "FL-HB-543-2023",
       "act": "yea",
       "motion": "Senate: Third Reading RCS#2",
       "note": "FL Senate, HB 543 (2023 Regular Session), Senate: Third Reading RCS#2, 2023-03-30: yea (tally 27–13). Title: Public Safety. The law lets a person carry a concealed gun without a license.",
@@ -1504,6 +1505,49 @@
       }
     },
     {
+      "id": "9e7240f7c663cd2f0e8d57b12ca208d3b07ee51bd184cd58d5f6f4310582d2bd",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/991/Vote/SenateVote_h00991e1008.PDF",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-991-AMDT-305574-2026",
+      "act": "nay",
+      "motion": "Senate, amendment 305574 to amendment 903278, second reading: failed",
+      "note": "Florida Senate vote sheet, sequence 8, 2026-03-11, yeas 12, nays 24, not voting 3: \"Avila-39\" N. A No was a vote to keep the shorter list of photo IDs in the pending text of HB 991; a Yes was a vote to keep student and retirement center cards on the list.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 45",
+        "fetched_at": "2027-01-01T19:03:46.473Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0894d1b7c02a492b02dc3a9efa6ef1ec85e3134b85c6896ff91e14153dadae7e",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/1285",
+      "date": "2024-03-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#32",
+      "note": "FL Senate, HB 1285 (2024 Regular Session), Senate: Third Reading RCS#32, 2024-03-05: yea (tally 28–11). Title: Education. A large education law. One part limits how many objections to school books a resident without a child in the schools may file each month.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 45",
+        "fetched_at": "2027-01-01T19:03:46.472Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "88a5f022a2bfb25a1f5f0643d5167023a54cf37ed17bcd22a9903db4d2b8e129",
       "kind": "record",
       "url": "https://www.flsenate.gov/Session/Bill/2022/921",
@@ -1633,33 +1677,6 @@
       "by": "late additions step 44"
     },
     {
-      "topic_key": "voting-rights",
-      "season": 3,
-      "subjects": [
-        "voter ID",
-        "proof of citizenship",
-        "election integrity",
-        "mail ballots"
-      ],
-      "places": [
-        "web search for this topic, answered: Bryan Avila Florida Senate voter ID election integrity",
-        "search for a campaign site, interviews and questionnaires, answered: Bryan Avila Florida Senate lieutenant governor candidate 2026 campaign website questionnaire",
-        "1 more follow-up search on this person, an earlier office or a bill, answered",
-        "79 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
-        "local-record documents: this place is not covered",
-        "Florida House 2018 to 2022 and Senate 2022 to 2026: all roll calls and sponsorships in our legislature data read, by member id and by printed name",
-        "House sessions 2015 to 2017: votes read from official vote sheets, only for bills found by topic",
-        "gap: other House votes of 2015 to 2017 were not read",
-        "running mate for governor 2026: statements of the head of the ticket were not counted as this person's words",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://fastdemocracy.com/bill-search/fl/legislators/FLL000217/",
-        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/138077/bryan-avila"
-      ],
-      "found": 5,
-      "at": "2027-01-01T18:43:33.710Z",
-      "by": "late additions step 44"
-    },
-    {
       "topic_key": "2020-election",
       "season": 3,
       "subjects": [
@@ -1768,31 +1785,6 @@
       "by": "late additions step 44"
     },
     {
-      "topic_key": "education-library-books",
-      "season": 3,
-      "subjects": [
-        "library books",
-        "school library content"
-      ],
-      "places": [
-        "web search for this topic, answered: Bryan Avila Florida Senate school library book bans",
-        "search for a campaign site, interviews and questionnaires, answered: Bryan Avila Florida Senate lieutenant governor candidate 2026 campaign website questionnaire",
-        "1 more follow-up search on this person, an earlier office or a bill, answered",
-        "79 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
-        "local-record documents: this place is not covered",
-        "Florida House 2018 to 2022 and Senate 2022 to 2026: all roll calls and sponsorships in our legislature data read, by member id and by printed name",
-        "House sessions 2015 to 2017: votes read from official vote sheets, only for bills found by topic",
-        "gap: other House votes of 2015 to 2017 were not read",
-        "running mate for governor 2026: statements of the head of the ticket were not counted as this person's words",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://fastdemocracy.com/bill-search/fl/legislators/FLL000217/",
-        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/138077/bryan-avila"
-      ],
-      "found": 4,
-      "at": "2027-01-01T18:43:33.710Z",
-      "by": "late additions step 44"
-    },
-    {
       "topic_key": "healthcare",
       "season": 3,
       "subjects": [
@@ -1846,6 +1838,60 @@
       "found": 2,
       "at": "2027-01-01T18:43:33.711Z",
       "by": "late additions step 44"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Bryan Avila Florida Senate voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Bryan Avila Florida Senate lieutenant governor candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "79 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Florida House 2018 to 2022 and Senate 2022 to 2026: all roll calls and sponsorships in our legislature data read, by member id and by printed name",
+        "House sessions 2015 to 2017: votes read from official vote sheets, only for bills found by topic",
+        "gap: other House votes of 2015 to 2017 were not read",
+        "running mate for governor 2026: statements of the head of the ticket were not counted as this person's words",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fastdemocracy.com/bill-search/fl/legislators/FLL000217/",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/138077/bryan-avila",
+        "all bills that earlier topics tied to this question in this state, compared with every vote and sponsorship of this person"
+      ],
+      "found": 6,
+      "at": "2027-01-01T19:03:46.473Z",
+      "by": "late additions step 45"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Bryan Avila Florida Senate school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Bryan Avila Florida Senate lieutenant governor candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "79 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Florida House 2018 to 2022 and Senate 2022 to 2026: all roll calls and sponsorships in our legislature data read, by member id and by printed name",
+        "House sessions 2015 to 2017: votes read from official vote sheets, only for bills found by topic",
+        "gap: other House votes of 2015 to 2017 were not read",
+        "running mate for governor 2026: statements of the head of the ticket were not counted as this person's words",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fastdemocracy.com/bill-search/fl/legislators/FLL000217/",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/138077/bryan-avila",
+        "all bills that earlier topics tied to this question in this state, compared with every vote and sponsorship of this person"
+      ],
+      "found": 5,
+      "at": "2027-01-01T19:03:46.472Z",
+      "by": "late additions step 45"
     }
   ]
 }
