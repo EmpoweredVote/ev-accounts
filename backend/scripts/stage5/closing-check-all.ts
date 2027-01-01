@@ -6,6 +6,8 @@
  *   npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --planning <abs .planning folder> [--topics a,b]
  *
  * Finished = `done` is 7 in <planning>/s3-tracker/progress.json. Reasons: <planning>/research/s3-prep-<topic>/stage5/no-result-reasons.tsv.
+ * Every other topic on the tracker is named as NOT CHECKED: same-sex-marriage was closed while the tracker said stage 0, so this
+ * check passed over it, and three people without a result were found by chance (2026-12-31).
  * Reads only. Exit 0: nobody is missing. Exit 1: somebody is, named. Exit 2: a check did not run.
  */
 import { execFile } from 'node:child_process';
@@ -19,6 +21,11 @@ export function finishedTopics(progress: { topics?: Record<string, { done?: numb
   const t = Object.entries(progress.topics ?? {}).filter(([, v]) => (v.done ?? 0) >= 7).map(([k]) => k);
   if (!t.length) throw new Error('the tracker names no finished topic: nothing would be checked');
   return t;
+}
+
+/** The topics this run passes over, with their stage. A closed topic in this list has a wrong `done` on the tracker. */
+export function skippedTopics(progress: { topics?: Record<string, { done?: number }> }, checked: string[]): string[] {
+  return Object.entries(progress.topics ?? {}).filter(([k]) => !checked.includes(k)).map(([k, v]) => `${k} (stage ${v.done ?? 0} of 7)`);
 }
 
 /** A crash can exit 1 as well, so a run counts only when it printed how many people it read. */
@@ -35,8 +42,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (!planning || args.length % 2 || args.some((a, i) => i % 2 === 0 && !['--planning', '--topics'].includes(a))) {
     console.error('closing-check-all.ts --planning <abs .planning folder> [--topics a,b]'); process.exit(2);
   }
-  let topics: string[] = [];
-  try { topics = val('--topics')?.split(',').filter(Boolean) ?? finishedTopics(JSON.parse(readFileSync(join(planning, 's3-tracker', 'progress.json'), 'utf8'))); }
+  let topics: string[] = [], skipped: string[] = [];
+  try {
+    const progress = JSON.parse(readFileSync(join(planning, 's3-tracker', 'progress.json'), 'utf8'));
+    topics = val('--topics')?.split(',').filter(Boolean) ?? finishedTopics(progress);
+    if (!val('--topics')) skipped = skippedTopics(progress, topics);
+  }
   catch (e) { console.error((e as Error).message); process.exit(2); }
   const script = fileURLToPath(new URL('./no-result.ts', import.meta.url));
   const one = (topic: string) => new Promise<Run>((done) => {
@@ -49,6 +60,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   await Promise.all([0, 1, 2].map(async () => { while (next < topics.length) { const i = next++; runs[i] = await one(topics[i]); } })); // three at a time: each opens its own database pool
   runs.forEach((r, i) => console.log(didRun(r) ? r.out.trim() : `${topics[i]}: CHECK DID NOT RUN (exit ${r.code})\n${r.out.trim().split('\n').slice(-3).join('\n')}`));
   const code = exitFor(runs);
-  console.log(`\n${topics.length} finished topics: ${['nobody is missing', 'SOMEBODY IS MISSING: search and judge them on the topics that name them', 'A CHECK DID NOT RUN: this is not a pass'][code]}`);
+  console.log(`\n${topics.length} topics checked: ${['nobody is missing', 'SOMEBODY IS MISSING: search and judge them on the topics that name them', 'A CHECK DID NOT RUN: this is not a pass'][code]}`);
+  if (skipped.length) console.log(`NOT CHECKED: ${skipped.join(', ')}. If one of them is closed, set its "done" to 7 in the tracker's progress.json and run this again`);
   process.exit(code);
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, seatLost, stayers, trackerIds, waitingPages } from './no-result.js';
+import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, saysGone, seatLost, stayers, trackerIds, waitingPages } from './no-result.js';
 
 const ID = '13d45047-8183-46bd-a04a-5f5420b710cc';
 
@@ -45,6 +45,17 @@ describe('no-result', () => {
     expect(g('left out of the search: seat won by X', true)).toBe('unsearched');
     expect(g('leaving, or the seat was won by somebody else (step 23 list)', false)).toBe('reason');
     expect(g('a page that may hold own words would not open', true)).toBe('reason');
+  });
+  it('knows "leaving" in every wording the topics used, and nothing else ("leaves office" hid three people who stay, 2026-12-31)', () => {
+    for (const r of ['leaves office; a leaving person without a result is not written', 'leaving: 47.62% vs X 52.38%', 'leaving in January 2027: second and last term',
+      'left out of the search: leaving: own seat on the 2026 ballot without them', 'left out of the search: seat won by X', 'seat won by X on 2026-11-03', 'lost the seat',
+      'left office in December 2026', 'left or leaving office (step 26)', 'term ends 2026-12-31; not on the winning ticket', 'retiring', 'did not run in 2026']) {
+      expect(saysGone(r), r).toBe(true);
+      expect(groupOf({ lost: false, reason: r, searched: false, stays: true }), r).toBe('unsearched');
+      expect(groupOf({ lost: false, reason: r, searched: false, stays: false }), r).toBe('reason');
+    }
+    for (const r of ['left out of the search: judge or court office: not asked', 'left out of the search: searched already', 'B only a headline is left, and it does not show the author',
+      'left out of the search: won 2026 but not on the roster tool\'s list', 'a page would not open: https://x.org/mayor-leaves-office-after-he-lost']) expect(saysGone(r), r).toBe(false);
   });
   it('a reason needs an id and words', () => {
     expect(parseReasons(`politician_id\treason\n${ID}\tcourt office\n`).get(ID)).toBe('court office');
