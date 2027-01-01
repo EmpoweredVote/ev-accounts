@@ -636,6 +636,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "179761163ae049425cbb5dbe98803749d5626cb91eda09fb2421e8a1d0de3b95",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2054/",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2054-2025",
+      "act": "nay",
+      "motion": "Conference Committee Report was adopted",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted, 2025-03-27: nay (tally 72–52).",
+      "subjects": [
+        "to at least double the limits on gifts to candidates, and to raise or end the limits on gifts to political party committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

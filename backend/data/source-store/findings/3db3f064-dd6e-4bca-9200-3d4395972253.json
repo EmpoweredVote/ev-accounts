@@ -2357,6 +2357,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3103dc283394ca8354dd86d2d4d1bad60ec562b9cde3cf8d45a2765ff9fbb89b",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5207&Year=2023&Initiative=false",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5207-2023",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage (#17)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#17), 2023-02-15: nay (tally 35–13).",
+      "subjects": [
+        "to count gifts from groups that one person owns or controls together under the limits on giving, and to stop some companies less than a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

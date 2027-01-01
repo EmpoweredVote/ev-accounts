@@ -1306,6 +1306,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6b8af5a06bb52217f4fa6cc32beb81349d9c2c04bc90d47df2170a537dce7113",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2054/",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2054-2025",
+      "act": "nay",
+      "motion": "Adopt CCR",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS Senate, Adopt CCR, 2025-03-27: nay (tally 26–14).",
+      "subjects": [
+        "to at least double the limits on gifts to candidates, and to raise or end the limits on gifts to political party committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

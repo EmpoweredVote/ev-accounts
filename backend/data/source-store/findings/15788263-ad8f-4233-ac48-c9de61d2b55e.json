@@ -586,6 +586,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3bf818b9e0a1a0e2ed5efcf1d597bb57e99d8c99344b386dd5a5b9b2ca352c50",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4223?body=Senate",
+      "date": "2026-04-23",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-4223-2025",
+      "act": "nay",
+      "motion": "Third reading Passed as amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MN Senate, Third reading Passed as amended, 2026-04-23: nay (tally 34–33).",
+      "subjects": [
+        "to change many election rules; its parts on campaign money are mostly about reports and about notices on ads"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

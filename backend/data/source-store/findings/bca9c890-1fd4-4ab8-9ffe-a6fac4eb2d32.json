@@ -2297,6 +2297,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "c9d51216d2313e04c9512123ff6e32bc2b67323489fdbb2efa9ff81b0eb33c0a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2010&GA=112",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2010-2021",
+      "act": "nay",
+      "motion": "Senate FLOOR VOTE: Third Consideration  3/3/2022  Passed (1)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TN Senate, Senate FLOOR VOTE: Third Consideration  3/3/2022  Passed (1), 2022-03-03: nay (tally 24–5).",
+      "subjects": [
+        "to let people who run for judge ask for and accept campaign gifts themselves"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

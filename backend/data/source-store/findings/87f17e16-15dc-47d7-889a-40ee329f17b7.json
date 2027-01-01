@@ -1389,6 +1389,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e14892f5866e241fd555ace84d992279556f990a9e3b67b9737b6fae853a013b",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5533&Year=2017&Initiative=false",
+      "date": "2017-03-07",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5533-2017",
+      "act": "nay",
+      "motion": "Senate 3rd Reading & Final Passage (#14)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WA Senate, Senate 3rd Reading & Final Passage (#14), 2017-03-07: nay (tally 25–24).",
+      "subjects": [
+        "to bar groups that negotiate labor contracts with the governor's office from giving to candidates for governor"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

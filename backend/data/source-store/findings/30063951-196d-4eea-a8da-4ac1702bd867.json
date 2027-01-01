@@ -1349,6 +1349,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "04e8a7ec3aaadddc9801c2b3376f77ec2199a7a90e4b80a3a683d73b1bbef2b7",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=85R&Bill=HB3305",
+      "date": "2017-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3305-2017",
+      "act": "nay",
+      "motion": "Amended RV#972",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, Amended RV#972, 2017-05-06: nay (tally 91–48). The House Journal prints this vote as: \"HB 3305, as amended, was passed by (Record 972)\".",
+      "subjects": [
+        "that would limit gifts to the governor's campaign from people the governor appoints to $2,500 a year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
