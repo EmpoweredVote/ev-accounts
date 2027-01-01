@@ -1,6 +1,31 @@
 {
   "politician_id": "e2f34db9-3c0c-5582-86e4-13b3f86095e0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7207e904bf6f790e6fa042537566b219cf96b3ef8ba5267cdde7f6c4fe10c8e7",
+      "kind": "own-words",
+      "url": "https://tnfirefly.com/news/sumner-county-gop-primary-pits-different-views-on-school-choice",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I support the Education Freedom Scholarship Program because parents have a better idea about their children than government.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d1cf83617333fff82b9a611f72c9ef66dfce4a6cbd9e8ae95fd0b7b50876bd45",
+          "sha256": "d1cf83617333fff82b9a611f72c9ef66dfce4a6cbd9e8ae95fd0b7b50876bd45"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

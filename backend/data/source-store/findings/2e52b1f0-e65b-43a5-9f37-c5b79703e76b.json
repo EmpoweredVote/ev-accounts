@@ -92,7 +92,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 32",
         "fetched_at": "2026-12-31T14:45:39Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/5c57ca424f96aabb5f99d2aa5c5a92cfedf680cbf43dccbc7af17bb6fc997697",
+          "sha256": "5c57ca424f96aabb5f99d2aa5c5a92cfedf680cbf43dccbc7af17bb6fc997697"
+        }
+      }
+    },
+    {
+      "id": "c57d81877084635073f22a4f0aac03efdca9917289b8d37715383bec8331b4a9",
+      "kind": "own-words",
+      "url": "https://stigallforcongress.com/#:~:text=Chris%20and%20his%20wife%20Christine%20have%20worked",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Chris and his wife Christine have worked actively to promote school choice through the Herzog Foundation for families struggling to find quality education in their communities.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/91d7c72f5b0ca40322d7690203eb7d5e451334c06f4b0439fd9406c5740a4945",
+          "sha256": "91d7c72f5b0ca40322d7690203eb7d5e451334c06f4b0439fd9406c5740a4945"
+        }
       }
     }
   ],

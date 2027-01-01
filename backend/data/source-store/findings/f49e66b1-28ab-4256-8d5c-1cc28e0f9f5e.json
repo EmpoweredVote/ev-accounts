@@ -90,7 +90,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f6cf4262bdd2568588c64b794a5703fd297bd199ddbbfe697060c9d9936dc9ce",
+          "sha256": "f6cf4262bdd2568588c64b794a5703fd297bd199ddbbfe697060c9d9936dc9ce"
+        }
+      }
+    },
+    {
+      "id": "99cded8cc03c7705a6b84bcd7e90e48e6ed50466ed83b6f3db011d05b71d8c44",
+      "kind": "own-words",
+      "url": "https://www.karenforaz.com/about",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Fraud, waste, and abuse in voucher programs continue to strain resources, while public schools are asked to do more with less.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eea12972fcdab70d2df42c797c719667d3697c118ea74853ea1f65297236c31a",
+          "sha256": "eea12972fcdab70d2df42c797c719667d3697c118ea74853ea1f65297236c31a"
+        }
       }
     }
   ],

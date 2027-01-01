@@ -1,6 +1,31 @@
 {
   "politician_id": "60f14f93-d0e0-4457-b729-287fdd2f871c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "935adaed83a7760e8342827a74f38f24deb032c22b6ab31f791eae5679eb57e6",
+      "kind": "own-words",
+      "url": "https://mirrorindy.org/?p=76712",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "It’s not the system I would have designed, but the school choice train has left the station.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/41574474b59ce3777c0e118e74a4958336b2a9a8849887e3997d12339b3b2e37",
+          "sha256": "41574474b59ce3777c0e118e74a4958336b2a9a8849887e3997d12339b3b2e37"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

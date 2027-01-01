@@ -66,7 +66,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7f70310a2691f3387520129cbd7c5cafdfa51142798a43dedd9fa41bedef56af",
+          "sha256": "7f70310a2691f3387520129cbd7c5cafdfa51142798a43dedd9fa41bedef56af"
+        }
+      }
+    },
+    {
+      "id": "8fa323bf87ea72781954a348d0d932434212f122126004e15eb5ea51f8c6c330",
+      "kind": "own-words",
+      "url": "https://janesauterforidaho.com/#:~:text=I%E2%80%99m%20a%20firm%20believer%20in%20educational%20choice",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I’m a firm believer in educational choice, because it empowers parents and improves outcomes.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/42d8dd8fd966d28b434c55e4452314255724c316ab6fe99c7efbc275ee65a368",
+          "sha256": "42d8dd8fd966d28b434c55e4452314255724c316ab6fe99c7efbc275ee65a368"
+        }
       }
     }
   ],

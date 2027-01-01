@@ -1,6 +1,31 @@
 {
   "politician_id": "35bff896-c959-4b6d-b886-d052655db8ea",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8e78afe5792e76dc14f6b9e986c838fad313dc322cc15816b8820637e83afa08",
+      "kind": "own-words",
+      "url": "https://denisefornevada.com/issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Expand School Choice For Every Family",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/176da44600866490495c5d008bc6c5699f9a9b042ae0c9b9537da24684de757e",
+          "sha256": "176da44600866490495c5d008bc6c5699f9a9b042ae0c9b9537da24684de757e"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

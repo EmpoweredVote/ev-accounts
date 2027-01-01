@@ -778,7 +778,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d63c39c3ad62be6ffcf24390c21d3814f841354b302b8b839b4ab9ad35ce564f",
+          "sha256": "d63c39c3ad62be6ffcf24390c21d3814f841354b302b8b839b4ab9ad35ce564f"
+        }
       }
     },
     {
@@ -798,7 +802,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d63c39c3ad62be6ffcf24390c21d3814f841354b302b8b839b4ab9ad35ce564f",
+          "sha256": "d63c39c3ad62be6ffcf24390c21d3814f841354b302b8b839b4ab9ad35ce564f"
+        }
       }
     },
     {
@@ -818,7 +826,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 39",
         "fetched_at": "2026-12-30T20:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d0d7546846447312ce09ecdd2fa1dfb81813156081c1f02fb16bb117a0ab4178",
+          "sha256": "d0d7546846447312ce09ecdd2fa1dfb81813156081c1f02fb16bb117a0ab4178"
+        }
       }
     },
     {
@@ -844,6 +856,30 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T22:39:37Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "d01d05536232007c75d1a12f7b99da1b7e6523626dff93a1f72833655af5b52b",
+      "kind": "own-words",
+      "url": "https://www.vigilforcolorado.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "using public dollars for public education, not for political agendas",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d63c39c3ad62be6ffcf24390c21d3814f841354b302b8b839b4ab9ad35ce564f",
+          "sha256": "d63c39c3ad62be6ffcf24390c21d3814f841354b302b8b839b4ab9ad35ce564f"
+        }
       }
     }
   ],

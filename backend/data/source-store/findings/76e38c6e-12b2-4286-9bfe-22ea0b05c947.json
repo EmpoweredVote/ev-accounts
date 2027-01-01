@@ -307,7 +307,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T20:39:47.426Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/322440400af4f0bdf7f658b9b61a5df5cbd1b0214b789769897945554c57f75e",
+          "sha256": "322440400af4f0bdf7f658b9b61a5df5cbd1b0214b789769897945554c57f75e"
+        }
       }
     },
     {
@@ -370,7 +374,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T20:39:47.426Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/6fa92ea68e7128d554854a314976e6c219bc2454322ffac6c397daa7243450ad",
+          "sha256": "6fa92ea68e7128d554854a314976e6c219bc2454322ffac6c397daa7243450ad"
+        }
       }
     },
     {
@@ -477,7 +485,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T03:26:29.092Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/99ab97f9f922005ea4f5ff857702d5cf10d195ee9c48cecc883e6b27334d9964",
+          "sha256": "99ab97f9f922005ea4f5ff857702d5cf10d195ee9c48cecc883e6b27334d9964"
+        }
       }
     },
     {
@@ -497,7 +509,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T03:26:29.092Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/5ec745bcacb2e3ddd0f2080b02ad9b55fed3fe1ec550c560ce9086ef1287a362",
+          "sha256": "5ec745bcacb2e3ddd0f2080b02ad9b55fed3fe1ec550c560ce9086ef1287a362"
+        }
       }
     },
     {
@@ -664,6 +680,30 @@
         "saved_copy": {
           "path": "saved-pages/321ca4e604f17f2d143f66686398726d06a50461b6cdc233b97c6f3427a70753",
           "sha256": "321ca4e604f17f2d143f66686398726d06a50461b6cdc233b97c6f3427a70753"
+        }
+      }
+    },
+    {
+      "id": "2b830a40f12619488ddb12c7a97d069ae3f2523ad07aa37c971c596d53f505b5",
+      "kind": "own-words",
+      "url": "https://kfgo.com/2023/04/21/burgum-vetoes-school-choice-bill/",
+      "date": "2023-04",
+      "date_precision": "month",
+      "passage": "falls short of meaningfully enhancing school choice",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/40869633c160aeabdf6d7dc9f2e839a4b708c850ed1d4e2b65978ea979540cf4",
+          "sha256": "40869633c160aeabdf6d7dc9f2e839a4b708c850ed1d4e2b65978ea979540cf4"
         }
       }
     }

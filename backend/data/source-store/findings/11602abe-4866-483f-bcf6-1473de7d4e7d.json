@@ -1,6 +1,31 @@
 {
   "politician_id": "11602abe-4866-483f-bcf6-1473de7d4e7d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "05a0f3ba2828aec32a297d1defc921fe37b047dc2b34bfa2de9fedfdc607908a",
+      "kind": "own-words",
+      "url": "https://www.jasonpatchett.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Jason will ensure that funding follows the student —not the system—fostering competition and accountability to achieve better outcomes.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/93030ba0e897b91ffc21cc8a94b051d8b3980111369ddbbb67c609c509b86c69",
+          "sha256": "93030ba0e897b91ffc21cc8a94b051d8b3980111369ddbbb67c609c509b86c69"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

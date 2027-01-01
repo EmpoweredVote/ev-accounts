@@ -1,6 +1,31 @@
 {
   "politician_id": "6fc3e9ea-c13b-4222-ab06-5fd62f8cea4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e3f02d8d8b7990173d1da24144eebefef416753b71360980ab7561b9eb54cb3b",
+      "kind": "own-words",
+      "url": "https://www.mattpinnell.com/the-pinnell-plan/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "has championed efforts to ensure school funding follows the students",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/60a62be3eda411c39fa75cb3a0d4042a4d9047e3627c095a061f0b5dcf22b41b",
+          "sha256": "60a62be3eda411c39fa75cb3a0d4042a4d9047e3627c095a061f0b5dcf22b41b"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

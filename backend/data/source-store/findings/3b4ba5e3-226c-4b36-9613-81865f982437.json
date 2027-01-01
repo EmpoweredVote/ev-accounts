@@ -516,7 +516,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:09:39.734Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0",
+          "sha256": "8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0"
+        }
       }
     },
     {
@@ -536,7 +540,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 24, page opened with Chris Andrews",
         "fetched_at": "2026-12-28T18:35:00.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e",
+          "sha256": "fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e"
+        }
       }
     },
     {
@@ -556,7 +564,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:27:38Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dedaad0cbc3c9223c84db3dcdab8c324cb985ee7dacc117b6bd3d46e03dcd775",
+          "sha256": "dedaad0cbc3c9223c84db3dcdab8c324cb985ee7dacc117b6bd3d46e03dcd775"
+        }
       }
     },
     {
@@ -576,7 +588,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b",
+          "sha256": "e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b"
+        }
       }
     },
     {
@@ -596,7 +612,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b",
+          "sha256": "e7c4f494fb981d0b86d13305e4326559b839315209de62991602766a3461903b"
+        }
       }
     },
     {
@@ -617,6 +637,32 @@
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
         "method": "curl"
+      }
+    },
+    {
+      "id": "f7dab3e02f8da0ef826a412652417ca754c2cd1a4eefefaefdd777a571e31311",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-680/438723/20261228131303476_Crosspoint%20States%20Amicus.pdf",
+      "date": "2026-12-28",
+      "date_precision": "day",
+      "passage": "including religious schools in such programs serves students and families, religious and nonreligious alike",
+      "act": "signed",
+      "motion": "Brief of 16 states in Crosspoint Church v. Makin, No. 26-680",
+      "note": "Signed: brief of 16 states at the U.S. Supreme Court in Crosspoint Church v. Makin, No. 26-680, 2026-12-28.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38",
+          "sha256": "82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38"
+        }
       }
     }
   ],

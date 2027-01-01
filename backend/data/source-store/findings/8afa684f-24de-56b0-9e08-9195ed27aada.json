@@ -392,7 +392,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1db95bb61c73bd66826c9070bc550440496ab3617f074e4fe734e993d22f8ef7",
+          "sha256": "1db95bb61c73bd66826c9070bc550440496ab3617f074e4fe734e993d22f8ef7"
+        }
       }
     },
     {
@@ -418,6 +422,30 @@
         "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "b83b7a7fb6cdca9e4785717db626e48f0b800254943d3993c86e7a481590c545",
+      "kind": "own-words",
+      "url": "https://daphnecampbell.com/#:~:text=opposing%20the%20expansion%20of%20private%20school%20funding",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "opposing the expansion of private school funding in favor of strengthening public education",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bd32b0437c3b133ee774fdbbdcafb2bab65744239bf71a07ffe4f23d67861881",
+          "sha256": "bd32b0437c3b133ee774fdbbdcafb2bab65744239bf71a07ffe4f23d67861881"
+        }
       }
     }
   ],

@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 26, page saved in the shared store",
         "fetched_at": "2026-12-29T01:30:00.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6a17d520bb54cd015e3b44f746966164f2bceccc468a5a6ed944a540507e5ac8",
+          "sha256": "6a17d520bb54cd015e3b44f746966164f2bceccc468a5a6ed944a540507e5ac8"
+        }
       }
     },
     {
@@ -38,7 +42,35 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
         "fetched_at": "2026-12-29T01:30:00.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/607528ec035257d101154e0898f35512ede4e9dd00983c0a7dbfd816706ad729",
+          "sha256": "607528ec035257d101154e0898f35512ede4e9dd00983c0a7dbfd816706ad729"
+        }
+      }
+    },
+    {
+      "id": "02d3ec2419d381c4b5983d530ba7e95e4f642fa597df971089940dee16ee7002",
+      "kind": "own-words",
+      "url": "https://www.newsbreak.com/south-carolina-daily-gazette-1816805/3784631696271-sc-senate-passes-k-12-voucher-bill-pulling-from-lottery-profits",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Education choice and freedom is on the move in South Carolina",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c9afced7269b1f2532251ee44228c6d1d91d0999ac9e6c6681c9c8816622e598",
+          "sha256": "c9afced7269b1f2532251ee44228c6d1d91d0999ac9e6c6681c9c8816622e598"
+        }
       }
     }
   ],

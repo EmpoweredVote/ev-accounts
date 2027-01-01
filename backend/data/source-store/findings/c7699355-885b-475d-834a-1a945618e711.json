@@ -184,7 +184,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:27:38Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/99bd1452c9728f7ca485f78b7fd17f7fb85e2119d5688d9c410bc8c682113aa5",
+          "sha256": "99bd1452c9728f7ca485f78b7fd17f7fb85e2119d5688d9c410bc8c682113aa5"
+        }
+      }
+    },
+    {
+      "id": "fad54a7294af4986dbc1ff91d5f22baca734dc63e64889dbc0ef17084d1dba14",
+      "kind": "own-words",
+      "url": "https://defector.com/mark-teixeira-is-sleepwalking-into-congress",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We obviously should be a school choice state",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/27624f1f719a5571a272d0c6f112288cc1bffb2c84183ca5809660417cbaa388",
+          "sha256": "27624f1f719a5571a272d0c6f112288cc1bffb2c84183ca5809660417cbaa388"
+        }
       }
     }
   ],

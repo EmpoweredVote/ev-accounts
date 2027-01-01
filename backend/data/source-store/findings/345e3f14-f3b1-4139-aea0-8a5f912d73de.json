@@ -139,7 +139,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:40:08.991Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1177e3080115023abac436d2b25651b133767d630d891354687c08b738a4e458",
+          "sha256": "1177e3080115023abac436d2b25651b133767d630d891354687c08b738a4e458"
+        }
       }
     },
     {
@@ -159,7 +163,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-24T23:40:08.991Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1177e3080115023abac436d2b25651b133767d630d891354687c08b738a4e458",
+          "sha256": "1177e3080115023abac436d2b25651b133767d630d891354687c08b738a4e458"
+        }
       }
     },
     {
@@ -179,7 +187,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e87221abcc3a3d35ca78ddeb3366e0b5cd3396209705195aec9c271fb67d0676",
+          "sha256": "e87221abcc3a3d35ca78ddeb3366e0b5cd3396209705195aec9c271fb67d0676"
+        }
+      }
+    },
+    {
+      "id": "d5495b380c82d7cdce63995c090a2aa9c5755842498d5044a770f402d28f101a",
+      "kind": "own-words",
+      "url": "https://aaronkinsey.com/#:~:text=Promote%20school%20choice%20options%20so%20every%20Texas",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Promote school choice options so every Texas family has access to the best educational environment for their children.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1177e3080115023abac436d2b25651b133767d630d891354687c08b738a4e458",
+          "sha256": "1177e3080115023abac436d2b25651b133767d630d891354687c08b738a4e458"
+        }
       }
     }
   ],

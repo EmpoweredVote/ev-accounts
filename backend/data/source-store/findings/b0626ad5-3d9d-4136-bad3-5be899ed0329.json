@@ -1,6 +1,31 @@
 {
   "politician_id": "b0626ad5-3d9d-4136-bad3-5be899ed0329",
-  "findings": [],
+  "findings": [
+    {
+      "id": "95b478cf1d7951d33a7a8c64f7423edd86e4fb631de36f743a5a2fe5f1feeba7",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/travis-hoban-193187e0-047c-4887-a631-452bd33359bc",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Empowering parents through educational choice, ensures that every child has access to a quality education tailored to their needs",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/1fbe389f7798494408dc4a5711619f8cbde2c5c9ce9596aeed2d9807396775c0",
+          "sha256": "1fbe389f7798494408dc4a5711619f8cbde2c5c9ce9596aeed2d9807396775c0"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

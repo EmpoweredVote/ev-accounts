@@ -685,7 +685,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bba8b16e32f8cd924555f0c492043348d7aef4b38e28a4ed485b3c4221c63b03",
+          "sha256": "bba8b16e32f8cd924555f0c492043348d7aef4b38e28a4ed485b3c4221c63b03"
+        }
       }
     },
     {
@@ -705,7 +709,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.122Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/bba8b16e32f8cd924555f0c492043348d7aef4b38e28a4ed485b3c4221c63b03",
+          "sha256": "bba8b16e32f8cd924555f0c492043348d7aef4b38e28a4ed485b3c4221c63b03"
+        }
       }
     },
     {
@@ -725,7 +733,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 23",
         "fetched_at": "2026-12-30T05:31:20Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/cb3200ce94bddc11a4978fb397fcf90f1188f64938bc49f7a0f387d6c8a2b47a",
+          "sha256": "cb3200ce94bddc11a4978fb397fcf90f1188f64938bc49f7a0f387d6c8a2b47a"
+        }
       }
     },
     {
@@ -745,7 +757,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/cb3200ce94bddc11a4978fb397fcf90f1188f64938bc49f7a0f387d6c8a2b47a",
+          "sha256": "cb3200ce94bddc11a4978fb397fcf90f1188f64938bc49f7a0f387d6c8a2b47a"
+        }
+      }
+    },
+    {
+      "id": "31328933823dcd611a5f453696742546fd33f598a2452b2d657c8015201b0a04",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/81212/race/34942/election/1502",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Educational vouchers that create actual competition in the scholastic marketplace.",
+      "note": "own words on public money for private school (step 51) Read on the copy of the page that a person opened and saved, 2026-12-30.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/cb3200ce94bddc11a4978fb397fcf90f1188f64938bc49f7a0f387d6c8a2b47a",
+          "sha256": "cb3200ce94bddc11a4978fb397fcf90f1188f64938bc49f7a0f387d6c8a2b47a"
+        }
       }
     }
   ],

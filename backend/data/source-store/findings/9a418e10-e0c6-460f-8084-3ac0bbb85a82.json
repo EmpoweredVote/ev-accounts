@@ -118,7 +118,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/ab35d460aa92cf1e310f798534a8f436ec7481214d8fc135ac0b3412f0981f0d",
+          "sha256": "ab35d460aa92cf1e310f798534a8f436ec7481214d8fc135ac0b3412f0981f0d"
+        }
       }
     },
     {
@@ -138,7 +142,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/ab35d460aa92cf1e310f798534a8f436ec7481214d8fc135ac0b3412f0981f0d",
+          "sha256": "ab35d460aa92cf1e310f798534a8f436ec7481214d8fc135ac0b3412f0981f0d"
+        }
+      }
+    },
+    {
+      "id": "e85698ae0d5fcc26e6186e4307a04acb784833a964f1bf27a118549e698671d4",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/state-house/cortez-emilia/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I oppose maintaining the universal ESA program without limits.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eeb46eea7ad411118bf6cefaadef90a700926b30ad7925bda8291e80eaa67004",
+          "sha256": "eeb46eea7ad411118bf6cefaadef90a700926b30ad7925bda8291e80eaa67004"
+        }
       }
     }
   ],

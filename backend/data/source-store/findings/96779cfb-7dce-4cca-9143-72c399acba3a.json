@@ -186,7 +186,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a9300602ede3472b4bfbd7a8ae4f2e161f269b9ce337abea12eef95b4be99d64",
+          "sha256": "a9300602ede3472b4bfbd7a8ae4f2e161f269b9ce337abea12eef95b4be99d64"
+        }
       }
     },
     {
@@ -206,7 +210,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 34",
         "fetched_at": "2026-12-31T23:41:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a9300602ede3472b4bfbd7a8ae4f2e161f269b9ce337abea12eef95b4be99d64",
+          "sha256": "a9300602ede3472b4bfbd7a8ae4f2e161f269b9ce337abea12eef95b4be99d64"
+        }
+      }
+    },
+    {
+      "id": "075bab4b8160e1c8e3d8e8d25cb6f92d3b1352bd1adaa39bd3c4c9ba822918a5",
+      "kind": "own-words",
+      "url": "https://georgekhalaf.com/#:~:text=strengthening%20Arizona%E2%80%99s%20position%20as%20a%20leading%20education",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "strengthening Arizona’s position as a leading education freedom state where every parent is empowered to choose the education they desire for their child",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b42978bbd22b22249df0657730eee04b1b0d7e71113ae1b53e525c83bdc24864",
+          "sha256": "b42978bbd22b22249df0657730eee04b1b0d7e71113ae1b53e525c83bdc24864"
+        }
       }
     }
   ],

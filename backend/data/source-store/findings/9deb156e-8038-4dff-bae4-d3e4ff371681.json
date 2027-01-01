@@ -44,7 +44,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6e2a5e81aec9f00a39dd1c3b9950068be434d8769202d9c1aa9397456d47f72d",
+          "sha256": "6e2a5e81aec9f00a39dd1c3b9950068be434d8769202d9c1aa9397456d47f72d"
+        }
       }
     },
     {
@@ -64,7 +68,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T15:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6e2a5e81aec9f00a39dd1c3b9950068be434d8769202d9c1aa9397456d47f72d",
+          "sha256": "6e2a5e81aec9f00a39dd1c3b9950068be434d8769202d9c1aa9397456d47f72d"
+        }
       }
     },
     {
@@ -84,7 +92,35 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 53",
         "fetched_at": "2027-01-01T07:19:12Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/78117f91f75fdc35ac8d98ad9f5201cb1c5b5bc395500691447af6386baf6f36",
+          "sha256": "78117f91f75fdc35ac8d98ad9f5201cb1c5b5bc395500691447af6386baf6f36"
+        }
+      }
+    },
+    {
+      "id": "59ab4c22d3781c9e2f2e56dc2ccc3ade5206ce62bac43f49ea47bb3b8469773f",
+      "kind": "own-words",
+      "url": "https://www.gabriannagratzolforsenatedistrict11.org/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "to offer private school vouchers with no income cap, meaning the wealthiest can now send their children to private schools on the taxpayer’s dime",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6e2a5e81aec9f00a39dd1c3b9950068be434d8769202d9c1aa9397456d47f72d",
+          "sha256": "6e2a5e81aec9f00a39dd1c3b9950068be434d8769202d9c1aa9397456d47f72d"
+        }
       }
     }
   ],

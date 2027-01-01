@@ -1,6 +1,31 @@
 {
   "politician_id": "4cc860df-e41e-4496-9074-f9840f38fa0b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fd78069c92543f274e8ab496fc5c8f0afb19217df91c11565c5795f3a46a0f75",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/11/07/colorado-state-board-of-education-shifts-slightly-with-new-republican-seat-b956b902-9d37-11ef-b3d1-1379c4cf7821",
+      "date": "2024-11-07",
+      "date_precision": "day",
+      "passage": "I will continue to strive to support school choice, parental rights, academic excellence, and teacher empowerment.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/99cce6c95a7ea26482b2d0d6103ec8cfa8bd0501991429328cc95e5b676427bf",
+          "sha256": "99cce6c95a7ea26482b2d0d6103ec8cfa8bd0501991429328cc95e5b676427bf"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

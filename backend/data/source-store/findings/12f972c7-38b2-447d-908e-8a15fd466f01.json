@@ -1,6 +1,31 @@
 {
   "politician_id": "12f972c7-38b2-447d-908e-8a15fd466f01",
-  "findings": [],
+  "findings": [
+    {
+      "id": "73748c093f63e9a583b8cf0c0a99d43a463bcc489186bddeed0829e6d2f0aeea",
+      "kind": "own-words",
+      "url": "https://coppercourier.com/news/politics/arizona-treasurers-office-nick-mansour/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I actually support the ESA programs.",
+      "note": "own words on public money for private school (step 51)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 51",
+        "fetched_at": "2027-01-01T09:56:14Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3a91fd6c18d91cb0babc6c00fabce3986c3bd4f1316cd75bc9bd1277b981ca4f",
+          "sha256": "3a91fd6c18d91cb0babc6c00fabce3986c3bd4f1316cd75bc9bd1277b981ca4f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
