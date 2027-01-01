@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { afterEach, describe, it, expect, vi } from 'vitest';
 import {
   QUESTION_GENERATION_SYSTEM_PROMPT,
   toQuestionInput,
@@ -74,6 +74,8 @@ describe('QUESTION_GENERATION_SYSTEM_PROMPT', () => {
 });
 
 describe('toQuestionInput', () => {
+  afterEach(() => { vi.useRealTimers(); });
+
   const placed = {
     text: 'In what year did the treaty enter into force?',
     options: ['2019', '2021', '2024', '2027'],
@@ -98,6 +100,8 @@ describe('toQuestionInput', () => {
 
   it('feeds the engine a question it can actually judge - the wnews-0134 shape', async () => {
     // The end-to-end point of the plan: this exact shape reached production.
+    // The clock is fixed in 2026, when 2027 was a future year. On the real clock this failed from 2027-01-01 00:00 UTC.
+    vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-10-01T12:00:00Z') });
     const input = toQuestionInput(placed, 'wnews-0134', { name: 'Reuters', url: 'https://example.com/a' });
     const result = await auditQuestion(input, { skipUrlCheck: true });
     expect(result.hasBlockingViolations).toBe(true);
