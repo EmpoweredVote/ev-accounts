@@ -1103,6 +1103,31 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7cfd1f4c0c0182f9dbc2a418981b15eb8465cbab8e8e7894fdfdb608899282a0",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2035",
+      "date": "2025-05-06",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-2035-2025",
+      "act": "nay",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-05-06: nay (tally 27–4).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

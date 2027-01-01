@@ -1445,6 +1445,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d458e2efd45e011af18dcb7a8c812e71ca3fa00cc7a170360b53e33fd799d01e",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78487",
+      "date": "2023-05-09",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2378-2023",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-05-09: nay (tally 12–18).",
+      "subjects": [
+        "to stop people who run elections from joining or working with political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -930,6 +930,31 @@
         "fetched_at": "2026-12-31T20:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "32229a91944b100d2460d8d5a19527cfce08f9ebbb32a4429b163f2a81f43e17",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb45.html",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-45-2025",
+      "act": "nay",
+      "motion": "Third Reading W/scs1 RSN# 3467",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KY Senate, Third Reading W/scs1 RSN# 3467, 2025-03-11: nay (tally 29–6).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

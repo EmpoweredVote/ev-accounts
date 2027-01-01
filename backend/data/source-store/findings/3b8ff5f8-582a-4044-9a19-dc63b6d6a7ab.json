@@ -1985,6 +1985,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7d056f4be08b104786751e7b2df06caae73bc812bc2782e90d0ec79ed36910ae",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1245",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1245-2023",
+      "act": "nay",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO Senate, third reading, passed, 2023-05-03: nay (tally 21–14).",
+      "subjects": [
+        "to set the first limits on gifts to candidates for city and town offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T08:39:47Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
