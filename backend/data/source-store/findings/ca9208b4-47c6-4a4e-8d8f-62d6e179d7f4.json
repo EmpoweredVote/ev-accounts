@@ -236,6 +236,31 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1905f4ba31a018deab0a1dd026316581e3064c847a6e9e4e81c5a4907266ac50",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2916",
+      "date": "2026-07-01",
+      "date_precision": "day",
+      "instrument_id": "MA-S-2916-2026",
+      "act": "yea",
+      "motion": "House S. 2916 On passing to be engrossed",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MA House, House S. 2916 On passing to be engrossed, 2026-07-01: yea (tally 149–0).",
+      "subjects": [
+        "to make committees for and against statewide ballot questions file more reports about their money, and to ban paying people for each signatu"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

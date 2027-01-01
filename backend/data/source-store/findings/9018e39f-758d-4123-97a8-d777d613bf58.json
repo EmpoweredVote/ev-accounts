@@ -653,6 +653,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "77d5601f339df320db8df32ddaf6f144fdcb8d7c72640daba3af68dc2a1a7bbd",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4561&session=125&summary=B",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4561-2023",
+      "act": "nay",
+      "motion": "House Passage of Bill",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SC House, House Passage of Bill, 2024-04-09: nay (tally 53–45).",
+      "subjects": [
+        "to let candidates and officials use campaign money to pay for the care of a child or a close family member with a disability or illness in s"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
