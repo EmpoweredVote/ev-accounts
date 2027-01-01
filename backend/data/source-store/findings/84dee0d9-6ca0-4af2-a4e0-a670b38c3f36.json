@@ -764,6 +764,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2702c4962a363157eee23cfe33ca3dbda07165d5befaf8134a211d638d68234f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb21-1092",
+      "date": "2021-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1092-2021",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO House, third reading, passed, 2021-03-29: yea (tally 44–19).",
+      "subjects": [
+        "to let a person run for lieutenant governor and for another state or local office at the same time, as long as that person closes the campai"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T20:05:09Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -600,6 +600,28 @@
           "sha256": "72caab7a3145a3da11f0608a8fc92448d978469d3957c3f9493a39241a885937"
         }
       }
+    },
+    {
+      "id": "a497d4f98f0c42aa5c68eec971288530e01afde699b9ee669c9aca21d965a048",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1503?ys=2024RS&search=True",
+      "date": "2024-05-09",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1503-2024",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed HB 1503 (2024) as governor on 2024-05-09: Election Law - Campaign Finance Activities - State Treasurer",
+      "subjects": [
+        "to stop the state treasurer from raising campaign money while lawmakers hold their yearly session"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T20:05:09Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
