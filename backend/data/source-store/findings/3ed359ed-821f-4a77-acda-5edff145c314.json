@@ -421,6 +421,51 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4baa2affc203ac3eaae006dd6b94c38950abdd534e2d2b36e2168000e2ab9f27",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=330",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-152-2025",
+      "act": "nay",
+      "motion": "SBs 3rd READ - INFORMAL SS SB 152",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MO House, SBs 3rd READ - INFORMAL SS SB 152, 2025-05-15: nay (tally 94–47).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b9fbdd599e15c1654882e57ca392f3e58cbcad995fc0c5f7960bcd190b33028",
+      "kind": "own-words",
+      "url": "https://thebeaconnews.org/stories/2026/02/26/missouri-bill-to-overturn-citizens-united/",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "“Since Citizens United, we have seen an explosion of money entering into politics,” said Rep. Eric Woods, a Democrat from Kansas City’s Northland and the ranking minority member of the elections committee. “With no appetite for federal regulation of campaign finance, I think it makes sense that something like this be returned to the states.”",
+      "note": "Own words about campaign money (step 60). The page opens: \"The role Missouri could play in overturning Citizens United - Beacon: Missouri Close Donate Newsletters Search for: Search Kansas Missouri Kansas City Documenters Republish us Facebook X Instagram Lin\". Just before these words: \"es to tailor their laws to the particular challenges of their state.”</p> <p>Both Trent and Perkins declined repeated attempts to schedule an interview for this story.</p> <p>But the Democrats in those committees seemed more suspicious of a resolution seeking the power to regulate elections.</p> <p>\". Just after: \"</p> <p>But Woods, as well as Democrat Rep. David Tyson Smith from Columbia, wanted to know what specific regulations Perkins was interested in proposing.</p> <p>Perkins responded that he was interest\". Terms: Citizens United is the Supreme Court ruling of 2010 that lets companies and unions spend without limit on elections.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
