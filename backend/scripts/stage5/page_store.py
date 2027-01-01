@@ -58,7 +58,11 @@ def name_for(u):
     return COUNCIL_UA if p.scheme.lower() in ('http', 'https') and re.fullmatch(r'(?!www\.)[a-z0-9-]+\.legistar\.com', p.hostname or '') else UA
 
 
+PICTURE = re.compile(rb'\x89PNG\r\n|\xff\xd8\xff|GIF8[79]a[^ -~]|RIFF.{4}WEBP', re.S)   # the first bytes of a PNG, JPEG, GIF and WebP file
+
+
 def file_type(b):
+    if PICTURE.match(b): return 'other'
     if b[:5].lstrip().startswith(b'%PDF'): return 'pdf'
     head = b[:20000].decode('utf-8', 'replace').lstrip('\ufeff \r\n\t')
     if head[:1] in '{[' and head:
@@ -75,6 +79,7 @@ def page_text(b):
     if k == 'pdf':
         try: return subprocess.run(['pdftotext', '-layout', '-', '-'], input=b, capture_output=True).stdout.decode('utf-8', 'replace')
         except FileNotFoundError: return ''
+    if PICTURE.match(b): return ''   # an address that leads to a picture counted as a page read: SAVED, 2,577 characters (2027-01-01)
     t = b.decode('utf-8', 'replace')
     if k == 'json':
         j = json.loads(b)

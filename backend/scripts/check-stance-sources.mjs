@@ -144,6 +144,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Pool } from 'pg';
 import { CC_ANCHOR_PATTERN } from './lib/candidate-connection.mjs';
+import { VOTE_SMART_PATTERN } from './lib/vote-smart.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const BASELINE = path.join(HERE, '..', 'data', 'stance-source-baseline.json');
@@ -452,6 +453,20 @@ const QUERY = `
       -- backslash; [0-9] is used instead of \\d to keep the escaping shallow.)
       AND pc.reasoning !~* '^researched\\s+[0-9]{4}-[0-9]{2}-[0-9]{2}'
       AND pc.reasoning !~* 'no (scorable |substantive |specific |detailed )?public record|no public statements? found|no record found|no scorable|unable to place|insufficient public record|no substantive [a-z ]{0,40}(available|found)'
+
+    UNION ALL
+
+    -- Vote Smart is a pointer, never a source (ruling 2027-01-01): cite the page behind its Source: link. A branch of its own,
+    -- because it holds for every row that cites it: also beside better sources, and also for an explained blank, which the
+    -- two branches above never read. Older rows are in the baseline.
+    SELECT
+      pc.politician_id,
+      pc.topic_id,
+      'VOTE_SMART_CITED' AS chk,
+      pc.sources,
+      pc.season_id
+    FROM inform.politician_context pc
+    WHERE EXISTS (SELECT 1 FROM unnest(pc.sources) s WHERE btrim(s) ~* '${VOTE_SMART_PATTERN}')
   )
   SELECT
     v.chk,
@@ -654,7 +669,7 @@ const QUERY = `
   }
 
   if (violations.length === 0) {
-    console.log('\nOK — no stance row cites Ballotpedia and nothing else beyond the recorded backlog.');
+    console.log('\nOK — no stance row breaks a sourcing rule beyond the recorded backlog.');
     await pool.end();
     process.exit(0);
   }
@@ -694,6 +709,9 @@ const QUERY = `
     BARE_AGGREGATOR_DOMAIN: 'A reference site\'s front page says nothing about one person. Cite the page.',
     PRIMARY_SITE_NO_PATH:   'The site is right, the path is missing -- link the issues page that carries ' +
                             'the claim. Do NOT swap in a different source, and do not retire the row.',
+    VOTE_SMART_CITED:       'Vote Smart is a pointer, never a source. Open the "Source:" link at the end of its statement, or ' +
+                            'an archive.org copy of that address, and cite the words read there. Neither opens: the words ' +
+                            'are not used.',
     PROXY_URL_AS_SOURCE:    'Store the wrapped URL, not the r.jina.ai fetch wrapper.',
     FABRICATED_SOURCE:      'This citation points at a page PROVEN not to exist (data/fabricated-sources.json ' +
                             'records which migration retired it). Do NOT re-point it -- there is nothing ' +

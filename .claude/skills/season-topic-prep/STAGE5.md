@@ -678,10 +678,15 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   House member with the same surname (Open States had linked it), and only a text reader saw it (same-sex-marriage step 17, 2026-12-31). The same
   readers found 28 people described by an enrolled text when they had voted on an earlier version that lacked half of it, and one person whose
   chamber voted on a version that did not touch the topic at all: that person is not explained by that vote.
+  Indiana: `iga-pdf.ts '<bill page>/#2.COMH' <out> <session> <bill>` brings the House version; search it for the topic's words first. A member with only that
+  vote is not explained (library books step 31, 2027-01-01).
   Before you write what a vote was on, run `python3 -I scripts/stage5/vote_version.py --store data/source-store --topic <key>`:
   it lists votes older than the text on file. "amended" is a different text: read the one that chamber had. "possible":
   compare the two. "earlier": these people voted only on the first text, so quote that one for them (GA SB 226, 2021). South Dakota HB 1239 (2025) passed the House as an end to legal defenses, and the Senate then
   replaced it with an appeal process (2026-12-28).
+- **A bill number starts again in every called session.** TX SB 34 of 2023 exists in three sessions, and a sponsor list joined on state, year and number gave
+  one bill the sponsors of the other two (library books, 2027-01-01). Match sponsors and votes on the session or on the bill's own id, and compare the
+  title on file with the text before a sponsor is cited.
 - **Governors: what counts as an act** (school-vouchers, 2026-12-30). A signature counts for the group the law reaches. **Read the law as signed:** a governor
   can sign a bill and strike part of it (Wyoming HB 166 of 2024: the bill reached five times the poverty level, the law one and a half; the legislature's bill data
   prints the struck words). A veto of a bill is like a No vote: explained, no answer. An announcement without an official instrument is the governor's own words, and so is a
@@ -1173,6 +1178,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | AZ | the vote API prints `"Party":"R"` by each name (the sweep misses it) | LegiScan lines. To compare a House vote with an official record: the House Journal of each year, a PDF at `azhouse.gov/HouseJournals/<year> House Journal.pdf`, open to bots (2026-12-24); the Senate Journal likewise at `azsenate.gov/SenateJournals/<year> Senate Journal.pdf` (2026-12-27); `apps.azleg.gov` bars them. The Senate Journal of a running year comes out late: its address then answers HTTP 200 with the home page (2026: not out on 2026-12-30). Bills: a floor amendment can replace the whole text ("strike everything"). The filed text then says nothing about the sponsors' view, the first chamber's vote may be on another subject, and `--version engrossed` gives the second chamber's text; ask for the first chamber's by name (`--version hb2095h`, `sb1332s`). The filed text prints the introducers (`www.azleg.gov/legtext/<leg>/<session>/bills/<bill>p.htm`, open to bots). When the journals are cited, `official_host` in `recipe.json` must name `www.azhouse.gov,www.azsenate.gov` as well, or the votes cited there are not looked up at all (`official-lines.ts` now stops there) |
 | KS | the bill page gives tallies without names | the permanent journal of the year, one PDF a chamber, linked from `kslegislature.gov/b2023_24/house/journals-calendars/`: surnames, explanations of vote with their signers, and the full text of floor amendments (2026-12-27) |
 | GA | a plain fetch gets an empty page | open the bill page in a browser and click "Senate Vote #…": surname, district and vote, no party. Find the page with the search form's document number (2026-12-27) |
+| NJ | the bill page is an app: a plain fetch gets no vote, and its data service answers for the newest session only | the legislature's own vote files, `pub.njleg.state.nj.us/votes/S<year>.zip` (Senate) and `A<year>.zip` (Assembly): one line a member with full name, day, motion and Y/N, no party. Save the .txt and cite the zip through `official-records.json`; members and districts are in `ROSTER.TXT` of `pub.njleg.state.nj.us/leg-databases/<session>data/DB<session>_TEXT.zip` (it prints a party: never copy that column; drop whoever came after the vote). `BILLHIST.TXT` and `BILLWP.TXT` there show which version was voted on (2027-01-01) |
 | TN | robots.txt bars our tools on `capitol.tn.gov` and `wapp.capitol.tn.gov` | none found: leave the vote out |
 | MI | journal snippets mis-decoded, or cut from the attendance list | LegiScan lines |
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
@@ -2034,6 +2040,10 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **A site whose security check comes back after it was passed goes to the person's own browser at once.** Do not try it again in our
      window, and do not open its other pages there. Put its addresses on a separate list for the person's normal browser. (healthcare, 2026-12-31:
      four sites sent the check round and round; the other sites did not have to wait for them.)
+     `scripts/stage5/save-from-own-browser.sh <out dir> <url>` does one such page in the person's own Vivaldi (macOS): it opens the address, saves
+     it with the browser's own save command and closes only that tab. Only with the person present and their yes for those pages, one page at a
+     time; exit 3 is a human check or a block: stop there. It also serves archive.org copies of sites that no longer exist, which our tool
+     refuses because there is no robots file left to read.
    - 🔴 **One page of a site, then look, then the next. Never queue addresses.** `page_window.cjs open` puts a human check, a block page or a
      short error page in `<out>/refused/`, leaves it out of the manifest and ends with code 3: a script that opens a list must end there. On
      2026-12-31 three requests had gone to vpap.org before anybody saw its check. The runner answers it in the window; then open the same
@@ -2059,6 +2069,8 @@ cannot confirm (`below-threshold`), in this order:
      not take its copy at its word. Look for the words themselves: the live page may have changed since (healthcare, 2027-01-01: of
      three originals tried, two were gone and the third no longer held the sentence on Medicaid). If neither the original nor an
      archive copy can be read, the words are not used; the person's page is one nobody could read, not "nothing found".
+     `source-store validate` refuses a new finding on a Vote Smart address and `check:stance-sources` a row that cites one.
+     An original can lead to a picture (a placeholder of a closed site): `page save` now says EMPTY, and nothing was read.
    - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
      use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
      Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.
