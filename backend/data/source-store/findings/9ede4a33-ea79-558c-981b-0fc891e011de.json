@@ -20,6 +20,28 @@
         "fetched_at": "2027-01-01T17:32:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "26f3d5d7b54d6b20769747b94b368ac8527b0ee2227b68164577b789c9e8bcb1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H542",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-542-2021",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 542 (2021): Fix Our Democracy",
+      "subjects": [
+        "to change many election rules, such as how districts are drawn, and to give public money to some candidates"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

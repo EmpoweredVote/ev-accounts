@@ -1,6 +1,99 @@
 {
   "politician_id": "ef5b93f1-d802-5e20-800f-ba5b8ae6d1f8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f58ff4acc8df3f735e8a94ef78c8d12e5061170218874853e24e3615d8b9fda",
+      "kind": "record",
+      "url": "https://intro.nyc/1288-2018",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "passage": "This bill would apply the campaign finance system that Ballot Question #1, as approved by voters in the 2018 general election, established for the 2021 elections to covered elections prior to the 2021 primary election",
+      "act": "yea",
+      "motion": "New York City Int. No. 1288-A of 2018 (Local Law 1 of 2019): public money for candidates",
+      "local_record": true,
+      "note": "The city's summary. The text of the law speaks of candidates \"who intend to participate in the voluntary system of campaign finance reform\". For them it offers a choice between two sets of limits on gifts and of public money.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab85729c506428cad4055f32e092595d26f9d9577a4f68ea3178729c59d70683",
+      "kind": "record",
+      "url": "https://legistar.council.nyc.gov/HistoryDetail.aspx?ID=16721827&GUID=A9F90303-D10C-45D9-942C-F8B61E798391",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "passage": "Adrienne E. Adams Affirmative",
+      "act": "yea",
+      "motion": "New York City Int. No. 1288-A of 2018 (Local Law 1 of 2019): public money for candidates",
+      "local_record": true,
+      "note": "New York City Council, 2018-12-20: yes (39 to 6).",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "560b5269b805077384e616c989ce25279d2694175b3811ae1b5403b9257e600d",
+      "kind": "record",
+      "url": "https://intro.nyc/0732-2018",
+      "date": "2019-06-13",
+      "date_precision": "day",
+      "passage": "This bill would raise the cap on public funds received by participating candidates, to establish a full public match system",
+      "act": "yea",
+      "motion": "New York City Int. No. 732-B of 2018 (Local Law 128 of 2019): public money for candidates",
+      "local_record": true,
+      "note": "The city's summary.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52c02a9e81a80186ab5dd8c6c51311733939026db03b06dcd70a4c308c6553a0",
+      "kind": "record",
+      "url": "https://legistar.council.nyc.gov/HistoryDetail.aspx?ID=17941866&GUID=978DE2DB-FD59-4B25-846A-D340D941CAA4",
+      "date": "2019-06-13",
+      "date_precision": "day",
+      "passage": "Adrienne E. Adams Affirmative",
+      "act": "yea",
+      "motion": "New York City Int. No. 732-B of 2018 (Local Law 128 of 2019): public money for candidates",
+      "local_record": true,
+      "note": "New York City Council, 2019-06-13: yes (41 to 6).",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",

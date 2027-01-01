@@ -4392,6 +4392,81 @@
         "fetched_at": "2027-01-01T19:03:46.472Z",
         "method": "api"
       }
+    },
+    {
+      "id": "94473e99e3f866557690c028f2e9b521c42e7c84a62371da2267d75e3b727405",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB328",
+      "date": "2023-05-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-328-2023",
+      "act": "yea",
+      "motion": "3rd Reading SB328 Dodd et al.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading SB328 Dodd et al., 2023-05-31: yea (tally 33–5).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for school, community college and other special district boards, unless the distr"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "093dd165ca0a4b0404c213837b6bfd06c4cee66935dab449db5ecd790a89e5c1",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200AB571",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-571-2019",
+      "act": "yea",
+      "motion": "3rd Reading AB571 Mullin et al. By Allen",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB571 Mullin et al. By Allen, 2019-09-09: yea (tally 32–8).",
+      "subjects": [
+        "to apply the state's limit on campaign gifts to candidates for county and city office, unless the county or city sets its own limit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2a81df37f264c79dfa2e0072c4812ace0d620d382ab13367022eaa79fe879d9e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SJR18",
+      "date": "2026-06-11",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-18-2025",
+      "act": "yea",
+      "motion": "3rd Reading SJR18 McNerney et al.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA Senate, 3rd Reading SJR18 McNerney et al., 2026-06-11: yea (tally 28–8).",
+      "subjects": [
+        "that urges states to limit the power of corporations to give to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T22:42:37Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

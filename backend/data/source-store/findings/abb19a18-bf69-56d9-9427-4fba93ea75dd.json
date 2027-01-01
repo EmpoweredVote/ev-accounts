@@ -1,6 +1,53 @@
 {
   "politician_id": "abb19a18-bf69-56d9-9427-4fba93ea75dd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4208983681a5eb1e10b9828e8ad04eb432d1801e0d6502fc8d8dc03762d353f6",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=5798",
+      "date": "2018-12-11",
+      "date_precision": "day",
+      "passage": "expands the requirement to disclose the name of the committee or candidate or their agent making the expenditure from only newspaper communications to now include magazine",
+      "act": "yea",
+      "motion": "Colorado Springs Ordinance No. 18-125: who paid for campaign ads, and reports",
+      "local_record": true,
+      "note": "The city's summary of the ordinance. It also asks for \"a detailed listing of the goods or services purchased and the purpose of the expenditure\".",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e745e64648fca1b3e3474bb8d1e7d76d7358cd20910d82ef94a4e950b23acd53",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/HistoryDetail.aspx?ID=16633945&GUID=FD8780DA-1114-4BB5-BEA7-9E67A25487FC",
+      "date": "2018-12-11",
+      "date_precision": "day",
+      "passage": "Yolanda Avila Aye",
+      "act": "yea",
+      "motion": "Colorado Springs Ordinance No. 18-125: who paid for campaign ads, and reports",
+      "local_record": true,
+      "note": "Colorado Springs City Council, 2018-12-11: yes (5 to 2, 2 absent), final vote.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
