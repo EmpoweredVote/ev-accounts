@@ -1,6 +1,55 @@
 {
   "politician_id": "fbf60a79-0f60-43c3-93d3-83b5e01e900c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "77e20ab684ede8b50a81915230b23382fd1373ab36ba74d31d3cf39797198985",
+      "kind": "own-words",
+      "url": "https://calexicochronicle.com/2025/10/17/ida-obeso-martinez-of-imperial-announces-assembly-candidacy/",
+      "date": "2025-10-17",
+      "date_precision": "day",
+      "passage": "Every day my patients tell me that they are worried about their healthcare coverage, cost of living, and children’s future. When the Trump Administration eliminated Medicaid coverage for hundreds of thousands of families across our Desert and Inland communities, our elected Assemblyman was silent. I will not be.",
+      "note": "Own words in a newspaper report on the start of the campaign for State Assembly",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 36",
+        "fetched_at": "2027-01-01T15:33:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a1d97bc185fea42b0ff62e347c46dddfc23ef9ecb7d348c9e1ab4aad0f813142",
+          "sha256": "a1d97bc185fea42b0ff62e347c46dddfc23ef9ecb7d348c9e1ab4aad0f813142"
+        }
+      }
+    },
+    {
+      "id": "6a04e5c28723525637f3c455ed70548bb45f3509285b5092523877f4f048f130",
+      "kind": "own-words",
+      "url": "https://idaforassembly.com",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Expand access to affordable healthcare, lower prescription drug costs, and protect the healthcare programs families depend on.",
+      "note": "Own campaign site, under \"Quality, Affordable Healthcare\"",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 36",
+        "fetched_at": "2027-01-01T15:33:54Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5bb0a7aebca26112e33d6297f41dc6f1c2f1b8797444adb272dc8c67380aaaa3",
+          "sha256": "5bb0a7aebca26112e33d6297f41dc6f1c2f1b8797444adb272dc8c67380aaaa3"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

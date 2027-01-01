@@ -5,6 +5,8 @@ from unittest import mock as m
 import page_store as ps  # noqa: E402
 A, B = '7e09d11d-b6cf-5d7d-b90b-8a84838cc9d9', '11111111-1111-4111-8111-111111111111'
 
+PICTURE = b'\x89PNG\r\n\x1a\n\0\0\0\rIHDR\0\0\1,' + bytes(range(32, 250)) * 15   # no page: 3,270 bytes that look like letters
+
 
 def columns_pdf(left, right):
     """A one-page PDF with two columns of text."""
@@ -21,7 +23,9 @@ class Site(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         Site.seen.append(self.path)
         code, body = (200, Site.robots) if self.path == '/robots.txt' else (404, 'page not found') if self.path == '/gone' else (200, '<html><body><p>I will carry the lamp.</p>' + '<p>word</p>' * 100 + '</body></html>')
-        self.send_response(code); self.end_headers(); self.wfile.write(body.encode())
+        if self.path == '/moved-to-a-picture': self.send_response(302); self.send_header('Location', '/placeholder.png'); self.end_headers(); return
+        if self.path == '/placeholder.png': body = PICTURE
+        self.send_response(code); self.end_headers(); self.wfile.write(body if isinstance(body, bytes) else body.encode())
     def log_message(self, *a): pass
 
 
@@ -108,6 +112,15 @@ class T(unittest.TestCase):
         os.remove(os.path.join(self.d, p['local_file'])); self.assertIn('I will carry the lamp.', open(go('oil', '--nobody').stdout.strip().split('\t')[-1]).read())   # another computer
         self.assertEqual(Site.seen, []); go('oil', '--people', B, '--again'); self.assertIn('/a', Site.seen)
         Site.seen = []; r = go('oil', '--people', B, store='down'); self.assertIn('not known whether', r.stderr); self.assertIn('/a', Site.seen)
+
+    def test_a_picture_is_never_a_page_that_was_read(self):
+        """joewilsonforcongress.com/home/?page_id=12 leads to a placeholder picture; it was SAVED with 2,577 characters (2027-01-01)."""
+        self.assertIn(b'IHDR', PICTURE); self.assertEqual(ps.page_text(PICTURE), '')
+        for b in (b'\xff\xd8\xff\xe0\0\x10JFIF' + PICTURE, b'GIF89a\1\0' + PICTURE, b'RIFF\1\2\3\4WEBPVP8 ' + PICTURE, b'\xff\xd8\xff\xdb' + b'word ' * 900): self.assertEqual(ps.page_text(b), '')
+        r = self.run_('save', '--url', self.u + '/moved-to-a-picture', '--topic', 'lamps', '--people', A)
+        self.assertNotIn('SAVED', r.stdout); self.assertTrue(r.stdout.startswith('EMPTY'), r.stdout); self.assertIn('/placeholder.png', Site.seen)
+        p, = self.pages(); self.assertEqual((p['state'], p['usable']), ('empty', False))
+        self.assertEqual(ps.page_text('GIF89a is a word on a page. '.encode() * 3), 'GIF89a is a word on a page. ' * 3)   # text stays text
 
     def test_a_copy_we_may_not_use_is_never_offered(self):
         f = self.file('s3-prep-lamps/pages/v.txt', 'voter guide words ' * 60); S = ps.FolderStore(self.store); sys.path.insert(0, HERE); import saved_pages as sp
