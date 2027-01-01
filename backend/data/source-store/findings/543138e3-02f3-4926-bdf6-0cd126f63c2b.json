@@ -1925,6 +1925,56 @@
         "fetched_at": "2026-12-31T22:06:52Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7e75756fa7444169df04a0d968a2582e36914d7e1a3422dc520b579b4e6fe321",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "nay",
+      "motion": "Third Reading Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CO Senate, Third Reading Bill, 2025-02-19: nay (tally 22–12); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d796bec0926ed437fca2b805f9a122b67148c10b86ecdf6d35ec33c22461dce0",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "nay",
+      "motion": "House Amendments Repass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CO Senate, House Amendments Repass, 2025-04-16: nay (tally 21–11); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

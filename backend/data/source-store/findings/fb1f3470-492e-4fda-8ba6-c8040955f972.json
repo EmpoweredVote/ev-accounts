@@ -297,6 +297,31 @@
         "fetched_at": "2027-01-01T05:20:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2b4003c11cb80c81ddbf37cfae61d201de3a3d49f91326fe7d55e007b267bb54",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/LGE/90/Attachments/SF496_GovLetter.pdf",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "IA-SF-496-2023",
+      "act": "nay",
+      "motion": "Shall the bill pass?",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IA House, Shall the bill pass?, 2023-04-20: nay (tally 57–38); census gate: none.",
+      "subjects": [
+        "Children and students; schools, health services and parental rights"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States copy on disk: the roll call prints \"James\" among the No votes (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

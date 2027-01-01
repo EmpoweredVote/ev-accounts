@@ -1409,6 +1409,9 @@
       "instrument_id": "MD-HB-200-AMDT-603028-2023",
       "act": "nay",
       "motion": "HB 200 (budget bill), floor amendment 603028/1 (Munoz)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
       "note": "MD House, HB 200 (budget bill), floor amendment 603028/1 (Munoz), 2023-03-16: nay (tally 43–89).",
       "subjects": [
         "2 million dollars more for state scholarships for low-income students at private schools"
@@ -1420,9 +1423,6 @@
         "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
         "fetched_at": "2027-01-01T13:22:49Z",
         "method": "api"
-      },
-      "gate_by_topic": {
-        "school-vouchers": "none"
       }
     },
     {
@@ -1434,6 +1434,9 @@
       "instrument_id": "MD-HB-200-AMDT-973121-2023",
       "act": "nay",
       "motion": "HB 200 (budget bill), floor amendment 973121/1 (Kipke)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
       "note": "MD House, HB 200 (budget bill), floor amendment 973121/1 (Kipke), 2023-03-16: nay (tally 42–90).",
       "subjects": [
         "let new students apply for state scholarships for low-income students at private schools"
@@ -1445,9 +1448,81 @@
         "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
         "fetched_at": "2027-01-01T13:22:49Z",
         "method": "api"
-      },
+      }
+    },
+    {
+      "id": "d9a9705adc737c90ab306bc45650cd9761a09db0236785f23207a5b0d042472a",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Emerg)",
       "gate_by_topic": {
-        "school-vouchers": "none"
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg), 2024-03-15: yea (tally 98–37); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c217b3b62f7756452b54d9909c3eb7b029f1e19db54dc803a054cea41f5555db",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "yea",
+      "motion": "On Third Reading and Final Passage (Hse concurred)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading and Final Passage (Hse concurred), 2024-04-02: yea (tally 100–36); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e24583e5de41dc91e8a8ced9a34421c771d86c8466f78741321923b608e652a9",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Emerg/Amend)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg/Amend), 2024-04-04: yea (tally 101–38); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
       }
     }
   ],
