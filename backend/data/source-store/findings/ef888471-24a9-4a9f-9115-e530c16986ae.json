@@ -149,7 +149,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:35:08Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f5de317a44bc6e82b12cab87fb5e50b1f635cd6bf9a992ed6c95e4fe8b26ef87",
+          "sha256": "f5de317a44bc6e82b12cab87fb5e50b1f635cd6bf9a992ed6c95e4fe8b26ef87"
+        }
       }
     }
   ],
@@ -413,6 +417,20 @@
       "found": 0,
       "at": "2026-12-31T08:08:00Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

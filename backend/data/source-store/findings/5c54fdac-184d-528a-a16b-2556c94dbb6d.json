@@ -1,6 +1,131 @@
 {
   "politician_id": "5c54fdac-184d-528a-a16b-2556c94dbb6d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "062246bf68faf22574f75cba6d56e5d696ab3b56e3e14a366a08fdb5cb555559",
+      "kind": "own-words",
+      "url": "https://www.checklevy.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "When her sister was unemployed and living in Texas, she sought care at Planned Parenthood, where providers detected her cervical cancer early. That screening saved her life.",
+      "note": "Own campaign site; it writes about the candidate in the third person. The page has no date and was read on 2027-01-01. It is about a cancer test at Planned Parenthood; abortion is not named.",
+      "subjects": [
+        "Planned Parenthood"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 48 (Haiku web search; saved pages; council data)",
+        "fetched_at": "2027-01-01T21:52:37.470Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7070fcc84e0b6667a2650bb16cbd91724ffecae6eaf324b74160085170d38c35",
+      "kind": "own-words",
+      "url": "https://www.checklevy.com/post/when-everyone-becomes-a-target-ice-dhs-why-this-moment-should-alarm-us-all",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "passage": "We are witnessing federal agents entering homes without warrants, detaining people without clear identification, and using force with limited transparency;even when cameras are present. That should alarm everyone.",
+      "note": "Own campaign site. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 48 (Haiku web search; saved pages; council data)",
+        "fetched_at": "2027-01-01T21:52:37.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d071c27657d6f19e24b6d26e1963e4850b1d179d891615cc960dc4eab55f1511",
+      "kind": "own-words",
+      "url": "https://www.checklevy.com/post/let-me-be-clear-about-who-i-am",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This law gutted our 2030 carbon reduction goals, making us slaves to volatile natural gas prices.",
+      "note": "Own campaign site, on state law SB 266. The post has no date in the saved copy.",
+      "subjects": [
+        "natural gas",
+        "carbon goal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 48 (Haiku web search; saved pages; council data)",
+        "fetched_at": "2027-01-01T21:52:37.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "95777ccf211beaeda0547931a3e9ea51ff2bbc3a10c85f063c4ae71ea2dbb76f",
+      "kind": "own-words",
+      "url": "https://www.checklevy.com/post/when-everyone-becomes-a-target-ice-dhs-why-this-moment-should-alarm-us-all",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "passage": "Healthcare must be accessible and affordable, including protecting Medicaid and Medicare and preserving access to care through the Ryan White HIV/AIDS Program, the 340B Drug Pricing Program, and Affordable Care Act subsidies",
+      "note": "Own campaign site, in a list of what this person believes.",
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Medicare",
+        "Affordable Care Act"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 48 (Haiku web search; saved pages; council data)",
+        "fetched_at": "2027-01-01T21:52:37.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0918d72bc60d0a8063c0d71ed9b1a2d345dd81d2fe0b1085813b95a85778f958",
+      "kind": "own-words",
+      "url": "https://www.checklevy.com/post/our-voice-our-values-why-district-99-representation-starts-now",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Support Working Families: We need a living wage and protected Medicaid.",
+      "note": "Own campaign site, after the primary of March 2026.",
+      "subjects": [
+        "Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 48 (Haiku web search; saved pages; council data)",
+        "fetched_at": "2027-01-01T21:52:37.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5910acb790711e5c821b29fe23cefcb3a90d25f4beaee99fcbcaa3b6280126f9",
+      "kind": "own-words",
+      "url": "https://www.checklevy.com/post/let-me-be-clear-about-who-i-am",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "When Representative Majeed cast the deciding vote to override the veto on House Bill 805 , he didn't just restrict care, he declared war on our doctors. That bill doesn't just ban treatments; it allows medical providers to be retroactively sued up to 25 years later for care that was legal at the time.",
+      "note": "Own campaign site, on state law HB 805, which among other things limits care for transgender people. The post has no date in the saved copy. Marriage is not named.",
+      "subjects": [
+        "gender-affirming care"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 48 (Haiku web search; saved pages; council data)",
+        "fetched_at": "2027-01-01T21:52:37.471Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -32,6 +157,285 @@
       "found": 0,
       "at": "2027-01-01T17:29:56Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the own site names January 6 in one sentence on protests; it takes no side on the election; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://votesmart.org/public-statement/1448406/issue-position-reproductive-rights",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 1,
+      "at": "2027-01-01T21:52:37.470Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 1,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://leadlocally.org/2026/02/the-climate-champions-ready-to-lead-in-north-carolina",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 1,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 2,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.yahoo.com/news/articles/democratic-newcomers-unseat-incumbents-north-214738699.html",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 1,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Veleria Levy North Carolina House voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Veleria Levy North Carolina House Charlotte candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "37 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/Veleria_Levy",
+        "closed to our tools: https://www.wbtv.com/2026/02/16/2026-primary-election-north-carolina-house-district-99-candidate-answers-questions-about-their-stances-plans/",
+        "closed to our tools: https://www.facebook.com/CheckLevy/",
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-99/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:52:37.471Z",
+      "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
     }
   ]
 }

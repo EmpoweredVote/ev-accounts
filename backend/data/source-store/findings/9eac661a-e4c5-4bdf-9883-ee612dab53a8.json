@@ -165,7 +165,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 23",
         "fetched_at": "2026-12-30T05:31:20Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/5d75aefd0c2ccb4d6fa86256233d2d75f102b1170bbc92e7a6b96fd3d3d0b1ef",
+          "sha256": "5d75aefd0c2ccb4d6fa86256233d2d75f102b1170bbc92e7a6b96fd3d3d0b1ef"
+        }
       }
     },
     {
@@ -185,7 +189,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/5d75aefd0c2ccb4d6fa86256233d2d75f102b1170bbc92e7a6b96fd3d3d0b1ef",
+          "sha256": "5d75aefd0c2ccb4d6fa86256233d2d75f102b1170bbc92e7a6b96fd3d3d0b1ef"
+        }
+      }
+    },
+    {
+      "id": "a5dad342a24b816f8ef8b4c62bdf6ebea37f8173f1640bf0aa97d3d40e23fcd1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52484/race/20343/election/1107",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "The state should fund education by allowing dollars to follow the child through programs which protect parents' freedom to choose their child's school – public, private, or homeschool. Strongly Agree",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2024 primary election, Utah State Auditor, section \"EDUCATION\". First the statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with the runner present, 2026-12-27.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5-r7/open17/pages-opened-2026-12-27/59-cannon.txt",
+          "sha256": "9b2b31b5def5060e5e510555eb9bbdfc8c3e65cddc3b89fee5c83b6c0d3e72bd"
+        }
       }
     }
   ],

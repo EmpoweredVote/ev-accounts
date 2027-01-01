@@ -463,7 +463,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:42:13.845Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f13acc9863d2551e575236310ff7e9b43b639868247ccbb30118f60820114fa6",
+          "sha256": "f13acc9863d2551e575236310ff7e9b43b639868247ccbb30118f60820114fa6"
+        }
       }
     },
     {
@@ -485,7 +489,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:42:11.589Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fda000bccd3fd9503569a33885aaaa9124f251fd2adbf7faacfc0518f63ecba5",
+          "sha256": "fda000bccd3fd9503569a33885aaaa9124f251fd2adbf7faacfc0518f63ecba5"
+        }
       }
     },
     {
@@ -507,7 +515,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:42:08.812Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f0e81ff2fbd71bbe5176e4e0c424277a0afffcabf5588f6fbe7cdbabfe3c6741",
+          "sha256": "f0e81ff2fbd71bbe5176e4e0c424277a0afffcabf5588f6fbe7cdbabfe3c6741"
+        }
       }
     },
     {
@@ -574,7 +586,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/10bd7eb6d6a2b58b9ddc014cf7077dd7d0909aa66720889e66ffd75484b9af54",
+          "sha256": "10bd7eb6d6a2b58b9ddc014cf7077dd7d0909aa66720889e66ffd75484b9af54"
+        }
       }
     },
     {
@@ -594,7 +610,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 29",
         "fetched_at": "2026-12-30T21:23:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a9829a6f72134a424e66c95c92e1dd6eef33919a2600679d05f04d2f187d63c2",
+          "sha256": "a9829a6f72134a424e66c95c92e1dd6eef33919a2600679d05f04d2f187d63c2"
+        }
       }
     }
   ],
@@ -769,6 +789,20 @@
       "found": 0,
       "at": "2026-12-31T07:12:48Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

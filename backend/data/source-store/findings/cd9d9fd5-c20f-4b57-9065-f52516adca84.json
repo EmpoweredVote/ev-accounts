@@ -164,7 +164,63 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T15:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/21980521e7beedcc6099d90a8ab1c5f591f1ce7d4c8727cdac1f527e3f693180",
+          "sha256": "21980521e7beedcc6099d90a8ab1c5f591f1ce7d4c8727cdac1f527e3f693180"
+        }
+      }
+    },
+    {
+      "id": "a4518c535ba140e6414fe6651bba75a78930d85a44026869cb1a0c74f8e24e1d",
+      "kind": "record",
+      "url": "https://boston.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=43846",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "passage": "Resolution urging Massachusetts Governor Maura Healey to not opt in to the federal tax credit scholarship voucher program",
+      "act": "sponsor",
+      "motion": "Boston council resolution 2026-2168 against joining the federal tax credit scholarship program",
+      "note": "Sponsor of this resolution: the council's own file lists Julia Mejia among its sponsors. Boston council resolution 2026-2168 against joining the federal tax credit scholarship program, 2026-11-18.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fa5e9ac1713399e84bb8138b6d6ec0402cb8cb6b80bcb7ff569d131be47c356d",
+          "sha256": "fa5e9ac1713399e84bb8138b6d6ec0402cb8cb6b80bcb7ff569d131be47c356d"
+        }
+      }
+    },
+    {
+      "id": "01c1cbfe8de1ae049732745e0553ff7e29d0657633aa375ec3ce5ca44d2cf087",
+      "kind": "record",
+      "url": "https://boston.legistar.com/View.ashx?M=F&ID=16144676&GUID=2112A736-E272-4043-BEC2-14D1A31DFA57",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "passage": "This program allows public dollars to pay for tuition and fees at private schools, which affects only a select portion of students and their families.",
+      "act": "sponsor",
+      "motion": "Boston council resolution 2026-2168 against joining the federal tax credit scholarship program",
+      "note": "Sponsor of this resolution: the council's own file lists Julia Mejia among its sponsors. Boston council resolution 2026-2168 against joining the federal tax credit scholarship program, 2026-11-18. The text of the resolution prints MEJIA among the councilors who offered it.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4e5cd944c542b03877f06b866daab02e86b0efc087219199935ab9ccb0a7edee",
+          "sha256": "4e5cd944c542b03877f06b866daab02e86b0efc087219199935ab9ccb0a7edee"
+        }
       }
     }
   ],

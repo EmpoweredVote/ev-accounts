@@ -835,7 +835,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:27:38Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/afb0c343cfcb83f60ecb148d9f913823fbb5daa5a632836e062db6bf8d957f6b",
+          "sha256": "afb0c343cfcb83f60ecb148d9f913823fbb5daa5a632836e062db6bf8d957f6b"
+        }
       }
     },
     {
@@ -855,7 +859,35 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 53",
         "fetched_at": "2027-01-01T07:19:12Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/50bdd61e7d2a0b56fc7be1f688cb148fd925ec7715c8649b21f81a06822498a3",
+          "sha256": "50bdd61e7d2a0b56fc7be1f688cb148fd925ec7715c8649b21f81a06822498a3"
+        }
+      }
+    },
+    {
+      "id": "0b14dba7de8a4d2e7dbf00346b3c6fb0347deb8b0e03981427f452fb8488f7fc",
+      "kind": "own-words",
+      "url": "https://www.knoxpages.com/2023/09/25/larose-parents-not-teachers-unions-should-choose-whats-best-for-their-children/",
+      "date": "2023-09-25",
+      "date_precision": "day",
+      "passage": "Right here at home, Ohio is also expanding school choice, as Gov. Mike DeWine and the legislature this July agreed to expand scholarships that can be used for private schools or homeschooling. This agreement builds on a voucher program I helped pass when I served in the Ohio Senate in 2013. While I strongly support these changes",
+      "note": "own words on public money for private school (step 45)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5d28fe712c635bc647132e19ee944587ce7fd2c1b20cf532903f1547d16d7e11",
+          "sha256": "5d28fe712c635bc647132e19ee944587ce7fd2c1b20cf532903f1547d16d7e11"
+        }
       }
     }
   ],
