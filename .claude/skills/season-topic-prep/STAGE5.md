@@ -1482,9 +1482,13 @@ It also names a winner whose record is switched off: find the same person's acti
 🔴 **A person appointed after the election because the winner gave the seat up stays in office and needs a result.** Until
 2026-12-31 the check called them "leaving": three state legislators (two in Nevada, one in Washington) were hidden, or had a
 reason line that said somebody else won the seat. The check now names them and does not accept such a line for them.
+🔴 **Take "leaving" from the race and term records on that day, never from an older list, and check it again when the topic closes.**
+Same-sex-marriage wrote "leaves office" for the same three people, and the check let it pass because it knew only other wordings. It now
+reads every wording. Its line `LEAVING BY THE REASON ALONE` counts the people whose leaving no record shows: look each up on an official page.
 
 🔴 **A finished topic does not stay finished: repeat the check on all of them** after anyone is seated, and just before the
 season opens: `npx tsx --env-file=.env scripts/stage5/closing-check-all.ts --planning <abs .planning>` (seconds; reads only).
+It checks the topics at stage 7 of the tracker and names the others as `NOT CHECKED`. A closed topic on that line has a wrong stage: correct it and run again.
 Two officials seated on 2026-12-28 had no result on six and seven finished topics. Search a missing person on every topic
 that names them in one run: `.planning/todos/late-additions-NEXT.md` holds the steps.
 
@@ -2208,3 +2212,7 @@ Only when no session uses the topic's folder and no other topic is reading it.
   or when the plan names a LegiScan or Open States file, a page text, or a file another topic reads.
 - After `--go`: `npm run page -- check --topic <key>` gives the same number as in part 2, and one `restore` of a piece with `--root <test folder>` works.
 - Write at the top of the topic's NEXT file what left the Mac and the `find` and `restore` commands.
+
+**4. The tracker says 7 of 7.** Set the topic's `done` to 7 in the tracker's `progress.json` and rebuild `data.json`. Then run `closing-check-all.ts`
+(section 7b): the topic must be among those checked, not on the line `NOT CHECKED`. The repeat check reads only topics at stage 7.
+Same-sex-marriage was closed at stage 0 and library books stood at 4, so the repeat check passed over both (2026-12-31).
