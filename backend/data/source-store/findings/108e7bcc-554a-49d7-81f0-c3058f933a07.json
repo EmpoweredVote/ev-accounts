@@ -1572,6 +1572,29 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d8d8b94d119b3e0e29c127602fa10d73d4aa3a7121b0f32a11a4fef462c499a1",
+      "kind": "record",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-bill-keep-corporate-americas-dollars-out-us-politics",
+      "date": "2023-10-31",
+      "date_precision": "day",
+      "passage": "Ban publicly traded companies from giving money to Super PACs.",
+      "note": "Own press release on the bill, S. 3173 of the 118th Congress, the Ending Corporate Influence on Elections Act. It also says the bill would \"Ban publicly traded corporations from making independent expenditures, political ads, or other electioneering communications.\" A super PAC is a group that may take and spend any amount but may not give to candidates.",
+      "subjects": [
+        "to ban companies whose stock is publicly traded from giving to super PACs and from paying for election ads"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "instrument_id": "US-S-3173-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill"
     }
   ],
   "searches": [

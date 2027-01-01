@@ -1,0 +1,41 @@
+{
+  "id": "US-HR-2356-2001",
+  "scope": "federal",
+  "title": "H.R. 2356 (2001), Bipartisan Campaign Reform Act, known as McCain-Feingold or Shays-Meehan",
+  "urls": [
+    "https://www.govinfo.gov/content/pkg/CREC-2002-02-13/html/CREC-2002-02-13-pt2-PgH369.htm",
+    "https://clerk.house.gov/evs/2002/roll034.xml"
+  ],
+  "version": "other",
+  "operative_text": "A national committee of a political party (including a national congressional campaign committee of a political party) may not solicit, receive, or direct to another person a contribution, donation, or transfer of funds or any other thing of value, or spend any funds, that are not subject to the limitations, prohibitions, and reporting requirements of this Act. ... by striking ``$1,000'' and inserting the following: ``$2,000 (or, in the case of a candidate for Representative in or Delegate or Resident Commissioner to the Congress, $1,000)''",
+  "sponsors": [],
+  "single_subject": [],
+  "votes": [
+    {
+      "date": "2002-02-14",
+      "body": "US House",
+      "motion": "On passage",
+      "kind": "roll-call",
+      "yes": 240,
+      "no": 189,
+      "note": "from the official roll call https://clerk.house.gov/evs/2002/roll034.xml; only the officials of step 56 are listed",
+      "members": [
+        {
+          "name": "Mike Rogers",
+          "politician_id": "ace0b96d-8ef8-4aca-8928-6848ae430da6",
+          "vote": "nay"
+        },
+        {
+          "name": "Hilda L. Solis",
+          "politician_id": "f1f3e6ca-5532-4f33-8ec2-64791b08f59b",
+          "vote": "yea"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "campaign-finance Stage 5 step 56",
+    "fetched_at": "2027-01-01T09:56:15Z",
+    "method": "curl"
+  }
+}

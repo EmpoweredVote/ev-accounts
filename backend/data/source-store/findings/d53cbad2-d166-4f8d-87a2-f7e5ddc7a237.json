@@ -2407,6 +2407,52 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6bfb3aeef8585b693fd7e028ae26b85608f268df3f67bbfb46b7b436ff00138f",
+      "kind": "record",
+      "date": "1999-09-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-417-HAMDT-DOOLITTLE-11-1999",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US House, on the amendment, 1999-09-14: yea (tally 117-306), by the official roll call at https://clerk.house.gov/evs/1999/roll419.xml. \"This subsection\" is section 315(a) of the Federal Election Campaign Act, which holds the limits on gifts to candidates, parties and political committees.",
+      "subjects": [
+        "to end all federal limits on how much a donor may give to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-1999-09-14/html/CREC-1999-09-14-pt1-PgH8250.htm",
+      "passage": "The limitations established under this subsection shall not apply to contributions made during calendar years beginning after 2000."
+    },
+    {
+      "id": "9a0e590fbbb658ebba288107e2651a6dc95b03929454c7f927f70faede282cbc",
+      "kind": "record",
+      "date": "2002-02-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2356-HAMDT-ARMEY-13-2002",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US House, on the amendment, 2002-02-13: yea (tally 179-249), by the official roll call at https://clerk.house.gov/evs/2002/roll019.xml. Money given to parties outside the federal limits is called soft money. The author of the amendment opposed the main bill.",
+      "subjects": [
+        "to stop national parties from taking gifts outside the federal limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2002-02-13/html/CREC-2002-02-13-pt2-PgH369.htm",
+      "passage": "A national committee of a political party (including a national congressional or Senatorial campaign committee of a political party) may not solicit, receive, or direct to another person a contribution, donation, or transfer of funds or any other thing of value, or spend any funds, that are not subject to the limitations, prohibitions, and reporting requirements of this Act"
     }
   ],
   "searches": [

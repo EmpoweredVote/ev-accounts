@@ -812,6 +812,29 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d55fd4b50c74dcfed7615e618037dc68e6163a2219ed49f465c0e61cecd32730",
+      "kind": "record",
+      "date": "2011-01-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-359-2011",
+      "act": "yea",
+      "motion": "On passage",
+      "note": "US House, on passage, 2011-01-26: yea (tally 239-160), by the official roll call at https://clerk.house.gov/evs/2011/roll025.xml.",
+      "subjects": [
+        "to end public money for presidential campaigns and party conventions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2011-01-26/html/CREC-2011-01-26-pt1-PgH483-2.htm",
+      "passage": "TERMINATION OF TAXPAYER FINANCING OF PRESIDENTIAL ELECTION CAMPAIGNS."
     }
   ],
   "searches": [
