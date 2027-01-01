@@ -1,6 +1,47 @@
 {
   "politician_id": "3b3f5e2a-8447-41c3-95d4-90d32f458a36",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3fcac815925afd2ec8aeb91c26ef162dae15e2b9dbd7aa889507822ac5a3d11c",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1KfRGg8Yh5ftLN0olAHdNeVEZuGHms8HZ/export?format=pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I do not support vouchers that take money from our public schools",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6264f89348fa027378bf0732fe41d096af817f6c59df21a38b1222204f44dc8b",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1KfRGg8Yh5ftLN0olAHdNeVEZuGHms8HZ/export?format=pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "No, I do not support this as our entire community benefits from having educated members. Regardless of the path a family chooses, public funds going to public schools benefits the entire public.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "2f8d19e6-4491-4174-a4ee-67250c2e65e7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ab00e106a2ee40d11def2d6097507995f709317bd0d31e32779ddefe38c111aa",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-county-board-of-commissioners-michelle-burton/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Many of the elected officials in the NCGA have abandoned their responsibility of providing a sound, basic education to all North Carolina’s children, instead funneling money into private school vouchers and charter schools.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

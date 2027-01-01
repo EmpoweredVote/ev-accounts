@@ -119,6 +119,26 @@
         "fetched_at": "2026-12-28T08:36:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "30c38d50a74c29157acbe5dcb01979cc1eafe60df2b40f9bbac0095f71bba79b",
+      "kind": "own-words",
+      "url": "https://api.politifact.com/factchecks/2014/jun/19/nan-rich/vouchers-take-3-billion-out-public-schools-nan-ric/",
+      "date": "2014-05-10",
+      "date_precision": "day",
+      "passage": "a bad day for public education, folks -- $3 billion over the next five years will be taken out of our public schools and be put into vouchers",
+      "note": "own words on public money for private school (step 16)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

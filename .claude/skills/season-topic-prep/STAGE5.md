@@ -1828,6 +1828,7 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    was found on the official bill.
    Same-sex-marriage batches of own words or signed papers have `process.same-sex-marriage-own-words`; they stay in review.
    Campaign-finance has `process.campaign-finance-own-words` for the same; its blind check has passed, so they are approved.
+   School-vouchers has `process.school-vouchers-own-words`, which also covers council resolutions a person sponsored (their words on file).
    (j) **The evidence step fetches every cited page it has no copy of**, with a browser name, and asks no robots file. For a page of a site
    that bars bots (California's bill pages), put the official text in `<batch>/pages/<sha1 of the address>.txt` before `run_recipe.py`
    starts; the text comes from the Legislature's bulk file. Fossil-fuels step 49 fetched one such page by mistake.

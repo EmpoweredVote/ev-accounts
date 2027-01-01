@@ -1,6 +1,27 @@
 {
   "politician_id": "3567200f-6ac2-4c45-9cb9-9fc1715c58b1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5c27f90dfcb0f35cefe47a7c873cb740e95485b2a336479876a3922eb8d75a4b",
+      "kind": "own-words",
+      "url": "https://thephiladelphiacitizen.org/?p=83203",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Every available dollar should go to our schools",
+      "note": "own words on public money for private school (step 16)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 16",
+        "fetched_at": "2026-12-31T21:40:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
