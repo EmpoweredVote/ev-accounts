@@ -992,6 +992,56 @@
       }
     },
     {
+      "id": "1572c215f8c070a79df410065eaa0d5adcc1b3e2a7daed44a3f04d7d9f0e75ff",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2017RS/votes/House/0371.htm",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-978-2017",
+      "act": "yea",
+      "motion": "HB 978, third reading",
+      "note": "MD House, HB 978, third reading, 2017-03-10: yea (tally 91–46).",
+      "subjects": [
+        "plans for struggling public schools; no private school vouchers as a way to improve them"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "cbd41b05ddf2e02abf2232364941004186adb58f0c64cc16f3c662bf0190910e",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2018RS/votes/house/0796.pdf",
+      "date": "2018-03-22",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-185-AMDT-783823-2018",
+      "act": "nay",
+      "motion": "SB 185 (budget bill), floor amendment 783823/1 (Szeliga)",
+      "note": "MD House, SB 185 (budget bill), floor amendment 783823/1 (Szeliga), 2018-03-22: nay (tally 55–80).",
+      "subjects": [
+        "3.85 million dollars more for state scholarships for low-income students at private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
       "id": "347a769d0c0739b6f645ce46aa21c84489d23fe638333b96f1ef4f72e1767950",
       "kind": "record",
       "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0898?ys=2017RS",

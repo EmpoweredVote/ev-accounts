@@ -1931,6 +1931,31 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "32a0f81e7804e2fe3f16f7da0f650a2fe61b80c15fb1007b7a4e45a81cc143ae",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0911.pdf",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-284-AMDT-923621-2026",
+      "act": "nay",
+      "motion": "SB 284 (budget financing bill), floor amendment 923621/1 (Miller)",
+      "note": "MD House, SB 284 (budget financing bill), floor amendment 923621/1 (Miller), 2026-03-25: nay (tally 38–91).",
+      "subjects": [
+        "have the state join the federal tax credit for donations to school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

@@ -1281,6 +1281,81 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3839cf7f53b0ab49b6b9f093189d352bfb26f92614480c6ce3c0674fe164aae7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/votes/house/0385.pdf",
+      "date": "2023-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-200-AMDT-603028-2023",
+      "act": "nay",
+      "motion": "HB 200 (budget bill), floor amendment 603028/1 (Munoz)",
+      "note": "MD House, HB 200 (budget bill), floor amendment 603028/1 (Munoz), 2023-03-16: nay (tally 43–89).",
+      "subjects": [
+        "2 million dollars more for state scholarships for low-income students at private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "33e95fc2967efe5f2c220877acbbf5b4dff53335ea44cf8f8a3755237cd329e7",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/votes/house/0386.pdf",
+      "date": "2023-03-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-200-AMDT-973121-2023",
+      "act": "nay",
+      "motion": "HB 200 (budget bill), floor amendment 973121/1 (Kipke)",
+      "note": "MD House, HB 200 (budget bill), floor amendment 973121/1 (Kipke), 2023-03-16: nay (tally 42–90).",
+      "subjects": [
+        "let new students apply for state scholarships for low-income students at private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "32a0f81e7804e2fe3f16f7da0f650a2fe61b80c15fb1007b7a4e45a81cc143ae",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0911.pdf",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-284-AMDT-923621-2026",
+      "act": "nay",
+      "motion": "SB 284 (budget financing bill), floor amendment 923621/1 (Miller)",
+      "note": "MD House, SB 284 (budget financing bill), floor amendment 923621/1 (Miller), 2026-03-25: nay (tally 38–91).",
+      "subjects": [
+        "have the state join the federal tax credit for donations to school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

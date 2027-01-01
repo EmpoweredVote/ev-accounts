@@ -2809,6 +2809,97 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "12b12fa8ee2b2f06a71aab6def52f0e96d71d14de660b3d47bab17b5a038c332",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2026RS/votes/house/0911.pdf",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-284-AMDT-923621-2026",
+      "act": "yea",
+      "motion": "SB 284 (budget financing bill), floor amendment 923621/1 (Miller)",
+      "note": "MD House, SB 284 (budget financing bill), floor amendment 923621/1 (Miller), 2026-03-25: yea (tally 38–91).",
+      "subjects": [
+        "have the state join the federal tax credit for donations to school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
+    },
+    {
+      "id": "eb5a2c76bb9c4beb9611c453619badb849c22361cd07d464054a9afc665ff8e4",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0487?ys=2015RS",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-487-2015",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 487 (2015): Maryland Education Credit",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f117a8266f346a67025c8ef3c1f0e7191a5d1c90e3e17046acd96d0d2e3df128",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0453?ys=2016RS",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-453-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 453 (2016): Maryland Education Credit",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2430e9e43c9e0e09f9a6c6b4c0d7c7a7e2ba1f9d5fcb0b863250a85ad23a375c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1343?ys=2016RS",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1343-2016",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1343 (2016): Maryland Education Credit",
+      "subjects": [
+        "a state tax credit for company donations to private school scholarships and to public school programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 55 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T13:22:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
