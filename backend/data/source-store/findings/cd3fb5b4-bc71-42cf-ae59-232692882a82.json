@@ -1087,6 +1087,50 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "548c373dd83796a3a288bcf4db5392e382afe6762bbed97fc0b40374ced43d8f",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0368",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-368-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 368 (2025): Michigan education savings program: tuition at an elementary or secondary public, private or religious school.",
+      "subjects": [
+        "let families use money in the state tax-free education savings accounts for private school tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 42 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T07:13:49Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd3fbe540d7ddaa5abdae30b3e5e1f787d554ff2546b9771d1b21fe29a88e430",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SR-0088",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MI-SR-88-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SR 88 (2025): A resolution to urge the Governor to opt in to the federal tax credit for scholarship donations.",
+      "subjects": [
+        "ask the governor to have the state join the federal tax credit for donations to groups that pay school scholarships, including for private s"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 42 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T07:13:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

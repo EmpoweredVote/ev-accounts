@@ -2311,6 +2311,28 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bc56ebadb13c6b6fa32d6d8dc445e620dcde782b36e07cce9678354c90fab084",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=4013&Year=2025&Initiative=false",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4013-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HJM 4013 (2026): Urging Governor to opt Washington state into the federal tax-credit scholarship program for K-12 educational expenses.",
+      "subjects": [
+        "ask the governor to have the state join the federal tax credit for donations to groups that pay school scholarships, including for private s"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 42 (the state's own page, by name)",
+        "fetched_at": "2027-01-01T07:13:49Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

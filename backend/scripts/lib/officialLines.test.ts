@@ -109,6 +109,11 @@ describe('takeUnmapped', () => {
     // the same day and tally in the other chamber, on another amendment, or on the bill itself, is another vote (review, 2026-12-30)
     expect(amdt('2021-03-05 with 55-16', other).added).toEqual([]); expect(amdt('2021-03-05 with 55-16', here, 'UT-SCR-8-AMDT-96-2021').added).toEqual([]); expect(amdt('2021-03-05 with 55-16', here, 'UT-SCR-8-2021').added).toEqual([]);
   });
+  it("answers a vote on one vetoed item of a budget, and never with the vote on the bill (Ohio, 2026-12-16)", () => {
+    const key = [...tallies.keys()].find((k) => k.startsWith(J))!; const here = key.split('|')[2]; const ID = 'UT-SCR-8-ITEM-27-2021';
+    const item = (id: string) => takeUnmapped({}, [vote({ 2: ID, 3: `yea: a vetoed item's roll call in the ${here} on 2021-03-05 with 55-16` })], lines, tallies, new Map([[key, id]]));
+    expect(item(ID).needs['Walt Brooks']).toEqual([{ url: J, official: H, act: 'yea', instrument: ID }]); expect(item('UT-SCR-8-2021').added).toEqual([]); expect(item('UT-SCR-8-ITEM-28-2021').added).toEqual([]);
+  });
   it('answers a final vote whose LegiScan roll calls of that day and tally are all labelled otherwise (Texas SB 1, 2023)', () => {
     const tie = (tail: string) => takeUnmapped({}, [vote({ 3: `yea: 2 LegiScan roll calls on 2021-03-05 with 55-16${tail}` })], lines, tallies);
     const here = [...tallies.keys()].find((k) => k.startsWith(J))!.split('|')[2]; const other = here === 'Senate' ? 'House' : 'Senate';

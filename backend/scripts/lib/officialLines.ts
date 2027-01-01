@@ -2,6 +2,9 @@
 import type { OfficialLine, OfficialPerson } from '../../src/lib/officialRecordEvidence.js';
 import { lastNameOf } from '../../src/lib/researchVerifier.js';
 
+/** An instrument that is one part of a bill: a floor amendment, or one vetoed item of a budget (OH-HB-96-ITEM-27-2025). */
+const PART = /-(?:AMDT|ITEM)-/;
+
 /**
  * The person a line is built for, with the verifier's own surname rule and never the table's last_name: the table splits
  * "Gay Lynn Bennion" into "Gay" and "Lynn Bennion", so no line was offered for a vote the verifier passes (2026-12-27).
@@ -72,7 +75,7 @@ export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<str
           && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
           && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`
           // a saved vote on an amendment never stands for the vote on the bill
-          && !/-AMDT-/.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? ''));
+          && !PART.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? ''));
       if (hits.length !== 1) { left += 1; return v; }
       // The merge pairs a line with its vote by person and page, so one page can answer only one vote per person.
       if (added.some((a) => a.name === name && a.url === hits[0].url)) throw new Error(`${name}: two votes on one saved page, ${hits[0].url}`);
@@ -91,7 +94,7 @@ export type Unmapped = [name: string, page: string, instrument: string, why: str
  * line on a saved page has that bill, day and tally, the vote joins the needs with that line. The side is not checked here:
  * legiscan_merge.py compares it with the finding and stops on a difference. A vote on a floor amendment waits there too, as
  * "nay: an amendment's roll call in the House on 2013-04-04 with 103-43" (Texas House budget amendments, 2026-12-30); it is
- * answered only by a record that names that amendment as its `instrument` (`voted`: "<url>|<bill>|<chamber>|<date>" -> id). So does a final vote
+ * answered only by a record that names that amendment (or that vetoed item) as its `instrument` (`voted`: "<url>|<bill>|<chamber>|<date>" -> id). So does a final vote
  * when LegiScan's roll calls of that day and tally are all labelled as something else ("yea: 2 LegiScan roll calls on 2023-10-12
  * with 18-13, none on third reading in the Senate", Texas SB 1); any other tie stays unmapped. Run it after takeOfficialLines, with its `needs`.
  */
@@ -99,15 +102,15 @@ export function takeUnmapped(needs: Record<string, Need[]>, unmapped: Unmapped[]
   const out = Object.fromEntries(Object.entries(needs).map(([n, vs]) => [n, [...vs]]));
   const added: { name: string; url: string; line: string }[] = [];
   const left = unmapped.filter(([name, official, instrument, why]) => {
-    const amendment = /-AMDT-/.test(instrument);
-    const w = amendment ? /^(yea|nay|abstain): an amendment's roll call in the (?<ch>House|Senate) on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
+    const amendment = PART.test(instrument);
+    const w = amendment ? /^(yea|nay|abstain): (?:an amendment|a vetoed item)'s roll call in the (?<ch>House|Senate) on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
       : /^(yea|nay|abstain): (?<ch>)0 LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+)$/.exec(why)
         ?? /^(yea|nay|abstain): (?=.* in the (?<ch>House|Senate)$)\d+ LegiScan roll calls on (\d{4}-\d{2}-\d{2}) with (\d+-\d+), none on third reading in the \w+$/.exec(why);
     const bill = billOf(instrument);
     const hits = !w || !bill ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor' && p.bill === bill
       && p.date === w[3] && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === w[4]
       && (!w.groups!.ch || (p.chamber === 'Assembly' ? 'House' : p.chamber) === w.groups!.ch)
-      && (amendment ? voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === instrument : !/-AMDT-/.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? '')));
+      && (amendment ? voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === instrument : !PART.test(voted.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) ?? '')));
     if (hits.length !== 1) return true;
     const mine = out[name] ??= [];
     // The merge pairs a line with its vote by person and page, so one page can answer only one vote per person.
