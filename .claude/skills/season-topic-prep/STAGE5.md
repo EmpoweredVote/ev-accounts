@@ -222,7 +222,22 @@ is final and again before the explanations. It reads files on disk and names the
 Add `--twins <file>`: it lists bills nobody sorted that carry the title of a bill that places people. On the same topic six such
 bills placed 12 people who stood as "nothing found", "fits no answer" or without a result. Sort each twin from its own text first.
 A lawmaker who joins a bill after it was filed can stand only in the bill's history ("Representative … added as a coauthor",
-Wisconsin and Indiana), not in its sponsor list. The tool reads those lines too, and leaves out a name taken off again.
+Wisconsin and Indiana), not in its sponsor list. The tool reads those lines too, and leaves out a name taken off again. Each state
+words the line in its own way. The tool knows the wordings of Wisconsin, Indiana, Minnesota, Illinois and South Carolina; for another
+state, search the histories for "added" first. Tennessee and Texas say that names joined and not whose: the tool prints those bills.
+
+🔴 **Votes missed because of a name.** On school library books (step 33) 63,057 printed acts in 43 states gave 31 people
+whose votes or sponsorships nobody had used. 14 of them had moved to another office, and five were printed under a nickname or a hyphen.
+21 already had the reason "a page nobody could read": such a reason hides a person from the later checks, so match these people too.
+Before "nothing found" is saved for anyone with a past term in a legislature,
+match every sponsor and voter of the topic's bills by member number, by surname with first letter or nickname, and by chamber with
+district (a changed surname). Then:
+- Confirm each match by district and years on an official page. Several first matches were other people: two members with one surname,
+  or a vote that Open States gives to another person with that surname who holds the seat now or later.
+- A bill number comes back every session. When the year's own session is not on disk, the neighbouring one names other sponsors.
+- Two chambers can vote on one bill on one day, with the same motion words. When you copy a colleague's act, check chamber and tally.
+- Plant misses: take people with a known act, remove their number, change their name. The check must find them, and must leave out a
+  made-up person with another surname and no seat.
 Before a vote counts as an act, read which text it was on and what the motion was. On school library books (step 32) one vote was
 on a version without the library rule, and another was only to postpone the bill: neither is an act.
 A member page on malegislature.gov does not show the bills the member co-signed: a saved page without them proves nothing.
@@ -1190,7 +1205,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below). With `votes: ma`, sponsor lines are not looked up: when the gate says a co-sponsored bill page has no snippet, cite the same bill's official PDF (`/Bills/<court>/<bill>.pdf`), whose sponsor table names the person (2026-12-23) |
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
-| NV, AK | `leg.state.nv.us` with `archive.leg.state.nv.us`, and `akleg.gov`, bar Claude by name in robots.txt | 🔴 no `curl`, script or browser either, also not to look up a vote number: the verifier refuses them (`robots_disallowed`), and on 2026-12-31 a session had already sent about 300 plain requests before it ran the verifier. Use a page saved earlier or opened by a person, through `official-records.json`; votes in the data on file tell you which page to ask for. Without a page, hold the placement, put a reason in `no-result-reasons.tsv` and list the page |
+| NV, AK | `leg.state.nv.us` with `archive.leg.state.nv.us`, and `akleg.gov`, bar Claude by name in robots.txt | 🔴 no `curl`, script or browser either, also not to look up a vote number: the verifier refuses them (`robots_disallowed`), and on 2026-12-31 a session had already sent about 300 plain requests before it ran the verifier. Use a page saved earlier or opened by a person, through `official-records.json`; look for it in every topic's folders (`find .planning/research -name "*NV-<bill>*"`): the vote page of NV AB 416 (2025) was there, opened for another run; votes in the data on file tell you which page to ask for. Without a page, hold the placement, put a reason in `no-result-reasons.tsv` and list the page |
 | UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |
 | NE | the site's search form refuses tools; the PDFs do not | the session journal (`FloorDocs/<legislature>/PDF/Journal/r<1 or 2>journal.pdf`) for roll calls, the floor debate transcripts (`…/PDF/Transcripts/FloorDebate/r2day54.pdf`) for a senator's own words (2026-12-27). A vote to end debate is no vote on the bill |

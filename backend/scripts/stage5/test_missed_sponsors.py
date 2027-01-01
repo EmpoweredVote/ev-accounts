@@ -90,3 +90,49 @@ def test_a_name_added_after_filing_stands_only_in_the_bill_history(tmp_path):   
     assert m.added(hist('Amendment 1 added', 'Read first time and referred')) == [] == m.added([])
     assert run(tmp_path, ['Somebody Else'], history=hist('Representative Bagnall added as a cosponsor')) == 1
     assert 'Bagnall' in (tmp_path / 'o.tsv').read_text()
+
+
+def test_names_added_later_in_each_states_own_words():
+    """Real history lines. Step 33 of education-library-books: read for Wisconsin's wording only, the tool saw none of these."""
+    assert m.added(hist('Cosponsors: Representatives Teshka J, McGuire J, Speedy')) == ['J. Teshka', 'J. McGuire', 'Speedy']   # Indiana SB 12 of 2023
+    assert m.added(hist('Coauthored by Representatives King and Carbaugh')) == ['King', 'Carbaugh']
+    assert m.added(hist('Senator Kruse added as second author', 'Senator Freeman added as third author')) == ['Kruse', 'Freeman']
+    assert m.added(hist('Author added Lee, F.')) == ['F. Lee']   # Minnesota
+    assert m.added(hist('Added Chief Co-Sponsor Rep. Maura Hirschauer', 'Added Co-Sponsor Rep. Sonya M. Harper', 'Added Co-Sponsor Rep. Carol Ammons', 'Removed Co-Sponsor Rep. Carol Ammons')) == ['Maura Hirschauer', 'Sonya M. Harper']   # Illinois prints full names
+    assert m.added(hist('Author added Berg; Hanson, J.; Hollins and Freiberg')) == ['Berg', 'J. Hanson', 'Hollins', 'Freiberg']
+    assert m.added(hist('Member(s) request name added as sponsor: Taylor, S.Jones, M.M.Smith')) == ['Taylor', 'S. Jones', 'M. Smith']   # South Carolina
+
+
+def test_a_name_taken_off_again_is_gone_in_the_new_wordings_too():
+    assert m.added(hist('Senator Kruse added as second author', 'Senator Kruse removed as second author')) == []
+    assert m.added(hist('Member(s) request name added as sponsor: Yow, Hager', 'Member(s) request name removed as sponsor: Yow')) == ['Hager']
+
+
+def test_lines_that_are_about_sponsors_but_name_nobody_give_no_name():
+    lines = hist('Sponsor(s) Added.', 'Additional sponsor(s) authorized', 'Withdrawn by Sponsor', 'Stricken at request of Patron in Courts of Justice (14-Y 0-N)')
+    assert m.added(lines) == []
+    assert m.nameless(lines) == 2, 'Tennessee and Texas say that names were added, and not whose: the tool must say it could not read them'
+
+
+def test_a_bill_read_from_the_neighbouring_session_is_said(tmp_path):
+    """Washington: the 2023-24 session was not on disk, and the same number of 2025-26 gave sponsors of another bill."""
+    import os
+    d = tmp_path / 'WA-1' / 'WA' / '2025-2026_Regular_Session' / 'bill'; os.makedirs(d)
+    (d / 'HB1000.json').write_text(json.dumps({'bill': dict(title='Another bill', session=dict(year_start=2025, year_end=2026), sponsors=[dict(name='Heather Bagnall')], history=[dict(date='2024-12-20', action='Prefiled')])}))
+    rows, read, near = m.scan('WA', ['WA-HB-1000-2024'], BY, set(), set(), str(tmp_path))
+    assert [r[1] for r in rows] == ['p1'] and near == {'WA-HB-1000-2024': '2025-2026'}
+
+
+def test_bills_whose_history_names_nobody_are_printed(tmp_path, capsys):
+    assert run(tmp_path, ['Somebody Else'], history=hist('Sponsor(s) Added.')) in (0, 1)
+    assert 'NAMES NOT PRINTED: the history of 1 bills' in capsys.readouterr().out
+
+
+def test_a_bill_of_congress_is_not_read_from_the_resolution_of_the_same_number(tmp_path):
+    """LegiScan files H.R. 863 as HB863 and H.Res. 863 as HR863: three members were leads on a book bill for an impeachment."""
+    import os
+    d = tmp_path / 'US-1' / 'US' / '2023-2024_118th_Congress' / 'bill'; os.makedirs(d)
+    for n, t, who in (('HR863', 'Impeaching a secretary', 'Johnny Garcia'), ('HB863', 'A bill on school books', 'Heather Bagnall')):
+        (d / f'{n}.json').write_text(json.dumps({'bill': dict(title=t, session=dict(year_start=2023, year_end=2024), sponsors=[dict(name=who)], history=[])}))
+    assert [(r[1], r[5]) for r in m.scan('US', ['US-HR-863-2023'], BY, set(), set(), str(tmp_path))[0]] == [('p1', 'A bill on school books')]
+    assert [(r[1], r[5]) for r in m.scan('US', ['US-HRES-863-2023'], BY, set(), set(), str(tmp_path))[0]] == [('p2', 'Impeaching a secretary')]
