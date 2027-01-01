@@ -92,6 +92,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
   `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
   to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
+  ⚠ A city the data service refuses (403; 89 of 136 names we tried) is unread, not without a paper: search the web by the city's name and open its
+  public page. Philadelphia's resolution with 5 sponsors was found that way. Names printed over empty signature lines are a lead, not a signature.
   🔴 That page's `ID` is not the data service's `MatterId`; with a `MatterId` it says "Invalid parameters!". Open
   `https://<city>.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=<MatterId>`: it leads to the page and links the vote pages
   (`HistoryDetail.aspx`) and the papers (`View.ashx`). ▶ Also look for a state office that collects local laws (California's ethics

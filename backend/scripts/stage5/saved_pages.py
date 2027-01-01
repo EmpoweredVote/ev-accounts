@@ -310,8 +310,8 @@ def missing_lines(root, held):
 
 
 def sync(root, research, a):
-    if waiting(root) and deliver(root, research, []): return 1
-    if waiting(root): return 1
+    left = deliver(root, research, []) if waiting(root) else 0
+    if waiting(root) and not (left and a.lists): return 1   # a refused page waits for its own topic and must not hold back the lists; a store that is down stops here
     if not a.lists: print('nothing waits'); return 0
     gate = open(os.path.join(root, '.sync-lists'), 'w')   # on 2026-12-27 two sessions sent the same 40,000 lines side by side
     try: fcntl.flock(gate, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -326,7 +326,7 @@ def sync(root, research, a):
             new += ps.send(store, items) if items else 0
             print(f'{min(i + 400, len(todo))}/{len(todo)} read, {new} new in the store, {len(bad)} could not go', flush=True)
     for x in bad[:20]: print('NOT SENT', x)
-    return 1 if bad else 0
+    return 1 if bad or left else 0
 
 
 def verify(a):
@@ -440,14 +440,18 @@ def body_length(path):
     except (OSError, ValueError, ps.Refused): return 0
 
 
+MOVED = re.compile(r'https?://(?:www\.)?votesmart\.org/', re.I)   # its old addresses answer 404; the pages stand on justfacts.votesmart.org, which bars us
+
+
 def short_pages(root, research):
     """{address key: dict(url, people, why, date)}: pages of the two lists that no copy, under any spelling of the address, let anybody
-    read. A page that is gone (404) is not one of them: there is nothing left to open."""
+    read. A page that is gone (404) is not one of them: there is nothing left to open. A page that only MOVED to a closed address is."""
     read, bad = set(), {}
     def short(r, why, date):
         g = bad.setdefault(ps.address_key(r['address']), dict(url=r['address'], people=set(), why=why, date=date)); g['people'] |= set(ids_of(r['people']))
     for r in rows(os.path.join(root, 'pages.tsv')):
         if r['state'] == 'text': read.add(ps.address_key(r['address']))
+        elif r['state'] == 'gone' and MOVED.match(r['address']): short(r, 'moved to justfacts.votesmart.org, which bars us: a person has to open it', r.get('date_saved') or '')
         elif r['state'] != 'gone': short(r, f"saved with only {r.get('chars') or 0} characters ({r['state']}; robots file: {r['robots']})", r.get('date_saved') or '')
     for r in rows(os.path.join(root, 'hand-pages.tsv')):
         n = body_length(os.path.join(research, r['file']))

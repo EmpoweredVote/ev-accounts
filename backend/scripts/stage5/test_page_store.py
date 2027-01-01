@@ -165,6 +165,21 @@ class T(unittest.TestCase):
         L[2]['people'] = f'{A},{B}'; self.lists(*L); self.assertIn('1 list lines', self.run_('sync', '--lists').stdout)   # more people later
         self.assertIn(B, next(p for p in self.pages() if '411' in p['address'])['people'])
 
+    def test_a_refused_page_does_not_hold_back_the_lists(self):
+        """2026-12-31: 12 changed files of other topics waited, so `sync --lists` stopped before the lists; healthcare's five pages stayed here without a word."""
+        self.file('w.txt', 'a lamp that waits ' * 40); self.manifest((os.path.join(self.d, 'w.txt'), 'https://a.org/w', A, 'lamps', 'opened', '2026-12-31'))
+        self.run_('add', '--manifest', os.path.join(self.d, 'm.tsv'), store='down'); self.assertEqual(self.pages(), [])
+        self.file('w.txt', 'changed since ' * 40); self.file('p1.txt', 'the lamp ' * 60); self.lists(self.line('https://a.org/1', 'p1.txt'))
+        r = self.run_('sync', '--lists'); self.assertIn('REFUSED, still waiting', r.stderr); self.assertEqual(r.returncode, 1)
+        self.assertIn('https://a.org/1', [x['address'] for x in self.pages()])
+
+    def test_a_vote_smart_404_is_a_moved_page_not_a_gone_one(self):
+        """2026-12-31: votesmart.org answers 404 for its old addresses; the statement stands on justfacts.votesmart.org. 205 addresses had counted as read."""
+        import saved_pages as sp
+        self.lists(*[dict(self.line(u, 'none.txt'), state='gone', chars='847') for u in ('https://votesmart.org/public-statement/1/issue-position-lamps', 'https://a.org/gone')])
+        got = sp.short_pages(os.path.join(self.d, 'person-pages'), self.d); self.assertEqual([g['url'] for g in got.values()], ['https://votesmart.org/public-statement/1/issue-position-lamps'])
+        self.assertIn('moved', list(got.values())[0]['why'])
+
     def test_two_syncs_take_turns(self):
         import fcntl
         self.file('p1.txt', 'the lamp'); self.lists(self.line('https://a.org/1', 'p1.txt')); g = open(os.path.join(self.d, 'person-pages/.sync-lists'), 'w'); fcntl.flock(g, fcntl.LOCK_EX)
