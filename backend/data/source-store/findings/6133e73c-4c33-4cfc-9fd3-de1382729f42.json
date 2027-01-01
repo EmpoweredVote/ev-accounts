@@ -5777,6 +5777,56 @@
         "fetched_at": "2026-12-31T15:15:27Z",
         "method": "api"
       }
+    },
+    {
+      "id": "aa6c8881e78432ce998c21347f309c66cd8282c904d358b93abc6667e528d636",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "yea",
+      "motion": "AB 1078 Jackson Assembly Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Assembly, AB 1078 Jackson Assembly Third Reading, 2023-05-30: yea (tally 62–16); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a945e1d0057988032ae7d69bcb9abadaa47b099194f4b1a89df214fd6b98fc1",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "yea",
+      "motion": "AB 1078 JACKSON Concurrence - Urgency Added",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Assembly, AB 1078 JACKSON Concurrence - Urgency Added, 2023-09-07: yea (tally 61–17); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

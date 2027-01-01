@@ -45,6 +45,31 @@
         "fetched_at": "2027-01-01T14:55:39Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bd4e1df15838fe17b4913b36eeca2c8bedd8d9da67b23879acbe001679385fe6",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/LGE/90/Attachments/SF496_GovLetter.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "IA-SF-496-2023",
+      "act": "yea",
+      "motion": "Shall the bill pass?",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IA Senate, Shall the bill pass?, 2023-04-19: yea (tally 33–17); the vote on the final text, after the Senate agreed with the House. Chris Cournoyer was then the senator for District 35.",
+      "subjects": [
+        "Children and students; schools, health services and parental rights"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
