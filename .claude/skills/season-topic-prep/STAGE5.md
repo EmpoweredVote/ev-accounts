@@ -352,7 +352,7 @@ only the topic's word: two resolutions with 33 sponsors each were titled after t
 ⚠ One search per local person is a thin search: of 13 with known words, each of three wordings found 5 or 6, and two wordings together 9 (same step).
 So "nothing found" for a local person says that our search found none, never that there are none.
 🔴 **A topic's own copies of the passage scripts must know first-name forms.** `near.py`, `whole_top.py` and `subject_pages.py` in research folders
-missed people printed as Tom for Thomas; make them use `scripts/stage5/first_names.py` before cutting (check: `grep -L first_names`).
+missed people printed as Tom for Thomas; make them use `scripts/stage5/first_names.py` before cutting (check: `grep -L first_names`). Titles before a name must allow numbers ("said District 2 Councilor ..."; school-vouchers step 38).
 
 🔴 **`find` knows only the people a page was saved for. Run `named_elsewhere.py` after it** (homelessness winners step 1, 2026-12-28):
 `python3 -I scripts/stage5/named_elsewhere.py --words "<regex>" --people <tsv: politician_id, full_name> --tied <find's --out> --out <json>`
