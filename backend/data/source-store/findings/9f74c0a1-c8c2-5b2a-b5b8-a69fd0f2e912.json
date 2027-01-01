@@ -1,0 +1,63 @@
+{
+  "politician_id": "9f74c0a1-c8c2-5b2a-b5b8-a69fd0f2e912",
+  "findings": [
+    {
+      "id": "354cd933990707c337a73bd3cf4f4d31cb631183937b1a04702a58f63ee40fdb",
+      "kind": "own-words",
+      "url": "https://www.jessicabichler.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Our tax dollars are being siphoned from our public schools and funneled into unaccountable private schools through North Carolina’s voucher system. Taxpayers are funding $600 million in school vouchers for the 2025-2026 school year, with funding scheduled to increase by tens of millions of dollars each year. This system gives taxpayer funds to wealthy families to send their children to private schools at the expense of our public school students.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e1689ab62819b8b3ed1b7cb64287075789cc3539371ea420e9d0a73e67ce3265",
+      "kind": "own-words",
+      "url": "https://www.jessicabichler.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "To restore North Carolina’s strong public education system and support workforce development, we must: Ensure public dollars are going to public schools",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Jessica Bichler of North Carolina state senate said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Jessica Bichler North Carolina state senate school vouchers\": finished",
+        "31 pages listed, 12 opened and read, 19 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:35Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

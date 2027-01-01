@@ -1,0 +1,43 @@
+{
+  "politician_id": "df261ab6-9e9d-5052-ab0e-3a8f2518da38",
+  "findings": [
+    {
+      "id": "38edbe18f910bc2396981631c7f6b1600a2cfc9c9c3edcfc8f83ebb4ded84588",
+      "kind": "own-words",
+      "url": "https://www.chrisforcabarrus.com/issues/education",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Chris is opposed to any public money going to private schools. He has called for the Opportunity Scholarship program to be significantly cut back or repealed.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Chris Bishopp of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Chris Bishopp North Carolina house of representatives school vouchers\": finished",
+        "38 pages listed, 22 opened and read, 16 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:42Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

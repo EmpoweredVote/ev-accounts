@@ -704,6 +704,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
   before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
   which, for example "house committee printing"), never the enrolled bill, whose lines differ.
+- **Newly elected people: read their own sites too** (school-vouchers, 2027-01-01). One search a person missed them. BallotReady's page of a
+  person lists the own sites; check the office on it (namesakes), then save the site's issue pages in one `npm run page -- save --urls` run.
 - 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
   verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
   `dry-run-1.txt` counts no passages and the read-back holds the batch.
