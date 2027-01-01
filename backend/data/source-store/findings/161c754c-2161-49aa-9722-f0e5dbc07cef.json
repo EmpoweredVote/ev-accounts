@@ -44,6 +44,29 @@
         "fetched_at": "2026-12-31T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a1f4be434706827e9c4a256cd1e63f0fc05754578eee9bbd8d0a77c2eadf8165",
+      "kind": "record",
+      "url": "https://www.boston.gov/departments/city-council/city-council-roll-call-votes?page=4",
+      "date": "2026-11-18",
+      "date_precision": "day",
+      "passage": "Resolution urging Massachusetts Governor Maura Healey to not opt in to the federal tax credit scholarship voucher program",
+      "act": "abstain",
+      "motion": "Boston council resolution 2026-2168 against joining the federal tax credit scholarship program",
+      "local_record": true,
+      "note": "Voted present on this resolution (the city's own roll call page).",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 44",
+        "fetched_at": "2027-01-01T19:50:16Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

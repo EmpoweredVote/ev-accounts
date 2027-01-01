@@ -1,6 +1,53 @@
 {
   "politician_id": "6b303ebc-8796-4e79-b047-7ada9b2eb7fd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b565808f4d8aba2d1d1442269deaf89506c767d89e601637e8a2bfc5d23e7743",
+      "kind": "record",
+      "url": "https://nashville.legistar.com/HistoryDetail.aspx?ID=29656857&GUID=7F14389F-E673-4A94-9ADF-75A2BBDC6903",
+      "date": "2024-01-23",
+      "date_precision": "day",
+      "passage": "A resolution opposing expansion of the Education Savings Account program in Tennessee",
+      "act": "abstain",
+      "motion": "Nashville council resolution RS2024-188 against expanding the Education Savings Account program in Tennessee",
+      "local_record": true,
+      "note": "Abstained on this resolution (32 yes, 0 no, 3 abstained; the council's own vote page).",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 44",
+        "fetched_at": "2027-01-01T19:50:16Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f78da2dc082626fe6a70c87d9e46db1370095b64e23a69976c2f8dfebb029dfe",
+      "kind": "record",
+      "url": "https://nashville.legistar.com/HistoryDetail.aspx?ID=32465935&GUID=F0F6788C-E25D-44B9-9B64-8E52D48396A5",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "passage": "A resolution opposing expansion of the Education Savings Account program in Tennessee",
+      "act": "abstain",
+      "motion": "Nashville council resolution RS2025-998 against expanding the Education Savings Account program in Tennessee",
+      "local_record": true,
+      "note": "Abstained on this resolution (31 yes, 0 no, 1 abstained; the council's own vote page).",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 44",
+        "fetched_at": "2027-01-01T19:50:16Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

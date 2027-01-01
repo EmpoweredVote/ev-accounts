@@ -1,6 +1,27 @@
 {
   "politician_id": "9d213c47-7dc3-4363-bf01-c44cd0467158",
-  "findings": [],
+  "findings": [
+    {
+      "id": "24359f0cd5bcef1f84820c940c2c6138d5f7f1662a82b20ff638a89dc3b82558",
+      "kind": "own-words",
+      "url": "https://www.bpr.org/bpr-news/2024-07-17/last-night-at-commission-locals-try-to-appeal-the-closure-of-popular-river-bar",
+      "date": "2024-07-17",
+      "date_precision": "day",
+      "passage": "Commissioner Amanda Edwards said she takes issue with \"the lack of accountability that private schools have.\" \"Teachers do not have to be certified. They do not have to maintain a certification like our public school teachers have to. They don't have to provide transportation. They don't have to provide meals,\" she said.",
+      "note": "own words, quoted in a news report of a county board meeting on private school vouchers (step 44)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 44",
+        "fetched_at": "2027-01-01T19:50:16Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

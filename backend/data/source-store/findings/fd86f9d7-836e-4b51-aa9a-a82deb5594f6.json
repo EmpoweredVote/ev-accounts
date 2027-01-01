@@ -1,6 +1,30 @@
 {
   "politician_id": "fd86f9d7-836e-4b51-aa9a-a82deb5594f6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "168660371ee93f837f1a646c7708d35713488135d06fa2baf37714b8cbcf1ec4",
+      "kind": "record",
+      "url": "https://phila.legistar.com/HistoryDetail.aspx?ID=30782148&GUID=A1C33F7F-3EB2-4B14-80E9-6749EB2D1541",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "Condemning the use of school voucher programming as harmful to the School District of Philadelphia",
+      "act": "yea",
+      "motion": "Philadelphia council resolution 240598 against school vouchers",
+      "local_record": true,
+      "note": "Voted yes on this resolution (adopted 15 to 2; the council's own vote page prints Councilmember Lozada).",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 44",
+        "fetched_at": "2027-01-01T19:50:16Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

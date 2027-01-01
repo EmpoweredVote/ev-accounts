@@ -96,7 +96,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   public page. Philadelphia's resolution with 5 sponsors was found that way. Names printed over empty signature lines are a lead, not a signature.
   🔴 That page's `ID` is not the data service's `MatterId`; with a `MatterId` it says "Invalid parameters!". Open
   `https://<city>.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=<MatterId>`: it leads to the page and links the vote pages
-  (`HistoryDetail.aspx`) and the papers (`View.ashx`). ▶ Also look for a state office that collects local laws (California's ethics
+  (`HistoryDetail.aspx`) and the papers (`View.ashx`). A paper that stands on a closed host is often open at its `View.ashx` address:
+  try that before you list it as closed (school-vouchers, 2027-01-01). ▶ Also look for a state office that collects local laws (California's ethics
   agency keeps every city's rules on campaign gifts): the certificate at the end of an ordinance prints who voted how. A scan comes
   back EMPTY; read the kept PDF with `pdftoppm` and `tesseract`, and look at the page image where old words are struck out.
   Ask the data service in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
