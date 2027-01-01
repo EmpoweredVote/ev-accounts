@@ -1,6 +1,27 @@
 {
   "politician_id": "38608ceb-2f97-4e42-bf13-4682dfa43517",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ae70ba3d96dc7ba427f261d4a3d3ba6c7a58b131d88eaff2710d2a06434b94a8",
+      "kind": "own-words",
+      "url": "https://www.orestisformaine.com/maine-clean-elections",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Once a candidate qualifies, campaign funding comes from the public Clean Election Fund instead of large donors or political action committees.",
+      "note": "Own words about campaign money (step 53). The page opens: \"200 Maine Clean Elections Skip to content Meet Alex Maine Clean Elections Find Your District Open main navigation Close main navigation Meet Alex Maine Clean Elections Find Your District Contact us Co\". Just before these words: \"rivate donation. The goal is simple: campaigns that are accountable to the people they serve. Make a $5 qualifying contribution What this means As a Clean Elections candidate, my campaign is supported by everyday voters through small qualifying contributions.\". Just after: \"This system is designed to keep campaigns transparent, accessible, and focused on local communities. Make a $5 qualifying contribution The\". Terms: these programs give public money to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -1,6 +1,27 @@
 {
   "politician_id": "d9542d05-217f-4e1c-a560-ba28dc94b222",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c37bf8711554d434ccd014478744ec78a6f83def9abb73dcb8eebbc69f53d57f",
+      "kind": "own-words",
+      "url": "https://watershedobserver.substack.com/p/josh-hastings-invites-you-to-run",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I think there’s far too much influence from special interests and from businesses",
+      "note": "Own words about campaign money (step 53). The page opens: \"200 Josh Hastings Invites You to Run Against Him The Watershed Observer Subscribe Sign in Josh Hastings Invites You to Run Against Him The state delegate candidate says democracy works best when more\". Just before these words: \"s just getting out and talking to as many people as possible.” Subscribe Campaign finance and transparency As a business owner, Hastings said he opposes corporate influence in politics and does not accept donations from corporate political action committees. “\". Just after: \",” he said. “I completely disagree with the Supreme Court’s decision in Citizens United.” Hastings praised Maryland’s financial disclosure r\". Also on the page: \"Councilman Josh Hastings among campaign supporters / Photo via Facebook Josh Hastings, a Democratic candidate running for the Maryland House of Delegates in District 38B, says he hopes more people consider running for of\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

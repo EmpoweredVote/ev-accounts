@@ -1,6 +1,27 @@
 {
   "politician_id": "a49a4a9f-b5bc-4003-b33c-3ddd810a67cb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b473ed03e4ea9fbffc5cb272e39e6fa8a97e7b1a2f2ed200e1ecd7ce40df630b",
+      "kind": "own-words",
+      "url": "https://www.fox13now.com/news/politics/anonymous-mailers-targeting-sandy-candidate-are-illegal",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "\"They should have to say who they are, it should be public,\" Dekeyzer demanded. \"The public deserves to know about it and so should I.\"",
+      "note": "Own words about campaign money (step 53). The page opens: \"Anonymous mailers targeting Sandy candidate are illegal Watch Now Menu Local National Weather Sports Shop Scripps Watch Now Watch Now Close &times; Live Watch Alerts Search site Go News Local News Na\". Just before these words: \"st unacceptable.\"As of Monday, the people behind the mailers haven't registered with the state as a political action committee which is against the law. Utah code 20a-11-901 requires ads, including direct mailing, to designate responsibility and authorization.\". Just after: \"The code also specifies that political action committees need to file an initial statement of organization with the Lieutenant Governor's of\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:53:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

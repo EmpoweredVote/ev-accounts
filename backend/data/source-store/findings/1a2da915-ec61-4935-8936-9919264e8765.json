@@ -64,6 +64,26 @@
         "fetched_at": "2026-12-30T14:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b786f6afa876edffc4e76565627e27cf0afdb5bdb841f779750bf94e72e0871a",
+      "kind": "own-words",
+      "url": "https://www.sos.alabama.gov/newsroom?page=3",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Today, HB 363, Alabama’s ban on foreign national contributions to political candidates and committees, successfully passed out of the Alabama House Ethics and Campaign Finance Committee.",
+      "note": "Own words about campaign money (step 53). The page opens: \"Address: https://www.sos.alabama.gov/newsroom?page=3 Opened: 2026-12-28 by saved_pages.py; ended on https://www.sos.alabama.gov/newsroom?page=3; HTTP 200 Newsroom | Alabama Secretary of State Skip to\". Just before these words: \"s joined 20 other conservative Secretaries of State in writing to the Trump-appointed Secretary of Homeland Security, Kristi Noem, requesting that needed… Published on March 10, 2025 Secretary of State Wes Allen's Statement on HB 363 Passing Out of Committee “\". Just after: \"Alabama’s… Published on March 5, 2025 Secretary of State Wes Allen Delivers Monumental Results from the Alabama Voter Integrity Database We\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 53",
+        "fetched_at": "2027-01-01T07:19:12Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
