@@ -75,6 +75,33 @@
         "fetched_at": "2026-12-27T16:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d7514f09001a26e1c0d083759bda61425080a47a55c8b8b8985c34c75a8f0a57",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20220330_SJNL.pdf",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "passage": "On the question \"Shall the bill pass?\" (S.F. 2369), the vote was: Yeas, 31:",
+      "act": "yea",
+      "motion": "Shall the bill pass?",
+      "instrument_id": "IA-SF-2369-2022",
+      "note": "IA Senate, Shall the bill pass? (S.F. 2369), 2022-03-30: yea (tally 31–18).",
+      "subjects": [
+        "create state scholarships for private school for families earning up to four times the poverty level, and for some students with special edu"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9948eb48e0908a68278b4221a1c004ac3f58b32aa57af5bbfd9844e28aea57cb",
+          "sha256": "9948eb48e0908a68278b4221a1c004ac3f58b32aa57af5bbfd9844e28aea57cb"
+        }
+      }
     }
   ],
   "searches": [

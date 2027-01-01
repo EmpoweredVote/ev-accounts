@@ -178,6 +178,33 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "86ee50208a565db0fe641e25da7b330e1631486fdd97ad08d237bdff05957ff2",
+      "kind": "record",
+      "url": "https://arkleg.state.ar.us/Bills/Votes?id=SB294&rcs=272&chamber=Senate&ddBienniumSession=2023%2F2023R",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "passage": "Senate Vote - Thursday, February 23, 2023",
+      "act": "yea",
+      "motion": "Senate vote on SB 294",
+      "instrument_id": "AR-SB-294-2023",
+      "note": "AR Senate, vote on SB 294, 2023-02-23: yea (tally 25–7).",
+      "subjects": [
+        "change many school laws and create state-funded accounts that can pay for private school, open to every student from the 2025-26 school year"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bd0c7ba563218a536ad6366d510cabf0a7baffc46c469ae860f140fc307836d4",
+          "sha256": "bd0c7ba563218a536ad6366d510cabf0a7baffc46c469ae860f140fc307836d4"
+        }
+      }
     }
   ],
   "searches": [

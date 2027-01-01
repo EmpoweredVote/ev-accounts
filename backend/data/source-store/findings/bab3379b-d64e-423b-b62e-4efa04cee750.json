@@ -215,7 +215,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 39",
         "fetched_at": "2026-12-30T20:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/14ad820fae78fea3761a0b84dc4e39f0f4699fdeae6619affdca02376e4c5b8f",
+          "sha256": "14ad820fae78fea3761a0b84dc4e39f0f4699fdeae6619affdca02376e4c5b8f"
+        }
       }
     },
     {
@@ -310,7 +314,35 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 47",
         "fetched_at": "2026-12-31T22:06:52Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c800620df7d94511e16c1137d45f4ef04c4e00c11551b46541b32806cdec690a",
+          "sha256": "c800620df7d94511e16c1137d45f4ef04c4e00c11551b46541b32806cdec690a"
+        }
+      }
+    },
+    {
+      "id": "96907bc0d465a7e0cff1c8a936f40294a77e2ebfc2dab3bf2cfaa6560cfc4ac5",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201320140SR9",
+      "date": "2013-01-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "3rd Reading SR9",
+      "note": "CA Senate, 3rd Reading SR9, 2013-01-28: yea (tally 27–0). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "a resolution on School Choice Week"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
       }
     }
   ],

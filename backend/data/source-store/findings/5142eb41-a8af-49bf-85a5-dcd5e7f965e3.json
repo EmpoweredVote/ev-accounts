@@ -299,6 +299,50 @@
         "fetched_at": "2027-01-01T08:39:47Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d20ce9ab993d7ea0f6e524369f0db3985609e0110f04aa80b48fc10f5ca5590c",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1221&year=2025&code=R",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-1221-2025",
+      "act": "sponsor",
+      "motion": "sponsored HB 1221 (2025)",
+      "note": "Sponsored HB 1221 (2025). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "let families use money from Missouri's scholarship accounts, which can pay for private school, for driver education"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89e99309054ce3a568358052d50ad1f3526ae16c54815dc575180a65b6571720",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB2130&year=2026&code=R",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2130-2026",
+      "act": "sponsor",
+      "motion": "cosponsored HB 2130 (2026)",
+      "note": "Cosponsored HB 2130 (2026). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "change the rules on which schools can take part in the scholarship program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -664,7 +664,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9d55ed1ef05f752f1cb5dae72feeb45c70b8012448e3ba69dd404bededc9fa2a",
+          "sha256": "9d55ed1ef05f752f1cb5dae72feeb45c70b8012448e3ba69dd404bededc9fa2a"
+        }
       }
     },
     {
@@ -684,7 +688,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ac9b07c43de92605373384b00db88901815ddd928f6db637f188d31094ca432e",
+          "sha256": "ac9b07c43de92605373384b00db88901815ddd928f6db637f188d31094ca432e"
+        }
       }
     },
     {
@@ -704,7 +712,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cc1d01dd07dfc04c8d1a45c28713355adbaa289a2f570cdbfdae9496f60de9db",
+          "sha256": "cc1d01dd07dfc04c8d1a45c28713355adbaa289a2f570cdbfdae9496f60de9db"
+        }
       }
     },
     {
@@ -724,7 +736,59 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 53",
         "fetched_at": "2027-01-01T07:19:12Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0e4200be1a354c40984eb2042c6704ad482be05d203707255adf9c33d8de027d",
+          "sha256": "0e4200be1a354c40984eb2042c6704ad482be05d203707255adf9c33d8de027d"
+        }
+      }
+    },
+    {
+      "id": "4f997d5bfb3faea06b6cb06d3a858d2a5a22cb5a6947bda2e1714376cd632b00",
+      "kind": "own-words",
+      "url": "https://cea.org/wp-content/uploads/2022/09/AG_William_Tong.pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I will oppose any funding that diverts funding away from traditional public schools or expands charter schools at the expense of public school students. 2 [X] Agree with CEA's Position",
+      "note": "own words on public money for private school (step 46)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/43fb48a8fa3270beb43f9ba54bffc3990b9a69f1882f7fd1ff0bbb5ec0e85b69",
+          "sha256": "43fb48a8fa3270beb43f9ba54bffc3990b9a69f1882f7fd1ff0bbb5ec0e85b69"
+        }
+      }
+    },
+    {
+      "id": "3b4a75169445629c3e52f17091ceb020725011d3842204bfdd2e24ab0ca66ec5",
+      "kind": "own-words",
+      "url": "https://cea.org/wp-content/uploads/2022/09/AG_William_Tong.pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Proposals to further divert funding by way of schemes like \"education savings accounts\" (ESAs) or vouchers that redirect tax dollars to fund elite or religious private schools would do further harm.",
+      "note": "The text of the question that the answer agrees with (step 46).",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/43fb48a8fa3270beb43f9ba54bffc3990b9a69f1882f7fd1ff0bbb5ec0e85b69",
+          "sha256": "43fb48a8fa3270beb43f9ba54bffc3990b9a69f1882f7fd1ff0bbb5ec0e85b69"
+        }
       }
     }
   ],

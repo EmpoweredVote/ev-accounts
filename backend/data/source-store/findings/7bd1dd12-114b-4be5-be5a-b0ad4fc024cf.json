@@ -1,6 +1,34 @@
 {
   "politician_id": "7bd1dd12-114b-4be5-be5a-b0ad4fc024cf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1947a0d35cc3e57cebffd7507ad06e5b3eaea8596050bc59afa569382746ff58",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/medidas/162364",
+      "date": "2026-09-24",
+      "date_precision": "day",
+      "passage": "extender hasta el final de la Vigésima Asamblea Legislativa el término otorgado a la Comisión de la Región Oeste de la Cámara de Representantes de Puerto Rico para rendir su informe sobre la investigación encomendada mediante dicha Resolución",
+      "act": "sponsor",
+      "motion": "sponsored the resolution",
+      "instrument_id": "PR-RC-816-2026",
+      "note": "Sponsor of RC 816 (2026), a resolution of the Puerto Rico House; the page names one author. It amends RC 219 (2025), on how vouchers were given out in Cabo Rojo, San Germán and Hormigueros.",
+      "subjects": [
+        "more time to investigate how the education department gave out school vouchers in three towns"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ab905083c0404a8518a393b5d0edd8b7de61436c3036991371d30d49aec2f375",
+          "sha256": "ab905083c0404a8518a393b5d0edd8b7de61436c3036991371d30d49aec2f375"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

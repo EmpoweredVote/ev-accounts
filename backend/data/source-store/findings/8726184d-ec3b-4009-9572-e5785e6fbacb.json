@@ -253,6 +253,31 @@
         "fetched_at": "2027-01-01T05:32:28Z",
         "method": "api"
       }
+    },
+    {
+      "id": "12e7971cfb1e4644a502abac5af1dff60a343be6f15601f3cdeff8485701d6f0",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0001-0099/HB0002PS.pdf",
+      "date": "2026-01-15",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-2-2026",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "note": "MS House, Passage as Amended, 2026-01-15: nay (tally 61–59). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "create state-funded accounts that students could use for private school, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

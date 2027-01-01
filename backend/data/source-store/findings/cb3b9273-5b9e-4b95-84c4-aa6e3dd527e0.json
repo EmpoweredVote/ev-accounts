@@ -245,6 +245,31 @@
         "fetched_at": "2026-12-29T20:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "dfb13337b7769f44068854e2a4968858fcf730b944b955c5d5f961e8f98c14f9",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HB%20233",
+      "date": "2018-05-12",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-233-2017",
+      "act": "yea",
+      "motion": "passage",
+      "note": "AK Senate, passage, 2018-05-12: yea (tally 19–0). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "keep for more years Alaska's tax credits for companies that donate to education, including to colleges, public schools and private schools"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

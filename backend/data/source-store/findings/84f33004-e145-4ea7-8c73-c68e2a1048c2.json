@@ -167,7 +167,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8ad6bdbedd57cd2ab7a863feee1dd3d1a59a7a22b1659098275e50e76713fbb4",
+          "sha256": "8ad6bdbedd57cd2ab7a863feee1dd3d1a59a7a22b1659098275e50e76713fbb4"
+        }
       }
     },
     {
@@ -187,7 +191,36 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 53",
         "fetched_at": "2027-01-01T07:19:12Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/de6de30b36d737cb4e0d324897570a2a2f8c7908dc7de1a37589a693148c2421",
+          "sha256": "de6de30b36d737cb4e0d324897570a2a2f8c7908dc7de1a37589a693148c2421"
+        }
+      }
+    },
+    {
+      "id": "c8e729e620b5dc950cd8d772ada5feba8a022158298ae9c05045fe5c520cd286",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/legislation/96/SB/09600SB2494eng.htm",
+      "date": "2010-03-25",
+      "date_precision": "day",
+      "instrument_id": "IL-SB-2494-2010",
+      "act": "nay",
+      "motion": "Third Reading",
+      "note": "IL Senate, Third Reading, 2010-03-25: nay (tally 33–20). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "create vouchers that students in some low-performing Chicago public schools could use for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
       }
     }
   ],
