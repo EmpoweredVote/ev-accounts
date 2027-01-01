@@ -1467,30 +1467,6 @@
       }
     },
     {
-      "id": "5f0f4881161f145a568ec573a37990492492087096058d79110a6d3a3da53c1e",
-      "kind": "record",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=883&Bill=SB34",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "instrument_id": "TX-SB-34-2023",
-      "act": "sponsor",
-      "gate_by_topic": {
-        "education-library-books": "none"
-      },
-      "note": "Listed as a sponsor in the legislature data on file.",
-      "subjects": [
-        "challenges to school library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
-        "fetched_at": "2026-12-28T07:30:00.000Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "d4e0f11bbb8737e497d69a9aceb9d8590c95d0150a012ab6c4ea86e499ddcb0d",
       "kind": "own-words",
       "url": "https://journals.senate.texas.gov/SJRNL/89R/PDF/89RSJ03-19-F.PDF",
@@ -2003,6 +1979,36 @@
       "found": 0,
       "at": "2026-12-28T08:17:29.630Z",
       "by": "education-library-books Stage 5 step 16 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "5f0f4881161f145a568ec573a37990492492087096058d79110a6d3a3da53c1e",
+        "kind": "record",
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=883&Bill=SB34",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "instrument_id": "TX-SB-34-2023",
+        "act": "sponsor",
+        "gate_by_topic": {
+          "education-library-books": "none"
+        },
+        "note": "Listed as a sponsor in the legislature data on file.",
+        "subjects": [
+          "challenges to school library books"
+        ],
+        "topic_keys": [
+          "education-library-books"
+        ],
+        "provenance": {
+          "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 16)",
+          "fetched_at": "2026-12-28T07:30:00.000Z",
+          "method": "api"
+        }
+      },
+      "reason": "Not a sponsor of this bill. SB 34 of the 88th Legislature, 3rd Called Session, has one sponsor, Angela Paxton, on the printed bill and in both the LegiScan and the Open States copies. The sponsors of two other bills numbered SB 34 (regular session and 4th Called Session) were filed with it.",
+      "at": "2027-01-01T16:35:43.000Z"
     }
   ]
 }
