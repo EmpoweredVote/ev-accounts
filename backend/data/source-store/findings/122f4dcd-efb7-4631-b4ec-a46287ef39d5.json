@@ -769,6 +769,50 @@
         "fetched_at": "2026-12-31T05:02:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8062723b1199fae43c7b3ebbcd8e5db1b33ef3f9036cdf051abb0dadbf697f84",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1331813",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-7-2023",
+      "act": "nay",
+      "motion": "Adopt conference report (#987)",
+      "note": "LA Senate, Adopt conference report (#987), 2023-06-08: nay (tally 21–13). Cleo Fields was then the state senator for District 14.",
+      "subjects": [
+        "what minors may check out of public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb5de472fec5db0b3581cdeb9dc7a73db0a39f829cf3c1beb0a7b3579aa77f87",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1331813",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-7-2023",
+      "act": "nay",
+      "motion": "Final passage (#297)",
+      "note": "LA Senate, Final passage (#297), 2023-05-15: nay (tally 27–11). Cleo Fields was then the state senator for District 14.",
+      "subjects": [
+        "what minors may check out of public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

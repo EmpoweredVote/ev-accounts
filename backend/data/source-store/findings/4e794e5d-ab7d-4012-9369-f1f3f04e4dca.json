@@ -1218,6 +1218,56 @@
         "fetched_at": "2027-01-01T08:39:47Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6e94f0b899bb1cce6e6f2215f76e4ed8430f984bedf4318e1aac3530a49cb723",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "nay",
+      "motion": "Conference Committee Report was adopted;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted;, 2022-04-01: nay (tally 67–46); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "67fc4efb966cb5164c448fa78988b38b02ff307e09978a75c9e314eab4786051",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb58/",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-58-2021",
+      "act": "nay",
+      "motion": "Motion to override veto failed; Veto sustained;",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KS House, Motion to override veto failed; Veto sustained;, 2022-04-28: nay (tally 72–50); census gate: none.",
+      "subjects": [
+        "parents' bill of rights; challenges to school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

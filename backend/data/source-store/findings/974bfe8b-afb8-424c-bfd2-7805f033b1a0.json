@@ -6024,6 +6024,31 @@
         "fetched_at": "2027-01-01T06:25:02Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c548a11589c7308ee8417d3def567623b8090e51a4ede7fa9c6df701f336481f",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1078",
+      "date": "2023-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "yea",
+      "motion": "3rd Reading AB1078 Jackson et al. By Gonzalez Urgency Clause",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CA Senate, 3rd Reading AB1078 Jackson et al. By Gonzalez Urgency Clause, 2023-09-07: yea (tally 31–9); census gate: none.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

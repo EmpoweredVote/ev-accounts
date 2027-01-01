@@ -1650,6 +1650,84 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "97f7242c129668ff1ba03983878a4e3e98d37c416bfaae8cad0f9ad738bd0a24",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280087047",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1008-2023",
+      "act": "yea",
+      "motion": "Senate Committee or not placed (the bill's record was not read): ACCEPT MAJORITY OUGHT NOT TO PASS REPORT",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Senate Committee or not placed (the bill's record was not read): ACCEPT MAJORITY OUGHT NOT TO PASS REPORT, 2023-06-13: yea (tally 27–6); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "ratings for school library books, and limits by school level"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6cd10c5df125b2093118e41ab3ab46aa0ad5be03a965d9779e04095cb5b16a8d",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280085256",
+      "date": "2023-06-12",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-123-2023",
+      "act": "yea",
+      "motion": "Accept Majority Ought Not To Pass Report RC #288",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Accept Majority Ought Not To Pass Report RC #288, 2023-06-12: yea (tally 24–7); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 123 (2023-2024 Maine Regular Session): An Act to Eliminate the Educational Purposes Exception to the Prohibition on t"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b69126b9390150fa7ce0623054b195a0a8d0b94502e04dafea1297bf35e258fd",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280098062",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1395-2025",
+      "act": "yea",
+      "motion": "Accept Majority Ought Not To Pass Report RC #254",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ME Senate, Accept Majority Ought Not To Pass Report RC #254, 2025-05-29: yea (tally 20–15); census gate: none. A Yea on this motion is a vote against the bill; a Nay is a vote for it.",
+      "subjects": [
+        "LD 1395 (2025-2026 Maine Regular Session): An Act Regarding Human Trafficking Prevention Instruction and Dissemination o"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
