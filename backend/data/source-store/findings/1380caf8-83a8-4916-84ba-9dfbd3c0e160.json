@@ -1,6 +1,55 @@
 {
   "politician_id": "1380caf8-83a8-4916-84ba-9dfbd3c0e160",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5fcb7d3f8481b2f2b2384811bbe502c66d408c321350d2732bfbb55bce754023",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST24.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "K-12 EDUCATIONAL OPTIONS. The State of Maryland should continue to expand existing funding to provide scholarships for low-income students who wish to attend the K-12 nonpublic school best suited for their educational needs.",
+      "note": "Statement 3 of the candidate survey, which the candidates marked agree or disagree.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f",
+          "sha256": "be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f"
+        }
+      }
+    },
+    {
+      "id": "a046a282ff759aad9030b712ac97a2677b47e4800440e397c0b9d90f18b8d853",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST24.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I agree that Maryland should continue expanding funding to provide scholarships for low-income students to attend the K-12 school that best meets their needs. Every child deserves access to a quality education, regardless of zip code or income.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f",
+          "sha256": "be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -998,7 +998,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9d9a8ca194bb9f8748ce528325a2103d8531ce8d48b15654743b22edcea399ba",
+          "sha256": "9d9a8ca194bb9f8748ce528325a2103d8531ce8d48b15654743b22edcea399ba"
+        }
+      }
+    },
+    {
+      "id": "3bd9ffdc1c2f8f926a3e4ca28975d4e1bfd15707f1e398f65aea47637e1932a9",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST26.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Again, my record will show that I've not only supported scholarship funding for low-income non-public school students, but that I've also supported legislation to increase funding for non-public schools.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/727b2316fd730fc43050f1b69b189d9a24693c51b1d0d0b65b27637f4f22e458",
+          "sha256": "727b2316fd730fc43050f1b69b189d9a24693c51b1d0d0b65b27637f4f22e458"
+        }
       }
     }
   ],

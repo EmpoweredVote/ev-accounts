@@ -87,7 +87,11 @@
       "provenance": {
         "fetched_by": "statewide search 2026-12-23",
         "fetched_at": "2026-12-23T13:48:20.045Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/682fc08b006a106185a3b56080080332ac5c5c441d2b61412af8e331981f85b2",
+          "sha256": "682fc08b006a106185a3b56080080332ac5c5c441d2b61412af8e331981f85b2"
+        }
       }
     },
     {
@@ -132,7 +136,11 @@
       "provenance": {
         "fetched_by": "person-pages test, three searches with no topic word (step 3)",
         "fetched_at": "2026-12-24T16:47:28Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c86a0fbae9c08a4f5164ca66a65f9e9a0556ed3d8068724aa7d3db5da589e853",
+          "sha256": "c86a0fbae9c08a4f5164ca66a65f9e9a0556ed3d8068724aa7d3db5da589e853"
+        }
       }
     },
     {
@@ -438,7 +446,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-28T07:56:50.918Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/356a6e71aa5971b55089c2fba65c7c5271c9f9f42ad1acce34b6908f39a4b119",
+          "sha256": "356a6e71aa5971b55089c2fba65c7c5271c9f9f42ad1acce34b6908f39a4b119"
+        }
       }
     },
     {
@@ -484,7 +496,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4eef2f1315a24741fc24a62bc88c8d633c5504e837d50e102825263dd26c2275",
+          "sha256": "4eef2f1315a24741fc24a62bc88c8d633c5504e837d50e102825263dd26c2275"
+        }
       }
     },
     {
@@ -535,6 +551,54 @@
         "fetched_by": "same-sex-marriage Stage 5 step 16 (sponsor lists and roll calls on file), by member id",
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "27eceab33693d66c78916141ae56901f6af298a75c95470430700d92ad6105e6",
+      "kind": "own-words",
+      "url": "https://www.thebanner.com/politics-power/state-government/maryland-federal-scholarship-tax-credit-opt-I4DMFPZ5IZEFJDRGEMHKZCDP5I/",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "passage": "On that timeline, Maryland cannot responsibly build the infrastructure needed to make this program work for our public school students, particularly those who need support the most,” Moore wrote to Secretary of the Treasury Scott Bessent. Unlike traditional school vouchers, the federal program does not divert public education funds toward private school tuition.",
+      "note": "own words on public money for private school (step 52)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/72caab7a3145a3da11f0608a8fc92448d978469d3957c3f9493a39241a885937",
+          "sha256": "72caab7a3145a3da11f0608a8fc92448d978469d3957c3f9493a39241a885937"
+        }
+      }
+    },
+    {
+      "id": "3371c6064238b92765191c9d4d491f1c9d74474206234caaeef3015e4c9f28fb",
+      "kind": "own-words",
+      "url": "https://www.thebanner.com/politics-power/state-government/maryland-federal-scholarship-tax-credit-opt-I4DMFPZ5IZEFJDRGEMHKZCDP5I/",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "passage": "I am open to Maryland opting in for future years,” he wrote. The last-minute decision comes less than two weeks before the deadline for governors to decide whether to take advantage of the new Trump administration program, which provides federal tax dollars to pay for private school tuition",
+      "note": "own words on public money for private school (step 52)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/72caab7a3145a3da11f0608a8fc92448d978469d3957c3f9493a39241a885937",
+          "sha256": "72caab7a3145a3da11f0608a8fc92448d978469d3957c3f9493a39241a885937"
+        }
       }
     }
   ],

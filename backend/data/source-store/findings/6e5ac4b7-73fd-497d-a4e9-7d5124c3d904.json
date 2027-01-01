@@ -948,7 +948,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-18T16:48:46.098Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eeeb406faa14a3114d468dc44a3a9e9cd9590994c576b1f79ffaccb3a7faa559",
+          "sha256": "eeeb406faa14a3114d468dc44a3a9e9cd9590994c576b1f79ffaccb3a7faa559"
+        }
       }
     },
     {
@@ -1393,6 +1397,30 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2027-01-01T05:32:28Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "fd2ae4a1dcd749f9d41234fa3d3009e79f248267acd5dfd39582f53e46e57d4d",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/06/DIST5-R.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I believe the state should indeed expand existing funding to provide scholarships for ANY student -- not just a low- income student -- who wishes to attend the K-12 nonpublic school best suited for their educational needs. The purpose of educational funding is to educate students, not to maintain a jobs program for public school educators, and the funding should follow the student to the educational establishment that best fits their values and needs.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/01c0a0f2ba436946f6aed336de6068013caea26e7bb975a36714c7ab4a1a0aef",
+          "sha256": "01c0a0f2ba436946f6aed336de6068013caea26e7bb975a36714c7ab4a1a0aef"
+        }
       }
     }
   ],
