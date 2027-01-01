@@ -522,6 +522,10 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(ids('El Proyecto del Senado 693 (segundo informe), es considerado')).toEqual(['sb693']);
     expect(ids('P. del S. 693')).toEqual(['sb693']);
     expect(ids('House Bill 1084')).toContain('hb1084');
+    // our official-record line writes the id of the bill page, closed up (campaign-finance pr-01, 2026-12-31)
+    expect(ids('Official record PR 2021-2024 PS341 (Senate):')).toEqual(['sb341']);
+    expect(ids('Official record PR 2021-2024 PC699 (House):')).toEqual(['hb699']);
+    expect(ids('under PC 699 of the Penal Code, HTTPS443')).toEqual([]);
     // another chamber's bill of the same number is another bill, and a joint resolution is not a bill
     expect(ids('P. del S. 1084')).not.toContain('hb1084');
     expect(ids('R. C. de la C. 353')).toEqual([]);
