@@ -1510,6 +1510,10 @@ Two officials seated on 2026-12-28 had no result on six and seven finished topic
 that names them in one run: `.planning/todos/late-additions-NEXT.md` holds the steps.
 The roster counts a term on file from 45 days before it starts. Before 2027-01-01 it waited for the day itself: on that day 416 people, most
 of them county officials with no race on file, had no result on any finished topic. New terms are loaded before January, so run the check then.
+🔴 **New people who held a state office before: match their old votes by the number in the session's own people files.** Most of them have no
+outside id in our database, and LegiScan vote files hold a `people_id` and no name, so a match on our id list or on the printed name finds
+their sponsorships at most. Campaign finance, 2027-01-01: the first run missed every vote of two of four former legislators, and nothing
+errored. Look the name up in `people/*.json` of each session (nicknames too), check that it is the same person, then match by that number.
 
 It also names the people who are coded but not in the draft. 🔴 **Before a topic closes, each of them needs a reason on
 file**: on the left-out list, or waiting for one named page. On abortion (2026-12-26), 14 people held for a former name,
