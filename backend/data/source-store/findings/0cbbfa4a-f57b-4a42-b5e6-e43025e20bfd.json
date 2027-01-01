@@ -316,6 +316,31 @@
         "fetched_at": "2026-12-31T17:34:43Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "7747380723433dac691eda24862d496d8064a8b75f8aab16ac6c3e449d349c85",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billtracking/bills211/rollcalls/029.006.pdf",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-349-2021",
+      "act": "yea",
+      "motion": "perfection",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "MO House, perfection, 2021-02-24: yea (tally 83–71).",
+      "subjects": [
+        "create private school scholarships, paid by donors who receive a state tax credit, for students with disabilities and families earning up to"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

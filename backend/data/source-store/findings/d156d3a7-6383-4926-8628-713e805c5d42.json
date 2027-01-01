@@ -741,6 +741,56 @@
         "fetched_at": "2026-12-31T00:41:39Z",
         "method": "api"
       }
+    },
+    {
+      "id": "48751698dd78c777b33c6871369a65a3ed05fa57cdf59d833df3887379f019bf",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Votes/78009",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-82-2023",
+      "act": "yea",
+      "motion": "motion to table",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, motion to table, 2023-03-06: yea (tally 49–19).",
+      "subjects": [
+        "give children who are or were recently in foster care $4,000 scholarships for school costs, including private school tuition"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02df1ef40b3e856f17e3930825da13340540db2a32f54bdeb384bc2c417e7797",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/api/Votes/79422",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1250-2024",
+      "act": "nay",
+      "motion": "motion to place the bill on the calendar",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SD House, motion to place the bill on the calendar, 2024-02-08: nay (tally 23–41).",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

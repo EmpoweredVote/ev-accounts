@@ -1683,6 +1683,56 @@
         "fetched_at": "2026-12-30T23:40:22Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6eff9612b2038539b577060f8a2df4db85bc70cd6826abd8c2e24a843ca00dbf",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+vot+H0901V0059+HB1296",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1296-2024",
+      "act": "yea",
+      "motion": "subcommittee: lay on the table",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, subcommittee: lay on the table, 2024-01-30: yea (tally 6–2).",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e92b0324ca05ae6aeb611e7a0fc3007dbd4bf98fe118d9e8e07f05dbe56c7411",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+vot+H0901V0058+HB0667",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-667-2024",
+      "act": "yea",
+      "motion": "subcommittee: lay on the table",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, subcommittee: lay on the table, 2024-01-30: yea (tally 6–2).",
+      "subjects": [
+        "create state-funded accounts for private school costs, with no income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -552,6 +552,76 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8b47a8f42b22cd2364d2291fb51dff6759a4f7268d97f5ad650eaa0911eaa7d2",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+vot+H1001V0011+HB1180",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1180-2024",
+      "act": "yea",
+      "motion": "subcommittee: lay on the table",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, subcommittee: lay on the table, 2024-01-29: yea (tally 7–1).",
+      "subjects": [
+        "give parents tax credits for private school tuition and homeschool costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e42402e1180582d8aaa689baba41a757604e0a2be1bb3cff69d9f1b187197bd0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+vot+H1001V0012+HB1275",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1275-2024",
+      "act": "nay",
+      "motion": "subcommittee: lay on the table",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, subcommittee: lay on the table, 2024-01-29: nay (tally 5–3).",
+      "subjects": [
+        "give parents tax credits for private school tuition and homeschool costs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "edfae6f39f071f86fad56cebf873eda6ecc3230e19ac2e318de7d41b3698015c",
+      "kind": "own-words",
+      "url": "https://www.davisfordelegate.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "fight to ensure funding follows the child",
+      "note": "own words on public money for private school (step 47)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -129,6 +129,56 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f8f97d57b54ad46d6b99b56532a156f80cc1293edd5c5971a3b6cc248ff3b124",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess126_2025-2026/sj25/20250416.htm",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "yea",
+      "motion": "amendment adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, amendment adopted, 2025-04-16: yea (tally 29–13).",
+      "subjects": [
+        "change who can get state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d463062868bb272ea09e34a6722d65e9577ef88f8540d6c7241848a16f266d79",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess126_2025-2026/sj25/20250116.htm",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "instrument_id": "SC-S-62-2025",
+      "act": "yea",
+      "motion": "amendment adopted",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "SC Senate, amendment adopted, 2025-01-16: yea (tally 37–2).",
+      "subjects": [
+        "change who can get state scholarships that can pay for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

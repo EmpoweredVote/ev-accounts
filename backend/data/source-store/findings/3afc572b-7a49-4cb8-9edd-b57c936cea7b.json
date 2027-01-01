@@ -325,6 +325,31 @@
         "fetched_at": "2026-12-31T05:38:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2b51b3c6f088e81c5b1594ff8acc6eaf6aba7090a5cd11989d0e3019543da0ef",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/related/votes/assembly/av0084",
+      "date": "2025-07-02",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-45-2025",
+      "act": "nay",
+      "motion": "concurred in",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "WI Assembly, concurred in, 2025-07-02: nay (tally 59–39).",
+      "subjects": [
+        "set the state budget for two years, which also covers private school choice programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -539,6 +539,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4cb278a26daa6ea59f09115dabfa5ef8b688f26201ced6d7b5081a64f8460267",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB1204",
+      "date": "2026-02-10",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1204-2026",
+      "act": "nay",
+      "motion": "subcommittee: lay on the table",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "VA House, subcommittee: lay on the table, 2026-02-10: nay (tally 7–3).",
+      "subjects": [
+        "let local governments give school money to parents for private school or homeschool"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 47 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T23:40:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
