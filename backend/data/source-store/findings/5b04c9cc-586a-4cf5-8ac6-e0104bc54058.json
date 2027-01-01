@@ -1,6 +1,76 @@
 {
   "politician_id": "5b04c9cc-586a-4cf5-8ac6-e0104bc54058",
-  "findings": [],
+  "findings": [
+    {
+      "id": "420f86bfea3e67b77f171294e568a4807391b5a1d33ab6612f43e9c0fcab7da2",
+      "kind": "record",
+      "url": "https://sanbernardino.legistar.com/View.ashx?M=F&ID=8511511&GUID=4437FBCA-E7DF-45D8-A086-0FED7A312765",
+      "date": "2012-08-28",
+      "date_precision": "day",
+      "passage": "The ordinance will establish a $3,900 per-election-cycle (primary, general, and special) cap on contributions to candidates for elected County offices.",
+      "act": "yea",
+      "motion": "San Bernardino County Ordinance No. 4184: limit on campaign gifts, $3,900 per election",
+      "local_record": true,
+      "note": "The county's official summary of the ordinance.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b38f99424c3eb676f8e6736787332017fa8755f46dfb623e63a73966941e8297",
+      "kind": "record",
+      "url": "https://sanbernardino.legistar.com/View.ashx?M=F&ID=8511324&GUID=608B9048-A040-4BFF-BBAA-5D3C170730A9",
+      "date": "2012-08-21",
+      "date_precision": "day",
+      "passage": "pertaining to voluntary campaign expenditure limits, which are obsolete and will be superseded by the new campaign reform ordinance",
+      "act": "yea",
+      "motion": "San Bernardino County Ordinance No. 4184: limit on campaign gifts, $3,900 per election",
+      "local_record": true,
+      "note": "The law before, as the staff report tells it: the county had only voluntary limits on spending.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d6c3d500b362ddfbe5935cae747d696a479bab0944b3b2c983048382352c0d18",
+      "kind": "record",
+      "url": "https://sanbernardino.legistar.com/View.ashx?M=F&ID=8511511&GUID=4437FBCA-E7DF-45D8-A086-0FED7A312765",
+      "date": "2012-08-28",
+      "date_precision": "day",
+      "passage": "AYES: Supervisor(s): Mitzelfelt, Rutherford, Derry, Ovitt,Gonzales",
+      "act": "yea",
+      "motion": "San Bernardino County Ordinance No. 4184: limit on campaign gifts, $3,900 per election",
+      "local_record": true,
+      "note": "San Bernardino County Board of Supervisors, 2012-08-28: yes (5 to 0).",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

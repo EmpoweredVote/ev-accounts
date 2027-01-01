@@ -75,7 +75,11 @@ export const LOCAL_LEVER_TOPICS: ReadonlySet<string> = new Set(['fossil-fuels', 
  * body and number, and only after its whole text was read. A resolution that states a position never belongs here (local.lr5).
  */
 export const RULE_RESOLUTIONS: Readonly<Record<string, readonly RegExp[]>> = {
-  'campaign-finance': [/^Carson Resolution No\. 20-175(?!\d)/],
+  'campaign-finance': [
+    /^Carson Resolution No\. 20-175(?!\d)/,
+    // An ordinance, adopted 5 to 0 on 2018-08-21. The city's papers and minutes leave its number blank, so its file number stands here.
+    /^Commerce ordinance, file 14-2926(?!\d)/,
+  ],
 };
 /** The body's own numbered ordinance, voted Yes or sponsored, or a Yes on a listed resolution that sets the rule. A resolution that states a position never passes (local.lr5). */
 export const ownOrdinance = (f: Finding): boolean => {

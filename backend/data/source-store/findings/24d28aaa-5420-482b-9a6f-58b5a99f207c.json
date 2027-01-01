@@ -1,6 +1,99 @@
 {
   "politician_id": "24d28aaa-5420-482b-9a6f-58b5a99f207c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "86da08c6913b88a03bf6deff1746bd3c28802ca90916eff3a6635945aefad099",
+      "kind": "record",
+      "url": "https://fresnocounty.legistar.com/View.ashx?M=F&ID=8692757&GUID=297F21B4-5361-477D-B997-29F3DD2CC615",
+      "date": "2020-08-18",
+      "date_precision": "day",
+      "passage": "No person shall contribute an amount greater than thirty thousand dollars",
+      "act": "yea",
+      "motion": "Fresno County Ordinance No. 20-014: limit on campaign gifts, $30,000 per election",
+      "local_record": true,
+      "note": "The text of the ordinance.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0a6993bc08cfe5cae1597797f6bf35de7ef4ceab9f7b8d4df2d0aa3842ced6f8",
+      "kind": "record",
+      "url": "https://fresnocounty.legistar.com/gateway.aspx?m=l&id=68124",
+      "date": "2020-08-18",
+      "date_precision": "day",
+      "passage": "The state-wide limit contained in Government Code § 85301 is three thousand dollars ($3,000) per election cycle.",
+      "act": "yea",
+      "motion": "Fresno County Ordinance No. 20-014: limit on campaign gifts, $30,000 per election",
+      "local_record": true,
+      "note": "The staff report. It says that this state limit would apply to county candidates from January 1, 2021, if the county set no limit of its own.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2cac5a5d07ca06d8571befe3ade7ce6e920c474809cc3d8e9bdbd147e4d6118",
+      "kind": "record",
+      "url": "https://fresnocounty.legistar.com/HistoryDetail.aspx?ID=20480632&GUID=92798C0E-B7C2-4E50-A8B0-6B56F4592580",
+      "date": "2020-08-04",
+      "date_precision": "day",
+      "passage": "Brian Pacheco Ayes",
+      "act": "yea",
+      "motion": "Fresno County Ordinance No. 20-014: limit on campaign gifts, $30,000 per election",
+      "local_record": true,
+      "note": "Fresno County Board of Supervisors, 2020-08-04: yes (5 to 0), first hearing.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "487b8f8a75e924f8f3c53af504e3f537c84259027a87e01a4ac4e9f0d66a6a3d",
+      "kind": "record",
+      "url": "https://fresnocounty.legistar.com/HistoryDetail.aspx?ID=20546922&GUID=573E49F5-E3B3-4AE8-9E6C-C728797FAB89",
+      "date": "2020-08-18",
+      "date_precision": "day",
+      "passage": "Brian Pacheco Ayes",
+      "act": "yea",
+      "motion": "Fresno County Ordinance No. 20-014: limit on campaign gifts, $30,000 per election",
+      "local_record": true,
+      "note": "Fresno County Board of Supervisors, 2020-08-18: yes (5 to 0), final vote.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 66",
+        "fetched_at": "2027-01-01T21:59:10Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -89,6 +89,10 @@ describe('checkCode', () => {
     expect(try1(f('Carson Resolution No. 20-1750: support for a state bill', 'yea', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
     expect(try1(f('Carson Resolution No. 20-175: no limit on gifts', 'nay', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
     expect(try1(f('Carson Resolution No. 20-175: no limit on gifts'))).toMatch(/never seats alone/);
+    // One listed ordinance has no number on any paper of the city, so its file number stands for it; no other unnumbered text passes.
+    expect(try1(f('Commerce ordinance, file 14-2926: limit on campaign gifts', 'yea', 'campaign-finance'), 'campaign-finance')).toBe('');
+    expect(try1(f('Commerce ordinance, file 14-29260: limit on campaign gifts', 'yea', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
+    expect(try1(f('Commerce ordinance: limit on campaign gifts', 'yea', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
   });
 
   it('needs own words beside any local record a seat cites', () => {
