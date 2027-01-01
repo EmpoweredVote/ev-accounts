@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-24T23:45:11.230Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1fec68de2f520774de3ee9509f963b8a44dccccaaf8e30a7f42905901d671fe",
+          "sha256": "c1fec68de2f520774de3ee9509f963b8a44dccccaaf8e30a7f42905901d671fe"
+        }
       }
     },
     {
@@ -39,7 +43,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/52b39c63196d6ffb0c7e6b51fac9cada59cd72ee185fef8dc2f6852959a3cb2d",
+          "sha256": "52b39c63196d6ffb0c7e6b51fac9cada59cd72ee185fef8dc2f6852959a3cb2d"
+        }
+      }
+    },
+    {
+      "id": "253b736eed5548439d62edf7c256702235f724665168ee7448721eca823aeaab",
+      "kind": "own-words",
+      "url": "https://upnorthnewswi.com/news/elections/mom-on-a-mission-can-district-88-flip-the-wisconsin-assembly/",
+      "date": "2026-07-30",
+      "date_precision": "day",
+      "passage": "Right now, the funding that should be going to our public schools is being diverted to the private schools through the voucher system—not directly—but through the amount that is coming through property taxes is going into the private schools, ” Tollefson said. “I would love to see the voucher program, if not completely eliminated, scaled back to what the original intent was, which is to help the lower income families in our state have some say and have some options.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c1fec68de2f520774de3ee9509f963b8a44dccccaaf8e30a7f42905901d671fe",
+          "sha256": "c1fec68de2f520774de3ee9509f963b8a44dccccaaf8e30a7f42905901d671fe"
+        }
       }
     }
   ],

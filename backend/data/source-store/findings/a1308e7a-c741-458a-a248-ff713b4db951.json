@@ -729,7 +729,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-24T08:57:12.572Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/44029e990d7ff090dda3cac125afcdf63bc14f90715226a00de52a497bab5ce5",
+          "sha256": "44029e990d7ff090dda3cac125afcdf63bc14f90715226a00de52a497bab5ce5"
+        }
       }
     },
     {
@@ -805,6 +809,26 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "0f28fd890fc0f23b8d66c7b6e6b3e06e56ff3ff85b9fffe700476d607ea4eca6",
+      "kind": "own-words",
+      "url": "https://rebeccakeltie.com/key-issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Rebecca supports Public schools returning to the core subjects of education: reading, writing, math, science, and civics. School choice and charter schools. Proactive curriculum transparency and age-appropriate school resources. Parents being the ultimate decision makers of their children’s education and well-being.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl"
       }
     }
   ],

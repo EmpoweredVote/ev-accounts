@@ -195,7 +195,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 24, page opened with Chris Andrews",
         "fetched_at": "2026-12-28T18:35:00.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e",
+          "sha256": "fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e"
+        }
       }
     },
     {
@@ -215,7 +219,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:09:39.734Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0",
+          "sha256": "8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0"
+        }
       }
     },
     {
@@ -235,7 +243,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8f7f09be8c25b78a80e4dc9278bbfc50ee4b91cfb5db046a55dd183a23fb09d6",
+          "sha256": "8f7f09be8c25b78a80e4dc9278bbfc50ee4b91cfb5db046a55dd183a23fb09d6"
+        }
       }
     },
     {
@@ -255,7 +267,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d33ca832a80687a93ae41fb54b7ad6353b8e6e4671f08bafb9696df5e82b9efd",
+          "sha256": "d33ca832a80687a93ae41fb54b7ad6353b8e6e4671f08bafb9696df5e82b9efd"
+        }
+      }
+    },
+    {
+      "id": "0a49d2a8bdcddc4f95746c99ef0c0b3a6082713d7ea36d58d2753e9a69277525",
+      "kind": "own-words",
+      "url": "https://law.georgia.gov/press-releases/2020-06-30/carrs-coalition-prevails-protecting-free-exercise-rights-reversing",
+      "date": "2020-06",
+      "date_precision": "month",
+      "passage": "excluding religious schools from a generally applicable scholarship program violates the Free Exercise Clause,” said Attorney General Chris Carr. “The Montana Supreme Court ruling under review discriminated against and punished parents who chose to send their children to religious schools, and approving it could have threatened school choice programs nationwide, depriving religious, low income and disabled children of a quality education of their choice.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/cbdcfaeec7c60707c308d3684bd7bc3373c4d0c291347d6a7a22672ada5f0d81",
+          "sha256": "cbdcfaeec7c60707c308d3684bd7bc3373c4d0c291347d6a7a22672ada5f0d81"
+        }
       }
     }
   ],

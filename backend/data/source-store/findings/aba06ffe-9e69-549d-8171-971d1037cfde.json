@@ -43,7 +43,11 @@
       "provenance": {
         "fetched_by": "re-read of saved pages (abortion step 17)",
         "fetched_at": "2026-12-24T07:27:34Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/59282c75286eb23d1ba96f617b3066f577254126c6c314cac5fc2d3544132ac6",
+          "sha256": "59282c75286eb23d1ba96f617b3066f577254126c6c314cac5fc2d3544132ac6"
+        }
       }
     },
     {
@@ -87,7 +91,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/687df97af3f771376e817919db69886645f679be66868b8072b026ec39c9616f",
+          "sha256": "687df97af3f771376e817919db69886645f679be66868b8072b026ec39c9616f"
+        }
+      }
+    },
+    {
+      "id": "2d694edacd6ea9aa5cf886289a6151d80dfbf1b19d48120bdbd08e77f9a70713",
+      "kind": "own-words",
+      "url": "https://www.woodsideforflorida.com/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will work within the Florida House to support policies that empower parents, including advocating to strengthen and expand school choice programs",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7b3f5b15fad9d8eff27083427ddb29e9f932326b62458903d678fe66acb38f67",
+          "sha256": "7b3f5b15fad9d8eff27083427ddb29e9f932326b62458903d678fe66acb38f67"
+        }
       }
     }
   ],

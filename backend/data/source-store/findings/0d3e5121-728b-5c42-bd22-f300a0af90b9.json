@@ -1,6 +1,31 @@
 {
   "politician_id": "0d3e5121-728b-5c42-bd22-f300a0af90b9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4335396861c9f9eaf98fb4b75316dd7ef32ea23e824fe8dfa668c338c6efb375",
+      "kind": "own-words",
+      "url": "https://www.idahoednews.org/elections-category/district-25-primary-upheaval-resignation-will-bring-three-new-faces-to-the-statehouse/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "On the $50 million Parental Choice Tax Credit, he said school choice is “extremely important” but should not come at the expense of public education. “I don’t want a bunch of Twin Falls tax dollars going up to Boise private schools,” Swensen said. “I don’t want to see that we’re sacrificing our public education for that.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dd587221ebc45bca37dc64f2997c282675a13f5b05993b0bc0f641f76660f3f7",
+          "sha256": "dd587221ebc45bca37dc64f2997c282675a13f5b05993b0bc0f641f76660f3f7"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

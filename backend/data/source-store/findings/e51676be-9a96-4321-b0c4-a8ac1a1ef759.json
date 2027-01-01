@@ -66,7 +66,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/3210f7ec5290e3e3ec287913d83dce8e411d82e54e72f07032119886c56484c1",
+          "sha256": "3210f7ec5290e3e3ec287913d83dce8e411d82e54e72f07032119886c56484c1"
+        }
+      }
+    },
+    {
+      "id": "fae0b9f5e2d01f6e8239e65236fe1d79413a21ecd070612fed8b94cd4b71806e",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2025/10/31/texas-comptroller-school-vouchers-explained/",
+      "date": "2025-10-31",
+      "date_precision": "day",
+      "passage": "Craddick said that her top priority for the voucher program as comptroller would be to ensure “every dollar is used exactly as intended.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/912f6c5c29e8295ec0184cb0a213fb5d513d83f9bb643c90123f9a5c60a014dd",
+          "sha256": "912f6c5c29e8295ec0184cb0a213fb5d513d83f9bb643c90123f9a5c60a014dd"
+        }
       }
     }
   ],

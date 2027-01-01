@@ -42,7 +42,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 32",
         "fetched_at": "2026-12-31T14:45:39Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/c4826bc01837b6f91f7ce148d56f297f5e1cf131f80ccd87a3fd85cc5d2fd62c",
+          "sha256": "c4826bc01837b6f91f7ce148d56f297f5e1cf131f80ccd87a3fd85cc5d2fd62c"
+        }
+      }
+    },
+    {
+      "id": "b0f9b716b667e5f6a9886729d10cda4821612115444602cb94d3c066b6e298ed",
+      "kind": "own-words",
+      "url": "https://oviedocommunitynews.org/profile/jane-aman/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Any school that accepts public funds should be subject to the same curricular, licensure, and transparency standards as public schools. They also should be required to support or differentiate for students with disabilities or exceptionalities. To start, I would support legislation that ensures schools that accept vouchers are subject to Florida’s Sunshine Laws. I would also support legislation that ensures regular audits of the voucher system and proper tracking of voucher dispensation and student enrollment.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0c60dd334fff3a282cb0fd42cfbf836e9505fe5d39105ee88d4bef1fd7139523",
+          "sha256": "0c60dd334fff3a282cb0fd42cfbf836e9505fe5d39105ee88d4bef1fd7139523"
+        }
       }
     }
   ],

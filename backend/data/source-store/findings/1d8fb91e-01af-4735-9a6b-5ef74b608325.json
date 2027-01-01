@@ -1,6 +1,31 @@
 {
   "politician_id": "1d8fb91e-01af-4735-9a6b-5ef74b608325",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d9883753e1d0b06aa64f181642869aeeb312e9b3e95b02434ce2a33a2ab079ef",
+      "kind": "own-words",
+      "url": "https://mindybumgarner.com/#:~:text=I%20believe%20every%20child%20deserves%20access%20to",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I believe every child deserves access to a great education, no matter their zip code. That’s why I strongly support school choice — including public charter schools.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/478c5ebf066c51f28a25cf4c5458667c05edb701969326c21cf521573211a982",
+          "sha256": "478c5ebf066c51f28a25cf4c5458667c05edb701969326c21cf521573211a982"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
