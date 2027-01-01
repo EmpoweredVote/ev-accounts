@@ -371,6 +371,75 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "252ead2e76d14699898c58d892e7dda6b2ab83f939d14e0d2a8578a902791435",
+      "kind": "record",
+      "date": "2001-03-20",
+      "date_precision": "day",
+      "instrument_id": "US-S-27-SAMDT-115-2001",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US Senate, on the amendment, 2001-03-20: yea (tally 70-30), by the official roll call at https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00038.xml. The quoted words are those of Senator DeWine, who spoke for the amendment on the day of the vote. Senator Domenici sent it to the desk \"for myself, Senators DeWine, Durbin, Ensign, Feinstein, and Collins\".",
+      "subjects": [
+        "to let candidates take gifts above the usual limit when a rival pays for their own campaign"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2001-03-20/html/CREC-2001-03-20-pt1-PgS2536-2.htm",
+      "passage": "Specifically, our amendment would raise the contribution limits for candidates facing wealthy opponents to fund their own campaigns."
+    },
+    {
+      "id": "d9181e60b084c5b062e57a3f33156b1c8ee9f6599706245f1b40334f25888298",
+      "kind": "record",
+      "date": "2001-03-28",
+      "date_precision": "day",
+      "instrument_id": "US-S-27-SAMDT-149-2001",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US Senate, on the amendment, 2001-03-28: yea (tally 84-16), by the official roll call at https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00055.xml. Subparagraph (A) is the limit on what a person may give to one candidate for each election.",
+      "subjects": [
+        "to raise the limit on what one person may give to a candidate from $1,000 to $2,000"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2001-03-28/html/CREC-2001-03-28-pt1-PgS3022-5.htm",
+      "passage": "in subparagraph (A), by striking ``$1,000'' and inserting ``$2,000''"
+    },
+    {
+      "id": "5b73f9af780645164ab024250a927c4a637cbc8b6de41651a5e91dc042304c69",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-1999-10-28/html/CREC-1999-10-28-pt1-PgS13403-2.htm",
+      "date": "1999-10-28",
+      "date_precision": "day",
+      "passage": "caps ``soft money'' contributions to political party committees at $60,000 and adjusts individual contribution limits for inflation",
+      "note": "Named in the Congressional Record as joining in offering the bill: \"By Mr. HAGEL (for himself, Mr. Abraham, Mr. DeWine, Mr. Gorton, Mr. Kerrey, Ms. Landrieu, and Mr. Thomas): S. 1816.\" The Record also says limits would rise from $1,000 to $3,000 per candidate, per election.",
+      "subjects": [
+        "to cap some gifts to parties at $60,000 and to raise the limits on what one person may give"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "instrument_id": "US-S-1816-1999",
+      "act": "sponsor",
+      "motion": "joined in offering the bill"
     }
   ],
   "searches": [

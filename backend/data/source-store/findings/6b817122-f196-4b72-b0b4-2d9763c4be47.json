@@ -1852,6 +1852,49 @@
         "fetched_at": "2027-01-01T08:09:14Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dfb21e3870252f1226fa00824fa1cd01098682c58d26548567285406a5bb83ca",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2001-01-22/html/CREC-2001-01-22-pt1-PgS298-2.htm",
+      "date": "2001-01-22",
+      "date_precision": "day",
+      "passage": "First and foremost, the bill closes the most glaring loophole in our campaign finance laws by banning the unlimited, unregulated contributions known as ``soft money.''",
+      "note": "Own speech in the Senate (Ms. COLLINS), for the McCain-Feingold bill. Soft money is money given to parties outside the federal limits.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9181e60b084c5b062e57a3f33156b1c8ee9f6599706245f1b40334f25888298",
+      "kind": "record",
+      "date": "2001-03-28",
+      "date_precision": "day",
+      "instrument_id": "US-S-27-SAMDT-149-2001",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US Senate, on the amendment, 2001-03-28: yea (tally 84-16), by the official roll call at https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00055.xml. Subparagraph (A) is the limit on what a person may give to one candidate for each election.",
+      "subjects": [
+        "to raise the limit on what one person may give to a candidate from $1,000 to $2,000"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2001-03-28/html/CREC-2001-03-28-pt1-PgS3022-5.htm",
+      "passage": "in subparagraph (A), by striking ``$1,000'' and inserting ``$2,000''"
     }
   ],
   "searches": [
