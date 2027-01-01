@@ -1,6 +1,132 @@
 {
   "politician_id": "af6ff79a-84e0-5d6c-8db9-38e6ff1c0109",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9aeb64d892b73dacd3ef9c244dc0a4c82e22c679b015f2d9b9a0e792a31dc774",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/10/13/kansas-attorney-general-candidates-on-the-issues-immigration-enforcement-298576/",
+      "date": "2026-10-13",
+      "date_precision": "day",
+      "passage": "Immigration enforcement is primarily a responsibility of the federal government. The role of the Attorney General is to serve as a partner to local law enforcement and assist in keeping Kansans safe.",
+      "note": "Own written answer to a newspaper questionnaire for attorney general. It is about enforcement inside the country, not asylum.",
+      "subjects": [
+        "immigration enforcement",
+        "role of the state"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.715Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d50e637a1060654157ab0a8354047a178bd8c709bdb54e6910657d364280705b",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/10/13/kansas-attorney-general-candidates-on-the-issues-immigration-enforcement-298576/",
+      "date": "2026-10-13",
+      "date_precision": "day",
+      "passage": "Kris Kobach has used the Attorney General’s office to try to mandate our local agencies to enter into agreements with ICE. This is simply not the role of the Attorney General. I trust our local sheriffs to make the decisions that are best for their communities, and I will work with local agencies to ensure they have the resources needed to hold violent criminals accountable and keep their communities safe.",
+      "note": "Own written answer to a newspaper questionnaire for attorney general. It is about enforcement inside the country, not asylum.",
+      "subjects": [
+        "immigration enforcement",
+        "agreements with federal officers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.715Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9135705c57c049443d22bbfa1de0c5d7761540df731b504520de083cf459d047",
+      "kind": "own-words",
+      "url": "https://www.kcur.org/politics-elections-and-government/2026-09-10/kansas-attorney-general-says-stabbing-death-shows-need-for-police-to-cooperate-with-ice",
+      "date": "2026-09-10",
+      "date_precision": "day",
+      "passage": "“I trust our local sheriffs to make the decision that is best for their community and, as attorney general, I will work with each of them to ensure they have the resources needed to hold violent criminals accountable and keep their communities safe,” Mann said.",
+      "note": "Words of this person as quoted by a public radio station. It is about enforcement inside the country, not asylum.",
+      "subjects": [
+        "immigration enforcement",
+        "agreements with federal officers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.715Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "03d3e80ed7f86052827039f394e3a135608d3164cd4c92bf528294c7147dd038",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/10/14/kansas-attorney-general-candidates-on-the-issues-prosecuting-voter-fraud-298826/",
+      "date": "2026-10-14",
+      "date_precision": "day",
+      "passage": "If a case of voter fraud comes across my desk, I will prosecute it. The statutory standard for charging is probable cause that the crime occurred and the person charged committed the crime. Unlike my opponent, I will not waste millions of Kansas taxpayer dollars pushing my own personal political agenda and attempting to further false claims about the security of our elections. Our elections in Kansas have been proven safe and secure.",
+      "note": "Own written answer to a newspaper questionnaire for attorney general.",
+      "subjects": [
+        "voter fraud cases",
+        "election security"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.715Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "36af164aada212e2481da600292a9e1f96eb5a8222260d416de3bf42286ad0fa",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/10/14/kansas-attorney-general-candidates-on-the-issues-prosecuting-voter-fraud-298826/",
+      "date": "2026-10-14",
+      "date_precision": "day",
+      "passage": "He even disenfranchised more than 30,000 eligible Kansas voters. He cost our state nearly $2 million when a law he pushed was found unconstitutional",
+      "note": "Own written answer to a newspaper questionnaire for attorney general. It is about the other candidate and a state law on proof of citizenship that a court struck down; the answer does not name what the law asked for.",
+      "subjects": [
+        "voter registration",
+        "proof of citizenship"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.715Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "27975a8838ccfcad529fc3d7deb92a4f3b5406cddd2bea74fb9b17e2ce38bc02",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2026/10/14/kansas-attorney-general-candidates-on-the-issues-prosecuting-voter-fraud-298826/",
+      "date": "2026-10-14",
+      "date_precision": "day",
+      "passage": "I will not waste millions of Kansas taxpayer dollars pushing my own personal political agenda and attempting to further false claims about the security of our elections. Our elections in Kansas have been proven safe and secure. Even our Republican Secretary of State agrees.",
+      "note": "Own written answer to a newspaper questionnaire for attorney general. The 2020 election is not named.",
+      "subjects": [
+        "claims about election security"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.715Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -17,6 +143,324 @@
       "found": 0,
       "at": "2027-01-01T16:29:56Z",
       "by": "school-vouchers Stage 5 step 40 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "an abortion-rights group and news reports describe this person's view in their own words; not filed",
+        "real lead: a newspaper's questions to candidates and two local reports are closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://lawrencekstimes.com/2022/08/04/mann-says-kobach-threat-democracy/",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.aol.com/ks-candidates-attorney-general-treasurer-102100100.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html",
+        "closed to our tools: https://lawrencekstimes.com/?p=36166"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/consumer-protection/meet-kansas-new-attorney-general-chris-mann",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://lawrencekstimes.com/2022/09/23/ks-ag-candidates-debate/",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/consumer-protection/meet-kansas-new-attorney-general-chris-mann",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 3,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 2,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.givegreen.com/candidates/chris-mann",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.aol.com/ks-candidates-attorney-general-treasurer-102100100.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://ballotpedia.org/Kansas_Attorney_General_election,_2026",
+        "closed to our tools: https://www.kctv5.com/2026/11/07/kansas-elects-chris-mann-states-top-attorney/",
+        "closed to our tools: https://www.kctv5.com/2026/11/05/chris-mann-declares-victory-kansas-ag-race-race-remains-uncalled/",
+        "closed to our tools: https://www.kctv5.com/2026/11/07/kansas-elects-chris-mann-states-top-attorney/?outputType=amp",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.givegreen.com/candidates/chris-mann",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://www.kctv5.com/2026/10/22/1-on-1-with-d-chris-mann-kansas-attorney-general-candidate/",
+        "closed to our tools: https://chrismannforkansas.com/?p=497",
+        "closed to our tools: https://chrismannforkansas.com/?p=219",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/consumer-protection/meet-kansas-new-attorney-general-chris-mann",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com/?p=497",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://ballotpedia.org/Chris_Mann_(Kansas)",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/consumer-protection/meet-kansas-new-attorney-general-chris-mann",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Chris Mann Kansas attorney general same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Chris Mann Kansas attorney general candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "50 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: Tracey Mann, a member of Congress from Kansas",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ksn.com/news/your-local-election-hq/candidates/chris-mann-democrat-for-attorney-general/",
+        "closed to our tools: https://www.kansan.com/news/2026-voter-guide-kansas-attorney-general/article_8127ff34-d4b1-422c-91c8-001ba9cf4ab3.html",
+        "closed to our tools: https://chrismannforkansas.com",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/chris-mann-democrat-attorney-general-081200004.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.715Z",
+      "by": "late additions step 44"
     }
   ]
 }
