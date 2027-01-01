@@ -1,6 +1,53 @@
 {
   "politician_id": "965de422-660e-4e24-9fe6-717cc0313403",
-  "findings": [],
+  "findings": [
+    {
+      "id": "81a045f9d7d5b9c59c246754eac4c1e93cba07664683a043c791d5f8de09fa31",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/documents/2025-04-15%20Item%2018%20Resolution%20in%20Support%20of%20California%20Senate%20Bill%2042.pdf",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "passage": "Instead, it more readily gives local and state governments the option to create laws that establish public campaign financing programs",
+      "act": "yea",
+      "motion": "Berkeley Resolution No. 71,723-N.S.: support for state bill SB 42",
+      "local_record": true,
+      "note": "What the resolution says about SB 42. Adopted 2025-04-15.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ab38594291c60f3587e0434aa27209014e6af65d6962eed5542a8b53cca721f3",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2025-04-15%20Annotated%20Agenda%20-%20Council.pdf",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "passage": "to adopt the Consent Calendar in one motion except as indicated",
+      "act": "yea",
+      "motion": "Berkeley Resolution No. 71,723-N.S.: support for state bill SB 42",
+      "local_record": true,
+      "note": "Berkeley City Council, 2025-04-15: \"Vote: All Ayes\", one vote for all consent items. Ishii is listed present at roll call. Bartlett is listed \"present at 7:33 p.m.\" and seconded this motion.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

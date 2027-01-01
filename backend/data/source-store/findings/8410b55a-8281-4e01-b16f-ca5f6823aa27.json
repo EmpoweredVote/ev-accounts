@@ -1,6 +1,53 @@
 {
   "politician_id": "8410b55a-8281-4e01-b16f-ca5f6823aa27",
-  "findings": [],
+  "findings": [
+    {
+      "id": "882169aac6980dd4bf96d397122c59ab704d516fcd4b5c939c03f9fbb9238fac",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_san_gabriel.pdf",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "the City Council desires to adopt the State' s default contribution limits as set by AB 571",
+      "act": "yea",
+      "motion": "San Gabriel Resolution No. 20-66: limit on gifts to city candidates, the same as the state limit",
+      "local_record": true,
+      "note": "The state limit for cities without their own was $4,900 for 2021 and 2022, as the resolution says; the city set $4,900.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c367156c6758c659ae07d598fc0d9d7788b860cf6ac4d70aac4774c46e3f74ba",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_san_gabriel.pdf",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "AYES: DING, HARRINGTON, PU, LIAO, MENCHACA",
+      "act": "yea",
+      "motion": "San Gabriel Resolution No. 20-66: limit on gifts to city candidates, the same as the state limit",
+      "local_record": true,
+      "note": "The vote as certified by the city clerk.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

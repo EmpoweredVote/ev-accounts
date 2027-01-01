@@ -348,6 +348,52 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b6c07a59ff54e05044ce61fd3fc1fb4047e43477522b9333dc978b800ab25975",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=16559",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "to add Circuit Attorney to the list of offices that have campaign contribution limits",
+      "act": "sponsor",
+      "motion": "St. Louis Ordinance No. 71922 (Board Bill 95): limits on gifts for one more office, circuit attorney",
+      "local_record": true,
+      "note": "The city's page names the sponsors. The text of the ordinance itself was not read; the city's summary was. The vote was one vote for nine bills and is not counted.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "81d3e175f9080ad3cfe74efb0ee4e3e826f65e270b1fbabf0c5df12076d43554",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=16559",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Primary Sponsors: Rasheen Aldridge",
+      "act": "sponsor",
+      "motion": "St. Louis Ordinance No. 71922 (Board Bill 95): limits on gifts for one more office, circuit attorney",
+      "local_record": true,
+      "note": "Primary sponsor as printed on the city's page.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 58",
+        "fetched_at": "2027-01-01T12:49:23Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

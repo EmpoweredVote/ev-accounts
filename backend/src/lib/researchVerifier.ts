@@ -380,6 +380,15 @@ export function checkNameProximity(args: {
     }
   }
 
+  // A scanned page can print a double surname with a stray space on one side of the hyphen ("Davis -Holmes", Carson CA,
+  // 2027-01-01). A space on both sides is a dash between two people ("Davis - Holmes"), so that one is not accepted.
+  if (/^[\p{L}'’]{2,}-[\p{L}'’]{2,}$/u.test(lastName.trim())) {
+    const [a, b] = lastNameLower.split('-').map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    if (new RegExp(`(?<![\\p{L}\\p{N}'’-])${a}(?: -|- )${b}(?![\\p{L}\\p{N}])`, 'u').test(window)) {
+      return { verdict: 'verified', matchOffset: matchOffsetInNormalized };
+    }
+  }
+
   // Last name in window?
   if (window.includes(lastNameLower)) {
     const isCommon = COMMON_LAST_NAMES.has(lastNameLower);

@@ -1881,6 +1881,10 @@ cannot confirm (`below-threshold`), in this order:
   500 characters of the start of the passage, and a common surname needs the full name.
 - **Name too far away:** cite a longer unbroken passage from the same page that holds the full name. Mark the person's own
   site `own-site` in `<batch>/sources.json`. Use the address the page redirects to.
+- **The refusal may be of our own name.** A site can reset every request that carries our crawler name and answer a plain one
+  (the Cambridge council site, 2027-01-01). That is a refusal: list the page and hold what rests on it.
+- 🔴 **Text taken from a PDF hides crossed-out words.** A marked-up motion or ordinance prints the struck clause like any other. Look at
+  the page image before a reader gets the text. On 2027-01-01 two blind readers placed a county supervisor by a clause its authors had struck.
 - **Say only what the page shows.** "The site does not say ..." fails both text checks when one page was read: write "the page does not say ...".
   The same for a lead stronger than the act ("spoke against fossil fuels" for words against one order). Four of nine texts, fossil fuels, 2026-12-27.
 - **A code file made again keeps its `coded_at` when only the wording changed.** A new time makes the write tool drop every quote check
