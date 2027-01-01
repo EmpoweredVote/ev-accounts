@@ -1,6 +1,79 @@
 {
   "politician_id": "938d4f3b-c204-4059-84d1-6f4999548e69",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fe70b092e74d47e2ef97e8d14d77491ff1cc6e8ed26f310239966087d67ee491",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST24.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Kevin Ford Jr. • • X X Yes",
+      "note": "Row of answers in the candidate survey: a dot is agree, an X is disagree; the third mark is for statement 3: The State of Maryland should continue to expand existing funding to provide scholarships for low-income students who wish to attend the K-12 nonpublic school best suited for their educational needs.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f",
+          "sha256": "be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f"
+        }
+      }
+    },
+    {
+      "id": "c2804b6d89483bf2d22fd21d3ce6b9b0b869b40d18f6fc7bd51e547a5187c3da",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST24.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I support expanding opportunities for students, including access to nonpublic schools. However, I do not support expanding state funding for scholarships if it diverts resources from public schools.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f",
+          "sha256": "be4dbab242c20da50f6e3aab9bcfc31f2eaba924d37ce641025ee5af728ef62f"
+        }
+      }
+    },
+    {
+      "id": "39a937d314dfa1db3915d606db75ecbc4ab9df25cd956f8f32290e08cf4e5a17",
+      "kind": "own-words",
+      "url": "https://mdcape.org/elections/districts21-30/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Do you agree that Maryland’s governor should opt Maryland into the new federal education tax credit program? This would raise hundreds of millions of dollars for Maryland public and nonpublic students and it costs the state nothing to opt in.",
+      "note": "Kevin Ford Jr. marked agree for this question; the mark is a symbol in the table of answers, read from the page's table cells.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/564aec2bfb97a41e31a0c34706c07a583b7e85c8e66ab5686715bad30ee7467b",
+          "sha256": "564aec2bfb97a41e31a0c34706c07a583b7e85c8e66ab5686715bad30ee7467b"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

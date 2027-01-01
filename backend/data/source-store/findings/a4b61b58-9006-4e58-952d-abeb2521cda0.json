@@ -1955,7 +1955,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 25",
         "fetched_at": "2026-12-30T08:15:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/08dfc6d6cc6ce1b6c4e9cec7fdf0ed97a4dc08b07c7eef8ae2bdf22ebf478b72",
+          "sha256": "08dfc6d6cc6ce1b6c4e9cec7fdf0ed97a4dc08b07c7eef8ae2bdf22ebf478b72"
+        }
       }
     },
     {
@@ -2006,6 +2010,54 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "cf34ad908bab79947e8c8bf54a7872e3d2c897012efa80ee44f9e7976fa01b76",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST9.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "K-12 EDUCATIONAL OPTIONS. The State of Maryland should continue to expand existing funding to provide scholarships for low-income students who wish to attend the K-12 nonpublic school best suited for their educational needs.",
+      "note": "Statement 3 of the candidate survey, which the candidates marked agree or disagree.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/eb1d9362ab9e48ec2fb4b6e2e5f76fb173eaf093e5c66f136a6e031bd8efc950",
+          "sha256": "eb1d9362ab9e48ec2fb4b6e2e5f76fb173eaf093e5c66f136a6e031bd8efc950"
+        }
+      }
+    },
+    {
+      "id": "ec75f97ebec0242e2bafc3ef948fb2e61a6877cf792d51dcc442b369d288c815",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST9.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "To the extent the budget allows, I support maintaining the existing funding for low-income students.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8d447ddd848bd5cb8e8db835729e9e64c79ffea911d2099dc0d43687debbc7aa",
+          "sha256": "8d447ddd848bd5cb8e8db835729e9e64c79ffea911d2099dc0d43687debbc7aa"
+        }
       }
     }
   ],
