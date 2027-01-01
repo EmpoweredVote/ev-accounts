@@ -1,6 +1,27 @@
 {
   "politician_id": "2d99fcbc-8ce8-5273-960c-5a6e4f071c02",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8d5317977ad52f5c15339bd3852b1ee90ee02cff84d37003f7153fb1275d6d9b",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2026/07/candidate-qa-state-house-district-18-james-wataru/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "We should also look to have more transparency and reporting in campaign donations by candidates and ethics compliance by donors and lobbyists.",
+      "note": "Own words about campaign money (step 57). The page opens: \"200 Candidate Q&A: State House District 18 – James Wataru - Honolulu Civil Beat Close Support Us Search for: Search Legislature 2026 Digital Democracy Neighbor Island News Open dropdown menu Maui Coun\". Just before these words: \"egislature needs to do going forward to rebuild public confidence in state government? We need more resources for the investigatory and enforcement arms of our government – ethics commission, campaign spending commission, attorney general.\". Just after: \"In recent years, Hawai’i has experienced a series of damaging and dangerous weather events that have exposed weaknesses in our planning, pr\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 57",
+        "fetched_at": "2027-01-01T11:06:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

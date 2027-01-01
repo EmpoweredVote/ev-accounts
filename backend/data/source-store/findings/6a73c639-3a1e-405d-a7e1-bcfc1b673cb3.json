@@ -1,6 +1,27 @@
 {
   "politician_id": "6a73c639-3a1e-405d-a7e1-bcfc1b673cb3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6fd9cc2008a1aa8f6af688c810f5bcb4adddb70f7e9bb78027a84d62cea2aa2c",
+      "kind": "own-words",
+      "url": "https://bluebird-magnolia-dbxm.squarespace.com/#:~:text=No%20corporate%20checks%2C%20please.%20Political%20donations%20are",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "No corporate checks, please. Political donations are not tax exempt.",
+      "note": "Own words about campaign money (step 57). The page opens: \"Melissa Daub 0 Skip to Content About Donate Open Menu Close Menu Open Menu Close Menu Donate About About Donate Melissa Daub for Wayne County Commissioner Serving my hometown on the Wayne County Commi\". Just before these words: \"comprised of Canton Township, the City of Plymouth, and voting precincts 3, 4, & 5 in Plymouth Township Campaign contributions made by check should be made payable to “Friends of Melissa Daub” and mailed to PO Box 871104, Canton MI 48187.\". Just after: \"Donate Paid for by Friends of Melissa Daub PO Box 871104, Canton MI 48187 melissa@melissadaub.com Follow Facebook Instagram\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 57",
+        "fetched_at": "2027-01-01T11:17:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
