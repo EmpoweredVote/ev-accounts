@@ -4,10 +4,11 @@
 #
 # 🔴 Only with the person present, and only for pages they said yes to in this session. One page at a time.
 # 🔴 Exit 3 = a human check or a block page: stop there. The person answers it or the page stays closed.
-# Only a tab that was not open before is saved and closed, so the person's own tabs on the same site are safe. That
-# check was added when the script came into the repo (2027-01-01) and has not run in a browser yet: watch the first use.
+# Only a tab that was not open before is saved and closed, so the person's own tabs on the same site are safe (first used
+# in a browser on 2027-01-01: page saved). Under bash it opened nothing and still ended with 0, so it now refuses.
 # Exit 1 = usage, 2 = no matching tab or nothing saved. WAIT=<seconds> gives a slow page longer (default 7).
 # The file goes to the store after: npm run page -- save --manifest <tsv> (how: "opened with <person> present").
+[ -n "${ZSH_VERSION:-}" ] || { echo "run this with zsh, not bash: nothing opened"; exit 1; }
 set -u
 [ $# -eq 2 ] && [ -d "$1" ] || { echo "usage: $0 <out dir> <url>"; exit 1; }
 B=${1:A}; u=$2
