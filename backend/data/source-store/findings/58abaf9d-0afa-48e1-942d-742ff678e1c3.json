@@ -1119,6 +1119,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5b85c7d4eb8b580021e4347e6dda2462faf357a73c9e1d98d1ca72cd89e24318",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59920",
+      "date": "2021-02-26",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-221-2021",
+      "act": "nay",
+      "motion": "Passage: Senate Vote #90",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA Senate, Passage: Senate Vote #90, 2021-02-26: nay (tally 30–21).",
+      "subjects": [
+        "to let the governor, the lieutenant governor, party nominees for those offices and party caucuses in the legislature run leadership committe"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -294,6 +294,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "957ccda7d464f730984871a865e1440c3f3d59fecb805b0bf8fb180c81259669",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72212",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-963-2025",
+      "act": "yea",
+      "motion": "House House Vote #633 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA House, House House Vote #633 - 2025-2026 Regular Session, 2026-03-04: yea (tally 140–24).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

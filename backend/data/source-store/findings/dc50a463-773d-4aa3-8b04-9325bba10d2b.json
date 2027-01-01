@@ -1897,6 +1897,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9a1ee9c0adf5e299b07df26dd3050b0fe422bd775dfeab64a4401bafa70268ac",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2010&GA=112",
+      "date": "2022-02-14",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2010-2021",
+      "act": "yea",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR    PASSAGE ON THIRD CONSIDERATION  2/14/2022  Passed (1)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR    PASSAGE ON THIRD CONSIDERATION  2/14/2022  Passed (1), 2022-02-14: yea (tally 76–16).",
+      "subjects": [
+        "to let people who run for judge ask for and accept campaign gifts themselves"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

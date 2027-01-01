@@ -1635,6 +1635,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5cd72b6874098bbb09a7665cda44efbf40deac04b44519401e7447337b0c67bc",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4234",
+      "date": "2023-11-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4234-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading: Passed Roll Call # 733",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 733, 2023-11-09: yea (tally 20–16).",
+      "subjects": [
+        "to let workers give to a political fund of their union or employer straight from their pay, including public workers"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

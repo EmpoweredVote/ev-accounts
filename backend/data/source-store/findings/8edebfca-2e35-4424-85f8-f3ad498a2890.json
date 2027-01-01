@@ -860,6 +860,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b7740981f62eea488a4a9e0094b77ec1c142753d90b507fc4f12d702b1b1cd2a",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83527",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCR-2001-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2026-02-09: yea (tally 32–27).",
+      "subjects": [
+        "that would ask voters to put new election rules in the state constitution: only citizens may vote, voters must show ID, and foreign national"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

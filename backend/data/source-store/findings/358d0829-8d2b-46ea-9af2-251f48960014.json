@@ -1102,6 +1102,28 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "661c92fd388f8158aa797b6de30417dde8c2d5b894f2a5eb80e8fee00001370a",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/1116",
+      "date": "2024-04-26",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-1116-2024",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed SB 1116 (2024) as governor on 2024-04-26: Campaign Finance",
+      "subjects": [
+        "to end public money for candidates for statewide office who agree to spending limits, if voters approve"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -731,6 +731,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e29f890c9c30900bf6ab067b9faaec73777832d7214d81c2a46e4386e6dbd8a8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2716",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2716-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 2716 (2019): Relating to campaign finance.",
+      "subjects": [
+        "to make election ads say who paid for them and name the largest donors"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

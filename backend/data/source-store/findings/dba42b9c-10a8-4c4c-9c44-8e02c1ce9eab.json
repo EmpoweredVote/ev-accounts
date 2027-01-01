@@ -1470,6 +1470,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e23a7a13707dfe259ed7ba14920377d50210c726fb8b686084438a84d4a82840",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb112",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-112-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 112 (2023): Enact the Ohio Anti-Corruption Act",
+      "subjects": [
+        "to widen the ban on foreign money in elections, for example to companies with some foreign owners, and to change which groups must follow th"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

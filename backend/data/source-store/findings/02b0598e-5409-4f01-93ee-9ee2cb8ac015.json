@@ -797,6 +797,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "eacf45f58c910b0f95211e9f184f09399d0afa6c1d0ce15fa93a15644f0f6674",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb520",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-520-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 520 (2025): Expressly prohibiting a foreign national from making a contribution to a referendum committee.",
+      "subjects": [
+        "to ban foreign money in campaigns on referendums"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -937,6 +937,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3060ae8d1afef6053136e1966d4e78729ea5d87eaa1d403395bd10b8a6f7b796",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB18",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-18-S2-2025",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2025-09-04: yea (tally 18–8).",
+      "subjects": [
+        "to limit the political gifts that lawmakers may take from one person while they stay away from the legislature to block its work, and to kee"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

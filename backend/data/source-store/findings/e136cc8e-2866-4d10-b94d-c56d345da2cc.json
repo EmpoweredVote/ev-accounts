@@ -1037,6 +1037,31 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c3f48e44e5a7f07fb821611cc6d6f2224cdc49247fb5bbc1890d7eb98587ddbb",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4234",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4234-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 457",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 457, 2023-11-01: yea (tally 56–54).",
+      "subjects": [
+        "to let workers give to a political fund of their union or employer straight from their pay, including public workers"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

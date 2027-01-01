@@ -2054,6 +2054,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bad3dc3bf2dc1305750f9a1b0098ebc598c59a4c80f53024c8f290c2835360d7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H958",
+      "date": "2026-08-04",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-958-2025",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "NC House, M11 Concur, 2026-08-04: yea (tally 62–47).",
+      "subjects": [
+        "to change many election rules; one part raises the amounts at which campaign money must be reported"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

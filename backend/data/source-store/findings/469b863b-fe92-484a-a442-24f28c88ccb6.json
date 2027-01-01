@@ -956,6 +956,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9437c93a8f521f8548c64f80c35f37a2d44673b3adb06a4ae18db4e412940cd1",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb899",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-899-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of SB 899 (2026): Expressly prohibiting a foreign national from making a contribution to a referendum committee.",
+      "subjects": [
+        "to ban foreign money in campaigns on referendums"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

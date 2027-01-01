@@ -1700,6 +1700,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1a75e2b1054f89cc2b5534b7a623d09deea2b3f795d7cac4011fcacfdcd29213",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2016/bills/senate/367/details",
+      "date": "2016-02-03",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-367-2016",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2016-02-03: nay (tally 30–18).",
+      "subjects": [
+        "to bar companies that seek or hold local government contracts, and their owners and executives, from giving to the local officials who appro"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

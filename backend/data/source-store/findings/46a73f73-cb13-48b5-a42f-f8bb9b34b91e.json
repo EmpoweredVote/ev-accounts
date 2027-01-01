@@ -685,6 +685,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8b44d605e2b24000f94005e9e99a27c3361196fcc2034b0f31240eeb943fdc6c",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1251/",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1251-2024",
+      "act": "yea",
+      "motion": "Senate Read third time in full –",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ID Senate, Senate Read third time in full –, 2024-02-06: yea (tally 30–4).",
+      "subjects": [
+        "to stop counting groups registered with the Federal Election Commission as political committees under state law"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -896,6 +896,31 @@
         "fetched_at": "2026-12-31T17:17:53Z",
         "method": "api"
       }
+    },
+    {
+      "id": "27a781d973d788beb416e848a0b0158a89570080756bb0aeba05ffe6c5eb471c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/79th2017/Reports/history.cfm?ID=458",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-4-2017",
+      "act": "yea",
+      "motion": "Senate Final Passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "NV Senate, Senate Final Passage, 2017-04-25: yea (tally 12–9).",
+      "subjects": [
+        "that asks Congress for a constitutional amendment to undo court decisions on election spending by companies and to allow rules on that spend"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

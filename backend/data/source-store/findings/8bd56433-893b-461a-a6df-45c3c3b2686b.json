@@ -787,6 +787,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd4e728fd9a80db8aa00b7ea1aad9ad18490b84787252737ec4d096d5664d116",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb45.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-45-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 45 (2025): AN ACT relating to campaign finance.",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

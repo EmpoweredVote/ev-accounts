@@ -1135,6 +1135,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ac378c3ddca30faecad3b2e762813eab45f38fdb8bf70dca42c6ea30b627a5d2",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/1116",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-1116-2024",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "FL House, House Passage, Third Reading, 2024-03-06: yea (tally 83–29).",
+      "subjects": [
+        "to end public money for candidates for statewide office who agree to spending limits, if voters approve"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

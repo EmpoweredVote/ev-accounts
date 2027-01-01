@@ -816,6 +816,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b7517773d91db50d929fb7340eb91c9f3bbc346b137a6df293826a00900085dc",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S306",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-SB-306-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S 306 (2023): Fix Our Democracy",
+      "subjects": [
+        "to change many election and ethics rules, such as how districts are drawn; some parts make groups name who first gave large gifts and give p"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

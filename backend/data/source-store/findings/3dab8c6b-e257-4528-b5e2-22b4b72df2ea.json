@@ -501,6 +501,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f853ac5a3690cb018ae995a7bdcc0a2c2dc6d6460cecd44bff4ff1b8048bfea6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72392",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-423-2025",
+      "act": "nay",
+      "motion": "Senate Senate Vote #650 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #650 - 2025-2026 Regular Session, 2026-03-06: nay (tally 33–21).",
+      "subjects": [
+        "to limit the share of a candidate's money that may come from people and companies outside Georgia to half"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
