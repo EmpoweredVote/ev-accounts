@@ -1,6 +1,47 @@
 {
   "politician_id": "4bc8f962-a24a-4c40-aa5a-59d86db21336",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3dcde1ee937458d42458d1f3f432e1b11634df90352a8d94b723d1c830e681bd",
+      "kind": "own-words",
+      "url": "https://www.help.senate.gov/download/jenner-testimonypdf",
+      "date": "2025-09-18",
+      "date_precision": "day",
+      "passage": "Implemented the largest expansion of Choice Scholarship eligibility in state history, providing open access for parents to make the best educational decisions for their child’s unique needs.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 53)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 53",
+        "fetched_at": "2027-01-01T14:55:39Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b97a69154de5f6c71ff1b8deeb680aeebfb2416619c26fd7537b500e9c63f6e7",
+      "kind": "own-words",
+      "url": "https://www.edchoice.org/indianas-school-choice-success-and-future-innovations/",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "passage": "We’re looking at doubling ESA funding, expanding CSAs, and making sure every child—whether they choose public, private, charter, or homeschool—has the best opportunities available,",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 53)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 53",
+        "fetched_at": "2027-01-01T14:55:39Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

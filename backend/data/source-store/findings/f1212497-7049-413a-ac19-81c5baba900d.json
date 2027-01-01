@@ -993,6 +993,48 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "61aa6078d4670cd167cea9109e78de574928e4ce6a71215dd168716d7cdfd4bc",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab819",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-819-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 819 (2022): Expressly prohibiting a foreign national from making a contribution to a referendum committee.",
+      "subjects": [
+        "to ban foreign money in campaigns on referendums"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55cdfabcb5971cfb70e22dff64233c1ab8983ec0e80eb300bd0adafb31fd7006",
+      "kind": "own-words",
+      "url": "https://francescahong.com/policy/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Montana and Hawaii are pioneering a model of corporate regulation that removes their permissions to spend on campaigns and candidates—the most exciting state campaign finance reform in years. Fran will get Wisconsin to follow their leads.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Policy — Francesca Hong for Governor Skip to content Home Policy Policies In-Depth Plans Control-Alt-Delete Firewall Labor Shift Tax the Rich Public Safety Keep Families Together Universal Childcare C\". Just before these words: \"ent of Veterans Affairs to adjust its healthcare aid program to make it easier to apply for and receive aid. VOTING & DEMOCRACY Fight back against Citizens United The Citizens United court case lets billionaires and huge corporations spend essentially unlimited money on candidates who benefit them.\". Just after: \"Design a future of fair maps After over a decade of a deeply gerrymandered Wisconsin—arguably the worst maps in the country—Governor Evers secured fairer maps in 2024. But there’s no guarantee that f\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

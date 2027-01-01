@@ -310,6 +310,51 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "179761163ae049425cbb5dbe98803749d5626cb91eda09fb2421e8a1d0de3b95",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2054/",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2054-2025",
+      "act": "nay",
+      "motion": "Conference Committee Report was adopted",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted, 2025-03-27: nay (tally 72–52).",
+      "subjects": [
+        "to at least double the limits on gifts to candidates, and to raise or end the limits on gifts to political party committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d6e2089e70d6deda30f90754cbc5cf4cfd03ea479a6a43b6e098c7d4c94b4a48",
+      "kind": "own-words",
+      "url": "https://www.thepitchkc.com/kansas-gop-activist-democrat-legislator-find-common-ground-in-opposition-to-campaign-finance-bills/",
+      "date": "2025-03-17",
+      "date_precision": "day",
+      "passage": "“Decent policy would be actually to raise the caps on those individual limits, but it forces legislators to also accept the party committee piece. I think it was very sneaky,” she said.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Kansas GOP activist, Democrat legislator find common ground in opposition to campaign finance bills support us Membership Food & Drink Culture News Best Of KC 2026 Calendar Advertise Extras Newsletter\". Just before these words: \"gislation should be split into individual bills, because an increase in the contribution limit to candidates could advance while removal of the cap on party donations could languish. Bundling the two was a method of compelling legislators to swallow the sweet and sour of political reform, she said.\". Just after: \"Democratic Rep. Alexis Simmons of Topeka, left, and former Kansas Republican Party executive director Kris Van Meteren of Leavenworth County, bottom, took part in the Kansas Reflector podcast to disc\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

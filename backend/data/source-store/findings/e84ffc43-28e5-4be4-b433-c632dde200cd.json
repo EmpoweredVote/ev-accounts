@@ -1603,6 +1603,51 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "184f29e9d7d299adbc3c21c1743771aded41bc897be783c5c5b542a783750003",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0001-0099/HB0016PS.pdf",
+      "date": "2023-02-08",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-16-2023",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2023-02-08: nay (tally 111–3).",
+      "subjects": [
+        "to make election commissioner an office without party labels; one part stops political parties from giving money to people who run for it"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e4c17987a4025318c2116e69dae089e22e4b95277b765646751a0a813577511",
+      "kind": "own-words",
+      "url": "https://www.jacksonfreepress.com/news/2012/oct/02/miss-court-candidates-spar-pac-donations/",
+      "date": "2012-10-02",
+      "date_precision": "day",
+      "passage": "\"With no disrespect, there's a lot of PAC money been going around,\" Banks said. \"And it's not for Earle Banks.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Miss. Court Candidates Spar on PAC Donations | Jackson Free Press | Jackson, MS JFP Be a JFP VIP Best of Jackson JFPDaily Advertise Contact Awards Sign in Jackson Free Press Jump to content News Home\". Just before these words: \"ry 2014. They spoke Monday at a forum hosted by Mississippi State University's Stennis Institute of Government and the Capitol press corps. \"Now, I can't get any money from PACs, 'cause I think he's got it all,\" Banks said with a smile as Waller stood nearby at the Capital Club in downtown Jackson.\". Just after: \"And that's fine. Because Earle Banks is going to be the candidate for the people of Mississippi ... blue-collar workers, to everybody whether you're in the ivory tower or whether you're the man on th\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

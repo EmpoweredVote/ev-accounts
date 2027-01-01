@@ -593,6 +593,51 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1516dd53e1af4ecfb63724a785937b8c7944b0fdfa32056d3bb557bc784dc43e",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1467/details",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1467-2025",
+      "act": "yea",
+      "motion": "House - Third reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "IN House, House - Third reading, 2025-02-18: yea (tally 92–4).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c3edf502a92ca5e2f79f7ebebec1ae1f40cc546812436633ae1140139ede868",
+      "kind": "own-words",
+      "url": "https://reflector.uindy.edu/2026/10/05/gore26/",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "We have to get money out of politics as much as we can under Citizens United, and there are ways to do that, we just have a long road to go.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Indiana House District 89 – Mitch Gore – The Reflector January 1, 2027 Facebook Twitter Instagram LinkedIn Email Primary Menu News Vote 2026 State Nation Sports Basketball Baseball Cheerleading Cross\". Just before these words: \"have no impetus to actually investigate corruption in the executive branch. Of course, now their reports are going to be less accessible through the Access to Public Records Act. Our public access counselor, similarly, is slowing down their work and not releasing it to the public as they should be.\". Just after: \"We have a lot of politicians who are living a life of luxury on the taxpayer dime, from quarter million dollar IndyCar suites to luxury SUVs and helicopter rides, and that really pisses me off. So, j\". Terms: Citizens United is the Supreme Court ruling of 2010 that lets companies and unions spend without limit on elections.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1379,6 +1379,51 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3dccf121df310757be62eeed86c137f1078a44f6613b571cbde66a79154edcb6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1",
+      "date": "2019-03-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2019",
+      "act": "nay",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On passage, 2019-03-08: nay (tally 234-193).",
+      "subjects": [
+        "to change many rules on voting, campaign money and ethics; one part would give House candidates who join a voluntary program six dollars for"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ac17c27679e7448cfb179a5976aa3999439cc0e5040becc680e015d05bf2a55",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-hr-1-opening-statement",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "H.R. 1 could require all donations to congressional candidates be disclosed, from 1 dollar to 2700.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Collins H.R. 1 opening statement | House Judiciary Committee Republicans Skip to main content The Committee The Chairman Membership Committee Rules and Documents Subcommittees Schedule Hearings Markup\". Just before these words: \"—even if you’re morally opposed to those priorities. Not only is this system cloaked in darkness, it’s abusive. There’s no transparency here. No room for freedom of conscience. No room for debate. Just compulsion cloaked in secrecy. If Democrats wanted to work on true campaign finance transparency,\". Just after: \"It’s simple: you donate, you disclose. One 2018 Congressional candidate, for example, raised $100,000 in anonymous donations. The only listed donor was Act Blue. That tells voters nothing about who i\". H.R. 1 of 2019 is the bill of the vote cited beside these words.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
