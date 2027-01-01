@@ -804,6 +804,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
   scripts/stage5/check-survey-passages.ts --topic <key> --pages <saved page folders>`. It refuses campaign-site text that
   Ballotpedia only reprints. The gate does not see "fits no rung" rows, so nothing else checks those.
+- **A survey page can show its answers as images and its comments as pop-ups.** Our plain text loses both. Before you file such a
+  page as "no answer", read the saved html: the alt text or file name of each answer image, and the attributes that hold comments.
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
@@ -1939,6 +1941,11 @@ cannot confirm (`below-threshold`), in this order:
   ending → the text of the whole "Campaign themes" section, from our saved page; `stance-gate.ts` header). It is a missing file, not a
   refusal: library books held a placement for it (2027-01-01). Give a second passage that says the person completed the
   survey in that year. A person still reviews a placement that rests only on a survey (ruling `stage5.candidate-connection`).
+  🔴 **Never call Ballotpedia words a reprint by eye.** The same paragraph can stand in the survey and, a little lower, in the reprinted campaign
+  site. Ask `surveyVerdict` (`check-survey-passages.ts`) for the exact passage. On healthcare a real 2025 survey answer was set aside as a
+  reprint in two steps (found 2027-01-01). Its older "candidate survey" ("participated in a survey created by Ballotpedia", 2017) is not a
+  Candidate Connection survey: the check says `not-survey`, with `survey-sections.json` too. Take it as a lead, and look for the person's
+  newest campaign site, its archive.org copy included. A copy that shows only a title is drawn by a script: open that one in Playwright.
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
   A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
   allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
@@ -2060,6 +2067,12 @@ cannot confirm (`below-threshold`), in this order:
      one race only. Before you write "did not answer", open the page of every other race the person ran in
      (`/race/<n>/election/<n>`), primaries too. On abortion (2026-12-27) one member of Congress had left three questionnaires
      empty and had answered the fourth, and that answer gave the placement.
+   - 🔴 **A page found by a name search belongs to a person only after its title was compared with the name.** Compare full name, state
+     and office. On school library books (2027-01-01) 2 of 4 guide pages and 5 of 5 news pages opened in a trial were not about the
+     person they were listed for, and 14 of 17 doubtful guide addresses were somebody else's. Two traps in a script: a title holds
+     `&#x27;` for an apostrophe (O'Brien looked like somebody else), and a surname alone matches anybody (one Hunter Smith page was
+     listed for five people). The reverse trap: a guide page for a whole race ("House District 24") names nobody in its title and is
+     still that person's questionnaire. Match it by race, or its people are filed as "nothing found" beside an unread page.
    - 🔴 **A guide page with an answer has sister pages for the other races. Look them up at once, against the roster.** The guide asked
      every candidate the same question. On 2020-election (2026-12-26) three guides had 12 sister pages with the answers of 8 more people:
      6 of them stood as "nothing found" and 2 as explained. Start from the guide's own index page or its address pattern, open the pages

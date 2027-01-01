@@ -1,6 +1,31 @@
 {
   "politician_id": "a31bed6d-e21b-4fa1-94a6-980c0621b6ab",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ebbde8c8c2e6a6b76d1e442b56a362f47d335c7c240db67b0385b802c09610dc",
+      "kind": "own-words",
+      "url": "https://www.houstonpress.com/news/change-is-likely-coming-to-texas-public-school-curriculum/",
+      "date": "2026-11-16",
+      "date_precision": "day",
+      "passage": "“[New Lt. Gov.] Vikki Goodwin is going to be wrangling cats trying to get the Senate to agree on vouchers,” Palmer added.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 56)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 56",
+        "fetched_at": "2027-01-01T19:02:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/400401b44d185da496cf023447628a71cfc7b998b0123304dc08342606a30e38",
+          "sha256": "400401b44d185da496cf023447628a71cfc7b998b0123304dc08342606a30e38"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

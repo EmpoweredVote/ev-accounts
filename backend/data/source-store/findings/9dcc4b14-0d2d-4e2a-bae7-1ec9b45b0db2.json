@@ -1,6 +1,31 @@
 {
   "politician_id": "9dcc4b14-0d2d-4e2a-bae7-1ec9b45b0db2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "541c70349facc636d2c7d0c29229dcc228a6a179903ab882c5c925fa54396fdd",
+      "kind": "own-words",
+      "url": "https://www.standard.net/news/2024/oct/16/utah-state-board-of-education-and-ogden-school-board-candidates-appear-in-back-to-back-forums",
+      "date": "2024-10-16",
+      "date_precision": "day",
+      "passage": "“The parent is a child’s first teacher and is responsible for the education of their children,” he said. “We want to make sure that if they’re responsible for the education of their children that we empower them to be able to educate them the way they see fit. I do support the Utah Fits All Scholarship because of that.”",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 56)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 56",
+        "fetched_at": "2027-01-01T19:02:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e73cc0239c82649db422e1161ebc03711415c2483812d21c1d40d748a5232d6a",
+          "sha256": "e73cc0239c82649db422e1161ebc03711415c2483812d21c1d40d748a5232d6a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

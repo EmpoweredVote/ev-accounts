@@ -1,6 +1,31 @@
 {
   "politician_id": "8ed7bfd2-73f4-412d-a002-47140b0780fb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a7e0fc82a2e6160f51e4049f935cca4937815e80cb4aa9144398187bc5580a6b",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/emily-jones-op-ed-school-choice-creates-real-options-for-alabama-families/",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "passage": "Alabama conservatives recognize that competition and choice improve outcomes, that centralized systems are resistant to change, and that parents are not obstacles to their children’s education. When a parent evaluates all options and chooses the one that fits his or her child’s needs, that is parental rights at its core. Critics of school choice are always quick to point out the “dismantling” of public education that comes with newer educational models. Often lost in this outcry is the fact that thousands of Alabama students feel trapped in a system that may not serve them best.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 56)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 56",
+        "fetched_at": "2027-01-01T19:02:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/aebd22dfcbab88030711c41b1634142116531e5b24bb7f062c2a5f18741af13d",
+          "sha256": "aebd22dfcbab88030711c41b1634142116531e5b24bb7f062c2a5f18741af13d"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
