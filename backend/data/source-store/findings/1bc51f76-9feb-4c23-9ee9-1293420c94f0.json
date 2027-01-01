@@ -404,6 +404,31 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c6c0f77a19f55bd464741657b4e0962edf50dd38354bcb71887c870ee30787c8",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5197",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5197-2025",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call #32",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call #32, 2026-02-05: yea (tally 97–6).",
+      "subjects": [
+        "to ban people, companies and governments of other countries from giving to or spending on campaigns about ballot questions, and to make the "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T20:05:09Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

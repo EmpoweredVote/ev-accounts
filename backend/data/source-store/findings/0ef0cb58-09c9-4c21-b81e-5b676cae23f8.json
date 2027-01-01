@@ -341,6 +341,28 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e700b41852339a775572e0dbd5efb8060b01c85383578b39c8084097a99ddcab",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb741",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-741-2023",
+      "act": "signed",
+      "motion": "signed the bill as governor",
+      "note": "Signed SB 741 (2023) as governor on 2024-03-14: Relating to: recommendations from the Ethics Commission regarding campaign finance, lobbying, open records, and closed sessions. (FE)",
+      "subjects": [
+        "to change many rules on campaign committees and their reports, lobbying and open records"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T20:05:09Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

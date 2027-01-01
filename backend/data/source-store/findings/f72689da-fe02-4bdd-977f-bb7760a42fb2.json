@@ -691,6 +691,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4dbf779837e39a914b2e4e3625aae04508838407bab71fae6913a68652d2a245",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0129.html",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-129-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 129 (2019): H.B. 129 Campaign Amendments The official bill page names Sen. Deidre M. Henderson as the Floor Sponsor; the bill itself prints: \"Senate Sponsor: Deidre M. Henderson\". Henderson was a state senator at the time.",
+      "subjects": [
+        "to let candidates and officeholders use campaign money to pay for childcare while they campaign or do the work of their office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T20:05:09Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
