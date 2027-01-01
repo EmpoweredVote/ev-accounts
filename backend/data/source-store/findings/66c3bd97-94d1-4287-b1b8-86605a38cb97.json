@@ -594,6 +594,52 @@
         "fetched_at": "2027-01-01T14:55:39Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5e17b06e84a0753909d228c55551946ff1ede404a5982c87f997ce881228eef5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1098",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-1098-2025",
+      "act": "signed",
+      "motion": "Governor signed.",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: signed by the governor on 2025-06-17 (Chapter 345, 2025 Laws).",
+      "subjects": [
+        "school library materials and discrimination"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the bill's own history in the legislature data on disk (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bab2a9c2c1951bc84f534ab5b2d123ec84580d5df251f68ceb376de4dd98f4d6",
+      "kind": "own-words",
+      "url": "https://www.tinafororegon.com/news/governor-kotek-reaffirms-commitment-to-defending-lgbtq-oregonians/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Signed a law banning book bans that target materials based on an author or subject’s protected class, including sexual orientation and gender identity.",
+      "note": "Own campaign site, press release, in a list of things done as governor. About Senate Bill 1098 of 2025.",
+      "subjects": [
+        "book bans",
+        "a state law on school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "page saved for another topic (shared page store); read by education-library-books step 32",
+        "fetched_at": "2026-12-30T12:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

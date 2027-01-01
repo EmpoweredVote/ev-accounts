@@ -2561,6 +2561,53 @@
         "fetched_at": "2026-12-30T22:39:37Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c66382834b5210ad69127817dbb064cf340d7750429adb37d958e044b868f110",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-21, sponsor list on file",
+      "note": "co sponsor of CO-SB-63-2025 (introduced 2025-01-21, sponsor list on file): SB 63 (2025 Colorado Regular Session): Library Resource Decision Standards for Public Schools.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6cad57a60550d0ba58d33700c18241204f95a83dd1e7692c4a94109176f9598a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025-04-14",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "yea",
+      "motion": "Third Reading Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CO House, Third Reading Bill, 2025-04-14: yea (tally 42–22); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
