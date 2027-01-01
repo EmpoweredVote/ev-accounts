@@ -1,6 +1,76 @@
 {
   "politician_id": "8be2ca98-55d7-47fd-b10d-ec4810d36ffa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "17cbff608596d4cf32752b9fdf51984c86d280b7cdcb71eb9e7a280aa7b2fa6d",
+      "kind": "record",
+      "url": "https://sandyutah.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=4256",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "the Council directed staff to return with a draft ordinance establishing campaign contribution limits at $2,500 per election",
+      "act": "nay",
+      "motion": "Sandy Ordinance No. 21-02: limit on campaign gifts, $2,500 per election",
+      "local_record": true,
+      "note": "The city's description of Ordinance 21-02. The text of the ordinance itself stands on a site that is closed to our tools and was not read.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c3d8d0f3ba115e27fc633ccb7ef6eecc12b5ba7af077f21975ae1ffa5f5d14e",
+      "kind": "record",
+      "url": "https://sandyutah.legistar.com/HistoryDetail.aspx?ID=21510668&GUID=B0E87CF5-4616-450F-B43A-6DC441C50900",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "an ordinance amending Title 2, \"elections\" of the revised ordinances of Sandy city by adding new provisions regarding campaign contribution limits",
+      "act": "nay",
+      "motion": "Sandy Ordinance No. 21-02: limit on campaign gifts, $2,500 per election",
+      "local_record": true,
+      "note": "What the ordinance would change, as the minutes print it.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0bab7d00bac241fab4f9c1e4fbb06ae6e168b4df90bcba40b70b25ff3d511624",
+      "kind": "record",
+      "url": "https://sandyutah.legistar.com/HistoryDetail.aspx?ID=21510668&GUID=B0E87CF5-4616-450F-B43A-6DC441C50900",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "Marci Houseman No",
+      "act": "nay",
+      "motion": "Sandy Ordinance No. 21-02: limit on campaign gifts, $2,500 per election",
+      "local_record": true,
+      "note": "Sandy City Council, 2021-01-26: its own item with a named vote; the motion failed, 3 yes and 4 no.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "31f3dd6d-93e6-59f1-a9d6-ca96e78dfbf2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "998ed89f7642cb9eadaa111203b80ede353d7bda5b12927e7858c48477cb20fd",
+      "kind": "own-words",
+      "url": "https://voteminja.com/#:~:text=We%20did%20not%20accept%20any%20corporate%20and",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We did not accept any corporate and corporate PAC money.",
+      "note": "Own words about campaign money (step 64). A corporate PAC is a political committee of a company. Just before these words: \"DIY Stickers Gallery Contact Talk to Minja Donate Our Time Is Now, Movement Continues I am incredibly proud of this campaign, our volunteers and supporters, and most of all, the people of District F.\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",

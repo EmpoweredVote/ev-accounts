@@ -1,6 +1,27 @@
 {
   "politician_id": "853704d6-ae93-513e-ba9f-0f53f3d3d695",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7f319de46ba2ef035fb5de66ef0d2b8b4bb99a2523640e7c48d985326ce8dcde",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/mullin-canepa-square-off-in-democratic-battle-for-jackie-speiers-house-seat",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "We've got to get dark money out of politics, we've got to make sure we get this money out of politics. I'm proud that the money I've raised – we've not taken any, any, corporate PAC dollars.",
+      "note": "Own words about campaign money (step 64). An interview with both candidates in the 2022 race for the U.S. House seat that Jackie Speier left. Just before these words, Canepa asks the opponent to give back money from a super PAC. Super PACs are groups that may take and spend any amount but may not give to a candidate. A corporate PAC is a political committee of a company. Just before these words: \"nce that money - to the tune of $100,000 to date, in addition, this different PAC funded by the same organization hit me for $20,000. So, I think we always need to realize who's funding these people.\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",

@@ -1,6 +1,27 @@
 {
   "politician_id": "ff8c0785-30fa-584b-b218-3e12dd373bf9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c65ef0c23279526fc61eaf2fff34b2a1ee2e55e6262fa648da91657ec28a06ad",
+      "kind": "own-words",
+      "url": "https://www.jessfornc.com/platform",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "NO CORPORATE PACS",
+      "note": "Own words about campaign money (step 64). Printed at the foot of the campaign's own platform page, next to the address for gifts. Corporate PACs are the political committees of companies. Just before these words: \"redatory nature of today's data centers. I will not allow our people to be poisoned for industry profits. Our district welcomes innovation, we also have a rigorous standard for companies to abide by.\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",

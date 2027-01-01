@@ -1,6 +1,30 @@
 {
   "politician_id": "d3ef363d-8da0-5dcc-9478-7df683224241",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fdd451b0998890a846fae0a8d63e98bb91bb319af5305930b6bb5059446d6ca0",
+      "kind": "record",
+      "url": "https://missionlocal.org/2026/10/san-francisco-theo-ellington-district-10-forum-flock-billionaires/",
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "passage": "Ellington and other candidates at a Bayview forum were asked whether they would limit billionaire funding of PACs in local elections. Ellington held up a green sign to indicate a yes.",
+      "act": "other",
+      "motion": "Answer by a sign at a candidates' forum, 2026-09-30",
+      "local_record": true,
+      "note": "A reporter's account of what Ellington did at the forum for candidates for San Francisco supervisor, District 10. The report says that Ellington was backed by a PAC that had received $500,000 from one donor.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 64",
+        "fetched_at": "2027-01-01T19:33:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
