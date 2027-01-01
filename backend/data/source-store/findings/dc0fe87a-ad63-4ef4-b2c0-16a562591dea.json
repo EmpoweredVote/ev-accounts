@@ -1,6 +1,31 @@
 {
   "politician_id": "dc0fe87a-ad63-4ef4-b2c0-16a562591dea",
-  "findings": [],
+  "findings": [
+    {
+      "id": "da3344a099a95e539bf4bf052540b302f967968bc677f24f98614f5dd7b3e6f5",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/show/ask-the-mayor/2025-07-09/ask-the-mayor-terre-hautes-sakbun-on-transit-upgrades-senior-housing-school-merger",
+      "date": "2025-07",
+      "date_precision": "month",
+      "passage": "voucher spending has gone through the roof the last 10 years, and it makes you say, hey, why are public dollars not being used to support public schools? I am not at all against school choice. I do think a parent should choose where to send their child, and I'm very supportive of that parental decision.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/df92e20104b0f170aaf1fffe8bae5795e935f798d1f1459f81d1ed10cd742fdb",
+          "sha256": "df92e20104b0f170aaf1fffe8bae5795e935f798d1f1459f81d1ed10cd742fdb"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

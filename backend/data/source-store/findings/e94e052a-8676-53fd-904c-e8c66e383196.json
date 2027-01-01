@@ -42,7 +42,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ca9399c16826685f11f8183e54599319da53ee815db00a64eb5deb9c197d600a",
+          "sha256": "ca9399c16826685f11f8183e54599319da53ee815db00a64eb5deb9c197d600a"
+        }
+      }
+    },
+    {
+      "id": "15efefdfcc6427291a22dc55eae43236d5e20d344350b7fe4e8dc4a7f592eda5",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/InTheNews/NewsRelease/?id=146382",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I respect and understand the governor’s decision,” said Warren. “At the same time, I am concerned about the oversight of these funds. “When I take office in January, one of my top priorities will be fairly funding public schools. While I respect the governor’s decision yesterday, that priority to ensure all children have access to a quality public education will not change. “I pledge to work with my colleagues to ensure that every dollar contributed to the FSTC program is used to support the educational needs of all children across the Commonwealth. And that the tax credits go to schools that help provide education to at-risk students who need it the most.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/151d1d9b6295fb4d049349ae9d4abed1bc28adb5d4372e0114e6a8ee26f0335d",
+          "sha256": "151d1d9b6295fb4d049349ae9d4abed1bc28adb5d4372e0114e6a8ee26f0335d"
+        }
       }
     }
   ],

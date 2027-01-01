@@ -121,7 +121,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 24, page opened with Chris Andrews",
         "fetched_at": "2026-12-28T18:35:00.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e",
+          "sha256": "fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e"
+        }
       }
     },
     {
@@ -141,7 +145,61 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:09:39.734Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0",
+          "sha256": "8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0"
+        }
+      }
+    },
+    {
+      "id": "ed6cb42dd0ca945fab203f5ff15f8f5e6c5906d5a41af2b7fce611e533653355",
+      "kind": "own-words",
+      "url": "https://drummondok.com/education/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Streamline the administration of school choice tax credits and scholarships to safeguard taxpayer dollars, eliminate waste, and consolidate duplicative or inefficient programs",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c947e6af2cdfb474c5b5707ecc47e51dcff0937f8917e5988e921b3d94e10cd2",
+          "sha256": "c947e6af2cdfb474c5b5707ecc47e51dcff0937f8917e5988e921b3d94e10cd2"
+        }
+      }
+    },
+    {
+      "id": "f7dab3e02f8da0ef826a412652417ca754c2cd1a4eefefaefdd777a571e31311",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-680/438723/20261228131303476_Crosspoint%20States%20Amicus.pdf",
+      "date": "2026-12-28",
+      "date_precision": "day",
+      "passage": "including religious schools in such programs serves students and families, religious and nonreligious alike",
+      "act": "signed",
+      "motion": "Brief of 16 states in Crosspoint Church v. Makin, No. 26-680",
+      "note": "Signed: brief of 16 states at the U.S. Supreme Court in Crosspoint Church v. Makin, No. 26-680, 2026-12-28.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38",
+          "sha256": "82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38"
+        }
       }
     }
   ],

@@ -1,6 +1,31 @@
 {
   "politician_id": "40fd6d44-21e9-4244-8806-a058f94596af",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c081dd6af6510141f2ee03e6bd4d5173ab6e34051d1e896c9a73f98e4521c7c",
+      "kind": "own-words",
+      "url": "https://www.ameliaforaz.com/amelias-priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "She will fight to fully fund public schools, raise teacher pay, and ensure ESA programs are transparent, accountable, and held to the same standards as public schools.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7fc2f11d60d1128fb7cd08399c3da67dd352f64c2fc7114d1053956f8d96a7da",
+          "sha256": "7fc2f11d60d1128fb7cd08399c3da67dd352f64c2fc7114d1053956f8d96a7da"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -361,7 +361,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/2ce5472fb3cea89e18ec8367459cb3b6e697ae94178b3ac058e4061d80160658",
+          "sha256": "2ce5472fb3cea89e18ec8367459cb3b6e697ae94178b3ac058e4061d80160658"
+        }
+      }
+    },
+    {
+      "id": "95c95d4cd4adbe6e797d07e28472f08347537bfb0c8cf59a23c1b1dc252914ec",
+      "kind": "own-words",
+      "url": "https://1819news.com/news/item/openly-opposes-school-choice-and-parental-rights-wahl-bashes-jones-strong-opposition-to-choose-act",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "passage": "The reason school choice is a good policy is not because it moves money around or whatever,\" stated Wahl. \"It creates competition in education. Where there's competition, there's better service for everyone. Number two, this is the most important thing, it actually gives parents a little bit of power when it comes to where their money is being spent on their children's education, and I think returning control and power back to parents is always a good thing, and I'm always going to support it.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6e1040aa20c392557b2df838f0837590e286078e35f419ea427a903fc9578dee",
+          "sha256": "6e1040aa20c392557b2df838f0837590e286078e35f419ea427a903fc9578dee"
+        }
       }
     }
   ],

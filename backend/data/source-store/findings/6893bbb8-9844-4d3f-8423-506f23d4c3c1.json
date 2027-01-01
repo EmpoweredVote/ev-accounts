@@ -18,7 +18,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:27:38Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0865fc14d5339d89cb52bc3fd5ac1e1291034b8c46d6fe88c13023d6305e6c23",
+          "sha256": "0865fc14d5339d89cb52bc3fd5ac1e1291034b8c46d6fe88c13023d6305e6c23"
+        }
+      }
+    },
+    {
+      "id": "1c0e91a4f9678242bca45fa3ff6e201159aeb720bef3f8b7e9377196a05056d3",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/janet-stevens/serving/nh-exec-council-2024-2026",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Stevens answered \"Yes\" to the question, \"Do you support additional school choice options?\" She added, \"During my 2020 campaign for the Executive Council, the importance of school choice options was a recurring theme among families across the district, especially amid the school closures and the shift to hybrid learning due to the COVID pandemic.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8edb485b71d5fb932574da8d661e41586a33d01da447f0f6a1189371f5b7316f",
+          "sha256": "8edb485b71d5fb932574da8d661e41586a33d01da447f0f6a1189371f5b7316f"
+        }
       }
     }
   ],

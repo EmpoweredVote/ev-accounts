@@ -106,7 +106,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5e9a5f8b1760c7af46c6d578f3b3405bcb81c46d2efdd1586cc9d6b4d442c861",
+          "sha256": "5e9a5f8b1760c7af46c6d578f3b3405bcb81c46d2efdd1586cc9d6b4d442c861"
+        }
+      }
+    },
+    {
+      "id": "147e7d80184fcbaf1ddc78afffe3b89e52e74b57f455c0c80be6c47622e04450",
+      "kind": "own-words",
+      "url": "https://siouxlandobserver.com/2024/01/11/school-voucher-program-backed-by-many-south-dakota-voters-poll/",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "A voucher system or other choice programs that provide tax incentives or other financial educational assistance to parents simply provide parents with the opportunity to make the best possible decision for their child’s education, he said. That is especially true for parents whose children are not succeeding or thriving in traditional public schools or those who want a religious component baked into the teaching, Haggar said. “Some parents have a child with unique needs and they don’t have the income to send their kids to the private schools that are around or to homeschool,” he said. “For some, they just need another option.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/915609649c126e8be0f15f8d42b37721026ea8c1f94598c03d760ea744784ad3",
+          "sha256": "915609649c126e8be0f15f8d42b37721026ea8c1f94598c03d760ea744784ad3"
+        }
       }
     }
   ],

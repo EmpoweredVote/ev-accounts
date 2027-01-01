@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 26, page opened with Chris Andrews",
         "fetched_at": "2026-12-29T01:30:00.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/3e8d5eb1aeb6c131bbf55c4a7128be8e0911ef1ac260ae37e8ba6d76c8ea00f1",
+          "sha256": "3e8d5eb1aeb6c131bbf55c4a7128be8e0911ef1ac260ae37e8ba6d76c8ea00f1"
+        }
       }
     },
     {
@@ -38,7 +42,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/98bf3321bb8ca46feb6181a976e4e1938b1b5164239b62129520ad6623c78599",
+          "sha256": "98bf3321bb8ca46feb6181a976e4e1938b1b5164239b62129520ad6623c78599"
+        }
+      }
+    },
+    {
+      "id": "9b8601150c66c616ee3d7081b7d57f92d87c3ac572551669d8b553f6869e78d6",
+      "kind": "own-words",
+      "url": "https://www.ksstradio.com/2024/05/ksst-asked-these-questions-to-district-12-boe-candidates-pam-littles-responses/",
+      "date": "2024-05-17",
+      "date_precision": "day",
+      "passage": "If proposed school vouchers legislation passes, how would it affect district 12? A lot of how it would affect District 12 depends on the language in the bill. I support parents having the decision to choose their child’s education opportunities. Some superintendents indicated it might not have that much financial affect as the students receiving the funds are already in private schools. What I don’t want to see are “pop up” private schools in the rural areas that are not accredited just for the purpose of getting voucher monies.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4b7d4430802d9df572944c69024e3f8396f98aa8bafa0949403870594f28fa99",
+          "sha256": "4b7d4430802d9df572944c69024e3f8396f98aa8bafa0949403870594f28fa99"
+        }
       }
     }
   ],

@@ -114,7 +114,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/da56cc5a88d56a6c07450d61496e73d87fc261601b32f50e46280fd35ccbb0b1",
+          "sha256": "da56cc5a88d56a6c07450d61496e73d87fc261601b32f50e46280fd35ccbb0b1"
+        }
+      }
+    },
+    {
+      "id": "19c5898f4c90ec4a689acba16b7e9c81b8b0b7a0fd1c8c12bc20f14886aef885",
+      "kind": "own-words",
+      "url": "https://reedforindiana.com/#:~:text=I%20will%20fight%20for%20teachers%20to%20have",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will fight for teachers to have the pay and the resources that they need, while empowering parents to make the best choice for their child’s education, whether that is public school, technical school, home school, private school, or charter school.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/109a15d9a6dee8c6df588b9a05088589356dc4bfc5d2f05a00b4d3fb2d009224",
+          "sha256": "109a15d9a6dee8c6df588b9a05088589356dc4bfc5d2f05a00b4d3fb2d009224"
+        }
       }
     }
   ],
