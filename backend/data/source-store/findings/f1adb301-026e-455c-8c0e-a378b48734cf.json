@@ -613,6 +613,56 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "62d4fc73c89e824c9c5d42f77b73c5b0c1297d51ced979a27c4531639419559e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb96",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-96-2025",
+      "act": "yea",
+      "motion": "conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH Senate, conference report agreed to, 2025-06-25: yea (tally 23–10).",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 41 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T22:00:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9b7e6e17d59a3a7c981fd724a195912cb5d9f141bd268ec8629fb552d4525f13",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb33",
+      "date": "2023-06-30",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-33-2023",
+      "act": "yea",
+      "motion": "conference report agreed to",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OH Senate, conference report agreed to, 2023-06-30: yea (tally 25–6).",
+      "subjects": [
+        "set the state budget for two years, which also covers private school scholarships"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 41 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T22:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

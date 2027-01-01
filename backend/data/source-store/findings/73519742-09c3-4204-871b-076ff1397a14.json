@@ -357,6 +357,31 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ec7e858dcdb2a7c3971700f18ca2db62c341627840b00047b91f8cec2400a32f",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/HB4161",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4161-2024",
+      "act": "nay",
+      "motion": "motion to withdraw from Education",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "OR House, motion to withdraw from Education, 2024-02-15: nay (tally 24–34).",
+      "subjects": [
+        "create accounts with public money for tuition and other costs of schooling elsewhere, for low-income families at first and later for familie"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 41 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-31T22:00:00Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
