@@ -606,7 +606,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9b2aa1514056448c929da8ddf03ee5f7f1a9c3d1f9c17b6b65aead7ec8a684c0",
+          "sha256": "9b2aa1514056448c929da8ddf03ee5f7f1a9c3d1f9c17b6b65aead7ec8a684c0"
+        }
       }
     },
     {
@@ -646,7 +650,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T15:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/49157238870c9c10bb69aaf6761dada94f8c6748feb8aee2ebfb86f9913f6aa5",
+          "sha256": "49157238870c9c10bb69aaf6761dada94f8c6748feb8aee2ebfb86f9913f6aa5"
+        }
+      }
+    },
+    {
+      "id": "d2a1139791a47cc899d94755f51c7ef69350c2c6ed7fe947665e86969c3db34e",
+      "kind": "own-words",
+      "url": "https://governor.arkansas.gov/news_post/wtas-statements-of-support-for-arkansas-learns/",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "Arkansas LEARNS will give teachers the pay raise they deserve, empower parents to choose what school is best for their children, unleash a new wave of workforce development and much more! Gov @SarahHuckabee is working hard to make education in Arkansas the best in the nation!",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0919b918c3e4711090c6cd88ddfe965020ce1cd8012ef1c3e536fb1759224e66",
+          "sha256": "0919b918c3e4711090c6cd88ddfe965020ce1cd8012ef1c3e536fb1759224e66"
+        }
       }
     }
   ],

@@ -66,7 +66,11 @@
       "provenance": {
         "fetched_by": "statewide search 2026-12-23",
         "fetched_at": "2026-12-23T13:48:20.039Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/66468e44cf3cb1f8dab13a9b48cbb5930ade76cf196f12697f7b91eb18f44e2e",
+          "sha256": "66468e44cf3cb1f8dab13a9b48cbb5930ade76cf196f12697f7b91eb18f44e2e"
+        }
       }
     },
     {
@@ -86,7 +90,11 @@
       "provenance": {
         "fetched_by": "statewide search 2026-12-23",
         "fetched_at": "2026-12-23T13:48:20.039Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/807f5db4729c68a9e3a22cf590acda7d19c0c12fc6dc6ada3a7969c2045a5208",
+          "sha256": "807f5db4729c68a9e3a22cf590acda7d19c0c12fc6dc6ada3a7969c2045a5208"
+        }
       }
     },
     {
@@ -424,7 +432,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fa6e0b500b9da99b1ca8a37b06507a12ed3fc2e1837013bd198cd6a8244ce6fb",
+          "sha256": "fa6e0b500b9da99b1ca8a37b06507a12ed3fc2e1837013bd198cd6a8244ce6fb"
+        }
       }
     },
     {
@@ -444,7 +456,59 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8549172775aecd6ed019e26dcf9147a0bed1982915f5db13b376158f3a086287",
+          "sha256": "8549172775aecd6ed019e26dcf9147a0bed1982915f5db13b376158f3a086287"
+        }
+      }
+    },
+    {
+      "id": "d2025479ad79679450cd8229110449a7187a8dd7322a3c87f51cb98eeaf4f2af",
+      "kind": "own-words",
+      "url": "https://insideinvestigator.org/gov-lamont-largely-supports-teachers-union-policies-according-to-questionnaire/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I also oppose vouchers and for-profit privatization of public school systems.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/72db9930df78183b50bbdd4b1baf3b94c85aac1acbcdc0a224dd40aca4159a6c",
+          "sha256": "72db9930df78183b50bbdd4b1baf3b94c85aac1acbcdc0a224dd40aca4159a6c"
+        }
+      }
+    },
+    {
+      "id": "1b3b149cad594be8371c60583537d930a08b3c8d4eb67b263f6a33358c4be7f1",
+      "kind": "own-words",
+      "url": "https://www.einpresswire.com/article/963434933/governor-lamont-announces-connecticut-to-participate-in-federal-scholarship-tax-credit-program-ensuring-connecticut-students-and-families-can-benefit",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "passage": "I have decided to opt into this tax credit program for two reasons: I am confident it will benefit Connecticut public school students, and opting out would benefit students in other states at their expense. My decision rested on whether this program would benefit low-income public school students rather than simply subsidizing private school tuition for families who can already afford it.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/0ebe315c310eaf7019bc918a5793d29d78c475d78cba26f2578a1e830059d2f5",
+          "sha256": "0ebe315c310eaf7019bc918a5793d29d78c475d78cba26f2578a1e830059d2f5"
+        }
       }
     }
   ],

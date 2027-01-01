@@ -1,6 +1,31 @@
 {
   "politician_id": "2a7df339-5e2a-42aa-8a60-33af1d08cfe8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5e9f0943534f21af0f6f71e1b614ca08886c75a18cec001abf716524ec951b49",
+      "kind": "own-words",
+      "url": "https://sandyherald.com/articles/longacre-martin-split-on-school-choice-in-sandy-board-race-mv60fa9d",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Longacre called herself \"a big proponent of school choice\" but also said she supports following the Utah Constitution and wants \"tax dollars to be used correctly and with accountability.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/61043fd7e5c7560c6d5f7cfcf6027b901c2f0f697e08c074d3bd0357e89c9a9f",
+          "sha256": "61043fd7e5c7560c6d5f7cfcf6027b901c2f0f697e08c074d3bd0357e89c9a9f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

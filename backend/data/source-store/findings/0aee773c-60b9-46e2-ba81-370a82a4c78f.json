@@ -60,7 +60,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T17:23:31.027Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b335b9174d51c3653d5a67b076385d9b04a8f06686f3b428940b043aefa688cf",
+          "sha256": "b335b9174d51c3653d5a67b076385d9b04a8f06686f3b428940b043aefa688cf"
+        }
       }
     },
     {
@@ -80,7 +84,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-23T17:23:31.027Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b335b9174d51c3653d5a67b076385d9b04a8f06686f3b428940b043aefa688cf",
+          "sha256": "b335b9174d51c3653d5a67b076385d9b04a8f06686f3b428940b043aefa688cf"
+        }
       }
     },
     {
@@ -220,7 +228,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b6ada3892887f18e96eb0a5b05c1e8d3843bd78db460e3168078baa1a794cb43",
+          "sha256": "b6ada3892887f18e96eb0a5b05c1e8d3843bd78db460e3168078baa1a794cb43"
+        }
+      }
+    },
+    {
+      "id": "880cbf64180f93efdfe1806bb3575296c0b381937aa8cf4abf8215432bde83c6",
+      "kind": "own-words",
+      "url": "https://kbbforcolorado.com/about/issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Neighborhood, charter, private, and home schools are all valid ways to educate children. Colorado should respect the rights of parents to make the choice that’s best for their own children, and our state constitution should uphold the right to school choice that our laws already recognize. School choice creates more innovation and better outcomes for more children, and that’s why I’ll always support additional quality options and be a friend of charter schools.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/71dabcaff7df6b03c902e2b066a3478104ef04e91944a8892a4c3dbdac4cf4da",
+          "sha256": "71dabcaff7df6b03c902e2b066a3478104ef04e91944a8892a4c3dbdac4cf4da"
+        }
       }
     }
   ],

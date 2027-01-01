@@ -186,7 +186,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b7f399a738aeb2a35c6096354efc5ab3a5b7970945df1756178a5f911e809fc2",
+          "sha256": "b7f399a738aeb2a35c6096354efc5ab3a5b7970945df1756178a5f911e809fc2"
+        }
+      }
+    },
+    {
+      "id": "9b00331a9e43483da9a2ceaf854d102677c0d453a039a37b189b979bd471c586",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/on-the-record-republican-house-candidate-april-becker",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Becker supports school choice. She described the policy as \"a common-sense approach that allows children to escape failing schools and find a better fit for their individual needs,",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b7f399a738aeb2a35c6096354efc5ab3a5b7970945df1756178a5f911e809fc2",
+          "sha256": "b7f399a738aeb2a35c6096354efc5ab3a5b7970945df1756178a5f911e809fc2"
+        }
       }
     }
   ],

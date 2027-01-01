@@ -18,7 +18,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 32",
         "fetched_at": "2026-12-31T14:45:39Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/b755ed139b5bee6eb5ba419f8cc495267d29aa635e0d7137b083369f96eb4afd",
+          "sha256": "b755ed139b5bee6eb5ba419f8cc495267d29aa635e0d7137b083369f96eb4afd"
+        }
+      }
+    },
+    {
+      "id": "c26be8b4cc94f05db2fa5e37639fd9e75d96ba98d069a3e8899251719f4f1df0",
+      "kind": "own-words",
+      "url": "https://www.progressiveindiana.net/p/indianas-safety-net-shouldnt-require",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "McGill argues that Indiana is simultaneously expanding vouchers and placing additional pressure on public schools through changes elsewhere in the support system. She specifically points to reduced access to Applied Behavior Analysis services for some children with autism. When outside therapeutic services are unavailable or reduced, more responsibility can fall onto schools that are already struggling with staffing and resources. “It disproportionately drives the higher-cost students to public schools at the same time that we’re depleting them of funding,",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/04d4681b9e6ca152aace430b3bb6778014b521431d350bcf4bcb8b7531965f82",
+          "sha256": "04d4681b9e6ca152aace430b3bb6778014b521431d350bcf4bcb8b7531965f82"
+        }
       }
     }
   ],

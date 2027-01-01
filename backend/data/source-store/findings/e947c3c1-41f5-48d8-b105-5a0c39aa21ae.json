@@ -135,7 +135,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-11T04:19:21.279Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/0555d244cfa0915dbb5a3dc9c6ad355924d4b0e33083ac23501116b7389d98f3",
+          "sha256": "0555d244cfa0915dbb5a3dc9c6ad355924d4b0e33083ac23501116b7389d98f3"
+        }
       }
     },
     {
@@ -758,7 +762,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c1a1248a946e7f997cdfd955d2dda673f33d08716221fadf7451b7a275de2f8",
+          "sha256": "9c1a1248a946e7f997cdfd955d2dda673f33d08716221fadf7451b7a275de2f8"
+        }
       }
     },
     {
@@ -778,7 +786,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9c1a1248a946e7f997cdfd955d2dda673f33d08716221fadf7451b7a275de2f8",
+          "sha256": "9c1a1248a946e7f997cdfd955d2dda673f33d08716221fadf7451b7a275de2f8"
+        }
       }
     },
     {
@@ -798,7 +810,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 34",
         "fetched_at": "2026-12-31T20:13:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64db7efa835e41504e1cd0727b096c9fb6570713b83b2182953f53bb185776ef",
+          "sha256": "64db7efa835e41504e1cd0727b096c9fb6570713b83b2182953f53bb185776ef"
+        }
       }
     },
     {
@@ -818,7 +834,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 34",
         "fetched_at": "2026-12-31T20:13:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/64db7efa835e41504e1cd0727b096c9fb6570713b83b2182953f53bb185776ef",
+          "sha256": "64db7efa835e41504e1cd0727b096c9fb6570713b83b2182953f53bb185776ef"
+        }
+      }
+    },
+    {
+      "id": "8e84085314a5073f3f444cade7c5d27763e2866efcd1496078bd09afac28a23c",
+      "kind": "own-words",
+      "url": "https://www.kgun9.com/news/local-news/arizona-attorney-general-kris-mayes-issues-school-choice-voucher-warnings",
+      "date": "2023-07",
+      "date_precision": "month",
+      "passage": "If using ESA funds for private school or schooling at home is the preferred educational choice, families should make sure they choose reputable schools and vendors. Even still, families should know that when they accept an ESA, they lose protections from discrimination related to a child’s learning abilities, religion and sexual orientation.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d69af3f636d8f48e19fdec6db67e18db90809227819bb4fbb16aed7f30838dd6",
+          "sha256": "d69af3f636d8f48e19fdec6db67e18db90809227819bb4fbb16aed7f30838dd6"
+        }
       }
     }
   ],

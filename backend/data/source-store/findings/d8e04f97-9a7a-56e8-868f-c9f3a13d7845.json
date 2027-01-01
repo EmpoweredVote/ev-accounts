@@ -140,7 +140,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/bf4aef18a683fc27e407e6118047b1e29caf781808dd4d553f0922e465d8ea06",
+          "sha256": "bf4aef18a683fc27e407e6118047b1e29caf781808dd4d553f0922e465d8ea06"
+        }
+      }
+    },
+    {
+      "id": "50b0c3a16ec600b36e2d79225784893e263b916ba5b2d0e0bb8b9d10c60d78f5",
+      "kind": "own-words",
+      "url": "https://www.anthonybonna.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Strengthen Education & Expand School Choice Parents should have the freedom to choose the educational environment that best meets their child's needs. Anthony Bonna supports school choice, educational excellence, workforce development, and a renewed focus on core academic subjects.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/c341563a72d6ac142b4acdbfa3e8fd1bf6d5fe08ad2fd534d8287561df9fafbe",
+          "sha256": "c341563a72d6ac142b4acdbfa3e8fd1bf6d5fe08ad2fd534d8287561df9fafbe"
+        }
       }
     }
   ],

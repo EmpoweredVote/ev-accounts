@@ -1,6 +1,31 @@
 {
   "politician_id": "3579e02c-d480-48ba-8d95-3eb7f002a5b0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ed3d667e8754d4bd7757593c7ab9ad2498547be6054a7bd5f3d7c78b08092ce3",
+      "kind": "own-words",
+      "url": "https://libertywingspan.com/71669/uncategorized/mark-hill/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "The State Legislature is considering creating Education Savings Accounts that would provide families with taxpayer-supported funds that could be used to offset private school tuition. What are your thoughts on this? Hill: “It is too early to tell, there are various bills and funding concepts currently making their way through the legislature this session. We all should watch this closely as the session comes to a close",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 54)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 54",
+        "fetched_at": "2027-01-01T11:32:56Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/545e9da7b50381b3a6e68a1843f3213e4c14f125fb5713667aec5b1e2ace11df",
+          "sha256": "545e9da7b50381b3a6e68a1843f3213e4c14f125fb5713667aec5b1e2ace11df"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
