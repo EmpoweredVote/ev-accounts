@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, saysGone, seatLost, stayers, trackerIds, waitingPages } from './no-result.js';
+import { groupOf, inactiveWinners, ownWordsSearch, parseReasons, saysGone, seatLost, stayers, trackerFileIds, trackerIds, waitingPages } from './no-result.js';
 
 const ID = '13d45047-8183-46bd-a04a-5f5420b710cc';
 
@@ -72,5 +72,17 @@ describe('no-result', () => {
       ['c', 'G https://y.org/q-a; also https://x.org/guide?race=(1).']]);
     expect(pages).toEqual([['https://x.org/guide?race=(1)', ['a', 'c']], ['https://y.org/q-a', ['c']]]);
     expect(waitingPages([['b', 'court office']])).toEqual([]);
+  });
+});
+
+// 2027-01-01: --tracker was given the tracker's hand-kept progress.json, and one run replaced all of it with an empty list.
+describe('trackerFileIds', () => {
+  it('reads the ids of a file this tool wrote', () => {
+    expect(trackerFileIds('{"_readme":"x","asOf":"2027-01-01","ids":["a","b"]}', 'f.json')).toEqual(['a', 'b']);
+  });
+  it('refuses any other file, so that it is never overwritten', () => {
+    expect(() => trackerFileIds('{"_readme":"x","goal":"g","topics":{},"log":[]}', 'progress.json')).toThrow(/progress\.json is not a list of searched/);
+    expect(() => trackerFileIds('{"ids":["a"],"topics":{}}', 'f.json')).toThrow(/not a list of searched/);
+    expect(() => trackerFileIds('[]', 'f.json')).toThrow(/not a list of searched/);
   });
 });
