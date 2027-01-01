@@ -2106,6 +2106,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe294682123af2bfe2c454c6cb2fe104f9d7c5b25c6ae0918e092bd9f4f78ac6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3028",
+      "date": "2025-10-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-3028-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 3028 (2025): Protecting Ballot Measures From Foreign Influence Act of 2025",
+      "subjects": [
+        "to ban people and groups from other countries from giving money for or against state and local ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

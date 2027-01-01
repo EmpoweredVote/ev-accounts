@@ -2394,6 +2394,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4f03e0d1969ba219c9a0ff1d51b75b5b5792012f9140c65439f9f2c47413b8a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4971",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4971-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4971 (2023): Paycheck Protection Act",
+      "subjects": [
+        "to stop the federal government from taking union dues and political gifts out of its workers' pay"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

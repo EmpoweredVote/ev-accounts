@@ -1348,6 +1348,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c9df6b950ed793b7278b48bfe695573ff41725cfabb76b4b1e3aff3abdd7a67f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6471",
+      "date": "2023-11-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6471-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6471 (2023): Stop Foreign Interference in Ballot Measures Act",
+      "subjects": [
+        "to ban people and groups from other countries from giving money for or against state and local ballot questions and recall elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

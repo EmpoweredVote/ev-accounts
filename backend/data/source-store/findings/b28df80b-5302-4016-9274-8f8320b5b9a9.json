@@ -2881,6 +2881,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6490e0c2e22c0d27f006c564e88e40789a5e6e31e570aa5dc97fbaa12b5ea0d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/11",
+      "date": "2023-08-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-11-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 11 (2023): Freedom to Vote Act",
+      "subjects": [
+        "to change many election rules; one part would give House candidates who join a voluntary program six dollars from a federal fund for every d"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

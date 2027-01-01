@@ -1376,6 +1376,50 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8ee329196f1499943c46a237226c1b6dc1a00adc83ac8a42541cc0dbbb27f748",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1085",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-1085-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 1085 (2026): Businesses: business corporations; power of corporations to spend in elections or ballot issues; revoke. Amends secs. 261, 271, 821, 1012 & 1041 of 1972 PA 284 ",
+      "subjects": [
+        "to take away the power of business corporations to spend money on elections or ballot questions, which includes giving to candidates, partie"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f8070aa5dc0edfacc017869441ff0aaf06ecfd0d7d72afd186288df9cdb4eff9",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0172",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-172-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 172 (2023): Campaign finance: other; automatic payroll deductions for PAC contributions; allow. Amends secs. 52, 54, 55 & 57 of 1976 PA 388 (MCL 169.252 et seq.).",
+      "subjects": [
+        "to change the campaign money rules for unions; one part would stop counting all of a union's political committees as one committee under the"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

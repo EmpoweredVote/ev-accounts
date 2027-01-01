@@ -2711,6 +2711,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e46c42af65a377cadb0202551b847e77381c0675165cb0453d97a8fdf882190d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/108th-congress/house-bill/3801",
+      "date": "2004-04-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3801-2004",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 3801 (2004): First Amendment Restoration Act",
+      "subjects": [
+        "to let companies and unions pay for ads that name a candidate close to an election, to end a rule that such spending be reported, and to sto"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

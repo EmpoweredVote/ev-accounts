@@ -582,6 +582,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "312be636b73e2041240c07121445a7f293a3c7e669319385f82cc4ccdcd77811",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/133/hb739",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-739-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 739 (2020): Modify campaign finance law",
+      "subjects": [
+        "to change which businesses and groups must follow the rules on campaign money, and to widen the ban on foreign money in elections"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

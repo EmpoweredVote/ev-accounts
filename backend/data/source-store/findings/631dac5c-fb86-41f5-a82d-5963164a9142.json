@@ -1895,6 +1895,50 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dfb99db5bfd93e73cb11db6c5a557c636fd952535e6f3c8b5a7eeaa18b40b6b3",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0136?ys=2021RS&search=True",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-136-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 136 (2021): Election Law - Campaign Contributions - Alterations and Prohibition on Sports and Event Wagering Business Entities",
+      "subjects": [
+        "to ban sports betting businesses, and the top people of casino and betting companies, from giving to candidates for state and local office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45093fde786203dc991f01dd8895122cebfebd3621ed204a9938bd26b8eb54ac",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0054?ys=2023RS&search=True",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-54-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 54 (2023): Sports Wagering Campaign Contributions Parity Act of 2023",
+      "subjects": [
+        "to end the ban on political gifts from the owners and holders of casino licenses"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

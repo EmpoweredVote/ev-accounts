@@ -486,6 +486,50 @@
         "fetched_at": "2026-12-31T06:51:44Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c6e96efb2c901f5596ea716c0d9ce9eb9847a6419076aac56553fbb90f2b8ff0",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H1677",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-1677-2017",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 1677 (2017): An Act relative to prohibiting pay-to-play schemes",
+      "subjects": [
+        "to stop investment advisers from doing paid work for a government for two years after they, or their partners or top officers, gave to an of"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7f4ca7c20013a89ca718c12289a162dc816e89bccaa6f92dfdbb3686f44a70eb",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H594",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-594-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 594 (2013): Relative to the administration of political action committees",
+      "subjects": [
+        "to let a nonprofit corporation, union, trade association or chamber of commerce pay some of the running costs of its political committee wit"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

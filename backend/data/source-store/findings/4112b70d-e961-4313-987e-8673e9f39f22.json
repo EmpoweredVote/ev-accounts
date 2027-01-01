@@ -2874,6 +2874,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9010ef6947cfd4ec4a45be255caca5c23d60acb03deacd987be63320fa682105",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4658",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4658-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4658 (2025): STUDENT Act",
+      "subjects": [
+        "to set new rules for the National Education Association, a teachers' union, including a ban on giving to or taking part in political campaig"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

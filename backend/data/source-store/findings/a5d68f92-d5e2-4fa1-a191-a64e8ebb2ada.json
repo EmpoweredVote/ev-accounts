@@ -2877,6 +2877,28 @@
         "fetched_at": "2026-12-31T05:02:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "76140421a18f418f93a95c822a9247479496cc1f60e0245907599149c92ce224",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/4736",
+      "date": "2019-10-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4736-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4736 (2019): Honest Elections Act",
+      "subjects": [
+        "to ban foreign money in state and local ballot questions, to make online political ads say who paid for them, and to limit who may collect o"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -876,6 +876,56 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6dd480fe86d56597ca8de25a9ddc638ee513710f11138fca8778054665bd639d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26207",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-201-2025",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD Senate, Do Pass Amended, 2025-02-24: yea (tally 31–4).",
+      "subjects": [
+        "to bar candidates' campaigns in South Dakota from taking gifts or loans from the campaigns of candidates for federal office"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8680e8598fc7d564b127caf2d7a358e63d6139dbb9f063594e06b0d842b66853",
+      "kind": "record",
+      "url": "https://mylrc.sdlegislature.gov/api/Documents/65495.pdf",
+      "date": "2020-03-05",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-128-2020",
+      "act": "yea",
+      "motion": "House Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, House Do Pass Amended, 2020-03-05: yea (tally 47–20).",
+      "subjects": [
+        "to let Indian tribes give money to candidates and political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

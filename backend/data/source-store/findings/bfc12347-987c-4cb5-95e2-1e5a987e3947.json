@@ -912,6 +912,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a60285a03a3982dc96f52badece048e148a2e54d49dd7f6f18606ca49b5cfc9b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5771",
+      "date": "2023-09-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5771-2023",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H.R. 5771 (2023): People Before Politics Act",
+      "subjects": [
+        "to stop members of Congress from asking for campaign money while the government is shut down"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

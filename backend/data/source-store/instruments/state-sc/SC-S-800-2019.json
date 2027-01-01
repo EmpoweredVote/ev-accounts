@@ -1,0 +1,37 @@
+{
+  "id": "SC-S-800-2019",
+  "scope": "state:sc",
+  "title": "S 800 (2019): Campaign contribution limits",
+  "urls": [
+    "https://www.scstatehouse.gov/billsearch.php?billnumbers=800&session=123&summary=B"
+  ],
+  "version": "as-filed",
+  "operative_text": "[text filed] A BILL TO AMEND SECTION 8-13-1314, AS AMENDED, CODE OF LAWS OF SOUTH CAROLINA, 1976, RELATING TO CAMPAIGN CONTRIBUTION LIMITS AND RESTRICTIONS, SO AS TO ADJUST SOUTH CAROLINA'S INDIVIDUAL CAMPAIGN CONTRIBUTION LIMITS BY LINKING THEM TO THE CURRENT FEDERAL CAMPAIGN CONTRIBUTION LIMIT AS MOST RECENTLY INDEXED FOR INFLATION BY THE FEDERAL ELECTION COMMISSION. Be it enacted by the General Assembly of the State of South Carolina:\nSECTION 1. Section 8-13-1314 of the 1976 Code, as last amended by Act 142 of 2018, is further amended to read: \"Section 8-13-1314. (A) Within an election cycle, a candidate or anyone acting on his behalf shall not solicit or accept, and a person shall not give or offer to give to a candidate or person acting on the candidate's behalf:\n(1) a contribution [-which-] {+that+} exceeds {+twice the current campaign contribution limit as most recently indexed for inflation by the Federal Election Commission applicable to an individual who contributes to a federal candidate in the case of+}:\n(a) [-three thousand five hundred dollars in the case of-] a candidate for statewide office; or\n(b) [-three thousand five hundred dollars in the aggregate for-] statewide candidates elected jointly pursuant to Section 8, Article IV of the South Carolina Constitution, 1895; or\n[-(c)-]{+(2)+} [-one thousand dollars-] {+a contribution that exceeds the current campaign contribution limit as most recently indexed for inflation by the Federal Election Commission applicable to an individual who contributes to a federal candidate+} in the case of a candidate for any other office;\n[-(2)-]{+(3)+} a cash contribution from an individual unless the cash contribution does not exceed twenty-five dollars and is accompanied by a record of the amount of the contribution and the name and address of the contributor;\n[-(3)-]{+(4)+} a contribution from, whether directly or indirectly, a registered lobbyist if that lobbyist engages in lobbying the public office or public body for which the candidate is seeking election;\n[-(4)-]{+(5)+} contributions for two elective offices simultaneously, except as provided in Section 8-13-1318.\n(B) The restrictions on contributions in subsection (A)(1){+,+} [-and-] (2){+, and (3)+} do not apply to a candidate making a contribution to his own campaign.\n{+(C)(1) The State Ethics Commission shall determine the current federal campaign contribution limit as most recently indexed for inflation through June thirtieth in odd-numbered years and determine the adjustment, if any, to be made to South Carolina's individual campaign contribution limits as defined in subsection (A). (2) The State Ethics Commission shall announce and post on its website the current campaign contribution limits that have been updated pursuant to the provisions of this section.+}\"\nSECTION 2. This act takes effect upon approval by the Governor.",
+  "sponsors": [
+    {
+      "name": "Brad Hutto",
+      "politician_id": "9c00f954-b79c-4324-9ef4-3a50b2aae213",
+      "role": "prime",
+      "version": "sponsor list on file"
+    },
+    {
+      "name": "Darrell Jackson",
+      "politician_id": "9f2780f0-597d-4eda-ab82-0b49f4e96829",
+      "role": "prime",
+      "version": "sponsor list on file"
+    },
+    {
+      "name": "Kent M. Williams",
+      "politician_id": "5bce0637-5cac-4623-ac38-acd152261621",
+      "role": "prime",
+      "version": "sponsor list on file"
+    }
+  ],
+  "single_subject": [],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "official bill text on file; sponsor lists and roll calls from the datasets on disk (campaign-finance Stage 5); operative_text holds the parts the readers saw, not the whole bill",
+    "fetched_at": "2027-01-01T01:51:25Z",
+    "method": "api"
+  }
+}

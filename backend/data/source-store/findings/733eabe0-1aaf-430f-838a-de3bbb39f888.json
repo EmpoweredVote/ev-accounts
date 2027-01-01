@@ -100,6 +100,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd2ed4e68b8d2bfb9ae23008524a6889a843d31cc15d9465ae69ebcd176c8141",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H651",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-651-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 651 (2013): Strengthening campaign finance",
+      "subjects": [
+        "to make groups report more about the election ads they pay for, and to stop outside groups from sharing ad firms or staff with a campaign th"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

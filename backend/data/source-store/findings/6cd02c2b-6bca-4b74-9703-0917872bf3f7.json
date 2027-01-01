@@ -314,6 +314,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9416568cc621cae57be8e23609e0bde0b741f5b23bfe1fc329f46078e64a1cf0",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/sen/bill/sb201",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-201-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 201 (2015): Political disbursements and obligations by corporations, cooperative associations, and labor organizations and the scope of regulated activity and reporting of ",
+      "subjects": [
+        "to make groups report what they pay for messages that name a candidate in the last 60 days before an election"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

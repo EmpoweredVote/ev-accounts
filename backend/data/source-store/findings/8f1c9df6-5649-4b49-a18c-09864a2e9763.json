@@ -2910,6 +2910,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "36395bfe911b1d8dcf60352e1ac130b6dda29ae090bdd76abdf805c252fea377",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/109th-congress/house-bill/1606",
+      "date": "2005-11-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1606-2005",
+      "act": "yea",
+      "motion": "On motion to suspend the rules and pass",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On motion to suspend the rules and pass, 2005-11-02: yea (tally 225-182).",
+      "subjects": [
+        "to leave messages on the internet out of the rules on campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T01:52:24Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
