@@ -1,6 +1,31 @@
 {
   "politician_id": "0e1c737b-223a-4008-8389-1307c00567e9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c29fb91a0eb0fdd43ae7a33fdaf20fee38c22d94bf2f6238ec46cad3023d58ef",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/incoming-state-treasurer-sets-his-sights-on-boosting-awareness-and-stabilizing-education-programs",
+      "date": "2018-11-29",
+      "date_precision": "day",
+      "passage": "Schwartz is a big proponent of so-called ESAs, the voucher-style program that would allow families to spend state education dollars on private school tuition or other qualifying expenses. The program has never been funded, and Sandoval did not include any money for that purpose in his proposed budget. Conine, who does not support ESAs, said his office won't spend any time signing people up for programs that don't exist or aren't funded. \"I don't believe it's the treasurer's office's role and responsibility — and certainly not the treasurer's role and responsibility — to pick political fights,\" he said, \"and ESAs to me appear to be a political fight.\"",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 56)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 56",
+        "fetched_at": "2027-01-01T19:02:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/463e477c8fa1f4150aa15b65a99f4409c009f831a4c7b72b9b67bb1c1b8ff1d7",
+          "sha256": "463e477c8fa1f4150aa15b65a99f4409c009f831a4c7b72b9b67bb1c1b8ff1d7"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

@@ -18,7 +18,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/da6731fb425ae86eb60d5ac5c0b18f067720de2f7cff68525dc679738996ab4f",
+          "sha256": "da6731fb425ae86eb60d5ac5c0b18f067720de2f7cff68525dc679738996ab4f"
+        }
+      }
+    },
+    {
+      "id": "ed067468925fe24d3c4137c25771a596b3bd89e0c4cba6a98d0774d24e121c16",
+      "kind": "own-words",
+      "url": "https://www.repnissley.com/#:~:text=Dave%E2%80%99s%20legislative%20priorities%20include%20reducing%20regulatory%20burdens",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Dave’s legislative priorities include reducing regulatory burdens on farms, families and small businesses; providing property tax relief; protecting medical freedom from vaccine mandates; and expanding school choice.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 56)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 56",
+        "fetched_at": "2027-01-01T19:02:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7d00322ec0d447ad98df4fcad0a54db5fb878169fe68bbb76018e9feae14a2ea",
+          "sha256": "7d00322ec0d447ad98df4fcad0a54db5fb878169fe68bbb76018e9feae14a2ea"
+        }
       }
     }
   ],
