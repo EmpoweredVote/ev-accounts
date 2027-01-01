@@ -474,6 +474,9 @@ describe('federal bills written without dots (2026-12-02)', () => {
   it('reads a court or rulemaking paper the same in the reasoning and on the page (border-security)', () => {
     const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
     expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(ids('No. 26-239 In the Supreme Court of the United States'));
+    // The opinion itself prints an en dash and the day of the argument (campaign-finance, 2027-01-01).
+    expect(ids('FOR THE SIXTH CIRCUIT No. 24–621. Argued December 9, 2025')).toEqual(ids('a suit (No. 24-621, U.S. Supreme Court)'));
+    expect(ids('No. 24–621')).toEqual([]);
     expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(['no26239']);
     expect(ids('No. 26-239')).toEqual([]);
     // cases heard together, under one heading (same-sex-marriage step 39)

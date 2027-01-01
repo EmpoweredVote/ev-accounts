@@ -253,6 +253,9 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // Court and rulemaking papers signed by attorneys general (border-security, 2026-12-23). The Supreme Court heads a brief
   // "No. 26-239 In the Supreme Court" and a coder writes "No. 26-239, U.S. Supreme Court": the lookahead leaves the number.
   /\bNo\. \d{2}-\d{1,5}(?=,? (?:In the Supreme Court|U\.S\. Supreme Court)\b)/i,
+  // The Court's own opinion prints the number with an en dash, before the day it was argued: "No. 24–621. Argued December 9"
+  // (campaign-finance step 57, 2027-01-01). ". Argued" is required: a bare "No. 24–621" is anything.
+  /\bNo\. \d{2}[-–]\d{1,5}(?=\. Argued )/,
   /\b\d:\d{2}-cv-\d{5}\b/i,
   /\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,?\d{3})?\b/,
   // Federal papers officials signed (fossil-fuels step 30, 2026-12-27): the President's orders, "Executive Order 14008"

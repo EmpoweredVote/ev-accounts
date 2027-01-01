@@ -354,6 +354,9 @@
       "instrument_id": "OH-HB-96-ITEM-27-2025",
       "act": "yea",
       "motion": "Item 27 passed notwithstanding the objections of the Governor? (60 needed)",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
       "note": "OH House, Shall item 27 of HB 96 pass notwithstanding the objections of the Governor?, 2026-12-16: yea (tally 48–47; 60 needed).",
       "subjects": [
         "create state-funded accounts for tuition at private schools without a state charter, with no income limit"
@@ -365,9 +368,6 @@
         "fetched_by": "school-vouchers Stage 5 step 42 (the state's own page, by name)",
         "fetched_at": "2027-01-01T07:13:49Z",
         "method": "api"
-      },
-      "gate_by_topic": {
-        "school-vouchers": "none"
       }
     }
   ],
@@ -581,6 +581,21 @@
       "found": 0,
       "at": "2026-12-31T09:28:15Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "campaign-finance",
+      "season": 3,
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "places": [
+        "search 1 \"What has Levi Dean of Ohio house of representatives said about campaign finance and money in politics?\": finished",
+        "search 2: one more search by a collector on 2027-01-01: finished",
+        "3 pages listed, 1 opened and read, 2 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T11:28:40Z",
+      "by": "campaign-finance Stage 5 steps 35 to 57 search"
     }
   ]
 }
