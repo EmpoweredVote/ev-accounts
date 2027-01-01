@@ -18,7 +18,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d8b6b320d3ae9e689f6d148cddf7774efae88bed1506f8ab980fc5ce886bfa14",
+          "sha256": "d8b6b320d3ae9e689f6d148cddf7774efae88bed1506f8ab980fc5ce886bfa14"
+        }
+      }
+    },
+    {
+      "id": "7742492466726c0a46f839540e59d8a29ef4887eac7b12e993f6d738915eaf1c",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Allison_Bush#Campaign_themes",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "passage": "Allison Bush will ensure all schools receiving taxpayer dollars, whether traditional public or charter, are held to the same high academic standards, fiscal transparency, and accountability requirements. She will fight to ensure that voucher and funding policies strengthen classrooms rather than fuel corporate profits, putting equity and responsible spending at the center of every education decision.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 56)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 56",
+        "fetched_at": "2027-01-01T19:02:10Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/465196d194c8490e88426a68748ce2038c9d034ba8b09fac8fa833e291d3b073",
+          "sha256": "465196d194c8490e88426a68748ce2038c9d034ba8b09fac8fa833e291d3b073"
+        }
       }
     }
   ],

@@ -789,6 +789,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
   scripts/stage5/check-survey-passages.ts --topic <key> --pages <saved page folders>`. It refuses campaign-site text that
   Ballotpedia only reprints. The gate does not see "fits no rung" rows, so nothing else checks those.
+- **A survey page can show its answers as images and its comments as pop-ups.** Our plain text loses both. Before you file such a
+  page as "no answer", read the saved html: the alt text or file name of each answer image, and the attributes that hold comments.
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
