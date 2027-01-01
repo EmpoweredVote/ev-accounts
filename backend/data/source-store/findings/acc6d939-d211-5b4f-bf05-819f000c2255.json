@@ -1,6 +1,27 @@
 {
   "politician_id": "acc6d939-d211-5b4f-bf05-819f000c2255",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f5d93ff6e5c3e5261343554fd32c5557bf99972fd88a4d865d08da6aa3891671",
+      "kind": "own-words",
+      "url": "https://www.idahoednews.org/news/on-the-heels-of-legislative-election-wins-democrats-tout-affordability-agenda/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Idaho families had school choice long before the recent unfortunate decision to subsidize private school tuition for the wealthy",
+      "note": "own words on public money for private school (step 43)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 43",
+        "fetched_at": "2027-01-01T05:20:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,47 @@
 {
   "politician_id": "aba6f016-e35d-4977-99e6-a2cfc079ad75",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a6301710ea3b3603cca9d5539ed4c67b6edb7a0e60c95280694782fa52b20848",
+      "kind": "own-words",
+      "url": "https://princetonherald.com/2026/10/01/school-board-council-candidates-field-questions/",
+      "date": "2026-10-01",
+      "date_precision": "day",
+      "passage": "that’s stuff that’s being taken away from our public schools",
+      "note": "own words on public money for private school (step 43)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 43",
+        "fetched_at": "2027-01-01T05:20:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ea2dbffd4b96e0ed4bdca5e42f3292ef2492344adaae9270d2f422cac7590a0",
+      "kind": "own-words",
+      "url": "https://princetonherald.com/2026/10/01/school-board-council-candidates-field-questions/",
+      "date": "2026-10-01",
+      "date_precision": "day",
+      "passage": "I’m not for the vouchers.",
+      "note": "own words on public money for private school (step 43)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 43",
+        "fetched_at": "2027-01-01T05:20:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
