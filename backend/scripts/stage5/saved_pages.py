@@ -309,6 +309,20 @@ def missing_lines(root, held):
             + [('scan', r) for r in rows(os.path.join(root, 'pages.tsv')) if lacks((ps.address_key(r['address']), r['hash']), r)])
 
 
+def send_apart(store, items):
+    """(new rows, [what was refused and why]). A batch the store refuses is halved until the refused page stands alone; the others still go."""
+    big = [x for x in items if any(len(b) > ps.MAX_FILE for _, b in x[2].values())]   # a text copy can be over the limit too: never send 50 MB to hear "no"
+    if big:
+        n, no = send_apart(store, [x for x in items if not any(x is y for y in big)])
+        return n, no + [f"{x[0]['address']} ({x[0].get('local_file')}): over the limit of the store, also as text" for x in big]
+    if not items: return 0, []
+    try: return ps.send(store, items), []
+    except ps.Refused as e:
+        if len(items) == 1: return 0, [f"{items[0][0]['address']} ({items[0][0].get('local_file')}): {e}"]
+        h = len(items) // 2; a, b = send_apart(store, items[:h]), send_apart(store, items[h:])
+        return a[0] + b[0], a[1] + b[1]
+
+
 def sync(root, research, a):
     left = deliver(root, research, []) if waiting(root) else 0
     if waiting(root) and not (left and a.lists): return 1   # a refused page waits for its own topic and must not hold back the lists; a store that is down stops here
@@ -323,7 +337,7 @@ def sync(root, research, a):
         for i in range(0, len(todo), 400):
             items = []
             for x in pool.imap(list_job, [(k, root, research, r) for k, r in todo[i:i + 400]], 10): bad.append(x) if isinstance(x, str) else items.append(x)
-            new += ps.send(store, items) if items else 0
+            n, no = send_apart(store, items); new += n; bad += no
             print(f'{min(i + 400, len(todo))}/{len(todo)} read, {new} new in the store, {len(bad)} could not go', flush=True)
     for x in bad[:20]: print('NOT SENT', x)
     return 1 if bad or left else 0

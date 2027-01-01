@@ -85,6 +85,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   4 pages about Los Angeles, San Diego, Arlington and Boulder County would have left about 200 colleagues "nothing found".
   🔴 A council record nobody could open yet holds the whole council too, not only the people whose old source it is. On same-sex-marriage
   (2026-12-31) two closed Los Angeles files held four members; opened with the runner, they showed Yes votes of four colleagues who stood as "nothing found".
+  **The same holds for a state board and a library board. File every roster member in the minutes, not only the person you opened them for.**
+  On school library books (2027-01-01) a state board's minutes had been filed for one member; its chair, on the same page, stood without a
+  result for three days. Minutes that name only the No votes still give the Yes votes, when they also list who was present and the count
+  closes (7 present, 4 to 3, three No votes named). Say so in the finding's note.
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
   **When one member sponsored a council resolution, open its official page: every co-sponsor counts too (LR5).** A search per person
   misses most of them. Healthcare step 29 (2026-12-30): one resolution in one city placed 8 sitting members, 7 of them missed by our searches.
@@ -96,7 +100,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   public page. Philadelphia's resolution with 5 sponsors was found that way. Names printed over empty signature lines are a lead, not a signature.
   🔴 That page's `ID` is not the data service's `MatterId`; with a `MatterId` it says "Invalid parameters!". Open
   `https://<city>.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=<MatterId>`: it leads to the page and links the vote pages
-  (`HistoryDetail.aspx`) and the papers (`View.ashx`). ▶ Also look for a state office that collects local laws (California's ethics
+  (`HistoryDetail.aspx`) and the papers (`View.ashx`). A paper that stands on a closed host is often open at its `View.ashx` address:
+  try that before you list it as closed (school-vouchers, 2027-01-01). ▶ Also look for a state office that collects local laws (California's ethics
   agency keeps every city's rules on campaign gifts): the certificate at the end of an ordinance prints who voted how. A scan comes
   back EMPTY; read the kept PDF with `pdftoppm` and `tesseract`, and look at the page image where old words are struck out.
   Ask the data service in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
