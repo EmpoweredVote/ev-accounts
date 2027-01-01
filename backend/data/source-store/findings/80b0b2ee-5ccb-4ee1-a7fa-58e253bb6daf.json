@@ -1885,6 +1885,31 @@
         "fetched_at": "2026-12-30T20:39:25Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a8dcec978e534b1f0b7f828e7cd382c1dc17147394cc7f0051303bb7d4942817",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment",
+      "gate_by_topic": {
+        "school-vouchers": "multi-subject"
+      },
+      "note": "US House, On Motion to Concur in the Senate Amendment, 2025-07-03: nay (tally 218-214).",
+      "subjects": [
+        "set taxes and spending for many programs"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 48",
+        "fetched_at": "2027-01-01T06:25:02Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
