@@ -1,6 +1,47 @@
 {
   "politician_id": "c2980484-af64-4de2-ad55-34342c600279",
-  "findings": [],
+  "findings": [
+    {
+      "id": "642200664eb774c1d41cd69afb43dd35fa6d9855fd9aafab3b09f5e9ea8fc043",
+      "kind": "own-words",
+      "url": "https://ww2.cityofpasadena.net/2021%20Agendas/Oct_18_21/AR%2015%20SUPPLEMENTAL%20CORRESPONDENCE.pdf",
+      "date": "2021-10-15",
+      "date_precision": "day",
+      "passage": "put in reasonable donation limits, like what has most recently been voted on in Alhambra",
+      "note": "own words on who may give to campaigns and how much (step 48)",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 48",
+        "fetched_at": "2027-01-01T00:35:56Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6862b9a5f5e3daead8bd18718595be37ec5dc2aee9482f5c43aee09da3f7fb5",
+      "kind": "own-words",
+      "url": "https://ww2.cityofpasadena.net/2021%20Agendas/Oct_18_21/AR%2015%20SUPPLEMENTAL%20CORRESPONDENCE.pdf",
+      "date": "2021-10-15",
+      "date_precision": "day",
+      "passage": "In November last year, Alhambrans voted over 70% to put a cap of $250 per donor per candidate.",
+      "note": "own words on who may give to campaigns and how much (step 48)",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 48",
+        "fetched_at": "2027-01-01T00:35:56Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

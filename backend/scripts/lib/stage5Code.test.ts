@@ -80,6 +80,8 @@ describe('checkCode', () => {
     expect(try1(f('Position on offshore drilling'))).toMatch(/never seats alone/);
     expect(try1(f('Los Angeles Ordinance No. 187709', 'nay'))).toMatch(/never seats alone/);
     expect(try1(f('Los Angeles Ordinance No. 187709', 'yea', 'voting-rights'), 'voting-rights')).toMatch(/never seats alone/);
+    expect(try1(f('San Fernando Ordinance No. 1727: limit on gifts raised', 'yea', 'campaign-finance'), 'campaign-finance')).toBe('');
+    expect(try1(f('Carson Resolution No. 20-175: no limit on gifts', 'yea', 'campaign-finance'), 'campaign-finance')).toMatch(/never seats alone/);
   });
 
   it('needs own words beside any local record a seat cites', () => {

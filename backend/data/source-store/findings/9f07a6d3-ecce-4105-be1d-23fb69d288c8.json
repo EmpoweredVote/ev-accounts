@@ -1,6 +1,27 @@
 {
   "politician_id": "9f07a6d3-ecce-4105-be1d-23fb69d288c8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5af38eaed7076fafe5d74bad1e36cb84e932cf1fb69961cd4d9c333c75a1cd7b",
+      "kind": "own-words",
+      "url": "https://www.rickcoleforcouncil.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I will push for sensible campaign contributions limits to ensure a level playing field for all.",
+      "note": "own words on who may give to campaigns and how much (step 48)",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 48",
+        "fetched_at": "2027-01-01T00:35:56Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
