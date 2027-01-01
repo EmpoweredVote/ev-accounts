@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { loadRoster, fillOfficeTitles, formatRosterTsv, parseRosterTsv, rosterCounts, type RosterGap, type RosterRow } from './stage5Roster.js';
+import { loadRoster, fillOfficeTitles, formatRosterTsv, parseRosterTsv, rosterCounts, TERM_AHEAD_DAYS, type RosterGap, type RosterRow } from './stage5Roster.js';
 
 // One fake database. Each query in loadRoster starts with a `-- stage5:<name>` tag, so the fake answers
 // by tag rather than by matching SQL text.
@@ -28,6 +28,20 @@ async function run(rows: Rows) {
 }
 
 describe('loadRoster', () => {
+  it('lists a person whose term starts soon, once, at the higher level (416 people appeared only on the day, 2027-01-01)', async () => {
+    const { roster, seen } = await run({
+      sitting: [{ politician_id: 'p1', full_name: 'A One', ...state('o1') }],
+      starting: [
+        { politician_id: 'p2', full_name: 'B Two', term_start: '2026-11-01', ...state('o2') },
+        { politician_id: 'p2', full_name: 'B Two', term_start: '2026-11-05', ...federal('o-fed') },
+        { politician_id: 'p1', full_name: 'A One', term_start: '2026-11-05', ...state('o1') },   // a second term: still sitting
+        { politician_id: 'p3', full_name: 'C Three', term_start: '2026-11-05', ...local('o3') }, // the topic is not asked here
+      ],
+    });
+    expect(roster.map((r) => [r.politician_id, r.scope, r.level, r.office_id])).toEqual([['p2', 'candidate', 'federal', 'o-fed'], ['p1', 'sitting', 'state', 'o1']]);
+    expect(seen.find((s) => s.tag === 'starting')?.params).toEqual(['2026-10-22', TERM_AHEAD_DAYS]);
+  });
+
   it('gives a person with two offices one row, at the higher level', async () => {
     const { roster } = await run({ sitting: [
       { politician_id: 'p1', full_name: 'A One', ...state('o-state') },
