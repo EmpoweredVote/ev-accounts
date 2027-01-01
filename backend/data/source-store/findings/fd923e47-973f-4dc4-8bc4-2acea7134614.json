@@ -1,6 +1,31 @@
 {
   "politician_id": "fd923e47-973f-4dc4-8bc4-2acea7134614",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4e1755b9f4ab0aa43e964b5084761d80a94bba66119489d91d869091e9f10f6c",
+      "kind": "own-words",
+      "url": "https://www.pressherald.com/voter-guide/candidates/michael-scott/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will work to make housing, healthcare, energy, and property taxes more affordable;",
+      "note": "Own written answer to a newspaper's voter guide, top three priorities. Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 35",
+        "fetched_at": "2027-01-01T01:45:11Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a89e5940de41a12bd3edaf998ce54ef22c5cd9ff42f9623e4bc01c3764f6e855",
+          "sha256": "a89e5940de41a12bd3edaf998ce54ef22c5cd9ff42f9623e4bc01c3764f6e855"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

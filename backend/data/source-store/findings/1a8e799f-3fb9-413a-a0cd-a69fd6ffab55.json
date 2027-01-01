@@ -1,6 +1,55 @@
 {
   "politician_id": "1a8e799f-3fb9-413a-a0cd-a69fd6ffab55",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8fbfa49bb3a5a216be099496b126185b342e6f4b4ce5a3d6a7b3fe5268311c27",
+      "kind": "own-words",
+      "url": "https://thehill.com/blogs/pundits-blog/healthcare/342065-hawaii-a-case-study-in-how-government-can-make-basic-healthcare/",
+      "date": "2017",
+      "date_precision": "year",
+      "passage": "But in reality, when government tries to manage delivery and access to medical care, the results are anything but healthy.",
+      "note": "Own opinion article in The Hill, 2017-07-14, \"Hawaii a case study in how government can make basic healthcare a nightmare\". Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 35",
+        "fetched_at": "2027-01-01T01:45:11Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/19d4ad7f9423a789605f90e03f571a0ea791ed945480817a66a4c268a64b0095",
+          "sha256": "19d4ad7f9423a789605f90e03f571a0ea791ed945480817a66a4c268a64b0095"
+        }
+      }
+    },
+    {
+      "id": "79ec0cb91830bef30e34c12480367ffa47173449ed95b9b1c95cf61587f9dba4",
+      "kind": "own-words",
+      "url": "https://thehill.com/blogs/pundits-blog/healthcare/342065-hawaii-a-case-study-in-how-government-can-make-basic-healthcare/",
+      "date": "2017",
+      "date_precision": "year",
+      "passage": "But there’s also a benefit to looking at much smaller examples, such as the system of government-run hospitals in Hawaii . Long in a state of financial and managerial crisis, the state-owned hospitals were intended to serve low-income residents and people in the rural areas throughout the islands, but all of the good intentions in the world were unable to transform Hawaii ’s government hospital system into a shining example for other states.",
+      "note": "Own opinion article in The Hill, 2017-07-14, \"Hawaii a case study in how government can make basic healthcare a nightmare\". Page opened in a browser with a person present, 2026-12-31",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 35",
+        "fetched_at": "2027-01-01T01:45:11Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/19d4ad7f9423a789605f90e03f571a0ea791ed945480817a66a4c268a64b0095",
+          "sha256": "19d4ad7f9423a789605f90e03f571a0ea791ed945480817a66a4c268a64b0095"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

@@ -1,6 +1,31 @@
 {
   "politician_id": "186a3b90-48b4-46cb-a737-ac34b3cdadc7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "159f249e978d9af8e7c0156d49c7787851d1c983190adbe118c10c6dad180bbd",
+      "kind": "own-words",
+      "url": "https://christineforarizona.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect Medicaid, Medicare, and the critical services seniors, children, and adults with disabilities and their families rely on.",
+      "note": "Own campaign site, \"Why I'm Running\"",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 35",
+        "fetched_at": "2027-01-01T01:45:11Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7a81757b2b2e4eb572c4d8ba464b7d88d72adf39162472eef47e2b21090dea69",
+          "sha256": "7a81757b2b2e4eb572c4d8ba464b7d88d72adf39162472eef47e2b21090dea69"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
