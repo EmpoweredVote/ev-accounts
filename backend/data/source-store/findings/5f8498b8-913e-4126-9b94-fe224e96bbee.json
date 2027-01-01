@@ -576,7 +576,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/f7d4bb766feca4c34ea3c1ccbad24905aaeb36fca2c38c872033e66b68c143e4",
+          "sha256": "f7d4bb766feca4c34ea3c1ccbad24905aaeb36fca2c38c872033e66b68c143e4"
+        }
       }
     },
     {
@@ -596,7 +600,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/f7d4bb766feca4c34ea3c1ccbad24905aaeb36fca2c38c872033e66b68c143e4",
+          "sha256": "f7d4bb766feca4c34ea3c1ccbad24905aaeb36fca2c38c872033e66b68c143e4"
+        }
       }
     },
     {
@@ -606,7 +614,7 @@
       "date": "2026",
       "date_precision": "year",
       "passage": "1. Increase accountability for ESA vouchers: Establish stronger safeguards against fraud, improper purchases, and payments to unqualified providers while ensuring taxpayer dollars are used for legitimate educational purposes.",
-      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 53)",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 53) Read on the copy of the page that a person opened and saved, 2026-12-29.",
       "subjects": [
         "public money for private school"
       ],
@@ -616,7 +624,11 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 53",
         "fetched_at": "2027-01-01T14:55:39Z",
-        "method": "curl"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/15bc373cc0d5fb772ab1f4c67f0373bbb4b4a1beb1a2b61f709328b8123f9df9",
+          "sha256": "15bc373cc0d5fb772ab1f4c67f0373bbb4b4a1beb1a2b61f709328b8123f9df9"
+        }
       }
     }
   ],
