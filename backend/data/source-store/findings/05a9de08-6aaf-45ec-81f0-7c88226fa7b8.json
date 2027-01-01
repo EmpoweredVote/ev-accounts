@@ -42,7 +42,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 34",
         "fetched_at": "2026-12-31T23:41:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d0b002aa4d5f17f69323fab86b4add88d1180bcb652e5a57885e5f6d59e5d992",
+          "sha256": "d0b002aa4d5f17f69323fab86b4add88d1180bcb652e5a57885e5f6d59e5d992"
+        }
+      }
+    },
+    {
+      "id": "a12d46bcc945430325d884abcb9dfe721a50516e18ccf0b0bb4ade5f383568c5",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST4.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I would need more information. In general, I do not support using taxpayer funds to support private schools. However, if the child needs services that are not available in the public school system, it may warrant use of public funding for them to attend private schools.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b8972c309a1b32a8a475e2ef91362d276a467350c3b4afd9dace9a65f5c7c400",
+          "sha256": "b8972c309a1b32a8a475e2ef91362d276a467350c3b4afd9dace9a65f5c7c400"
+        }
       }
     }
   ],

@@ -588,7 +588,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:20:45Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7b63278793433db3f24c5bc53bc86fcdc781dffa692cb9bf0d9d13854f278a0e",
+          "sha256": "7b63278793433db3f24c5bc53bc86fcdc781dffa692cb9bf0d9d13854f278a0e"
+        }
       }
     },
     {
@@ -608,7 +612,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/51de853cd463341d13a042788c1d44950267a7cb73e4148bfdced1b3e846f76d",
+          "sha256": "51de853cd463341d13a042788c1d44950267a7cb73e4148bfdced1b3e846f76d"
+        }
       }
     },
     {
@@ -628,7 +636,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/51de853cd463341d13a042788c1d44950267a7cb73e4148bfdced1b3e846f76d",
+          "sha256": "51de853cd463341d13a042788c1d44950267a7cb73e4148bfdced1b3e846f76d"
+        }
       }
     },
     {
@@ -648,7 +660,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T20:43:24Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/51de853cd463341d13a042788c1d44950267a7cb73e4148bfdced1b3e846f76d",
+          "sha256": "51de853cd463341d13a042788c1d44950267a7cb73e4148bfdced1b3e846f76d"
+        }
       }
     },
     {
@@ -674,6 +690,54 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "b5a7feefcfbc469c16316fd95e5fbfd3e98f8b37466a532970abc17d7a31a1cb",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST45.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "K-12 EDUCATIONAL OPTIONS. The State of Maryland should continue to expand existing funding to provide scholarships for low-income students who wish to attend the K-12 nonpublic school best suited for their educational needs.",
+      "note": "Statement 3 of the candidate survey, which the candidates marked agree or disagree.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9e3fc84092cfc695b44fb4a20785e1209618469b7990162b6569a2043148e348",
+          "sha256": "9e3fc84092cfc695b44fb4a20785e1209618469b7990162b6569a2043148e348"
+        }
+      }
+    },
+    {
+      "id": "d59030f0df169e3287f3602d2d09af782d4a3ea3d80eecc89a2b61d1870f3fe4",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST45.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I agree with this because it gives low-income students in Maryland more chances to go to schools that fit their needs. Expanding scholarships helps make education more fair, not just based on money. It can also help students succeed long-term by putting them in environments where they can do their best.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/27e0562c34b33c0214f884ce86d081197c144bb7a31aabc1d4a6ba8cf5a57224",
+          "sha256": "27e0562c34b33c0214f884ce86d081197c144bb7a31aabc1d4a6ba8cf5a57224"
+        }
       }
     }
   ],

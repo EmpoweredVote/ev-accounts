@@ -1,6 +1,31 @@
 {
   "politician_id": "ee4f4c8b-c3b9-48cb-876e-85dd1f3709f2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8e310d0df747a8e59042c85d22fc9314b493331ea103144a0249849a07b7ece1",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST22.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Every child in Maryland deserves access to an education that meets their unique needs. I support continuing thoughtful investment in scholarship programs that expand opportunities for low-income families to choose the best K-12 setting for their children, including nonpublic schools.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/fb5bb17cfd6c718f8e0a15fb6860da76e2e141e7d44670b8f42ec3eb61346d8a",
+          "sha256": "fb5bb17cfd6c718f8e0a15fb6860da76e2e141e7d44670b8f42ec3eb61346d8a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

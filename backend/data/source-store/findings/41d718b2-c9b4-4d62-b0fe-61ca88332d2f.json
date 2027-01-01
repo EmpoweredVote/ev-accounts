@@ -1,6 +1,55 @@
 {
   "politician_id": "41d718b2-c9b4-4d62-b0fe-61ca88332d2f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "85bf52991599418f112dca780c466e1d0cbba49492fb2a3ad757930933a18513",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/06/DIST5-R.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I support fully scholarship programs for low-income students;",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/01c0a0f2ba436946f6aed336de6068013caea26e7bb975a36714c7ab4a1a0aef",
+          "sha256": "01c0a0f2ba436946f6aed336de6068013caea26e7bb975a36714c7ab4a1a0aef"
+        }
+      }
+    },
+    {
+      "id": "2a2b31fd821f81f57818f74d01e6b8cae7ed9e4ac368551217b759c4cd1d6c37",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/06/DIST5-R.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I would also like to champion legislation to help facilitate school choice and help parents offset the cost of private school tuition, after-school tutor programs, etc.",
+      "note": "Answer to a candidate questionnaire.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 52",
+        "fetched_at": "2027-01-01T12:41:30Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/01c0a0f2ba436946f6aed336de6068013caea26e7bb975a36714c7ab4a1a0aef",
+          "sha256": "01c0a0f2ba436946f6aed336de6068013caea26e7bb975a36714c7ab4a1a0aef"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
