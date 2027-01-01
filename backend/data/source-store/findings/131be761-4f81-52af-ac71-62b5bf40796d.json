@@ -1,6 +1,70 @@
 {
   "politician_id": "131be761-4f81-52af-ac71-62b5bf40796d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d94371b2c2cd08e70b7a3b7e90978f03c5a1435d320049fbff78dfb6c8f77ea4",
+      "kind": "record",
+      "url": "https://www.salisburypost.com/?p=443701",
+      "date": "2020-01-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Second Amendment resolution: county board vote",
+      "note": "Rowan County Board of Commissioners, 2020-01-10: yea (unanimous), as chair, from a newspaper report; the count is not given and the minutes were not read. The resolution says the county opposes any law that breaks the right to bear arms; it makes no new local law.",
+      "subjects": [
+        "Second Amendment",
+        "county resolution"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
+        "fetched_at": "2027-01-01T20:31:00.323Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "117151ca2cc08bf3fa41774e097580058ec4138e2007cdaa3e0779ea93b1292d",
+      "kind": "own-words",
+      "url": "https://www.salisburypost.com/?p=443701",
+      "date": "2020-01-10",
+      "date_precision": "day",
+      "passage": "“We are for the lawful use of firearms and do not in any way defend unlawful use,”",
+      "note": "Words of this person as chair of the county board, as quoted in a newspaper, before the vote on the resolution.",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
+        "fetched_at": "2027-01-01T20:31:00.323Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1be938cda471952e0abdecd75cd6c396717cb47698130a19ce06b83bc2a542cd",
+      "kind": "own-words",
+      "url": "https://www.salisburypost.com/?p=443701",
+      "date": "2020-01-10",
+      "date_precision": "day",
+      "passage": "“This is an easy thing for us. Rowan County wants to be a community that values our right to self-defense.”",
+      "note": "Words of this person as chair of the county board, as quoted in a newspaper, before the vote on the resolution.",
+      "subjects": [
+        "Second Amendment",
+        "self-defense"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
+        "fetched_at": "2027-01-01T20:31:00.323Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -32,6 +96,276 @@
       "found": 0,
       "at": "2027-01-01T17:29:56Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 3,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "this person did not answer a TV station's questions on the photo ID amendment",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.323Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "a newspaper of 2023 quotes only a few words of this person on county money for homeless services; they take no side; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.324Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.324Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.324Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Greg Edds North Carolina House same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Greg Edds North Carolina House Rowan County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "28 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Rowan County Board of Commissioners, chair",
+        "gap: the minutes of that board were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/gregory-greg-c-edds-c6df97e6-b139-4605-abd1-eca5f5b73177",
+        "closed to our tools: https://justfacts.votesmart.org/candidate/biography/163158/greg-edds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T20:31:00.324Z",
+      "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
     }
   ]
 }
