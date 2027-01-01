@@ -122,7 +122,7 @@ export async function loadRoster(
        JOIN essentials.politicians p ON p.id = ot.politician_id
        JOIN essentials.offices o ON o.id = ot.office_id
        ${officeJoins}
-      WHERE p.is_active AND ot.term_start > $1::date AND ot.term_start <= $1::date + $2::int
+      WHERE p.is_active AND ot.term_start > $1::date AND ot.term_start <= $1::date + $2::int -- @term-start-ok: only terms still to begin; undated terms are already in the sitting query
       ORDER BY ot.term_start, ot.politician_id`,
     [asOf, TERM_AHEAD_DAYS],
   );
