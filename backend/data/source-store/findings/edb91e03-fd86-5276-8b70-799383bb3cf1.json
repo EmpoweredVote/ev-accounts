@@ -124,6 +124,55 @@
           "sha256": "973b0979f8b51b6e182bdd5fddd62cd20d2c05061c8996747e14bc59f7088018"
         }
       }
+    },
+    {
+      "id": "e6a0278b39b1d5df5b850bb436f18c89acfa2d8bbe1ca0fdd99072fb2edacfd9",
+      "kind": "own-words",
+      "url": "https://www.foxbangor.com/news/candidates-for-bangor-city-council-and-their-platforms/article_77e42738-9394-4914-a27a-8845032c2df0.html",
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "passage": "\"If the council was functioning more effectively, I think homelessness would not be the crisis it feels like right now,\"",
+      "note": "Said as a candidate for the city council of Bangor, Maine, in the fall of 2026. Printed by Fox Bangor. It names no measure.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e9c8e7b885d76ad2b49df18392de282b08c35e36d06f0a9212cb4d31a356be35",
+          "sha256": "e9c8e7b885d76ad2b49df18392de282b08c35e36d06f0a9212cb4d31a356be35"
+        }
+      }
+    },
+    {
+      "id": "b04fc2661eefdece12f2648d802161ff0ef0d5b2d3b940b024eff951dd7dc5d5",
+      "kind": "own-words",
+      "url": "https://www.foxbangor.com/news/candidates-for-bangor-city-council-and-their-platforms/article_77e42738-9394-4914-a27a-8845032c2df0.html",
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "passage": "\"If there is an increase in revenue coming into the city, form all sources, that helps us address a lot of the issues that we could be focusing on, including homelessness,\"",
+      "note": "Said as a candidate for the city council of Bangor, Maine, in the fall of 2026. Printed by Fox Bangor. It names no measure.",
+      "subjects": [
+        "homelessness",
+        "city revenue"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e9c8e7b885d76ad2b49df18392de282b08c35e36d06f0a9212cb4d31a356be35",
+          "sha256": "e9c8e7b885d76ad2b49df18392de282b08c35e36d06f0a9212cb4d31a356be35"
+        }
+      }
     }
   ],
   "searches": [
@@ -368,6 +417,20 @@
       "found": 0,
       "at": "2026-12-31T19:35:33.941Z",
       "by": "late additions step 27 (Haiku searches, pages read by the head)"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "city revenue",
+        "homelessness"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://www.foxbangor.com/news/candidates-for-bangor-city-council-and-their-platforms/article_77e42738-9394-4914-a27a-8845032c2df0.html"
+      ],
+      "found": 2,
+      "at": "2026-12-31T22:50:32.310Z",
+      "by": "late additions step 34 (pages opened by a person)"
     }
   ]
 }

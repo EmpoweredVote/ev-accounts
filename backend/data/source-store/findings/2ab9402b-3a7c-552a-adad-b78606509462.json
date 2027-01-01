@@ -446,6 +446,56 @@
           "sha256": "efe724cf0821d1995f5fc24884dccd742321f0e3dbc56f2d25466b478e09293d"
         }
       }
+    },
+    {
+      "id": "566bed904a642901124d004609ecbe2026b9d0b0bdd71185c127a32ea5e54225",
+      "kind": "own-words",
+      "url": "https://www.mainepublic.org/maine/2023-11-21/portland-council-rejects-proposal-to-ban-encampment-sweeps",
+      "date": "2023-11-21",
+      "date_precision": "day",
+      "passage": "\"That means that 170 people currently in tents will have the ability to go into shelter starting next week,\"",
+      "note": "Said as mayor of Portland, Maine, at the council meeting of November 20, 2023, on 50 new beds in the city shelter and a new shelter that would free 120 more. The council that night rejected a plan to stop clearing tent camps. Printed by Maine Public.",
+      "subjects": [
+        "shelter beds",
+        "tent encampments"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/270ff7b2270cf130b53377de90e92bb0dad73707edd7d2447b95bc1552407d18",
+          "sha256": "270ff7b2270cf130b53377de90e92bb0dad73707edd7d2447b95bc1552407d18"
+        }
+      }
+    },
+    {
+      "id": "e3d52a5714698726d637dc1410f0b93381c13f73fbbc1424f4be3d19c252e6ab",
+      "kind": "own-words",
+      "url": "https://www.mainepublic.org/maine/2023-11-21/portland-council-rejects-proposal-to-ban-encampment-sweeps",
+      "date": "2023-11-21",
+      "date_precision": "day",
+      "passage": "\"We need a commitment to moving people indoors, because if we wait for them to make that choice, well, that's what we've been doing since May.\"",
+      "note": "Said as mayor of Portland, Maine, at the council meeting of November 20, 2023, on people who live in tent camps. The council that night rejected a plan to stop clearing the camps. Printed by Maine Public.",
+      "subjects": [
+        "tent encampments",
+        "moving people into shelter"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 34 (pages opened by a person)",
+        "fetched_at": "2026-12-31T22:50:32.310Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/270ff7b2270cf130b53377de90e92bb0dad73707edd7d2447b95bc1552407d18",
+          "sha256": "270ff7b2270cf130b53377de90e92bb0dad73707edd7d2447b95bc1552407d18"
+        }
+      }
     }
   ],
   "searches": [
@@ -804,6 +854,21 @@
       "found": 0,
       "at": "2026-12-31T19:35:33.957Z",
       "by": "late additions step 27 (Haiku searches, pages read by the head)"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "moving people into shelter",
+        "shelter beds",
+        "tent encampments"
+      ],
+      "places": [
+        "pages that refuse our tools, opened by a person on 2026-12-31, read whole for this topic: https://www.mainepublic.org/maine/2023-11-21/portland-council-rejects-proposal-to-ban-encampment-sweeps"
+      ],
+      "found": 2,
+      "at": "2026-12-31T22:50:32.310Z",
+      "by": "late additions step 34 (pages opened by a person)"
     }
   ]
 }
