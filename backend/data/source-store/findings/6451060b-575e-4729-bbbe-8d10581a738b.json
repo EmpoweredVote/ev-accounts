@@ -637,6 +637,56 @@
         "fetched_at": "2027-01-01T07:53:54Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3b1da89fcf66cc7bba44b704d7685130d6938b5373e928cc7955423fd78bd41c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78974?SessionId=127",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1323-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-05-15: nay (tally 30–28); census gate: none.",
+      "subjects": [
+        "SB 1323 (2023 Arizona Regular Session): schools; sexually explicit materials; classification"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0df3a15f80c657baacef40de3214e290b6ec819ca4ca235e876f9e7a65e47abb",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79375?SessionId=127",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1696-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-05-15: nay (tally 31–27); census gate: none.",
+      "subjects": [
+        "SB 1696 (2023 Arizona Regular Session): sexually explicit materials; government; prohibition"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
