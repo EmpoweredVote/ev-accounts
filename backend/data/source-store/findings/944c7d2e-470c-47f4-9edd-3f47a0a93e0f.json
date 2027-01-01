@@ -2931,6 +2931,49 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "110165c45c8cb3255a020df791f5eb0ead9772aed9be61da427102b176e5ab17",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/84/2005/0/HF/2116/versions/0/",
+      "date": "2005-03-23",
+      "date_precision": "day",
+      "passage": "limiting contributions to political committees, political funds, and political party units",
+      "note": "First author of the bill, by the official bill page at https://www.revisor.mn.gov/bills/84/2005/0/HF/2116. As filed: a committee or fund may take at most $1,000 a year from one person or group, a party unit at most $500; the section is new. A committee later took these limits out, and the bill did not pass.",
+      "subjects": [
+        "to limit gifts to parties and to political committees"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "instrument_id": "MN-HF-2116-2005",
+      "act": "sponsor",
+      "motion": "first author of the bill"
+    },
+    {
+      "id": "59981e535c84f024860229959745d274e8806546cd1ffdfa48bfca4039576002",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2010/03/08/seifert-targets-emmer-on-campaign-finance-bill",
+      "date": "2010-03-08",
+      "date_precision": "day",
+      "passage": "Let people decide elections, don't let government rules decide the outcomes.",
+      "note": "Own words to MPR News about HF 2116 of 2005, when Emmer was a candidate for governor of Minnesota. Just before: \"we don't have the same concerns because we are moving toward a direction where always should have been which is freedom.\" The reporter adds, in the reporter's words, that Emmer does not support limits at all.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

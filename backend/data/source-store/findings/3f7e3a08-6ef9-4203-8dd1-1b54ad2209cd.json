@@ -3477,6 +3477,52 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9a0e590fbbb658ebba288107e2651a6dc95b03929454c7f927f70faede282cbc",
+      "kind": "record",
+      "date": "2002-02-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2356-HAMDT-ARMEY-13-2002",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US House, on the amendment, 2002-02-13: yea (tally 179-249), by the official roll call at https://clerk.house.gov/evs/2002/roll019.xml. Money given to parties outside the federal limits is called soft money. The author of the amendment opposed the main bill.",
+      "subjects": [
+        "to stop national parties from taking gifts outside the federal limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2002-02-13/html/CREC-2002-02-13-pt2-PgH369.htm",
+      "passage": "A national committee of a political party (including a national congressional or Senatorial campaign committee of a political party) may not solicit, receive, or direct to another person a contribution, donation, or transfer of funds or any other thing of value, or spend any funds, that are not subject to the limitations, prohibitions, and reporting requirements of this Act"
+    },
+    {
+      "id": "4707208cb06006e733721c2e71d75b1a8cd13e9c57c96fa3792577030ace0513",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-109hr1316rh/html/BILLS-109hr1316rh.htm",
+      "date": "2005-06-22",
+      "date_precision": "day",
+      "passage": "to repeal the limit on the aggregate amount of campaign contributions that may be made by individuals during an election cycle",
+      "note": "Listed on the bill as reported: \"Additional sponsors: ... Mr. Wilson of South Carolina\". The bill also ends the limit on what parties may spend for their candidates, and raises limits on political committees.",
+      "subjects": [
+        "to end the limit on what one person may give in total in an election cycle"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "instrument_id": "US-HR-1316-2005",
+      "act": "sponsor",
+      "motion": "cosponsored the bill"
     }
   ],
   "searches": [

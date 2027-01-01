@@ -1728,6 +1728,49 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2e311894281eac3c21e3230d9dbc57db7ccf99b44cd7abc1e504c5105a2fb874",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-1994-09-22/html/CREC-1994-09-22-pt2-PgS28.htm",
+      "date": "1994-09-22",
+      "date_precision": "day",
+      "passage": "I have consistently supported legislation that would eliminate PAC contributions completely.",
+      "note": "Own speech in the Senate (Mr. GRASSLEY). A PAC is a political committee that collects gifts and gives to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d9181e60b084c5b062e57a3f33156b1c8ee9f6599706245f1b40334f25888298",
+      "kind": "record",
+      "date": "2001-03-28",
+      "date_precision": "day",
+      "instrument_id": "US-S-27-SAMDT-149-2001",
+      "act": "yea",
+      "motion": "On the amendment",
+      "note": "US Senate, on the amendment, 2001-03-28: yea (tally 84-16), by the official roll call at https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00055.xml. Subparagraph (A) is the limit on what a person may give to one candidate for each election.",
+      "subjects": [
+        "to raise the limit on what one person may give to a candidate from $1,000 to $2,000"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 56",
+        "fetched_at": "2027-01-01T09:56:15Z",
+        "method": "curl"
+      },
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2001-03-28/html/CREC-2001-03-28-pt1-PgS3022-5.htm",
+      "passage": "in subparagraph (A), by striking ``$1,000'' and inserting ``$2,000''"
     }
   ],
   "searches": [

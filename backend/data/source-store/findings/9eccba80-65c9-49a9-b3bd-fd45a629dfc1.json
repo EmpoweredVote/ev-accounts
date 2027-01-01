@@ -1,6 +1,27 @@
 {
   "politician_id": "9eccba80-65c9-49a9-b3bd-fd45a629dfc1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4ab91025e84eb810371527f4699d7eee8756c56fed512f288c510178a3b08734",
+      "kind": "own-words",
+      "url": "https://rhee4arcadia.com/#:~:text=I%E2%80%99m%20self-funding%20my%20campaign%20and%20not%20accepting",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I’m self-funding my campaign and not accepting financial donations",
+      "note": "Own words about campaign money (step 57). The page opens: \"Steve Rhee 4 Arcadia - Public Safety, Homelessness are Priorities Skip to content Rhee 4 Arcadia One Arcadia Meet Steve Why My Priorities Endorsements Testimonials Map Contact Me Instagram page opens\". Just before these words: \"olunteer, and a local business owner, I’m dedicated to Arcadia, public safety, homelessness solutions, and truly listening to the needs of our residents and business owners. See more + + + + + + No Special Interests. No Campaign Donations.\". Just after: \"because I want residents to know that when I make a decision, my responsibility is to our community, not donors, not outside organizations,\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 57",
+        "fetched_at": "2027-01-01T11:06:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

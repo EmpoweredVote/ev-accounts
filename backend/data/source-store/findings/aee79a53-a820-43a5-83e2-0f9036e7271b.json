@@ -1,6 +1,27 @@
 {
   "politician_id": "aee79a53-a820-43a5-83e2-0f9036e7271b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3269ce6b278b66e12ab4d366887e4ded35ad3964876cf151cb7eb1bd8e2d544d",
+      "kind": "own-words",
+      "url": "https://ball4yall.com/#:~:text=We%20do%20not%20accept%20donations%20from%20PACs",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "We do not accept donations from PACs, corporate PACs, or corporations.",
+      "note": "Own words about campaign money (step 57). The page opens: \"Drew Ball for Asheville City Council 0 Skip to Content Open Menu Close Menu Open Menu Close Menu A Resilient Recovery Real Affordability Strong Neighborhoods, Arts & Small Businesses Drew Ball current\". Just before these words: \"Drew If you’d like to receive e-mail or text communication from Drew’s campaign (Ball 4 Yall AVL), please submit your info and we will be in touch. We can't wait to hear from you! This campaign is powered by people, not special interests.\". Just after: \"Become Friends on Social Media LinkedIn Insta Facebook PAID FOR BY BALL 4 YALL AVL Drew wants to hear from you! Cell (828) 333-7286 Address\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 57",
+        "fetched_at": "2027-01-01T11:17:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -19,7 +19,7 @@
  *              holds the person. Look for their second, active record: give THAT a result, then a reason line under the id printed
  *              here. (J.D. Ford, U.S. House, had none on six topics: the roster's gaps file named the row, nobody read it. 2026-12-30)
  * --tracker writes everybody without a result who was searched, for the tracker page ("searched, result not written yet").
- * It keeps the people the file already names who still have no result: older searches are not all in the store.
+ * It WRITES that file, and refuses one that is not such a list. It keeps the people the file already names who still have no result: older searches are not all in the store.
  * --pages writes every address that a reason names, with everyone who waits for it: the start of the list of pages to open with a
  * person (STAGE5 section 9). Healthcare closed twice with a list of one site while the reasons of 274 people named 194 closed pages (2026-12-31).
  * Reads the database and the store. Exit 0: everybody is leaving or has a reason. Exit 1: the others are named. Exit 2: nothing checked.
@@ -80,6 +80,14 @@ export function inactiveWinners<W extends { politician_id: string | null; is_act
 export function trackerIds(left: { politician_id: string; searched: boolean }[], before: string[]): string[] {
   const kept = new Set(before);
   return left.filter((r) => r.searched || kept.has(r.politician_id)).map((r) => r.politician_id).sort();
+}
+
+/** The ids in a searched/<key>.json file. Any other file is refused: --tracker once replaced the hand-kept progress.json (2027-01-01). */
+export function trackerFileIds(text: string, file: string): string[] {
+  const d = JSON.parse(text) as { ids?: unknown } | null;
+  const other = d && typeof d === 'object' ? Object.keys(d).filter((k) => !['_readme', 'asOf', 'ids'].includes(k)) : [];
+  if (!d || !Array.isArray(d.ids) || other.length) throw new Error(`${file} is not a list of searched people, so it is not overwritten. --tracker takes <s3-tracker>/searched/<key>.json`);
+  return d.ids as string[];
 }
 
 export function parseReasons(text: string): Map<string, string> {
@@ -146,7 +154,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const n = (g: Group) => left.filter((r) => r.group === g).length;
   console.log(`${topic}: ${roster.length} on today's roster, ${left.length} without a result: ${n('leaving')} leaving, ${n('reason')} with a reason on file, ${n('searched')} searched without a reason, ${n('unsearched')} neither`);
   if (val('--tracker')) {
-    const file = val('--tracker')!, before: string[] = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).ids ?? [] : [];
+    const file = val('--tracker')!, before = existsSync(file) ? trackerFileIds(readFileSync(file, 'utf8'), file) : [];
     const ids = trackerIds(left, before);
     console.log(`tracker: ${ids.length} searched without a result (${left.filter((r) => r.searched).length} from the store, the rest already in the file)`);
     writeFileSync(file, JSON.stringify({ _readme: "Officials a finished search batch covered, from the source store. Only these may be called 'searched' on the page; anyone else without a result is 'no result yet'.", asOf: new Date().toISOString().slice(0, 10), ids }));
