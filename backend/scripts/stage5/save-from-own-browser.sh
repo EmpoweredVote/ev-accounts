@@ -1,0 +1,53 @@
+#!/bin/zsh
+# save-from-own-browser.sh <out dir> <url> : opens one page in the person's own Vivaldi, saves it with the browser's own
+# save command as <out dir>/<key>.html, writes its text beside it as .txt, and closes only that tab. macOS only.
+#
+# 🔴 Only with the person present, and only for pages they said yes to in this session. One page at a time.
+# 🔴 Exit 3 = a human check or a block page: stop there. The person answers it or the page stays closed.
+# Only a tab that was not open before is saved and closed, so the person's own tabs on the same site are safe. That
+# check was added when the script came into the repo (2027-01-01) and has not run in a browser yet: watch the first use.
+# Exit 1 = usage, 2 = no matching tab or nothing saved. WAIT=<seconds> gives a slow page longer (default 7).
+# The file goes to the store after: npm run page -- save --manifest <tsv> (how: "opened with <person> present").
+set -u
+[ $# -eq 2 ] && [ -d "$1" ] || { echo "usage: $0 <out dir> <url>"; exit 1; }
+B=${1:A}; u=$2
+[[ $u == http://* || $u == https://* ]] || { echo "not a web address: $u"; exit 1; }
+n=$(printf '%s' "$u" | md5 | cut -c1-8)
+f=$B/$n.html; k=${u#*://}; k=${k%%/*}
+[ -e "$f" ] && { echo "already saved: $f"; exit 1; }
+before=$(osascript -e 'tell application "Vivaldi" to get id of tabs of windows' 2>/dev/null)
+[ -n "$before" ] || { echo "cannot list the open tabs (start Vivaldi with one tab, allow Automation): nothing opened"; exit 2; }
+open -a Vivaldi "$u"; sleep ${WAIT:-7}
+timeout 25 osascript - "$f" "$k" ", ${before}, " <<'A'
+on run argv
+ set p to item 1 of argv
+ set k to item 2 of argv
+ set old to item 3 of argv
+ tell application "Vivaldi"
+  repeat with w in windows
+   repeat with t in tabs of w
+    if (URL of t) contains k and old does not contain (", " & (id of t) & ", ") then
+     set r to (title of t) & " | " & (URL of t)
+     save t in (POSIX file p) as "only html"
+     delay 2
+     close t
+     return r
+    end if
+   end repeat
+  end repeat
+ end tell
+ return "NO TAB"
+end run
+A
+[ -s "$f" ] || { echo "nothing saved"; exit 2; }
+python3 -I - "$f" <<'P' || exit 3
+import html, re, sys
+h = open(sys.argv[1], errors='ignore').read()
+b = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', h)
+t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?i)</?(br|p|div|li|h\d)[^>]*>', '\n', b)))
+t = re.sub(r'\n\s*\n+', '\n', re.sub(r'[ \t\r\xa0]+', ' ', t))
+if re.search(r'just a moment|cf-chl|verify you are human|you have been blocked|access denied', h, re.I):
+    print('HUMAN CHECK OR BLOCK: stop here'); sys.exit(1)
+open(sys.argv[1][:-5] + '.txt', 'w').write(t)
+print(len(t), re.sub(r'\s+', ' ', t)[:300])
+P
