@@ -1533,6 +1533,51 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c46c81643077e97721791f0ee899b0b4a5d9ded55f83b1bb0c8e0e3ef6e80148",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "nay",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On passage, 2021-03-03: nay (tally 220-210).",
+      "subjects": [
+        "to change many rules on voting, campaign money and ethics; one part would give House candidates who join a voluntary program six dollars fro"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "87f20bf79c76bab0755c75b3894ea426d4c2e45853a87becbfd840662ca89fbd",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7039.htm",
+      "date": "2026-12-11",
+      "date_precision": "day",
+      "passage": "I said at least we need to help people who create super-PACs to disclose how much government money they take.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Congressional Record, Volume 172 Issue 189 (Friday, December 11, 2026) [Congressional Record Volume 172, Number 189 (Friday, December 11, 2026)] [House] [Pages H7039-H7043] From the Congressional Reco\". Just before these words: \"even on our side. I see that happening, and it distracts people from real issues. It is becoming a very sophisticated machine. It is becoming more and more dangerous for the country, and the power of money is becoming more dangerous. Both parties talk about reforms. No one wants to do any reforms.\". Just after: \"At least we will know that you are buying elections with our own money, or at least spending against, because it has become very clever now. They will do it in the primaries, the general, and even pl\". Terms: a super PAC is a group that may take and spend any amount but may not give to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

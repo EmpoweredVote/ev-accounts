@@ -414,6 +414,51 @@
         "fetched_at": "2026-12-30T16:27:38Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b9040d7e3d1176dde54f17365e40d3c489a5b430e5c3391164aeb49f5ecbfa33",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-414-2025",
+      "act": "yea",
+      "motion": "House House Vote #503 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "GA House, House House Vote #503 - 2025-2026 Regular Session, 2026-02-11: yea (tally 169–0).",
+      "subjects": [
+        "to make the campaign money rules of Georgia cover people and groups from outside the state, and to give the state ethics commission more pow"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0d061a264b9d628b3cc1205e352ff088332ca55e6958a459260f732cfe86013a",
+      "kind": "own-words",
+      "url": "https://voteforgabe.com/issues/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Gabe will advocate for policies that prevent corruption in State Government, reform our broken campaign finance system, and prevent political insiders from profiting with taxpayer dollars.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Issues | Gabe Okoye for Georgia State House 102 Home Meet Gabe Issues Endorsements Take Action Contact Us Donate Issues contribute Expanding Access to Healthcare for Every Georgian Rising healthcare c\". Just before these words: \"e services in our schools including mental healthcare, while opposing efforts to stop requiring vaccinations in our schools. Our students deserve to be healthy at school, learning in safe classrooms that are well resourced. Transparency and Ethics Transparency and ethics in government is important,\". Just after: \"Gabe will pursue an audit of state government contracting and operations, and advocate for policies that hold those who damage the public trust accountable. Investments To Strengthen Our Community Ga\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

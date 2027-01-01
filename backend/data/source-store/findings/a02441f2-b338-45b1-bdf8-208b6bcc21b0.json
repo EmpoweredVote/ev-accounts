@@ -1808,6 +1808,51 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "25c6aa38e23150a9748b78f348199b3fed8cb3b28f87f1cd28d8f72d32c417ab",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0321.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-321-2026",
+      "act": "yea",
+      "motion": "Senate/ concurs with House amendment",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "UT Senate, Senate/ concurs with House amendment, 2026-03-06: yea (tally 24–0).",
+      "subjects": [
+        "to make candidates for city and town office file a money report every year until they close their campaign account"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e947a8765495f7b12be7a1d431c56e5be2d2ad3a34071e2fa7e980102dcffd95",
+      "kind": "own-words",
+      "url": "https://universe.byu.edu/metro/an-overview-of-congressional-candidates-across-utahs-redrawn-districts",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "“We can’t bring down the cost of housing, health care, or groceries when the people writing the laws answer to billionaires and corporate PACs instead of the people paying the bill,” he said.",
+      "note": "Own words about campaign money (step 60). The page opens: \"An overview of congressional candidates across Utah’s redrawn districts - BYU Daily Universe Close Home Burger Menu Icon Skip to main content Menu Search Home Campus Metro Sports In-Depth Metro An ove\". Just before these words: \"ting the environment, lowering costs, building economic security for working families, defending democracy and defending human rights. Nate Blouin (Progressive) State Sen. Nate Blouin said running was an easy decision, driven by concerns over economic inequality and corporate influence in politics.\". Just after: \"“That’s the most urgent issue, because nothing else gets fixed until we deal with it.” Blouin’s campaign emphasizes reducing corporate influence in Washington and fighting against the “corporate PAC\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
