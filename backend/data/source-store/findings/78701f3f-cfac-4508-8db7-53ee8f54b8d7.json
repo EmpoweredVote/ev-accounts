@@ -1,0 +1,73 @@
+{
+  "politician_id": "78701f3f-cfac-4508-8db7-53ee8f54b8d7",
+  "findings": [
+    {
+      "id": "c2eb914e09354c90088b14287ec39bd2baaa918888d163942c410280c7b46878",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2021/7045/ByCategory",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7045-2021",
+      "act": "yea",
+      "motion": "Third Reading RCS#192",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#192, 2021-04-21: yea (tally 79–36).",
+      "subjects": [
+        "let more families get state scholarships for private school, up to about 3.75 times the poverty level, and put the state's scholarships for "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "aa39fd2c6fd69d5fc050aa59fabce8ca5020a4d86d0bb1fbac0612161d1a3c65",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/7070",
+      "date": "2019-04-30",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-7070-2019",
+      "act": "yea",
+      "motion": "Third Reading RCS#304",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "FL House, Third Reading RCS#304, 2019-04-30: yea (tally 76–39).",
+      "subjects": [
+        "change several education rules, including creating state scholarships for private school for families earning up to three times the poverty "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "api"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Bryan Avila of Florida Lieutenant Governor said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Bryan Avila Florida Lieutenant Governor school vouchers\": finished",
+        "27 pages listed, 19 opened and read, 8 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:29:56Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

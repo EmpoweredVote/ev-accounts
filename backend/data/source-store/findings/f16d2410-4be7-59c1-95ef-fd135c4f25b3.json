@@ -1,0 +1,43 @@
+{
+  "politician_id": "f16d2410-4be7-59c1-95ef-fd135c4f25b3",
+  "findings": [
+    {
+      "id": "584946fa7c4a9eae4961fc23c274fd22e6e012d0835b97d8bdd036298da745f6",
+      "kind": "own-words",
+      "url": "https://www.solomonfornc.com/#:~:text=Fully%20fund%20public%20schools%20%2D%20not%20vouchers",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Fully fund public schools - not vouchers - and ensure smaller classes, fair discipline, and real resources for every student.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has L'Bertrice Solomon of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"L'Bertrice Solomon North Carolina house of representatives school vouchers\": finished",
+        "26 pages listed, 14 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:29:39Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "politician_id": "0067ae56-752a-5917-9e52-c6fc4ada81b3",
+  "findings": [
+    {
+      "id": "a879f1d79d1901048240974f096d87231e7178866aecde41adc2db3491823c9a",
+      "kind": "own-words",
+      "url": "https://wallinfornc.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to stop the so-called “Opportunity Scholarship Program” that is diverting taxpayer dollars to wealthy families who are already sending their kids to private school. Our public school funding should be kept in public schools, not in private schools that are not held to the same education and reporting standards.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Charlie Wallin of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Charlie Wallin North Carolina house of representatives school vouchers\": finished",
+        "27 pages listed, 15 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:43Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}
