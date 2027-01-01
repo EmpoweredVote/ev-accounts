@@ -43,7 +43,11 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 53",
         "fetched_at": "2027-01-01T14:55:39Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/43729c5e95a7d2a0049d09396506ea7b3e000eff60d192b42090e6ea7083963b",
+          "sha256": "43729c5e95a7d2a0049d09396506ea7b3e000eff60d192b42090e6ea7083963b"
+        }
       }
     },
     {
@@ -69,6 +73,33 @@
         "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
         "fetched_at": "2027-01-01T18:14:29.867Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "6b886b8fd942dcecae375e46ac301aa59c8a62957c1bd6e14d59d549d160c721",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20230123_SJNL.pdf",
+      "date": "2023-01-23",
+      "date_precision": "day",
+      "passage": "On the question \"Shall the bill pass?\" (H.F. 68), the vote was: Yeas, 31:",
+      "act": "yea",
+      "motion": "Shall the bill pass?",
+      "instrument_id": "IA-HF-68-2023",
+      "note": "IA Senate, Shall the bill pass? (H.F. 68), 2023-01-23: yea (tally 31–18).",
+      "subjects": [
+        "create state-funded accounts for private school, open to every student from the 2025-26 school year"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f73b36e644f4f6ccbb4fc7ddcbfc63cf2e138a843db0d684b425ce072513ef42",
+          "sha256": "f73b36e644f4f6ccbb4fc7ddcbfc63cf2e138a843db0d684b425ce072513ef42"
+        }
       }
     }
   ],

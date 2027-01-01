@@ -1,6 +1,31 @@
 {
   "politician_id": "364f37dd-cb2e-57d1-b069-88eea8d680aa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5c0f60ca2d5539427dec1651fa3f73662188b8de8bbdd68aa41d04c30d16cee2",
+      "kind": "own-words",
+      "url": "https://idahovoters.com/person/brent-reinke/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I have a number of questions about the voucher system from the stand point of unintended consequences and lessons learned. So as it stands today I am not in favor of expanding the program.",
+      "note": "own words on public money for private school (step 46)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/35766a492693ec499bd3c1f6c26413614c9860f7eddd1767595c590b7eb24741",
+          "sha256": "35766a492693ec499bd3c1f6c26413614c9860f7eddd1767595c590b7eb24741"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

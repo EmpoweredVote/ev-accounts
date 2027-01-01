@@ -239,6 +239,33 @@
         "fetched_at": "2026-12-28T15:33:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ba6b5d24aadeec42c34ee6ab0990e44c7f007d7701a656cb19e45b417ff6e4ab",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/041025.pdf",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "passage": "Resolución Conjunta de la Cámara 31 son considerados en Votación Final, la que tiene efecto con el siguiente resultado: VOTOS AFIRMATIVOS",
+      "act": "yea",
+      "motion": "final vote",
+      "instrument_id": "PR-PS-135-2025",
+      "note": "PR Senate, final vote on PS 135, 2025-04-10: yea (tally 25–0).",
+      "subjects": [
+        "let children of domestic violence victims move to a school of the family's choice, with priority for a government certificate that can also "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/87c4e1e384c666875cfea3941a1edb17f1552cfa394be50751333a644cc5bb6a",
+          "sha256": "87c4e1e384c666875cfea3941a1edb17f1552cfa394be50751333a644cc5bb6a"
+        }
+      }
     }
   ],
   "searches": [

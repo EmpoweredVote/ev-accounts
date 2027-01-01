@@ -1126,6 +1126,31 @@
         "fetched_at": "2026-12-30T23:40:33Z",
         "method": "api"
       }
+    },
+    {
+      "id": "bd615596f5dd8c32aefec769cdd2c3cf753e6db5799fb2c33595e976adcb39bd",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo1382.html",
+      "date": "2017-02-14",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1382-2017",
+      "act": "nay",
+      "motion": "final passage as amended",
+      "note": "ND House, final passage as amended, 2017-02-14: nay (tally 72–17). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "have a legislative committee study a school choice program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

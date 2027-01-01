@@ -288,6 +288,60 @@
         "fetched_at": "2026-12-31T22:51:21Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ba6b5d24aadeec42c34ee6ab0990e44c7f007d7701a656cb19e45b417ff6e4ab",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/041025.pdf",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "passage": "Resolución Conjunta de la Cámara 31 son considerados en Votación Final, la que tiene efecto con el siguiente resultado: VOTOS AFIRMATIVOS",
+      "act": "yea",
+      "motion": "final vote",
+      "instrument_id": "PR-PS-135-2025",
+      "note": "PR Senate, final vote on PS 135, 2025-04-10: yea (tally 25–0).",
+      "subjects": [
+        "let children of domestic violence victims move to a school of the family's choice, with priority for a government certificate that can also "
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/87c4e1e384c666875cfea3941a1edb17f1552cfa394be50751333a644cc5bb6a",
+          "sha256": "87c4e1e384c666875cfea3941a1edb17f1552cfa394be50751333a644cc5bb6a"
+        }
+      }
+    },
+    {
+      "id": "d550080db3d79685b4cacfb96523bdc84af60568ff6e53a5b79053bfba6993df",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/031918.pdf",
+      "date": "2018-03-19",
+      "date_precision": "day",
+      "passage": "El Proyecto de la Cámara 1441, es considerado en Votación Final por Pase de Lista",
+      "act": "yea",
+      "motion": "final vote",
+      "instrument_id": "PR-PC-1441-2018",
+      "note": "PR Senate, final vote on PC 1441, 2018-03-19: yea (tally 19–8).",
+      "subjects": [
+        "reform the public school system, with new rules for school budgets and for public schools run by nonprofit groups, and to set up certificate"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ba856ed198a4c9a039c28f5a6c554dd5fb3a1d901138a789cb16fe806f5c2d7b",
+          "sha256": "ba856ed198a4c9a039c28f5a6c554dd5fb3a1d901138a789cb16fe806f5c2d7b"
+        }
+      }
     }
   ],
   "searches": [

@@ -25,6 +25,31 @@
         "fetched_at": "2026-12-27T13:37:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ca24e83fba0c637445e0d7586897c2ae90360e6213d3c5f8fcc2fdcb08390494",
+      "kind": "record",
+      "url": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=30926",
+      "date": "2018-03-22",
+      "date_precision": "day",
+      "instrument_id": "NE-LB-295-2017",
+      "act": "nay",
+      "motion": "motion to indefinitely postpone (MO291)",
+      "note": "NE Legislature, motion to indefinitely postpone (MO291), 2018-03-22: nay (tally 10–23). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "give state tax credits for donations that pay private school scholarships, for families with incomes up to twice the limit for reduced-price"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [
