@@ -1443,6 +1443,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "347c86a5811bd8a4f081b15a9dfba6ddeb2d69b582b1071dfa75c1836304d088",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb24-210",
+      "date": "2024-05-06",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-210-2024",
+      "act": "nay",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO House, third reading, passed, 2024-05-06: nay (tally 53–9).",
+      "subjects": [
+        "to change many election rules; one part bars people, governments and companies from other countries from spending money on ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

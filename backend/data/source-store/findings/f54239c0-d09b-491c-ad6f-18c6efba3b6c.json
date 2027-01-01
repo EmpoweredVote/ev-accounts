@@ -522,6 +522,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2de241a411e57bf1c1604d518897dafdcaed51af87286ff4f7bd71d1dc328b17",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=330",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-152-2025",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MO Senate, Third Reading, 2025-03-27: yea (tally 28–2).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

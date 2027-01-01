@@ -1012,6 +1012,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "327753bde98033eb9b05d7c25718490ea5a8905deaa23cf306eda0b2d970f86d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB688",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-688-2026",
+      "act": "nay",
+      "motion": "Passed House with substitute (89-Y 10-N 0-A)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "VA House, Passed House with substitute (89-Y 10-N 0-A), 2026-03-04: nay (tally 89–10).",
+      "subjects": [
+        "to limit gifts to any candidate or political committee to $2,500 a year, to bar companies and other groups from giving, and to cap campaign "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

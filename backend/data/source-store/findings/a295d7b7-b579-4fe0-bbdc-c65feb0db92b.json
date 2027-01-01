@@ -1138,6 +1138,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d927d7b81ce9b8934526c3554bd7b43660632b86acb969c234d556fc28c817a6",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/0900-0999/HB0922SG.pdf",
+      "date": "2024-04-08",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-922-2024",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MS Senate, Passage, 2024-04-08: nay (tally 39–11).",
+      "subjects": [
+        "to make election commissioner an office without party labels; one part stops political parties from raising money for people who run for it"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -996,6 +996,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f8f0083de9343fd5a752966d2e4fe6c39812beeaaa38d108bd7c7ee2f1903e37",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/7041",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-7041-2023",
+      "act": "yea",
+      "motion": "House Passage, Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "FL House, House Passage, Third Reading, 2023-04-26: yea (tally 114–0).",
+      "subjects": [
+        "to change how Space Florida, a state agency for the space industry, is run; one part bars it from giving money to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

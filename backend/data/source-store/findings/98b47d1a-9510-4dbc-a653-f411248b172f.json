@@ -1519,6 +1519,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0222da8825df44805f5c8c48cf823eae39c0e9a1b55cf52b04c724ac84af8de3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3193&session=121&summary=B",
+      "date": "2015-02-03",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3193-2015",
+      "act": "yea",
+      "motion": "Passage Of Bill",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "SC House, Passage Of Bill, 2015-02-03: yea (tally 109–0).",
+      "subjects": [
+        "to change which election a campaign gift counts toward when there is a runoff"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

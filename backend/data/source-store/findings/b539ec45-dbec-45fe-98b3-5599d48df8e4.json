@@ -693,6 +693,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e8071177d25c285b3f70e7dc7184b12c0f877f1de52b89407101af56fb8fb66e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1060",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1060-2022",
+      "act": "nay",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO Senate, third reading, passed, 2022-03-28: nay (tally 20–12).",
+      "subjects": [
+        "to set the first limits on gifts to candidates for school boards"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

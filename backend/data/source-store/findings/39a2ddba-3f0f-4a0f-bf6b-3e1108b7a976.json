@@ -153,6 +153,31 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dfd06653175398a6c9689bf1d56ce9408b431e2ef195efa7a83fa0dcb0be3984",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26650",
+      "date": "2026-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1278-2026",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-23: nay (tally 20–47).",
+      "subjects": [
+        "to bar department heads and some other top state employees from giving to the campaign of the elected state official who hired or appointed "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

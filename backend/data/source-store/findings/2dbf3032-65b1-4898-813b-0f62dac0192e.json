@@ -803,6 +803,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f36a70b8f50cc33930b5f46573d0229a6e1122270bffded7de03844f0a75039c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2015/proposals/reg/asm/bill/ab387",
+      "date": "2015-10-21",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-387-2015",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2015-10-21: yea (tally 61–0).",
+      "subjects": [
+        "to rewrite the state's campaign money law; it would double the limits on gifts to candidates and end limits on gifts to parties, but ban gif"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

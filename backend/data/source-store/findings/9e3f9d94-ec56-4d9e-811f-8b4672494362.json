@@ -1420,6 +1420,31 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "df2cb306402e6770f8ff63c7b9e58d2e306fd35a38282d14a54a091fdc59db25",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20251/SB1050",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1050-2025",
+      "act": "nay",
+      "motion": "Motion to recommit to committee rejected (11-Y 29-N)",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "VA Senate, Motion to recommit to committee rejected (11-Y 29-N), 2025-02-03: nay (tally 11–29).",
+      "subjects": [
+        "to ban corporations from giving to campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

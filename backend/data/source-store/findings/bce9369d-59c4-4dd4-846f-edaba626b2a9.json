@@ -2516,6 +2516,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "585c53b86f5a72e7e5fcefafed5dcb4296ba92ded89b77ada6adbcde26e6c464",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo1362.html",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1362-2017",
+      "act": "yea",
+      "motion": "The question being on the final passage of the bill, which has been read, and has committee recommendation of DO PASS, the roll was called and there were 90 YEAS, 0 NAYS, 0 EXCUSED, 4 ABSENT AND NOT VOTING.",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "ND House, The question being on the final passage of the bill, which has been read, and has committee recommendation of DO PASS, the roll was called and there were 90 YEAS, 0 NAYS, 0 EXCUSED, 4 ABSENT AND NOT VOTING., 2017-02-02: yea (tally 90–0).",
+      "subjects": [
+        "to make small changes to rules on campaign money reports"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -743,6 +743,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cd5990eb8556c7b0a6f6697913cf7db2a1ea371946a0fa7ffb4b95d2027e7b12",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1251/",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1251-2024",
+      "act": "nay",
+      "motion": "House Rules Suspended: Ayes 67 Nays 0 Abs/Excd 3, read in full as required –",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ID House, House Rules Suspended: Ayes 67 Nays 0 Abs/Excd 3, read in full as required –, 2024-04-02: nay (tally 61–8).",
+      "subjects": [
+        "to stop counting groups registered with the Federal Election Commission as political committees under state law"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

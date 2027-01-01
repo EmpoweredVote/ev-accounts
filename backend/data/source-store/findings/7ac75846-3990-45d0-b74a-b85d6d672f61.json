@@ -2198,6 +2198,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8a6f6d379d957977e401fb31119f52f10c81eb7921783888cc18ff9b22685194",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1467/details",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1467-2025",
+      "act": "yea",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "IN Senate, Senate - Third reading, 2025-03-24: yea (tally 47–0).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
