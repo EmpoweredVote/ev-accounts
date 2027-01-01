@@ -2802,6 +2802,51 @@
         "fetched_at": "2026-12-29T02:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "646bbe0c1b014767c2f21f25e1ee3c2dbe7fd02a33a7568d22b1f4a1fd4135e1",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6152&Year=2019&Initiative=false",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6152-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#28)",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#28), 2020-03-04: yea (tally 97–0).",
+      "subjects": [
+        "to make companies that give to campaigns or spend money on elections certify that they are not owned or controlled by people from other coun"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "508c7934280db066e49a3b32879dee605e5d59178195e9011b1572a6e84e71c6",
+      "kind": "own-words",
+      "url": "https://eccwa.org/wp/wp-content/uploads/2025/09/2025_General_Vandana_Slatter.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "my campaign does not and will not take contributions from fossil fuel companies, or utilities that profit at the expense of our climate and communities.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Timestamp 8/26/2025 14:39:30 Candidate's name Vandana Slatter Candidate's email address friendsofvandanaslatter@gmail.com Candidate's phone number 4257770579 Office and position sought (e.g. LD 50 leg\". Just before these words: \"ing all our diverse communities and creating a better future for workers. Please explain how your campaign will address donations from utilities, fossil fuel companies, and corporate PACs? I have always believed that the voices of people—not powerful corporations—should shape our future. That’s why\". Just after: \"Instead, I am proud that my campaign is fueled by grassroots support from neighbors, community leaders, and organizations like the Sierra Club, Jane Fonda Climate PAC, Planned Parenthood, the 48th LD\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

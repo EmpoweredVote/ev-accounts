@@ -452,6 +452,51 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f4249300c412853d8fe3005e90f2afd0a4af46d5154dc15122cd4b1e6572aed6",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2050&year=2026",
+      "date": "2026-05-06",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-2050-2026",
+      "act": "yea",
+      "motion": "Passed Final Reading, as amended (CD 1).",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "HI Senate, Passed Final Reading, as amended (CD 1)., 2026-05-06: yea (tally 25–0).",
+      "subjects": [
+        "to give more public money to candidates who agree to limit their spending, and to raise those spending limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "02e2095da858ebd95ff5832fd50b2a70fee25d0f24706c5b2e98042bb7041343",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2022/07/candidate-qa-state-senate-district-22-samantha-decorte/",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "Yes, I would support banning campaign contributions during the legislative session to prevent potential conflicts of interests",
+      "note": "Own words about campaign money (step 60). The page opens: \"Candidate Q&A: State Senate District 22 — Samantha DeCorte - Honolulu Civil Beat Close Support Us Search for: Search Legislature 2026 Digital Democracy Neighbor Island News Open dropdown menu Maui Cou\". Just before these words: \"to apply to the Legislature or banning campaign contributions during session? Yes, I would support greater transparency efforts in state government and would vote to support enacting provisions of the Sunshine Law, and other open public record laws, on the state Legislature and on state lawmakers.\". Just after: \", and to avoid undue influence on a legislator’s ability to vote for a contributor’s interests above the public’s interest. 8. How would you make the Legislature more transparent and accessible to the\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

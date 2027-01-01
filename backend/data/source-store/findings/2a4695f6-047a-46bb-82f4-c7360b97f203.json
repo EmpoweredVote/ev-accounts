@@ -918,31 +918,6 @@
       }
     },
     {
-      "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
-      "kind": "record",
-      "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
-      "date": "2023-02-23",
-      "date_precision": "day",
-      "instrument_id": "IN-HB-1447-2023",
-      "act": "yea",
-      "motion": "House - Third reading",
-      "gate_by_topic": {
-        "education-library-books": "near-unanimous"
-      },
-      "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
-      "subjects": [
-        "obscene matter and removal requests in school libraries"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
-        "fetched_at": "2026-12-28T16:00:00.000Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "bafcc504a8f9f28b79d4c7df89cfe2ba4ee7ca099102cd656956ea3beb987639",
       "kind": "record",
       "url": "https://iga.in.gov/legislative/2021/bills/house/1005/",
@@ -1437,6 +1412,37 @@
       "found": 0,
       "at": "2026-12-30T12:33:29Z",
       "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "874f356af70d17a22303c4c4a27c0fa45604426e3861e850e7acf39feaf2b622",
+        "kind": "record",
+        "url": "http://iga.in.gov/legislative/2023/bills/house/1447",
+        "date": "2023-02-23",
+        "date_precision": "day",
+        "instrument_id": "IN-HB-1447-2023",
+        "act": "yea",
+        "motion": "House - Third reading",
+        "gate_by_topic": {
+          "education-library-books": "near-unanimous"
+        },
+        "note": "IN House, House - Third reading, 2023-02-23: yea (tally 94–0); census gate: near-unanimous. This vote was on the first House version, before the library part of the final version.",
+        "subjects": [
+          "obscene matter and removal requests in school libraries"
+        ],
+        "topic_keys": [
+          "education-library-books"
+        ],
+        "provenance": {
+          "fetched_by": "roll call or sponsor list in the copies on file (education-library-books step 15)",
+          "fetched_at": "2026-12-28T16:00:00.000Z",
+          "method": "api"
+        }
+      },
+      "reason": "The vote of 2023-02-23 was on the version printed on February 20, 2023, which has no word on libraries or books. The library part was added in conference, and this member was absent from that vote (2023-04-27). A vote on a version without the topic explains nobody.",
+      "at": "2027-01-01T16:35:43.000Z"
     }
   ]
 }

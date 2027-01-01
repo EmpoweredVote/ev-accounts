@@ -812,6 +812,31 @@
           "sha256": "1e43fccfabcbae48fac4bb361dce79210b132f8cf250b87ddda5d1ad24137558"
         }
       }
+    },
+    {
+      "id": "b81a7997edd556fbf461f2f6698c54313d2950fcd21568ca9830923d0bef3c2f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2500-2599/SB2589PS.pdf",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2589-2026",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MS Senate, Passage as Amended, 2026-02-11: nay (tally 39–13).",
+      "subjects": [
+        "to put campaign money reports on one public website that people can search, and to let campaigns file their reports online; as the Senate pa"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

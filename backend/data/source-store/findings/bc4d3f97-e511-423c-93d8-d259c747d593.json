@@ -141,6 +141,51 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "71cd10e1e500e60cf189711edde8df06481498a063307a1586e9bbcca0dfbff0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72212",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-963-2025",
+      "act": "nay",
+      "motion": "House House Vote #633 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA House, House House Vote #633 - 2025-2026 Regular Session, 2026-03-04: nay (tally 140–24).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f4f16628de2a78c24402fbbb4e1ca3fcc013c944efdbee6419e83d557aee2abb",
+      "kind": "own-words",
+      "url": "https://santosforgeorgia.com/#:~:text=emphasizing%20the%20importance%20of%20election%20integrity%3A%20dangers",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "emphasizing the importance of election integrity: dangers of AI deepfakes, and unaccountable outside money.",
+      "note": "Own words about campaign money (step 60). The page opens: \"State Representative Mary Ann Santos Home Meet Mary Ann Santos Delivered Results Read News Articles Contact More Home Meet Mary Ann Santos Delivered Results Read News Articles Contact Home Meet Mary A\". Just before these words: \"Latina elected from Henry County, GA. At the Capitol, she was elected Vice Chair of the Women’s Legislative Caucus, a testament of her leadership and commitment to the people of Georgia. Representative Mary Ann Santos delivers a powerful final address at the Georgia House of Representatives Chamber\". Just after: \"DISTRICT 117 Follow work Home Mary Ann Santos 922 Hwy 81 East, Suite 224, McDonough, GA 30252 Copyright © 2024 Mary Ann Santos for Georgia - All Rights Reserved. Powered by\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

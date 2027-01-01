@@ -1233,6 +1233,51 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "30edee865e89b47e5030e216d34aa8beaee9eee5356d923b0e88cad6588aa91f",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/59920",
+      "date": "2021-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-221-2021",
+      "act": "nay",
+      "motion": "Passage: House Vote #270",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA House, Passage: House Vote #270, 2021-03-18: nay (tally 96–69).",
+      "subjects": [
+        "to let the governor, the lieutenant governor, party nominees for those offices and party caucuses in the legislature run leadership committe"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e17c13236eda194f285fc9226b86b26a0893ab2df790a0fa178810914c9f245c",
+      "kind": "own-words",
+      "url": "https://thecurrentga.org/2021/03/18/bill-to-allow-political-donations-during-legislative-session-heads-to-kemp/",
+      "date": "2021-03-18",
+      "date_precision": "day",
+      "passage": "“Do you have no concerns over money being raised during the legislative session while we’re voting on issues?” House Minority Whip David Wilkerson, D-Powder Springs, asked Kelley.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Bill to allow political donations during legislative session heads to Kemp - The Current Close DONATE Sign In Search for: Search Events calendar Join Us Open dropdown menu Sign up for our newsletters\". Just before these words: \"the bill would open the door to political fundraising during General Assembly sessions, a practice that is currently prohibited by state law to discourage lobbyists from seeking to influence votes on pending legislation. Campaign donations bill slammed by transparency critics clears Georgia Senate\". Just after: \"Rep. Matthew Wilson, D-Brookhaven, said it’s particularly bad timing for Republicans to be pushing to let more special-interest money into state politics at the same timing they’re sponsoring legisla\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

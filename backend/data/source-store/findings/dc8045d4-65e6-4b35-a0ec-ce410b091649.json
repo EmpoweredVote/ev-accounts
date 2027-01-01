@@ -493,6 +493,31 @@
         "fetched_at": "2026-12-30T17:33:11Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4bfdcb7e2561fca4dd25224de556f3222be2ac6e1814e4959377b5e6221e559f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab385",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-385-2025",
+      "act": "nay",
+      "motion": "reject Senate Substitute Amendment 1",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WI Senate, reject Senate Substitute Amendment 1, 2026-01-21: nay (tally 18–15). The vote was to reject Senate Substitute Amendment 1 (Senator Hesselbein): Senate Vote 143 of January 21, 2026. The amendment would have replaced the whole bill. Its text: \"No foreign national may make a contribution to a referendum committee, and no referendum committee may accept a contribution from a foreign national.\"",
+      "subjects": [
+        "to stop campaigns from taking gifts made online by credit card unless the donor gives the card's security code and, in most cases, a billing"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1991,6 +1991,51 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ac10efc10595bd6d8a4fc273bd397f1346b9e93201dcddb5942e35bd49a80de3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0888&ga=114",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-888-2025",
+      "act": "nay",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR    PASSAGE ON THIRD CONSIDERATION  4/16/2025  Passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR    PASSAGE ON THIRD CONSIDERATION  4/16/2025  Passed, 2025-04-16: nay (tally 75–15).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fb65a9ef14c5cf70eacdcd267e7781a8a9ea9fe5e3c528ed3e19f5e5ccf0fcd3",
+      "kind": "own-words",
+      "url": "https://www.torreyharris.com/issues/elections.html",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "That means protecting the freedom to vote, ending suppression in all its forms, and getting big money out of politics.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Free & Fair Elections — Where I Stand — Rep. Torrey C. Harris Thank you, District 91 — honored to serve two more years → About Torrey Meet Torrey Meet the Team Why I'm Running Endorsements Photos & Me\". Just before these words: \"District Report Proclamation & Letter Requests Harris Fellows & Interns Donate ← All Issues Where I Stand · 12 Free & Fair Elections Elected officials answer to the people, not to billionaires and corporate donors. We have to restore trust in our democracy, and that starts right here in Tennessee.\". Just after: \"What I'm Fighting For Restore voting rights for Tennesseans who have completed their sentences. Our state has one of the harshest, most broken rights-restoration systems in the country, and it silenc\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

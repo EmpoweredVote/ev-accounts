@@ -1440,6 +1440,51 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ac10efc10595bd6d8a4fc273bd397f1346b9e93201dcddb5942e35bd49a80de3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0888&ga=114",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-888-2025",
+      "act": "nay",
+      "motion": "House FLOOR VOTE: REGULAR CALENDAR    PASSAGE ON THIRD CONSIDERATION  4/16/2025  Passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TN House, House FLOOR VOTE: REGULAR CALENDAR    PASSAGE ON THIRD CONSIDERATION  4/16/2025  Passed, 2025-04-16: nay (tally 75–15).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "641f8255e1d2f2f833b61d24f81533c8301f6c06de3c560f44cc922d4de0b53b",
+      "kind": "own-words",
+      "url": "https://votejustinj.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Get big corporate money out of politics by overturning Citizens United.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Issues | Join Justin for Congress—Get Involved Today — Justin J. Pearson for U.S. Congress 0 Skip to Content Volunteer Phonebank Knock Doors How do I vote? Learn More Issues Get to Know Justin J. Pear\". Just before these words: \"our public education system and rein in voucher scams. Protect Our Natural Resources & Our Utility Bills by Stopping Toxic Data Centers Pause hyperscale toxic data center construction until we pass comprehensive protections for our health, our environment and our economy. Big Money Out of Politics\". Just after: \"Ban career politicians and members of Congress from trading stock and getting rich while in office. Take on corruption in Washington by investigating the corrupt Trump administration. Donate to elect\". Terms: Citizens United is the Supreme Court ruling of 2010 that lets companies and unions spend without limit on elections.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

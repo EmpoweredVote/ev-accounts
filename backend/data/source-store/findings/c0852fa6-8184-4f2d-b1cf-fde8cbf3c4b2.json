@@ -304,7 +304,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6a8097d37f76bfcd7dfda12093542ec53ad85c601eb63d6f4c17c3ea3ccf8687",
+          "sha256": "6a8097d37f76bfcd7dfda12093542ec53ad85c601eb63d6f4c17c3ea3ccf8687"
+        }
       }
     },
     {
@@ -349,6 +353,26 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "3020b240a32b9d65e0f0e3ddf5483f02331cb694bc66ac10a2880a874241bd8f",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20201125055816/https://www.scanlonforstaterepma.com/issues/healthcare",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "I would support initiatives for establishing a public health option ( S.697 ).",
+      "note": "Own campaign site, page \"Healthcare\", archived copy of November 2020. S. 697 of 2019 is \"An Act establishing a public health option\". Page opened in a browser with a person present, 2027-01-01",
+      "subjects": [
+        "health insurance"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "healthcare Stage 5 step 37",
+        "fetched_at": "2027-01-01T16:26:43Z",
+        "method": "hand-saved"
       }
     }
   ],

@@ -911,6 +911,51 @@
       "gate_by_topic": {
         "school-vouchers": "none"
       }
+    },
+    {
+      "id": "193966382501d77f674a9c90efb7461874fc214bd9eaf183067dede963b0b9ff",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb25-1315",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1315-2025",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "CO Senate, third reading, passed, 2025-05-02: yea (tally 32–2).",
+      "subjects": [
+        "to change how empty seats in the legislature are filled; one part applies the limit on gifts from one donor to people who seek such a seat"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77621ef8f8dc0d923c85730ba70dd27ddc2f4ca01be72302cb471c5044f12b50",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2025/03/27/colorado-senate-committee-rejects-bill-to-ban-lobbyist-contributions-to-lawmakers-c96d8a0b-f645-4035-83ab-ab6e524fc4d0/",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "“I don’t like the Citizens United world we live in,” Ball said during the hearing.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Colorado Senate committee rejects bill to ban lobbyist contributions to lawmakers - Colorado Politics Skip to main content E-EDITION ACCOUNT SUBSCRIBE · Friday, August 21, 2026 Print edition Newslette\". Just before these words: \",” he said. “Everyone is aware of what we’re receiving and from whom we’re getting it. I don’t see where quelling lobbyists off-session would be a good decision when lawmakers are transparent and people outside the Capitol know who donates.” Ball said he agrees with “where the bill is coming from.”\". Just after: \"He noted other states make these kinds of changes to address specific scandals. While he didn’t cite a particular situation, Weissman said he has heard things “in my own name” and texts tied to the i\". Terms: Citizens United is the Supreme Court ruling of 2010 that lets companies and unions spend without limit on elections.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -489,6 +489,31 @@
         "fetched_at": "2026-12-31T17:34:43Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "ba44e623c2cfcd1ce680e9cbbc62e727fb164e1921a9d472a942e0f01ca8d74c",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1413&year=2018&code=R",
+      "date": "2018-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1413-2018",
+      "act": "nay",
+      "motion": "HB 1413  HBs WITH SENATE AMENDMENTS",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MO House, HB 1413  HBs WITH SENATE AMENDMENTS, 2018-05-17: nay (tally 87–62).",
+      "subjects": [
+        "that, among other rules for public unions, would let them use dues for politics only if the worker agrees in writing each year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

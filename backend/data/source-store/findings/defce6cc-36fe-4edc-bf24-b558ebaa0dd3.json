@@ -2739,6 +2739,51 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f7e5c8735d68ab95d96e806de527788a64492bfcd9a7063fd6465ad26f05f5ad",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo3008.html",
+      "date": "2017-02-17",
+      "date_precision": "day",
+      "instrument_id": "ND-HCR-3008-2017",
+      "act": "nay",
+      "motion": "The question being on the final adoption of the resolution, which has been read, and has committee recommendation of DO NOT PASS. The roll was called and there were 9 YEAS, 78 NAYS, 0 EXCUSED, 7 ABSENT AND NOT VOTING.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ND House, The question being on the final adoption of the resolution, which has been read, and has committee recommendation of DO NOT PASS. The roll was called and there were 9 YEAS, 78 NAYS, 0 EXCUSED, 7 ABSENT AND NOT VOTING., 2017-02-17: nay (tally 9–78).",
+      "subjects": [
+        "that asks Congress to call a convention for a constitutional amendment on free and fair elections, in answer to Citizens United, a court dec"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c11bb5c0f9777a789b26a587ab0d4c13e0def8e9f8e04296b8f275474660a4a3",
+      "kind": "own-words",
+      "url": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/1065/2019/02/07191816/District-12-Legislature-Questions-Answers.pdf",
+      "date": "2016",
+      "date_precision": "year",
+      "passage": "In our free society our constitution allows people to voice their opinions, as well as give to causes they support. As much as I dislike large PACs from out of state messing with ND politics I do not think we can change it without hindering everyone else’s liberties as well.",
+      "note": "Own words about campaign money (step 60). The page opens: \"2016 Legislative Candidate Forum Questions And The Answers From The Candidates Senator John Grabinger and Mayor Katie Andersen are running for State Senator Representative Jessica Haak, Pam Musland, J\". Just before these words: \"utions should never be used for personal use. I also support an Ethics Commission for our legislative body. Jim Grueneich - As a first-time candidate who has recently completed the on-line forms, I believe the current law is sufficient with any contribution over $200 being reported. Bernie Satrom -\". Just after: \"Currently any donation over $200 must be reported. I do not think that lowering the amount that must be declared would be beneficial. 12) How do you feel about the practice of contractors of suing th\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

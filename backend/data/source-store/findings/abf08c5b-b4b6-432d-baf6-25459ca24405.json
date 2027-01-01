@@ -884,6 +884,71 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b471989b71f262c06edc33beafb430e17e15c8fc84f2582ee67a15c23d4ab284",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0393.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-393-2025",
+      "act": "yea",
+      "motion": "House/ passed 3rd reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "UT House, House/ passed 3rd reading, 2025-02-20: yea (tally 72–0).",
+      "subjects": [
+        "to ban foreign money in campaigns for candidates and ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5f502e72b732d899426032cc506bdd9747f2788eaf904c2d1042db678174022b",
+      "kind": "own-words",
+      "url": "https://www.electjasonthompson.com/when-the-money-isnt-from-around-here",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "The amendment would give Congress and state legislatures, within their respective jurisdictions, constitutional authority to reasonably regulate and limit campaign contributions and spending.",
+      "note": "Own words about campaign money (step 60). The page opens: \"When the Money Isn’t from Around Here — JASON THOMPSON | STATE HOUSE DISTRICT 3 0 Skip to Content Home Meet Jason Accountable to You Published Articles Op-eds Published Op-eds Deseret News The Hill Wa\". Just before these words: \"because Congress or states can’t act, then the constitutional question becomes impossible to dismiss. That is where American Promise belongs in this debate. The organization advocates the For Our Freedom Amendment. Its approach differs from the familiar demand to simply \"overturn Citizens United .\"\". Just after: \"It would also permit governments to distinguish between natural persons and artificial entities when writing those laws. The amendment would not write one national campaign-finance code into the Cons\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f8434a9b67c188f3b3344b3d0f15d14b610dfc30d02b8ff3e8dfe6751860f0a",
+      "kind": "own-words",
+      "url": "https://www.electjasonthompson.com/when-the-money-isnt-from-around-here",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "That does not mean the amendment is the right answer. It means there is a real constitutional argument.",
+      "note": "Own words about campaign money (step 60). The page opens: \"When the Money Isn’t from Around Here — JASON THOMPSON | STATE HOUSE DISTRICT 3 0 Skip to Content Home Meet Jason Accountable to You Published Articles Op-eds Published Op-eds Deseret News The Hill Wa\". Just before these words: \"The First Amendment problem is real. Twenty-five states have passed resolutions calling on Congress to propose an amendment addressing money in elections. Republican Rep. Tom Barrett of Michigan also introduced House Joint Resolution 191, language American Promise says closely follows its proposal.\". Just after: \"Perhaps the Supreme Court has struck exactly the right balance. The difficult question is whether our campaign-finance jurisprudence has drawn those constitutional boundaries in the right place. My o\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

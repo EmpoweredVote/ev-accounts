@@ -1442,6 +1442,51 @@
         "fetched_at": "2026-12-31T14:41:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d8217984c50ae774d64bbb91f08fca04407dec594f5fb09487e837dccb9aa7f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB42",
+      "date": "2025-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-42-2025",
+      "act": "nay",
+      "motion": "SB 42 Umberg Senate Third Reading By Lee",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CA House, SB 42 Umberg Senate Third Reading By Lee, 2025-09-13: nay (tally 59–20).",
+      "subjects": [
+        "to let public money be given to candidates who accept spending limits, if voters agree"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "47f2f25eef7b24eb11dd8c05a0765f3dd95a3884aadebca0f49a1e357230d13b",
+      "kind": "own-words",
+      "url": "https://carldemaio.com/news/ca-democrats-pass-law-to-use-taxpayer-dollars-to-fund-their-campaigns",
+      "date": "2022-06-23",
+      "date_precision": "day",
+      "passage": "says that the new tax credit is a “corrupt” way to fund political campaigns using taxpayer funds.",
+      "note": "Own words about campaign money (step 60). The page opens: \"DeMaio Slams CA Democrats for Passing Law to Use Taxpayer Dollars to Fund their Campaigns  Contribute About District News Reform CA Voter Guide Events Podcast Volunteer  Contribute  Search for arti\". Just before these words: \"embly voted to offer what they call a “Workers Tax Fairness Credit” that will grant tax credits funded by state taxpayers to any union member who paid dues for political purposes. Carl DeMaio, chairman of Reform California, one of the largest grassroots taxpayer advocacy organizations in the state,\". Just after: \"“It is bad enough that the powerful labor unions in California are able to take money out of their members’ paychecks to fund political contributions to Democrat politicians - but now taxpayers are o\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

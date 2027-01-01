@@ -666,6 +666,51 @@
         "fetched_at": "2026-12-31T17:34:43Z",
         "method": "browser"
       }
+    },
+    {
+      "id": "ba44e623c2cfcd1ce680e9cbbc62e727fb164e1921a9d472a942e0f01ca8d74c",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1413&year=2018&code=R",
+      "date": "2018-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1413-2018",
+      "act": "nay",
+      "motion": "HB 1413  HBs WITH SENATE AMENDMENTS",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MO House, HB 1413  HBs WITH SENATE AMENDMENTS, 2018-05-17: nay (tally 87–62).",
+      "subjects": [
+        "that, among other rules for public unions, would let them use dues for politics only if the worker agrees in writing each year"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3dc3816583dd2c6b8726f9ac374e8a1f7a64d4bd6dca3271547f6e87b66e35b7",
+      "kind": "own-words",
+      "url": "https://beckformo.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Doug supports real ethics reform that prevents millionaires, mega-donors, and their lobbyists from buying off our elected officials.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Issues — Beck for Missouri 0 Skip to Content About Issues Endorsements Get Involved Media DONATE Open Menu Close Menu Open Menu Close Menu About Issues Endorsements Get Involved Media DONATE About Iss\". Just before these words: \"homes without the burden of rising taxes and other costs. He fought for programs to ensure seniors have access to both in-home care as well as care outside the home when it becomes necessary. He continues to fight against grifters and scam artists who prey on our seniors. ADVANCE REAL ETHICS REFORM\". Just after: \"He is a proponent of doing away with “pay-to-play” politics and ensuring a system that works for all Missourians, not just the wealthy and well-connected. Newsletter Block This newsletter signup form\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

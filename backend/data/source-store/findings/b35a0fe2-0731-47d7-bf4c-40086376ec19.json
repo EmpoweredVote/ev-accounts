@@ -1206,6 +1206,51 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a54da2cd8919174aa0896fb2489f8ce9ea5bef5209dddeb0077dd6ad6f4683a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7006",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7006-2026",
+      "act": "yea",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On passage, 2026-01-14: yea (tally 341-79).",
+      "subjects": [
+        "to pay for the Treasury, the State Department and other agencies for a year; one part stops agencies from making companies that bid for fede"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "64ef1d573d36fde19796a82d439dc1333b39cd3efca04c40c8946ea358983280",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2024-05-21/q-a-troy-downing-republican-candidate-for-u-s-house-district-02",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "passage": "What changes, if any, should be made to the way elections and campaigns are funded? I believe in upholding the integrity of our electoral process while ensuring transparency and fairness in campaign funding. We should prioritize efforts to enforce existing campaign finance laws effectively.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Q&A: Troy Downing, Republican candidate for U.S. House District 02 | Montana Public Radio Skip to main content Search Query Show Search Listen Schedule Now Playing/Playlists How to Listen Podcasts & s\". Just before these words: \"ic growth, reduce unnecessary government intervention, and prioritizing the needs of hardworking Montanans, Congress can effectively ease the impacts of inflation and the cost of living in our state. Yes, or no, do you support a federal ban on abortion? Yes. A fundamental right we all have is life.\". Just after: \"What, if anything, should Congress do to improve the nation's immigration laws and security at the southern border? We are a Nation of immigrants. That being said, a nation without borders is not a n\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -288,6 +288,51 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4baa2affc203ac3eaae006dd6b94c38950abdd534e2d2b36e2168000e2ab9f27",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=330",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-152-2025",
+      "act": "nay",
+      "motion": "SBs 3rd READ - INFORMAL SS SB 152",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MO House, SBs 3rd READ - INFORMAL SS SB 152, 2025-05-15: nay (tally 94–47).",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3f91f09adcefe60d953a301530f2b7a646b9813871974521525e4138cd2ac54e",
+      "kind": "own-words",
+      "url": "https://upballot.com/nick-kimble/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "As your state rep, I’ll fight to shine a light on those who conceal their donors and influence our politics with dark money.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Nick Kimble On the Issues About Nick Issues Get Involved Events Updates Donate Now Home About Nick Issues Get Involved Events Updates Donate Now ISSUES Working to grow our shared values and create pos\". Just before these words: \"onomic drivers of our state. Our budget should reflect that by investing in the things that will improve you and your family’s life, rather than lining the pockets of big businesses. Transparency and Ethics Faith in government and the political process is the cornerstone of a functioning democracy.\". Just after: \"Over the years, Republicans have eroded the barrier between special interests and politics. In 2018, Missourians overwhelmingly voted in favor of Amendment 1, known as CLEAN MO. It capped contributio\". Terms: dark money is election money whose donors are not shown.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

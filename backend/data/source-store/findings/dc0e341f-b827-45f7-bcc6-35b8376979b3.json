@@ -2222,6 +2222,50 @@
         "fetched_at": "2026-12-31T00:39:52Z",
         "method": "api"
       }
+    },
+    {
+      "id": "588bdf184624933401e881fb586ec9814994c86989f342740cdb2ef8b07fb0cc",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab783",
+      "date": "2023-12-22",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-783-2023",
+      "act": "sponsor",
+      "motion": "Representative Subeck added as a coauthor",
+      "note": "Subeck was added to the bill after it was filed (the bill's history, 2023-12-22: \"Representative Subeck added as a coauthor\").",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2048be67abe744f876b782df13b0efcff3676b8189a9842d02c0a95d8b868002",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb824",
+      "date": "2023-12-22",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-824-2023",
+      "act": "sponsor",
+      "motion": "Representative Subeck added as a cosponsor",
+      "note": "Subeck was added to the bill after it was filed (the bill's history, 2023-12-22: \"Representative Subeck added as a cosponsor\").",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by printed name (education-library-books step 32)",
+        "fetched_at": "2027-01-01T17:12:58.072Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

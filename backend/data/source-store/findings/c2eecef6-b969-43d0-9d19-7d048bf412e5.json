@@ -366,6 +366,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7060f031a55190ff30f14d2658ce881edb2c34fce7b22d70af48331651f496ee",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab385",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-385-2025",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2025-11-19: nay (tally 55–42).",
+      "subjects": [
+        "to stop campaigns from taking gifts made online by credit card unless the donor gives the card's security code and, in most cases, a billing"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

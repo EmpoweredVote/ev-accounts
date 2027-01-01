@@ -27,6 +27,9 @@
  * A person placed on their own words, when none of the words the explanation quotes is among the stored quotes, is printed as
  * WORDS NOT STORED, not as a fault: the reader would see a page's header or footer as the evidence (19 of 53 people had only
  * such rows on education-library-books, 2026-12-27). Store the words themselves, exact and from the cited page.
+ * With --codes, a placed person whose code file rests on own words from a page that is not among the sources is printed as PAGE LEFT
+ * OUT, not as a fault: the approval drops a page the verifier cannot open, and WORDS NOT STORED stays silent when another quote is
+ * stored (7 people on healthcare, one placed by the lost page alone, 2027-01-01). Store its words and add its address.
  * Last it runs `saved_pages.py check`: a topic does not close while a page it saved is missing from the shared store (PAGES).
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
@@ -106,6 +109,13 @@ export function laterWords(store: { findings: DatedFinding[] } | null, topic: st
     && Date.parse(f.provenance?.fetched_at ?? '') > coded);
 }
 
+/** Pages of own words the code file rests on that the placement does not cite. */
+export function pagesLeftOut(r: { outcome: string; source_urls: string[] }, store: { findings: (FiledFinding & { url: string })[] } | null, code: SavedCode): string[] {
+  if (r.outcome !== 'seated') return [];
+  const [cited, sources] = [new Set(code.finding_ids ?? []), new Set(r.source_urls)];
+  return [...new Set((store?.findings ?? []).filter((f) => f.kind === 'own-words' && cited.has(f.id) && !sources.has(f.url)).map((f) => f.url))];
+}
+
 export interface SavedCode { outcome: string; value?: number | null; seen_finding_ids?: string[]; finding_ids?: string[]; coded_at?: string }
 /** How the draft differs from the person's newest code file, or null. `saved` is null when there is no code file. */
 export function codeMismatch(r: { outcome: string; value: number | null }, saved: SavedCode | null): string | null {
@@ -173,6 +183,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   let unsaved = 0;
   const later: string[] = [];
+  const leftOut: string[] = [];
   if (codesDir) {
     const files = readdirSync(codesDir).filter((f) => f.endsWith('.json'));
     if (!files.length) { console.error(`${codesDir}: no code files, so nothing was compared`); process.exit(2); }
@@ -186,10 +197,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       if (u) bad.set(u, [...(bad.get(u) ?? []), r.politician_id]);
       const code = codes.get(r.politician_id);
       if (code && text.includes(`"${topic}"`) && laterWords(JSON.parse(text), topic, code)) later.push(r.politician_id);
+      if (code && text) for (const u of pagesLeftOut(r, JSON.parse(text), code)) leftOut.push(`${r.politician_id}  ${u}`);
     }
     if (later.length) {
       console.log(`READ AGAIN ${later.length}  a result, and own words filed after the code was made (read them, or add them to seen_finding_ids)`);
       if (later.length <= 40 || process.argv.includes('--list')) for (const i of later) console.log(`  ${i}`);
+    }
+    if (leftOut.length) {
+      console.log(`PAGE LEFT OUT ${leftOut.length}  placed on own words from a page that is not among the sources (store the words and add the address)`);
+      if (leftOut.length <= 40 || process.argv.includes('--list')) for (const i of leftOut) console.log(`  ${i}`);
     }
     const waiting = codedNotInDraft([...codes.keys()], rows.map((r) => r.politician_id));
     console.log(`compared with ${files.length} code files: ${unsaved} differ; ${waiting.length} coded but not in the draft`);

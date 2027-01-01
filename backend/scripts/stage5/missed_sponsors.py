@@ -10,6 +10,8 @@ missing, and nothing errors: the person looks like someone with no record. On sa
       --roster <stage5>/roster.tsv --ds <sessions folder> [--answered <file of ids>] [--states MD,TX] \
       --out <leads.tsv> [--twins <twins.tsv>]
 
+A name added after filing stands only in the bill's history (Wisconsin AB 657 of 2023): those are read too.
+
 --twins also lists the bills nobody sorted that carry the title of a bill that places people (the other chamber, an
 earlier session), with their sponsors on the roster who have no answer. The first list cannot see them: it reads only
 bills in the table. A twin places nobody until its own text is read and sorted; a shared title can hide another text.
@@ -62,6 +64,35 @@ def missed(bill_id, sponsors, by, acts, answered=frozenset()):
     return list(out.values())
 
 
+CHANGE = re.compile(r'^(?:Representatives?|Senators?) (.+?) (added|withdrawn|removed) as (?:an? )?co-?\s?(?:author|sponsor)s*\.?$', re.I)
+
+
+def added(history):
+    """Names put on a bill after it was filed ("Representative Billings added as a coauthor", Wisconsin and Indiana) and not
+    taken off again. They stand in the bill's history and not always in its sponsor list. A surname without an initial
+    comes back as its last word, so it fits every first name: a lead, not a match."""
+    on = {}
+    for h in history or []:
+        m = CHANGE.match((h.get('action') or '').strip())
+        if not m:
+            continue
+        names = []
+        for n in re.split(r',\s*|\s+and\s+', m[1]):
+            n = n.strip()
+            if re.match(r'[A-Z]\.?$', n) and names:   # "Smith, V."
+                names[-1] = f'{n[0]}. {names[-1]}'
+            elif t := re.match(r'(.+) ([A-Z])\.?$', n):   # "Miller D"
+                names.append(f'{t[2]}. {t[1]}')
+            else:
+                names.append(n if re.match(r'[A-Z]\. ', n) else n.split(' ')[-1])
+        for n in names:
+            if n and m[2].lower() == 'added':
+                on[n] = 1
+            else:
+                on.pop(n, None)
+    return list(on)
+
+
 def key(name):
     """'HB0055' and 'H55' name one bill: some collections print House bills with one letter."""
     m = re.match(r'^([A-Z]+?)0*(\d+)$', name.upper())
@@ -93,7 +124,7 @@ def scan(st, bills, by, acts, answered, ds):
     for b, js in seen.items():   # numbers come back every session: a near session counts only when the year's own is not on disk
         top = max(n for n, _ in js)
         rows += [(b, p['politician_id'], p['full_name'], p['level'], s, (j.get('title') or '')[:120])
-                 for n, j in js if n == top for p, s in missed(b, [x['name'] for x in j.get('sponsors', [])], by, acts, answered)]
+                 for n, j in js if n == top for p, s in missed(b, [x['name'] for x in j.get('sponsors', [])] + added(j.get('history')), by, acts, answered)]
     return sorted(set(rows)), set(seen)
 
 

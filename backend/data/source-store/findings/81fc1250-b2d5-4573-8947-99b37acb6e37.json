@@ -266,6 +266,72 @@
         "fetched_at": "2026-12-31T02:35:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a707a7bc7e631b9ee85ab24503120b986da050de79699728b4b447a1135d5c54",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H958",
+      "date": "2026-07-28",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-958-2025",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "NC , Second Reading, 2026-07-28: nay (tally 28–13).",
+      "subjects": [
+        "to change many election rules; one part raises the amounts at which campaign money must be reported"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53ba64479b8c06005266e37eeecad7db6440307a09ac7a4971f58cf41b26ad02",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/politics/elections/senate-district-23-jonah-garson-2026/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Enacting policies to prohibit gerrymandering, and enacting campaign finance laws to prohibit dark money and cap spending in elections.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Senate District 23: Jonah Garson | 2026 Election Questionnaire Close Support Us Search for: Search Politics & Government Open dropdown menu Durham County Orange County Wake County North Carolina Commu\". Just before these words: \"– Raising our minimum wage to a wage North Carolinians can actually live on. – Enacting universal childcare and early childhood education programs. – Enacting legislation to prohibit energy companies from raising rates on all of us to cover the costs of anticipated energy usage from data centers. –\". Just after: \"Lack of safeguards in our republic are how special interests have been able to run the table on all of us to begin with. These are just a few of many course-corrections we need to make. Some are more\". Terms: dark money is election money whose donors are not shown.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e9eb1e54ce78a0668d9d97369f3c965fefc6d4925c74d3840d6aac567674aa6b",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/politics/elections/senate-district-23-jonah-garson-2026/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "championing greater funding for school social workers, psychologists, and counselors; prohibiting censorship and book bans; introducing universal school lunch and other nutrition programs;",
+      "note": "Own written answer to the candidate questionnaire of a newspaper (2026), in a list of what support for public schools means.",
+      "subjects": [
+        "school library books",
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "page saved for another topic (shared page store); read by education-library-books step 32",
+        "fetched_at": "2026-12-29T12:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -168,6 +168,31 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2d9559f2db7dab097ab32b1ca7b511a954ec6654aedc4a81262c45199f178cfe",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1788&year=2026&code=R&style=new",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1788-2026",
+      "act": "yea",
+      "motion": "House Third Read and Passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MO House, House Third Read and Passed, 2026-02-09: yea (tally 134–16).",
+      "subjects": [
+        "to let campaigns take gifts that repeat on their own only if the donor clearly agrees, make them stop such gifts when the donor asks, and ma"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -303,6 +328,22 @@
       "found": 0,
       "at": "2026-12-30T16:42:03Z",
       "by": "same-sex-marriage Stage 5 steps 20 to 32 search"
+    },
+    {
+      "topic_key": "campaign-finance",
+      "season": 3,
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "places": [
+        "search 1 \"What has Tricia Byrnes of Missouri house of representatives said about campaign finance and money in politics?\": finished",
+        "search 2: web search by name and campaign money, 2027-01-01: finished",
+        "search 3: web search by name and campaign money, 2027-01-01: finished",
+        "16 pages listed, 9 opened and read, 7 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T15:17:19Z",
+      "by": "campaign-finance Stage 5 step 60 search"
     }
   ]
 }

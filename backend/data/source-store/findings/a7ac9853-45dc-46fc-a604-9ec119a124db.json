@@ -1267,6 +1267,51 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f853ac5a3690cb018ae995a7bdcc0a2c2dc6d6460cecd44bff4ff1b8048bfea6",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/72392",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-423-2025",
+      "act": "nay",
+      "motion": "Senate Senate Vote #650 - 2025-2026 Regular Session",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "GA Senate, Senate Senate Vote #650 - 2025-2026 Regular Session, 2026-03-06: nay (tally 33–21).",
+      "subjects": [
+        "to limit the share of a candidate's money that may come from people and companies outside Georgia to half"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4cdcf4f0a3e49794277ac318f3b5ec971c71df7544a1fdd17dc6deabe7c507f8",
+      "kind": "own-words",
+      "url": "https://www.gwinnettforum.com/wp-content/uploads/2018/04/SENATE5_Rahman.pdf",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "I will fight to get big money out of politics and stand up to the NRA, healthcare lobbyists, and all other special interests that flood our state capitols and buy votes with big campaign donations.",
+      "note": "Own words about campaign money (step 60). The page opens: \"2018 Gwinnett Forum candidate questionnaire © 2018, Gwinnett Forum. All rights reserved. | Subscribe today: www.GwinnettForum.com NAME: Sheikh Rahman PARTY: Democratic SEEKING: Senate, District 5 Why\". Just before these words: \"a healthcare system that covers everyone by expanding Medicaid here in Georgia under the current Affordable Care Act (Obamacare). I’ll fight for free public community colleges, because on the richest country on Earth everyone should be able to see a doctor and go to college without going bankrupt.\". Just after: \"What distinguishes your candidacy? I will be the first immigrant elected into the Georgia Senate. As a lifetime NAACP member and from experiencing discrimination myself, I can promise you that no one\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

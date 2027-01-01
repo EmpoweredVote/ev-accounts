@@ -1257,6 +1257,51 @@
         "fetched_at": "2027-01-01T07:13:49Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d4a6ef74b627600d12ffdfd3ded37740c6dca15132a9301c9a2610233d4e342b",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4234",
+      "date": "2023-11-09",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4234-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 733",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 733, 2023-11-09: nay (tally 20–16).",
+      "subjects": [
+        "to let workers give to a political fund of their union or employer straight from their pay, including public workers"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "051d8a8b9074461a07ee31a2237f6e9b95816b0da992404c4bcea4852a79ee2f",
+      "kind": "own-words",
+      "url": "https://www.traverseticker.com/amp/news/damoose-gallup-face-off-in-37th-senate-race/",
+      "date": "2026-10-23",
+      "date_precision": "day",
+      "passage": "“If you’re going to get money out of politics, then get money out of politics – this does not do that,” Damoose says.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Gallup, Damoose Face Off in 37th Senate Race | The Ticker Gallup, Damoose Face Off in 37th Senate Race Oct. 23, 2026 | By Bill O'Brien Two candidates with divergent views on campaign finance, health c\". Just before these words: \"always be donor money in politics,” Damoose says. “There’s a few self-funders that come along, and God bless them for being able to do that. I’m not in that situation.\" Damoose counters that Proposal 2 won’t stop unions or “dark money” from out-of-state sources from contributing to state campaigns.\". Just after: \"“Nobody spends more money in politics than unions, and Proposal 2 does nothing to stop them from being able to give.” Gallup is calling for a significant increase in revenue for Michigan’s public sch\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

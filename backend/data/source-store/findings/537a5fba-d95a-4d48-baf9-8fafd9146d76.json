@@ -1677,6 +1677,51 @@
         "fetched_at": "2026-12-31T06:19:58Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f4249300c412853d8fe3005e90f2afd0a4af46d5154dc15122cd4b1e6572aed6",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2050&year=2026",
+      "date": "2026-05-06",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-2050-2026",
+      "act": "yea",
+      "motion": "Passed Final Reading, as amended (CD 1).",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "HI Senate, Passed Final Reading, as amended (CD 1)., 2026-05-06: yea (tally 25–0).",
+      "subjects": [
+        "to give more public money to candidates who agree to limit their spending, and to raise those spending limits"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1926df81cb6f0555daa54047574d0e82fffd14d94d9a83422962bd29a181a05d",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2018/07/candidate-qa-state-house-district-13-lynn-decoite/",
+      "date": "2018-07",
+      "date_precision": "month",
+      "passage": "Whether you’re a PAC or super PAC the people should know where your money is coming from in state, out state, and out of country.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Candidate Q&A: State House District 13 – Lynn DeCoite - Honolulu Civil Beat Close Support Us Search for: Search Legislature 2026 Digital Democracy Neighbor Island News Open dropdown menu Maui County H\". Just before these words: \"years, particularly before the primary? What other steps would you take to improve lobbying and financial disclosures? As long as the reporting is the same for all people that are running for office. Be honest about lobbying and be honest about your financial disclosures by anyone that is running.\". Just after: \"Be honest! Do the right thing! 5. Hawaii’s public records law requires that records be made available whenever possible. Yet state agencies often resist release through delays and imposing excessive\". Terms: a super PAC is a group that may take and spend any amount but may not give to candidates.",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

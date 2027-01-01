@@ -1765,6 +1765,51 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6029d8a4163e25404b79b4aeb6a1351cffea0e007dbe69f6ad54a2ecd35cbebc",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/921",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-921-2022",
+      "act": "nay",
+      "motion": "House Passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "FL House, House Passage, 2022-03-10: nay (tally 80–40).",
+      "subjects": [
+        "to change rules on campaign money: people in Florida could give more than $3,000 to groups for or against changes to the state constitution "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:52Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "90242a5893a91851f9e81dbed722265d7129f238462d9830d33a9cfae3438515",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/256132-carlos-smith-tops-orange-county-legislative-candidates-raising-23k/",
+      "date": "2018-02",
+      "date_precision": "month",
+      "passage": "“I’m proud to once again have real grassroots support without the need to rely on corporate money to fund our campaign,” Smith stated in an email Monday.",
+      "note": "Own words about campaign money (step 60). The page opens: \"Carlos Smith tops Orange County legislative candidates, raising $23K January 1, 2027 Podcasts Lobby Firm Rankings Influence Magazine Home Elections 2027-28 Culture Wars Legislative Communities Panhand\". Just before these words: \"1 checks, including seven for the maximum $1,000. The haul more than doubled his campaign receipts for this cycle, to $42,793 received, leaving him with about $35,000 in the bank at the start of February. Late in the month Smith’s only opponent, Republican Jose “Pepito” Aponte of Orlando, withdrew.\". Just after: \"“That means we will have to work harder and it will take longer to raise the money we need to win, but that’s okay. Our constituents deserve someone who will represent them, not the usual special int\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 60",
+        "fetched_at": "2027-01-01T15:01:08Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

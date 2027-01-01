@@ -15,6 +15,7 @@ import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statS
 import { basename, dirname, join, relative } from 'node:path';
 import { z } from 'zod';
 import { refusedSite } from './barredSites.js';
+import { VOTE_SMART_REFUSED_FROM, isVoteSmart } from './vote-smart.mjs';
 
 // ---------- shared pieces ----------
 
@@ -656,6 +657,16 @@ export function barredSiteProblems(root: string): { file: string; error: string 
   });
 }
 
+/** Vote Smart is a pointer, never a source (vote-smart.mjs): a new finding there is refused, also when a person saved the page. */
+export function voteSmartProblems(root: string): { file: string; error: string }[] {
+  return walkJson(join(root, 'findings')).flatMap((f) => {
+    let findings: StoredFinding[];
+    try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { return []; }
+    return findings.filter((x) => isVoteSmart(x.url) && (x.provenance?.fetched_at ?? '') >= VOTE_SMART_REFUSED_FROM)
+      .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: ${x.url} is on Vote Smart, which is never cited: open the "Source:" link at the end of the statement, or an archive.org copy of that address, and cite the words read there` }));
+  });
+}
+
 /** Findings a tool took from such a site before its date. Valid, never hidden: `source-store -- validate` prints them. */
 export function toolFetchedBacklog(root: string): { host: string; from: string; findings: number; people: number }[] {
   const n = new Map<string, { host: string; from: string; findings: number; people: number }>();
@@ -717,6 +728,7 @@ export function validateStore(root: string): { file: string; error: string }[] {
   for (const f of walkJson(join(root, 'findings'))) checkFile(f, PersonFindingsSchema, problems, root);
   problems.push(...addressProblems(root));
   problems.push(...barredSiteProblems(root));
+  problems.push(...voteSmartProblems(root));
   problems.push(...setAsideProblems(root));
   problems.push(...otherStateLinkProblems(root));
   for (const f of walkJson(join(root, 'law'))) checkFile(f, LawSchema, problems, root);
