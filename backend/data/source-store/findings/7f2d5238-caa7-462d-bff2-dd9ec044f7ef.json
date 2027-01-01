@@ -1828,6 +1828,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fdc845fd5eac5c00082a002a9231cf77293de1151d9e0cf4bdd2f8443937fa56",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0001-0099/HB0016PS.pdf",
+      "date": "2023-02-08",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-16-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MS House, Passage, 2023-02-08: yea (tally 111–3).",
+      "subjects": [
+        "to make election commissioner an office without party labels; one part stops political parties from giving money to people who run for it"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

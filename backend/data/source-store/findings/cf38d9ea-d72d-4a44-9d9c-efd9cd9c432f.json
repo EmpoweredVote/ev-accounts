@@ -2747,6 +2747,31 @@
         "fetched_at": "2026-12-30T19:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "646bbe0c1b014767c2f21f25e1ee3c2dbe7fd02a33a7568d22b1f4a1fd4135e1",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6152&Year=2019&Initiative=false",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6152-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#28)",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#28), 2020-03-04: yea (tally 97–0).",
+      "subjects": [
+        "to make companies that give to campaigns or spend money on elections certify that they are not owned or controlled by people from other coun"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

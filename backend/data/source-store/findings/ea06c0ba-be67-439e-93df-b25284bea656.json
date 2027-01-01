@@ -2628,6 +2628,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f7e5c8735d68ab95d96e806de527788a64492bfcd9a7063fd6465ad26f05f5ad",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo3008.html",
+      "date": "2017-02-17",
+      "date_precision": "day",
+      "instrument_id": "ND-HCR-3008-2017",
+      "act": "nay",
+      "motion": "The question being on the final adoption of the resolution, which has been read, and has committee recommendation of DO NOT PASS. The roll was called and there were 9 YEAS, 78 NAYS, 0 EXCUSED, 7 ABSENT AND NOT VOTING.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ND House, The question being on the final adoption of the resolution, which has been read, and has committee recommendation of DO NOT PASS. The roll was called and there were 9 YEAS, 78 NAYS, 0 EXCUSED, 7 ABSENT AND NOT VOTING., 2017-02-17: nay (tally 9–78).",
+      "subjects": [
+        "that asks Congress to call a convention for a constitutional amendment on free and fair elections, in answer to Citizens United, a court dec"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

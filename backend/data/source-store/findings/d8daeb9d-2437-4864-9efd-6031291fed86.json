@@ -2295,6 +2295,31 @@
         "fetched_at": "2026-12-30T21:30:23Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "09d521b9fba0f98379f74520a3af0c17614a833fd9de976cc5b98094cece2d31",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SB0092.html",
+      "date": "2021-03-04",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-92-2021",
+      "act": "yea",
+      "motion": "Senate concurs with House amendment",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "UT Senate, Senate concurs with House amendment, 2021-03-04: yea (tally 29–0).",
+      "subjects": [
+        "to change what campaigns must put in their reports on gifts and spending"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -496,6 +496,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2e6ab3adf01860e5d25d1c705ae7d7fa743386b175ae96df34e974d9ec427487",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H4087",
+      "date": "2019-11-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-4087-2019",
+      "act": "yea",
+      "motion": "Senate Enacted Roll Call #146",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "MA Senate, Senate Enacted Roll Call #146, 2019-11-20: yea (tally 39–0).",
+      "subjects": [
+        "to change how and when candidates and political committees report the gifts they get and the money they spend"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

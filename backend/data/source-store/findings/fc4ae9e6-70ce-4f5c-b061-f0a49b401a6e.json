@@ -130,6 +130,31 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "66a13138417656f6a49af8b6c7f31e12b82f6041064cb5f41d05c4e8747d1349",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26795",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-17-2026",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass, 2026-01-22: yea (tally 34–0).",
+      "subjects": [
+        "to ban candidates and political committees from taking gifts or loans from people from other countries"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

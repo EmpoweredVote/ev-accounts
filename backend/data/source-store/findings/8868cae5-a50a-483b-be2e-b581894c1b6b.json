@@ -198,6 +198,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "61c40e09b910a9a49aa078e42702ee4a48fbb5b832262dd26f5805cddbaa0a27",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1260",
+      "date": "2017-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1260-2017",
+      "act": "yea",
+      "motion": "Refer House Bill 17-1260, as amended, to the Committee of the Whole.  The motion passed on a vote of 8-5.",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "CO House, Refer House Bill 17-1260, as amended, to the Committee of the Whole.  The motion passed on a vote of 8-5., 2017-05-01: yea (tally 8–5).",
+      "subjects": [
+        "to set the first limits on gifts to candidates for county offices"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

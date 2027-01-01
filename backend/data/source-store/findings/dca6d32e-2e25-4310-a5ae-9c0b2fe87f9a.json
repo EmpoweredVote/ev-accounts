@@ -176,6 +176,31 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "597d653c0fe126c3bc8d89b5539c9ec940c6b9613938e4e9c846f3d932cda1b2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/SB260/",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-260-2025",
+      "act": "yea",
+      "motion": "Conference Committee Report was adopted",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "KS House, Conference Committee Report was adopted, 2026-03-25: yea (tally 98–27).",
+      "subjects": [
+        "to change many election rules; one part says political ads from a group must name its leader, and no longer lets them name its treasurer ins"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

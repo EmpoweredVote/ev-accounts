@@ -661,6 +661,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d25035e80dcfaf89d19d282de8637b47bf8ab87f9ffc6be0c27d2716b624058e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HJ526",
+      "date": "2021-01-27",
+      "date_precision": "day",
+      "instrument_id": "VA-HJR-526-2021",
+      "act": "yea",
+      "motion": "House Reported from Appropriations (18-Y 0-N)",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "VA House, House Reported from Appropriations (18-Y 0-N), 2021-01-27: yea (tally 18–0).",
+      "subjects": [
+        "that sets up a group of lawmakers and citizens to study the state's rules on campaign money"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1806,6 +1806,31 @@
         "fetched_at": "2026-12-31T20:57:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6fecdf85b2bc4ebc3787188bb2f86f4f70bd241a4e0483812d5eae98396d53b9",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2315.html",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2315-2023",
+      "act": "nay",
+      "motion": "Motion for Final Passage on SB 2315",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2315, 2023-02-15: nay (tally 9–37).",
+      "subjects": [
+        "to set a limit of $1,000 a year on what a person or a political committee may give to a candidate for the legislature"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

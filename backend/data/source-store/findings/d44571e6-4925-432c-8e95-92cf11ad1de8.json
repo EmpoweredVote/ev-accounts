@@ -1045,6 +1045,31 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d04672d2236ce3be8cded817aa3f2ad6e4d146ab1164e8314158151b761b9bf2",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3193&session=121&summary=B",
+      "date": "2016-05-18",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3193-2015",
+      "act": "yea",
+      "motion": "Concur In Senate Amendments",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "SC House, Concur In Senate Amendments, 2016-05-18: yea (tally 79–0).",
+      "subjects": [
+        "to change which election a campaign gift counts toward when there is a runoff"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

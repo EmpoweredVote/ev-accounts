@@ -2430,6 +2430,31 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e972e29e8d0329500d5764ba07a3a026d9601664abce82e7551e35eb318e3be8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2093",
+      "date": "2021-06-22",
+      "date_precision": "day",
+      "instrument_id": "US-S-2093-2021",
+      "act": "nay",
+      "motion": "On the cloture motion on the motion to proceed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US Senate, On the cloture motion on the motion to proceed, 2021-06-22: nay (tally 50-50).",
+      "subjects": [
+        "to change many rules on voting, campaign money and ethics; one part would give Senate candidates who join a voluntary program six dollars fo"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1394,6 +1394,31 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dfa1603cc7b08e9c62442a96d71ae73ca3028eb9d7c71b248088ebdc2ec8c9c0",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1490&year=2019",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "HI-HB-1490-2019",
+      "act": "yea",
+      "motion": "The committees on FIN recommend that the measure be PASSED, WITH AMENDMENTS.",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "HI House, The committees on FIN recommend that the measure be PASSED, WITH AMENDMENTS., 2019-02-21: yea (tally 14–0).",
+      "subjects": [
+        "to widen a ban on campaign gifts from companies that do business with the state or a county, for example to the officers of those companies"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T05:32:28Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
