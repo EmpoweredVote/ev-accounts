@@ -1,0 +1,43 @@
+{
+  "politician_id": "e0594cc2-0b74-5fe3-80c2-d487cfe197bb",
+  "findings": [
+    {
+      "id": "e40aa8c836c29b67fd4c5c8ab2d9b847a2d9b2fe3890ce6bfd9f566c53a0cfce",
+      "kind": "own-words",
+      "url": "https://tmonks4nc.com/the-agenda-for-change/educatingthe-next-generations/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I firmly oppose the diversion of public funds to private school vouchers or taxpayer-funded subsidies. Public education is a public good: investments in public schools benefit all children and the community as a whole. Diverting funds to private schools undermines this principle and exacerbates inequities.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Thomas J. Monks of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Thomas J. Monks North Carolina house of representatives school vouchers\": finished",
+        "32 pages listed, 21 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:29:39Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

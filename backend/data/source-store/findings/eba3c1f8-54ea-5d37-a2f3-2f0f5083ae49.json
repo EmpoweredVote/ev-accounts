@@ -1,0 +1,43 @@
+{
+  "politician_id": "eba3c1f8-54ea-5d37-a2f3-2f0f5083ae49",
+  "findings": [
+    {
+      "id": "b2bac79f093aaa060f33bc05030d7d1172e762b8c6e540b98326890ee5ecfd57",
+      "kind": "own-words",
+      "url": "https://carolinapublicpress.org/82431/contest-for-nc-house-seat-in-guilford-marred-by-controversy-but-race-is-still-on/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "If elected, she wants to add “guardrails” to the Opportunity Scholarship program, which gives parents a voucher to pay for private school tuition based on household income. Headen said the only time someone should get a voucher is if they have a learning disability and cannot afford private school. “We should not be paying for millionaires to go to private schools,” she said.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Shelly Headen of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Shelly Headen North Carolina house of representatives school vouchers\": finished",
+        "27 pages listed, 16 opened and read, 11 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:42Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

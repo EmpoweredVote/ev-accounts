@@ -1,0 +1,43 @@
+{
+  "politician_id": "d8dfaabc-16b6-5319-89cb-ba585d10c433",
+  "findings": [
+    {
+      "id": "00bf05b2d47f358bcc8a8bb53ef7827974dd7623d067c303ff22e8d784e9ecc2",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST4.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Families have the right to educate their children as they see fit, but the government should not subsidize religious education with tax dollars.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Andrew Duck of Maryland house of delegates said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Andrew Duck Maryland house of delegates school vouchers\": finished",
+        "26 pages listed, 17 opened and read, 9 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:43Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

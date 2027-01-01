@@ -1,0 +1,43 @@
+{
+  "politician_id": "7e1c8b7d-6948-5a73-a245-2931eb378712",
+  "findings": [
+    {
+      "id": "80372c6bd7cbf8db6992297543f73f2cc17bab4437568a4d2f8002ceefc86812",
+      "kind": "own-words",
+      "url": "https://carolinapublicpress.org/82621/battling-for-nc-house-seats-in-northeastern-counties/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Wilkins isn’t opposed to private or charter schools, but he doesn’t think Opportunity Scholarships are serving North Carolina well. “If we are taking funds away from public schools to benefit private schools, we’re literally taking school counselors, mental health care agencies and agents and after-school programs that can help the larger population,”",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Lorenza M. Wilkins of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Lorenza M. Wilkins North Carolina house of representatives school vouchers\": finished",
+        "26 pages listed, 9 opened and read, 17 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:43Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "politician_id": "225226e3-57be-533e-98f9-93646ac865ff",
+  "findings": [
+    {
+      "id": "35078db9586d6732d57abfe79267251684140625c088d61dc20465b1d5d64d39",
+      "kind": "own-words",
+      "url": "https://www.aprilcook.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I oppose diverting public funds to private schools not held to public accountability standards. We need to know that our public taxpayer funds are being spent effectively and for the benefit of our students.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90abc884e5ce7ec91ed0bcc0ce56311862b6219fea3049d20f4bd395aa7bc7c4",
+      "kind": "own-words",
+      "url": "https://www.aprilcook.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The Opportunity Scholarship expansion without income caps has sent hundr eds of millions to families who could already afford private tuition, taking money away from teacher pay and school safety. I support restoring income caps and redirecting savings to the public funding formula.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has April Cook of North Carolina state senate said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"April Cook North Carolina state senate school vouchers\": finished",
+        "25 pages listed, 13 opened and read, 12 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:42Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}
