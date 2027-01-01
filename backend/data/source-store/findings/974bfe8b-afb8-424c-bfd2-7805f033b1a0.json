@@ -5999,6 +5999,31 @@
         "fetched_at": "2026-12-30T20:39:25Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1ba621de24938d6ce9fb147cee0ed14d146a630a1de17fca5f631029032d589f",
+      "kind": "record",
+      "url": "https://sedn.senate.ca.gov/sites/sedn.senate.ca.gov/files/roll_call_4.19.23.docx.pdf",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-292-2023",
+      "act": "nay",
+      "motion": "committee: do pass",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "CA Senate, committee: do pass, 2023-04-19: nay (tally 2–5).",
+      "subjects": [
+        "create state-funded accounts for private school tuition and other school costs, with no income limit after the first four years"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 48",
+        "fetched_at": "2027-01-01T06:25:02Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
