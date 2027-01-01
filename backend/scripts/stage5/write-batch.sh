@@ -11,7 +11,8 @@
 # session's run could catch half done.) Runs the writer from this worktree's backend (its .env must link to
 # ev-accounts/backend/.env). A dry run writes <batch>/research-stage5-N.csv and dry-run-N.txt; apply writes
 # stage5-write-apply.txt. Exit 3 with "WROTE" in the apply output is fine. Every run also writes
-# <batch>/pids-write.txt (pids.txt minus held and moved ids), the list readback.ts reads after the write.
+# <batch>/pids-write.txt (pids.txt minus held and moved ids), the list readback.ts reads after the write. The writer gets it
+# as --batch-ids: a person coded in the unit after moved.txt was made is named in a dry run, and stops an apply.
 set -u
 S=${1:?stage5 dir}; W=${2:?batch dir}; T=${3:?topic}; U=${4:?units, e.g. state:in}; M=${5:-0}
 BACKEND=${0:A:h:h:h}
@@ -42,6 +43,7 @@ if [[ -z ${LEGISCAN_DATASETS:-} && ${LEGISCAN_LIVE:-} != 1 && $U == state:* ]]; 
   fi
 fi
 skip=(--skip-ids ${W:A}/skip-ids.txt)
+[[ -f $W/pids.txt ]] && skip+=(--batch-ids ${W:A}/pids-write.txt)
 if [[ $M == apply && ${STAGE5_NO_DB_WRITE:-} == 1 ]]; then
   print -u2 "REFUSED: write-batch.sh apply. STAGE5_NO_DB_WRITE=1: this is a slim session, which never writes the database. Stop and hand the write to the desk session."
   exit 5

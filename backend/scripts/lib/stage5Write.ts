@@ -308,6 +308,12 @@ export function applyBlocker(plan: BatchPlan): string | null {
   return n ? `${n} code(s) refused: fix them and dry-run again before --apply (an earlier write for those people would stay live)` : null;
 }
 
+/** Coded people this run would write who are not in the batch's own list (pids-write.txt): coded after its skip list was made. */
+export function outsideBatch(coded: string[], batchList: string): string[] {
+  const batch = new Set(batchList.split(/\s+/).filter(Boolean));
+  return coded.filter((id) => !batch.has(id));
+}
+
 /**
  * Re-fetch each own-words passage's page and keep it only when `passageOnPage` finds it there: a mechanical
  * check beside the quote-check agent's word. A page that cannot be fetched keeps the agent's verdict and is

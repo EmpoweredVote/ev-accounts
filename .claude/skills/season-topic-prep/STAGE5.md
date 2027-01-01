@@ -713,6 +713,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
   before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
   which, for example "house committee printing"), never the enrolled bill, whose lines differ.
+- **Newly elected people: read their own sites too** (school-vouchers, 2027-01-01). One search a person missed them. BallotReady's page of a
+  person lists the own sites; check the office on it (namesakes), then save the site's issue pages in one `npm run page -- save --urls` run.
 - 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
   verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
   `dry-run-1.txt` counts no passages and the read-back holds the batch.
@@ -1026,7 +1028,7 @@ held person. They follow in a small batch of their own (`<unit>-NN-<name>`) once
 for a federal one) writes its `pids.txt` and puts every other coded id in the unit in its `moved.txt`, so only those
 people are written.
 Three facts about such a batch (fossil-fuels, 2026-12-26). `moved.txt` is a photograph: someone coded in the unit after it was
-made walks into the batch, so make it again before a re-run (step 0's count shows the extra person). One batch may hold people of
+made would walk into the batch. `write-batch.sh` names them (`OLD SKIP LIST`) and refuses to apply: add them to `moved.txt`, run again. One batch may hold people of
 several states: `"unit": "state:ca,state:or"`, `"state": "US"`, `"votes": "none"` in `recipe.json`, with every other coded id of
 those states in `moved.txt`. A person with no context row in this season but an answer in an earlier one must go through a batch, blank or not:
 `summary-write.ts --check-db` refuses them until then.
@@ -1132,7 +1134,7 @@ verifier too: its votes and sponsorships need step 7, and its bill text needs st
 `pdf_pages.py <batch>` (it uses `pdftotext`; a raw PDF must never become a snippet).
 
 🔴 **A website menu is never a passage** (DE-256, 2026-12-26: 1,008 draft passages were a page's title and menu, because
-the tool cut around the first place the page prints the name). The tools now take the first place that is real text, and
+the tool cut around the first place the page prints the name). Nor is a footer, a guide's header or a contact list. The tools now take the first place that is real text, and
 `accumulateEvidence` refuses to publish a menu (`backend/src/lib/menuText.ts`). When only a menu names the person, the run
 prints the page: the menu still ties the page to them for the verifier, but voters would see no passage, so check that the
 quote itself verifies, or approve the row with `--hand-quote` (section 9).
@@ -1454,9 +1456,9 @@ left out too, add it at the END of the sources, because the text counts them as 
 alone it reads as the opposite. An answered questionnaire on a copy we already
 hold counts even when the copy is marked not usable, as the voter guide ruling says (RULINGS.md); nothing else from such a copy does. If the words are on no page
 we hold, look for them on an open page, or quote the person's stored words instead. A written summary (it has a `summary_sha256`) changes only through section 7b.
-🔴 `PAGE LEFT OUT` (with `--codes`) names a placed person whose code rests on own words from a page that is not among the sources. `WORDS NOT STORED` stays
-silent when one other quote is stored, also when the lost page is the one that decides the rung (healthcare, 2027-01-01: an archived page only a person
-could open). Look for it after every write, and repair it the same way.
+🔴 `PAGE LEFT OUT` (with `--codes`, exit 1) names a placed person whose code rests on own words from a page that is not among the sources: the approval drops
+a page its verifier cannot open, and `WORDS NOT STORED` stays silent when one other quote is stored, also when the lost page decides the rung (healthcare,
+2027-01-01). Repair it the same way after every write; a topic does not close with one.
 The same happens to everyone placed on a **paper they signed**: the run stores the list of names (299 people on 2020-election, 2026-12-28). Add the
 paper's words once per paper by script and keep the row with the names. Cut from the right place on the page: the first hit was another
 state's certificate in a file of five, and another candidate's answer to the same question in a questionnaire. A bill's page often
@@ -1513,7 +1515,8 @@ It checks the topics at stage 7 of the tracker and names the others as `NOT CHEC
 Two officials seated on 2026-12-28 had no result on six and seven finished topics. Search a missing person on every topic
 that names them in one run: `.planning/todos/late-additions-NEXT.md` holds the steps.
 The roster counts a term on file from 45 days before it starts. Before 2027-01-01 it waited for the day itself: on that day 416 people, most
-of them county officials with no race on file, had no result on any finished topic. New terms are loaded before January, so run the check then.
+of them county officials with no race on file, had no result on any finished topic. New terms are loaded before January, so run the check then. The database's
+day is UTC: it begins at 19:00 Eastern the evening before, so the list can grow while an evening session works.
 🔴 **New people who held a state office before: match their old votes by the number in the session's own people files.** Most of them have no
 outside id in our database, and LegiScan vote files hold a `people_id` and no name, so a match on our id list or on the printed name finds
 their sponsorships at most. Campaign finance, 2027-01-01: the first run missed every vote of two of four former legislators, and nothing
@@ -1534,8 +1537,7 @@ the first real state still stopped four times):
   `--auto` the topic of the batch's own `research.csv`; by hand, `--topic <key>` when two topics have pending rows. On
   2026-12-23 it still picked rows by batch name, and a library-books run approved a fossil-fuels row held for its blind
   check. After an approval, compare "approved N" with the read-back's count: they must be equal.
-  Within a topic, look first whether the batch folder is there (`setup_batch.py` writes into an existing one without a word) and take a new name:
-  a second `ex37st` overwrote the working files behind an explanation of the day before (healthcare, 2026-12-31).
+  Within a topic, take a new name for each batch: `setup_batch.py` refuses a folder that holds other people.
 - **Read the page behind each group of record seats, not only the names on it.** Six school board seats said the minutes
   tied the vote to no state duty; the minutes said the removal rested on state law, so all six fit no rung
   (`coding.higher-law-duty`). A finding's "census gate: none" is not proof. (education-library-books, 2026-12-23)
@@ -1918,6 +1920,10 @@ cannot confirm (`below-threshold`), in this order:
 - **Only a Ballotpedia page as the source:** a survey answer is linked as `<page>#Campaign_themes`, in the finding too. A
   placement on the plain page alone turns master red, so the approval gate and `summary-write.ts` refuse it. Add the
   ending only after `check-survey-passages.ts` says the words are a survey answer.
+  🔴 **The gate says `ballotpedia-only` for a real survey answer until the batch holds `survey-sections.json`** (the address without its
+  ending → the text of the whole "Campaign themes" section, from our saved page; `stance-gate.ts` header). It is a missing file, not a
+  refusal: library books held a placement for it (2027-01-01). Give a second passage that says the person completed the
+  survey in that year. A person still reviews a placement that rests only on a survey (ruling `stage5.candidate-connection`).
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
   A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
   allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
@@ -1928,6 +1934,10 @@ cannot confirm (`below-threshold`), in this order:
 - **Quote seen, and still not confirmable:** `approve-batch.ts --hand-checked "Name" --hand-quote "Name" "exact words"`. Always
   give the words: the profile prints them. For a roll call give "House roll call N (year), <bill>, <motion>: <Name> (<ST>) voted <X>."; for a bill, its deciding sentence. Without them it stores and prints "Quote checked". Either way
   write in the TRAIL that Claude opened the page, when, and under which yes.
+  For a batch whose page a person's browser opened, give the verifier `--no-page-requests --rung-page-checked "Name"` in the
+  rehearsal and in the write; without the first it asks the closed site again and can hang (library books, 2027-01-01).
+- **The name check refuses a reprint: look for the original first.** A voter guide printed a middle name that our record lacks; the
+  person's own archived page had the same words and the name as we have it. Never add a name to our record to pass a check.
 - 🔴 **VOTE411 guides** (`onyourballot.vote411.org`) answer "Forbidden" to everyone, and the terms of the site forbid automated
   queries and copying without the League's written permission. Do not open them one by one: ask archive.org once, then list the
   people. The way in is a request to the League of Women Voters for a data export, one request for all topics
@@ -1962,6 +1972,7 @@ cannot confirm (`below-threshold`), in this order:
      On fossil fuels (2026-12-27) 212 people waited only for one guide, and 115 saved pages showed that its energy questions ask about climate, the grid
      and "support fracking", which place nobody on that ladder; three newsroom guides asked nothing near the topic. Rank such pages last, as `later`:
      the people stay "not written", never "nothing found".
+     No page of the guide on file? Open two of its pages with the runner and look for the question before you ask for the rest.
      Look by election AND by kind of office: on school library books (2026-12-28) one guide asked its question on school libraries in at least 25 elections,
      mostly only of school board, university and city candidates. Of 1,533 people who waited for that guide, about 800 ran for an office it did not seem to ask.
    - 🔴 **Never ask the runner for a page that any topic already opened.** `list` leaves out every page saved by hand and writes it to
@@ -2006,15 +2017,15 @@ cannot confirm (`below-threshold`), in this order:
    - 🔴 **Run `check-explained.ts --codes` again after the last page is filed, not only after the write.** Another topic's session can file
      a person's words under this topic in between. On 2020-election (2026-12-27) a questionnaire saved by the guns session an hour after
      the "nothing found" results were written claimed fraud in 2020; only the check after the next merge of origin/master showed it.
-   - **A page that is gone (404)** needs no runner: try its archive.org copy by script first (item 8, "Page gone").
+   - **A page that is gone (404)** needs no runner: try its archive.org copy first (item 8, "Page gone"), through `page -- save`, one request at a
+     time: plain `curl`, or several at once, gets "too many requests" (429).
 4. **Open them together.** This part needs the runner present. An unattended run finishes everything else first, then ends
    with the list and one `NEEDS CHRIS` line for it; no other step waits for it.
    🔴 First ask whether another topic already opened it with the runner: `npm run page -- save --url "<address>" --topic <key> --people <ids>`.
    `ON FILE` = read that copy and do not ask the runner. (2026-12-27: Chris was asked for two iVoterGuide pages that voting-rights
    had opened with him that morning.) A finding read on such a copy has the method `hand-saved`, never `curl`.
    - 🔴 **Before the list is shown, take off everyone who has an answer on file.** Search all saved pages by person first (`find --person`, voter
-     guides above all: the same guide is saved by many topics). On healthcare (2026-12-31) three people stood on the list for a news story while their
-     answer to the voter guide's own health care question was already saved by another topic.
+     guides above all: the same guide is saved by many topics; three people on healthcare, 2026-12-31).
    - 🔴 **Save the page's whole text, folded parts included.** The visible text of a page misses what sits behind a heading
      that opens on a click. On healthcare (2026-12-31) four of about 60 opened pages looked like "headings only", and the saved `.html`
      held the person's words on the question; one of the four placed the person. Before you write "nothing on this page", search
@@ -2055,6 +2066,8 @@ cannot confirm (`below-threshold`), in this order:
      it with the browser's own save command and closes only that tab. Only with the person present and their yes for those pages, one page at a
      time; exit 3 is a human check or a block: stop there. It also serves archive.org copies of sites that no longer exist, which our tool
      refuses because there is no robots file left to read.
+     **When archive.org answers "suspected bot traffic" (429, also on its robots file), stop asking by script** and, with the person present
+     and their yes, open the page this way (2027-01-01). No person present: list the page as waiting. Run the script itself or with `zsh`, never `bash`.
    - 🔴 **One page of a site, then look, then the next. Never queue addresses.** `page_window.cjs open` puts a human check, a block page or a
      short error page in `<out>/refused/`, leaves it out of the manifest and ends with code 3: a script that opens a list must end there. On
      2026-12-31 three requests had gone to vpap.org before anybody saw its check. The runner answers it in the window; then open the same
@@ -2074,7 +2087,8 @@ cannot confirm (`below-threshold`), in this order:
      (`DocumentViewer.php?file=…pdf`). Spokane WA: the roll calls are in the weekly Official Gazette (`my.spokanecity.org/opendata/gazettes/`), one to
      three weeks after the meeting. Its first page answered 403 and loaded when opened once more in the same window. Try once more, then stop.
    - 🔴 **On Vote Smart, read the "By:" line before anybody gets the text.** The page stands on one official's list and can still be
-     somebody else's article. On fossil-fuels (2026-12-27) both Vote Smart texts that were read were by another person than our list said.
+     somebody else's article (both texts read on fossil-fuels, 2026-12-27). Never ask the runner to compare names: save all the
+     pages first, then match each "By:" line with our list by script.
    - 🔴 **A Vote Smart page is a pointer, never a source** (ruling 2027-01-01). Each statement ends with a `Source:` link to the page the
      words came from. Open that page, or an archive.org copy of that same address, and read and cite it. Do not cite Vote Smart and do
      not take its copy at its word. Look for the words themselves: the live page may have changed since (healthcare, 2027-01-01: of

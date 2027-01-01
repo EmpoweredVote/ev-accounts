@@ -1,0 +1,43 @@
+{
+  "politician_id": "7affd847-5e05-5b74-97c5-bf4bc41074bd",
+  "findings": [
+    {
+      "id": "72fb3ee95ab20cd52ede88add74d3202b8df289ff58aa92e8cd524b8c5523db2",
+      "kind": "own-words",
+      "url": "https://www.mdcatholic.org/wp-content/uploads/2026/05/DIST34.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I am a passionate proponent of school choice. Whether those schools are public, parochial, charter, or home, the education of a child is not a one-size-fits all proposition, and taxpayer dollars must be made to follow the education of our children, not the funding of a system and its administrators for the sake of that system. Introducing competition into the marketplace of education is the best thing we can do to ensure better results for our next generation of leaders.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Jake Taylor of Maryland house of delegates said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Jake Taylor Maryland house of delegates school vouchers\": finished",
+        "27 pages listed, 21 opened and read, 6 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:43Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "politician_id": "5642d9ce-9838-5949-b651-c224e2c895b7",
+  "findings": [
+    {
+      "id": "180fc7531dca23641beff366332aab9366c48048852cc0f69b73e7bbf074bbf6",
+      "kind": "own-words",
+      "url": "https://www.ednc.org/berger-page-race-highlights-different-republican-positions-on-school-choice-teacher-pay/",
+      "date": "2025-07-09",
+      "date_precision": "day",
+      "passage": "The departure point for this is Page’s own campaign website , which says he believes school “vouchers should be targeted to families who need them most.” That means “income caps on school voucher eligibility to help working families, not the wealthy,” and “policies to prevent private schools from inflating tuition due to vouchers.”",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Sam Page of North Carolina state senate said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Sam Page North Carolina state senate school vouchers\": finished",
+        "26 pages listed, 11 opened and read, 15 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:29:39Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

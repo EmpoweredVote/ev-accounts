@@ -2,7 +2,8 @@
 every other coded id in the unit, so write-batch.sh sets their code files aside and only these people are written.
 python3 -I scripts/stage5/setup_batch.py <stage5 dir> <new batch dir> --level federal|state [--state XX] <pid>...
 A unit is one level (federal) or one level and state; "coded" means <stage5>/codes/<pid>.json exists. Every given id
-must be coded and in the unit, or nothing is written."""
+must be coded and in the unit, or nothing is written. A folder whose pids.txt names other people is another batch: refused
+(healthcare, 2026-12-31: a name used the day before, and the working files behind an explanation were overwritten)."""
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _args.py sits beside this file
 from _args import opt, positional
 import csv
@@ -17,6 +18,8 @@ for r in csv.DictReader(open(f'{S}/roster.tsv'), delimiter='\t'):
         unit.add(r['politician_id'])
 missing = [p for p in pids if p not in unit]
 if missing: sys.exit(f'not coded in unit: {missing}')
+if os.path.exists(f'{B}/pids.txt') and set(open(f'{B}/pids.txt').read().split()) - set(pids):
+    sys.exit(f'REFUSED: {B} is a batch of other people (pids.txt). Take a new name; nothing was written.')
 os.makedirs(B, exist_ok=True)
 open(f'{B}/pids.txt', 'w').write(''.join(p + '\n' for p in pids))
 open(f'{B}/moved.txt', 'w').write(''.join(p + '\n' for p in sorted(unit - set(pids))))

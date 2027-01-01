@@ -1,0 +1,63 @@
+{
+  "politician_id": "83b13e17-46cc-5f37-a6ca-01a6859ae24b",
+  "findings": [
+    {
+      "id": "9d4a6f0649644a2d0d8d8838a921552fe92099a2c97f0487a1123bf7d8596a75",
+      "kind": "own-words",
+      "url": "https://www.pefnc.org/should_private_schools_account_for_use_of_public_tax_vouchers",
+      "date": "2024-07-29",
+      "date_precision": "day",
+      "passage": "“In North Carolina, I mean, we’re slack. We’re really slack on this, as far as regulating private school vouchers…. There are just so many factors that pull into it. That’s the main thing, there is no equity,” said Jimmy Rogers, a member of the Haywood County Board of Education.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e644cca2396691ecc4346410a733b24cea5512b5ab81e3e0119547b45bd610a5",
+      "kind": "own-words",
+      "url": "https://www.pefnc.org/should_private_schools_account_for_use_of_public_tax_vouchers",
+      "date": "2024-07-29",
+      "date_precision": "day",
+      "passage": "“Charter schools, they don’t have to follow the same rules, but yet they’re getting the same money. Private schooling, they’re getting money,” Rogers said. “Choice is okay, because that’s our freedom, that’s our right. But if you’ve got a good public school system, you need to support it with your taxpayer dollar.”",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Jimmy Rogers of North Carolina house of representatives said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Jimmy Rogers North Carolina house of representatives school vouchers\": finished",
+        "29 pages listed, 15 opened and read, 14 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:35Z",
+      "by": "school-vouchers Stage 5 step 40 search"
+    }
+  ]
+}

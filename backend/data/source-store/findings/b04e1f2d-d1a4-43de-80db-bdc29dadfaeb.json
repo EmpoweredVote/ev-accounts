@@ -23,6 +23,46 @@
         "fetched_at": "2026-11-13T01:27:26.471Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c320c0428674ecf76a7f9760684a705de0ba0f127e33c36769365a1f2c1c0c97",
+      "kind": "own-words",
+      "url": "https://www.help.senate.gov/download/barrera-testimonypdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "When we take precious resources away from our public neighborhood schools and shift them to private schools, students perform worse across the board, and we end up wasting taxpayer dollars in a way that benefits wealthy families at the expense of all other students.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a1a9ec7abc9755720fc43058d0e45e272f9c683eccf2d87f428cdf5e0a1db2c9",
+      "kind": "own-words",
+      "url": "https://www.help.senate.gov/download/barrera-testimonypdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Contrast this investment strategy in neighborhood public schools with the scheme to siphon off public dollars to private schools. Under the recently passed Reconciliation package, private school subsidies are set to increase by 700%, to $58 billion. The 90% of American children who attend public schools - including 95% of Special Education students - will receive no benefit from this giveaway.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 40)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 40",
+        "fetched_at": "2027-01-01T17:32:47Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -72,6 +112,22 @@
       "found": 0,
       "at": "2026-12-22T22:42:48.418Z",
       "by": "source-collector (school boards)"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "search 1 \"What has Richard Barrera of California Superintendent of Public Instruction said about school vouchers and public money for private schools?\": finished",
+        "search 2 \"Richard Barrera California Superintendent of Public Instruction school vouchers\": finished",
+        "26 pages listed, 10 opened and read, 16 not opened (closed to our tools, gone or empty)"
+      ],
+      "found": 0,
+      "at": "2027-01-01T16:28:42Z",
+      "by": "school-vouchers Stage 5 step 40 search"
     }
   ]
 }

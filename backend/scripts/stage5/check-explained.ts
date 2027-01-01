@@ -28,7 +28,7 @@
  * WORDS NOT STORED, not as a fault: the reader would see a page's header or footer as the evidence (19 of 53 people had only
  * such rows on education-library-books, 2026-12-27). Store the words themselves, exact and from the cited page.
  * With --codes, a placed person whose code file rests on own words from a page that is not among the sources is printed as PAGE LEFT
- * OUT, not as a fault: the approval drops a page the verifier cannot open, and WORDS NOT STORED stays silent when another quote is
+ * OUT, and the exit code is 1: the approval drops a page the verifier cannot open, and WORDS NOT STORED stays silent when another quote is
  * stored (7 people on healthcare, one placed by the lost page alone, 2027-01-01). Store its words and add its address.
  * Last it runs `saved_pages.py check`: a topic does not close while a page it saved is missing from the shared store (PAGES).
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
@@ -66,6 +66,14 @@ export function missing(r: ExplainedRow): string | null {
 }
 
 export { wordsNotStored };
+
+/** The last line and the exit code. */
+export function verdict(n: { missing: number; differ: number; leftOut: number; lost: string | null }): { line: string; code: 0 | 1 } {
+  const line = n.missing ? (n.differ ? 'NOT DONE: the draft and the code files differ' : 'NOT EXPLAINED')
+    : n.leftOut ? 'NOT DONE: everyone is explained, but a page that a placement rests on is not among its sources (PAGE LEFT OUT)'
+      : n.lost ? 'NOT DONE: everyone is explained, but pages are missing from the store' : null;
+  return line ? { line, code: 1 } : { line: 'OK: everyone is explained', code: 0 };
+}
 
 /** What the page check's answer means here: null when nothing holds the topic open. `code` null: it could not run. */
 export function pagesProblem(code: number | null): string | null {
@@ -220,6 +228,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   console.log(`${pages.stdout ?? ''}${pages.stderr ?? ''}`.trim());
   const lost = pagesProblem(pages.status);
   if (lost) console.log(lost);
-  console.log(bad.size ? (unsaved ? 'NOT DONE: the draft and the code files differ' : 'NOT EXPLAINED') : lost ? 'NOT DONE: everyone is explained, but pages are missing from the store' : 'OK: everyone is explained');
-  process.exit(bad.size || lost ? 1 : 0);
+  const end = verdict({ missing: bad.size, differ: unsaved, leftOut: leftOut.length, lost });
+  console.log(end.line);
+  process.exit(end.code);
 }
