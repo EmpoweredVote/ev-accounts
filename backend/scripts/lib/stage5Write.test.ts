@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { parse } from 'csv-parse/sync';
-import { applyBatch, applyBlocker, assertDraftSeason, blankReasonFor, planBatch, refusePassagesNotOnPage } from './stage5Write.js';
+import { applyBatch, applyBlocker, assertDraftSeason, outsideBatch, blankReasonFor, planBatch, refusePassagesNotOnPage } from './stage5Write.js';
 import type { Stage5Code } from './stage5Code.js';
 import { shownSha256, type QuoteCheck } from './stage5QuoteCheck.js';
 import { findingId, type Finding, type PersonFindings } from './sourceStore.js';
@@ -331,6 +331,17 @@ describe('applyBlocker', () => {
   });
   it('lets passage refusals through: those passages stay off the page', () => {
     expect(applyBlocker(plan([code({})], [person(PID, [words])], []))).toBeNull();
+  });
+});
+
+describe('outsideBatch', () => {
+  // The skip list is a photograph: whoever is coded after it was made walks into the batch (healthcare, twice on 2026-12-31).
+  it('names the coded people who are not on the batch list', () => {
+    expect(outsideBatch(['a', 'b', 'late'], 'a\nb\n\n')).toEqual(['late']);
+    expect(outsideBatch(['a', 'b'], 'a\nb\nnot-coded-yet\n')).toEqual([]);
+  });
+  it('an empty batch list lets nobody through', () => {
+    expect(outsideBatch(['a'], '\n')).toEqual(['a']);
   });
 });
 

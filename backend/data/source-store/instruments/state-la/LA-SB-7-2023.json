@@ -38,6 +38,16 @@
           "name": "Gabe Firment",
           "politician_id": "7e7a807f-4c4a-40d6-bcdf-90ecf35dc6ff",
           "vote": "yea"
+        },
+        {
+          "name": "Jean-Paul Coussan",
+          "politician_id": "a01e2f29-3d0f-4bc5-af5d-7e55c75d5567",
+          "vote": "yea"
+        },
+        {
+          "name": "Stephanie Hilferty",
+          "politician_id": "8be37b44-2f8a-48e6-8a3d-47cfacba80ac",
+          "vote": "yea"
         }
       ]
     },
@@ -59,6 +69,43 @@
           "name": "Gabe Firment",
           "politician_id": "7e7a807f-4c4a-40d6-bcdf-90ecf35dc6ff",
           "vote": "yea"
+        },
+        {
+          "name": "Jean-Paul Coussan",
+          "politician_id": "a01e2f29-3d0f-4bc5-af5d-7e55c75d5567",
+          "vote": "yea"
+        }
+      ]
+    },
+    {
+      "date": "2023-06-08",
+      "body": "LA Senate",
+      "motion": "Adopt conference report (#987)",
+      "kind": "roll-call",
+      "yes": 21,
+      "no": 13,
+      "note": "Roll call in the Open States copy of the legislature's votes. Only officials on our roster are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Cleo Fields",
+          "politician_id": "122f4dcd-efb7-4631-b4ec-a46287ef39d5",
+          "vote": "nay"
+        }
+      ]
+    },
+    {
+      "date": "2023-05-15",
+      "body": "LA Senate",
+      "motion": "Final passage (#297)",
+      "kind": "roll-call",
+      "yes": 27,
+      "no": 11,
+      "note": "Roll call in the Open States copy of the legislature's votes. Only officials on our roster are listed, not the whole chamber.",
+      "members": [
+        {
+          "name": "Cleo Fields",
+          "politician_id": "122f4dcd-efb7-4631-b4ec-a46287ef39d5",
+          "vote": "nay"
         }
       ]
     }

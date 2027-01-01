@@ -64,6 +64,31 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fd029af3772f8d9ae145899fa152440a44c3aacc05554a26a5ce09015d8b1a22",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0710/",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "ID-H-710-2024",
+      "act": "nay",
+      "motion": "Read third time as amended in the Senate –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID Senate, Read third time as amended in the Senate –, 2024-04-03: nay (tally 24–11); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own history of the bill prints \"Shea(Ruchti)\" among the No votes: Shea sat for Senator Ruchti, District 29 (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

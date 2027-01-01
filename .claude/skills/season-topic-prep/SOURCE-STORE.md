@@ -217,6 +217,7 @@ a voter guide questionnaire asks about ten topics at once.
   ⚠ The message can also be a false alarm: it counts sites, not addresses. Healthcare, 2026-12-31: 347 of 353 addresses stood on two sites
   that refuse our tool, and two small sites that answered set it off twice. If it comes again on the second round, look at what each
   site's robots file answers: 401, 403, 429 or an empty 202 is a refusal, so the site is closed. Ask a third time only for sites that answer 200.
+  Before a large repeat, leave out the sites that always refuse or may never be cited: they were 401 of 1,064 addresses in one healthcare run.
 - **A page without an address is refused,** and one from a site that bars us is never opened by the command.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is

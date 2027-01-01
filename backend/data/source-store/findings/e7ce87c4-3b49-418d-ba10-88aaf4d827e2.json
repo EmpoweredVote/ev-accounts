@@ -822,6 +822,106 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1efae5c2850bfeb90105dafb6e1ee86feba3a9a17ba4ea51aa96961e9b6deec1",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79820?SessionId=128",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1007-2024",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2024-02-15: nay (tally 16–10); census gate: none.",
+      "subjects": [
+        "SB 1007 (2024 Arizona Regular Session): schools; sexually explicit materials; classification"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c31ed3b72dd61c7e4985f4fdd1e14c094cb12fe40997a8403c47df5e1255c59f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78974?SessionId=127",
+      "date": "2023-03-09",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1323-2023",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-03-09: nay (tally 16–13); census gate: none.",
+      "subjects": [
+        "SB 1323 (2023 Arizona Regular Session): schools; sexually explicit materials; classification"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e45f582a067a3417c8565d7c9d206b3d13312230b0b649a1ed8e1023bb39566c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79375?SessionId=127",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1696-2023",
+      "act": "nay",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-03-02: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "SB 1696 (2023 Arizona Regular Session): sexually explicit materials; government; prohibition"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "53d96b79e90aef414882af7ba60493bfc6f26e51a7c6b4d56ae9560ee33ba6b1",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "nay",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: nay (tally 16–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

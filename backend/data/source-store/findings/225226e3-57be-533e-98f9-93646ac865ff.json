@@ -40,6 +40,67 @@
         "fetched_at": "2027-01-01T17:32:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "9a738733b03226452b9a121422c5d9b66a587405cd96f6c3605373616da3326a",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/april-cook",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protecting medical decision-making from political interference.",
+      "note": "Own platform text on a voter site. The heading is Abortion / Contraception.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.721Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a9dc0698580724439f1345d6953135847104f9b9b7dd5b5a1b6f4dea5dc48d21",
+      "kind": "own-words",
+      "url": "https://www.aprilcook.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Access to healthcare shouldn't depend on your bank account. Too many people in North Carolina delay care because they are worried about the cost. They wait until a problem becomes urgent, then end up in an emergency room with bills they cannot manage. This hurts families and it drives up costs for everyone.",
+      "note": "Own campaign site; the page has no date and was read on 2027-01-01.",
+      "subjects": [
+        "access to health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.722Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0871fa5c72d13403d08cd0049ea39c6f976b972fe0a44a7a6ffccf11b16fe40d",
+      "kind": "own-words",
+      "url": "https://www.aprilcook.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Supporting policies that help people access care earlier, before problems become crises Reducing cost shifting that pushes medical debt onto families and hospitals",
+      "note": "Own campaign site; the page has no date and was read on 2027-01-01. A public or private insurance plan is not named.",
+      "subjects": [
+        "medical debt",
+        "clinics"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.722Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -58,6 +119,247 @@
       "found": 0,
       "at": "2027-01-01T16:28:42Z",
       "by": "school-vouchers Stage 5 step 40 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the own site lists a section on reproductive rights, whose text is not in our copy; the health section names a right to assisted reproduction (IVF), not abortion",
+        "closed to our tools: https://ballotpedia.org/April_Cook",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.721Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.721Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.721Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/April_Cook",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.721Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.721Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/April_Cook",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.721Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/April_Cook",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.722Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.722Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.722Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "an opinion article of 2023 by this person on people without insurance is named on the own site; the newspaper is closed to our tools",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 2,
+      "at": "2027-01-01T18:43:33.722Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: April Cook North Carolina Senate same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: April Cook North Carolina Senate candidate 2026 campaign website questionnaire",
+        "25 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://ballotpedia.org/April_Cook",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/flipped-nc-seats-2026-now-103000335.html"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.722Z",
+      "by": "late additions step 44"
     }
   ]
 }

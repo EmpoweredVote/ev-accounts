@@ -1,6 +1,159 @@
 {
   "politician_id": "0f464cfd-0c8b-585e-bbef-9f3a9d5557bf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5460685fdc06346d3532dad2d9b64b84214800797f40e199b21faa69f970b4d1",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20110331_HJNL.pdf",
+      "date": "2011-03-31",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HF 657: passage",
+      "note": "IA House, HF 657: passage, 2011-03-31: nay (tally 60–39), as a member, from the official House journal. The bill bans late-term abortions, with some exceptions.",
+      "subjects": [
+        "abortion",
+        "late-term abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.713Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ba270a7749cb88fdf44a71a341408e927030a98ea656ad3733ce7651b0bae95",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20100329_HJNL.pdf",
+      "date": "2010-03-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "SF 2379: passage",
+      "note": "IA House, SF 2379: passage, 2010-03-29: nay (tally 81–16), as a member, from the official House journal. The bill is about permits to carry weapons and to buy pistols. Also nay on amendment H-8652 the same day (45–52).",
+      "subjects": [
+        "guns",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.713Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a07a01eb81d7c8711967896128cdf0e8214743efd40038d03893b919b33bb3b3",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20120229_HJNL.pdf",
+      "date": "2012-02-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HF 2215: passage",
+      "note": "IA House, HF 2215: passage, 2012-02-29: nay (tally 60–38), as a member, from the official House journal. The bill is about the use of force in self-defense. Also yea on amendment H-8004 the same day, which failed (39–59).",
+      "subjects": [
+        "guns",
+        "self-defense law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.713Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "56aea3142c5e9ef5928f0428207d2da1f181f50c983238068124b360562f0987",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20120229_HJNL.pdf",
+      "date": "2012-02-29",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HJR 2009: adoption",
+      "note": "IA House, HJR 2009: adoption, 2012-02-29: nay (tally 61–37), as a member, from the official House journal. A change to the state constitution on the right to keep and bear arms. Also nay on amendment H-8061 the same day (60–38).",
+      "subjects": [
+        "guns",
+        "state constitution"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.713Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ea8a5130ed07d5f5af478d9750a0ecebfc65863f30fc5de2d26bc5f034b3f455",
+      "kind": "own-words",
+      "url": "https://blogforiowa.com/2026/01/28/willems-brenna-bird-giving-green-light-to-ice-tactics",
+      "date": "2026-01-28",
+      "date_precision": "day",
+      "passage": "We need a secure border and safe communities, but Brenna Bird is seeking to give a green light to tactics which have resulted in the killing of American citizens,”",
+      "note": "Words from a campaign statement about a lawsuit over federal immigration agents in Minnesota, as printed by a blog. It is about enforcement inside the country, not asylum.",
+      "subjects": [
+        "immigration enforcement",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.713Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "efbd99535d7d53db1e80ec5a38cb1ad425d0c6089f5059172ae364f48a054307",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20110127_HJNL.pdf",
+      "date": "2011-01-27",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HF 95: passage",
+      "note": "IA House, HF 95: passage, 2011-01-27: nay (tally 60–40), as a member, from the official House journal. The bill asks voters to show identification when they vote in person.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.713Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "934d541d8b5f14cd840a6127565f2fff275eab9ed197aa00cd7df686ebbcc477",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20110201_HJNL.pdf",
+      "date": "2011-02-01",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "HJR 6: adoption",
+      "note": "IA House, HJR 6: adoption, 2011-02-01: nay (tally 62–37), as a member, from the official House journal. A change to the state constitution to define marriage as between one man and one woman.",
+      "subjects": [
+        "same-sex marriage",
+        "state constitution"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.714Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -17,6 +170,345 @@
       "found": 0,
       "at": "2027-01-01T16:29:51Z",
       "by": "school-vouchers Stage 5 step 40 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "an endorsement page of an abortion-rights group was read and not filed: it is the group's words",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general",
+        "closed to our tools: https://www.wikiwand.com/en/articles/Nate_Willems",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general.amp",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.713Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general.amp",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 3,
+      "at": "2027-01-01T18:43:33.713Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.713Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "real lead: words of this person on protecting voters are on pages closed to our tools (wowt.com, newsfromthestates.com)",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general.amp",
+        "closed to our tools: https://www.wowt.com/2026/08/21/attorney-general-candidates-outline-priorities-iowa-state-fair/?outputType=amp",
+        "closed to our tools: https://www.kttc.com/2026/09/08/iowa-attorney-general-says-office-will-uphold-election-integrity-mail-in-voting-case-heads-supreme-court/?outputType=amp",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.wowt.com/2026/08/21/attorney-general-candidates-outline-priorities-iowa-state-fair/",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.713Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.givegreen.com/candidates/nate-willems",
+        "closed to our tools: https://www.newsfromthestates.com/article/democrat-willems-declares-victory-race-iowa-attorney-general",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general.amp",
+        "closed to our tools: https://www.newsfromthestates.com/node/436662",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.wowt.com/2026/11/05/election-results-nate-willems-wins-iowa-attorney-general/",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general.amp",
+        "closed to our tools: https://www.newsfromthestates.com/node/436662",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.wowt.com/2026/11/05/election-results-nate-willems-wins-iowa-attorney-general/",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.givegreen.com/candidates/nate-willems",
+        "closed to our tools: https://www.newsfromthestates.com/article/ag-candidate-nate-willems-calls-greater-accountability-iowa-polluters",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.newsfromthestates.com/article/ag-candidate-nate-willems-says-hell-focus-iowans-not-out-state-lawsuits",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Nate Willems Iowa attorney general same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Nate Willems Iowa attorney general state representative candidate 2026 campaign website questionnaire",
+        "4 more follow-up searches on this person, an earlier office or a bill, answered",
+        "57 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Iowa House: nine official House journals of 2010 to 2012 read, chosen by bill",
+        "gap: other days and the years 2009 and 2010 to 2012 as a whole were not read by name",
+        "candidate for attorney general 2026",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://iowacapitaldispatch.com/2025/05/07/democrat-nate-willems-announces-campaign-for-iowa-attorney-general/",
+        "closed to our tools: https://www.foxnews.com/opinion/mike-davis-iowans-cant-afford-soft-crime-attorney-general.amp",
+        "closed to our tools: https://www.newsfromthestates.com/article/ag-candidate-nate-willems-says-hell-focus-iowans-not-out-state-lawsuits",
+        "closed to our tools: https://ballotpedia.org/Nate_Willems",
+        "closed to our tools: https://www.legal500.com/intelligence/united-states/employment-and-hr/meet-iowas-new-attorney-general-nate-willems",
+        "closed to our tools: https://www.yahoo.com/news/democrat-nate-willems-announces-campaign-014927714.html",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/willems-declares-victory-iowa-ag-073358551.html",
+        "closed to our tools: https://www.thegazette.com/?p=398545",
+        "closed to our tools: https://www.newsfromthestates.com/article/bird-defends-state-decision-submit-voter-data-feds"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.714Z",
+      "by": "late additions step 44"
     }
   ]
 }

@@ -47,7 +47,8 @@ h = open(sys.argv[1], errors='ignore').read()
 b = re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>', ' ', h)
 t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?i)</?(br|p|div|li|h\d)[^>]*>', '\n', b)))
 t = re.sub(r'\n\s*\n+', '\n', re.sub(r'[ \t\r\xa0]+', ' ', t))
-if re.search(r'just a moment|cf-chl|verify you are human|you have been blocked|access denied', h, re.I):
+# iVoterGuide hides a "Just a Moment" box in every page (2027-01-01), so the words count only on a page with little text.
+if len(t) < 3000 and re.search(r'just a moment|cf-chl|verify you are human|you have been blocked|access denied', h, re.I):
     print('HUMAN CHECK OR BLOCK: stop here'); sys.exit(1)
 open(sys.argv[1][:-5] + '.txt', 'w').write(t)
 print(len(t), re.sub(r'\s+', ' ', t)[:300])

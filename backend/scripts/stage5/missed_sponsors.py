@@ -10,7 +10,9 @@ missing, and nothing errors: the person looks like someone with no record. On sa
       --roster <stage5>/roster.tsv --ds <sessions folder> [--answered <file of ids>] [--states MD,TX] \
       --out <leads.tsv> [--twins <twins.tsv>]
 
-A name added after filing stands only in the bill's history (Wisconsin AB 657 of 2023): those are read too.
+A name added after filing stands only in the bill's history (Wisconsin AB 657 of 2023): those are read too, in the
+wordings of Wisconsin, Indiana, Minnesota, Illinois and South Carolina. Tennessee and Texas say that names joined and not whose.
+It checks sponsors only. Votes can be missed for the same reasons: STAGE5.md, "Votes missed because of a name".
 
 --twins also lists the bills nobody sorted that carry the title of a bill that places people (the other chamber, an
 earlier session), with their sponsors on the roster who have no answer. The first list cannot see them: it reads only
@@ -64,29 +66,43 @@ def missed(bill_id, sponsors, by, acts, answered=frozenset()):
     return list(out.values())
 
 
-CHANGE = re.compile(r'^(?:Representatives?|Senators?) (.+?) (added|withdrawn|removed) as (?:an? )?co-?\s?(?:author|sponsor)s*\.?$', re.I)
+WHO = r'(?:Representatives?|Senators?) '
+AS = r'(?:(?:co-?\s?|second |third )?(?:author|sponsor))s*'
+CHANGES = [re.compile(p, re.I) for p in (
+    rf'^{WHO}(?P<names>.+?) (?P<what>added|withdrawn|removed) as (?:an? )?{AS}\.?$',   # Wisconsin, Indiana
+    rf'^(?:co-?)?(?:author|sponsor)(?:ed by|s?:) {WHO}(?P<names>.+?)\.?$',   # Indiana: "Cosponsors: Representatives Teshka J, Speedy"
+    r'^authors? (?P<what>added|stricken) (?P<names>.+)$',   # Minnesota: "Author added Berg; Hanson, J. and Freiberg"
+    r'^(?P<what>added|removed) (?:chief |alternate )*(?:co-)?sponsor (?:rep|sen)\. (?P<full>.+)$',   # Illinois: one full name a line
+    r'^member\(s\) request name (?P<what>added|removed) as sponsor: (?P<names>.+)$')]   # South Carolina
+NAMELESS = re.compile(r'sponsor\(s\) (?:added|authorized)\.?$', re.I)   # Tennessee, Texas: a name joined, and the line does not say whose
+
+
+def nameless(history):
+    """How many lines say that sponsors joined and print no name: only the sponsor list itself can show them."""
+    return sum(1 for h in history or [] if NAMELESS.search((h.get('action') or '').strip()))
 
 
 def added(history):
-    """Names put on a bill after it was filed ("Representative Billings added as a coauthor", Wisconsin and Indiana) and not
-    taken off again. They stand in the bill's history and not always in its sponsor list. A surname without an initial
-    comes back as its last word, so it fits every first name: a lead, not a match."""
+    """Names put on a bill after it was filed ("Representative Billings added as a coauthor", Wisconsin) and not taken off
+    again. They stand in the bill's history and not always in its sponsor list, and each state words the line in its own
+    way: a wording missing from CHANGES gives no name and no error. A surname without an initial comes back as its last
+    word, so it fits every first name: a lead, not a match."""
     on = {}
     for h in history or []:
-        m = CHANGE.match((h.get('action') or '').strip())
+        m = next(filter(None, (p.match((h.get('action') or '').strip()) for p in CHANGES)), None)
         if not m:
             continue
         names = []
-        for n in re.split(r',\s*|\s+and\s+', m[1]):
-            n = n.strip()
+        for n in [] if 'full' in m.groupdict() else re.split(r'[,;]\s*|\s+and\s+', m['names']):
+            n = re.sub(r'^([A-Z])\.(?:[A-Z]\.)*(?=[A-Z][a-z])', r'\1. ', n.strip())   # "S.Jones", "M.M.Smith"
             if re.match(r'[A-Z]\.?$', n) and names:   # "Smith, V."
                 names[-1] = f'{n[0]}. {names[-1]}'
             elif t := re.match(r'(.+) ([A-Z])\.?$', n):   # "Miller D"
                 names.append(f'{t[2]}. {t[1]}')
             else:
                 names.append(n if re.match(r'[A-Z]\. ', n) else n.split(' ')[-1])
-        for n in names:
-            if n and m[2].lower() == 'added':
+        for n in names or [m['full'].strip()]:
+            if n and (m.groupdict().get('what') or 'added').lower() == 'added':
                 on[n] = 1
             else:
                 on.pop(n, None)
@@ -99,6 +115,14 @@ def key(name):
     return (re.sub(r'^([HS])B$', r'\1', m[1]), m[2]) if m else None
 
 
+CONGRESS = {'HR': 'HB', 'HRES': 'HR', 'S': 'SB', 'SRES': 'SR'}   # LegiScan files H.R. 863 as HB863, and H.Res. 863 as HR863
+
+
+def table_key(st, kind, number):
+    """The key of one of our bill ids, in the spelling the session files use."""
+    return key((CONGRESS.get(kind, kind) if st == 'US' else kind) + number)
+
+
 def fit(year, bill):
     """2 = the year lies in the bill's session; 1 = near it (filed the autumn before, or acted on that year); 0 = another session's bill."""
     s = bill.get('session') or {}
@@ -106,12 +130,12 @@ def fit(year, bill):
     return 2 if y0 <= year <= y1 else 1 if y0 - 1 == year or any((h.get('date') or '')[:4] == str(year) for h in bill.get('history', [])) else 0
 
 
-def scan(st, bills, by, acts, answered, ds):
+def scan(st, bills, by, acts, answered, ds, mute=None):
     want = collections.defaultdict(list)
     for b in bills:
         m = re.match(r'[A-Z]{2}-([A-Z]+)-?0*(\d+)-(\d{4})$', b)
         if m:
-            want[key(m[1] + m[2])].append((b, int(m[3])))
+            want[table_key(st, m[1], m[2])].append((b, int(m[3])))
     seen = collections.defaultdict(list)
     for f in _door.files(ds, st, '*', '*', 'bill', '*.json'):
         k = key(os.path.basename(f)[:-5])
@@ -120,12 +144,16 @@ def scan(st, bills, by, acts, answered, ds):
             for b, y in want[k]:
                 if fit(y, j):
                     seen[b].append((fit(y, j), j))
-    rows = []
+    rows, near = [], {}
     for b, js in seen.items():   # numbers come back every session: a near session counts only when the year's own is not on disk
         top = max(n for n, _ in js)
+        if mute is not None and any(nameless(j.get('history')) for n, j in js if n == top):
+            mute.append(b)
+        if top == 1:
+            near[b] = ' '.join(sorted({f"{j['session'].get('year_start')}-{j['session'].get('year_end')}" for n, j in js if n == 1}))
         rows += [(b, p['politician_id'], p['full_name'], p['level'], s, (j.get('title') or '')[:120])
                  for n, j in js if n == top for p, s in missed(b, [x['name'] for x in j.get('sponsors', [])] + added(j.get('history')), by, acts, answered)]
-    return sorted(set(rows)), set(seen)
+    return sorted(set(rows)), set(seen), near
 
 
 def title_key(t):
@@ -140,7 +168,7 @@ def twins(st, bills, sorted_bills, by, answered, ds):
     known = collections.defaultdict(list)
     for b in sorted_bills:
         if num(b):
-            known[key(num(b)[1] + num(b)[2])].append((b, int(num(b)[3])))
+            known[table_key(st, num(b)[1], num(b)[2])].append((b, int(num(b)[3])))
     titles, rest = {}, []
     for f in _door.files(ds, st, '*', '*', 'bill', '*.json'):
         n = os.path.basename(f)[:-5]
@@ -175,11 +203,11 @@ def main(argv=None):
     acts = {(r['politician_id'], r['bill']) for r in csv.DictReader(open(a.acts), delimiter='\t', quoting=3)}
     ok = set(open(a.answered).read().replace(',', ' ').split()) if a.answered else set()
     sts = a.states.split(',') if a.states else sorted({b[:2] for b in T})
-    rows, found, bills, tw = [], set(), [], []
+    rows, found, near, bills, tw, mute = [], set(), {}, [], [], []
     for st in sts:
         b = [x for x in T if x[:2] == st]; bills += b
         by = surname_index([r for r in RO if r['state'] == st or (st == 'US' and r['level'] == 'federal')])
-        r, f = scan(st, b, by, acts, ok, a.ds); rows += r; found |= f
+        r, f, n = scan(st, b, by, acts, ok, a.ds, mute); rows += r; found |= f; near.update(n)
         if a.twins:
             tw += twins(st, set(b), [x for x in every if x[:2] == st], by, ok, a.ds)
     with open(a.out, 'w') as w:
@@ -192,6 +220,10 @@ def main(argv=None):
         print(f'{len({r[0] for r in tw})} unsorted bills share a title with one that places people; {len({r[2] for r in tw})} people')
     gone = sorted(set(bills) - found)
     print(f'{len(bills)} bills that place people, {len(found)} read; {len(rows)} leads, {len({r[1] for r in rows})} people')
+    if near:   # Washington, 2027-01-01: the number of 2024 named another bill of 2025-26
+        print(f'FROM THE NEIGHBOURING SESSION, its own is not on disk: {len(near)}; the same number may be another bill, check the title: ' + ' '.join(f'{b} ({n})' for b, n in sorted(near.items())))
+    if mute:
+        print(f'NAMES NOT PRINTED: the history of {len(mute)} bills says that sponsors joined, not who; read the sponsor list on file as the only source: ' + ' '.join(sorted(mute)))
     if gone:
         print(f'NOT READ, no session on disk: {len(gone)}: ' + ' '.join(gone[:40]))
     return 2 if not found else 1 if rows or tw or gone else 0

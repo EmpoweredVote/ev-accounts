@@ -363,6 +363,31 @@
         "fetched_at": "2027-01-01T01:52:24Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ebbc01ef383c01a5c0b71e93251cc2d3b24ff1f12755645bf3fda2140a677a3b",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NC House, Second Reading, 2019-04-03: nay (tally 63–51); census gate: none.",
+      "subjects": [
+        "HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

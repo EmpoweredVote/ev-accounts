@@ -366,6 +366,31 @@
         "fetched_at": "2027-01-01T16:28:58Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0da71fc84626be63e0ef409026ae08f01ec2b2587df578ca85782fbe7b32b2d2",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259740",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-775-2022",
+      "act": "yea",
+      "motion": "House: SB 775 SBs FOR THIRD READING",
+      "gate_by_topic": {
+        "education-library-books": "near-unanimous"
+      },
+      "note": "MO House, House: SB 775 SBs FOR THIRD READING, 2022-05-03: yea (tally 123–11); census gate: near-unanimous. The vote was on the House version (House Committee Substitute 3386H.08C, as amended), which has the same section 573.550 on giving a student explicit sexual material. Read on the House's own roll call sheet, day 63, roll call 8.",
+      "subjects": [
+        "explicit sexual material given to students, in a wide law on courts and crime"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

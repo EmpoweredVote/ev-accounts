@@ -243,6 +243,50 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "70357185188daf61debad466f88fc3bc32e69b309ea2b85f7d8cc2ea4642df70",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1330411",
+      "date": "2023-06-05",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-7-2023",
+      "act": "yea",
+      "motion": "Final passage (#991)",
+      "note": "LA House, Final passage (#991), 2023-06-05: yea (tally 74–27). Jean-Paul Coussan was then the representative for District 45.",
+      "subjects": [
+        "what minors may check out of public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e312ec5d6d885e48ffa1260d5f26c7e4c1c070063681cd6ed0e78cc9cf3f961",
+      "kind": "record",
+      "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1331760",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "instrument_id": "LA-SB-7-2023",
+      "act": "yea",
+      "motion": "Adopt conference report (#1201)",
+      "note": "Louisiana House, Adopt conference report (#1201), 2023-06-08: yea (tally 68–26), as a state representative; the last House vote on the bill, on the text that became Act 436. The member also voted yea on final passage on 2023-06-05 (tally 74–27). The act covers parish and municipal public libraries only. It does not name school libraries.",
+      "subjects": [
+        "what minors may check out of public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "roll call and sponsor list in the legislature data on disk, matched by member number, name and district (education-library-books step 33)",
+        "fetched_at": "2027-01-01T18:14:29.867Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

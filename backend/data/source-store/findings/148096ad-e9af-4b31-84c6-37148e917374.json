@@ -1,6 +1,358 @@
 {
   "politician_id": "148096ad-e9af-4b31-84c6-37148e917374",
-  "findings": [],
+  "findings": [
+    {
+      "id": "361899e3de04ddca4bb578419d9e8af11ea2907c3e70c03dee8622e119b73e2e",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/48386/votes",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 19-1185: council vote",
+      "note": "Fresno City Council, file 19-1185, 2019-02-14: yea (tally 7–0), from the city's public data service. Sets up a city committee on immigrant affairs. Asylum is not named.",
+      "subjects": [
+        "immigrants in the city"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.699Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b6bd1382cdb35cb9d80565ae81303ac470be2673b88df986b907783791269776",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/96361/votes",
+      "date": "2024-12-12",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 24-1682: council vote",
+      "note": "Fresno City Council, file 24-1682, 2024-12-12: yea (tally 7–0), from the city's public data service. City lawyers do not ask street vendors or victims for their immigration status. It is about enforcement inside the country, not asylum. This person is also listed as a sponsor.",
+      "subjects": [
+        "immigration enforcement",
+        "street vendors"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.699Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ce2b886c26a5cb5ca1dcd2a6be114c935a4707a9dd5a60c1baa79d4f4987fe1b",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/116413/votes",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 26-1400: council vote",
+      "note": "Fresno City Council, file 26-1400, 2026-10-22: yea (tally 5–1, 1 absent), from the city's public data service. Sets up a fund for legal help in immigration cases again. Asylum is not named in the title.",
+      "subjects": [
+        "legal help for immigrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.699Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8e03cb10776b3e46b8417b689a1e144f58eb151d50263ebdb534c694e52304b7",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/117409/votes",
+      "date": "2026-11-12",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 26-1503: council vote",
+      "note": "Fresno City Council, file 26-1503, 2026-11-12: yea (tally 7–0), from the city's public data service. City property may not be used for federal immigration enforcement. It is about enforcement inside the country, not asylum. This person is also listed as a sponsor.",
+      "subjects": [
+        "immigration enforcement",
+        "city property"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.699Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d242e8f2f972bf815d58003b51924bd82b4d0295aaa59d91d82c54360490dfe",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/51363/votes",
+      "date": "2019-06-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 19-1864: council vote",
+      "note": "Fresno City Council, file 19-1864, 2019-06-20: yea (tally 6–0), from the city's public data service. A resolution that sets priorities on homelessness; the text was not read.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ec2e282cefa19d38897b433bf55fc34b03d139d9223a4ca2e9a815fc39d23b2",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/69633/votes",
+      "date": "2021-12-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 21-954: council vote",
+      "note": "Fresno City Council, file 21-954, 2021-12-09: yea (tally 7–0), from the city's public data service. Asks the state for money to turn two motels into housing for homeless people.",
+      "subjects": [
+        "homelessness",
+        "motel housing"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1d00aa6efdce7ec7615b5931015eda9f8c578a886d14494ae0fad847fc6f9363",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/73838/votes",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 22-546: council vote",
+      "note": "Fresno City Council, file 22-546, 2022-04-28: yea (tally 7–0), from the city's public data service. Accepts a state grant to help people in camps.",
+      "subjects": [
+        "homelessness",
+        "tent camps",
+        "state grants"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0074fcf06d6a7cbe3468041e48890cfe04824eb18bbf98b791c222ca6c387806",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/81457/votes",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 23-576: council vote",
+      "note": "Fresno City Council, file 23-576, 2023-04-20: nay (tally 2–4, 1 absent), from the city's public data service. A state application for permanent housing at 6507 North Polk Avenue. The council voted it down; see the vote of 2023-04-27.",
+      "subjects": [
+        "homelessness",
+        "permanent housing"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "733b90e25e71fb1c3d2983e449a966611d563e56d6669a334e9de7d77ece5f0a",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/81956/votes",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 23-689: council vote",
+      "note": "Fresno City Council, file 23-689, 2023-04-27: yea (tally 6–0, 1 absent), from the city's public data service. The same housing project as on 2023-04-20, when this person voted nay.",
+      "subjects": [
+        "homelessness",
+        "permanent housing"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3792ce7377071d10dacf9ca5312a7dda76ff76f6e611cc96c2e1b9acf1debb1c",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/93275/votes",
+      "date": "2024-07-29",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 24-1032: council vote",
+      "note": "Fresno City Council, file 24-1032, 2024-07-29: yea (tally 7–0), from the city's public data service. First vote on a city law that bans camps in public places.",
+      "subjects": [
+        "homelessness",
+        "camping ban"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "77ad1001a7a2e0492cd6b141271f211f2e936d85fdf9bd5188236ebb15b76960",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/93342/votes",
+      "date": "2024-08-15",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 24-1045: council vote",
+      "note": "Fresno City Council, file 24-1045, 2024-08-15: yea (tally 6–0, 1 absent), from the city's public data service. Final vote on the city law that bans camping in public places, on the list of items passed together.",
+      "subjects": [
+        "homelessness",
+        "camping ban"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "82349326d3a85233e8d1989d3532f823d8770146d4b5621aeedeab0477c1744b",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/104309/votes",
+      "date": "2025-12-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 25-1700: council vote",
+      "note": "Fresno City Council, file 25-1700, 2025-12-18: yea (tally 6–1), from the city's public data service. One vote on several city laws; one of them changes the camping ban. What changed in it was not read.",
+      "subjects": [
+        "homelessness",
+        "camping ban"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "232b71aa8a47c672eed5a9bbbc4b704a7ec4647358af5569d8740aa6e734256b",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/110803/votes",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 26-506: council vote",
+      "note": "Fresno City Council, file 26-506, 2026-06-04: yea (tally 7–0), from the city's public data service. Asks the state for money to help people in camps, on the list of items passed together.",
+      "subjects": [
+        "homelessness",
+        "tent camps",
+        "state grants"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c5987d0361e739bb08a87b375fb99383ba274a0e5d245a81aa667610e070db0a",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/115975/votes",
+      "date": "2026-10-08",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 26-1313: council vote",
+      "note": "Fresno City Council, file 26-1313, 2026-10-08: yea (tally 5–0, 2 absent), from the city's public data service. A resolution against handing the county's public libraries to a private company. It is not about removing books.",
+      "subjects": [
+        "public libraries",
+        "privatization"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:43:33.700Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b848f309e9bb2b382126180de3b369c17c46d9b14bfe9bbe709563ab993a6c94",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/76381/votes",
+      "date": "2022-08-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 22-1327: council vote",
+      "note": "Fresno City Council, file 22-1327, 2022-08-18: yea (tally 5–1, 1 absent), from the city's public data service. Accepts state money and passes it on to three local groups; 1 million dollars is for Planned Parenthood Mar Monte. The official text does not name abortion or say what the money is for. The official record says this person seconded the motion.",
+      "subjects": [
+        "abortion",
+        "Planned Parenthood"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:51:14.281Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4e3264fb841477bb9d4bbad881d5ce0382195d18fb84eb30f5c1a33b7ac4d551",
+      "kind": "record",
+      "url": "https://webapi.legistar.com/v1/fresno/eventitems/76606/votes",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 22-1385: council vote",
+      "note": "Fresno City Council, file 22-1385, 2022-09-01: yea (tally 6–0, 1 absent), from the city's public data service. Overrides the mayor's veto of the state money of 2022-08-18, with its own item for the 1 million dollars for Planned Parenthood Mar Monte. Abortion is not named. Passed on the list of items approved together.",
+      "subjects": [
+        "abortion",
+        "Planned Parenthood"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions step 44",
+        "fetched_at": "2027-01-01T18:51:14.281Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -63,6 +415,310 @@
       "found": 0,
       "at": "2027-01-01T16:29:39Z",
       "by": "school-vouchers Stage 5 step 40 search"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://kmph.com/news/local/fresno-council-weighs-limiting-ice-use-of-city-property-for-immigration-enforcement",
+        "closed to our tools: https://kmph.com/news/local/fresno-city-council-votes-5-1-to-revive-immigration-legal-defense-fund",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-votes-restrict-ice-property/20037164/",
+        "closed to our tools: https://abc30.com/fresno-migrants-frenso-us/10534504",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2021/04/21/homeland-security-in-talks-to-use-fresno-convention-center-for-migrant-children",
+        "closed to our tools: https://news.yahoo.com/fresno-leaders-treat-asylum-seekers-133000615.html",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 4,
+      "at": "2027-01-01T18:43:33.699Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-elects-nelson-esparza-new-president-tyler-maxwell-vice/18736950/",
+        "closed to our tools: https://abc30.com/post/city-fresno-sends-monitors-polls/18093767/",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2023/04/17/councilman-esparzas-legal-issues-cost-taxpayers-at-least-113000/?amp=1",
+        "closed to our tools: https://www.yahoo.com/news/articles/city-fresno-sends-monitors-polls-062214108.html",
+        "closed to our tools: https://gvwire.com/2023/04/17/councilman-esparzas-legal-issues-cost-taxpayers-at-least-113000/",
+        "closed to our tools: https://gvwire.com/2025/10/31/fresno-city-council-adds-prop-50-election-monitors-to-ensure-transparency/",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.699Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2021/01/06/claiming-fraud-and-treason-trump-supporters-rally-in-clovis-and-fresno/",
+        "closed to our tools: https://gvwire.com/2022/07/18/fresno-councilman-charged-with-felony-over-alleged-extortion",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-elects-nelson-esparza-new-president-tyler-maxwell-vice/18736950/",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-231702664.html",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2026/11/05/fresnos-nelson-esparza-on-the-verge-of-winning-a-state-office/",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-elects-nelson-esparza-new-president-tyler-maxwell-vice/18736950/",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2026/07/31/esparza-disappears-during-protracted-fresno-council-meeting/",
+        "closed to our tools: https://gvwire.com/2022/04/01/fresno-countys-drilling-push-is-wrong-solution-to-energy-woes/",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2021/05/12/councilmen-big-on-ideas-short-on-details-for-eviction-defense",
+        "closed to our tools: https://gvwire.com/2022/01/25/what-are-next-steps-in-fresnos-effort-to-reduce-homelessness",
+        "closed to our tools: https://gvwire.com/2020/02/06/where-should-fresnos-homeless-go-arias-and-dyer-duke-it-out",
+        "closed to our tools: https://aol.com/news/fresno-homeless-problem-why-leaders-110002906.html",
+        "closed to our tools: https://news.yahoo.com/northwest-fresno-won-t-see-005722575.html",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 9,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 1,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "61 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-elects-nelson-esparza-new-president-tyler-maxwell-vice/18736950/",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-231702664.html",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 0,
+      "at": "2027-01-01T18:43:33.700Z",
+      "by": "late additions step 44"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Nelson Esparza Fresno City Council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Nelson Esparza Fresno City Council Board of Equalization candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "65 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
+        "gap: files whose title does not have the words of the topic were not read",
+        "school board service before 2019: no votes read",
+        "an endorsement by Planned Parenthood is on the campaign site; it is not this person's words; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-elects-nelson-esparza-new-president-tyler-maxwell-vice/18736950/",
+        "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-231702664.html",
+        "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
+        "closed to our tools: https://www.aol.com/fresno-pro-choice-city-council-182412127.html",
+        "closed to our tools: https://gvwire.com/2024/08/07/fresno-councilmember-esparza-reveals-next-political-bid-what-is-it",
+        "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
+        "closed to our tools: https://gvwire.com/2018/01/25/nelson-esparza-on-his-city-council-run-2",
+        "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+      ],
+      "found": 2,
+      "at": "2027-01-01T18:51:14.281Z",
+      "by": "late additions step 44"
     }
   ]
 }
