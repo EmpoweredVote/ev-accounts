@@ -704,6 +704,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   opposition, but a Yes on a failed amendment that rewrote its ID list placed 14 people. Do this
   before searching by name. Read the amendment against the printing its page and line numbers name (the journal says
   which, for example "house committee printing"), never the enrolled bill, whose lines differ.
+- 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
+  verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
+  `dry-run-1.txt` counts no passages and the read-back holds the batch.
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
@@ -2051,6 +2054,11 @@ cannot confirm (`below-threshold`), in this order:
      three weeks after the meeting. Its first page answered 403 and loaded when opened once more in the same window. Try once more, then stop.
    - 🔴 **On Vote Smart, read the "By:" line before anybody gets the text.** The page stands on one official's list and can still be
      somebody else's article. On fossil-fuels (2026-12-27) both Vote Smart texts that were read were by another person than our list said.
+   - 🔴 **A Vote Smart page is a pointer, never a source** (ruling 2027-01-01). Each statement ends with a `Source:` link to the page the
+     words came from. Open that page, or an archive.org copy of that same address, and read and cite it. Do not cite Vote Smart and do
+     not take its copy at its word. Look for the words themselves: the live page may have changed since (healthcare, 2027-01-01: of
+     three originals tried, two were gone and the third no longer held the sentence on Medicaid). If neither the original nor an
+     archive copy can be read, the words are not used; the person's page is one nobody could read, not "nothing found".
    - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
      use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
      Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.

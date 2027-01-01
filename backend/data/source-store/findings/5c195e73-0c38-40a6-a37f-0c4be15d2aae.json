@@ -1,6 +1,27 @@
 {
   "politician_id": "5c195e73-0c38-40a6-a37f-0c4be15d2aae",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b855208171eb8c32cee95f94688d0875c7d7bb7ed9084a8b136171a94846f2d1",
+      "kind": "own-words",
+      "url": "https://www.kyleforarizona.com/#:~:text=Accountability%20Reform%20ESA%20vouchers%20to%20make%20sure",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Accountability: Reform ESA vouchers to make sure they are transparent and results-driven.",
+      "note": "own words on public money for private school; the passage keeps the words around them that name the subject (step 53)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 53",
+        "fetched_at": "2027-01-01T14:55:39Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
