@@ -1594,6 +1594,28 @@
         "fetched_at": "2026-12-31T15:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "539a890249a5484155dfb79644b36fc71b236e41faa341952bfef5e7e1930832",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/bill/ab755",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-755-2021",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of AB 755 (2021): Relating to: campaign finance changes recommended by the Ethics Commission.",
+      "subjects": [
+        "to make many changes to campaign money rules that the state ethics commission asked for, such as when reports are due and over which months "
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -453,6 +453,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "dd6a91cee0760321d1dad399ec7baa266d1dc1890a70214de37d1406641db9d2",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HB/0500-0599/HB0556IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-556-2026",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 556 (2026): Foreign nationals; prohibit from making any contribution or expenditure connected to any ballot measure.",
+      "subjects": [
+        "to keep foreign money out of campaigns on ballot measures"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -949,6 +949,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8314e70a0c34cf63a43b7fbdbe2fadb54f1e89c6195649c7218db30c3816f760",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=121&summary=B",
+      "date": "2015-02-11",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1-2015",
+      "act": "nay",
+      "motion": "2nd Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "SC Senate, 2nd Reading, 2015-02-11: nay (tally 19–24).",
+      "subjects": [
+        "to change many ethics rules for officials and lobbyists; some parts are about campaign bank accounts and about gifts to candidates and commi"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

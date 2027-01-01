@@ -1369,6 +1369,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4548bbed7b118845088e5d13cabc487e57126ff162740e3af7065ec3405ab50a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/cgi-bin/web_bh10.exe?bill1=3520&session=118",
+      "date": "2009",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3520-2009",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of H 3520 (2009): Enact The \"south Carolina Clean Elections Act\", To Provide A Procedure By Which Certain Candidates For Office Who Agree To Limitations On Contributions To Recei",
+      "subjects": [
+        "to give public money to candidates for state offices who agree to take only small gifts from private donors, and to have all gifts to candid"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1822,6 +1822,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b471989b71f262c06edc33beafb430e17e15c8fc84f2582ee67a15c23d4ab284",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0393.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-393-2025",
+      "act": "yea",
+      "motion": "House/ passed 3rd reading",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "UT House, House/ passed 3rd reading, 2025-02-20: yea (tally 72–0).",
+      "subjects": [
+        "to ban foreign money in campaigns for candidates and ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

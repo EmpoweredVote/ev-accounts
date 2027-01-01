@@ -192,6 +192,28 @@
         "fetched_at": "2026-12-30T08:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a3f62c016fb835eb2b79a6b09984cf556524d10118c34bf70cf104206576ecb8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2592",
+      "date": "2019-05-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2592-2019",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 2592 (2019): Honest Ads Act",
+      "subjects": [
+        "to make the sellers of online political ads keep public records of who paid for them, and to guard against ads paid for from abroad"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

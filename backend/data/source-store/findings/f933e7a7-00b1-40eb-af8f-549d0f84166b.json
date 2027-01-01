@@ -1683,6 +1683,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f93b6e1954871f713d3e51c265e6c4e6427d499d99f52f68027e6b64d394b100",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3193&session=121&summary=B",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3193-2015",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 3193 (2015): Campaign Contributions",
+      "subjects": [
+        "to change which election a campaign gift counts toward when there is a runoff"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

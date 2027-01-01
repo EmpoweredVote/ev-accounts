@@ -950,6 +950,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "56d50dbb14db1eda2493f4d7b398ac36192ca6a6c3e8aad5d91083c074a7f8d2",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3592",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3592-2025",
+      "act": "nay",
+      "motion": "House passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "TX House, House passage, 2025-05-13: nay (tally 100–32). The No: House Journal of May 13, 2025, vote on passing the bill to engrossment (Record 2414). The House Journal of May 14, 2025 counts a Yes in Record 2485 and prints the statement: \"I was shown voting yes. I intended to vote no.\"",
+      "subjects": [
+        "to limit how much Texas candidates may take from people who live outside the state"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

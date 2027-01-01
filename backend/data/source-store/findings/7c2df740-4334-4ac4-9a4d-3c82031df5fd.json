@@ -300,6 +300,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d63c0a62bc0e5277635f6fd945eefc63d68fa6f8aa643009e019376d45420810",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb741",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-741-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of SB 741 (2023): Relating to: recommendations from the Ethics Commission regarding campaign finance, lobbying, open records, and closed sessions. (FE)",
+      "subjects": [
+        "to change many rules on campaign committees and their reports, lobbying and open records"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

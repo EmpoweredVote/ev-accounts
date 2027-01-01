@@ -548,6 +548,28 @@
         "fetched_at": "2026-12-31T22:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "33e2ba0b9d82a8f85c6095850ed7e09d5627ca4a1c2c90e13a309db6bedf8262",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hr211",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HR-211-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HR 211 (2025): Support CA to abolish corporate personhood, money as speech",
+      "subjects": [
+        "that supports a constitutional amendment to say that companies do not have the rights of people and that money is not speech"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

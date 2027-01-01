@@ -672,6 +672,28 @@
         "fetched_at": "2026-12-31T06:19:58Z",
         "method": "api"
       }
+    },
+    {
+      "id": "69e54ce10119568ee952ab1537b7ee187495b06e89c51f9abca487fc1382acb6",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S394",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-394-2019",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of S 394 (2019): An Act relative to political contributions",
+      "subjects": [
+        "to let one person give no more than $5,000 a year to a political committee that only spends apart from campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

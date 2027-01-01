@@ -261,6 +261,28 @@
         "fetched_at": "2026-12-30T14:56:51Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6f98e45f8219ed66dc33d27e9aaf603e56d898860fc19f5af9ab406e585a6f12",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H679",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-679-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H 679 (2023): An Act promoting political participation",
+      "subjects": [
+        "to let workers give to nonprofit groups and political committees straight from their pay"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

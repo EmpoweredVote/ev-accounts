@@ -1028,6 +1028,31 @@
           "sha256": "727b2316fd730fc43050f1b69b189d9a24693c51b1d0d0b65b27637f4f22e458"
         }
       }
+    },
+    {
+      "id": "3da74204d9a8497a47f79b6e9313f76840e44163dc4e53b41b0419616d810905",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0898?ys=2017RS",
+      "date": "2017-04-07",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-898-2017",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MD Senate, Third Reading, 2017-04-07: yea (tally 35–11).",
+      "subjects": [
+        "to put limits on spending that a person plans together with a candidate or a political party"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

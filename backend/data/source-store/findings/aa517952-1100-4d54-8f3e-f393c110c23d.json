@@ -231,6 +231,28 @@
         "fetched_at": "2026-12-31T05:38:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c246f179dace2d521e61e129299bf24aa3a811aaa07784b9e4f2cae424d32f3a",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2013-HB-4428",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4428-2013",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of HB 4428 (2013): State financing and management; purchasing; gifts by state contractors to certain governmental officials; limit. Amends 1984 PA 431 (MCL 18.1101 - 18.1594) by a",
+      "subjects": [
+        "to stop the state from giving a contract of $100,000 or more to a company that gave $100 or more to an elected state official in the year be"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

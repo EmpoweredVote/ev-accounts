@@ -1473,6 +1473,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b80ba1b90770c6efd1d96012a3ce3321b8f45a08ca0a520a08ddd1c3e96eb90b",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1250IN.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-1250-2025",
+      "act": "sponsor",
+      "motion": "sponsored the bill",
+      "note": "Sponsor of HB 1250 (2025): Campaign finance law; revise certain provisions of.",
+      "subjects": [
+        "to change campaign money rules: it would revise which gifts from corporations are banned, raise the penalty for illegal ones, ask for comple"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2026-12-30T23:33:57Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
