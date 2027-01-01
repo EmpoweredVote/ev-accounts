@@ -295,7 +295,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.115Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079",
+          "sha256": "9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079"
+        }
       }
     },
     {
@@ -315,7 +319,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.115Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079",
+          "sha256": "9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079"
+        }
       }
     },
     {
@@ -335,7 +343,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.115Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079",
+          "sha256": "9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079"
+        }
       }
     },
     {
@@ -355,7 +367,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.115Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079",
+          "sha256": "9f9f5e294cec903be05cfb7fa6bc4e8456f50f8fd6c37004a6c3f9b36ec52079"
+        }
       }
     },
     {
@@ -375,7 +391,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.115Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b123369c71ccb93b83b81e2bba2cbcc45054fd5763550b1aebeec1078539669a",
+          "sha256": "b123369c71ccb93b83b81e2bba2cbcc45054fd5763550b1aebeec1078539669a"
+        }
       }
     },
     {
@@ -395,7 +415,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.115Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b01cafcd76b0dde29b28ceef9bdec6fd8450e25d509c3b0bb2887c550d2d58d9",
+          "sha256": "b01cafcd76b0dde29b28ceef9bdec6fd8450e25d509c3b0bb2887c550d2d58d9"
+        }
       }
     },
     {
@@ -464,7 +488,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 17",
         "fetched_at": "2026-12-29T22:30:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e59842097e5aec1fc22ee4228ec0bd7244a0909369b3b902883fdb3a689ec74d",
+          "sha256": "e59842097e5aec1fc22ee4228ec0bd7244a0909369b3b902883fdb3a689ec74d"
+        }
       }
     },
     {
@@ -540,6 +568,30 @@
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T17:34:43Z",
         "method": "browser"
+      }
+    },
+    {
+      "id": "6e4df4e3fe2f9d7a567837cdf7b36bbf99e22e8511461225ce4056656576d487",
+      "kind": "own-words",
+      "url": "https://capitolfax.com/2018/01/10/rep-ford-backs-rauner-veto",
+      "date": "2018-01-10",
+      "date_precision": "day",
+      "passage": "\"Hales Franciscan is a school that clearly should be on the list because they educate African-American males, and it's a historic school. And that school is not part of the process. They can't receive the donations,\" Ford said \"This law was supposed to be taking care of the families that need the scholarships most, and we find that a lot of African-American schools are being cut out.",
+      "note": "own words on public money for private school (step 45)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/01f095ff196360dcebaeb0514f76646752493061e1a4eb11ec89694d862a0cc1",
+          "sha256": "01f095ff196360dcebaeb0514f76646752493061e1a4eb11ec89694d862a0cc1"
+        }
       }
     }
   ],

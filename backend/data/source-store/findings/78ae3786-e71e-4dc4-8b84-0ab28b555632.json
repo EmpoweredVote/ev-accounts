@@ -359,7 +359,11 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 53",
         "fetched_at": "2027-01-01T07:19:12Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d6aa23533f68ac17bdcb151ce1ac1aa8fbedd32a2994b0f084bc7450ca37f78c",
+          "sha256": "d6aa23533f68ac17bdcb151ce1ac1aa8fbedd32a2994b0f084bc7450ca37f78c"
+        }
       }
     }
   ],
@@ -603,6 +607,20 @@
       "found": 0,
       "at": "2026-12-31T07:13:45Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

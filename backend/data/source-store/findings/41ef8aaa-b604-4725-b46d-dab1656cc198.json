@@ -316,7 +316,11 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 58",
         "fetched_at": "2027-01-01T12:49:23Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/6bd1f42b5dda07012537324ba8ecd20be6c19f642568a08df4f52f1164cac69c",
+          "sha256": "6bd1f42b5dda07012537324ba8ecd20be6c19f642568a08df4f52f1164cac69c"
+        }
       }
     },
     {
@@ -339,7 +343,11 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 58",
         "fetched_at": "2027-01-01T12:49:23Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e8e4ef002b2ce9d8027024bd1e261352e397b85dae6e856eb7f11617299a55d3",
+          "sha256": "e8e4ef002b2ce9d8027024bd1e261352e397b85dae6e856eb7f11617299a55d3"
+        }
       }
     },
     {
@@ -362,7 +370,11 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 58",
         "fetched_at": "2027-01-01T12:49:23Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a13dba3fe55d3d7f1421bf789424beffc0ec14bb87f7ba347781556721de4ab9",
+          "sha256": "a13dba3fe55d3d7f1421bf789424beffc0ec14bb87f7ba347781556721de4ab9"
+        }
       }
     },
     {
@@ -619,6 +631,20 @@
       "found": 0,
       "at": "2026-12-31T06:14:25Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

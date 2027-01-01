@@ -318,7 +318,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T14:41:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c187d09a3f6810c494c1c9b60221a70b6e4bb4c456881c64bbaf613c0a0650c",
+          "sha256": "2c187d09a3f6810c494c1c9b60221a70b6e4bb4c456881c64bbaf613c0a0650c"
+        }
       }
     },
     {
@@ -338,7 +342,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 17",
         "fetched_at": "2026-12-31T14:41:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/2c187d09a3f6810c494c1c9b60221a70b6e4bb4c456881c64bbaf613c0a0650c",
+          "sha256": "2c187d09a3f6810c494c1c9b60221a70b6e4bb4c456881c64bbaf613c0a0650c"
+        }
       }
     },
     {
@@ -358,7 +366,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 34",
         "fetched_at": "2026-12-31T23:45:44Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/098d3dc9d179707003419a142a3461324ac77352024c2c1843477b298ab3c2dd",
+          "sha256": "098d3dc9d179707003419a142a3461324ac77352024c2c1843477b298ab3c2dd"
+        }
       }
     },
     {
@@ -378,7 +390,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 34",
         "fetched_at": "2026-12-31T23:45:44Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/098d3dc9d179707003419a142a3461324ac77352024c2c1843477b298ab3c2dd",
+          "sha256": "098d3dc9d179707003419a142a3461324ac77352024c2c1843477b298ab3c2dd"
+        }
       }
     }
   ],
@@ -524,6 +540,20 @@
       "found": 0,
       "at": "2026-12-31T23:51:40Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

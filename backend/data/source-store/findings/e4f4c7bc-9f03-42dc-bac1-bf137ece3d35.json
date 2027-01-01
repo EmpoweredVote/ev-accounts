@@ -307,7 +307,11 @@
       "provenance": {
         "fetched_by": "voter guides and debates (2020-election step 56)",
         "fetched_at": "2026-12-26T23:01:37.000Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/67fc88160dad3629a0ae85666aa9a5bee88389ec1cbcc1aca5a2d13ae996a445",
+          "sha256": "67fc88160dad3629a0ae85666aa9a5bee88389ec1cbcc1aca5a2d13ae996a445"
+        }
       }
     },
     {
@@ -331,6 +335,30 @@
         "saved_copy": {
           "path": "saved-pages/33341a9f449198dfc895abe06f869dd954614600a3f867377f5ef77213677a33",
           "sha256": "33341a9f449198dfc895abe06f869dd954614600a3f867377f5ef77213677a33"
+        }
+      }
+    },
+    {
+      "id": "a2af4b9d7924cd5f95779330147dcd415d67ae7f407118246c477a6791e0b295",
+      "kind": "own-words",
+      "url": "https://www.weku.org/the-commonwealth/2026-07-22/adams-opts-kentucky-into-one-big-beautiful-bill-scholarship-tax-credit-program",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "passage": "\"This President, Congress, General Assembly and Secretary of State have Kentucky students' backs,\" Adams said in a news release. \"All eligible Kentucky students – public, private and home-schooled – will soon have access to better and more affordable education.\"",
+      "note": "own words on public money for private school (step 45)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/e6639af99bd2265c16bc45027470adf0ebb08042945c48884d97b407cafcd211",
+          "sha256": "e6639af99bd2265c16bc45027470adf0ebb08042945c48884d97b407cafcd211"
         }
       }
     }

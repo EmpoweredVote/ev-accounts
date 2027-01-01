@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-10-22T23:10:26.604Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/13080fcbdb77d99f5ed2e41b9a53971e75e5772e4ad4677288ef904eb50a6e26",
+          "sha256": "13080fcbdb77d99f5ed2e41b9a53971e75e5772e4ad4677288ef904eb50a6e26"
+        }
       }
     },
     {
@@ -521,7 +525,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ffa6b81c30b84d3a63f1421ea9ef312656667f2c2d237b97b307d032b8930706",
+          "sha256": "ffa6b81c30b84d3a63f1421ea9ef312656667f2c2d237b97b307d032b8930706"
+        }
       }
     },
     {
@@ -541,7 +549,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ffa6b81c30b84d3a63f1421ea9ef312656667f2c2d237b97b307d032b8930706",
+          "sha256": "ffa6b81c30b84d3a63f1421ea9ef312656667f2c2d237b97b307d032b8930706"
+        }
       }
     },
     {
@@ -561,7 +573,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T17:33:11Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3c7607abe93aa5fa74d4d969fb9066f3d46a9ce180407ca134604899b936cd9a",
+          "sha256": "3c7607abe93aa5fa74d4d969fb9066f3d46a9ce180407ca134604899b936cd9a"
+        }
       }
     },
     {
@@ -581,7 +597,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 34",
         "fetched_at": "2026-12-31T20:06:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7d10591b1c57caf585e4330b320fb2d59bf34a1c14f8b6aedec5771c6cb99549",
+          "sha256": "7d10591b1c57caf585e4330b320fb2d59bf34a1c14f8b6aedec5771c6cb99549"
+        }
       }
     },
     {
@@ -601,7 +621,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 34",
         "fetched_at": "2026-12-31T20:06:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7d10591b1c57caf585e4330b320fb2d59bf34a1c14f8b6aedec5771c6cb99549",
+          "sha256": "7d10591b1c57caf585e4330b320fb2d59bf34a1c14f8b6aedec5771c6cb99549"
+        }
       }
     },
     {
@@ -621,7 +645,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 34",
         "fetched_at": "2026-12-31T20:06:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7d10591b1c57caf585e4330b320fb2d59bf34a1c14f8b6aedec5771c6cb99549",
+          "sha256": "7d10591b1c57caf585e4330b320fb2d59bf34a1c14f8b6aedec5771c6cb99549"
+        }
       }
     },
     {
@@ -641,7 +669,35 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 53",
         "fetched_at": "2027-01-01T07:19:12Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/012ac4d5bbce49f1edc09a47ca4ad598d60fddd7bbede8ddeb27005aeff5c4a5",
+          "sha256": "012ac4d5bbce49f1edc09a47ca4ad598d60fddd7bbede8ddeb27005aeff5c4a5"
+        }
+      }
+    },
+    {
+      "id": "22addf9623c11d13131b1d38143835b77ecbd3fc989a0068f92638622b416255",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/2021questionnaire-campbell",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "It can be painful for parents to explore other options to ensure their child gets a quality education, which includes METCO, charters, or if they are low-income hoping to get a scholarship to a parochial or private school. I have worked tirelessly to ensure BPS is equitable, releasing my ABC plan in 2019, and the most comprehensive education plan of any candidate to address the root causes of our unequal system so our families don't have to go elsewhere.",
+      "note": "own words on public money for private school (step 45)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/012ac4d5bbce49f1edc09a47ca4ad598d60fddd7bbede8ddeb27005aeff5c4a5",
+          "sha256": "012ac4d5bbce49f1edc09a47ca4ad598d60fddd7bbede8ddeb27005aeff5c4a5"
+        }
       }
     }
   ],
