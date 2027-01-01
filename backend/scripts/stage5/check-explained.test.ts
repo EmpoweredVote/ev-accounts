@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pagesProblem, codeMismatch, missing, unreadWords, laterWords, pagesLeftOut, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft, wordsNotStored } from './check-explained.js';
+import { verdict, pagesProblem, codeMismatch, missing, unreadWords, laterWords, pagesLeftOut, type ExplainedRow, unknownOptions, quotesSetAside, codedNotInDraft, wordsNotStored } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, quotes: 1, ...o });
@@ -137,6 +137,19 @@ describe('pagesLeftOut', () => {
     expect(pagesLeftOut({ outcome: 'doesnt-fit', source_urls: [] }, store, code)).toEqual([]);
     expect(pagesLeftOut({ outcome: 'seated', source_urls: [] }, store, { ...code, finding_ids: ['bill'] })).toEqual([]);
     expect(pagesLeftOut({ outcome: 'seated', source_urls: [] }, null, code)).toEqual([]);
+  });
+});
+
+describe('verdict', () => {
+  const ok = { missing: 0, differ: 0, leftOut: 0, lost: null };
+  it('a page left out holds the topic open, although everyone is explained (7 people on healthcare, 2027-01-01)', () => {
+    expect(verdict(ok)).toEqual({ line: 'OK: everyone is explained', code: 0 });
+    expect(verdict({ ...ok, leftOut: 1 })).toEqual({ line: expect.stringMatching(/^NOT DONE.*PAGE LEFT OUT/), code: 1 });
+  });
+  it('the other faults keep their words', () => {
+    expect(verdict({ ...ok, missing: 2 })).toEqual({ line: 'NOT EXPLAINED', code: 1 });
+    expect(verdict({ ...ok, missing: 2, differ: 1, leftOut: 1 }).line).toMatch(/code files differ/);
+    expect(verdict({ ...ok, lost: 'PAGES  x' })).toEqual({ line: expect.stringMatching(/missing from the store/), code: 1 });
   });
 });
 

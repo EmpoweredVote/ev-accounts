@@ -806,6 +806,9 @@ def setup_batch_sets_aside_the_rest_of_the_unit(t):
                                        (('a', 'state', 'XX'), ('b', 'state', 'XX'), ('c', 'state', 'YY'), ('d', 'state', 'XX'), ('f', 'federal', 'XX'))))
     run('setup_batch.py', S, f'{t}/b1', '--level', 'state', '--state', 'XX', 'a')
     assert open(f'{t}/b1/pids.txt').read() == 'a\n' and open(f'{t}/b1/moved.txt').read() == 'b\n'
+    run('setup_batch.py', S, f'{t}/b1', '--level', 'state', '--state', 'XX', 'a')   # the same people again: moved.txt is made afresh
+    was = open(f'{t}/b1/pids.txt').read(); p = run('setup_batch.py', S, f'{t}/b1', '--level', 'state', '--state', 'XX', 'b', ok=False)
+    assert p.returncode != 0 and 'batch of other people' in p.stderr and open(f'{t}/b1/pids.txt').read() == was, 'a used batch name must not be overwritten: ' + p.stderr
     p = run('setup_batch.py', S, f'{t}/b2', '--level', 'state', '--state', 'XX', 'd', ok=False)
     assert p.returncode != 0 and not os.path.exists(f'{t}/b2'), 'an uncoded id must stop the run before anything is written'
 
@@ -921,6 +924,7 @@ def evidence_of_a_batch_with_several_states(t):
         ev = [e['snippet'] for e in csv.DictReader(open(f'{B}/evidence.csv'))]
         assert any('ask the court to hold' in s for s in ev), (state, ev)
     # The recipe builds a shell line, where an empty value is no word at all: --state then took '--max-urls' for its state.
+    sys.path.insert(0, TOOLS)
     import importlib, shlex; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
     for state, want in (('IL', 'IL'), ('', None)):
         four = [c for c in rr.steps({'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': state, 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}, B)[4][1] if 'build_evidence.py' in c]
@@ -932,6 +936,7 @@ def evidence_of_a_batch_with_several_states(t):
 def recipe_asks_no_page_for_a_batch_of_hand_opened_pages(t):
     """Step 5's rehearsal asked an archive again for a bill a person had opened by hand (school vouchers in-02,
     2026-12-30). With "no_page_requests" in recipe.json both rehearsals pass --no-page-requests, and step 4 fetches nothing."""
+    sys.path.insert(0, TOOLS)
     import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr)
     c = {'stage5': t, 'topic': 'tp', 'unit': 'u', 'level': 'state', 'state': 'IN', 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'none'}
     for closed in (False, True):
@@ -945,6 +950,7 @@ def recipe_asks_no_page_for_a_batch_of_hand_opened_pages(t):
 @check
 def step_7_reads_the_votes_of_a_batch_of_several_states(t):
     """School vouchers os-07 (2026-12-31): 18 people of twelve states, and step 7 could read one state only."""
+    sys.path.insert(0, TOOLS)
     import importlib; rr = importlib.import_module('run_recipe'); importlib.reload(rr); sm = importlib.import_module('state_votes_multi'); importlib.reload(sm)
     vs = [{'state': 'AA', 'official_host': 'a.gov'}, {'state': 'BB', 'official_host': 'b.gov,b2.gov', 'legiscan_args': '--session-start odd'}]
     c = {'stage5': t, 'topic': 'tp', 'unit': 'state:aa,state:bb', 'level': 'state', 'state': 'AA', 'roster': f'{t}/r.tsv', 'saved_root': t, 'codes': f'{t}/c', 'votes': 'legiscan-plan', 'official_host': 'a.gov'}
@@ -9312,6 +9318,10 @@ def write_batch_leaves_out_held_ids_without_moving_codes(t):
     args = open(f'{t}/args.txt').read()
     assert f'--skip-ids {os.path.realpath(t)}/batch/skip-ids.txt' in args and '--csv-out' in args, args
     assert open(f'{t}/batch/skip-ids.txt').read().split() == ['h', 'm'] and open(f'{t}/batch/pids-write.txt').read().split() == ['a']
+    assert f'--batch-ids {os.path.realpath(t)}/batch/pids-write.txt' in args, 'the writer must know who belongs to the batch: ' + args
+    os.remove(f'{t}/batch/pids.txt')   # dry run 0 of a new batch: no list yet, and an old pids-write.txt must not be used
+    p = subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), f'{t}/stage5', f'{t}/batch', 'tp', 'state:xx', '1'], capture_output=True, text=True, env=env)
+    assert p.returncode == 0 and '--batch-ids' not in open(f'{t}/args.txt').read(), p.stdout + p.stderr
 
 
 @check

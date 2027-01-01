@@ -146,6 +146,7 @@ reserved for rung wording changes … it can start a new sub session for each ne
   It checks that no runner is on the topic (`.planning/runs/<topic>/lock`) and no `STOP` file is there, then starts
   `.planning/tools/run-topic-steps.py <topic>` detached (its own process session, output to a file). The runner opens a
   fresh session for each step, changes login at a usage limit, and stops only for a `NEEDS CHRIS:` line or when done.
+- 🔴 Never edit a step that a session is working on: it read the step at its start and will not see the change. Add a new step.
 - Only a rung wording change, or something voters see, is a question for Chris. Everything else: decide, log, go on.
 - Record what a step taught in the same session: the topic's own facts in its NEXT file and TRAIL, and anything true for
   every topic here, as a lesson (`npm run lessons -- add`) and as a change to the rule or tool it concerns.
