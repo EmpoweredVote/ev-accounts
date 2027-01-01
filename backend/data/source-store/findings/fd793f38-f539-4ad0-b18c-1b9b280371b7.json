@@ -156,7 +156,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.116Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/20b01a97c4b0fdca774cb32bf30ece1e7a437a95d65d9338ecca643e806c05e9",
+          "sha256": "20b01a97c4b0fdca774cb32bf30ece1e7a437a95d65d9338ecca643e806c05e9"
+        }
       }
     },
     {
@@ -176,7 +180,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 17",
         "fetched_at": "2026-12-29T22:30:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/20b01a97c4b0fdca774cb32bf30ece1e7a437a95d65d9338ecca643e806c05e9",
+          "sha256": "20b01a97c4b0fdca774cb32bf30ece1e7a437a95d65d9338ecca643e806c05e9"
+        }
       }
     }
   ],
@@ -392,6 +400,20 @@
       "found": 0,
       "at": "2026-12-31T03:47:41Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

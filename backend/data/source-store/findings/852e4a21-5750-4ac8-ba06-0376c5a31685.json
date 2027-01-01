@@ -486,7 +486,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/209f6217f676abe5a420280330bacd67225e573edce98eb5c6b9e99951be4782",
+          "sha256": "209f6217f676abe5a420280330bacd67225e573edce98eb5c6b9e99951be4782"
+        }
       }
     },
     {
@@ -682,6 +686,20 @@
       "found": 0,
       "at": "2026-12-31T08:08:21Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "school-vouchers",
+      "season": 3,
+      "subjects": [
+        "school vouchers",
+        "public money for private school"
+      ],
+      "places": [
+        "saved pages of this person in every topic read again: finished; no words of their own on the question"
+      ],
+      "found": 0,
+      "at": "2027-01-01T21:27:00Z",
+      "by": "school-vouchers Stage 5 step 45 search"
     }
   ]
 }

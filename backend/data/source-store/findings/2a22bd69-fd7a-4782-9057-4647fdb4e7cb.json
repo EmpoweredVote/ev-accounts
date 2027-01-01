@@ -1297,7 +1297,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.124Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2ef6a033ffc818daf3c0b4e37a7e2537402a1b8894783c6013d1d720bdc360fa",
+          "sha256": "2ef6a033ffc818daf3c0b4e37a7e2537402a1b8894783c6013d1d720bdc360fa"
+        }
       }
     },
     {
@@ -1339,7 +1343,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 39",
         "fetched_at": "2026-12-30T20:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b4eb108cd3867da1f84f635f76e8f6a19c6bc2088f4f5a755b62f5d15f09caf9",
+          "sha256": "b4eb108cd3867da1f84f635f76e8f6a19c6bc2088f4f5a755b62f5d15f09caf9"
+        }
       }
     },
     {
@@ -1384,6 +1392,30 @@
         "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
         "fetched_at": "2026-12-30T20:39:25Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "4d365ae5c958644140b0e47e1b716f0179d4565c4390f512b4c497e59cb1bee0",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/democrats/elaine-luria-rails-against-school-choice-she-once-was-president-of-a-private-school/",
+      "date": "2018-05",
+      "date_precision": "month",
+      "passage": "\"I stand strongly against voucher systems,\" Luria said at a May 2018",
+      "note": "own words on public money for private school (step 45)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 45",
+        "fetched_at": "2027-01-01T21:02:52Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d59e58bd9887ff7e42993dc541b851cbc49186c2406db96e123870a04f239d0b",
+          "sha256": "d59e58bd9887ff7e42993dc541b851cbc49186c2406db96e123870a04f239d0b"
+        }
       }
     }
   ],
