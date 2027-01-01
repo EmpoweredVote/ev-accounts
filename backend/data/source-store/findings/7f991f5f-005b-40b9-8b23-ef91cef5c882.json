@@ -1062,6 +1062,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a54da2cd8919174aa0896fb2489f8ce9ea5bef5209dddeb0077dd6ad6f4683a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7006",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7006-2026",
+      "act": "yea",
+      "motion": "On passage",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "US House, On passage, 2026-01-14: yea (tally 341-79).",
+      "subjects": [
+        "to pay for the Treasury, the State Department and other agencies for a year; one part stops agencies from making companies that bid for fede"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

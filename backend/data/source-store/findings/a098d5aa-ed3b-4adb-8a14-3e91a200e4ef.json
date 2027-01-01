@@ -2357,6 +2357,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d2933e59324773c994c7b03eb6622d86725c5d820407635df1fc46fc46bf75cd",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1257.html",
+      "date": "2023-01-24",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1257-2023",
+      "act": "yea",
+      "motion": "Motion for Final Passage on HB 1257",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1257, 2023-01-24: yea (tally 72–20).",
+      "subjects": [
+        "to make candidates for school boards report the gifts to their campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

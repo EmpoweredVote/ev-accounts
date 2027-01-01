@@ -337,6 +337,31 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2d9559f2db7dab097ab32b1ca7b511a954ec6654aedc4a81262c45199f178cfe",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB1788&year=2026&code=R&style=new",
+      "date": "2026-02-09",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1788-2026",
+      "act": "yea",
+      "motion": "House Third Read and Passed",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "MO House, House Third Read and Passed, 2026-02-09: yea (tally 134–16).",
+      "subjects": [
+        "to let campaigns take gifts that repeat on their own only if the donor clearly agrees, make them stop such gifts when the donor asks, and ma"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -465,6 +465,31 @@
         "fetched_at": "2026-12-31T05:38:50Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a6277c08e71d8870f52bcdedbb2cf340b6e4442950701840af556c4147b6337b",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB3233",
+      "date": "2019-05-19",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-3233-2019",
+      "act": "yea",
+      "motion": "third reading, passed",
+      "gate_by_topic": {
+        "campaign-finance": "near-unanimous"
+      },
+      "note": "TX Senate, third reading, passed, 2019-05-19: yea (tally 31–0).",
+      "subjects": [
+        "to change the limits and rules on gifts to candidates for judge"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 20 (sponsor lists and roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-01T16:28:58Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
