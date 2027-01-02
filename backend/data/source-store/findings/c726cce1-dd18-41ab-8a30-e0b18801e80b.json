@@ -422,7 +422,11 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 70",
         "fetched_at": "2027-01-02T05:11:45Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/09af75a4310e3e78e1c80417800d46d2d362931a19f23ab49c443712b60d6db6",
+          "sha256": "09af75a4310e3e78e1c80417800d46d2d362931a19f23ab49c443712b60d6db6"
+        }
       }
     },
     {
@@ -445,7 +449,38 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 70",
         "fetched_at": "2027-01-02T05:11:45Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/87c89b7309d5b0011e08f6e3828819252ca6e07a5784bd037787ef59f1d28bee",
+          "sha256": "87c89b7309d5b0011e08f6e3828819252ca6e07a5784bd037787ef59f1d28bee"
+        }
+      }
+    },
+    {
+      "id": "f8c822576993666998ee331473c9c13213e455906923c030b3239c590e72a4d0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20148&Page=02812",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "passage": "\"Shall SENATE CS FOR CS FOR HOUSE BILL NO. 148(FIN) am S \"An Act relating to the head start program; relating to the Alaska performance scholarship program; relating to the insurance tax education credit",
+      "act": "yea",
+      "motion": "final passage",
+      "instrument_id": "AK-HB-148-2023",
+      "note": "AK Senate, third reading, final passage, 2024-05-15: yea (tally 20–0).",
+      "subjects": [
+        "change several programs at once, among them the Head Start program, the Alaska performance scholarship and the tax credits for companies tha"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 60",
+        "fetched_at": "2027-01-02T16:31:56Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/1202dde13ead352f805c9918289dcca0093565d71aacc4f158ce856d058b8a62",
+          "sha256": "1202dde13ead352f805c9918289dcca0093565d71aacc4f158ce856d058b8a62"
+        }
       }
     }
   ],
