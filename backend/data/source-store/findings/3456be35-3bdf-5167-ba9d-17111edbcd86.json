@@ -148,6 +148,31 @@
         "fetched_at": "2027-01-01T21:52:37.466Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b3b2d566bd1948c1a50c4280465d0ae5c8d39ea40c35f04daa7846156b7d25ae",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/77433/race/24622/election/1371",
+      "date": "2026-03-03",
+      "date_precision": "day",
+      "passage": "What most closely matches your view on healthcare: A) Healthcare for all should be guaranteed and funded by the government with no private healthcare option. (includes \"universal healthcare,\" \"medicare for all,\" etc.) B) Healthcare insurance funded by the government should be available for all who want it, along with private healthcare options. C) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary. D) Taxpayer funded health care should be abolished in all forms, and Medicaid and Medicare should be defunded. C) Medicaid and Medicare should remain available, but no other taxpayer-funded programs are necessary.",
+      "note": "Answer to the voter guide's candidate questionnaire for the 2026 primary for the North Carolina House, District 65, section \"HEALTHCARE\". First the question or statement, then the answer. Dated by that election; the day of the answer is not printed. Page opened with a person present.",
+      "subjects": [
+        "health insurance",
+        "Medicare and Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 81 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:28:44.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d7b1927a4a98cf48570facc98ece6066164690a51adc62c9b9872b574b4d38de",
+          "sha256": "d7b1927a4a98cf48570facc98ece6066164690a51adc62c9b9872b574b4d38de"
+        }
+      }
     }
   ],
   "searches": [
@@ -357,15 +382,14 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "namesake left out: a law advertising site with the same name",
-        "real lead: this person's answers to a voter group's questionnaire, on a site that we open only with a person present",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://webarchive.library.unt.edu/web/20121014012952/http://woodall.house.gov/issue/health",
         "closed to our tools: https://business.reidsvillechamber.org/list/member/seth-woodall-for-nc-house-3954.htm",
         "closed to our tools: https://woodallnc.org/",
         "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-65/",
-        "closed to our tools: https://ballotpedia.org/North_Carolina_House_of_Representatives_District_65_candidate_surveys,_2022"
+        "closed to our tools: https://ballotpedia.org/North_Carolina_House_of_Representatives_District_65_candidate_surveys,_2022",
+        "a page that is closed to our tools was opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T21:52:37.467Z",
       "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
     },
