@@ -145,7 +145,14 @@ class T(unittest.TestCase):
               ('stage5/search/units/federal/pages/a.txt', 'stage5/search/units/federal/record/pages/CREC-x.xml', 'stage5/words/record/out/pages/CREC-x.htm', 'stage5/search/units/federal/sites.json', 'stage5/search/units/placed/people.json', 'stage5/search/new_unit.py',
                'stage5/blind-check/run2/pack.py', 'stage5/opened-1231/vpap/refused/a.html', 'stage5/write/md-03/pdf/x.pdf', 'stage5/write16/official/o38/x.html', 'stage5/step34b/snap-before.json', 'stage5/step17/narrow/hold-people.tsv', 'bill-check-1/bills.tsv',
                'stage5/step17/none34/stage5/codes/a.json', 'stage5/step17/undo-all.mts', 'stage5/codes/a.json', 'stage5/step17/me/cache/039c28736fe6e7da2e1fea15'),
-              ('stage5/search/units/federal/html/x.html', 'stage5/search/units/local-1/windows.json', 'stage5/search/saved/named-fed.json', 'stage5/search/saved/hits-fed.tsv', 'stage5/step17/none/store/findings/a.json', 'stage5/step17/before-write.json', 'stage5/step42/after-write.json'))}
+              ('stage5/search/units/federal/html/x.html', 'stage5/search/units/local-1/windows.json', 'stage5/search/saved/named-fed.json', 'stage5/search/saved/hits-fed.tsv', 'stage5/step17/none/store/findings/a.json', 'stage5/step17/before-write.json', 'stage5/step42/after-write.json')),
+             's3-prep-campaign-finance': (('forecast/votes.json', 'stage5/acts-before-step49.tsv', 'stage5/member-ids.tsv', 'stage5/state-scan/broad.jsonl', 'stage5/fed-scan/pool.json', 'stage5/step62/os/extracts/2026-11/dc/personvote.tsv', 'stage5/place/all-acts-before-step27.json',
+               'stage5/read13/extra-acts.json', 'stage5/step22/db-acts.tsv', 'stage5/write29/pubinfo/2013/BILL_DETAIL_VOTE_TBL.dat', 'stage5/vague2/need.json', 'stage5/step59/acts.json', 'stage5/write/ex-w1/bill-votes.json', 'stage5/write/tx-01/legiscan/a.json', 'stage5/step68/os-work/supplements/a.json',
+               'stage5/write/co-01/official-records.json'),
+              ('stage5/step21/search/units/so2/pages/a.txt', 'stage5/step21/search/units/federal/record/pages/CREC-x.xml', 'stage5/words/record/pages/CREC-2017-03-24-pt1-PgH2393.htm', 'stage5/opened-0101/ksat-carr.html', 'stage5/write/ma-01/official/x.pdf', 'stage5/step62/pages/a.pdf', 'stage5/codes/a.json',
+               'stage5/step66/asked.jsonl', 'stage5/read13/os-sessions.tsv', 'stage5/council34/rolls-ocr/a.png', 'stage5/step23c/snap-before.json', 'stage4-r5/build.py', 'ladder/test-S26/prompt.md', 'stage5/step21/search/letters/pages/x.pdf', 'stage5/place/placements.tsv'),
+              ('stage5/step21/search/saved/named-nat.json', 'stage5/step21/search/saved/before37/near-nat.json', 'stage5/step21/search/units/so2/named-opened.json', 'stage5/step21/search/units/so2/pages/a.txt.over-limit', 'stage5/step21/search/units/so2/html/x.html', 'stage5/step22/saved-page-hits.tsv',
+               'stage5/step23b/hits1.tsv.nobody.tsv', 'stage5/words2/windows-store.json', 'stage5/step56/crec/CREC-x.xml'))}
         for t, (left, stay, go) in T.items():
             out, keep = c.rules(t)
             for n in left: self.assertTrue(out.search(n), n)

@@ -129,7 +129,18 @@ TOPICS = {'s3-prep-voting-rights': (
     # what a later command makes again from the page texts, search records that the source store holds, and the snapshots from before the last write (step34b)
     only(rf'stage5/search/saved/(?:named|hits|near)-[^/]*\.(?:json|tsv)$|stage5/search/units/[^/]+/windows\.json$|stage5/step17/none(?:-all-first)?/store/|(?!stage5/step34b/)stage5/{SNAPSHOT}',
     # pages a person opened, official papers and letters, and the Congressional Record (the same bytes as in healthcare's folder)
-    r'stage4/|stage5/opened-1231/|stage5/words/record/|stage5/search/(?:letters|forms)/|stage5/search/units/[^/]+/record/|stage5/step17/(?:me|pg|pr|official)/|stage5/read28/pr/|stage5/(?:write[^/]*|acts29)/(?:[^/]+/)*(?:official|pages|pdf|bt)/'))}
+    r'stage4/|stage5/opened-1231/|stage5/words/record/|stage5/search/(?:letters|forms)/|stage5/search/units/[^/]+/record/|stage5/step17/(?:me|pg|pr|official)/|stage5/read28/pr/|stage5/(?:write[^/]*|acts29)/(?:[^/]+/)*(?:official|pages|pdf|bt)/')),
+    's3-prep-campaign-finance': (
+    # extracts of LegiScan and the Open States tables, acts, votes, sponsors and id maps made from them, California's bulk tables (public: downloads.leginfo.legislature.ca.gov) and the scan of Congress
+    r'forecast/(?:votes|sponsors)\.json$|stage5/(?:state-scan|fed-scan|os-texts|step62/os|write29/(?:pubinfo|os-work))/|stage5/(?:acts|member-ids)[^/]*\.tsv$|stage5/(?:bill-list|db-votes|pool-all)[^/]*\.json$'
+    r'|stage5/vague2/(?:plan|pool|need)\.json$|stage5/(?:[^/]+/)*(?:before[^/]*/)?[^/]*(?:all-acts|extra-acts|bill-list|bill-votes|vote-rollcalls|dbvotes)[^/]*\.json$|stage5/(?:[^/]+/)*(?:before\.)?(?:db-)?acts(?:[-.][^/]*)?\.(?:tsv|json)$'
+    r'|stage5/read13/os-texts\.json$|stage5/step(?:22|51|52)/chosen\.json$|stage5/step55/(?:rest|cand)\.json$|stage5/step56/votes\.json$|stage5/step61/(?:pull\.json|member-ids-before\.tsv)$|stage5/step62/(?:dc-texts\.tsv|extract-dc\.log)$|stage5/write20/(?:picks-[^/]*|official)\.json$'
+    r'|stage5/step\d+/os-work/|stage5/step22/groups\.json$|stage5/step22b/cand\.json$|stage5/step(?:22b|65)/(?:extra|official)-before\.json$|stage5/step23/mention\.json$|stage5/step68/votes68\.json$|stage5/write31/extra-bills\.json$|stage5/write/[^/]+/official-records\.json$',
+    # what a later command makes again from the page texts, donation tables too big for the page store, and the snapshots from before the last write (step23c)
+    only(rf'stage5/step21/search/saved/(?:before37/)?(?:named|hits|near)-[^/]*\.(?:json|tsv)$|stage5/(?:step22/saved-page-hits|step23b?/hits\d)\.tsv[^/]*$|stage5/(?:step21/search/units/[^/]+|words2?)/(?:windows[^/]*|named-[^/]*|pieces-wide)\.json$'
+         rf'|(?:[^/]+/)*[^/]+\.over-limit$|(?!stage5/step23c/)stage5/{SNAPSHOT}',
+    # pages a person opened, official papers and letters, the Congressional Record, and the scanned council papers with their text
+    r'stage4[^/]*/|ladder/|stage5/opened-0101/|stage5/council34/|stage5/mi-petition/|stage5/words2?/record/|stage5/step21/(?:papers|search/(?:letters|forms|governors)|search/units/[^/]+/record)/|stage5/step23c/|stage5/(?:write[^/]*|read\d*|pr49|step(?!21/)\d+[a-z]?)/(?:[^/]+/)*(?:official|pages|pdf|bt|texts|dl|xml|explain)/'))}
 # Folders where only the files of a list are stored, and may go; everything else is neither stored nor deleted. One path a line, in git.
 LISTS = Path(__file__).resolve().parent / 'research-lists'
 NOT_SECRET = {'EV_AUTO_EDITOR_ID'}
