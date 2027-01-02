@@ -191,7 +191,38 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/831edd03a9e6644be4ecd493d9f082b78917952a0756ff5c43b3c0260b1b20d0",
+          "sha256": "831edd03a9e6644be4ecd493d9f082b78917952a0756ff5c43b3c0260b1b20d0"
+        }
+      }
+    },
+    {
+      "id": "8d3e65f98584f290b076c3d4936d8032f390aca0a47b6c36a1fdb963a2c15f7f",
+      "kind": "record",
+      "url": "https://www.oklegislature.gov/cf/2023-24%20SUPPORT%20DOCUMENTS/votes/House/HB1934_VOTES.HTM",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "HB1934 Students; creating the Oklahoma Parental Choice McCall Tax Credit Act; creating income tax credit for FOURTH PASSED READING YEAS: 61 RCS# 814 NAYS: 31 05/02/2023",
+      "act": "yea",
+      "motion": "fourth reading",
+      "instrument_id": "OK-HB-1934-2023",
+      "note": "OK House, fourth reading, 2023-05-02: yea (tally 61–31).",
+      "subjects": [
+        "create a state tax credit for private school tuition, with no income limit and larger amounts for families who earn less"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 60",
+        "fetched_at": "2027-01-02T16:31:56Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/9995fedeba7f0617add9f3da7e7e31a5c0a46e087edcb053fdd3f78468e9c52a",
+          "sha256": "9995fedeba7f0617add9f3da7e7e31a5c0a46e087edcb053fdd3f78468e9c52a"
+        }
       }
     }
   ],
