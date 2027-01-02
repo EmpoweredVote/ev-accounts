@@ -2,6 +2,16 @@
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
   "_updated": "2026-12-30",
   "pairs": {
+    "5e7e232c-25e2-46ea-a511-4b9a7ab58b21|ad47de71-253c-4710-976e-1d57b7787cae": {
+      "names": "J.D. Ford ~ J.D. Ford",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "same_person",
+      "note": "Same person, 2027-01-02 (CA_0874). ad47de71 holds the U.S. House seat (Indiana District 5, from 2027-01-03), the race row and the Season 1 answers; 5e7e232c holds the Indiana Senate term, the votes and the draft results. Both stay active until a later migration moves what 5e7e232c holds onto ad47de71 and retires 5e7e232c. A merge never edits Season 1, so ad47de71 stays."
+    },
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
       "state": "ca",
