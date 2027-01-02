@@ -34,10 +34,10 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 - When a page reader returns a binary PDF or an iframe, save that one document with
   `npm run page -- save --url "<address>" --topic local-inventory --nobody` (in the `backend` folder of `ev-accounts`) and read the
   text file it prints. Read a table by rows, not by the order the text comes out.
-- If a portal returns 403 or a challenge page: send a full browser header set once (Accept, Accept-Language,
-  `sec-ch-ua`, `sec-ch-ua-mobile`, `sec-ch-ua-platform`, the four `Sec-Fetch-*` headers,
-  Upgrade-Insecure-Requests). If it is still blocked, stop using it, set its portal `status` to `blocked` or
-  `needs-browser`, and list it under `blocked`. **A blocked portal is a gap, never "none".**
+- **Look a file or a vote up with** `npm run council -- "<Place, ST>" --file <number>` (or `--words "<phrase>"`), in the same folder. It knows the portal, reads it politely
+  and prints the page to cite. Carry its last line into your notes.
+- If a portal refuses (403 or a challenge page), stop. Never send other headers or another name to get in. Set its portal `status` to `blocked` or
+  `needs-browser` and list the page under `blocked`: a person may open it. **A blocked portal is a gap, never "none".**
 - 🔴 **Never take a name, a date or a vote from a page reader's summary.** Readers have invented member names
   and dates in this project. Confirm each in the page or PDF text you downloaded. Set `names_from` honestly;
   a record whose names came from a summary or from news cannot be `ACTION_ITEM_NAMED`.

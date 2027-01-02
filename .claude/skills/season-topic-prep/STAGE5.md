@@ -92,22 +92,13 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   Read that vote first, then code the members. Six search jobs at once at most: at eight the search service refused 1 in 60.
   **When one member sponsored a council resolution, open its official page: every co-sponsor counts too (LR5).** A search per person
   misses most of them. Healthcare step 29 (2026-12-30): one resolution in one city placed 8 sitting members, 7 of them missed by our searches.
-  So before the search person by person, ask the council record systems for the topic's words in resolution titles, on the public data service
-  only (`webapi.legistar.com/v1/<city>/matters?$filter=substringof('<words>',MatterTitle)`, then `/matters/<id>/sponsors`, both through
-  `npm run page`). 35 cities took minutes and placed 9 more people, 2 of them now state officials: match sponsors to the whole roster, not only
-  to that council. Cite the page people can read (`<city>.legistar.com/LegislationDetail.aspx?...&FullText=1`), not the data service.
-  ⚠ A city the data service refuses (403; 89 of 136 names we tried) is unread, not without a paper: search the web by the city's name and open its
-  public page. Philadelphia's resolution with 5 sponsors was found that way. Names printed over empty signature lines are a lead, not a signature.
-  🔴 That page's `ID` is not the data service's `MatterId`; with a `MatterId` it says "Invalid parameters!". Open
-  `https://<city>.legistar.com/gateway.aspx?m=l&id=/matter.aspx?key=<MatterId>`: it leads to the page and links the vote pages
-  (`HistoryDetail.aspx`) and the papers (`View.ashx`). A paper that stands on a closed host is often open at its `View.ashx` address:
-  try that before you list it as closed (school-vouchers, 2027-01-01). ▶ Also look for a state office that collects local laws (California's ethics
+  So before the search person by person, ask every council for the topic's words in resolution titles:
+  `npm run council --prefix backend -- ALL --words "<words>" --topic <key>`. It prints the sponsors, movers and votes, and the page to cite. Match them to the
+  whole roster, not only to that council: 35 cities placed 9 more people, 2 of them now state officials. A city it could not read is unread, not without
+  a paper: search the web by the city's name. Philadelphia's resolution with 5 sponsors was found that way. Names printed over empty signature
+  lines are a lead, not a signature. ▶ Also look for a state office that collects local laws (California's ethics
   agency keeps every city's rules on campaign gifts): the certificate at the end of an ordinance prints who voted how. A scan comes
   back EMPTY; read the kept PDF with `pdftoppm` and `tesseract`, and look at the page image where old words are struck out.
-  Ask the data service in exactly that plain form, one phrase a request, and only for cities you have reason to think are there: a long percent-encoded filter with
-  several phrases came back 403 five times and our own guard stopped the run, and the plain form then answered for 20 of 24 cities
-  (same-sex-marriage step 30, 2026-12-30). A 403 on one city name is a gap, never "no resolution". A record with no sponsor may name the mover
-  under `/matters/<id>/histories`: that is how a mayor's motion for a marriage resolution was found.
   **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
   at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
   and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
@@ -147,9 +138,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   text.** Look for the body's own journal, minutes, ordinance or legislation page first; a signed ordinance often ends with
   every roll call (Honolulu, `hnldoc.ehawaii.gov`). Store that page as the `local_record`. Not found: leave the vote out and
   let the person's own words stand alone. Gun policy had 49 people with such votes on 2026-12-27 (step 69).
-  **Where the official record is** (step 70, 2026-12-27; found for 21 of 37 people): the public Legistar API
-  (`webapi.legistar.com/v1/<client>/matters`, `/histories`, `/sponsors`, `/eventitems/<id>/votes`); Pima-style "Meeting
-  Summary" PDFs on `legistar.granicus.com`; `<city>.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=<n>` for minutes; `utah.gov/pmn`.
+  **Where the official record is:** `npm run council --prefix backend -- "<Place, ST>" --words "<words>"` knows the system and prints the page
+  ([SOURCE-STORE.md](SOURCE-STORE.md)). Step 70 (2026-12-27) found it for 21 of 37 people.
   Look for the body's other votes on the topic too: Pima's summaries held two clearer votes than the one in the news.
   Read the cited news page before writing "nothing found": one of seven people was quoted there. On a page of many interviews,
   read whose answer it is. If nothing is left, move the account to `set_aside` with the reason; `split-codes.ts` refuses
@@ -478,7 +468,7 @@ filter it on `politician_id` or `session_id`, and read the cost in EXPLAIN, not 
 
 🔴 **Local and school-board officials: look in the votes and documents we hold first** (`npm run local-record:documents
 --prefix backend -- --scopes`, then [SOURCE-STORE.md](SOURCE-STORE.md) "Local votes and documents"). The pre-fill in step 2
-does not read local votes. Search the web only for places we do not hold and for what those documents do not show.
+does not read local votes. Next `npm run council --prefix backend -- "<Place, ST>" --words "<words>"`: it asks the record system of the place. Search the web only for what neither shows.
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
@@ -2141,11 +2131,11 @@ cannot confirm (`below-threshold`), in this order:
      archive copy can be read, the words are not used; the person's page is one nobody could read, not "nothing found".
      `source-store validate` refuses a new finding on a Vote Smart address and `check:stance-sources` a row that cites one.
      An original can lead to a picture (a placeholder of a closed site): `page save` now says EMPTY, and nothing was read.
-   - **A council file you cannot find by address:** ask the public Legistar API first (section 1). If that council has none,
-     use the search box of its own page: `page_window.cjs search <name> <Legislation.aspx address> --words "..." --year "All Years"`.
-     Its default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.
-     Our fetch tools (`npm run page -- save`, the verifier) open `<city>.legistar.com` and `webapi.legistar.com` under a browser name
-     (founder's decision, 2026-12-29; `src/lib/councilSites.ts`). No other host. `legistar1.com` bars bots: a person opens its papers.
+   - **A council file you cannot find by address:** `npm run council` with its number (`--file`) or its words. When it says `COULD NOT CHECK` and names a
+     `Legislation.aspx` page, the data service wants a key and the public page is open: `page_window.cjs search <name> <that page> --words "..." --year "All Years" --out <abs dir>`:
+     the page's default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.
+     A browser name is used on `<city>.legistar.com` and `webapi.legistar.com` only (founder's decision, 2026-12-29; `src/lib/councilSites.ts`).
+     `legistar1.com` bars bots: a person opens its papers.
    - **A council site is closed to us:** ask who else must publish the same act. Long Beach's oil plan stood whole, with the vote, in
      the State Lands Commission's report (fossil-fuels, 2026-12-27).
 5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the

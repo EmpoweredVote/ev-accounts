@@ -24,8 +24,7 @@ npx tsx scripts/stance-gate.ts --dir <batch-dir>
 npx tsx scripts/verify-stance-research.ts --dir <batch-dir>
 ```
 
-`legistar_matters.py` + `legistar_votes.py` pull per-member roll calls where a city runs Legistar
-(`webapi.legistar.com/v1/<client>`, public, no key). Useful for ruling instruments **out** — see the
+Roll calls by name: `npm run council --prefix backend -- "<Place, ST>" --words "<phrase>"`. Useful for ruling instruments **out** — see the
 traps below before treating a vote as evidence.
 
 ## Config
@@ -333,8 +332,8 @@ A WDIO report of the golf-course decision quotes Durrwachter urging the council 
 capacity. Pairing that remark with the 8-1 dissent would have produced a clean, confident, **wrong**
 row: a recorded dissent attributed to a reason given about a different matter eight months later.
 
-▶ **Look the matter up by file number and read its own tally** (`_matter_votes.mjs`), and check the
-article's date against the matter's action date. `_matter_search.mjs` finds the file number from a
+▶ **Look the matter up by file number and read its own tally** (`npm run council -- "<Place, ST>" --file <number>`), and check the
+article's date against the matter's action date. `--words` finds the file number from a
 phrase in the title.
 ⚠ The golf course also drew **two initiative petitions** (`26-033-O`, `26-034-O`, both withdrawn),
 which is the signature of a contested question — and it still carries no per-member vote. Contested

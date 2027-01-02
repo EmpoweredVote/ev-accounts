@@ -40,7 +40,8 @@ council). Expect the learning step at the end to change it.**
 1. **Read what we already know.** `backend/data/local-record/cities.json`, any folder for this place under
    `backend/data/local-record/`, and the reader notes for its likely software. For Indiana, also check the body's
    unit on budgetnotices.in.gov (step 5). Ask what the stores already hold for this place before any search or download:
-   `npm run local-record:documents --prefix backend -- --scopes`.
+   `npm run local-record:documents --prefix backend -- --scopes`. `npm run council --prefix backend -- "<Place, ST>" --where` says which record system
+   we know for it and whether our tools may open it. Learned more? Correct the place's line in `backend/data/council-places.json`.
    **For a body that is not a city or county council**, check two things before any download. (a) The scope key:
    topic tagging decides the level from the key (`levelOfJurisdiction` in
    `backend/src/lib/recordTopics/jurisdiction.ts`). Local keys are `place:<digits>`, `county:<digits>`, an
