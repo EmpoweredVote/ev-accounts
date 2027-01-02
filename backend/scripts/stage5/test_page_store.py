@@ -104,6 +104,13 @@ class T(unittest.TestCase):
         self.assertIn('lamp', self.run_('find', '--words', 'carry the lamp', '--person', A).stdout)
         self.assertEqual(self.run_('verify').returncode, 0)
 
+    def test_an_address_listed_for_two_people_is_opened_once(self):
+        """2027-01-02: one list held a page once for each person it names. It was fetched twice at the same time, the second copy replaced
+        the first, and the first then waited for ever: "changed since it was saved"."""
+        f = self.file('u.tsv', f'{self.u}/a\t{A}\n{self.u}/b\t{A}\n{self.u}/a\t{B}\n'); r = self.run_('save', '--urls', f, '--topic', 'lamps')
+        self.assertEqual((r.returncode, Site.seen.count('/a'), r.stdout.count(self.u + '/a\t')), (0, 1, 1), r.stdout + r.stderr)
+        self.assertEqual({p['address'][-1]: p['people'] for p in self.pages()}, {'a': sorted([A, B]), 'b': [A]})
+
     def test_a_page_on_file_is_not_opened_again(self):
         go = lambda *x, **k: self.run_('save', '--url', self.u + '/a', '--topic', *x, **k)
         go('lamps', '--people', A); Site.seen = []; r = go('oil', '--people', B)

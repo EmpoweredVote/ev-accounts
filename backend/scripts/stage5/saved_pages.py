@@ -250,6 +250,9 @@ def save(root, research, a, fetcher=None):
     for u, p in want:
         if not re.match(r'https?://\S', u): sys.exit(f'not an address: {u!r}')
         if not a.nobody and not [x for x in ids_of(p) if UUID.fullmatch(x)]: sys.exit(f'name the people the page is saved for (--people), or --nobody: {u}')
+    one_each = {}   # an address listed for two people is one page: two fetches at once overwrite each other
+    for u, p in want: one_each.setdefault(u, []).extend(ids_of(p))
+    want = [(u, ' '.join(dict.fromkeys(p))) for u, p in one_each.items()]
     if not a.again: want = already(research, want, a.topic)
     if not want: return deliver(root, research, []) if waiting(root) else 0
     today = datetime.date.today().isoformat()
