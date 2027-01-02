@@ -1,6 +1,519 @@
 {
   "politician_id": "a38d7c72-aead-52c5-a4cb-c9178940d3a6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "03aab315ec1c90e996938d42d22f0a7893ef9f55b916bd31f445fe35b3968314",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=669",
+      "date": "2017-04-26",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-50, CD1: adoption",
+      "note": "Honolulu City Council, Resolution 17-50, CD1, 2017-04-26: yea (tally 9–0), from the council's own status page. States the council's commitment to keep Honolulu \"a haven of aloha\". The title does not name immigration. Asylum at the border is not named. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "immigration",
+        "haven of aloha"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.221Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22ef31380b44d5f0b58afff069124aaea1f01c61eecd84a4ffdca53045e68e8a",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=1940",
+      "date": "2017-11-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-238: adoption",
+      "note": "Honolulu City Council, Resolution 17-238, 2017-11-01: yea (tally 9–0), from the council's own status page. Asks the city to start the change to electric cars for its own use. Oil, gas or coal production is not named in the title. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "electric vehicles"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57068336b29c1d0c5f290d79cd7701995b55916d343307cf4bac58150c56f092",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=1642",
+      "date": "2018-04-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 18-63, FD1: adoption",
+      "note": "Honolulu City Council, Resolution 18-63, FD1, 2018-04-25: yea (tally 9–0), from the council's own status page. Asks the city to change its buses and cars to electric ones without emissions. Oil, gas or coal production is not named in the title. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "electric vehicles",
+        "electric buses"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e69a09bdf22386363857330561a223e35cfebfcb1a89a1a572b4678146b7c465",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=3533",
+      "date": "2018-12-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 18-221, CD1, FD1: adoption",
+      "note": "Honolulu City Council, Resolution 18-221, CD1, FD1, 2018-12-05: yea (tally 8–0, 1 absent), from the council's own status page. Asks the city to set goals for 100 percent renewable energy and a carbon neutral economy. Oil, gas or coal production is not named in the title. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "renewable energy",
+        "climate change"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b4be5d2e776ce27d11b1951e9178c545e6764f2ebe487b28e31aa92d326abe23",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=493",
+      "date": "2017-02-22",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-22: adoption",
+      "note": "Honolulu City Council, Resolution 17-22, 2017-02-22: yea (tally 9–0), from the council's own status page. Asks the state to deal with a homeless encampment under a freeway in Kahala. The page gives the title and the votes, not the full text. This person introduced it.",
+      "subjects": [
+        "homelessness",
+        "encampments"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7631145bc0d9028134f61e50ac14bdb1f4773ffbcf46740c296623f4e5b4b4f7",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=688",
+      "date": "2017-03-22",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-54: adoption",
+      "note": "Honolulu City Council, Resolution 17-54, 2017-03-22: yea (tally 9–0), from the council's own status page. Asks the state to enforce park rules, and to help permanent solutions, on encampments at Diamond Head. The page gives the title and the votes, not the full text. This person introduced it.",
+      "subjects": [
+        "homelessness",
+        "encampments"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "136a61f1161f0048c59adb3ec9bade32f91fad5e99fa88f935232c66c554b49d",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=1134",
+      "date": "2017-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-145, CD1: adoption",
+      "note": "Honolulu City Council, Resolution 17-145, CD1, 2017-06-07: yea (tally 7–0, 2 absent), from the council's own status page. Asks city and state officials for a homeless task force, to enforce the rules on unlawful encampments better and together. The page gives the title and the votes, not the full text. This person introduced it.",
+      "subjects": [
+        "homelessness",
+        "encampments",
+        "enforcement"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e452c4a23af6c1172445d37dcc3e0684a8ee6530396b7703d2ac2476bfaa749",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=2034",
+      "date": "2017-10-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-242, CD1: adoption",
+      "note": "Honolulu City Council, Resolution 17-242, CD1, 2017-10-11: yea (tally 8–0, 1 absent), from the council's own status page. Asks the city to consider money for homeowners who build or convert a small second home to rent to homeless people. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "homelessness",
+        "housing"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7cca962e17020b0b73924b1c668e1215e7d5abbf1f5f4573965dcf718c7f289c",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=2676",
+      "date": "2017-11-01",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 17-277, CD1, FD1: adoption",
+      "note": "Honolulu City Council, Resolution 17-277, CD1, FD1, 2017-11-01: yea (tally 8–1), from the council's own status page. Asks the city to name safe zones, or to speed up rest stops, navigation centers and other projects for homeless people. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "homelessness",
+        "safe zones",
+        "services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "781428f456113ac6f7ab7e54be083dcacca841b518e66f7a4b341ad36e1b86c0",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=916",
+      "date": "2018-01-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Bill 99 (2017), CD1: third reading",
+      "note": "Honolulu City Council, Bill 99 (2017), CD1, 2018-01-31: yea (tally 7–1, 1 absent), from the council's own status page. Ordinance 18-5, on bus stops. The minutes of that day say this person noted that it was not a sit-lie ordinance but is about not allowing people to lie down at bus stops. The page gives the title and the votes, not the full text. This person introduced it.",
+      "subjects": [
+        "homelessness",
+        "bus stops",
+        "lying in public places"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "086c8cbb3bb17838633ae6c857e03a5aa19f931f3510a1c22353454b6e4a0076",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=1021",
+      "date": "2018-01-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 18-2: adoption",
+      "note": "Honolulu City Council, Resolution 18-2, 2018-01-31: yea (tally 9–0), from the council's own status page. Asks the state to reconsider a site in Kaimuki as a safe zone for homeless people. The title does not say if the council is for or against the site. The page gives the title and the votes, not the full text. This person introduced it.",
+      "subjects": [
+        "homelessness",
+        "safe zones"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e42103c5d7d811662d539aa7596a40a58e223660e5f8551045e68a0d9dcb1325",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=4370",
+      "date": "2018-10-03",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Bill 51 (2018), CD2: third reading",
+      "note": "Honolulu City Council, Bill 51 (2018), CD2, 2018-10-03: yea (tally 6–3), from the council's own status page. Ordinance 18-34, on obstructions on public sidewalks. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "homelessness",
+        "sidewalks",
+        "enforcement"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a4e5ae57da8ba3f76b5252763dd9967ea9211a06504807c26bdadb100b960cac",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=4371",
+      "date": "2018-10-03",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Bill 52 (2018), CD2, FD1: third reading",
+      "note": "Honolulu City Council, Bill 52 (2018), CD2, FD1, 2018-10-03: yea (tally 6–3), from the council's own status page. Ordinance 18-35, on illegal lodging. The minutes of that day say this person was concerned about the lack of enforcement and urged the city to enforce the bills from day one. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "homelessness",
+        "camping bans",
+        "enforcement"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9d51a5664453024f450ae462217c90b6f02dbd3d8a965225bad4faffb53ebcf9",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=3699",
+      "date": "2018-11-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 18-246, CD1: adoption",
+      "note": "Honolulu City Council, Resolution 18-246, CD1, 2018-11-14: yea (tally 7–2), from the council's own status page. The council holds back its action on the city's homeless action plan until the city gives timetables for services and housing. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "homelessness",
+        "services",
+        "housing"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d784a86813927517c622f8c48eb96aaeda6c2d3a5a1ed0ae8d03878435a74eea",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=3935",
+      "date": "2018-12-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 18-280, CD1: adoption",
+      "note": "Honolulu City Council, Resolution 18-280, CD1, 2018-12-05: yea (tally 8–0, 1 absent), from the council's own status page. Approves the revised 2018 homeless action plan for all council districts. The page gives the title and the votes, not the full text.",
+      "subjects": [
+        "homelessness",
+        "services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d7b4a4d3d243536819bfc4bc0b5414cd11871b79c5af9ef77893b3a68893e81b",
+      "kind": "record",
+      "url": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=3571",
+      "date": "2018-07-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Bill 24 (2018): second reading",
+      "note": "Honolulu City Council, Bill 24 (2018), 2018-07-11: yea (tally 7–1, 1 absent), from the council's own minutes. The bill would ban sitting or lying down on the Pearl Harbor Bike Path, with exceptions. It never became law: it was filed in March 2020.",
+      "subjects": [
+        "homelessness",
+        "lying in public places"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e2cc82cd7665641893f53bd2eec7716c87e83b3ae406103ca84f90578455886",
+      "kind": "own-words",
+      "url": "https://civilbeat.org/2014/07/candidate-qa-city-council-district-4-trevor-ozawa/",
+      "date": "2014-07-18",
+      "date_precision": "day",
+      "passage": "While we need to find ways to increase enforcement of current laws, we also need to tackle the issue of homelessness with compassion. We need to first support their immediate transition from the streets into shelters/housing and provide much-needed medical or counseling services. I support programs like Housing First, which have seen great success in other cities. Additionally, I support an effort by government, nonprofits, and businesses, to collectively work together to address this issue.",
+      "note": "Own answer to a news site's candidate questions, 2014.",
+      "subjects": [
+        "homelessness",
+        "Housing First",
+        "enforcement"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d1ff49e441f358adaa352e2f1547a3d720e88815a74bd167d0f4a08a201bb7d1",
+      "kind": "own-words",
+      "url": "https://civilbeat.org/2018/09/candidate-qa-honolulu-city-council-district-4-trevor-ozawa/",
+      "date": "2018-09-14",
+      "date_precision": "day",
+      "passage": "I will continue to support Housing First initiatives and efforts aimed at helping those on the streets into shelters as soon as possible. Getting individuals and families in need settled in a shelter is an important first step so that they will have access to a clean environment as well as services and assistance.",
+      "note": "Own answer to a news site's candidate questions, 2018.",
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5e64d06a0ba24250de6cfcee287fcc1bcdea75d732bcbaf749ac52ed7f39ee3c",
+      "kind": "own-words",
+      "url": "https://civilbeat.org/2018/09/candidate-qa-honolulu-city-council-district-4-trevor-ozawa/",
+      "date": "2018-09-14",
+      "date_precision": "day",
+      "passage": "I supported the expansion of the sit-lie ban in District 4 as I believe it prompts homeless to get needed help and is a tool to keep our public spaces open and accessible to all.",
+      "note": "Own answer to a news site's candidate questions, 2018.",
+      "subjects": [
+        "homelessness",
+        "sit-lie ban"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ded1df96e54071841286f2913f10fed9ef9634bed66c9960d68438de0781cd2c",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/?p=1870174",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "Beaches are not campgrounds, and families deserve safe parks. After residents told me they felt unsafe waiting for the bus, I passed a law to keep bus stops clear and usable for everyone. But enforcement alone just moves people down the road, and services alone don’t clear the beach. I’d pair real outreach, mental health and addiction help, and shelter beds through HONU and CORE with consistent enforcement once a bed is offered. Compassion and accountability are not opposites. We need both.",
+      "note": "Own answer to a news site's candidate questions, 2026.",
+      "subjects": [
+        "homelessness",
+        "encampments",
+        "enforcement",
+        "shelters"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "40c4b3ccb005ec10abcee6c5cc25d23605ddc9ca01561681e2fe85eb2b842fec",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/?p=1870174",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "To get people housed, we need more shelter and supportive housing tied to real mental health and addiction treatment, and better coordination so a bed is ready the moment someone says yes. The harder truth is prevention: most people are one rent hike, one medical bill or one lost job away from the street. So we have to attack the cost of living, protect kūpuna on fixed incomes, and fund eviction and rental help before a family loses everything.",
+      "note": "Own answer to a news site's candidate questions, 2026.",
+      "subjects": [
+        "homelessness",
+        "supportive housing",
+        "treatment",
+        "prevention"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "82aeb57b5a2082874c4dcc6819495d3020c22602c179fb2d2c73fd9137222a05",
+      "kind": "own-words",
+      "url": "https://trevorozawa.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "On homelessness, I'll pair real outreach and shelter through programs like HONU and CORE with consistent enforcement once a bed is offered. Beaches are not campgrounds, and families deserve safe parks. Compassion and accountability are not opposites. We need both.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "homelessness",
+        "enforcement",
+        "shelters"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "340530afaea6ff0c7a6b8cec3ea19ce85035a204d90d0622b5635cc59353b1f0",
+      "kind": "own-words",
+      "url": "https://www.hawaiipublicradio.org/government-politics/2017-05-23/honolulu-councilmember-ozawa-homeless-task-force-to-clear-illegal-encampments",
+      "date": "2017-05-23",
+      "date_precision": "day",
+      "passage": "“I look at the point in time and I think we’re not doing enough. We continue to increase our homelessness on O’ahu every single year. I’m getting so frustrated with it that it’s to a point that this is at least another step, another tool to help us strengthen those relationships, formalize them and try to do something different. Because what’s been happening has not been improving.”",
+      "note": "Words as a council member on an own resolution for a task force on unlawful camps, as quoted in a public radio report.",
+      "subjects": [
+        "homelessness",
+        "encampments",
+        "enforcement"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.222Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +544,452 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2018/12/27/breaking-news/ozawa-likely-to-be-new-city-council-chairman/",
+        "closed to our tools: https://www.staradvertiser.com/2026/08/08/breaking-news/trevor-ozawa-leads-east-oahu-city-council-race-early-results-show/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://www.staradvertiser.com/2026/11/04/hawaii-news/ozawa-dos-santos-tam-win-races-easily/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.221Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.221Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://es.slideshare.net/civilbeat/honolulu-haven-of-aloha-resolution",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 1,
+      "at": "2027-01-02T02:53:24.221Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2019/01/10/breaking-news/city-stands-by-election-process-in-ozawa-waters-vote/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://staradvertiser.com/?p=816427",
+        "closed to our tools: https://www.leagle.com/decision/inhaco20260828255",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/?outputType=amp",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.staradvertiser.com/2019/01/10/breaking-news/city-stands-by-election-process-in-ozawa-waters-vote/",
+        "closed to our tools: https://www.staradvertiser.com/?p=796017",
+        "closed to our tools: https://www.staradvertiser.com/2019/01/11/hawaii-news/city-stands-by-election-process-in-trevor-ozawa-tommy-waters-vote/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://staradvertiser.com/?p=816427",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/?outputType=amp",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2026/08/08/breaking-news/trevor-ozawa-leads-east-oahu-city-council-race-early-results-show/",
+        "closed to our tools: https://www.staradvertiser.com/2026/08/09/hawaii-news/trevor-ozawa-leads-in-council-race-after-waters-disqualified/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://www.staradvertiser.com/2026/11/04/hawaii-news/ozawa-dos-santos-tam-win-races-easily/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/?outputType=amp",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "an answer of 2018 on climate change is on beaches and planning, not on energy; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://muckrock.com/agency/honolulu-321/city-and-county-honolulu-district-4-councilmember-trevor-ozawa-8810",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2018/12/27/breaking-news/ozawa-likely-to-be-new-city-council-chairman/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 3,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "gap: three bills of 2017 on public sidewalks (13, 20 and 66): the page gives only the title, which does not name homelessness; not filed",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://staradvertiser.com/2016/04/17/hawaii-news/residents-dissuade-ozawa-on-homeless-centers-for-east-honolulu-waikiki",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 19,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2026/08/08/breaking-news/trevor-ozawa-leads-east-oahu-city-council-race-early-results-show/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/?outputType=amp",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2018/12/27/breaking-news/ozawa-likely-to-be-new-city-council-chairman/",
+        "closed to our tools: https://www.staradvertiser.com/2026/08/08/breaking-news/trevor-ozawa-leads-east-oahu-city-council-race-early-results-show/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://staradvertiser.com/2016/04/17/hawaii-news/residents-dissuade-ozawa-on-homeless-centers-for-east-honolulu-waikiki",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.222Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Trevor Ozawa Honolulu City Council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Trevor Ozawa Honolulu City Council 2014 2018 candidate 2026 campaign website questionnaire",
+        "49 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Honolulu City Council, January 2015 to January 2019: the council's document site was searched for the words of the topic, and the status pages and minutes of 2017 and 2018 that came up were read",
+        "gap: votes of 2015 and 2016 are not on that open site and were not read by name",
+        "gap: the texts of most bills are on a city server closed to our tools; titles and votes were read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.newsfromthestates.com/node/436712",
+        "closed to our tools: https://www.staradvertiser.com/2018/12/27/breaking-news/ozawa-likely-to-be-new-city-council-chairman/",
+        "closed to our tools: https://www.staradvertiser.com/2026/08/08/breaking-news/trevor-ozawa-leads-east-oahu-city-council-race-early-results-show/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/09/election/2026-election-trevor-ozawa/",
+        "closed to our tools: https://www.staradvertiser.com/2026/07/10/hawaii-news/ozawa-presses-for-ruling-in-suit-over-council-term/",
+        "closed to our tools: https://www.staradvertiser.com/2026/11/04/hawaii-news/ozawa-dos-santos-tam-win-races-easily/",
+        "closed to our tools: https://ballotpedia.org/Trevor_Ozawa",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/?outputType=amp",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/08/09/trevor-ozawa-leads-honolulu-city-council-district-4-race-amid-legal-chaos/",
+        "closed to our tools: https://www.hawaiinewsnow.com/2026/11/04/trevor-ozawa-wins-back-honolulu-city-council-district-4-seat/",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-190635/RES17-054.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-210507/BILL052(18)%2c%20CD2%2c%20PROPOSED%20FD1%20(CF).PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-212004/RES18-221%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1191",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-202325/RES18-002.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-194379/RES17-145%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-209961/BILL051(18)%2c%20CD1.pdf",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-189484/RES17-022.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-203153/BILL099(17)%2c%20CD1.PDF",
+        "closed to our tools: https://www4.honolulu.gov/docushare/dsweb/Get/Document-192178/RES17-050%2c%20CD1.pdf",
+        "closed to our tools: https://hnldoc.ehawaii.gov/hnldoc/measure/1109"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.223Z",
+      "by": "late additions, step 52: search for own words and acts"
     }
   ]
 }
