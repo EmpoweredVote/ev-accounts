@@ -29,6 +29,7 @@ import { stringify } from 'csv-stringify/sync';
 import type { BlankReason } from '../../src/lib/blankReasons.js';
 import { checkCode, type Stage5Code } from './stage5Code.js';
 import { isBareRoot } from './bareSource.js';
+import type { BrowserPage } from './handOpenedPages.js';
 import { bracketEditProblem, namesParty, pageText, passageOnPage, shownSha256, type QuoteCheck } from './stage5QuoteCheck.js';
 import { rungCarrier, rungProblem, type RungCarrier, type RungContext } from './stage5RungCheck.js';
 import type { SeasonTarget } from './seasonTarget.js';
@@ -314,15 +315,21 @@ export function outsideBatch(coded: string[], batchList: string): string[] {
   return coded.filter((id) => !batch.has(id));
 }
 
+/** A page with less text than this came as an empty shell: its words are drawn by a script. */
+const SHELL_CHARS = 400;
+
 /**
  * Re-fetch each own-words passage's page and keep it only when `passageOnPage` finds it there: a mechanical
  * check beside the quote-check agent's word. A page that cannot be fetched keeps the agent's verdict and is
- * listed in `unchecked`. A local record left with none of the person's own words is dropped, as in planBatch.
+ * listed in `unchecked`. A page that loads as an empty shell is read from its saved browser copy (`browser`, from
+ * `loadBrowserPages`): the same word-for-word check, listed in `fromBrowser`. A page that loads with text is never
+ * overruled by a copy. A local record left with none of the person's own words is dropped, as in planBatch.
  */
 export async function refusePassagesNotOnPage(
   plan: BatchPlan,
   fetchText: (url: string) => Promise<string>,
-): Promise<BatchPlan & { unchecked: { politician_id: string; reason: string }[] }> {
+  browser: ReadonlyMap<string, BrowserPage> = new Map(),
+): Promise<BatchPlan & { unchecked: { politician_id: string; reason: string }[]; fromBrowser: { politician_id: string; reason: string }[] }> {
   const pages = new Map<string, Promise<string>>();
   const page = (url: string) => {
     if (!pages.has(url)) pages.set(url, fetchText(url).then(pageText));
@@ -330,6 +337,7 @@ export async function refusePassagesNotOnPage(
   };
   const refused = [...plan.refused];
   const unchecked: { politician_id: string; reason: string }[] = [];
+  const fromBrowser: { politician_id: string; reason: string }[] = [];
   const kept: PassageRow[] = [];
   for (const p of plan.passages) {
     if (p.kind !== 'own-words') { kept.push(p); continue; }
@@ -342,7 +350,12 @@ export async function refusePassagesNotOnPage(
       kept.push(p);
       continue;
     }
+    const copy = browser.get(p.source_url);
     if (passageOnPage(p.passage, text)) kept.push(p);
+    else if (copy && text.trim().length < SHELL_CHARS && passageOnPage(p.passage, copy.text)) {
+      fromBrowser.push({ politician_id: p.politician_id, reason: `${label}: ${p.source_url} loads without its words; found in the browser copy of ${copy.opened_on} (sha256 ${copy.sha256.slice(0, 12)}…)` });
+      kept.push(p);
+    }
     else refused.push({ politician_id: p.politician_id, kind: 'passage', reason: `${label}: not on the page when re-fetched; kept off the page` });
   }
   const withOwnWords = new Set(kept.filter((p) => p.kind === 'own-words').map((p) => `${p.politician_id} ${p.topic_key}`));
@@ -351,5 +364,5 @@ export async function refusePassagesNotOnPage(
     refused.push({ politician_id: p.politician_id, kind: 'passage', reason: `finding ${p.finding_id.slice(0, 12)}…: a local record is never shown alone, and none of their own words passed` });
     return false;
   });
-  return { ...plan, passages, refused, unchecked };
+  return { ...plan, passages, refused, unchecked, fromBrowser };
 }

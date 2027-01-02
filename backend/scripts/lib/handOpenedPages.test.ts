@@ -1,6 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { join, resolve } from 'node:path';
-import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './handOpenedPages.js';
+import { examineOldSources, handOpenedCited, loadBrowserPages, loadHandOpenedPages } from './handOpenedPages.js';
 import { checkBlankExaminedFallback } from './stanceGate.js';
 import { sha256Hex } from '../../src/lib/humanSavedCopy.js';
 
@@ -35,6 +35,19 @@ describe('loadHandOpenedPages', () => {
   ])('refuses %s', (_n, pages, files, why) => { expect(() => run(pages, files)).toThrow(why); });
   it('refuses a manifest that is not there', () => {
     expect(() => loadHandOpenedPages('/b/none.json', '2026-12-24', () => '', () => false)).toThrow(/not found/);
+  });
+});
+
+describe('loadBrowserPages', () => {
+  const load = (listed: string, onDisk: string) => {
+    const all: Record<string, string> = { [join(DIR, 'm.json')]: JSON.stringify({ pages: [entry(listed)] }), [resolve(DIR, 'a.txt')]: onDisk };
+    return loadBrowserPages(join(DIR, 'm.json'), '2026-12-24', (p) => all[p], (p) => p in all);
+  };
+  it('gives the text below the two head lines, with the date and hash', () => {
+    expect(load(page(), page()).get(U)).toEqual({ opened_on: '2026-12-23', sha256: sha256Hex(page()), text: 'Roll call 154. DOE of Poland Y' });
+  });
+  it('refuses a copy changed after it was listed', () => {
+    expect(() => load(page(), page(U, '2026-12-23', 'other words'))).toThrow(/sha256 differs/);
   });
 });
 
