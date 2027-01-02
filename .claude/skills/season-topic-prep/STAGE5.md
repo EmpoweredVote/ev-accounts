@@ -731,6 +731,12 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   which, for example "house committee printing"), never the enrolled bill, whose lines differ.
 - **Newly elected people: read their own sites too** (school-vouchers, 2027-01-01). One search a person missed them. BallotReady's page of a
   person lists the own sites; check the office on it (namesakes), then save the site's issue pages in one `npm run page -- save --urls` run.
+- **A new local official can be a former legislator, and the old votes are in no file we hold** (late additions, 2027-01-02). A county auditor had sat in the
+  Indiana House in 2009 and 2010; 36 votes counted. Indiana before 2013: the bill lists, digests and roll-call PDFs are on `archive.iga.in.gov/<year>/bills/` (open to our tools).
+- **Words on a campaign site can belong to the site's template.** One sheriff's site has hidden labels ("Securing America's Borders", "West Virginia Energy") left
+  from a candidate in another state. Our text copy shows them like headings. A heading that no sentence under it takes up is no evidence: look at the page's HTML.
+- **Minutes behind a download button:** the address with a token expires in hours. Save the PDF's text under the lasting page address with
+  `page save --manifest`, and cite that address.
 - 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
   verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
   `dry-run-1.txt` counts no passages and the read-back holds the batch.
