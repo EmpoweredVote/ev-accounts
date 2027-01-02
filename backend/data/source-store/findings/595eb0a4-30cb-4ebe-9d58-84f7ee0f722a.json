@@ -1,6 +1,93 @@
 {
   "politician_id": "595eb0a4-30cb-4ebe-9d58-84f7ee0f722a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fbdbd65dacb8eddc8fdafb46700a60902966789fe6ab45ea0dbca20bd3fc8ffc",
+      "kind": "own-words",
+      "url": "https://selenaforaustin.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Cancel proposed contract (approved by a secret vote of Council) on new natural gas plant, estimated at almost 3 times what it would have cost in 2023.",
+      "note": "Own campaign website. On a planned natural gas power plant of the city.",
+      "subjects": [
+        "natural gas plant",
+        "city electric utility"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.989Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "48b5b79da2bdd4ebc78c3b609a1bcd3892180a5e3d03a8254068ccdc5762989e",
+      "kind": "own-words",
+      "url": "https://selenaforaustin.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Study the feasibility of purchasing Austin’s gas utility as a way to lower rates and reduce greenhouse gas emissions.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "gas utility",
+        "emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.989Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "268ee4c4daf30e2ec94fc5256c40b1717594b55382d3358a97dfe4e4f6273128",
+      "kind": "own-words",
+      "url": "https://selenaforaustin.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Support energy efficiency programs and renewable energy initiatives that lower costs and reduce environmental impacts.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "renewable energy",
+        "energy efficiency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.989Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db7da4b9157e2842a4c90b31a15abaabae7b6a5165ae80adbb301e695b71725a",
+      "kind": "own-words",
+      "url": "https://selenaforaustin.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Create a homeless respite option so that when 911 is called on someone who is homeless, there are better options than the jail or the hospital. Respite care offers mental health services and case management that are necessary in getting housed.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "homelessness",
+        "respite care",
+        "crisis response",
+        "case management"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.989Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +118,329 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.988Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.988Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.988Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.988Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.988Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.988Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 3,
+      "at": "2027-01-02T04:46:10.989Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 1,
+      "at": "2027-01-02T04:46:10.989Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.989Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "words in an interview on people without healthcare name a problem, not a position; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.989Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Selena Xie Austin City Council District 8 same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Selena Xie Austin City Council District 8 Austin EMS Association candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "24 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.kut.org/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://preview-prod.w.houstonchronicle.com/news/local/article/selena-xie-city-council-run-incumbent-paige-ellis-20382973.php",
+        "closed to our tools: https://www.kut.org/austin/2026-10-15/austin-tx-city-council-district-8-november-election",
+        "closed to our tools: https://www.kut.org/text/politics/2026-11-03/austin-tx-district-8-city-council-election-results-2026",
+        "closed to our tools: https://www.statesman.com/story/news/local/2025/06/18/former-ems-union-chief-selena-xie-announces-run-for-austin-city-council/84261107007/",
+        "closed to our tools: https://cbsaustin.com/news/local/story/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/newsletter-daily/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://cbsaustin.com/news/local/austin-city-council-district-8-race-features-xie-bowen-in-open-seat-contest",
+        "closed to our tools: https://x.com/SelenaforAustin"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.989Z",
+      "by": "late additions, step 54: search for own words and acts"
     }
   ]
 }

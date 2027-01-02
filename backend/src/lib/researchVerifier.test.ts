@@ -325,6 +325,19 @@ describe('normalizeText folds the same entities, so a decoded span still matches
     expect(normalizeText('&ldquo;x&rdquo;')).toBe(normalizeText('“x”'));
     expect(normalizeText('city&rsquo;s')).toBe(normalizeText('city’s'));
   });
+
+  // valleytimes.news, 2027-01-02: the page prints "Vel&aacute;squez:" before the answer, so the name was "not present"
+  // and a true quotation was refused.
+  it('reads a letter with an accent that is written as a named reference', () => {
+    expect(normalizeText('Vel&aacute;squez, Mu&ntilde;oz, Gar&ccedil;on, M&uuml;ller, Nov&aacute;k, &Oslash;rsted'))
+      .toBe(normalizeText('Velásquez, Muñoz, Garçon, Müller, Novák, Ørsted'));
+    expect(decodeForDisplay('Gabriel Vel&aacute;squez &Eacute;tienne')).toBe('Gabriel Velásquez Étienne');
+  });
+
+  it('still takes a doubly escaped accent one step per pass, and leaves a made-up one alone', () => {
+    expect(decodeForDisplay('Vel&amp;aacute;squez')).toBe('Vel&aacute;squez');
+    expect(decodeForDisplay('&qacute; &xtilde;')).toBe('&qacute; &xtilde;');
+  });
 });
 
 import { aliasesFrom } from './researchVerifier.js';

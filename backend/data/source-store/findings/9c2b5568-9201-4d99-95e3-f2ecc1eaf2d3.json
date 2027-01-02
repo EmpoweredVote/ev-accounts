@@ -98,6 +98,71 @@
           "sha256": "8bb4000709ee1c5be49a224d22219b58e42337052c7e0d671d9ba8e71b009946"
         }
       }
+    },
+    {
+      "id": "6cdb2bbcd97bf8741339a5bf4d08a217ebb568f3a03d69777dcd54dcf4ef2703",
+      "kind": "own-words",
+      "url": "https://multco.us/news/board-county-commissioners-celebrates-three-december-proclamations",
+      "date": "2025-12-03",
+      "date_precision": "day",
+      "passage": "This is a day when we honor trans people who have passed,” said Commissioner Singleton. “Too often trans lives are taken in violence and prematurely. This year we have seen an onslaught of anti-trans policies and rhetoric aimed at erasing trans lives, history and contributions.",
+      "note": "Words as a county commissioner at the board meeting, quoted on the county's news page. Marriage is not named.",
+      "subjects": [
+        "transgender people",
+        "LGBTQ rights"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.983Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "034fae72dc56fce161d4d633960b622a8fd962fe27e141fcfcac0dc094140f34",
+      "kind": "record",
+      "url": "https://multco.us/news/board-county-commissioners-celebrates-three-december-proclamations",
+      "date": "2025-12-03",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Proclamation of Transgender Day of Remembrance",
+      "note": "Multnomah County Board of Commissioners: co-sponsored, with one other commissioner, the proclamation of Transgender Day of Remembrance, approved on 2025-12-03, from the county's news page. Marriage is not named.",
+      "subjects": [
+        "transgender people",
+        "LGBTQ rights"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.983Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cfbccb2b8fd0281ca291a43235704e4ac170ba7212a3f9bda7d9ca35d296644d",
+      "kind": "record",
+      "url": "https://multco.us/news/board-county-commissioners-celebrates-four-july-proclamations",
+      "date": "2026-07-01",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Proclamation of Pride Month, June 2026",
+      "note": "Multnomah County Board of Commissioners: co-sponsored, with one other commissioner, the proclamation of June 2026 as Pride Month, adopted on 2026-07-01, from the county's news page. Marriage is not named.",
+      "subjects": [
+        "Pride Month",
+        "LGBTQ rights"
+      ],
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.983Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -244,6 +309,30 @@
       "found": 0,
       "at": "2027-01-01T01:22:47Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Shannon Singleton Multnomah County chair same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Shannon Singleton Multnomah County chair candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "68 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "county commissioner of Multnomah County since late 2024: the county's own news pages were read",
+        "gap: the board's agenda and vote site is closed to our tools; votes were not read by name",
+        "no words or act on marriage found",
+        "closed to our tools: https://www.koin.com/news/multnomah-county-chair-election-11032026/",
+        "closed to our tools: https://www.oregonlive.com/opinion/2026/10/shannon-singleton-multnomah-county-chair-candidate.html",
+        "closed to our tools: https://katu.com/news/know-your-candidates/shannon-singleton-multnomah-county-chair"
+      ],
+      "found": 3,
+      "at": "2027-01-02T04:46:10.983Z",
+      "by": "late additions, step 54: search for own words and acts"
     }
   ]
 }

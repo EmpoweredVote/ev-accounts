@@ -1,6 +1,96 @@
 {
   "politician_id": "fe1323e3-299a-53d5-85dd-2be117f87f85",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8df090fdcf90e11ac9f5cd5c39b430607790816ef4a29675680f32996f10bd55",
+      "kind": "own-words",
+      "url": "https://theoutlookonline.com/2025/11/15/former-gresham-employee-seeks-testimony-on-ice-encounters/",
+      "date": "2025-11-15",
+      "date_precision": "day",
+      "passage": "Right now, there have been minimal public comments and no action from the city of Gresham to safeguard our immigrant communities, their families, or the community at large,",
+      "note": "Own written words, quoted by a newspaper, in a call for testimony to the city council on immigration enforcement. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "city role"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.970Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58749c9b3c5437f2195ddf8f629ce7fbe6704f428c531d3e381d054bd7302ca0",
+      "kind": "own-words",
+      "url": "https://theoutlookonline.com/2025/11/15/former-gresham-employee-seeks-testimony-on-ice-encounters/",
+      "date": "2025-11-15",
+      "date_precision": "day",
+      "passage": "These are all measured, responsible steps that reduce risk, restore confidence, and reinforce our city’s values,",
+      "note": "Words on four requests to the Gresham city council of 2025-11-04, which the newspaper lists: reaffirm the state's sanctuary law, teach residents their rights in two languages, train city staff, and tell people about federal operations. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "sanctuary law",
+        "city role"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.970Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0353c808a2ac2e8ce116a19fdcc7bba7f6e3a5bd8728f9c03ab5689e79ffe1ca",
+      "kind": "own-words",
+      "url": "https://theoutlookonline.com/2026/09/28/council-candidate-teo-ramirez-to-make-gresham-best-place-to-live-work-play/",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "passage": "The City cannot solve homelessness alone. Housing, behavioral health, healthcare, addiction treatment, and human services require strong partnerships with Multnomah County and community organizations. I would focus on preventing people from becoming homeless, connecting those experiencing homelessness to services and permanent housing, and holding publicly funded programs accountable for measurable outcomes.",
+      "note": "Own answer to a newspaper's question if the city should do more about homelessness.",
+      "subjects": [
+        "homelessness",
+        "prevention",
+        "permanent housing",
+        "treatment"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.970Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "afe7fd2b62d7b8b16ab578966934b00c6f23a13caacf2c45378554f6a3d47ddf",
+      "kind": "own-words",
+      "url": "https://teoforgresham.com/about-the-campaign/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Homelessness and housing stability require compassion, coordination, and real solutions. People deserve dignity and support, and neighborhoods deserve a response that is organized, effective, and honest about what is working. That means connecting people to addiction and mental health support, shelter, services, and long-term housing pathways.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "treatment",
+        "housing"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 54: search for own words and acts",
+        "fetched_at": "2027-01-02T04:46:10.970Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +121,251 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros"
+      ],
+      "found": 2,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros"
+      ],
+      "found": 2,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.970Z",
+      "by": "late additions, step 54: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Teo Ramirez Gresham Oregon city council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Teo Ramirez Gresham Oregon city council candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "45 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "namesake left out: an official with the last name Ramirez Cisneros",
+        "no own words on this topic found on a page our tools may read"
+      ],
+      "found": 0,
+      "at": "2027-01-02T04:46:10.971Z",
+      "by": "late additions, step 54: search for own words and acts"
     }
   ]
 }
