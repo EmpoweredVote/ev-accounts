@@ -1,6 +1,69 @@
 {
   "politician_id": "8d36c32f-b341-50bd-a209-0175257f7d17",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f09bd47a8d6f2daed443a987263d09e330d851b4d212cbc7c574fe6a46ae72b2",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/san-jose-district-9-candidates-noncommittal-on-climate-policy/",
+      "date": "2026-05-16",
+      "date_precision": "day",
+      "passage": "My biggest platform is keeping you safe, and whether that is through staffing the police department or keeping you safe from things like pollution and emissions, to me it all goes together",
+      "note": "Words at a candidate forum on climate, as quoted on a news site. Oil, gas and coal are not named.",
+      "subjects": [
+        "climate change"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.968Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "72ffb1aa1bca7da0f3a4643911532639e45afe43432bb2dfedcfc40b46e1b6e4",
+      "kind": "own-words",
+      "url": "https://sanjosespotlight.com/political-newcomer-enters-district-9-san-jose-council-race/",
+      "date": "2025-11-10",
+      "date_precision": "day",
+      "passage": "I think that compassion also means that we have to help get people off our streets and not leave them there,",
+      "note": "Words as a candidate, as quoted on a news site, on a city rule on people who turn down shelter.",
+      "subjects": [
+        "homelessness",
+        "offers of shelter"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.968Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3db2275b2a9e7f84b88082cbfc922ee12c2e42c98e73172fa1d58555c5aefd6f",
+      "kind": "own-words",
+      "url": "https://www.kqed.org/voterguide/santaclara/san-jose-city-council-9th-district",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "“because it is really difficult to get people the services they need if they are continuously in the cycle of … living in an encampment or living on our streets.”",
+      "note": "Words as a candidate, as quoted in a public radio station's voter guide.",
+      "subjects": [
+        "homelessness",
+        "services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.968Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +94,289 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://briefly-prod.herokuapp.com/anchor/US_politics/story/political-newcomer-enters-district-9-san-jose-council-race---san-jose-spotlight",
+        "closed to our tools: https://bluevoterguide.org/CA/candidate_Genny_Altwer/748066",
+        "closed to our tools: https://ballotpedia.org/Genny_Altwer",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://briefly-prod.herokuapp.com/anchor/US_politics/story/political-newcomer-enters-district-9-san-jose-council-race---san-jose-spotlight",
+        "closed to our tools: https://bluevoterguide.org/CA/candidate_Genny_Altwer/748066",
+        "closed to our tools: https://ballotpedia.org/Genny_Altwer",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://briefly-prod.herokuapp.com/anchor/US_politics/story/political-newcomer-enters-district-9-san-jose-council-race---san-jose-spotlight",
+        "closed to our tools: https://bluevoterguide.org/CA/candidate_Genny_Altwer/748066",
+        "closed to our tools: https://ballotpedia.org/Genny_Altwer",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://localnewsmatters.org/2026/06/03/silicon-valley-election-results-arenas-doan-ortiz-lead-altwer-tops-open-council-race/",
+        "closed to our tools: https://bluevoterguide.org/CA/candidate_Genny_Altwer/748066",
+        "closed to our tools: https://ballotpedia.org/Genny_Altwer",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "closed to our tools: https://briefly-prod.herokuapp.com/anchor/US_politics/story/political-newcomer-enters-district-9-san-jose-council-race---san-jose-spotlight",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 1,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the same voter guide says in its own words that this person agrees with the possible arrest of people who turn down shelter several times; not filed",
+        "real lead: an own campaign website is closed to our tools",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 2,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.968Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.969Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Genny Altwer San Jose City Council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Genny Altwer San Jose City Council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: an own campaign website is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://bluevoterguide.org/CA/candidate_Genny_Altwer/748066",
+        "closed to our tools: https://ballotpedia.org/Genny_Altwer",
+        "closed to our tools: https://www.gennyaltwer.com",
+        "closed to our tools: https://gennyaltwer.com/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.969Z",
+      "by": "late additions, step 50: search for own words and acts"
     }
   ]
 }

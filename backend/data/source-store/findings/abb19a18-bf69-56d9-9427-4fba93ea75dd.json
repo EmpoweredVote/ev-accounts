@@ -46,6 +46,437 @@
         "fetched_at": "2027-01-01T19:33:22Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bf35350bed9d3aa45e6a68c0f8f7651885103b309a5ae58158442174ba9c632a",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=12221",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 24-706: finally passed",
+      "note": "Colorado Springs City Council, file 24-706, 2025-01-28: yea (tally 9–0), from the city's public data service. Ordinance 25-02: no guns in certain city buildings. Also yea on 2025-01-14 (9–0).",
+      "subjects": [
+        "guns",
+        "gun-free places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3987cbab7836084939c215b8ccc8aa2b1a9624c0f3d7e30cc3c0662b9af66a92",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=8141",
+      "date": "2021-08-24",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 21-453: adopted",
+      "note": "Colorado Springs City Council, file 21-453, 2021-08-24: yea (tally 9–0), from the city's public data service. Special districts for new housing areas may not limit the concealed carrying of guns on their own.",
+      "subjects": [
+        "guns",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b541ec9d0620803a4ed3aebfb4c89592ca07c385068914e02372b6b275b47b0e",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=12002",
+      "date": "2024-09-24",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 24-522: adopted",
+      "note": "Colorado Springs City Council, file 24-522, 2024-09-24: nay (tally 7–2), from the city's public data service. A resolution that the city stays a city that is not a sanctuary city. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "sanctuary policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9cc20ce0306fc273dbb67e9b359800bc5d848b19bbc69cd77cc3d11d8e309b19",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=11434",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 24-082: adopted",
+      "note": "Colorado Springs City Council, file 24-082, 2024-02-13: nay (tally 6–3), from the city's public data service. A resolution that the city is not a sanctuary city and does not want more migrants sent to it. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "sanctuary policy",
+        "migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "65d9bd4c08a37b156535eda48bba9b0a5e167933393676b05ff019c438d5591c",
+      "kind": "own-words",
+      "url": "https://gazette.com/2024/02/14/colorado-springs-council-reaffirms-non-sanctuary-status-residents-rally-against-political-theater/",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "passage": "“This is nothing but a distraction and a political ploy,” Avila said. “People on the City Council will tell me, ‘I’m all about policy.’ … This isn’t policy. This is fearmongering. This is chaos.”",
+      "note": "Words as a city council member, as quoted in a newspaper. The resolution said that the city is not a sanctuary city. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "sanctuary policy",
+        "migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e8babef3d8552717b48d22024a8bc8d7df3a6583906f757369e35705f31dd173",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2024/09/25/colorado-springs-residents-say-citys-reaffirmation-of-non-sanctuary-status-is-political-grandstanding-23371b62-34bc-53dc-a2ef-7e8422f24e52/",
+      "date": "2024-09-24",
+      "date_precision": "day",
+      "passage": "“It’s symbolic, but it’s showing … that we believe a certain segment of the population is not worthy — in fact, they’re dangerous,”",
+      "note": "Words as a city council member, as quoted in a newspaper. The resolution said that the city stays a city that is not a sanctuary city. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "sanctuary policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da762d4203195e0c7a44c8aa43709dbdda0d9190ba7b537db4e12f3cfe126ae8",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2026/09/el-paso-county-commissioner-candidates-talk-development-ice/81961/",
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "passage": "“This is inhumane, and it should not be happening. Do I want county dollars to be a part of this? No. Do I want them to collaborate? No, because if they’re collaborating with ICE, they’re using our resources, and we shouldn’t spend a dime or a penny on that for that. It’s unjust. You may call these people criminals or they’re breaking the law. They’re looking for a better life. They contributed to this society for 20, 25, 30 years, and they’re being rounded up. My community in Southeast [Colorado Springs] is in fear. They are in terror because ICE goes around the school, Mitchell High School, and there’s low enrollment there because ICE is circling there. They’re circling the churches, and they’re just rounding up people. We’ve got kids taken into detention centers without their parents. Are we that kind of country? Absolutely not. Do I support that? We have a completely, completely broken immigration system.",
+      "note": "Words as a candidate for county commissioner, as quoted on a news site. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "county money"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "af75fab71389a07d16aa142acf6ae9bdba0f7feab3185b96637c1be6dba73fb4",
+      "kind": "own-words",
+      "url": "https://coloradopolitics.com/colorado-springs-councilman-advocate-trade-barbs-over-immigrant-heritage-month-proclamation/",
+      "date": "2018-06-14",
+      "date_precision": "day",
+      "passage": "“Very few (immigrants) may have taken from our country,” Avila said. “But the vast majority have brought so much to this country.”",
+      "note": "Words as a city council member, as quoted in a newspaper. It was on a city proclamation on immigrant heritage that this person introduced. Asylum at the border is not named.",
+      "subjects": [
+        "immigrants in the city"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba9f72ba701eb9767a965c2d311c5a1f0761daa191076469166f04111f431b1a",
+      "kind": "own-words",
+      "url": "https://gazette.com/?p=1109041",
+      "date": "2017-03-08",
+      "date_precision": "day",
+      "passage": "“I do believe in climate change,” Avila said. “The scientific proof is overwhelming. We need to do our part as a city, and we need to be healthy. People pay attention to rising utility rates but not their rising health costs.”",
+      "note": "Words as a candidate for city council, as quoted in a newspaper.",
+      "subjects": [
+        "climate change",
+        "coal power plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e46cbdecd5deb893165a55f8620d7ec45c1470cea851fad7416102f12246b278",
+      "kind": "own-words",
+      "url": "https://yolandalavila.com/index.php/climate-change-policy-and-position",
+      "date": "2026-09-26",
+      "date_precision": "day",
+      "passage": "Clean Energy: I support shutting down the Nixon coal plant by 2030 and holding to the original goal of 80% renewable energy by 2030. Delays to this transition are unacceptable.",
+      "note": "From the person's own campaign website, as a candidate for county commissioner.",
+      "subjects": [
+        "coal power plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8ad42c5ef3b92390a05ae86a39558a0722004b0b441f758e5b99ca5be1accce",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=5375",
+      "date": "2018-07-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 18-0198: finally passed",
+      "note": "Colorado Springs City Council, file 18-0198, 2018-07-10: nay (tally 6–2, 1 absent or excused), from the city's public data service. Ordinance 18-70: a ban on camping near streams. Also nay on 2018-06-26 (7–2).",
+      "subjects": [
+        "homelessness",
+        "camping bans"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b82122d9986b49b4c1bb2665ca3d0b0aa42f583ca41ec1bba93b74109b774cb",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=5694",
+      "date": "2018-10-09",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 18-0453: finally passed",
+      "note": "Colorado Springs City Council, file 18-0453, 2018-10-09: nay (tally 8–1), from the city's public data service. Ordinance 18-99: changes the ban on camping near streams. Also nay on 2018-09-25 (8–1).",
+      "subjects": [
+        "homelessness",
+        "camping bans"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "420a254d16a68ceb203cdfee859c0068a56cadd90856a39ed3bbd79d1560c455",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=5717",
+      "date": "2018-10-23",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 18-0467: finally passed",
+      "note": "Colorado Springs City Council, file 18-0467, 2018-10-23: yea (tally 8–1), from the city's public data service. Ordinance 18-105: 500,000 dollars for shelter beds with few entry rules. Also yea on 2018-10-09 (8–1).",
+      "subjects": [
+        "homelessness",
+        "shelters"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "747d4ad4bfbe4405a9dccb9cf6103ea39eab2774be776749029757b6d76a02d6",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=5877",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 18-0610: finally passed",
+      "note": "Colorado Springs City Council, file 18-0610, 2019-03-26: nay (tally 8–1), from the city's public data service. Ordinance 18-131: a ban on parking recreational vehicles on city streets, with towing. Also nay on 2018-12-11 (4–3).",
+      "subjects": [
+        "homelessness",
+        "living in vehicles"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e823a8eb23d9715bb5def1455f0d6fb6392342cf4c172c4c93e8c6e41172f0fc",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=9545",
+      "date": "2022-02-08",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 22-020: finally passed",
+      "note": "Colorado Springs City Council, file 22-020, 2022-02-08: nay (tally 7–2), from the city's public data service. Ordinance 22-07: more streets where sitting or lying on the sidewalk is banned. Also nay on 2022-01-25 (7–2).",
+      "subjects": [
+        "homelessness",
+        "sitting and lying bans"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0423acb3987f70f918f620d249da9d401d197c86d664fd506d6ec9e0f8c4cc48",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=12219",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "File 24-704: finally passed",
+      "note": "Colorado Springs City Council, file 24-704, 2025-01-28: nay (tally 7–2), from the city's public data service. Ordinance 25-01: more streets and hours where sitting or lying on the sidewalk is banned. Also nay on 2025-01-14 (7–2).",
+      "subjects": [
+        "homelessness",
+        "sitting and lying bans"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a77335a8d6f8c9446c3bd415d4d29b89e5b9dc3c2ace6fb08e3cc49c37efa137",
+      "kind": "record",
+      "url": "https://coloradosprings.legistar.com/gateway.aspx?m=l&id=11203",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "File 23-568: adopted",
+      "note": "Colorado Springs City Council, file 23-568, 2023-11-14: yea (tally 8–0, 1 absent or excused), from the city's public data service. An agreement with the county on cleaning up homeless camps.",
+      "subjects": [
+        "homelessness",
+        "camp cleanups"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0770767be74674483b976700a5852de1e295f26012b171d59af88da016cee6d0",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2018/07/11/colorado-springs-city-council-gives-final-approval-to-creekside-camping-ban",
+      "date": "2018-07-11",
+      "date_precision": "day",
+      "passage": "“It’s all put on the shoulders of persons experiencing homelessness,”",
+      "note": "Words as a city council member, as quoted in a newspaper.",
+      "subjects": [
+        "homelessness",
+        "camping bans"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "447448505c079138d503bde4cbfe3fa44f4445b3b8cf9043eaeb6499bf006a72",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2019/03/27/colorado-springs-approves-rv-parking-ban-1a2b06d0-50e9-11e9-8212-07c82838edd3/",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "passage": "“continues to be punitive to a very vulnerable group, to people experiencing homelessness.”",
+      "note": "Words as a city council member, as quoted in a newspaper.",
+      "subjects": [
+        "homelessness",
+        "living in vehicles"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "957a113e83ec218e6b338a1541f1da063c87b17bc6d56f97beeeca8cca911472",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2025/01/29/expansion-of-colorado-springs-sit-lie-ordinance-passes-despite-objections",
+      "date": "2025-01-14",
+      "date_precision": "day",
+      "passage": "It’s just another way to make them ‘the other,’” Avila said at the Jan. 14 meeting. “It’s a revolving door — housing the unhoused in jail is not the solution. This whole idea we’re really putting a dent by arresting people who are sitting and lying, come on, what kind of city area we? Obviously not a city of compassion.",
+      "note": "Words as a city council member, as quoted in a newspaper.",
+      "subjects": [
+        "homelessness",
+        "sitting and lying bans"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.991Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -63,6 +494,446 @@
       "found": 0,
       "at": "2027-01-01T16:13:51Z",
       "by": "school-vouchers Stage 5 step 40 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.990Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 2,
+      "at": "2027-01-02T01:56:52.990Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://gazettedev.gazette.com/2024/02/14/colorado-springs-council-reaffirms-non-sanctuary-status-residents-rally-against-political-theater/",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 6,
+      "at": "2027-01-02T01:56:52.990Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.990Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the council heard a presentation on ranked-choice voting in July 2022; there was no vote",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://cpr.org/2021/03/12/cos-city-council-vg-2021-district-4",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the vote of October 2023 on the accounts of a closed coal plant is technical; not filed",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://ColoradoSprings.gov/system/files/2024-04/city_council-2024_annual_report_f2_digital.pdf",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 2,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: a public radio report of 2022 with own words on the ban on sitting and lying is closed to our tools",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://gazette.com/?p=895212",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 10,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://krdo.com/news/2022/02/21/pikes-peak-library-ceo-resigns-after-city-council-appoints-conservative-board-members/",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Yolanda Avila Colorado Springs City Council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Yolanda Avila Colorado Springs City Council El Paso County commissioner candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "58 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "Colorado Springs City Council, April 2017 to April 2025: every file in the city's public data service whose title has a word of the topic was listed and read",
+        "gap: as a council member this person was also on the board of the city utility company; its votes on closing coal power plants (2020) were not read by name; the minutes are no longer online",
+        "gap: the city budget votes were not read",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://mayor.coloradosprings.gov/yolandaavila",
+        "closed to our tools: https://ColoradoSprings.gov/yolandaavila",
+        "closed to our tools: https://www.facebook.com/CSYolandaAvila/",
+        "closed to our tools: https://www.rmpbs.org/blogs/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila/",
+        "closed to our tools: https://www.rmpbs.org/news/rocky-mountain-pbs/colorado-springs-city-council-member-yolanda-avila",
+        "closed to our tools: https://ballotpedia.org/Yolanda_Avila",
+        "closed to our tools: https://gazette.com/?p=1799160",
+        "closed to our tools: https://cpr.org/2022/02/09/colorado-springs-expands-area-where-its-illegal-to-sit-or-lie-in-public-right-of-way-sparking-outcry-from-advocates-for-homeless",
+        "closed to our tools: https://krdo.com/news/2024/02/13/council-considers-colorado-springs-non-sanctuary-city-amid-protests-opposition/",
+        "closed to our tools: https://cpr.org/2024/02/13/colorado-springs-approves-resolution-declaring-it-is-not-a-sanctuary-city",
+        "closed to our tools: https://www.csu.org/UBDocs/2023/2.22.23%20UB%20minutes.pdf",
+        "closed to our tools: https://coloradosun.com/?p=116656",
+        "closed to our tools: https://350colorado.org/?p=5862",
+        "closed to our tools: https://gazette.com/?p=1984660",
+        "closed to our tools: https://sierraclub.org/press-releases/2020/06/colorado-springs-utilities-sets-early-closure-date-for-coal-plants",
+        "closed to our tools: https://www.cpr.org/2020/07/22/planned-closure-of-martin-drake-power-plant-signals-shift-in-colorado-springs-energy-future",
+        "closed to our tools: https://csu.org/hubfs/Utilities-Board/Minutes/5-18-2022-Utilities-Board-Minutes-May-2022.pdf?hsLang=en"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.991Z",
+      "by": "late additions, step 50: search for own words and acts"
     }
   ]
 }
