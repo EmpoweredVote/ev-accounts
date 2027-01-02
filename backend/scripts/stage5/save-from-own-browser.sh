@@ -15,6 +15,8 @@ B=${1:A}; u=$2
 [[ $u == http://* || $u == https://* ]] || { echo "not a web address: $u"; exit 1; }
 n=$(printf '%s' "$u" | md5 | cut -c1-8)
 f=$B/$n.html; k=${u#*://}; k=${k%%/*}
+# The last two parts of the host name: news.yahoo.com sends you on to www.yahoo.com (missed 8 pages on 2027-01-01).
+kp=(${(s:.:)k}); (( $#kp > 2 )) && k="${kp[-2]}.${kp[-1]}"
 [ -e "$f" ] && { echo "already saved: $f"; exit 1; }
 before=$(osascript -e 'tell application "Vivaldi" to get id of tabs of windows' 2>/dev/null)
 [ -n "$before" ] || { echo "cannot list the open tabs (start Vivaldi with one tab, allow Automation): nothing opened"; exit 2; }
@@ -28,10 +30,13 @@ on run argv
   repeat with w in windows
    repeat with t in tabs of w
     if (URL of t) contains k and old does not contain (", " & (id of t) & ", ") then
-     set r to (title of t) & " | " & (URL of t)
-     save t in (POSIX file p) as "only html"
+     -- by id from here: "t" is a place in the row of tabs, and it shifts when the person closes one of their own
+     set i to id of t
+     set j to id of w
+     set r to (title of tab id i of window id j) & " | " & (URL of tab id i of window id j)
+     save (tab id i of window id j) in (POSIX file p) as "only html"
      delay 2
-     close t
+     close (tab id i of window id j)
      return r
     end if
    end repeat
