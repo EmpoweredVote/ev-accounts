@@ -564,6 +564,17 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   source store and refuses the batch when one is a vote.
 - **Date and source:** 2026-12-31, under the standing rule of 2026-12-30 that only rung wording needs a new decision.
 - **Scope:** school-vouchers, Season 3 draft, every batch that rests only on own words, signed papers or sponsored resolutions.
+### A committee motion in official minutes may explain a campaign-finance record, and never places anybody
+- **Ruling:** a motion that a person made in a committee, as the official minutes name them, may explain that person's
+  campaign-finance record. It never places them on an answer: their result is "fits no answer", with an explanation. A
+  batch of such people may be written to the hidden draft without compared roll calls.
+- **What is asked instead:** the minutes stand on a government site, the mover is found by name in them, and every act the
+  results cite is such a motion. `desk-check.json` names this ruling in `uncompared_ruling`, says in `not_compared` that no
+  vote is cited, and gives `motions_compared` and `motion_names_not_found`.
+- **What it does not lift:** every other condition of the check set. `auto_yes.py` reads what each cited act is from the
+  source store and refuses the batch when anybody in it has a position, or when an act is a vote, a sponsorship or own words.
+- **Date and source:** 2027-01-01, Chris Andrews.
+- **Scope:** campaign-finance, Season 3 draft, every batch that rests only on motions in official minutes.
 ## Stage 5 rulings
 
 ### A sponsorship of a near-unanimous bill is gated like the vote
