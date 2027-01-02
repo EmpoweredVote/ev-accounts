@@ -183,10 +183,10 @@ class Fetcher:
         h = urllib.parse.urlsplit(url).netloc.lower()
         return next((s for s in cls.SHARED if h == s or h.endswith('.' + s)), h)
 
-    def get(self, url):
+    def get(self, url, data=None):
         name = name_for(url); own = name == UA
         for _ in range(6):   # under another name curl follows nothing by itself: the name must not reach another site
-            r = subprocess.run(['curl', '-sS', *(['-L', '--max-redirs', '5'] if own else []), '--compressed', '--max-time', '60', '--max-filesize', str(MAX_FILE), '-A', name,
+            r = subprocess.run(['curl', '-sS', *(['-L', '--max-redirs', '5'] if own else []), '--compressed', '--max-time', '60', '--max-filesize', str(MAX_FILE), '-A', name, *(['-H', 'Content-Type: application/json; charset=utf-8', '--data-raw', json.dumps(data)] if data is not None else []),
                                 '-w', '\n%{http_code} %{url_effective} %{redirect_url}', '--', url], capture_output=True)
             body, _, tail = r.stdout.rpartition(b'\n')
             code, eff, to = (tail.decode('utf-8', 'replace').split(' ') + ['', '', ''])[:3]
@@ -196,14 +196,14 @@ class Fetcher:
             url = to
         return code or '000', body, eff or url
 
-    def _polite(self, url):
+    def _polite(self, url, data=None):
         host = self.site(url)
         with self.lock: hl = self.hosts.setdefault(host, threading.Lock())
         with hl:
             if self.no.get(host, 0) >= self.STOP_AFTER or self.is_mute(url): return 'STOP', b'', url
             wait = self.last.get(host, 0) + self.PACE - time.time()
             if wait > 0: time.sleep(wait)
-            try: r = self.get(url)
+            try: r = self.get(url) if data is None else self.get(url, data)
             finally: self.last[host] = time.time()
             if not url.endswith('/robots.txt'):
                 self.no[host] = self.no.get(host, 0) + 1 if r[0] in ('401', '403', '429') else 0
@@ -234,11 +234,11 @@ class Fetcher:
         if self.is_mute(url): return f'not readable: the site gave no answer {self.STOP_AFTER} times in a row'
         return f'not asked: the site had refused {self.STOP_AFTER} pages in a row'
 
-    def page(self, url):
-        """(robots answer, code, bytes or None, final address)"""
+    def page(self, url, data=None):
+        """(robots answer, code, bytes or None, final address). `data`: a question that the site takes only as JSON (eSCRIBE's list of meetings)."""
         a = self.allowed(url)
         if not a.startswith('allowed'): return a, '', None, None
-        code, body, eff = self._polite(url)
+        code, body, eff = self._polite(url, data)
         if code == 'STOP': return self.stopped(url), '', None, None
         if code == 'DEAD END': return 'not readable (where the address leads)', '', None, None
         if urllib.parse.urlsplit(eff).netloc != urllib.parse.urlsplit(url).netloc:

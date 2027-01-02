@@ -43,7 +43,7 @@ def search(system, q, ask):
     def one_end(order):
         r = rows(code(f"matters?$filter=MatterIntroDate ge datetime'1950-01-01' and MatterIntroDate le datetime'{date.today() + timedelta(1)}'&$orderby=MatterIntroDate {order}&$top=1"), A.SEARCH)
         return day(r[0]['MatterIntroDate']) if r else ''
-    out = Answer(first=one_end('asc'), last=one_end('desc'))
+    out = Answer(searched='titles only', first=one_end('asc'), last=one_end('desc'))
     found, maybe, dropped = {}, {}, 0
     if q.file: found = {m['MatterId']: m for m in rows(f"matters?$filter=MatterFile%20eq%20%27{lit(q.file)}%27", A.SEARCH)}
     for w in ([] if q.file else q.words):
