@@ -233,8 +233,12 @@ a voter guide questionnaire asks about ten topics at once.
   opened; a finding there with another method fails CI. Run it (with `--people <file>`) before the commit of new findings.
 - **A topic does not close while a page is missing:** `npm run page -- check --topic <key>` exits 1 while a page waits, a list line
   is not in the store, or a new page file has no address. `check-explained.ts` runs it.
-  A script's working copies (`pages/<first 24 of sha256(address)>.txt`) pass when `pagemap.json` beside the folder lists the address and
-  the store has it.
+  A script's working copies (`pages/<first 24 of sha256(address)>.txt`, and a batch's `pages/<sha1(address)>.txt`) pass when
+  `pagemap.json` beside the folder lists the address and the store has it. A bill text that the bill store holds byte for byte passes too.
+  🔴 The check prints only ten files. Get the whole list first and sort it by folder: on campaign finance (2027-01-01) 4,701 files were
+  2,721 copies of stored pages, 168 bill texts, 964 pages never sent (most of them the Congressional Record, whose address follows from the file
+  name) and about 450 files of official sites. So hand over a page when it is fetched (`saved_pages.keep`), never at the end.
+  A folder of bill texts gets a name that starts with `bills` (the check leaves those out); leave a link at the old name for the scripts.
   🔴 It looks at the pages we saved, never at the pages we **cite**: border-security closed with a clean check while 1,016 cited
   addresses had no copy, because a session had read them without `save` (2026-12-27). So before a topic closes, list and save those too:
 

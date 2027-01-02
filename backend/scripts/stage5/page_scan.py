@@ -52,7 +52,8 @@ def mapped_keys(research, rels):
 
 def mapped_copies(research, rels, keys):
     """The files of `rels` that are working copies: a search script writes pages/<first 24 of sha256(address)>.txt from a saved page and
-    lists the addresses in pagemap.json beside that folder. Known only when the store has that very address. A Congressional Record page
+    lists the addresses in pagemap.json beside that folder; the write tools name theirs <sha1(address)>.txt (a batch's pages/ and
+    fallback/pages/), and a pagemap.json beside such a folder counts the same way. Known only when the store has that very address. A Congressional Record page
     keeps its own name (CREC-2014-09-09-pt1-PgS5409.htm), which no other page has: known when the store has a page of that name."""
     maps, out = {}, set(); record = {k.rsplit('/', 1)[-1] for k in keys if '/CREC-' in k}
     for rel in rels:
@@ -62,7 +63,7 @@ def mapped_copies(research, rels, keys):
             try:
                 with open(os.path.join(research, top, 'pagemap.json'), encoding='utf-8') as f: urls = list(json.load(f))
             except (OSError, ValueError): urls = []
-            maps[top] = {hashlib.sha256(u.encode()).hexdigest()[:24] for u in urls if ps.address_key(u) in keys}
+            maps[top] = {h for u in urls if ps.address_key(u) in keys for h in (hashlib.sha256(u.encode()).hexdigest()[:24], hashlib.sha1(u.encode()).hexdigest())}
         if os.path.splitext(os.path.basename(rel))[0] in maps[top]: out.add(rel)
     return out
 
@@ -89,6 +90,7 @@ def check(root, research, topic, wait, missing_lines, store, since, words=lambda
             with open(os.path.join(research, rel), 'rb') as f: shas[rel] = ps.sha(f.read())
         except FileNotFoundError: continue   # the cleanup deletes originals that the store has, also while this check runs
     have = store.known_files(sorted(set(shas.values()))) if shas else set()
+    have |= store.known_bills(sorted(set(shas.values()) - have))   # a bill text in the bill store, byte for byte, is kept there with its address
     new = [r for r in new if r in shas and shas[r] not in have]
     keys = {h[0] for h in held} | {h[0] for h in store.held_at(sorted(mapped_keys(research, new)))}   # a copy of a page stored under another topic counts too
     copies = mapped_copies(research, new, keys); new = [r for r in new if r not in copies]
