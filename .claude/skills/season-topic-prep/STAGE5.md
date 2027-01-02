@@ -1398,7 +1398,7 @@ write leaves `rung-carriers.json` in the batch folder for this). After you read 
 `--rung-page-checked "<Full Name>"`; the row then says so. A row held for that reason is written but gets **no** review row; `desk.py write`
 then stops and names the person: run the verifier's `--apply` again with the flag, and the read-back again.
 The script asks for every cited page itself, in this rehearsal too. When the pages were opened by hand and may not be
-opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` does not pass it); the output says how many it left alone.
+opened again, add `--no-page-requests` here and to the same command in the write (`desk.py write` passes it when `recipe.json` has `"no_page_requests": true`); the output says how many it left alone.
 Step 5 of the recipe runs the same rehearsal: put `"no_page_requests": true` in `recipe.json` **before the first run** of such a batch.
 With that switch the check on old sources cannot tell a dead page from a page it did not ask for, so a blank must name every page of the old
 answer. When such a page is the opened page under another address, copy the opened page into `fallback/pages` under the old address and give the person
