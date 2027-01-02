@@ -1,6 +1,60 @@
 {
   "politician_id": "d6cbf16a-9d96-5b70-b795-8024094969b6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d012c3d04bc325acbba7524cc0cde1eda944cc228d976215001306468a3dc997",
+      "kind": "own-words",
+      "url": "https://www.brookvilleindiana.com/story/2026/04/08/news/meet-the-candidates-qanda-franklin-county-commissioner/1391.html",
+      "date": "2026-04-08",
+      "date_precision": "day",
+      "passage": "I do not support large-scale data centers or solar farms in Franklin County. These types of developments do not fit the rural character of our community or the future that many residents want to see.",
+      "note": "Written answer to a local newspaper's questions, as a candidate for Franklin County commissioner. The question is on data centers. Oil, gas and coal are not named. Page opened with a person present.",
+      "subjects": [
+        "solar farms",
+        "data centers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/6fe557f12a87267a88f11566d417de25436812f998cfbd03242c6893c2e0c06f",
+          "sha256": "6fe557f12a87267a88f11566d417de25436812f998cfbd03242c6893c2e0c06f"
+        }
+      }
+    },
+    {
+      "id": "b51341a72ad585f9aa19ff65c2168652dd051193fc3847e51e96836e489be35b",
+      "kind": "own-words",
+      "url": "https://www.brookvilleindiana.com/story/2026/04/08/news/meet-the-candidates-qanda-franklin-county-commissioner/1391.html",
+      "date": "2026-04-08",
+      "date_precision": "day",
+      "passage": "I am unapologetically pro-life and a firm supporter of the Second Amendment, and I will always stand up for those rights.",
+      "note": "Written answer to a local newspaper's questions, as a candidate for Franklin County commissioner. The question: what motivated you to run? No limit on abortion and no gun law is named.",
+      "subjects": [
+        "abortion",
+        "pro-life",
+        "gun rights",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "abortion",
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/6fe557f12a87267a88f11566d417de25436812f998cfbd03242c6893c2e0c06f",
+          "sha256": "6fe557f12a87267a88f11566d417de25436812f998cfbd03242c6893c2e0c06f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -40,9 +94,10 @@
         "gun safety"
       ],
       "places": [
-        "search 1 \"Brian Patterson\" Franklin County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+        "search 1 \"Brian Patterson\" Franklin County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
     },
@@ -53,9 +108,10 @@
         "abortion"
       ],
       "places": [
-        "three web searches, all finished (\"Brian Patterson\" Franklin County Council - At Large Indiana campaign website issues abortion life reproductive rights; \"Brian Patterson\" Franklin County Council - At Large Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Brian Patterson\" Franklin County Council - At Large Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; no words of the person on abortion limits"
+        "three web searches, all finished (\"Brian Patterson\" Franklin County Council - At Large Indiana campaign website issues abortion life reproductive rights; \"Brian Patterson\" Franklin County Council - At Large Indiana candidate questionnaire voter guide answers abortion exceptions weeks; \"Brian Patterson\" Franklin County Council - At Large Indiana abortion interview OR debate OR statement ban weeks exceptions Roe viability); 8 pages listed, 3 opened, 5 would not open; no words of the person on abortion limits",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-26T21:00:00.000Z",
       "by": "abortion Stage 5 search of everyone, part 4 (step 20)"
     },
@@ -81,9 +137,10 @@
       ],
       "places": [
         "search 1 \"Brian Patterson\" Franklin County Indiana oil gas coal drilling energy production: finished",
-        "0 pages listed, 0 opened, 0 would not open"
+        "0 pages listed, 0 opened, 0 would not open",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-27T08:37:17.413Z",
       "by": "fossil-fuels Stage 5 step 23 search"
     },

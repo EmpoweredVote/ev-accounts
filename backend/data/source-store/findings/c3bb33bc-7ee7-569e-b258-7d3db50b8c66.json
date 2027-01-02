@@ -1,6 +1,32 @@
 {
   "politician_id": "c3bb33bc-7ee7-569e-b258-7d3db50b8c66",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4228183305be22e983b73fa913cd43237e63832a42908a84f08f4ef3ad3f7a75",
+      "kind": "own-words",
+      "url": "https://www.canva.com/design/DAHW3ZExFNM/-JgRe4PqfoWq7DPCZ8gi4w/view",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "County Council deals primarily with the budget. We help fund organizations like Rauch and Life Spring. We do not set laws or create regulations.",
+      "note": "Written answer in the Floyd County Voter Guide of the local group SoINformed, fall 2026, as a candidate for the Floyd County Council. The question: what steps will you take for the welfare of all residents, \"especially the homeless and growing number of marginalized citizens\"? Page opened with a person present.",
+      "subjects": [
+        "homelessness",
+        "county budget"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/2a13e0e2558309738bcf321b05c86aa1fe3906e7bbfbf259fb0d3fbeb04303b5",
+          "sha256": "2a13e0e2558309738bcf321b05c86aa1fe3906e7bbfbf259fb0d3fbeb04303b5"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -159,6 +185,19 @@
       "found": 0,
       "at": "2026-12-31T22:33:50Z",
       "by": "school-vouchers Stage 5 steps 11 to 39 search"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness"
+      ],
+      "places": [
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
+      ],
+      "found": 1,
+      "at": "2027-01-02T17:14:07.000Z",
+      "by": "late additions, step 84"
     }
   ]
 }
