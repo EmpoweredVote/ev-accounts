@@ -217,7 +217,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-28T04:45:05.310Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b336bf56d3f3561892b03d72da5a19105fadd841dc12c2a6aeb19a0b3a52bfff",
+          "sha256": "b336bf56d3f3561892b03d72da5a19105fadd841dc12c2a6aeb19a0b3a52bfff"
+        }
       }
     },
     {
@@ -237,7 +241,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-28T04:45:05.310Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b336bf56d3f3561892b03d72da5a19105fadd841dc12c2a6aeb19a0b3a52bfff",
+          "sha256": "b336bf56d3f3561892b03d72da5a19105fadd841dc12c2a6aeb19a0b3a52bfff"
+        }
       }
     },
     {
@@ -257,7 +265,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/be12cb79b4e21afa094935f2edb5aa05ff871a7a1170044f2f015a1ac14744be",
+          "sha256": "be12cb79b4e21afa094935f2edb5aa05ff871a7a1170044f2f015a1ac14744be"
+        }
+      }
+    },
+    {
+      "id": "83a2c8028dde55bf17445b5beafd970bda9d55d78506a761ad3223249585d4d8",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20240706025424/https://www.azvoterguide.com/candidate/corporation-commissioner/walden-rachel/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Allowing all parents to use tax credits and taxpayer funded empowerment scholarship accounts to enable their children to attend any private school, homeschool, or online academy of their choice.",
+      "note": "Arizona Voter Guide survey: the mark S (Supports) stands beside the statement.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/68f87c028e6c2842e2424d2f42a1df1f242a9b1dfdd9f3834f79ed8abbdc2b5c",
+          "sha256": "68f87c028e6c2842e2424d2f42a1df1f242a9b1dfdd9f3834f79ed8abbdc2b5c"
+        }
       }
     }
   ],

@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.318Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/93936c9b0eca85e90771e6192b9a60a74460e4c9b16459b1d36d2da35e48df6f",
+          "sha256": "93936c9b0eca85e90771e6192b9a60a74460e4c9b16459b1d36d2da35e48df6f"
+        }
       }
     },
     {
@@ -41,7 +45,35 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.318Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/93936c9b0eca85e90771e6192b9a60a74460e4c9b16459b1d36d2da35e48df6f",
+          "sha256": "93936c9b0eca85e90771e6192b9a60a74460e4c9b16459b1d36d2da35e48df6f"
+        }
+      }
+    },
+    {
+      "id": "c2f93dd335d06ff4d51d9afe5d7337b8cd6a121cc113bf9f67cb35946e665c5c",
+      "kind": "own-words",
+      "url": "https://martyforassembly.com/issues",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "A strong education starts with parents, local control, and a focus on student success. Marty supports parental rights and school choice, including charter schools and vouchers, so families can choose what’s best for their children.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/93936c9b0eca85e90771e6192b9a60a74460e4c9b16459b1d36d2da35e48df6f",
+          "sha256": "93936c9b0eca85e90771e6192b9a60a74460e4c9b16459b1d36d2da35e48df6f"
+        }
       }
     }
   ],
