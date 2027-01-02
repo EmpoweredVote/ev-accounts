@@ -41,7 +41,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.334Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/2fda3a15fd0fcdbacf7d6fbbf8e90a3c094dcdf8e74daffb50519e3297681bbe",
+          "sha256": "2fda3a15fd0fcdbacf7d6fbbf8e90a3c094dcdf8e74daffb50519e3297681bbe"
+        }
       }
     },
     {
@@ -103,7 +107,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.334Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/3724d9e8971d85903a3354852fbf198913e0def579aed34a1a6b9419438234cd",
+          "sha256": "3724d9e8971d85903a3354852fbf198913e0def579aed34a1a6b9419438234cd"
+        }
       }
     },
     {
@@ -213,6 +221,54 @@
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.335Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "3a8d56607972e0c302158614ee4033a2e47ac75ce2c7862174288eb134bd0dc2",
+      "kind": "own-words",
+      "url": "https://www.levonfornc.com/en/priorities",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Raleigh’s cuts to public schools are hurting Alamance County classrooms. Teachers are overworked, and kids are being left behind. Parents want great public schools right down the street, not private vouchers that bleed our public dollars dry. Coach Barnes's Plan: Fully fund public schools and raise teacher pay. Stop voucher schemes that drain public dollars from local schools.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/a598db1e7c2fbae4885aef2eb6a0648c87af80d514ff17db5bc709288135f563",
+          "sha256": "a598db1e7c2fbae4885aef2eb6a0648c87af80d514ff17db5bc709288135f563"
+        }
+      }
+    },
+    {
+      "id": "9e73e0bd7e0209a6362d5220963a282a353cc5ce01e8aee1d3a5e33fa26ce99e",
+      "kind": "own-words",
+      "url": "https://alamancenews.com/as-part-of-blue-wave-newcomer-prevails-in-2nd-try-for-state-house-seat/",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "One possible measure that Barnes says could shore up funding for public education could be to curb funding for vouchers, i.e., the Opportunity Scholarship program that provides up to $7,942 in state funding per year for K-12 students to attend private schools. At the same time, Barnes supports school choice. “I’m always going to be about school choice and where a parent wants to send their kid,” he tells the newspaper. “I’m in favor of that. I cannot be in favor of a capless voucher program that was intended to help folks in need of a different kind of education,” he says, referring to the elimination in 2023 of income eligibility limits that had been in place since the program’s inception in 2013.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/dec792c6e2b1ab14719f2f7010d03ea63b80d1c722d070d7522d414fa5e692ae",
+          "sha256": "dec792c6e2b1ab14719f2f7010d03ea63b80d1c722d070d7522d414fa5e692ae"
+        }
       }
     }
   ],

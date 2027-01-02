@@ -127,7 +127,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 8",
         "fetched_at": "2026-12-30T16:27:38Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/bee894a39f0b69d8ed6edd8fad4b814d05c388aa35827093006c562f06331b14",
+          "sha256": "bee894a39f0b69d8ed6edd8fad4b814d05c388aa35827093006c562f06331b14"
+        }
       }
     },
     {
@@ -153,6 +157,30 @@
         "fetched_by": "same-sex-marriage Stage 5 step 17 (sponsor lists and roll calls on file), by member id",
         "fetched_at": "2026-12-31T17:17:53Z",
         "method": "api"
+      }
+    },
+    {
+      "id": "cecb1adc2a2de6c92462e99e2d350af146664e77a869176541f129adbeaca6b3",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/dale-crafts-2/",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "School Choice: Allowing the use of tax credits, vouchers, and/or education savings accounts to cover the cost of children attending the school of their parents’ choice, including private religious schools.",
+      "note": "Freedom Voter Guide, item 9: the passage is the statement; the mark X beside it stands in the column S = Support (read in the page code).",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/9a165fb2b6391c85e6c524adb1cce22f5cd88d3183dd05f93c52b5fcd2e7cbc1",
+          "sha256": "9a165fb2b6391c85e6c524adb1cce22f5cd88d3183dd05f93c52b5fcd2e7cbc1"
+        }
       }
     }
   ],

@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.337Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/43aff887f7b44ebd1756a5aad4730fbe422c5649748b44a669edc13d7b5b596f",
+          "sha256": "43aff887f7b44ebd1756a5aad4730fbe422c5649748b44a669edc13d7b5b596f"
+        }
       }
     },
     {
@@ -43,6 +47,30 @@
         "saved_copy": {
           "path": "saved-pages/3cf269c56904ccdbfdfaf36edaa90243ab253f1f207dbb3c42d739dedaf3043a",
           "sha256": "3cf269c56904ccdbfdfaf36edaa90243ab253f1f207dbb3c42d739dedaf3043a"
+        }
+      }
+    },
+    {
+      "id": "96b1dcb6fa09a08aa4dd8262e11def6b27500194883a910692fee5ff673e8a13",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/politics/articles/meet-candidates-nc-house-district-090501262.html",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The school voucher system needs to be eliminated, as it's destroying public education. If you want your children to go to private school, that's fine, but you should pay for it out of your own pocket — public funding for private, often religious, schools raises separation of church and state concerns.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/84b2b920ffdf3d2656792ba05347ca8472a84c55ba6b20d38ef2b5fa1896e9fc",
+          "sha256": "84b2b920ffdf3d2656792ba05347ca8472a84c55ba6b20d38ef2b5fa1896e9fc"
         }
       }
     }

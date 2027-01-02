@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.328Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/b68203c9a80f44398ecd08373c4e4fc05e66de906a3d0628f821109c52d24e0e",
+          "sha256": "b68203c9a80f44398ecd08373c4e4fc05e66de906a3d0628f821109c52d24e0e"
+        }
       }
     },
     {
@@ -40,7 +44,35 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.328Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/1975fa54cb68fef49d06fb68dd0a4682b5ba862f23df0a8d2c9766ecdf97313d",
+          "sha256": "1975fa54cb68fef49d06fb68dd0a4682b5ba862f23df0a8d2c9766ecdf97313d"
+        }
+      }
+    },
+    {
+      "id": "28d4376c023e1d74f3ebccbe9bc16a4cce4c982c1bc7b37871dd32b0c82395c6",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20261104172721/https://www.jenwilesnchouse.com/peoplepoweredplan",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "Ending the private voucher system and instead making public dollars for public use will add $6.5 billion in revenue through 2033. Strong public schools are the foundation of a strong economy. Estimated additional investment: ~$11 billion annually Universal Pre-K for every 4-year-old High-quality early childhood education provides lifelong benefits for children. This plan guarantees universal Pre-K for every four-year-old, giving every child an equitable start and helping families afford early education. Estimated cost: ~$1.5 billion annually Public dollars should serve the public Taxpayer money should support public institutions that serve all families. This plan ends taxpayer funding for private school voucher programs and reinvests those funds into public education.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d51b02f9899b1a00afdc1e444947d699ca5262913af41a32dc2bdafb7ced5226",
+          "sha256": "d51b02f9899b1a00afdc1e444947d699ca5262913af41a32dc2bdafb7ced5226"
+        }
       }
     }
   ],

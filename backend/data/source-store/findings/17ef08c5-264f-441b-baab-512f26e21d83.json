@@ -20,7 +20,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-19T03:12:13.829Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/effad75e986ce37ba14942f59e3142448b5a851e6724aef92ca8f019f49a930b",
+          "sha256": "effad75e986ce37ba14942f59e3142448b5a851e6724aef92ca8f019f49a930b"
+        }
       }
     },
     {
@@ -65,7 +69,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 34",
         "fetched_at": "2026-12-31T20:06:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/3fa8f99503681cdd5446a9d526c8ae1f133cd36c01b5442b761b4eb14af3f7a1",
+          "sha256": "3fa8f99503681cdd5446a9d526c8ae1f133cd36c01b5442b761b4eb14af3f7a1"
+        }
+      }
+    },
+    {
+      "id": "a09b404fb3d35ea47cf970ddbbd14d7d76b9d7a32435dd9c4e60cd37e6950875",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/66262/race/17730/election/950",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Public education is a great thing. There are many great ways to educate children, and while I think the government should fund this education, I also believe that school choice benefits all of society.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/3fa8f99503681cdd5446a9d526c8ae1f133cd36c01b5442b761b4eb14af3f7a1",
+          "sha256": "3fa8f99503681cdd5446a9d526c8ae1f133cd36c01b5442b761b4eb14af3f7a1"
+        }
       }
     }
   ],
