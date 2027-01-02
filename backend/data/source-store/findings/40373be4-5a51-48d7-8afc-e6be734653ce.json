@@ -90,7 +90,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-02T21:53:29.090Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/d12de912450e0f2c5fb1336463a2529ca1848189a46c41d760be881c7e9c09c7",
+          "sha256": "d12de912450e0f2c5fb1336463a2529ca1848189a46c41d760be881c7e9c09c7"
+        }
       }
     },
     {
@@ -182,7 +186,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/b2641dfe5ddad0894313928e822acbf423a889412b6784ce5bd3c98f941d68dc",
+          "sha256": "b2641dfe5ddad0894313928e822acbf423a889412b6784ce5bd3c98f941d68dc"
+        }
       }
     },
     {
@@ -202,7 +210,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/7ffa867f5932377cbb6d4f9a8de95a5c35b152a5d02d1af0a85f8ca883449fee",
+          "sha256": "7ffa867f5932377cbb6d4f9a8de95a5c35b152a5d02d1af0a85f8ca883449fee"
+        }
       }
     },
     {
@@ -222,7 +234,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 25",
         "fetched_at": "2026-12-30T14:00:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/5c283e25cf93cc5a214d21017f677063030c689bc4d1b2b7f4fc4ea2bbdbc047",
+          "sha256": "5c283e25cf93cc5a214d21017f677063030c689bc4d1b2b7f4fc4ea2bbdbc047"
+        }
       }
     },
     {
@@ -242,7 +258,36 @@
       "provenance": {
         "fetched_by": "campaign-finance Stage 5 step 47",
         "fetched_at": "2026-12-31T22:06:52Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d56f2e2526a8a15ce2bfa559d3841f744c4039a50fc9e33b0c6c076417f830cf",
+          "sha256": "d56f2e2526a8a15ce2bfa559d3841f744c4039a50fc9e33b0c6c076417f830cf"
+        }
+      }
+    },
+    {
+      "id": "42dfa67068dc31a9b57d8ba297c200630c102cde070bf45f2df2c0b1e224666e",
+      "kind": "record",
+      "url": "https://www.ilga.gov/documents/legislation/100/SB/10000SB1947enr.htm",
+      "date": "2017-08-28",
+      "date_precision": "day",
+      "instrument_id": "IL-SB-1947-2017",
+      "act": "nay",
+      "motion": "Third Reading",
+      "note": "IL House, Third Reading, 2017-08-28: nay (tally 73–34). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "change how the state pays for public schools and create private school scholarships paid by donors who get a state tax credit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
       }
     }
   ],

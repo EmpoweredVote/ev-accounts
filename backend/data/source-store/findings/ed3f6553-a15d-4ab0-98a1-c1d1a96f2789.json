@@ -251,6 +251,31 @@
         "fetched_at": "2026-12-31T00:41:39Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d5c3a323b0ab471bc224e36fef8ecc00dc28c5674dd85d19791f0af15d0d12e4",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26424",
+      "date": "2026-01",
+      "date_precision": "month",
+      "instrument_id": "SD-SB-84-2026",
+      "act": "yea",
+      "motion": "committee: do pass",
+      "note": "SD House, committee: do pass, 2026-01: yea (tally 13–0). The act is from the copy of the record on disk; the official page with the names was not opened.",
+      "subjects": [
+        "raise the income limit and the size of private school scholarships in the state's Partners in Education program"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46 (votes and sponsors from the records on disk)",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "api"
+      },
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      }
     }
   ],
   "searches": [

@@ -1,6 +1,31 @@
 {
   "politician_id": "48d30680-a4ae-5ec5-9a09-e7b830b1538b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1f1703afa3d8db2735fdcbf569621bba3e7ffe432b73c622993d84398c9610b3",
+      "kind": "own-words",
+      "url": "https://idahovoters.com/person/chance-requa/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "and writes that he opposes \"sending public tax dollars to private schools.\"",
+      "note": "own words on public money for private school (step 46)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/f020959a557bfb7800f1c7d02f0a37220353242da093e94452d3bc8d46926a7c",
+          "sha256": "f020959a557bfb7800f1c7d02f0a37220353242da093e94452d3bc8d46926a7c"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,31 @@
 {
   "politician_id": "c430ec9f-d354-4807-9d5d-459a7b8a3134",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c0c44cc6a8d7a14ad308a34f667f0b3ceefb59fa4268bcf4301f964e9ce6285f",
+      "kind": "own-words",
+      "url": "https://www.indianahousedemocrats.org/news/boyd-supports-full-state-audit-of-indianas-private-school-voucher-program",
+      "date": "2026-12-08",
+      "date_precision": "day",
+      "passage": "That's why I support a full state audit of the Choice Scholarship program.",
+      "note": "own words on public money for private school (step 46)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 46",
+        "fetched_at": "2027-01-01T22:10:00Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/80a370e7f006fcd81890a839e06f972d778b4628ad2ac90a359419b81a7ce1ad",
+          "sha256": "80a370e7f006fcd81890a839e06f972d778b4628ad2ac90a359419b81a7ce1ad"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
