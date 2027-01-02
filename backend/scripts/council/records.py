@@ -11,6 +11,8 @@ class Query:
     file: str = ''                              # a file number instead of words
     limit: int = 10                             # read at most this many records in full
     text: bool = False                          # also the full text of each record
+    read: int = 60                              # open at most this many minutes
+    boards: bool = False                        # also the minutes of planning boards, committees and the like
 
 
 @dataclass
@@ -41,6 +43,7 @@ class Item:
     papers: list = field(default_factory=list)  # [(name, address)]
     notes: list = field(default_factory=list)
     text: str = ''
+    quotes: list = field(default_factory=list)  # [(page, the words with what stands around them)], from minutes
     full: bool = True                           # False: listed only, over the limit
 
 
@@ -49,6 +52,7 @@ class Answer:
     items: list = field(default_factory=list)
     first: str = ''                             # the system covers first..last; '' = not known
     last: str = ''
+    searched: str = ''                          # what was searched: 'titles', '12 minutes'
     notes: list = field(default_factory=list)   # what this search did not read
     unread: list = field(default_factory=list)  # what may hold a match and was not read: with any of these, "no match" is not true
     more: int = 0                               # records that match and were not listed

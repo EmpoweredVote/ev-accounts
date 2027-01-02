@@ -97,13 +97,17 @@ npm run local-record:documents --prefix backend -- --scope <scope> [--from D] [-
 ```bash
 npm run council --prefix backend -- "Duluth, MN" --words "tenant" [--words "renter"] [--from D] [--to D] --topic <key> --person <uuid>
 npm run council --prefix backend -- "Duluth, MN" --file 25-016-O --text      # one file by its number, with its text
-npm run council --prefix backend -- ALL --words "same-sex marriage" --topic <key>      # every place that has a reader, for co-sponsors
+npm run council --prefix backend -- ALL --words "same-sex marriage" --topic <key>      # every place with a title search (Legistar), for co-sponsors
 ```
 
 - **Write a county with the word County.** Many cities and counties share a name.
 - **Read the last line, and carry it into your notes in those words.** Only `NO MATCH` means searched and not there. `RECORDS DO NOT GO THAT FAR`,
   `CLOSED TO US`, `COULD NOT CHECK` and `PLACE UNKNOWN` are gaps, never "nothing found".
-- `NO MATCH` covers what the `NOTE` lines say was searched. Legistar is searched by title only: try the words a clerk would write, or the file's number.
+- `NO MATCH` covers what its line says was searched. Legistar is searched by title only: try the words a clerk would write, or the file's number.
+- CivicPlus, OnBase and BoardDocs list meetings, so the command opens the minutes one by one and looks for the words: about 2 seconds a file, the newest
+  60 (`--read N`). Give `--from` and `--to`, a year or less at a time. It reads the council or board itself; `--all-boards` adds planning boards and committees.
+  The texts are kept, so the next topic does not open them again. A `QUOTE` gives the page of the file: open the `cite:` page and read the whole item.
+- eSCRIBE lists its meetings and refuses the files to our tools: the line `CLOSED` names them by date for a person to open.
 - `COULD NOT CHECK … no reader yet`: read the page it names with `npm run page -- save`, one meeting at a time. Never write a loop or a fetch script.
 - `CLOSED TO US`: put the page it names on the list for a person to open. Never send another browser name or header to get in.
 - A vote under `NAMES WORKED OUT` was not printed by name: say so in the finding. A record with no names says where the minutes are.
