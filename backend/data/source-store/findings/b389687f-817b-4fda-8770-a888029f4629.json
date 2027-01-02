@@ -1398,6 +1398,56 @@
         "fetched_at": "2027-01-01T05:32:28Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7d942b7bc03c2ff1e1eac5996c385263ada58bc317916bd9c0d2d4b92ad84496",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/voter-guides/contests/district-4/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "To support our communities, we must prioritize the rule of law and the safety of all Marylanders. My focus is on ensuring that state resources are used efficiently for residents and immigration follows the proper legal path. I oppose \"sanctuary\" policies that strain our local budgets and infrastructure.",
+      "note": "Written answer in the voter guide of the news site Maryland Matters for the November 2026 election, as a candidate for the Maryland House of Delegates. The question: what will you do to support immigrant communities in Maryland? Page opened with a person present. Asylum is not named.",
+      "subjects": [
+        "sanctuary policies",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7f9378d8f346a3df4437f1bfd4ebcea52dc54f1bf2a09dca31771cdf8483d34c",
+          "sha256": "7f9378d8f346a3df4437f1bfd4ebcea52dc54f1bf2a09dca31771cdf8483d34c"
+        }
+      }
+    },
+    {
+      "id": "576f57e7dba3fad3041e06e02141d119cabf83da105f736967f0cb686b38ff55",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/voter-guides/contests/district-4/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Maryland’s utility bills are soaring from regional grid strain. Exponential demand from data centers, especially in Virginia, drove PJM capacity auction prices up over 800% summer of 2024 and still climbing. This also triggers destructive & costly new transmission lines funded by MD ratepayers. We need practical solutions: reform PJM rules to stop subsidizing out-of-state tech hubs, and expand reliable in-state baseload generation, including Small Modular Reactors (SMRs), for affordability.",
+      "note": "Written answer in the voter guide of the news site Maryland Matters for the November 2026 election, as a candidate for the Maryland House of Delegates. The question: what makes utility costs rise in Maryland, and how will you address it? Page opened with a person present. Drilling and mining are not named.",
+      "subjects": [
+        "electricity costs",
+        "nuclear power"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7f9378d8f346a3df4437f1bfd4ebcea52dc54f1bf2a09dca31771cdf8483d34c",
+          "sha256": "7f9378d8f346a3df4437f1bfd4ebcea52dc54f1bf2a09dca31771cdf8483d34c"
+        }
+      }
     }
   ],
   "searches": [
@@ -1409,9 +1459,10 @@
         "border immigration"
       ],
       "places": [
-        "search 1 \"April Miller\" Maryland state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+        "search 1 \"April Miller\" Maryland state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
     },
@@ -1452,9 +1503,10 @@
       ],
       "places": [
         "search 1 \"April Miller\" Maryland state representative oil gas drilling energy production: finished",
-        "0 pages listed, 0 opened, 0 would not open"
+        "0 pages listed, 0 opened, 0 would not open",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
     },

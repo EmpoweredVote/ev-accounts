@@ -577,6 +577,56 @@
         "fetched_at": "2027-01-01T05:32:28Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2f9c9c9886e10bbf6a3e2228d8b3732a0e6ffaea1b71d926774eb3bd1915d6e4",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/voter-guides/contests/district-31/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Immigrants contribute to Maryland’s economy and communities, and they deserve to be treated with respect and dignity. I support policies that promote legal immigration, workforce participation, and small business growth. At the same time, we must uphold the rule of law, secure our borders, and ensure taxpayer funded services are prioritized for citizens and those here legally.",
+      "note": "Written answer in the voter guide of the news site Maryland Matters for the November 2026 election, as a candidate for the Maryland House of Delegates. The question: what will you do to support immigrant communities in Maryland? Page opened with a person present. The guide prints the name as LaToya Marie Caldwell-Nkongolo. Asylum is not named.",
+      "subjects": [
+        "border security",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a24b200978be14d204022b754e866a14212393c771454fbc60776f0e5e4de522",
+          "sha256": "a24b200978be14d204022b754e866a14212393c771454fbc60776f0e5e4de522"
+        }
+      }
+    },
+    {
+      "id": "65c4dadf025103c19aa65c0f85fefafc8250a039ff0ec74898bc9cd90623f05e",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/voter-guides/contests/district-31/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Our energy bills have skyrocketed, with a large portion going toward delivery charges, program fees, taxes, and other add-ons, not just actual usage. One practical way to lower costs is for Maryland to reopen power plants, allowing us to produce more of our own energy and reduce reliance on expensive external sources.",
+      "note": "Written answer in the voter guide of the news site Maryland Matters for the November 2026 election, as a candidate for the Maryland House of Delegates. The question: what makes utility costs rise in Maryland, and how will you address it? Page opened with a person present. The guide prints the name as LaToya Marie Caldwell-Nkongolo. Drilling and mining are not named.",
+      "subjects": [
+        "power plants",
+        "electricity costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a24b200978be14d204022b754e866a14212393c771454fbc60776f0e5e4de522",
+          "sha256": "a24b200978be14d204022b754e866a14212393c771454fbc60776f0e5e4de522"
+        }
+      }
     }
   ],
   "searches": [
@@ -588,9 +638,10 @@
         "border immigration"
       ],
       "places": [
-        "search 1 \"LaToya Nkongolo\" Maryland state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+        "search 1 \"LaToya Nkongolo\" Maryland state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
     },
@@ -644,9 +695,10 @@
       ],
       "places": [
         "search 1 \"LaToya Nkongolo\" Maryland state representative oil gas drilling energy production: finished",
-        "0 pages listed, 0 opened, 0 would not open"
+        "0 pages listed, 0 opened, 0 would not open",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-27T08:14:20.053Z",
       "by": "fossil-fuels Stage 5 step 23 search"
     },
