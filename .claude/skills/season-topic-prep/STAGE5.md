@@ -1945,7 +1945,8 @@ cannot confirm (`below-threshold`), in this order:
   🔴 **The gate says `ballotpedia-only` for a real survey answer until the batch holds `survey-sections.json`** (the address without its
   ending → the text of the whole "Campaign themes" section, from our saved page; `stance-gate.ts` header). It is a missing file, not a
   refusal: library books held a placement for it (2027-01-01). Give a second passage that says the person completed the
-  survey in that year. A person still reviews a placement that rests only on a survey (ruling `stage5.candidate-connection`).
+  survey in that year, and take the next sentence too ("The survey questions appear in bold ..."): alone it fails the survey check. Save only that section as
+  the batch's page of the `#Campaign_themes` address; from the whole page the evidence step also takes the page header, and the gate refuses it. A person still reviews a placement that rests only on a survey (ruling `stage5.candidate-connection`).
   🔴 **Never call Ballotpedia words a reprint by eye.** The same paragraph can stand in the survey and, a little lower, in the reprinted campaign
   site. Ask `surveyVerdict` (`check-survey-passages.ts`) for the exact passage. On healthcare a real 2025 survey answer was set aside as a
   reprint in two steps (found 2027-01-01). Its older "candidate survey" ("participated in a survey created by Ballotpedia", 2017) is not a
